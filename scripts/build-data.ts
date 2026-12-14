@@ -4,15 +4,19 @@
 //   node scripts/build-data.ts [--words DIR] [--out DIR] [--manifest FILE] [--measure]
 //
 // 終了コード: 0 書いた（大きさの警告が出ても 0）／1 語ファイルが索引に要る形に合わない（ファイルを1つも書かない）／
-// 2 引数の誤り・指定したディレクトリが無い。
+// 2 動かせない: 引数の誤り・指定したディレクトリが無い・ファイルを読み書きできない（EACCES、manifest のパスがディレクトリなど。
+// スタックトレースを出さずに1行で止める）。
+// 書く順序: 新しい索引 → manifest → 古い索引を消す（manifest が無い索引を指す時間を作らない。docs/data-model.md 8.1）。
 // 既定のパスはリポジトリの根から: --words data/words、--out public/data、--manifest src/generated/data-manifest.ts。
 // --measure を付けると brotli（品質11）の大きさ、検索キーが「小文字にしただけ」と違う欄の数、
 // node --expose-gc で動かしたときはヒープの差も出す。
 
 import { appendFileSync, existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, renameSync, statSync, unlinkSync, writeFileSync } from "node:fs";
+import { randomBytes } from "node:crypto";
 import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
 import {
   INDEX_FILE_PATTERN,
+  TEMP_FILE_PATTERN,
   brotliSize,
   buildIndex,
   checkWords,
@@ -78,13 +82,55 @@ function isDir(p: string): boolean {
   }
 }
 
+/** 書き込み・読み込みのエラー（Node のシステムエラー）。code は "EACCES"・"EISDIR" など */
+function isSystemError(e: unknown): e is NodeJS.ErrnoException {
+  return e instanceof Error && typeof (e as NodeJS.ErrnoException).code === "string";
+}
+
+/** ENOENT（もう無い）だけを無視して fn を呼ぶ。同時に動いている別の実行が先に消したときのため */
+function ignoreENOENT(fn: () => void): void {
+  try {
+    fn();
+  } catch (e) {
+    if (!(isSystemError(e) && e.code === "ENOENT")) throw e;
+  }
+}
+
+/** これより古い一時ファイルだけを消し残しとみなす（同時に動いている別の実行の一時ファイルを消さないため） */
+const TEMP_MAX_AGE_MS = 10 * 60 * 1000;
+
+/** 一時ファイルの名前。TEMP_FILE_PATTERN に合う（.build-data-{pid}-{16進8桁}.tmp） */
+function tempFileName(): string {
+  return `.build-data-${process.pid}-${randomBytes(4).toString("hex")}.tmp`;
+}
+
+/**
+ * dir の中の、名前が TEMP_FILE_PATTERN に合う普通のファイルで、最後に書かれてから10分より古いものを消す
+ * （前の実行が落ちて残した一時ファイル。一時ファイルは1回書くだけなので、最後に書かれた時刻は作られた時刻と同じ）。
+ * 消した数を返す。ENOENT は無視する。
+ */
+function removeStaleTemps(dir: string, now: number): number {
+  let removed = 0;
+  for (const name of readdirSync(dir)) {
+    if (!TEMP_FILE_PATTERN.test(name)) continue;
+    const p = join(dir, name);
+    ignoreENOENT(() => {
+      const st = lstatSync(p);
+      if (!st.isFile() || now - st.mtimeMs <= TEMP_MAX_AGE_MS) return;
+      unlinkSync(p);
+      removed++;
+    });
+  }
+  return removed;
+}
+
 /** 中身が同じなら書かない（書いたら true）。一時的な名前で書いてから rename する */
 function writeAtomic(path: string, bytes: Uint8Array): boolean {
   if (existsSync(path)) {
     const st = lstatSync(path);
     if (st.isFile() && readFileSync(path).equals(bytes)) return false;
   }
-  const tmp = join(dirname(path), `.${Date.now()}-${process.pid}.tmp`);
+  const tmp = join(dirname(path), tempFileName());
   try {
     writeFileSync(tmp, bytes);
     renameSync(tmp, path);
@@ -127,18 +173,26 @@ function main(): void {
 
   mkdirSync(args.out, { recursive: true });
   mkdirSync(dirname(args.manifest), { recursive: true });
+  // 前の実行が残した一時ファイル（10分より古いもの）を消す
+  const now = Date.now();
+  for (const dir of new Set([args.out, dirname(args.manifest)])) removeStaleTemps(dir, now);
   let written = 0;
+  // 1. 新しい索引  2. manifest（ここで新しい索引を指す）  3. 古い索引を消す。
+  // どの時点で止まっても、manifest は書き終えた索引を指す（2 で止まれば古い manifest と古い索引がそのまま残る）
   if (writeAtomic(join(args.out, fileName), bytes)) written++;
-  // 新しい索引を書いた後で、名前が index.{10桁の16進}.json の古いファイルだけを消す（シンボリックリンクとほかのファイルには触らない）
+  if (writeAtomic(args.manifest, Buffer.from(manifestSource(fileName, index.rows.length), "utf8"))) written++;
+  // 名前が index.{10桁の16進}.json の古いファイルだけを消す（シンボリックリンクとほかのファイルには触らない）。
+  // 同時に動いている別の実行が先に消したもの（ENOENT）は無視する
   let removed = 0;
   for (const name of readdirSync(args.out)) {
     if (name === fileName || !INDEX_FILE_PATTERN.test(name)) continue;
     const p = join(args.out, name);
-    if (!lstatSync(p).isFile()) continue;
-    unlinkSync(p);
-    removed++;
+    ignoreENOENT(() => {
+      if (!lstatSync(p).isFile()) return;
+      unlinkSync(p);
+      removed++;
+    });
   }
-  if (writeAtomic(args.manifest, Buffer.from(manifestSource(fileName, index.rows.length), "utf8"))) written++;
   const elapsed = performance.now() - started;
 
   const rows = index.rows.length;
@@ -194,4 +248,12 @@ function main(): void {
   }
 }
 
-main();
+try {
+  main();
+} catch (e) {
+  // ファイルを読み書きできない（EACCES・EISDIR など）ときはスタックトレースを出さずに1行で終了コード 2。
+  // それ以外（プログラムの誤り）はそのまま投げる
+  if (!isSystemError(e)) throw e;
+  process.stderr.write(`build-data: ファイルを読み書きできない（${e.message.replace(/\s+/g, " ")}）。止める。\n`);
+  process.exit(2);
+}

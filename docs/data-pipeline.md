@@ -59,7 +59,7 @@ npm run test:data
 ```
 
 - `public/data/` と `src/generated/` は生成物なので git に入れない（`.gitignore`）。
-- `build-data.ts` は索引に要る形だけを確かめる。合わない語ファイルがあれば「パス: 説明」を全部出し、ファイルを1つも書かずに終了コード 1 で止める（data-model.md 10章の 43.）。全部の規則の検査は `validate.py`。
+- `build-data.ts` は索引に要る形だけを確かめる。合わない語ファイルがあれば「パス: 説明」を全部出し、ファイルを1つも書かずに終了コード 1 で止める（data-model.md 10章の 43.）。全部の規則の検査は `validate.py`。引数の誤り・指定したディレクトリが無い・ファイルを読み書きできない（権限が無いなど）ときは1行のメッセージで終了コード 2（10章の 44.・52.）。
 - 索引の gzip が 450 KiB か行数が 6,300 を超えたら警告を出す（ビルドは止めない。data-model.md 8.4）。
 
 PR では GitHub Actions（`.github/workflows/data.yml`）が、テスト・schema と例の突き合わせ・例の検査・`--base` 付きの語ファイルの検査・`fmt.py --check` と、Node の版の確認・`gen-types.ts --check`・Node のテスト・索引のビルドを動かす（data-model.md 5章の冒頭・10章の 48.）。

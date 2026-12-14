@@ -280,6 +280,9 @@ export function indexFileName(hash: string): string {
 /** 古い索引として消してよい名前 */
 export const INDEX_FILE_PATTERN = /^index\.[0-9a-f]{10}\.json$/;
 
+/** build-data.ts が書く一時ファイルの名前（.build-data-{pid}-{16進8桁}.tmp）。10分より古いものは消し残しとして消す */
+export const TEMP_FILE_PATTERN = /^\.build-data-[0-9]+-[0-9a-f]{8}\.tmp$/;
+
 /** src/generated/data-manifest.ts の中身。毎回変わる値（時刻など）は書かない */
 export function manifestSource(fileName: string, rows: number): string {
   return [
