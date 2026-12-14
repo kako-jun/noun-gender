@@ -1187,7 +1187,7 @@ def normalize(s: str) -> str:
 
 1. 仕様（PR #11）: `docs/data-model.md`、`data/schema/word.schema.json`、例と `scripts/check_schema_examples.py`
 2. 検査（PR 2）: `scripts/validate_words.py`（JSON の検査。CSV の検査の `scripts/validate.py` は PR 2 ではそのまま残し、PR 3 で消した）・`scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・unittest（`scripts/tests/`）、GitHub Actions の CI（`.github/workflows/data.yml`）
-3. 移行: `scripts/migrate_from_csv.py` で `data/words/` を作り、同じ PR で旧 CSV を消す。CSV の検査の `scripts/validate.py` を消し、`validate_words.py` を `validate.py` に名前を変える。CLAUDE.md・README.md・docs/data-pipeline.md を新しい形に書き換える
+3. 移行: `scripts/migrate_from_csv.py` で `data/words/` を作り、同じ PR で旧 CSV を消した。CSV の検査の `scripts/validate.py` を消し、`validate_words.py` を `validate.py` に名前を変えた。CLAUDE.md・README.md・docs/data-pipeline.md を新しい形に書き換えた
 4. ビルド: `scripts/build-data.ts` と prebuild。ファイル数・ビルド時間・索引の大きさを測る。schema から TS の型を作る
 5. アプリの配線: `src/lib/db.ts` → `src/lib/data.ts`、`src/lib/search.ts`、型と API。記憶術は削除
 6. 意味の表示: 語ページ・検索結果・クイズ
@@ -1211,7 +1211,7 @@ PR 1 で決めた細部。変えるときはこの文書と schema を同じ PR 
 10. 移行の細部: CSV の読み方・つなぎ方と、移行を止めるエラーを書いた（7.1）。de・ru の `n` をそのまま移す（7.2 の 9.）。例文を残す判定を、部分一致でなく単語の境界にした（7.2 の 8.。W02 と同じ式）。羅列型の判定を3つの条件で正確に書いた（7.2 の 3.）。分割の前に末尾の `.` を1つ取る（`etc.` は除く）。意味の候補の空・重複を除く。意味の候補の大文字小文字は変えない（例 bank の候補は `the land alongside a river` のまま）。`to …` で始まる動詞の候補も機械的には捨てず、#10 の `senses` タスクに任せる（今のデータで4個）。
 11. 検索の正規化に、NFKD（全角英数字・半角カナを揃える）、`й` を残す例外、`œ`・`æ`・`‘`・`’` の置き換え、アラビア文字の母音記号とタトウィールを消すこと・ハムザの付いた文字と `ى`・`ة` をそろえること、hi のヌクタを消すこと、空白とみなす文字の一覧を足した。de の `ae`・`oe`・`ue` はそろえない（8.2）。
 12. 索引は「1行1意味」とし、代表でない意味は訳があるときだけ行を入れる。同じ slug の最初の行が代表の意味。性の符号に `+pl`・`pl` を使う。`norm` を `rows` と別の配列に持ち、検索キーが「小文字にしただけ」と違う欄だけを書く。ハッシュは SHA-256 の先頭10文字。切り替え条件は gzip 500 KiB・メモリ 10 MB のまま、ビルドの警告を gzip 450 KiB・6,300行にした（8.4）。
-13. 検査の番号（E01〜E14、D01〜D04、W01〜W07）と、W02〜W07 の判定方法。W01 では de・ru の性の無い `plural_only` を `pl` とみなす。JSON の検査は PR 2 で `scripts/validate_words.py` として足し、PR 3 で `scripts/validate.py` に名前を変える（5章の冒頭）。
+13. 検査の番号（E01〜E14、D01〜D04、W01〜W07）と、W02〜W07 の判定方法。W01 では de・ru の性の無い `plural_only` を `pl` とみなす。JSON の検査は PR 2 で `scripts/validate_words.py` として足し、PR 3 で `scripts/validate.py` に名前を変えた（5章の冒頭）。
 14. CLAUDE.md・README.md・docs/data-pipeline.md の書き換えを、設計第2版 8章の PR 1 から PR 3 に移した（9章の 3.）。CSV は PR 3 まで正本で、これらの文書は CSV の手順を書いているため。PR 1 では CLAUDE.md と docs/data-pipeline.md の先頭に、この文書への案内を1文足しただけにした。
 
 PR 2 で決めた細部（検査と整形の実装で決めたこと）。
@@ -1251,6 +1251,6 @@ PR 3 で決めた細部（移行の実装で決めたこと）。
 PR 3 のレビュー（1回目）で決めた細部。
 
 37. 33. を `words.csv` にも広げた。`words.csv` が読めないときは、translations の行ごとの「`words.csv` に無い」を出さない（BOM が1つ付いただけで 36,737件並ぶため）。
-38. `words.csv` に移せる語の行が1つも無い入力はエラーにし、何も書かない（7.1）。
-39. CSV の使う欄の値が NFC でなければ、直さずに止める（7.1）。NFC に直してから移す方法もあるが、移行はデータを黙って変えない方針（7.1 の止める条件）に合わせた。例えば U+212A KELVIN SIGN の `K` は、小文字にすると ASCII の `k` になって 3.1 の正規表現に合ってしまい、`form` だけが書くときに `K` に変わる。
-40. `migrate_from_csv.py` は、`data/` がシンボリックリンクのときも止める（一時ディレクトリをリンク先に作らないため）。名前を変える直前にもう一度 `data/words/` が無いことを確かめ、名前を変えられないときも止めた扱いにする（7章の冒頭）。
+38. `words.csv` に移せる語の行が1つも無い入力はエラーにし、何も書かない（7.1）。このときも translations の行ごとの「`words.csv` に無い」は出さない。
+39. CSV の使う欄の値が NFC でなければ、直さずに止める（7.1）。エラーの値は `ascii()` で書く（見た目が同じ文字の違いが見えるように。例 `'\u212aey'`）。NFC に直してから移す方法もあるが、移行はデータを黙って変えない方針（7.1 の止める条件）に合わせた。例えば U+212A KELVIN SIGN の `K` は、小文字にすると ASCII の `k` になって 3.1 の正規表現に合ってしまい、`form` だけが書くときに `K` に変わる。
+40. `migrate_from_csv.py` は、`data/` がシンボリックリンクのときと、ディレクトリでないとき（ファイルなど）も止める（一時ディレクトリをリンク先に作らないため）。名前を変える直前にもう一度 `data/words/` が無いことを確かめ、名前を変えられないときも止めた扱いにする（7章の冒頭）。

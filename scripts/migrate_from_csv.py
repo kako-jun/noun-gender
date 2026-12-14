@@ -119,7 +119,7 @@ def read_table(path: Path, columns: list[str], errors: list[str]) -> list[Row] |
                 # 4章の正規形は NFC。NFC でない値をそのまま移すと canonicalize() が黙って書き換え、
                 # 語ファイルが CSV と違ってしまう（例 U+212A KELVIN SIGN の K）。直さずに止める
                 if col not in IGNORED_COLUMNS and unicodedata.normalize("NFC", v) != v:
-                    errors.append(f"{name}:{i}: 欄 {col} の値 {v!r} が NFC でない")
+                    errors.append(f"{name}:{i}: 欄 {col} の値 {ascii(v)} が NFC でない")  # ascii(): 見た目が同じ文字の違いが見えるように
             rows.append(row)
     return rows
 
@@ -139,15 +139,16 @@ def load_inputs(src: Path, errors: list[str]) -> tuple[list[Row], dict[str, dict
 
     読めなかった translations の言語は None（その言語の「行が無い」を語ごとに出さない）。
     words.csv が読めなかったときは、translations の行ごとの「words.csv に無い」も出さない（10章の 33.）。
-    words.csv に移せる語の行が1つも無いときもエラーにする（空の data/words/ を作らない）。
+    words.csv に移せる語の行が1つも無いときもエラーにする（空の data/words/ を作らない）。このときも
+    translations の行ごとの「words.csv に無い」は出さない（原因は words.csv の1件だけなので）。
     """
     words = read_table(src / "words.csv", WORDS_COLUMNS, errors)
     word_ens: set[str] | None = None
     if words is None:
         words = []
+    elif not words:
+        errors.append("words.csv: 移せる語の行が1つも無い")
     else:
-        if not words:
-            errors.append("words.csv: 移せる語の行が1つも無い")
         _duplicates(words, errors)
         word_ens = {r.values["en"] for r in words}
     trs: dict[str, dict[str, Row] | None] = {}
@@ -279,9 +280,11 @@ def _count(built: list[Built]) -> Stats:
 
 
 def _refuse(data_dir: Path, words_dir: Path) -> str | None:
-    """data/ がシンボリックリンクか、data/words/ がもうある（壊れたリンクも含む）なら、止める理由を返す。"""
+    """data/ がシンボリックリンクかディレクトリでないもの、または data/words/ がもうある（壊れたリンクも含む）なら、止める理由を返す。"""
     if data_dir.is_symlink():
         return f"止めた: {data_dir} がシンボリックリンク（リンク先に書かない）"
+    if os.path.lexists(data_dir) and not data_dir.is_dir():
+        return f"止めた: {data_dir} がディレクトリでない"
     if words_dir.is_symlink():
         return f"止めた: {words_dir} がもうある（シンボリックリンク。上書きしない）"
     if os.path.lexists(words_dir):

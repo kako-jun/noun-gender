@@ -342,9 +342,16 @@ class StopTest(MigrateCase):
         out = self.stops()
         self.assertEqual(out, ["words.csv: 移せる語の行が1つも無い", "止めた: エラー 1 件。data/words/ は作っていない"])
 
+    def test_header_only_words_csv_with_translations_reports_once(self):
+        # words.csv が見出し行だけで translations に行があっても、行ごとの「words.csv に無い」を並べない
+        self.write(entry("thing"), entry("other"))
+        (self.src / "words.csv").write_text("en\tmeaning_en\texample_en\n", encoding="utf-8", newline="")
+        out = self.stops()
+        self.assertEqual(out, ["words.csv: 移せる語の行が1つも無い", "止めた: エラー 1 件。data/words/ は作っていない"])
+
     def test_not_nfc(self):
         # U+212A KELVIN SIGN の K は小文字にすると ASCII の k になるが、NFC でないので移さない
-        self.fails(entry("\u212aey"), expect="words.csv:2: 欄 en の値 '\u212aey' が NFC でない")
+        self.fails(entry("\u212aey"), expect="words.csv:2: 欄 en の値 '\\u212aey' が NFC でない")
         self.tearDown()
         self.setUp()
         self.fails(entry("thing", fr=("chose\u0301", "f")), expect="translations_fr.csv:2: 欄 translation の値")
@@ -426,6 +433,13 @@ class StopTest(MigrateCase):
         code, out = self.migrate()
         self.assertEqual((code, out), (1, [f"止めた: {self.root / 'data'} がシンボリックリンク（リンク先に書かない）"]))
         self.assertEqual(list(outside.iterdir()), [])
+
+    def test_data_is_a_file(self):
+        self.write(entry("thing"))
+        (self.root / "data").write_text("x", encoding="utf-8")
+        code, out = self.migrate()
+        self.assertEqual((code, out), (1, [f"止めた: {self.root / 'data'} がディレクトリでない"]))
+        self.assertEqual((self.root / "data").read_text(encoding="utf-8"), "x")
 
     def test_words_directory_appears_during_validation(self):
         # 検査の間に data/words/ ができたら、名前を変えずに止め、一時ディレクトリを消す
