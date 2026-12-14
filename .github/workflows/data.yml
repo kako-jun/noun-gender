@@ -1,0 +1,63 @@
+# データの検査（docs/data-model.md 5章）。
+# CSV（PR 3 まで正本）の検査、検査スクリプトのテスト、schema と例の突き合わせを毎回動かし、
+# data/words/ があれば語ファイルの検査・整形の確認と、PR では変更前との比較（D01〜D04）も動かす。
+name: data
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    name: データの検査
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      # PR では試しのマージコミットでなく PR の先頭のコミットそのものを取り出す。
+      # fetch-depth: 0 は、--base の merge-base を求めるのに基準のブランチの履歴が要るため。
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.11.32"
+          enable-cache: false
+
+      - name: CSV の検査
+        run: uv run python3 scripts/validate.py
+
+      - name: 検査スクリプトのテスト
+        run: uv run --with jsonschema python3 -m unittest discover -s scripts/tests -v
+
+      - name: schema・例・文書の突き合わせ
+        run: uv run --with jsonschema python3 scripts/check_schema_examples.py
+
+      - name: 例の語ファイルの検査
+        run: uv run --with jsonschema python3 scripts/validate_words.py data/schema/examples/*.json
+
+      - name: 語ファイルの検査
+        if: hashFiles('data/words/**') != ''
+        run: uv run --with jsonschema python3 scripts/validate_words.py
+
+      - name: 語ファイルの正規形の確認
+        if: hashFiles('data/words/**') != ''
+        run: uv run python3 scripts/fmt.py --check
+
+      - name: 変更前との比較（D01〜D04）
+        if: github.event_name == 'pull_request' && hashFiles('data/words/**') != ''
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: uv run --with jsonschema python3 scripts/validate_words.py --base "origin/$BASE_REF"
