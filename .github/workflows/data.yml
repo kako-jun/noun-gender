@@ -89,8 +89,21 @@ jobs:
       - name: schema から作った型の確認
         run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/gen-types.ts --check
 
+      # node --test はテストが0件でも終了コード 0 なので、TAP の「# tests N」を数えて0件なら落とす
+      # （テストのファイルの置き場所や名前を間違えたまま通らないように）
       - name: Node のテスト
-        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test scripts/tests/*.test.ts
+        run: |
+          tap="$RUNNER_TEMP/node-test.tap"
+          node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \
+            --test-reporter=spec --test-reporter-destination=stdout \
+            --test-reporter=tap --test-reporter-destination="$tap" \
+            scripts/tests/*.test.ts
+          tests=$(sed -n 's/^# tests \([0-9][0-9]*\)$/\1/p' "$tap")
+          echo "Node のテストの数: ${tests:-（数えられない）}"
+          if [ "${tests:-0}" -eq 0 ]; then
+            echo "::error title=Node のテスト::テストが1件も無い（scripts/tests/*.test.ts）"
+            exit 1
+          fi
 
       # 行数と大きさを出し、切り替え条件に近づいたら ::warning:: を出す（ビルドは止めない。8.4）
       - name: 検索索引のビルド
