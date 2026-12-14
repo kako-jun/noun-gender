@@ -1195,7 +1195,7 @@ Node（22.23 の ICU は Unicode 17.0）と Python 3.13（`unicodedata` は Unic
 - 警告が出たら、上と同じ方法でヒープの差を測り、10 MB を超えるか確かめる。gzip とメモリのどちらかが切り替え条件を超えていたら、切り替えの Issue を立てる。
 - 2万語×意味3つまで育つと gzip 3.6 MB・メモリ 33〜44 MB（設計レビューの推定。PR 4 の測り方の1行あたりで計算すると約 72 MB）・遅いスマホで読み込み 0.5〜1.5 秒になり、ブラウザ内検索は使えない。
 
-`build-data.ts` が毎回出すもの: 行数、索引のバイト数、gzip（レベル9）の大きさ、build-data の時間（語ファイルの読み込みから書き込みまで）、書いたファイルの数（索引と manifest のうち中身が変わったもの）、消した古い索引の数。警告は終了コード 0 のまま出し、CI（環境変数 `GITHUB_ACTIONS`）では `::warning::` も出す。CI で `$GITHUB_STEP_SUMMARY` があれば、行数と大きさをそこに書く。
+`build-data.ts` が毎回出すもの: 行数、索引のバイト数、gzip（レベル9）の大きさ、build-data の時間（語ファイルの読み込みから書き込みまで）、書いたファイルの数（索引と manifest のうち中身が変わったもの）、消した古い索引の数。警告は終了コード 0 のまま出し、環境変数 `GITHUB_ACTIONS` がちょうど `true` のとき（GitHub Actions の上）だけ `::warning::` も出す。`GITHUB_ACTIONS` が `true` で `$GITHUB_STEP_SUMMARY` もあるときだけ、行数と大きさをそこに書く（`GITHUB_ACTIONS` が無いか `true` 以外の値なら、どちらも出さない）。
 `--measure` を付けたときだけ、brotli（品質11）の大きさ、検索キーが「小文字にしただけ」と違う欄の数（英語の表記と10言語ごと）、`node --expose-gc` で動かしたときはヒープの差も出す。
 
 ヒープの差の測り方（PR 4 で決めた。実装は `scripts/lib/build-index.ts` の `measureHeap()`）: 索引の JSON を文字列にしてから GC し、`process.memoryUsage().heapUsed` を読む。`JSON.parse` と検索キーの表（1行ごとに11個の文字列の配列。`norm` の `0` の欄は、`rows` の元の文字列を `toLowerCase()` で埋める）を作り、もう一度 GC して読んだ値との差。
@@ -1228,7 +1228,7 @@ PR 4 の実測（Node 22.23、PR 3 の直後の 4,592語、上の方法）:
 2. 検査（PR 2）: `scripts/validate_words.py`（JSON の検査。CSV の検査の `scripts/validate.py` は PR 2 ではそのまま残し、PR 3 で消した）・`scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・unittest（`scripts/tests/`）、GitHub Actions の CI（`.github/workflows/data.yml`）
 3. 移行: `scripts/migrate_from_csv.py` で `data/words/` を作り、同じ PR で旧 CSV を消した。CSV の検査の `scripts/validate.py` を消し、`validate_words.py` を `validate.py` に名前を変えた。CLAUDE.md・README.md・docs/data-pipeline.md を新しい形に書き換えた
 4. ビルド: 検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts`・`scripts/lib/build-files.ts`）と prebuild、検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`、schema から TS の型を作る `scripts/gen-types.ts`（`src/types/word.ts`）。CI に Node の版の確認・型の確認・Node のテスト・索引のビルドを足した。索引の大きさと build-data の時間を測った（8.4）。npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 の最初に行う
-5. アプリの配線: `src/lib/db.ts` → `src/lib/data.ts`、`src/lib/search.ts`、型と API。記憶術は削除
+5. アプリの配線: `src/lib/db.ts` → `src/lib/data.ts`、`src/lib/search.ts`、型と API。記憶術は削除。気をつけることは10章の 65.
 6. 意味の表示: 語ページ・検索結果・クイズ
 7. デプロイと D1・KV の撤去（kako-jun の判断）
 8. #10: `tasks.py` と `apply.py`
@@ -1325,3 +1325,5 @@ PR 4 のレビュー（1回目）で決めた細部。
 61. `build-data.ts` は古い索引を消す前に manifest を読み直し、自分が書いた中身のままのときだけ消す。違うデータで同時に動いた別の実行が後から manifest を書き換えていたら、1つも消さず、出力の「消した古い索引 0」の後ろにそう書く（その実行の索引を消して、manifest が消えた索引を指すのを防ぐため）。manifest が無くなっていたときも消さない。これでも重なり方によっては manifest が消えた索引を指しうるので、同時に動かしたときに約束するのは「どの実行も落ちない」「同じデータなら索引が1つ残り、manifest がそれを指す」だけにした（8.1）。消す部品は `scripts/lib/build-files.ts` の `removeOldIndexes()` に分け、読み直しと ENOENT を無視することを、部品を直接呼ぶテストで確かめる（子プロセスを並べても確実には起きないため。一覧を取ってから消すまでの間にファイルを消すテスト用のフックを持ち、`build-data.ts` は渡さない）。
 62. `gen-types.ts` は、`$defs` の2つのキーが同じ型の名前になるとき（例 `text` と `Text` がどちらも `Text`）と、`$defs` のキーがルートの型の名前 `Word` になるとき（`word`・`Word`）に止まる（終了コード 2。`--check` でも）。同じ名前の型を2回 export すると `tsc` で初めて落ち、データの CI は `tsc` を動かさないため（45.）。
 63. manifest が export する索引の形の版の定数を、`INDEX_VERSION` から `MANIFEST_INDEX_VERSION` に変えた。`src/lib/search-index.ts` も `INDEX_VERSION` を export するので、PR 5 の `src/lib/search.ts` が両方を import したときに名前がぶつからないようにするため（8.1・41.）。値は同じ（索引の `version`）。
+64. `build-data.ts` の `--measure` を2回書くのも引数の誤り（終了コード 2、何も書かない）にした。`--words`・`--out`・`--manifest` の2回と、`gen-types.ts` の `--check` の2回に合わせた（44.）。
+65. PR 5 で気をつけること（PR 4 のレビューで分かったこと。PR 4 の不具合ではない）: (1) `prebuild` があるので、`npm run build` と、それを通る `npm run deploy`・`npm run preview`（`opennextjs-cloudflare build`）や Cloudflare 側のビルドは、どれも動かす場所に Node 22.18 以上が要る。`package.json` の `engines` に書いたが、デプロイする場所の Node の版を確かめる（`docs/architecture.md` は手動のデプロイと Cloudflare Pages の GitHub 連携の自動デプロイの両方を書いている。PR 4 より前から）。(2) `tsconfig.json` に `allowImportingTsExtensions` が無いので、`src/lib/` で `.ts` まで書いた import（Node のテストが import するファイルには要る。例 `src/lib/search.ts` から `./normalize.ts`）を使うと `tsc` が落ちる。使うなら `allowImportingTsExtensions` を足す（`noEmit` が true なので足せる）か、Node が import するファイルには import を書かない。(3) `npm run lint`（`next lint`）は `scripts/` を見ない。`eslint .` で `scripts/` まで通るとは思わない。(4) manifest の版の定数は 63. で `MANIFEST_INDEX_VERSION` にしたので、`src/lib/search-index.ts` の `INDEX_VERSION` と名前を変えずに一緒に import できる。
