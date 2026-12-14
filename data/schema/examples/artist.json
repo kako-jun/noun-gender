@@ -1,0 +1,58 @@
+{
+  "en": "artist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who produces paintings or drawings as a profession or hobby",
+      "example_en": "The talented artist creates breathtaking landscape paintings that capture nature's beauty and power.",
+      "tr": {
+        "fr": {
+          "word": "artiste",
+          "gender": "mf",
+          "status": "reviewed"
+        },
+        "de": {
+          "word": "Künstler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "artista",
+          "gender": "mf",
+          "status": "reviewed"
+        },
+        "it": {
+          "word": "artista",
+          "gender": "mf",
+          "status": "reviewed"
+        },
+        "pt": {
+          "word": "artista",
+          "gender": "mf",
+          "status": "reviewed"
+        },
+        "ru": {
+          "word": "художник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فنان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कलाकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person skilled at a particular task"
+  ],
+  "retired": []
+}

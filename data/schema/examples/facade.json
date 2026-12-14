@@ -1,0 +1,65 @@
+{
+  "en": "facade",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "façade",
+      "gloss_en": "The front of a building, especially a large or decorative one facing the street",
+      "example_en": "The museum's stone façade was cleaned and restored last year.",
+      "tr": {
+        "fr": {
+          "word": "façade",
+          "gender": "f",
+          "status": "filled"
+        },
+        "de": {
+          "word": "Fassade",
+          "gender": "f",
+          "status": "filled"
+        },
+        "es": {
+          "word": "fachada",
+          "gender": "f",
+          "status": "filled"
+        },
+        "it": {
+          "word": "facciata",
+          "gender": "f",
+          "status": "filled"
+        },
+        "pt": {
+          "word": "fachada",
+          "gender": "f",
+          "status": "filled"
+        },
+        "ru": {
+          "word": "фасад",
+          "gender": "m",
+          "status": "filled"
+        },
+        "ar": {
+          "word": "واجهة",
+          "gender": "f",
+          "status": "filled"
+        },
+        "hi": {
+          "word": "अग्रभाग",
+          "gender": "m",
+          "status": "filled"
+        },
+        "ja": {
+          "word": "ファサード",
+          "status": "filled"
+        },
+        "zh": {
+          "word": "外立面",
+          "status": "filled"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

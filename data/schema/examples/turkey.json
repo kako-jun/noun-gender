@@ -1,0 +1,115 @@
+{
+  "en": "turkey",
+  "rep": 1,
+  "next_id": 4,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Large bird",
+      "tr": {
+        "fr": {
+          "word": "dinde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Truthahn",
+          "gender": "m",
+          "status": "reviewed"
+        },
+        "es": {
+          "word": "pavo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tacchino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peru",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "индейка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ديك رومي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टर्की",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ja": {
+          "word": "七面鳥",
+          "status": "filled"
+        },
+        "zh": {
+          "word": "火鸡",
+          "status": "filled"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "form": "Turkey",
+      "gloss_en": "A country in western Asia and southeastern Europe",
+      "example_en": "Turkey borders both the Black Sea and the Mediterranean Sea.",
+      "tr": {
+        "fr": {
+          "word": "Turquie",
+          "gender": "f",
+          "example": "La Turquie borde à la fois la mer Noire et la mer Méditerranée.",
+          "status": "filled"
+        },
+        "de": {
+          "word": "Türkei",
+          "gender": "f",
+          "status": "filled"
+        },
+        "es": {
+          "word": "Turquía",
+          "gender": "f",
+          "status": "filled"
+        },
+        "it": {
+          "word": "Turchia",
+          "gender": "f",
+          "status": "filled"
+        },
+        "pt": {
+          "word": "Turquia",
+          "gender": "f",
+          "status": "filled"
+        },
+        "ru": {
+          "word": "Турция",
+          "gender": "f",
+          "status": "filled"
+        },
+        "ja": {
+          "word": "トルコ",
+          "gloss": "西アジアと南東ヨーロッパにまたがる国",
+          "status": "filled"
+        },
+        "zh": {
+          "word": "土耳其",
+          "status": "filled"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": [
+    {
+      "id": 3
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# 正しくない例ごとに、jsonschema（Python）が出すエラーの場所と schema のキーワードと schema の中の場所を全部書く。
+# scripts/check_schema_examples.py が、エラーの集合がこの表と完全に同じかを確かめる。
+# schema の中の場所は、$ref をたどった先の場所（例 #/$defs/noControl/not）。同じキーワード（not など）が
+# schema のいくつもの場所にあるので、どの規則で落ちたかまで照らす。
+# 列: file	path（JSON の場所。/ でつなぐ。根は (root)）	keyword	schema の中の場所
+de-missing-gender.json	senses/0/tr/de	required	#/$defs/trMFN/else/required
+de-plural-only-false.json	senses/0/tr/de	required	#/$defs/trMFN/else/required
+de-plural-only-false.json	senses/0/tr/de/plural_only	const	#/$defs/trMFN/properties/plural_only/const
+draft-senses-duplicate.json	draft_senses	uniqueItems	#/properties/draft_senses/uniqueItems
+en-underscore.json	en	pattern	#/properties/en/pattern
+extra-key.json	senses/0	additionalProperties	#/$defs/sense/additionalProperties
+form-double-apostrophe.json	senses/0/form	pattern	#/$defs/sense/properties/form/pattern
+form-leading-apostrophe.json	senses/0/form	pattern	#/$defs/sense/properties/form/pattern
+form-same-as-en.json	senses/0/form	pattern	#/$defs/sense/properties/form/pattern
+fr-gender-n.json	senses/0/tr/fr/gender	enum	#/$defs/trMF/properties/gender/enum
+fr-plural-only-no-gender.json	senses/0/tr/fr	required	#/$defs/trMF/required
+ja-status-legacy.json	senses/0/tr/ja/status	enum	#/$defs/statusNoLegacy/enum
+ja-with-gender.json	senses/0/tr/ja	additionalProperties	#/$defs/trLabel/additionalProperties
+next-id-1.json	next_id	minimum	#/properties/next_id/minimum
+text-bidi-control.json	senses/0/tr/fr/word	not	#/$defs/noControl/not
+text-bom.json	senses/0/tr/fr/word	not	#/$defs/noControl/not
+text-lone-surrogate.json	senses/0/tr/fr/word	not	#/$defs/noControl/not
+text-tab.json	senses/0/gloss_en	not	#/$defs/noControl/not
+text-trailing-space.json	senses/0/tr/fr/word	pattern	#/$defs/text/pattern
+text-u2028.json	senses/0/example_en	not	#/$defs/noControl/not
+text-zero-width-space.json	senses/0/tr/fr/word	not	#/$defs/noControl/not
+unknown-language.json	senses/0/tr	additionalProperties	#/$defs/sense/properties/tr/additionalProperties
+uppercase-en.json	en	pattern	#/properties/en/pattern
+windows-reserved-name.json	en	not	#/properties/en/allOf/1/not
