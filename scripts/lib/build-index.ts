@@ -44,6 +44,8 @@ const GENDER_VALUES: Record<string, readonly string[]> = {
 /** plural_only: true のときだけ gender を省ける言語（3.4） */
 const PLURAL_NO_GENDER = new Set(["de", "ru"]);
 const LANG_SET = new Set<string>(INDEX_LANGS);
+/** 整形式の Unicode でない（対になっていないサロゲートがある）ときの説明。JSON の \uD800 のような書き方で入りうる */
+const ILL_FORMED = (key: string) => `${key} が整形式の Unicode でない（対になっていないサロゲートがある）`;
 
 export function formatProblem(p: Problem): string {
   return `${p.path}: ${p.message}`;
@@ -136,7 +138,9 @@ export function checkWords(words: LoadedWord[]): { words: IndexWord[]; problems:
       add("ルートがオブジェクトでない");
       continue;
     }
-    if (typeof d.en !== "string" || !EN_PATTERN.test(d.en)) {
+    if (typeof d.en === "string" && !d.en.isWellFormed()) {
+      add(ILL_FORMED("en"));
+    } else if (typeof d.en !== "string" || !EN_PATTERN.test(d.en)) {
       add("en が文字列でないか、3.1 の正規表現に合わない");
     } else {
       const slug = slugOf(d.en);
@@ -162,7 +166,10 @@ export function checkWords(words: LoadedWord[]): { words: IndexWord[]; problems:
         } else {
           ids.add(s.id as number);
         }
-        if ("form" in s && typeof s.form !== "string") add(`${at}.form が文字列でない`);
+        if ("form" in s) {
+          if (typeof s.form !== "string" || s.form === "") add(`${at}.form が空でない文字列でない`);
+          else if (!s.form.isWellFormed()) add(ILL_FORMED(`${at}.form`));
+        }
         if (!isObject(s.tr)) {
           add(`${at}.tr がオブジェクトでない`);
           return;
@@ -178,6 +185,7 @@ export function checkWords(words: LoadedWord[]): { words: IndexWord[]; problems:
             continue;
           }
           if (typeof t.word !== "string" || t.word === "") add(`${tat}.word が空でない文字列でない`);
+          else if (!t.word.isWellFormed()) add(ILL_FORMED(`${tat}.word`));
           if ("plural_only" in t && t.plural_only !== true) add(`${tat}.plural_only が true でない`);
           const values = GENDER_VALUES[lang];
           if (values === undefined) continue; // ja・zh の性は索引に使わない
