@@ -1,4 +1,4 @@
-"""scripts/validate_words.py の規則ごとのテスト（docs/data-model.md 5章）。
+"""scripts/validate.py の規則ごとのテスト（docs/data-model.md 5章）。
 
 規則ごとに、通る形（その番号が出ない）と落ちる形（その番号が出る）を1つ以上置く。
 """
@@ -204,7 +204,7 @@ class SymlinkTest(RepoCase):
         problems = self.problems()
         self.assertEqual({(p.path, p.code) for p in problems}, {("data/words/b", "E04")})
         self.assert_not_followed(problems)
-        r = self.cli("validate_words.py")
+        r = self.cli("validate.py")
         self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
         self.assertIn("検査した語ファイル: 1 件", r.stdout)
 
@@ -247,7 +247,7 @@ class SymlinkTest(RepoCase):
             problems = self.problems([arg])
             self.assertEqual({(p.path, p.code) for p in problems}, expected, arg)
             self.assert_not_followed(problems)
-        r = self.cli("validate_words.py")
+        r = self.cli("validate.py")
         self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
         self.assertIn("data: E04:", r.stdout)
         self.assertIn("検査した語ファイル: 0 件", r.stdout)
@@ -573,7 +573,7 @@ class OutputOrderTest(RepoCase):
             ("data/words/c/cat.json", "E12"),
             ("data/words/p/pound.json", "W03"),
         ])
-        lines = [line for line in self.cli("validate_words.py").stdout.splitlines() if ": E" in line or ": W" in line]
+        lines = [line for line in self.cli("validate.py").stdout.splitlines() if ": E" in line or ": W" in line]
         self.assertEqual([tuple(line.split(": ")[:2]) for line in lines], got)
 
 
@@ -651,13 +651,13 @@ class BaseCompareTest(RepoCase):
             {(p.path, p.code) for p in self.problems(base="main")},
             {("data/words/b/bank.json", "D04"), ("data/words/r/river.json", "D04")},
         )
-        r = self.cli("validate_words.py", "--base", "main")
+        r = self.cli("validate.py", "--base", "main")
         self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
         self.assertIn("data/words/b/bank.json: D04:", r.stdout)
         self.assertIn("base にはあった語ファイル 2 件が消えている", r.stdout)
-        self.assertNotIn("PR 3 の移行で作る", r.stdout)
+        self.assertNotIn("まだ無い", r.stdout)
         self.commit_data("delete all")
-        r = self.cli("validate_words.py", "--base", "main")
+        r = self.cli("validate.py", "--base", "main")
         self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
 
     def test_no_words_on_either_side_passes(self):
@@ -666,9 +666,9 @@ class BaseCompareTest(RepoCase):
         shutil.rmtree(self.words)
         self.git("commit", "--quiet", "--allow-empty", "-m", "empty")
         self.git("checkout", "--quiet", "-b", "pr")
-        r = self.cli("validate_words.py", "--base", "empty")
+        r = self.cli("validate.py", "--base", "empty")
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
-        self.assertIn("data/words/ がまだ無い（PR 3 の移行で作る）", r.stdout)
+        self.assertIn("data/words/ がまだ無い。", r.stdout)
 
     def test_explicit_paths_still_report_unreadable_head_file(self):
         # 引数でファイルを絞っても、読めず比べられない head のファイルを黙って飛ばさない
@@ -723,7 +723,7 @@ class BaseCompareTest(RepoCase):
     def test_unknown_ref_cannot_run(self):
         with self.assertRaises(vw.CannotRun):
             self.codes(base="no-such-branch")
-        r = self.cli("validate_words.py", "--base", "no-such-branch")
+        r = self.cli("validate.py", "--base", "no-such-branch")
         self.assertEqual(r.returncode, 2, r.stdout + r.stderr)
         self.assertIn("見つからない", r.stdout)
 
@@ -742,7 +742,7 @@ class BaseCompareTest(RepoCase):
         return clone
 
     def assert_shallow_refused(self, clone: Path, ref: str):
-        r = run_cli(clone, "validate_words.py", "--base", ref)
+        r = run_cli(clone, "validate.py", "--base", ref)
         self.assertEqual(r.returncode, 2, r.stdout + r.stderr)
         self.assertIn("浅い clone", r.stdout)
         self.assertIn("fetch-depth: 0", r.stdout)
@@ -768,13 +768,13 @@ class BaseCompareTest(RepoCase):
         self.git("checkout", "--quiet", "--orphan", "other")
         self.git("commit", "--quiet", "--allow-empty", "-m", "other")
         self.git("checkout", "--quiet", "feature")
-        r = self.cli("validate_words.py", "--base", "other")
+        r = self.cli("validate.py", "--base", "other")
         self.assertEqual(r.returncode, 2, r.stdout + r.stderr)
         self.assertIn("merge-base", r.stdout)
 
     def test_cli_reports_d_errors(self):
         (self.words / "r/river.json").unlink()
-        r = self.cli("validate_words.py", "--base", "main")
+        r = self.cli("validate.py", "--base", "main")
         self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
         self.assertIn("data/words/r/river.json: D04:", r.stdout)
         self.assertIn("merge-base", r.stdout)
@@ -782,7 +782,7 @@ class BaseCompareTest(RepoCase):
 
 class CliTest(RepoCase):
     def test_missing_words_directory_passes(self):
-        r = self.cli("validate_words.py")
+        r = self.cli("validate.py")
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         self.assertIn("data/words/ がまだ無い", r.stdout)
 
@@ -790,7 +790,7 @@ class CliTest(RepoCase):
         w = bank()
         w["rep"] = 9
         self.put(w)
-        r = self.cli("validate_words.py")
+        r = self.cli("validate.py")
         self.assertEqual(r.returncode, 1)
         self.assertIn("data/words/b/bank.json: E08:", r.stdout)
         self.assertIn("エラー: 1 件（E08 1）", r.stdout)
@@ -798,13 +798,13 @@ class CliTest(RepoCase):
 
     def test_warnings_fail_only_with_strict(self):
         self.put(word("bank", gloss="A bank for money"))
-        r = self.cli("validate_words.py")
+        r = self.cli("validate.py")
         self.assertEqual(r.returncode, 0)
         self.assertIn("警告: 1 件（W03 1）", r.stdout)
-        self.assertEqual(self.cli("validate_words.py", "--strict").returncode, 1)
+        self.assertEqual(self.cli("validate.py", "--strict").returncode, 1)
 
     def test_missing_path_cannot_run(self):
-        r = self.cli("validate_words.py", str(self.root / "nope"))
+        r = self.cli("validate.py", str(self.root / "nope"))
         self.assertEqual(r.returncode, 2)
 
     def test_scripts_write_no_bytecode(self):
@@ -814,7 +814,7 @@ class CliTest(RepoCase):
         prefix = self.root / "pyc"
         env = {k: v for k, v in os.environ.items() if k != "PYTHONDONTWRITEBYTECODE"}
         env["PYTHONPYCACHEPREFIX"] = str(prefix)
-        for script in ["validate_words.py", "fmt.py"]:
+        for script in ["validate.py", "fmt.py"]:
             r = subprocess.run([sys.executable, str(SCRIPTS / script), "--root", str(self.root)],
                                capture_output=True, text=True, env=env)
             self.assertEqual(r.returncode, 0, r.stdout + r.stderr)

@@ -7,11 +7,11 @@
     uv run python3 scripts/fmt.py --check      # 書き直さず、正規形でないファイルを一覧にする
 
 正規形: UTF-8（BOM なし）・LF・インデント2・キーの順序・senses と retired は id の昇順・文字列は NFC・
-整数は小数点なし。判定は scripts/validate_words.py の E03 と同じ（どちらも scripts/wordlib.py の canonicalize()）。
+整数は小数点なし。判定は scripts/validate.py の E03 と同じ（どちらも scripts/wordlib.py の canonicalize()）。
 先頭の BOM は外して書き直す。UTF-8 や JSON として読めないファイル・同じキーが2回あるファイル・
 大きすぎて有限の数として読めない数（1e400 など）があるファイルは書き直さない
-（直し方が1つに決まらないため。scripts/validate_words.py の E01 で場所を確かめて手で直す）。
-シンボリックリンク（ファイルもディレクトリも）は、たどらず・読まず・書き直さず、そう出す（validate_words.py の E04）。
+（直し方が1つに決まらないため。scripts/validate.py の E01 で場所を確かめて手で直す）。
+シンボリックリンク（ファイルもディレクトリも）は、たどらず・読まず・書き直さず、そう出す（validate.py の E04）。
 
 終了コード:
     0 = 全部正規形（--check）・書き直し終わった
@@ -69,7 +69,7 @@ def formatted(raw: bytes) -> bytes:
     try:
         return wl.canonicalize(word).encode("utf-8")
     except (KeyError, TypeError, AttributeError, ValueError):
-        raise ValueError("形が崩れていて正規形を作れない（scripts/validate_words.py の E02 を確かめる）") from None
+        raise ValueError("形が崩れていて正規形を作れない（scripts/validate.py の E02 を確かめる）") from None
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -89,7 +89,7 @@ def main(argv: list[str] | None = None) -> int:
         # data/ や data/words/ そのものがリンクなら、たどらずに collect() がリンクとして出す
         link = next((d for d in (args.root / "data", words) if d.is_symlink()), None)
         if link is None and not words.is_dir():
-            print("data/words/ がまだ無い（PR 3 の移行で作る）。整形する語ファイルは 0 件。")
+            print("data/words/ がまだ無い。整形する語ファイルは 0 件。")
             return 0
         paths = [link or words]
     try:
@@ -101,7 +101,7 @@ def main(argv: list[str] | None = None) -> int:
     changed, broken = [], []
     for f in links:
         broken.append(f)
-        print(f"{f.as_posix()}: シンボリックリンクなので、たどらず書き直さない（validate_words.py の E04）")
+        print(f"{f.as_posix()}: シンボリックリンクなので、たどらず書き直さない（validate.py の E04）")
     for f in files:
         raw = f.read_bytes()
         try:

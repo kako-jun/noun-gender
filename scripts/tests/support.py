@@ -13,7 +13,7 @@ SCRIPTS = Path(__file__).resolve().parent.parent
 if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
-import validate_words as vw  # noqa: E402
+import validate as vw  # noqa: E402
 import wordlib as wl  # noqa: E402
 
 EXAMPLES = wl.ROOT / "data" / "schema" / "examples"

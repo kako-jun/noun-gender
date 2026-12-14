@@ -26,7 +26,7 @@ class FmtTest(RepoCase):
 
     def test_rewrites_to_canonical(self):
         p = self.put(rel="data/words/b/bank.json", raw=self.messy())
-        self.assertEqual(self.codes(), {"E01"})  # BOM は validate_words.py では E01。fmt.py は外して書き直す
+        self.assertEqual(self.codes(), {"E01"})  # BOM は validate.py では E01。fmt.py は外して書き直す
         r = self.cli("fmt.py")
         self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
         self.assertIn("書き直した", r.stdout)

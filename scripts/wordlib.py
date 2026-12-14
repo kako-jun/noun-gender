@@ -2,7 +2,7 @@
 
 docs/data-model.md の参照実装（正規形の canonicalize()、E11 の form_key()、8.2 の normalize()）と、
 schema で書けない規則のうち1つの語ファイルの中で決まるもの（E06〜E14）をここに置く。
-使う側: scripts/validate_words.py・scripts/fmt.py・scripts/check_schema_examples.py。
+使う側: scripts/validate.py・scripts/fmt.py・scripts/check_schema_examples.py。
 
 このファイルは標準ライブラリだけで動く（jsonschema は使う側が読み込む）。
 """
