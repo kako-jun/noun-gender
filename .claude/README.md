@@ -16,4 +16,4 @@ uv run --with jsonschema==4.26.0 python3 scripts/validate.py   # 語ファイル
 schema（`data/schema/word.schema.json`）を変えたら `npm run gen-types` で TS の型 `src/types/word.ts` を作り直す。
 検索索引は `npm run build-data`（`npm run build` の前にも prebuild で動く。生成物の `public/data/`・`src/generated/` は git に入れない）。
 
-D1 の同期のスクリプト（`scripts/sync_to_d1.py`・`scripts/d1_sync_all.sh`・`scripts/d1_reset.sh`）は旧 CSV を読むので、もう使えない。D1 は今、入れ直せない（語ファイルの中身がアプリに届くのは PR 5 から）。
+アプリは PR 5 から D1 を読まず、検索索引と語ファイルから作った静的な語ページを使う。語ファイルを直すと次のビルドでアプリに届く。D1 の同期のスクリプト（`scripts/sync_to_d1.py`・`scripts/d1_sync_all.sh`・`scripts/d1_reset.sh`）は旧 CSV を読むので、もう使えない（PR 7 まで残す）。

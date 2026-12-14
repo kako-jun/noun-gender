@@ -4,9 +4,9 @@
 設計の経緯は [Issue #8](https://github.com/kako-jun/noun-gender/issues/8)（意味を単位にする再設計）にある。
 データ作業の進め方は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10)、見た目は [Issue #9](https://github.com/kako-jun/noun-gender/issues/9) で扱う。
 
-**今の状態（PR 4 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
-入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）、検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts` と、索引と manifest を書いて古い索引を消す `scripts/lib/build-files.ts`。`npm run build` の前に prebuild で動く）・検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`・schema から作る型 `src/types/word.ts` とその生成器 `scripts/gen-types.ts`（PR 4）。
-アプリはまだ語ファイルも索引も読まず、PR 3 の前に CSV から入れた D1 を読んでいる。語ファイルを直してもアプリには届かず、D1 を CSV から入れ直すこともできない。アプリが索引と語ファイルを読むのは PR 5 から（9章）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
+**今の状態（PR 5 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
+入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）、検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts` と、索引と manifest を書いて古い索引を消す `scripts/lib/build-files.ts`。`npm run build` の前に prebuild で動く）・検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`・schema から作る型 `src/types/word.ts` とその生成器 `scripts/gen-types.ts`（PR 4）、索引を読む `src/lib/index-table.ts`・`src/lib/search.ts` と語ファイルを読む `src/lib/data.ts`、語ページの静的生成、CI `.github/workflows/app.yml`（PR 5）。
+アプリは D1 を読まなくなり、検索・一覧・クイズ・統計はブラウザで索引を読み（8.3）、語ページ（`/word/[slug]`）はビルドのときに語ファイルから全部の語を静的に作る。HTTP の API（`/api/*`）と記憶術は PR 5 で消した。語ファイルを直すと、次のビルドでアプリに届く。D1 と KV の設定（`wrangler.jsonc`）は残っているが使っていない（外すのは PR 7）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
 
 この文書だけを読んで、PR 2 の検査スクリプト（`scripts/validate.py`・`scripts/fmt.py`）と PR 3 の移行スクリプト（`scripts/migrate_from_csv.py`）が書けるように書く。
 
@@ -136,7 +136,7 @@ ja・zh の訳に `gender` と `plural_only` は置けない。
 | fr, es, it, pt, ar, hi | `m`（男性）・`f`（女性）・`mf`（通性） |
 | de, ru | `m`（男性）・`f`（女性）・`n`（中性）・`mf`（通性） |
 
-- `mf`（通性）: 指す人によって性が変わる名詞。例 es `el artista` / `la artista`、fr `un artiste` / `une artiste`、it `il collega` / `la collega`。クイズの問題からは外す（PR 5 以降）。de の `Künstler`（女性は別の語 `Künstlerin`）のように男性形と女性形で語が変わるものは `mf` にしない。
+- `mf`（通性）: 指す人によって性が変わる名詞。例 es `el artista` / `la artista`、fr `un artiste` / `une artiste`、it `il collega` / `la collega`。クイズの問題からは外す（PR 5 から。8.3）。de の `Künstler`（女性は別の語 `Künstlerin`）のように男性形と女性形で語が変わるものは `mf` にしない。
 - 複数形だけの名詞（`plural_only: true`）:
   - de と ru の複数形だけの名詞は文法上の性を持たない（例 de `Kosten`・`Leute`・`Daten`、ru `похороны`・`ворота`・`выборы`）。de と ru では `plural_only: true` のときだけ `gender` を省ける（省くのが普通。両方書くと警告 W05）。
   - fr, es, it, pt, ar, hi の複数形だけの名詞は性を持つ（例 fr `les funérailles` f、`les ciseaux` m、es `las tijeras` f）。これらの言語では `plural_only: true` でも `gender` は必須。
@@ -1039,7 +1039,7 @@ diff -r /tmp/out/data/words data/words   # 何も出なければ同じ
 | 8言語の `translation` と `gender` | 意味1の `tr.{lang}`、全部 `legacy`。de・ru の `n` はそのまま `n`、`pl` は `plural_only: true` |
 | `meaning_translation`（fr の50件） | 捨てる |
 | `example_translations.csv`（1,902件） | 全部捨てる |
-| `memory_tricks_creation.csv` | 捨てる（記憶術の機能も PR 5 で消す） |
+| `memory_tricks_creation.csv` | 捨てる（記憶術の機能も PR 5 で消した） |
 | D1・KV の中身 | 捨てる（D1 と KV を外すのは PR 7、kako-jun の判断） |
 
 ## 8. 検索索引
@@ -1049,9 +1049,9 @@ PR 4 のビルドスクリプト `scripts/build-data.ts`（Node）が、語フ�
 
 ### 8.1 索引の中身と形
 
-- ファイル名は `index.{hash}.json`。`{hash}` はファイルの中身（バイト列）の SHA-256 の16進数の先頭10文字。中身が変わると名前が変わるので、無期限にキャッシュしてよい（`Cache-Control: public, max-age=31536000, immutable`）。このヘッダーは PR 5 で `public/_headers` に書く。
+- ファイル名は `index.{hash}.json`。`{hash}` はファイルの中身（バイト列）の SHA-256 の16進数の先頭10文字。中身が変わると名前が変わるので、無期限にキャッシュしてよい（`Cache-Control: public, max-age=31536000, immutable`）。このヘッダーは `public/_headers` の `/data/*` に書いてある（PR 5。`wrangler dev` の手元の preview で付くことを確かめた。本番での確認は PR 7）。
 - 置き場所は `public/data/index.{hash}.json`（URL は `/data/index.{hash}.json`）。OpenNext でも `output: 'export'` でも、そのまま静的ファイルとして配られる。`scripts/build-data.ts` は (1) 新しい索引を一時的な名前で書いてから名前を変え、(2) manifest（次の項目）を同じように書き、(3) そのあとで `public/data/` の中の名前が `^index\.[0-9a-f]{10}\.json$` に合う古いファイルだけを消す（ほかのファイルとシンボリックリンクには触らない。消す前にもう無くなっていたファイルは無視する。同時に2つ動かしたとき片方が落ちないため）。消す前に manifest を読み直し、(2) で書いた中身のままのときだけ消す。違うデータで同時に動いた別の実行が後から manifest を書き換えていたら、その実行の索引を消さないよう1つも消さず、出力の「消した古い索引 0」の後ろにそう書く（残った古い索引は次の実行が消す）。この順序なので、どこで止まっても manifest が無い索引を指すことはない。`public/data/` には索引が1つだけ残る（読み直して消さなかったときを除く）。違うデータで同時に動かしたときは、読み直しても、読み直してから消すまでの間や、別の実行が索引を書いてから manifest を書くまでの間に重なると、manifest が消えた索引を指すことがまだありうる。同時に動かしたときに約束するのは、どの実行も落ちないこと（違うデータでも）と、同じデータなら索引が1つ残って manifest がそれを指すことだけ（ビルドを違うデータで同時に動かすことは想定しない）。中身が同じファイルは書き直さない。中身を比べる間にそのファイルが無くなっていたら（違うデータで同時に動いた別の実行が古い索引として消したとき）、無いものとして書く（落ちないため）。一時的な名前は `.build-data-{pid}-{16進8桁}.tmp` で、毎回書く前に、書き出し先と manifest のディレクトリにあるこの形の普通のファイルのうち最後に書かれてから10分より古いもの（前の実行が落ちて残したもの）を消す（10分より新しいものは、同時に動いている別の実行のものかもしれないので残す）。
-- アプリが索引の名前を知る方法: `build-data.ts` が新しい索引を書いた後に `src/generated/data-manifest.ts` を書く。中身は定数 `INDEX_URL`（例 `"/data/index.c7b27c48df.json"`）・`MANIFEST_INDEX_VERSION`（索引の `version` と同じ値）・`INDEX_ROWS` だけで、時刻のように毎回変わる値は書かない。PR 5 の `src/lib/search.ts` がこれを import する。版の定数の名前を `src/lib/search-index.ts` の `INDEX_VERSION` と変えてあるので、両方を import しても名前がぶつからない。
+- アプリが索引の名前を知る方法: `build-data.ts` が新しい索引を書いた後に `src/generated/data-manifest.ts` を書く。中身は定数 `INDEX_URL`（例 `"/data/index.c7b27c48df.json"`）・`MANIFEST_INDEX_VERSION`（索引の `version` と同じ値）・`INDEX_ROWS` だけで、時刻のように毎回変わる値は書かない。`src/lib/search.ts`（PR 5）がこれを import し、`MANIFEST_INDEX_VERSION` が `INDEX_VERSION` と違えば索引を読まずに止まる。版の定数の名前を `src/lib/search-index.ts` の `INDEX_VERSION` と変えてあるので、両方を import しても名前がぶつからない。
 - 索引と `src/generated/` は git に入れない（`.gitignore` に `/public/data/` と `/src/generated/`）。#10 で50語ずつ PR を出すたびにハッシュが変わり、差分がぶつかるため。`npm run build` の前に prebuild（`node scripts/build-data.ts`）で毎回作る。
 - 索引の形の定数と型（`version`・`langs`・列の位置・`IndexRow`・`IndexNorm`・`IndexFile`）は `src/lib/search-index.ts` にある。
 - `build-data.ts` は索引に要る形だけを確かめる（10章の 43.）。合わない語ファイルがあれば、当たったものを全部「パス: 説明」で出し、ファイルを1つも書かずに終了コード 1 で止める。全部の規則の検査は `validate.py` の役目。
@@ -1075,7 +1075,7 @@ PR 4 のビルドスクリプト `scripts/build-data.ts`（Node）が、語フ�
 - `norm`: 検索用に正規化した文字列。`rows` と同じ順序・同じ個数の配列。対象は各行の11個の文字列（`rows` の 2（英語の表記）と10言語の訳語・見出し訳。英語・fr・de・es・it・pt・ru・ar・hi・ja・zh の順）で、それぞれに 8.2 の正規化をかけたものを「検索キー」と呼ぶ。大きさを抑えるため、検索キーが元の文字列を小文字にしただけ（JS の `toLowerCase()`）と同じ欄は書かない:
   - 行の11欄が全部「小文字にしただけ」と同じなら、その行の `norm` は `0`。
   - そうでなければ11個の配列で、「小文字にしただけ」と同じ欄は `0`、違う欄だけ検索キーの文字列を書く。
-  - 欄の値 `""` は検索キーが空という意味で（例 空白や結合文字だけの訳語）、`0`（小文字にしただけと同じ）とは別。PR 5 の `search.ts` は欄を真偽値で判定せず（`""` も `0` も偽になるため）、`=== 0` で見分ける。
+  - 欄の値 `""` は検索キーが空という意味で（例 空白や結合文字だけの訳語）、`0`（小文字にしただけと同じ）とは別。`src/lib/index-table.ts` の `buildTable()`（PR 5）は欄を真偽値で判定せず（`""` も `0` も偽になるため）、`=== 0` で見分ける。
   - ブラウザは読み込んだときに、`0` の欄を元の文字列の `toLowerCase()` で埋めて検索キーの表を作る。8.2 の正規化そのものはビルド時に済ませ、ブラウザでは検索語にだけかける。
   - 今のデータでは、41,328欄（訳の無い欄を除く）のうち検索キーが「小文字にしただけ」と違うのは 6,867欄（ar 1,871、pt 1,469、fr 1,227、es 1,189、de 631、hi 193、it 189、ru 98、英語の表記 0）。全部の検索キーを書くと gzip が倍近くになる（8.4）。
 - 行に入れる意味: どの語でも代表の意味の行を必ず入れる。代表でない意味は、`tr` に訳が1つ以上あるときだけ行を入れる。
@@ -1159,18 +1159,23 @@ def normalize(s: str) -> str:
     return SPACES.sub(" ", unicodedata.normalize("NFC", "".join(out))).strip(" ")
 ```
 
-TS の実装は `src/lib/normalize.ts`（PR 4）。`build-data.ts` が索引の検索キーを作るときと、PR 5 でブラウザが検索語を受け取るときの両方に使う。実行時の import は無い。code point ごとに回し、`и` の直後の U+0306 を残す判定は最後に残した文字で見る。空白の正規表現は上の一覧のとおりの文字で書き、前後から除くのは U+0020 だけにする（`trim()`・`\s`・`toLocaleLowerCase()` は使わない）。
+TS の実装は `src/lib/normalize.ts`（PR 4）。`build-data.ts` が索引の検索キーを作るときと、ブラウザが検索語を受け取るとき（`src/lib/index-table.ts`、PR 5）の両方に使う。実行時の import は無い。code point ごとに回し、`и` の直後の U+0306 を残す判定は最後に残した文字で見る。空白の正規表現は上の一覧のとおりの文字で書き、前後から除くのは U+0020 だけにする（`trim()`・`\s`・`toLocaleLowerCase()` は使わない）。
 
 Node（22.23 の ICU は Unicode 17.0）と Python 3.13（`unicodedata` は Unicode 15.1）の違い: 1文字ずつ比べると、Python 3.13 で割り当てのある全文字（287,346文字）で `toLowerCase()`/`lower()` と NFKD の結果が一致する（PR 4 のレビューで確かめた）。ただし、語末のシグマ（Final_Sigma。`Σ` を語末なら `ς`、そうでなければ `σ` にする）の判定に使う文字の性質（Cased・Case_Ignorable）が Unicode 15.1 と 17.0 で変わった文字があるため、前後の文字によって `Σ` の小文字が Node と Python で `σ`/`ς` に分かれる並びがある。`Σ` の前後に1文字を置いて試すと分かれるのは U+0295（`ʕ`）と U+1171E の前後で、NFKD で U+0295 になる U+02E4（`ˤ`）も同じ（例 `AΣˤ` は Node で `aςʕ`、Python で `aσʕ`）。今のデータにギリシャ文字は無いので索引には出ない。PR 4 のテストで見張る。
 
-### 8.3 検索のしかた（PR 5 の初期の動き）
+### 8.3 検索のしかた（PR 5 の動き）
 
-- 検索は `src/lib/search.ts` の `search(query, langs, limit)` 1つに閉じ込める。画面は `search()` だけを呼ぶ（あとで中身を Worker 側の検索に差し替えても画面を変えないため）。
-- 検索語を 8.2 で正規化し、空なら何も返さない。各行の検索キー（8.1 の `norm` から作った表）の、英語の表記と、選ばれた言語（`langs`）の訳語・見出し訳について、完全一致・前方一致・部分一致を調べる。
-- 並べ方: (1) 当たり方（完全一致 → 前方一致 → 部分一致）、(2) 英語の表記での当たりを訳語での当たりより先、(3) 当たった文字列が短い順、(4) 当たった欄の元の文字列を小文字にしたもの（`toLowerCase()`）が、検索語を小文字にしたものと完全に一致する行を先（`año` と `ano` はどちらも検索キーが `ano` になるので、`año` と打った人に `año` を先に出す）、(5) slug の昇順。今の D1 の検索の順位の考え方を引き継ぐ。
-- 同じ slug の行が複数当たったら、一番よい当たりの1件だけを残す。英語の表記で当たったときは代表の意味の行を出し、訳語で当たったときは当たった訳語を持つ意味の行を出す（設計第2版 6章）。
-- 表示は上位50件と「もっと見る」（押すたびに50件ずつ増やす）。「a」で約 4,000件当たるが、重いのは探すことでなく描くこと。
-- 索引の読み込みは遅延: 検索ページを開いたとき、またはトップページの検索欄に初めてフォーカスしたとき。語ページだけ見る人は索引を落とさない。
+- 索引を読むのは `src/lib/search.ts` だけ。画面は `search.ts` の7つの関数だけを呼ぶ: `search(query, langs, limit)`（検索）、`browse({prefix, offset, limit})`（一覧）、`letterCounts(prefix)`・`wordRange(prefix)`・`wordAtOffset(prefix, offset)`（一覧の文字の案内）、`quizQuestions(langs, count)`（クイズ）、`stats()`（統計）。どれも Promise を返す（あとで中身を Worker 側の検索に差し替えても画面を変えないため）。
+- `search.ts` は manifest の `INDEX_URL` を `fetch` して索引を1回だけ読み、表を作って覚えておく（読み込みが落ちたら覚えを消し、次の呼び出しでもう一度読む）。manifest の `MANIFEST_INDEX_VERSION` がコードの `INDEX_VERSION` と違えば止まる。ネットワークを使わない部品（表を作る、検索、一覧、文字ごとの数、クイズ、統計）は `src/lib/index-table.ts` にあり、Node のテストが直接 import する。
+- 表を作る（`buildTable()`）: 索引の `version` と形を確かめ、`norm` の `0` の欄を元の文字列の `toLowerCase()` で埋めて、1行ごとに11個の検索キーの表を作る（8.1）。`""` は `0` と `=== 0` で見分ける。
+- 検索語を 8.2 で正規化し、空なら何も返さない。各行の検索キーの、英語の表記（いつも調べる）と、`langs` の言語（10言語のうちのもの。ja・zh の見出し訳も）の欄について、完全一致・前方一致・部分一致を調べる。
+- 並べ方: (1) 当たり方（完全一致 → 前方一致 → 部分一致）、(2) 英語の表記での当たりを訳語での当たりより先、(3) 当たった欄の検索キーの code point の数が少ない順、(4) 当たった欄の元の文字列を `toLowerCase()` したものが、検索語を「NFC にして前後の空白（8.2 の手順6の空白の文字）を除き `toLowerCase()` したもの」と完全に一致する行を先（`año` と `ano` はどちらも検索キーが `ano` になるので、`año` と打った人に `año` を先に出す）、(5) slug の昇順（ASCII のバイト順）。今の D1 の検索の順位の考え方を引き継ぐ。
+- 同じ slug の行が複数当たったら、一番よい当たりの1件だけを残す（並べ方が同じなら行の順で先のもの）。英語の表記で当たったときは代表の意味の行を出し、訳語で当たったときは当たった訳語を持つ意味の行を出す（設計第2版 6章）。訳が1つも無い行も出す（英語の表記で当たったとき）。
+- カードの訳は `langs` のうち性のある8言語の、性の符号が `m`・`f`・`n` の訳だけ（`mf` と `pl` と `+pl` の付いたものは出さない。意味を表に出すのは PR 6）。カードには意味の行（説明文）も例文も無い（索引に入れていないため。8.1）。語ページには代表の意味の `gloss_en` と `example_en` が出る。
+- 表示は上位50件と「もっと見る」（押すたびに50件ずつ増やす。検索し直して上位 N 件を取る）。件数には当たった slug の数（`total`）を出す。「a」で 4,061件当たるが、検索そのものは約 9 ms（サーバー用 CPU）で、重いのは描くこと。
+- 検索ページの URL の `lang` が無いときは、画面の最初の選択と同じく全部の言語で検索する。
+- 一覧は slug ごとの代表の意味の行を slug の昇順に、50件ずつ出す。文字の案内は slug の先頭の文字ごとの語の数。クイズは選んだ言語の代表の意味のうち性の符号が `m`・`f`・`n` の訳から出す（`mf`・複数形だけの名詞は出さない。3.4）。選択肢の作り方は D1 の API のときのまま（PR 6 で直す）。統計は全部の行の、性のある8言語の空でない訳語を数える。
+- 索引の読み込みは遅延: 検索・一覧・クイズのページを開いたとき（3つのページの統計の見出しが `stats()` を呼ぶ）。トップページは一覧に移るので、初めて来た人は索引を読む。語ページと about は索引を読まず、索引を読む部品もページの JS に入らない（8.4 の実測）。語ページだけ見る人は索引を落とさない。
 
 ### 8.4 大きさの目安と切り替え条件
 
@@ -1218,7 +1223,39 @@ PR 4 の実測（Node 22.23、PR 3 の直後の 4,592語、上の方法）:
 
 ヒープの差は設計レビューの測り方の約 3.6 MB より大きい。差の理由は確かめていない。切り替え条件のメモリ 10 MB はこの測り方で判定し、行数の目安（およそ 8,300行）もこの測り方の値で計算した（上）。切り替え条件そのもの（gzip 500 KiB・メモリ 10 MB）と警告の条件（gzip 450 KiB・6,300行）は変えていない。ヒープの差は同じプロセスで続けて測ると値がぶれることがあった（5回のうち1回だけ約 1.1 MB。理由は確かめていない）ので、`build-data.ts --measure` のように新しいプロセスで1回だけ測った値を使う（同じ測り方で何度か動かすと 5,059,408〜5,066,608 バイト）。
 
-`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較は npm の依存（`npm ci`）が要るので PR 4 では測らず、PR 5 の最初に測る。
+`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較は npm の依存（`npm ci`）が要るので PR 4 では測らず、PR 5 で測った（下）。
+
+#### PR 5 の実測（アプリのビルド）
+
+PR 5 の終わりのコードで、`cloudflare-env.d.ts`（`npm run cf-typegen` が作る、git に入れないファイル）を置かずに測った（Node 22.23、Linux のサーバー用 CPU、`NEXT_TELEMETRY_DISABLED=1`・`WRANGLER_SEND_METRICS=false`）。「前」は PR 5 の前の main（c866f55）で、計画を書いたときの値（`npm ci` が落ちるので `--legacy-peer-deps` で入れ、`cloudflare-env.d.ts` を置いて測った）。時間は1回だけ測った値で、ぶれる。
+
+| 項目 | 前（c866f55） | 後（PR 5） |
+|---|---|---|
+| `npm ci`（`--legacy-peer-deps` なし） | 落ちる（next-intl の peer） | 通る（1,187 パッケージ、約 24 秒） |
+| `package-lock.json` の項目 | 1,353 | 1,311（42 消えて、足したものは無い） |
+| `npm audit` | 65（low 2、moderate 14、high 43、critical 6） | 64（low 2、moderate 13、high 43、critical 6） |
+| `npm run build` の時間（prebuild を含む） | 約 21 秒 | 約 29.4 秒 |
+| 静的なページ | 18（語ページは動的、API の経路 9、middleware 33.9 kB） | 4,601（語ページ 4,592 を含む。動的な経路・API・middleware は無い） |
+| 最初に読む JS（共通） | 102 kB | 102 kB |
+| 最初に読む JS（/search・/browse・/quiz） | | 130 kB・130 kB・117 kB |
+| 最初に読む JS（/word/[slug]・/about・/） | | 118 kB・110 kB・102 kB |
+| `.next` | | 318 MB、13,940 ファイル（`.next/server/app/word/` 249 MB。`abbey.html` 41,215 バイト・`abbey.rsc` 7,706 バイト） |
+| sitemap | | 4,596 URL（316,598 バイト） |
+| `opennextjs-cloudflare build` の時間 | 約 41 秒 | 約 44.6 秒（Next のビルドを含む） |
+| `.open-next` | 35 MB、1,437 ファイル | 300 MB、6,002 ファイル |
+| `.open-next/assets` | 2.7 MB、90 ファイル | 2.6 MB、83 ファイル |
+| `.open-next/cache`（静的なキャッシュ） | | 252 MB、4,600 ファイル |
+| デプロイする静的なファイル（assets と cache） | 90 | 4,683（preview の populateCache の後の assets で数えて 255 MB。無料プランの上限 20,000 の内） |
+| `handler.mjs` | 3,672,268 バイト（gzip 900,496） | 7,018,616 バイト（gzip 970,930） |
+| `handler.mjs` に語ファイル | | 入っていない（`data/words` は設定の文字列 `outputFileTracingExcludes` として出るだけ。`gloss_en`・`draft_senses` は無い） |
+| `NEXT_OUTPUT=export npm run build` | できない（API の経路・middleware・動的な経路） | 約 31.3 秒。`out/` 233 MB、9,278 ファイル（`out/word/` 9,184。1語に `.html` と `.txt` の2つ）。`out/data/index.c7b27c48df.json`・`out/_headers`・`out/404.html` がある。sitemap 4,596 URL |
+
+- 索引を読む部品（`index-table.ts` と `search.ts` のチャンク）は /search・/browse・/quiz のページの JS にだけ入り、語ページと about には入らない。語ページの HTML にも `/data/index` は出ない。
+- `handler.mjs` が約 2倍になったのは、OpenNext が prerender-manifest（約 2.8 MB。4,592語の経路が入る）を handler に埋め込むため（経路ごとに4回出る）。gzip では 900 KB から 971 KB で、Worker の大きさの上限（無料プランで gzip 3 MB）の内。語が増えると増える。
+- 語ファイルが Worker に入らないよう、`next.config.ts` の `outputFileTracingExcludes` で `data/words/` を外した（外さないと、語ページの trace に 4,592ファイルが全部入った）。
+- 手元の preview（`npx opennextjs-cloudflare preview`。`wrangler dev`、ログインなし）で確かめたこと: `/word/bank` 200（`x-nextjs-cache: HIT`、title `bank - Noun Gender`）、`/word/nope` 404、`/word/Turkey` 404（slug は小文字）・`/word/turkey` 200、`/browse`・`/search`・`/about` 200、`/api/search` 404、sitemap 4,596 URL、`/data/index.c7b27c48df.json` に `Cache-Control: public, max-age=31536000, immutable`、Worker のログに `fs` のエラーは無い。
+- 索引の読み込みと検索（Node、サーバー用 CPU、本物の索引）: 表を作るのに約 23 ms（`JSON.parse` を含む）、「a」の検索（4,061件）で約 9 ms。
+- 見込み（計画のときの推定）との比較: `next build` の増えは約 8 秒（推定 30〜120 秒）、`.next/server/app/word/` は 249 MB（推定 100〜150 MB。1語の HTML が約 41 KB と思ったより大きい）、デプロイするファイルは 4,683（推定 約 4,700）。
 
 ## 9. 実装の順序
 
@@ -1227,8 +1264,8 @@ PR 4 の実測（Node 22.23、PR 3 の直後の 4,592語、上の方法）:
 1. 仕様（PR #11）: `docs/data-model.md`、`data/schema/word.schema.json`、例と `scripts/check_schema_examples.py`
 2. 検査（PR 2）: `scripts/validate_words.py`（JSON の検査。CSV の検査の `scripts/validate.py` は PR 2 ではそのまま残し、PR 3 で消した）・`scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・unittest（`scripts/tests/`）、GitHub Actions の CI（`.github/workflows/data.yml`）
 3. 移行: `scripts/migrate_from_csv.py` で `data/words/` を作り、同じ PR で旧 CSV を消した。CSV の検査の `scripts/validate.py` を消し、`validate_words.py` を `validate.py` に名前を変えた。CLAUDE.md・README.md・docs/data-pipeline.md を新しい形に書き換えた
-4. ビルド: 検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts`・`scripts/lib/build-files.ts`）と prebuild、検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`、schema から TS の型を作る `scripts/gen-types.ts`（`src/types/word.ts`）。CI に Node の版の確認・型の確認・Node のテスト・索引のビルドを足した。索引の大きさと build-data の時間を測った（8.4）。npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 の最初に行う
-5. アプリの配線: `src/lib/db.ts` → `src/lib/data.ts`、`src/lib/search.ts`、型と API。記憶術は削除。気をつけることは10章の 65.
+4. ビルド: 検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts`・`scripts/lib/build-files.ts`）と prebuild、検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`、schema から TS の型を作る `scripts/gen-types.ts`（`src/types/word.ts`）。CI に Node の版の確認・型の確認・Node のテスト・索引のビルドを足した。索引の大きさと build-data の時間を測った（8.4）。npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 で行った（8.4）
+5. アプリの配線（PR 5）: `src/lib/db.ts` と HTTP の API を消し、語ファイルを読む `src/lib/data.ts`（語ページの静的生成と sitemap）と、索引を読む `src/lib/index-table.ts`・`src/lib/search.ts`（検索・一覧・クイズ・統計）にした。記憶術と next-intl を消し、`npm ci` が通るようにした。CI `.github/workflows/app.yml`。アプリのビルドを測った（8.4）。決めたことは10章の 69. から
 6. 意味の表示: 語ページ・検索結果・クイズ
 7. デプロイと D1・KV の撤去（kako-jun の判断）
 8. #10: `tasks.py` と `apply.py`
@@ -1333,3 +1370,23 @@ PR 4 のレビュー（2回目）で決めた細部。
 66. `build-data.ts` が索引と manifest を書く部品 `writeAtomic()` を `scripts/lib/build-files.ts` に移し、中身が同じかを比べる間に書く先が無くなっていたら（ENOENT）、無いものとして書くようにした。違うデータで同時に動いた別の実行が、この実行の索引を古い索引として消すと、比べる途中で ENOENT になり終了コード 2 で止まっていたため。これで 8.1 と 61. の「どの実行も落ちない」が違うデータで同時に動かしたときにも成り立つ。比べる直前にファイルを消すテスト用のフック（`beforeRead`）を持ち、`build-data.ts` は渡さない。
 67. 出力の「消した古い索引 N」と、消さなかったときにその後ろに書く注記（8.1・61.）を作る部品を `scripts/lib/build-files.ts` の `formatRemoved()` に分け、注記が出ることを部品を直接呼ぶテストで確かめる（消さなかった場面は子プロセスでは確実に作れないため）。
 68. `removeOldIndexes()` に、普通のファイルだと確かめてから消す直前に呼ぶテスト用のフック（`beforeUnlink`）を足し、その間に別の実行が消したファイル（この実行の unlink が ENOENT）を「消した古い索引」の数に入れないことをテストで確かめる（数えるのは unlink が成功したあと）。`build-data.ts` は渡さない。
+
+PR 5（アプリの配線）で決めた細部。
+
+69. PR 4 のレビューの残り: build-data の出力の行を組み立てる部品を `scripts/lib/build-files.ts` の `formatSummary()` に分け、消さなかったとき（`skipped: true`）に注記が入ることを部品を直接呼ぶテストで確かめる（67.）。`removeOldIndexes()` の `beforeUnlink` のテストは、フックの中でそのパスが普通のファイルであることも確かめる（68.）。
+70. 索引を読む部品を2つに分けた。ネットワークを使わない部品（表を作る・検索・一覧・文字ごとの数・クイズ・統計）は `src/lib/index-table.ts`、manifest の URL から索引を読んで覚えておき、画面に7つの関数を出すのは `src/lib/search.ts`（8.3）。Node のテストが `index-table.ts` を直接 import するので、`tsconfig.json` に `allowImportingTsExtensions` を足した（65. の (2)）。前後の空白を除くため、`src/lib/normalize.ts` の空白の正規表現 `SPACES` を export した（中身は変えていない）。
+71. 並べ方の (3) は当たった欄の検索キーの code point の数、(4) は検索語を「NFC → 前後の空白（8.2 の手順6の文字）を除く → `toLowerCase()`」したものと、当たった欄の元の文字列の `toLowerCase()` を比べる（8.3）。8.2 の正規化をかける前の検索語で比べるのは、`año` と `ano` を分けるため。
+72. 英語の表記はいつも調べ、選んだ言語が無くても英語では当たる（前の D1 の検索は、言語が無いと何も返さなかった）。訳が1つも無い当たり（英語の表記で当たり、選んだ言語の `m`・`f`・`n` の訳が無いもの）も結果から外さない（外すと、語ページはあるのに検索で出ない語ができるため）。
+73. 検索ページの URL に `lang` が無いときは全部の言語で検索する（画面の言語の選択の最初の状態と同じにするため。前は `lang` が無いと言語が空になり、D1 の検索が何も返さなかった）。
+74. 件数は上位50件でなく当たった slug の数（`total`）を出し、「もっと見る」は上限を50件ずつ増やして検索し直す（索引はもう読んであるので速い）。
+75. 索引を先に読んでおく関数（`preloadIndex`）は作らなかった。計画の7つの関数に合わせるためで、検索・一覧・クイズの3つのページは統計の見出しが `stats()` を呼ぶので、ページを開いたときに読み込みが始まる。トップページの検索欄にフォーカスしたときに読む動きは、トップページが一覧に移るので要らない。
+76. 語ページは `src/app/word/[slug]/page.tsx`（前は `[word]`）で、`generateStaticParams()` が `listSlugs()` の全部の slug を返し、`dynamicParams = false`（ほかの slug は 404。大文字の `/word/Turkey` も 404）。語ファイルは `src/lib/data.ts` が `node:fs` で読み、ビルドのときにだけ動く（Worker では読まない）。見出しは代表の意味の `form`、無ければ `en`。説明は代表の意味の `gloss_en` と、`m`・`f`・`n` の訳。前の語ページの、言語ごとの意味の説明・例文の訳・記憶術は出さない（意味の説明の訳は語ファイルに無い。例文の訳は 7章で捨てた）。
+77. 語ファイルが Worker に入らないよう、`next.config.ts` の `outputFileTracingExcludes` で `./data/words/**` を全部の経路から外した。OpenNext のキャッシュは `staticAssetsIncrementalCache`（`open-next.config.ts`）で、ビルドで作った語ページを静的なファイル（`cdn-cgi/_next_cache`）として配る。
+78. `NEXT_OUTPUT=export` のときだけ `next.config.ts` が `output: 'export'` にする（切り替えるかは PR 7）。export のために `src/app/sitemap.ts` に `dynamic = 'force-static'` を足した（無いと export が落ちる）。sitemap には語ページを全部入れ、`lastModified` は付けない（語ファイルの更新日をビルドで知る方法が無いため。トップ・検索・クイズ・about の4つは前のまま）。
+79. `handler.mjs` は prerender-manifest を埋め込むので、約 3.7 MB から約 7.0 MB（gzip 約 971 KB）に増えた（8.4）。語が増えると増えるので、`app.yml` が毎回大きさを出す。
+80. `.github/workflows/app.yml` は `npm run build` のあとに `npx opennextjs-cloudflare build` も動かす（Next のビルドが2回になる）。`opennextjs-cloudflare build` は standalone の出力が要り、`npm run build` の出力を使い回せないため。CI の時間より、Worker の大きさとファイルの数を毎回見ることを取った。デプロイはしない。
+81. `package.json` に `predev`・`pretypecheck` を足し、`build-data` と同じコマンドにした（`src/generated/data-manifest.ts` が無いと `next dev` と `tsc` が落ちるため）。
+82. next-intl を外した（どこからも使っておらず、`npm ci` が peer の不一致で落ちる原因だった）。あわせて next-intl のための `src/middleware.ts` と、`public/messages/` の写しだった `src/i18n/messages/` を消した。lock の変更は消すだけで、ほかに残る変更はルートの項目と、`typescript` の `devOptional` が `dev` になったこと（next-intl が `typescript` を optional な peer にしていたため）。
+83. 記憶術は全部消した（カードの記憶術と開く動き、語ページ、型、`/api/memory-tricks`、`db.ts` の関数、文書）。about の11言語の文章に残る記憶術の説明は #9 で直す。
+84. HTTP の API（`src/app/api/` の9つの経路）と `src/lib/db.ts`・`src/lib/api.ts`・`env.d.ts` を消し、`public/robots.txt` の `Disallow: /api/` も外した。D1・KV の設定（`wrangler.jsonc`）は PR 7 まで残す。
+85. クイズは `mf` と複数形だけの名詞を出さない（3.4）。選択肢の作り方（正解とほかの2つの性。fr などでも `n` が出る）は前のままで、PR 6 で直す。
