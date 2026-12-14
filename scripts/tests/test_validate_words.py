@@ -79,6 +79,16 @@ class E02Test(RepoCase):
         self.assertIn("senses/0/tr/fr/gender", p.message)
         self.assertIn("#/$defs/trMF/properties/gender/enum", p.message)
 
+    def test_same_line_is_reported_once(self):
+        # schema が同じ「必須のキー … が無い」をキーの数だけ出しても、ファイルごとに1行にする
+        self.put(rel="data/words/b/bank.json", raw=b'{"en":"bank","x":1}\n')
+        lines = [(p.path, p.code, p.message) for p in self.problems()]
+        self.assertEqual(len(lines), len(set(lines)), lines)
+        e02 = [m for _, c, m in lines if c == "E02"]
+        self.assertEqual(len(e02), 2, e02)
+        self.assertEqual(sum("必須のキー" in m for m in e02), 1, e02)
+        self.assertEqual(sum("置けないキー 'x'" in m for m in e02), 1, e02)
+
     def test_broken_shape_does_not_crash(self):
         self.put(rel="data/words/b/bank.json", raw=b'{"en": "bank", "senses": {"id": 1}}\n')
         self.assertEqual(self.codes(), {"E02"})
@@ -220,6 +230,39 @@ class SymlinkTest(RepoCase):
         self.words.unlink()
         os.symlink(self.root / "nowhere", self.words)
         self.assertEqual({(p.path, p.code) for p in self.problems()}, {("data/words", "E04")})
+
+    def test_data_directory_above_words(self):
+        # data/words/ の上（data/）がリンク。--base の有無にかかわらず data を E04 にして、たどらない
+        (self.outside / "words/b").mkdir(parents=True)
+        w = bank()
+        w["senses"][0]["tr"]["fr"]["gender"] = self.SECRET
+        (self.outside / "words/b/bank.json").write_bytes(wl.canonicalize(w).encode())
+        os.symlink(self.outside, self.root / "data")
+        expected = {("data", "E04")}
+        problems = self.problems()
+        self.assertEqual({(p.path, p.code) for p in problems}, expected)
+        self.assert_not_followed(problems)
+        # 引数でリンクの下を指しても読まない
+        for arg in [self.words, self.words / "b", self.words / "b/bank.json"]:
+            problems = self.problems([arg])
+            self.assertEqual({(p.path, p.code) for p in problems}, expected, arg)
+            self.assert_not_followed(problems)
+        r = self.cli("validate_words.py")
+        self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+        self.assertIn("data: E04:", r.stdout)
+        self.assertIn("検査した語ファイル: 0 件", r.stdout)
+        self.assertNotIn(str(self.outside), r.stdout)
+        # --base でも同じ E04 を1回だけ出す（base に語ファイルがあっても D04 にしない）
+        (self.root / "data").unlink()
+        self.put(word("river"))
+        self.git("init", "--quiet", "--initial-branch=main")
+        self.commit_data("base")
+        shutil.rmtree(self.root / "data")
+        os.symlink(self.outside, self.root / "data")
+        for args in [None, [self.words / "b/bank.json"]]:
+            problems = self.problems(args, base="main")
+            self.assertEqual([(p.path, p.code) for p in problems], [("data", "E04")], args)
+            self.assert_not_followed(problems)
 
     def test_arguments(self):
         self.bad_outside()
@@ -603,7 +646,7 @@ class BaseCompareTest(RepoCase):
 
     def test_no_words_on_either_side_passes(self):
         self.git("checkout", "--quiet", "--orphan", "empty")
-        self.git("rm", "-r", "--quiet", "--cached", ".")
+        self.git("read-tree", "--empty")  # 索引を空にする（何にも当たらないかもしれないパスを渡さない）
         shutil.rmtree(self.words)
         self.git("commit", "--quiet", "--allow-empty", "-m", "empty")
         self.git("checkout", "--quiet", "-b", "pr")
@@ -633,6 +676,25 @@ class BaseCompareTest(RepoCase):
         self.assertEqual(found, {("data/words/b/bank.json", "E04")})
         found = {(p.path, p.code) for p in self.problems([self.words / "r/river.json"], base="main")}
         self.assertEqual(found, {("data/words/b/bank.json", "E04")})
+
+    def test_symlink_in_base_is_skipped(self):
+        # base のシンボリックリンク（mode 120000）は読まず比べない。head で消えても D04・E01 にしない。
+        # リンクの先の文字列を JSON として読めるものにして、飛ばさなければ D04 になる形にする
+        (self.words / "l").mkdir()
+        try:
+            os.symlink('{"en":"lake"}', self.words / "l/lake.json")
+        except (OSError, NotImplementedError):
+            self.skipTest("シンボリックリンクを作れない")
+        os.symlink("../r/river.json", self.words / "l/loch.json")
+        os.symlink(self.root / "nowhere.json", self.words / "l/lagoon.json")  # 先の無いリンクも
+        self.commit_data("links on main")
+        self.assertEqual(self.git("ls-tree", "HEAD", "data/words/l/lake.json").split()[0], "120000")
+        self.git("branch", "--quiet", "-f", "main", "HEAD")
+        shutil.rmtree(self.words / "l")
+        self.assertEqual(self.problems(base="main"), [])
+        self.commit_data("remove links")
+        self.assertEqual(self.problems(base="main"), [])
+        self.assertEqual(self.problems([self.words / "b/bank.json"], base="main"), [])
 
     def test_d04_ignores_files_added_on_base_after_branching(self):
         self.git("checkout", "--quiet", "main")

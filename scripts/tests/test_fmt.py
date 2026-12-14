@@ -115,6 +115,22 @@ class FmtTest(RepoCase):
         self.assertIn("シンボリックリンクなので", r.stdout)
         self.assertEqual(target.read_bytes(), self.messy(bom=False))
 
+    def test_skips_symlinked_data_directory(self):
+        # data/words/ の上（data/）がリンクでも、たどらず書き直さない
+        outside = self.root / "outside"
+        (outside / "words/b").mkdir(parents=True)
+        target = outside / "words/b/bank.json"
+        target.write_bytes(self.messy(bom=False))
+        try:
+            os.symlink(outside, self.root / "data")
+        except (OSError, NotImplementedError):
+            self.skipTest("シンボリックリンクを作れない")
+        for args in [(), ("--check",)]:
+            r = self.cli("fmt.py", *args)
+            self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+            self.assertIn("data: シンボリックリンクなので", r.stdout)
+            self.assertEqual(target.read_bytes(), self.messy(bom=False))
+
     def test_paths_and_missing_directory(self):
         r = self.cli("fmt.py", "--check")
         self.assertEqual(r.returncode, 0)

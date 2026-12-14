@@ -86,10 +86,12 @@ def main(argv: list[str] | None = None) -> int:
     paths = args.paths
     if not paths:
         words = args.root / "data" / "words"
-        if not words.is_symlink() and not words.is_dir():
+        # data/ や data/words/ そのものがリンクなら、たどらずに collect() がリンクとして出す
+        link = next((d for d in (args.root / "data", words) if d.is_symlink()), None)
+        if link is None and not words.is_dir():
             print("data/words/ がまだ無い（PR 3 の移行で作る）。整形する語ファイルは 0 件。")
             return 0
-        paths = [words]
+        paths = [link or words]
     try:
         files, links = collect(paths)
     except FileNotFoundError as e:

@@ -342,9 +342,13 @@ def collect(paths: list[Path], root: Path) -> tuple[list[Target], list[Problem]]
 def check_file(t: Target, validator: Draft202012Validator) -> tuple[list[Problem], dict | None]:
     """E01〜E04・E06〜E14 と W02〜W07。schema に合えば語を返す（W01 に使う）。"""
     out: list[Problem] = []
+    seen: set[tuple[str, str]] = set()
 
     def add(code: str, msg: str) -> None:
-        out.append(Problem(t.shown, code, msg))
+        # 同じ行を2回出さない（schema の oneOf の枝ごとに同じ「必須のキー … が無い」が出るなど）
+        if (code, msg) not in seen:
+            seen.add((code, msg))
+            out.append(Problem(t.shown, code, msg))
 
     try:
         raw = t.path.read_bytes()
@@ -413,7 +417,8 @@ def merge_base(root: Path, ref: str) -> str:
 
 def _base_files(root: Path, commit: str) -> dict[str, bytes]:
     """commit の data/words/ の下の .json ファイルを {リポジトリの根からのパス: 中身} で返す。"""
-    r = _git(root, "ls-tree", "-r", "-z", commit, "--", f"{WORDS_REL}/")
+    # パス（pathspec）で絞らず全部を出して、ここで絞る（何にも当たらないパスの扱いを git の版に頼らない）
+    r = _git(root, "ls-tree", "-r", "-z", commit)
     if r.returncode != 0:
         raise CannotRun(f"git ls-tree に失敗した: {r.stderr.decode(errors='replace').strip()}")
     entries = []
@@ -423,6 +428,8 @@ def _base_files(root: Path, commit: str) -> dict[str, bytes]:
         meta, path = item.split(b"\t", 1)
         mode, kind, sha = meta.split()
         name = path.decode("utf-8", errors="surrogateescape")
+        if not name.startswith(f"{WORDS_REL}/"):
+            continue
         if kind == b"blob" and mode != b"120000" and name.endswith(".json"):  # 120000 はシンボリックリンク
             entries.append((name, sha.decode()))
     if not entries:
@@ -467,6 +474,12 @@ def _first_symlink(root: Path, rel: str) -> str | None:
         if (root / prefix).is_symlink():
             return prefix
     return None
+
+
+def _lexically_under(path: Path, top: Path) -> bool:
+    """path が top そのものか top の下にあるか（シンボリックリンクを解決せずに比べる）。"""
+    p = Path(os.path.abspath(path))
+    return p == top or p.is_relative_to(top)
 
 
 def compare_with_base(root: Path, mb: str, base: dict[str, bytes], reported: set[tuple[str, str]]) -> list[Problem]:
@@ -527,10 +540,17 @@ def run(paths: list[Path] | None, root: Path, base: str | None = None) -> tuple[
         mb = merge_base(root, base)
         base_files = _base_files(root, mb)
         notes.append(f"変更前との比較の基準: {mb[:12]}（{base} と HEAD の merge-base）")
-    if paths is None:
+    link = _first_symlink(root, WORDS_REL)
+    if link is not None:
+        # data/ や data/words/ そのものがリンク。--base の有無にかかわらずここで E04 にして、たどらない・読まない
+        # （compare_with_base() は同じ E04 を二重に出さない）。リンクを通る引数も読まない
+        problems.append(Problem(link, "E04", SYMLINK_MSG))
+        inside = root / link
+        paths = [p for p in paths or [] if not _lexically_under(p, inside)]
+    elif paths is None:
         words = root / WORDS_REL
-        if words.is_symlink() or words.is_dir():
-            paths = [words]  # リンクなら collect() が E04 にして、たどらない
+        if words.is_dir():
+            paths = [words]
         elif base_files:
             notes.append(
                 f"{WORDS_REL}/ が無い（base にはあった語ファイル {len(base_files)} 件が消えている。D04 に出す）。検査する語ファイルは 0 件。"

@@ -101,8 +101,11 @@ class RepoCase(unittest.TestCase):
         return r.stdout
 
     def commit_data(self, msg: str = "c") -> None:
-        """data/ の下の変更（消したファイルを含む）を全部コミットする。"""
-        if (self.root / "data").exists():
-            self.git("add", "data")
-        self.git("add", "--update", "--", ".")
+        """一時リポジトリの変更（消したファイルを含む）を全部コミットする。
+
+        パス（pathspec）を渡さない。git の版によっては、追跡しているファイルが全部消えたときなどに
+        何にも当たらないパスをエラーにする（git 2.56 は `git add --update -- .` を
+        "pathspec '.' did not match any file(s) known to git" で止める）。
+        """
+        self.git("add", "--all")
         self.git("commit", "--quiet", "--allow-empty", "-m", msg)
