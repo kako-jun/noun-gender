@@ -201,17 +201,14 @@ describe("build-data.ts", { concurrency: 6 }, () => {
         assert.deepEqual(snapshot(s.d), before, "何も書かない");
       });
     }
-    it(
-      "--measure が2回（同じ引数が2回）",
-      { todo: "実装の不具合の疑い: build-data.ts は --words・--out・--manifest の2回だけを誤りにし、--measure の2回は通す（gen-types.ts は --check の2回を 2 にする）" },
-      async (t) => {
-        const s = setup(t);
-        const before = snapshot(s.d);
-        const r = await run(s, ["--measure", "--measure"]);
-        assertUsageError(r);
-        assert.deepEqual(snapshot(s.d), before, "何も書かない");
-      },
-    );
+    it("--measure が2回（同じ引数が2回）", async (t) => {
+      const s = setup(t);
+      const before = snapshot(s.d);
+      const r = await run(s, ["--measure", "--measure"]);
+      assertUsageError(r);
+      assert.ok(r.stderr.startsWith("build-data: --measure が2回ある\n"), msg(r));
+      assert.deepEqual(snapshot(s.d), before, "何も書かない");
+    });
     it("リポの写しで引数を誤ると、既定のディレクトリも作らない", async (t) => {
       const repo = makeRepoCopy(t);
       copyExamples(join(repo, "data", "words"));

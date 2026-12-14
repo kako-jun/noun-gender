@@ -52,6 +52,7 @@ function parseArgs(argv: string[]): Args {
   for (let i = 0; i < argv.length; i++) {
     const a = argv[i];
     if (a === "--measure") {
+      if (args.measure) usage("--measure が2回ある");
       args.measure = true;
     } else if (a === "--words" || a === "--out" || a === "--manifest") {
       const v = argv[++i];
