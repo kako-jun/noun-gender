@@ -53,3 +53,7 @@ cloudflare-env.d.ts
 
 # python
 __pycache__/
+
+# scripts/build-data.ts が作るもの（npm run build の prebuild で毎回作る。docs/data-model.md 8.1）
+/public/data/
+/src/generated/
