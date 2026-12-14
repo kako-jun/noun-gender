@@ -8,7 +8,7 @@ import type { TestContext } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, symlinkSync, unlinkSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { formatRemoved, ignoreENOENT, isSystemError, removeOldIndexes, writeAtomic } from "../lib/build-files.ts";
+import { formatRemoved, formatSummary, ignoreENOENT, isSystemError, removeOldIndexes, writeAtomic } from "../lib/build-files.ts";
 import { TEMP_FILE_PATTERN, manifestSource } from "../lib/build-index.ts";
 import { tmpDir } from "./helpers.ts";
 
@@ -64,6 +64,35 @@ test("formatRemoved は消した数を書き、消さなかったとき（skippe
     formatRemoved({ removed: 0, skipped: true }),
     "消した古い索引 0（manifest が別の実行の書いた中身に変わっていたので消さなかった）",
   );
+});
+
+test("formatSummary は build-data の出力の行を作り、消さなかったとき（skipped）は「消した古い索引」の後ろに注記を入れる", () => {
+  const base = {
+    indexPath: "public/data/index.aaaaaaaaaa.json",
+    manifestPath: "src/generated/data-manifest.ts",
+    rows: 4592,
+    words: 4592,
+    bytes: 931174,
+    gzip: 259028,
+    elapsedMs: 312.4,
+    written: 2,
+  };
+  const ok = formatSummary({ ...base, removal: { removed: 1, skipped: false } });
+  assert.deepEqual(ok, [
+    "索引 public/data/index.aaaaaaaaaa.json",
+    "  行数 4592（語 4592）",
+    "  大きさ 931174 バイト（909.3 KiB）、gzip 259028 バイト（253.0 KiB）",
+    "  build-data の時間 0.31 秒、書いたファイル 2（索引と manifest のうち中身が変わったもの）、消した古い索引 1",
+    "manifest src/generated/data-manifest.ts",
+  ]);
+  const skipped = formatSummary({ ...base, removal: { removed: 0, skipped: true } });
+  assert.equal(skipped.length, ok.length);
+  assert.ok(
+    skipped[3].endsWith(`、${formatRemoved({ removed: 0, skipped: true })}`),
+    skipped[3],
+  );
+  assert.ok(skipped[3].includes("（manifest が別の実行の書いた中身に変わっていたので消さなかった）"));
+  assert.ok(!ok[3].includes("消さなかった"));
 });
 
 describe("removeOldIndexes", () => {
@@ -138,6 +167,7 @@ describe("removeOldIndexes", () => {
     const r = removeOldIndexes(s.out, NEW, s.manifest, s.bytes, {
       beforeUnlink: (p) => {
         seen.push(p);
+        assert.ok(lstatSync(p).isFile(), "普通のファイルだと確かめたあとに呼ぶ");
         if (p === join(s.out, OLD1)) unlinkSync(p); // 別の実行が先に消した（この実行の unlink は ENOENT）
       },
     });

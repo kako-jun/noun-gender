@@ -116,3 +116,31 @@ export function removeOldIndexes(
   }
   return { removed, skipped: false };
 }
+
+/** formatSummary() に渡す、build-data.ts の1回の実行の結果 */
+export type BuildSummary = {
+  /** 索引のパス（表示用） */
+  indexPath: string;
+  /** manifest のパス（表示用） */
+  manifestPath: string;
+  rows: number;
+  words: number;
+  bytes: number;
+  gzip: number;
+  elapsedMs: number;
+  /** 書いたファイルの数（索引と manifest のうち中身が変わったもの） */
+  written: number;
+  removal: RemoveOldIndexesResult;
+};
+
+/** build-data.ts が標準出力に書く行（docs/data-model.md 8.4）。消さなかったとき（skipped）の注記は formatRemoved() が書く */
+export function formatSummary(s: BuildSummary): string[] {
+  const kib = (n: number) => (n / 1024).toFixed(1);
+  return [
+    `索引 ${s.indexPath}`,
+    `  行数 ${s.rows}（語 ${s.words}）`,
+    `  大きさ ${s.bytes} バイト（${kib(s.bytes)} KiB）、gzip ${s.gzip} バイト（${kib(s.gzip)} KiB）`,
+    `  build-data の時間 ${(s.elapsedMs / 1000).toFixed(2)} 秒、書いたファイル ${s.written}（索引と manifest のうち中身が変わったもの）、${formatRemoved(s.removal)}`,
+    `manifest ${s.manifestPath}`,
+  ];
+}
