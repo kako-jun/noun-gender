@@ -19,7 +19,9 @@ import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import type { TestContext } from "node:test";
+import { buildIndex, checkWords, loadWords } from "../lib/build-index.ts";
 import type { LoadedWord } from "../lib/build-index.ts";
+import type { IndexFile } from "../../src/lib/search-index.ts";
 
 /** リポジトリの根 */
 export const ROOT = resolve(import.meta.dirname, "..", "..");
@@ -338,4 +340,80 @@ export function readNormalizeTable(): { input: string; expected: string }[] & { 
   }
   pairs.tableRows = rows;
   return pairs;
+}
+
+// ---- 索引の表のテスト（index-table.test.ts・data.test.ts）の fixture ----
+
+/**
+ * 例の8語に足す12語（PR 5 のテスト設計の fixture）。性の符号を書いていない訳は無い。
+ * annoyance（ウムラウト）・fir（ё）・year と anus（並べ方の (4)）・bench（(2) 英語が訳語より先）・banker（(3)）・
+ * ice-cream・ice2・ice cream・icebox（ASCII 順と、表示と slug の違い）・black（間の空白）・
+ * pitch（代表が id 1 でない、同じ組の行、訳の無い意味）
+ */
+export function fixtureExtraWords(): Record<string, Json>[] {
+  return [
+    word("annoyance", { tr: { de: tr("Ärger", "m"), fr: tr("agacement", "m") } }),
+    word("fir", { tr: { ru: tr("ёлка", "f"), de: tr("Tanne", "f"), fr: tr("sapin", "m") } }),
+    word("year", { tr: { es: tr("año", "m"), pt: tr("ano", "m"), fr: tr("an", "m") } }),
+    word("anus", { tr: { es: tr("ano", "m"), it: tr("ano", "m") } }),
+    word("bench", { tr: { de: tr("Bank", "f"), fr: tr("banc", "m") } }),
+    word("banker", { tr: { fr: tr("banquier", "m") } }),
+    word("ice-cream", { tr: { fr: tr("glace", "f") } }),
+    word("ice2", { tr: { fr: tr("glaçon", "m") } }),
+    word("ice cream", { tr: { fr: tr("crème glacée", "f") } }),
+    word("icebox", { tr: { fr: tr("glacière", "f") } }),
+    word("black", { tr: { ru: tr("чёрный цвет", "m") } }),
+    word("pitch", {
+      rep: 2,
+      senses: [
+        sense(1, { tr: { fr: tr("terrain", "m") } }),
+        sense(2, { tr: { fr: tr("lancer", "m"), de: tr("Wurf", "m") } }),
+        sense(3, { tr: { fr: tr("terrain", "m"), de: tr("Spielfeld", "n") } }),
+        sense(4),
+      ],
+    }),
+  ];
+}
+
+/** 読み込んだ形の語から索引を作る（checkWords() に問題があれば投げる） */
+export function indexOfLoaded(ws: LoadedWord[]): IndexFile {
+  const r = checkWords(ws);
+  if (r.problems.length > 0) throw new Error(`fixture の語に問題がある: ${JSON.stringify(r.problems)}`);
+  return buildIndex(r.words);
+}
+
+/** 語の JSON から索引を作る */
+export function indexOfWords(ws: Json[]): IndexFile {
+  return indexOfLoaded(ws.map((w) => loaded(w)));
+}
+
+/** 例の8語と fixtureExtraWords() の12語の索引（24行・20 slug） */
+export function fixtureIndex(): IndexFile {
+  return indexOfLoaded([...examplesAsLoaded(), ...fixtureExtraWords().map((w) => loaded(w))]);
+}
+
+/** 本物の data/words/ の語ファイル（読み込んだ形） */
+export const REAL_WORDS_DIR = join(ROOT, "data", "words");
+let realLoaded: LoadedWord[] | undefined;
+let realIdx: IndexFile | undefined;
+
+/** 本物の data/words/ を読み込んだ形（1回だけ読む） */
+export function realWordsLoaded(): LoadedWord[] {
+  if (realLoaded === undefined) {
+    const r = loadWords(REAL_WORDS_DIR);
+    if (r.problems.length > 0) throw new Error(`data/words を読めない: ${JSON.stringify(r.problems.slice(0, 5))}`);
+    realLoaded = r.words;
+  }
+  return realLoaded;
+}
+
+/** 本物の data/words/ の索引（1回だけ作る。build-data.ts と同じ手順） */
+export function realIndex(): IndexFile {
+  if (realIdx === undefined) realIdx = indexOfLoaded(realWordsLoaded());
+  return realIdx;
+}
+
+/** カード（または行）を "slug#id" の並びにする */
+export function ids(cards: readonly { slug: string; id: number }[]): string[] {
+  return cards.map((c) => `${c.slug}#${c.id}`);
 }
