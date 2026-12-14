@@ -1,0 +1,58 @@
+{
+  "en": "dead",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "People who have died",
+      "example_en": "The dead of night is always the quietest time in the city.",
+      "tr": {
+        "fr": {
+          "word": "morts",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tote",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "es": {
+          "word": "difunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "morti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mortos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мёртвые",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موتى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मृतक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the period of coldest, darkest, or most silent time"
+  ],
+  "retired": []
+}

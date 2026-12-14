@@ -1,0 +1,58 @@
+{
+  "en": "refuge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A condition of being safe or sheltered from pursuit, danger, or trouble",
+      "example_en": "The mountain refuge was a condition of being safe providing shelter during terrible storm.",
+      "tr": {
+        "fr": {
+          "word": "refuge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zuflucht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "refugio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rifugio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "refúgio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "убежище",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملاذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शरण",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place providing shelter or protection"
+  ],
+  "retired": []
+}

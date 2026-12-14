@@ -1,0 +1,56 @@
+{
+  "en": "loan",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing that is borrowed, especially a sum of money expected to be paid back with interest",
+      "example_en": "The substantial student loan from the bank helped finance four years of expensive college education costs.",
+      "tr": {
+        "fr": {
+          "word": "prêt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Darlehen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "préstamo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prestito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empréstimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ссуда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऋण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

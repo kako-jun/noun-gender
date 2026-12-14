@@ -1,0 +1,55 @@
+{
+  "en": "trout",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Freshwater fish",
+      "tr": {
+        "fr": {
+          "word": "truite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Forelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trucha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "truta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "форель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سمك السلمون المرقط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ट्राउट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "rehabilitation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of restoring someone to health or normal life through training and therapy",
+      "example_en": "The drug rehabilitation was the action of restoring someone to health restoring healthy lifestyle.",
+      "tr": {
+        "fr": {
+          "word": "réhabilitation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rehabilitation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rehabilitación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riabilitazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reabilitação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "реабилитация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعادة تأهيل",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुनर्वास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "restoration of reputation"
+  ],
+  "retired": []
+}

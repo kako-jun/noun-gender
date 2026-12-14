@@ -1,0 +1,59 @@
+{
+  "en": "grain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Seeds from cereal plants such as wheat or corn",
+      "example_en": "Whole grain bread provides essential nutrients, fiber, and sustained energy for active healthy lifestyles.",
+      "tr": {
+        "fr": {
+          "word": "grain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Getreide",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "grano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зерно",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनाज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small hard particle of a substance",
+    "the smallest unit of weight"
+  ],
+  "retired": []
+}

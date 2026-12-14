@@ -1,0 +1,55 @@
+{
+  "en": "bush",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Shrub",
+      "tr": {
+        "fr": {
+          "word": "buisson",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Busch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arbusto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cespuglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arbusto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "куст",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شجيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झाड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

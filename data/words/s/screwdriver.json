@@ -1,0 +1,56 @@
+{
+  "en": "screwdriver",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tool with a flattened or cross-shaped tip that fits into the head of a screw to turn it",
+      "example_en": "The Phillips screwdriver was a tool with cross-shaped tip tightening computer case screws.",
+      "tr": {
+        "fr": {
+          "word": "tournevis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schraubenzieher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "destornillador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cacciavite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chave de fenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отвёртка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مفك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेचकस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

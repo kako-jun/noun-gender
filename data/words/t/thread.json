@@ -1,0 +1,55 @@
+{
+  "en": "thread",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "String",
+      "tr": {
+        "fr": {
+          "word": "fil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Faden",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "filo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "linha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нить",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خيط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धागा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

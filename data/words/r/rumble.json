@@ -1,0 +1,59 @@
+{
+  "en": "rumble",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A continuous deep resonant sound",
+      "example_en": "The thunder rumble was a continuous deep resonant sound warning of approaching storm.",
+      "tr": {
+        "fr": {
+          "word": "grondement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grollen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estruendo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rombo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estrondo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грохот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دمدمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गड़गड़ाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a street fight between gangs",
+    "to make a deep resonant sound"
+  ],
+  "retired": []
+}

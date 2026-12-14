@@ -1,0 +1,58 @@
+{
+  "en": "prowl",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of prowling",
+      "example_en": "The leopard's silent prowl through the tall grass ended when it spotted potential prey near the waterhole.",
+      "tr": {
+        "fr": {
+          "word": "rôdage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Streifzug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "merodeo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aggirarsi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ronda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рыскание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تجوال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घात",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of moving about restlessly and stealthily, especially in search of prey"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "agenda",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A list of items to be discussed at a formal meeting",
+      "example_en": "The meeting agenda outlined twelve specific items requiring discussion and decision by the committee.",
+      "tr": {
+        "fr": {
+          "word": "ordre du jour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tagesordnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "agenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "agenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "повестка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جدول أعمال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यसूची",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an underlying intention or motive"
+  ],
+  "retired": []
+}

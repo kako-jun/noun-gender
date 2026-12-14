@@ -1,0 +1,58 @@
+{
+  "en": "outcry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An exclamation or shout",
+      "example_en": "The sudden loud outcry from the crowd startled everyone in the peaceful neighborhood that evening.",
+      "tr": {
+        "fr": {
+          "word": "tollé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufschrei",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "clamor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "protesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "protesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शोर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a strong expression of public disapproval or anger"
+  ],
+  "retired": []
+}

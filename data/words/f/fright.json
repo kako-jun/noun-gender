@@ -1,0 +1,56 @@
+{
+  "en": "fright",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden intense feeling of fear",
+      "example_en": "The horror movie gave the audience a sudden fright with unexpected scary scenes.",
+      "tr": {
+        "fr": {
+          "word": "frayeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schreck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "susto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spavento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "susto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "испуг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فزع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

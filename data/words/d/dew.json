@@ -1,0 +1,56 @@
+{
+  "en": "dew",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Tiny drops of water that form on cool surfaces at night when atmospheric vapor condenses",
+      "example_en": "Morning dew glistened beautifully on grass blades in sunlight after the night.",
+      "tr": {
+        "fr": {
+          "word": "rosée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rocío",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rugiada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "orvalho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "роса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ندى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ओस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

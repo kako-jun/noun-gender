@@ -1,0 +1,56 @@
+{
+  "en": "murder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The unlawful premeditated killing of one human being by another",
+      "example_en": "The mysterious unsolved murder case puzzled experienced detectives for many frustrating years.",
+      "tr": {
+        "fr": {
+          "word": "meurtre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asesinato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "omicidio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assassinato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "убийство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قتل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हत्या",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

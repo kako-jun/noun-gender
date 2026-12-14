@@ -1,0 +1,55 @@
+{
+  "en": "breast",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Chest",
+      "tr": {
+        "fr": {
+          "word": "poitrine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brust",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pecho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "petto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грудь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صدر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छाती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

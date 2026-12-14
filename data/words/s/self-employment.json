@@ -1,0 +1,56 @@
+{
+  "en": "self-employment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of working for oneself as a freelance or the owner of a business rather than for an employer",
+      "example_en": "Successful self-employment requires strong discipline, financial planning skills, and the ability to manage time effectively and independently.",
+      "tr": {
+        "fr": {
+          "word": "travail indépendant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Selbstständigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "autoempleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lavoro autonomo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "autoemprego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "самозанятость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمل حر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वरोजगार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

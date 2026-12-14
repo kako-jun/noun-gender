@@ -1,0 +1,56 @@
+{
+  "en": "donkey",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A domesticated hoofed mammal related to the horse with long ears and a braying call",
+      "example_en": "The sure-footed donkey carried supplies up steep mountain paths safely every day.",
+      "tr": {
+        "fr": {
+          "word": "âne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Esel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "burro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "asino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "burro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осел",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حمار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गधा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

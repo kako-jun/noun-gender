@@ -1,0 +1,57 @@
+{
+  "en": "german",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "German",
+      "gloss_en": "A native or inhabitant of Germany, or a person of descent from Germany",
+      "example_en": "The German tourist spoke five languages fluently and helped translate for other visitors during the guided tour.",
+      "tr": {
+        "fr": {
+          "word": "Allemand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Deutsche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alemán",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tedesco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alemão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "немец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألماني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जर्मन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

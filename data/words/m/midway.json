@@ -1,0 +1,59 @@
+{
+  "en": "midway",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "In the middle of something",
+      "example_en": "They stopped at the midway point of their long journey to rest and have lunch.",
+      "tr": {
+        "fr": {
+          "word": "mi-chemin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Halbweg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "punto medio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "metà strada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "meio-caminho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "середина пути",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منتصف الطريق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मध्य मार्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the middle point of a journey",
+    "a place for sideshows at a fair"
+  ],
+  "retired": []
+}

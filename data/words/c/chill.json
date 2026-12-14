@@ -1,0 +1,55 @@
+{
+  "en": "chill",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Cold feeling",
+      "tr": {
+        "fr": {
+          "word": "froid",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kälte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "frío",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "freddo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "frio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "холод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ठंड",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

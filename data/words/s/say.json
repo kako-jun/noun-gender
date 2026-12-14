@@ -1,0 +1,58 @@
+{
+  "en": "say",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An opportunity to state one's opinion or feelings",
+      "example_en": "The final say was an opportunity to state opinion determining project direction completely.",
+      "tr": {
+        "fr": {
+          "word": "mot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mitspracherecht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "opinión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "palavra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слово",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "influence or authority in a decision"
+  ],
+  "retired": []
+}

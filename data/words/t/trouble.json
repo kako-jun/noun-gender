@@ -1,0 +1,55 @@
+{
+  "en": "trouble",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Problem",
+      "tr": {
+        "fr": {
+          "word": "problème",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Problem",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "problema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "problema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "problema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проблема",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشكلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समस्या",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

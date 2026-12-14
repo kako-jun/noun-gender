@@ -1,0 +1,58 @@
+{
+  "en": "appointment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An arrangement to meet someone at a particular time and place",
+      "example_en": "She scheduled a dental appointment for next Thursday afternoon at three o'clock.",
+      "tr": {
+        "fr": {
+          "word": "rendez-vous",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Termin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "appuntamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "compromisso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "встреча",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موعد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नियुक्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a job or position"
+  ],
+  "retired": []
+}

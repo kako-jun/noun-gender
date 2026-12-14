@@ -1,0 +1,59 @@
+{
+  "en": "pit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large hole in the ground",
+      "example_en": "The archeological pit revealed ancient artifacts and pottery fragments from Bronze Age civilization.",
+      "tr": {
+        "fr": {
+          "word": "fosse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grube",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "foso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fossa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fosso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "яма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حفرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गड्ढा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the hard stone of fruits such as cherry or peach",
+    "an area for orchestra in theater"
+  ],
+  "retired": []
+}

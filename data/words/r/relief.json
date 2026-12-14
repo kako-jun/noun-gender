@@ -1,0 +1,58 @@
+{
+  "en": "relief",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of reassurance and relaxation following release from anxiety or distress",
+      "example_en": "The immediate relief was a feeling of reassurance following release from anxiety after surgery.",
+      "tr": {
+        "fr": {
+          "word": "soulagement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erleichterung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alivio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sollievo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alívio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "облегчение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राहत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "assistance given to those in need"
+  ],
+  "retired": []
+}

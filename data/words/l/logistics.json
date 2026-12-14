@@ -1,0 +1,56 @@
+{
+  "en": "logistics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The detailed coordination of a complex operation involving many people, facilities, or supplies",
+      "example_en": "Military logistics coordinates supplies, equipment, and personnel across multiple combat zones with precision and careful planning.",
+      "tr": {
+        "fr": {
+          "word": "logistique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Logistik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "logística",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "logistica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "logística",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "логистика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لوجستيات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रसद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

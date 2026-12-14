@@ -1,0 +1,58 @@
+{
+  "en": "packing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of placing items into containers",
+      "example_en": "The packing of moving boxes took several days before the family relocated to their new home.",
+      "tr": {
+        "fr": {
+          "word": "emballage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verpackung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "embalaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "imballaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "embalagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "упаковка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعبئة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैकिंग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "material used to protect packed goods or make a watertight seal"
+  ],
+  "retired": []
+}

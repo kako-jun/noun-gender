@@ -1,0 +1,56 @@
+{
+  "en": "fort",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fortified building or strategic position",
+      "example_en": "The historic coastal fort defended against enemy naval attacks for centuries successfully.",
+      "tr": {
+        "fr": {
+          "word": "fort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fort",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fuerte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "forte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fortaleza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "форт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حصن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

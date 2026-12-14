@@ -1,0 +1,58 @@
+{
+  "en": "remnant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small remaining quantity of something",
+      "example_en": "The fabric remnant was a small remaining quantity of something creating beautiful patchwork.",
+      "tr": {
+        "fr": {
+          "word": "reste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überbleibsel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "remanente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "residuo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "remanescente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "остаток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بقية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवशिष्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a piece of cloth left when the greater part has been used"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "southwest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The direction toward the point of the horizon midway between south and west",
+      "example_en": "The desert southwest is characterized by hot dry summers and mild winters with minimal rainfall.",
+      "tr": {
+        "fr": {
+          "word": "sud-ouest",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Südwesten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suroeste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sudovest",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sudoeste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "юго-запад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنوب غرب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दक्षिण-पश्चिम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the southwestern part of a country or region"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "noodle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strip, ring, or tube of pasta or similar dough, typically made with egg",
+      "example_en": "The rice noodle absorbed the flavorful soup perfectly during cooking.",
+      "tr": {
+        "fr": {
+          "word": "nouille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nudel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fideo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tagliatella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "macarrão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лапша",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نودلز",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नूडल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "monday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Monday",
+      "gloss_en": "The day of the week following Sunday and preceding Tuesday",
+      "example_en": "Every Monday morning brought fresh new opportunities and exciting challenges for the upcoming week.",
+      "tr": {
+        "fr": {
+          "word": "lundi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Montag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lunes",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lunedì",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "segunda-feira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "понедельник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "الاثنين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सोमवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

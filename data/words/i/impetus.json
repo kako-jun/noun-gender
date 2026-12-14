@@ -1,0 +1,58 @@
+{
+  "en": "impetus",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The force or energy with which a body moves",
+      "example_en": "The impetus of the rolling boulder increased dramatically as it gained speed down the steep hillside.",
+      "tr": {
+        "fr": {
+          "word": "élan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anstoß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ímpetu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "impulso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ímpeto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "импульс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زخم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that makes a process or activity happen"
+  ],
+  "retired": []
+}

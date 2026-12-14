@@ -1,0 +1,55 @@
+{
+  "en": "cloth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fabric",
+      "tr": {
+        "fr": {
+          "word": "tissu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tuch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stoffa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ткань",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قماش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कपड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

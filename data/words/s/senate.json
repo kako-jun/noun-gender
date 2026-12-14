@@ -1,0 +1,56 @@
+{
+  "en": "senate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Any of various legislative or governing bodies, in particular the smaller upper assembly in some bicameral legislatures",
+      "example_en": "The state senate passed important legislation protecting endangered wildlife habitats from commercial development and exploitation pressures.",
+      "tr": {
+        "fr": {
+          "word": "sénat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Senat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "senado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "senato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "senado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сенат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجلس شيوخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीनेट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

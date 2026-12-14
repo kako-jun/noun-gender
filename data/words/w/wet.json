@@ -1,0 +1,55 @@
+{
+  "en": "wet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Wetness",
+      "tr": {
+        "fr": {
+          "word": "humidité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nässe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "humedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "umidità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "umidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "влажность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رطوبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नमी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

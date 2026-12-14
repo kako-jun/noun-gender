@@ -1,0 +1,58 @@
+{
+  "en": "don",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A Spanish title prefixed to a male forename",
+      "example_en": "The respected don taught classical literature courses at university for many years.",
+      "tr": {
+        "fr": {
+          "word": "don",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Don",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "don",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "don",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dom",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डॉन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a university teacher, especially at Oxford or Cambridge"
+  ],
+  "retired": []
+}

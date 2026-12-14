@@ -1,0 +1,56 @@
+{
+  "en": "smile",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pleased, kind, or amused facial expression, typically with the corners of the mouth turned up",
+      "example_en": "The genuine smile on her face indicated true happiness and contentment with life.",
+      "tr": {
+        "fr": {
+          "word": "sourire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lächeln",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sonrisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sorriso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sorriso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "улыбка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ابتسامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुस्कान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "work",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Job",
+      "tr": {
+        "fr": {
+          "word": "travail",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trabajo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lavoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trabalho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "работа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "काम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

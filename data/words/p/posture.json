@@ -1,0 +1,58 @@
+{
+  "en": "posture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The position in which someone holds their body when standing or sitting",
+      "example_en": "Good posture prevents back pain and improves confidence in professional settings.",
+      "tr": {
+        "fr": {
+          "word": "posture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haltung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "postura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "postura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "postura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осанка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وضعية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुद्रा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a particular approach or attitude"
+  ],
+  "retired": []
+}

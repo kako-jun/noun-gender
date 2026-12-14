@@ -1,0 +1,58 @@
+{
+  "en": "puncture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small hole in a tire resulting in an escape of air",
+      "example_en": "The tire puncture caused a slow leak that completely deflated the vehicle within thirty minutes on the highway.",
+      "tr": {
+        "fr": {
+          "word": "crevaison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reifenpanne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pinchazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "foratura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "furo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прокол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثقب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पंचर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small hole made by a sharp object"
+  ],
+  "retired": []
+}

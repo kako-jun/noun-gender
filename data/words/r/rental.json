@@ -1,0 +1,59 @@
+{
+  "en": "rental",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of renting something",
+      "example_en": "The car rental was the action of renting something providing vacation transportation convenience today.",
+      "tr": {
+        "fr": {
+          "word": "location",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vermietung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alquiler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "noleggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aluguel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прокат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيجار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किराया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an amount paid or received as rent",
+    "something available to be rented"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "policy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A course or principle of action adopted or proposed by a government, party, business, or individual",
+      "example_en": "The new policy was a course of action adopted by government to address concerns.",
+      "tr": {
+        "fr": {
+          "word": "politique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Politik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "política",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "politica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "política",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "политика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سياسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नीति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

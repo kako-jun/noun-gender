@@ -1,0 +1,58 @@
+{
+  "en": "notebook",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small book with blank pages for writing notes",
+      "example_en": "The leather notebook contained valuable research observations from field studies.",
+      "tr": {
+        "fr": {
+          "word": "cahier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Notizbuch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuaderno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quaderno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caderno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "блокнот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دفتر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नोटबुक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a portable computer"
+  ],
+  "retired": []
+}

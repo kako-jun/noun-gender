@@ -1,0 +1,56 @@
+{
+  "en": "employee",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person employed for wages or salary, especially at non-executive level",
+      "example_en": "The dedicated employee received recognition for outstanding performance and loyalty.",
+      "tr": {
+        "fr": {
+          "word": "employé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeitnehmer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empleado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dipendente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empregado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "работник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موظف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कर्मचारी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

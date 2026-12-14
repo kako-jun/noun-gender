@@ -1,0 +1,55 @@
+{
+  "en": "while",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "During the time",
+      "tr": {
+        "fr": {
+          "word": "moment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "periodo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "momento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "промежуток времени",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवधि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

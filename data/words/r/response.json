@@ -1,0 +1,59 @@
+{
+  "en": "response",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A verbal or written answer",
+      "example_en": "The quick response was a verbal answer preventing emergency situation escalation effectively immediately.",
+      "tr": {
+        "fr": {
+          "word": "réponse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reaktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "respuesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risposta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resposta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ответ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استجابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिक्रिया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a reaction to something",
+    "something done as a reaction or reply"
+  ],
+  "retired": []
+}

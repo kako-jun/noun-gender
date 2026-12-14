@@ -1,0 +1,58 @@
+{
+  "en": "diamond",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A precious stone consisting of clear crystallized carbon",
+      "example_en": "The sparkling diamond caught light and reflected it beautifully on her hand.",
+      "tr": {
+        "fr": {
+          "word": "diamant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diamant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diamante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diamante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "diamante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "алмаз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ماس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हीरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a figure with four equal straight sides"
+  ],
+  "retired": []
+}

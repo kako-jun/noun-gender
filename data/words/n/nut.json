@@ -1,0 +1,58 @@
+{
+  "en": "nut",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fruit consisting of a hard shell around an edible kernel",
+      "example_en": "The walnut nut provided healthy omega-3 fats and essential nutrients.",
+      "tr": {
+        "fr": {
+          "word": "noix",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nuss",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nuez",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "noce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "noz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "орех",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جوزة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अखरोट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small flat piece of metal with a threaded hole"
+  ],
+  "retired": []
+}

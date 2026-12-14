@@ -1,0 +1,56 @@
+{
+  "en": "invasion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An instance of invading a country or region with an armed force",
+      "example_en": "The military invasion violated international law and sparked global diplomatic crisis immediately.",
+      "tr": {
+        "fr": {
+          "word": "invasion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Invasion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "invasión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "invasione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "invasão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вторжение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غزو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आक्रमण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

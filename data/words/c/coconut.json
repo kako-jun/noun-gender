@@ -1,0 +1,55 @@
+{
+  "en": "coconut",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Tropical fruit",
+      "tr": {
+        "fr": {
+          "word": "noix",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kokosnuss",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "coco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cocco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кокос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جوز هند",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नारियल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "harassment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Aggressive pressure or intimidation",
+      "example_en": "The repeated harassment from unknown callers prompted her to file a formal complaint with local law enforcement authorities.",
+      "tr": {
+        "fr": {
+          "word": "harcèlement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Belästigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acoso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "molestia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assédio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "домогательство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مضايقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्पीड़न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the act of tormenting by continued persistent attacks"
+  ],
+  "retired": []
+}

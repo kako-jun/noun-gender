@@ -1,0 +1,59 @@
+{
+  "en": "resolution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A firm decision to do or not do something",
+      "example_en": "The New Year resolution was a firm decision to do something focusing on health.",
+      "tr": {
+        "fr": {
+          "word": "résolution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beschluss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resolución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risoluzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resolução",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "решение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संकल्प",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the quality of being determined",
+    "formal expression of opinion"
+  ],
+  "retired": []
+}

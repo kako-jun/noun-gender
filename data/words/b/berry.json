@@ -1,0 +1,58 @@
+{
+  "en": "berry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small roundish juicy fruit without a stone",
+      "example_en": "The wild berry growing along the trail makes delicious jam when properly cooked and sweetened.",
+      "tr": {
+        "fr": {
+          "word": "baie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "baya",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bacca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fruta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ягода",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the small fruit of certain plants"
+  ],
+  "retired": []
+}

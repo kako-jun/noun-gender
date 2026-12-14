@@ -1,0 +1,58 @@
+{
+  "en": "saving",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of keeping money aside for future use",
+      "example_en": "The regular saving was the action of keeping money aside accumulating substantial retirement fund.",
+      "tr": {
+        "fr": {
+          "word": "épargne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ersparnis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ahorro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risparmio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "economia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сбережение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توفير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बचत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an economy of or reduction in cost or expenditure"
+  ],
+  "retired": []
+}

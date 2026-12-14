@@ -1,0 +1,58 @@
+{
+  "en": "phantom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A ghost or apparition",
+      "example_en": "The mysterious phantom was a ghost having no substantial existence but appearing quite real.",
+      "tr": {
+        "fr": {
+          "word": "fantôme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Phantom",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fantasma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fantasma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fantasma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "призрак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شبح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रेत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something having no substantial existence but appearing to be real"
+  ],
+  "retired": []
+}

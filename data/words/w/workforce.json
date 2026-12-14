@@ -1,0 +1,55 @@
+{
+  "en": "workforce",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Group of workers",
+      "tr": {
+        "fr": {
+          "word": "main-d'œuvre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Belegschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fuerza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "forza lavoro",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "força",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рабочая сила",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قوة عمل",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यबल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

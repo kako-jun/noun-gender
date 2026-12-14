@@ -1,0 +1,56 @@
+{
+  "en": "iron",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strong, hard magnetic silvery-gray metal, the chemical element of atomic number 26",
+      "example_en": "The strong iron gate protected the entrance to the historic estate grounds.",
+      "tr": {
+        "fr": {
+          "word": "fer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eisen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hierro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ferro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ferro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "железо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حديد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लोहा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

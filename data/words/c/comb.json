@@ -1,0 +1,55 @@
+{
+  "en": "comb",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Toothed device for hair",
+      "tr": {
+        "fr": {
+          "word": "peigne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kamm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "peine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pettine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расчёска",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंघी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

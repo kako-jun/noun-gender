@@ -1,0 +1,56 @@
+{
+  "en": "farmland",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Land used for farming",
+      "example_en": "The fertile farmland produced abundant crop yields year after year without depletion.",
+      "tr": {
+        "fr": {
+          "word": "terre agricole",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ackerland",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tierra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "terreno agricolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lavoura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сельскохозяйственная земля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرض زراعية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कृषि भूमि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

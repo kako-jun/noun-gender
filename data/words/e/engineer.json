@@ -1,0 +1,56 @@
+{
+  "en": "engineer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who designs, builds, or maintains engines, machines, or public works",
+      "example_en": "The software engineer developed innovative applications for mobile device users worldwide.",
+      "tr": {
+        "fr": {
+          "word": "ingénieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ingenieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ingeniero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ingegnere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "engenheiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инженер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهندس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभियंता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

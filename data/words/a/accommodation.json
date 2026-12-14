@@ -1,0 +1,58 @@
+{
+  "en": "accommodation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A room, group of rooms, or building in which someone may live or stay",
+      "example_en": "The hotel accommodation features spacious rooms with spectacular ocean views from every balcony.",
+      "tr": {
+        "fr": {
+          "word": "logement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unterkunft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alojamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alloggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acomodação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жильё",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إقامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "provision of lodging"
+  ],
+  "retired": []
+}

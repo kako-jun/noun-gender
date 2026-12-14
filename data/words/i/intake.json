@@ -1,0 +1,58 @@
+{
+  "en": "intake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An amount of food, air, or another substance taken into the body",
+      "example_en": "The nutritionist recommended increasing daily protein intake to support muscle recovery after intense exercise training sessions.",
+      "tr": {
+        "fr": {
+          "word": "admission",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufnahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "admisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assunzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "admissão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "потребление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدخول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सेवन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an opening through which something is taken in"
+  ],
+  "retired": []
+}

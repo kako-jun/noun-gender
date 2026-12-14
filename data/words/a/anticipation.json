@@ -1,0 +1,58 @@
+{
+  "en": "anticipation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of anticipating something",
+      "example_en": "The anticipation before opening birthday presents made the children almost too excited to sleep.",
+      "tr": {
+        "fr": {
+          "word": "anticipation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorfreude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anticipación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anticipazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "antecipação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предвкушение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترقب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रत्याशा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "expectation or prediction"
+  ],
+  "retired": []
+}

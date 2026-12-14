@@ -1,0 +1,58 @@
+{
+  "en": "apex",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The top or highest part of something, especially one forming a point",
+      "example_en": "Reaching the apex of Mount Everest requires months of preparation and exceptional physical conditioning.",
+      "tr": {
+        "fr": {
+          "word": "sommet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spitze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ápice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "apice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ápice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вершина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिखर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the climax or culmination"
+  ],
+  "retired": []
+}

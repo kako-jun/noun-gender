@@ -1,0 +1,58 @@
+{
+  "en": "blossom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flower or mass of flowers on a tree or bush",
+      "example_en": "The apple blossom attracts bees and other pollinators essential for successful fruit production.",
+      "tr": {
+        "fr": {
+          "word": "fleur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blüte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "floración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fiore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "flor",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زهر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुष्प",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state or period of flowering"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "van",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Vehicle for transport",
+      "tr": {
+        "fr": {
+          "word": "camionnette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lieferwagen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "furgoneta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "furgone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "van",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фургон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شاحنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वैन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

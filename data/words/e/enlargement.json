@@ -1,0 +1,58 @@
+{
+  "en": "enlargement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or state of enlarging or being enlarged",
+      "example_en": "The photograph enlargement revealed previously unnoticed details in the background scene.",
+      "tr": {
+        "fr": {
+          "word": "agrandissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vergrößerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ampliación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ingrandimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ampliação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "увеличение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تكبير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विस्तार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a photograph that is larger than the negative or than a previous print"
+  ],
+  "retired": []
+}

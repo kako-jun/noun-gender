@@ -1,0 +1,58 @@
+{
+  "en": "decree",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An official order issued by a legal authority",
+      "example_en": "The royal decree established important new taxation policies immediately throughout the kingdom.",
+      "tr": {
+        "fr": {
+          "word": "décret",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erlass",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "decreto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "decreto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "decreto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "указ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرسوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फ़रमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a judgment or decision of certain courts"
+  ],
+  "retired": []
+}

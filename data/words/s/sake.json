@@ -1,0 +1,59 @@
+{
+  "en": "sake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "For the purpose of something",
+      "example_en": "The argument for sake of clarity was for the purpose of understanding the complex issue.",
+      "tr": {
+        "fr": {
+          "word": "but",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zweck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "propósito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scopo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bem",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غاية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रयोजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "in the interest of something or someone",
+    "a Japanese alcoholic drink made from rice"
+  ],
+  "retired": []
+}

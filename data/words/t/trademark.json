@@ -1,0 +1,55 @@
+{
+  "en": "trademark",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Brand identifier",
+      "tr": {
+        "fr": {
+          "word": "marque",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Handelsmarke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "marca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marchio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "marca registrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "товарный знак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علامة تجارية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ट्रेडमार्क",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

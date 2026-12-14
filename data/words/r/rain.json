@@ -1,0 +1,56 @@
+{
+  "en": "rain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Moisture condensed from the atmosphere that falls visibly in separate drops to the earth's surface",
+      "example_en": "The summer rain was moisture condensed from atmosphere falling visibly in separate drops.",
+      "tr": {
+        "fr": {
+          "word": "pluie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Regen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lluvia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pioggia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chuva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дождь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مطر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बारिश",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

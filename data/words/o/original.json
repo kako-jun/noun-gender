@@ -1,0 +1,58 @@
+{
+  "en": "original",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The earliest form of something, from which copies may be made",
+      "example_en": "The museum displayed the original painting, which is the earliest form from which copies were made.",
+      "tr": {
+        "fr": {
+          "word": "original",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Original",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "original",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "originale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "original",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оригинал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أصل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something serving as a model for imitations"
+  ],
+  "retired": []
+}

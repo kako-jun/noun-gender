@@ -1,0 +1,59 @@
+{
+  "en": "twenty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The cardinal number equal to the product of two and ten",
+      "example_en": "The recipe calls for twenty cardinal number equal to the product ingredients.",
+      "tr": {
+        "fr": {
+          "word": "vingt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zwanzig",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "veinte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "venti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vinte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "двадцать",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عشرون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बीस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a score",
+    "a set of this many items"
+  ],
+  "retired": []
+}

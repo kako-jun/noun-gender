@@ -1,0 +1,56 @@
+{
+  "en": "pump",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mechanical device using suction or pressure to raise or move liquids, compress gases, or force air into objects",
+      "example_en": "The water pump irrigated agricultural fields during drought seasons, saving valuable crops.",
+      "tr": {
+        "fr": {
+          "word": "pompe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pumpe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bomba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pompa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bomba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "насос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مضخة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पंप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "tobacco",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Plant used for smoking",
+      "tr": {
+        "fr": {
+          "word": "tabac",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tabak",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tabaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tabacco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tabaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "табак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تبغ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तंबाकू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

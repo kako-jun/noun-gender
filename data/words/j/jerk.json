@@ -1,0 +1,58 @@
+{
+  "en": "jerk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A quick sudden movement or pull",
+      "example_en": "The sudden jerk of the vehicle caused hot coffee to spill all over the dashboard.",
+      "tr": {
+        "fr": {
+          "word": "secousse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tirón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scossa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "solavanco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рывок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اهتزازة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झटका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an obnoxiously annoying or contemptible person"
+  ],
+  "retired": []
+}

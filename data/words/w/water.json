@@ -1,0 +1,55 @@
+{
+  "en": "water",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A colorless, transparent, odorless liquid that forms the seas, lakes, rivers, and rain and is the basis of the fluids of living organisms",
+      "tr": {
+        "fr": {
+          "word": "eau",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wasser",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "acqua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "água",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вода",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ماء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पानी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

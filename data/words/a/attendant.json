@@ -1,0 +1,58 @@
+{
+  "en": "attendant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person employed to provide service to the public",
+      "example_en": "The friendly flight attendant ensured all passengers received excellent service during the long journey.",
+      "tr": {
+        "fr": {
+          "word": "préposé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Begleiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asistente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "addetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atendente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обслуживающий",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرافق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिचारक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an assistant to an important person"
+  ],
+  "retired": []
+}

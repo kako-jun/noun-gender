@@ -1,0 +1,56 @@
+{
+  "en": "fork",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An implement with two or more prongs used for lifting food to the mouth or holding it when cutting",
+      "example_en": "The elegant silver fork gleamed on the formal dining table setting beside china plates.",
+      "tr": {
+        "fr": {
+          "word": "fourchette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gabel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tenedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "forchetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "garfo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вилка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شوكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कांटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

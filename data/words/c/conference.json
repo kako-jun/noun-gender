@@ -1,0 +1,55 @@
+{
+  "en": "conference",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Meeting",
+      "tr": {
+        "fr": {
+          "word": "conférence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Konferenz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conferencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conferenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conferência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "конференция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مؤتمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सम्मेलन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

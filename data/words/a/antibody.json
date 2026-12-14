@@ -1,0 +1,56 @@
+{
+  "en": "antibody",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A blood protein produced in response to and counteracting a specific antigen",
+      "example_en": "The antibody produced by the immune system specifically targets and neutralizes dangerous viral invaders.",
+      "tr": {
+        "fr": {
+          "word": "anticorps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Antikörper",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anticuerpo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anticorpo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anticorpo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "антитело",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جسم مضاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिरक्षी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "stink",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strong unpleasant smell",
+      "example_en": "The terrible stink from the garbage dump could be smelled from miles away downwind.",
+      "tr": {
+        "fr": {
+          "word": "puanteur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gestank",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "puzza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вонь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نتانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुर्गंध",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a stench"
+  ],
+  "retired": []
+}

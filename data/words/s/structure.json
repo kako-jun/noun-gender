@@ -1,0 +1,58 @@
+{
+  "en": "structure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The arrangement of and relations between the parts or elements of something complex",
+      "example_en": "The impressive steel structure of the bridge was designed to withstand earthquakes and high winds.",
+      "tr": {
+        "fr": {
+          "word": "structure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Struktur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estructura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "struttura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estrutura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "структура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هيكل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संरचना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a building or other object constructed from several parts"
+  ],
+  "retired": []
+}

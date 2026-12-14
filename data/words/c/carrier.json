@@ -1,0 +1,55 @@
+{
+  "en": "carrier",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Transporter",
+      "tr": {
+        "fr": {
+          "word": "transporteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Träger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "transportista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trasportatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "transportador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перевозчик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ناقل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वाहक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

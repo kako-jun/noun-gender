@@ -1,0 +1,56 @@
+{
+  "en": "money",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A current medium of exchange in the form of coins and banknotes",
+      "example_en": "Saving money consistently required strong discipline and extremely careful planning of all household expenses.",
+      "tr": {
+        "fr": {
+          "word": "argent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geld",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dinero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "denaro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dinheiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "деньги",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैसा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

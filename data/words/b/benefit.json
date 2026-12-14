@@ -1,0 +1,58 @@
+{
+  "en": "benefit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An advantage or profit gained from something",
+      "example_en": "The comprehensive health benefit package makes this an attractive employment opportunity for candidates.",
+      "tr": {
+        "fr": {
+          "word": "avantage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorteil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "beneficio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "beneficio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "benefício",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выгода",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فائدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लाभ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a payment made by the state or insurance scheme"
+  ],
+  "retired": []
+}

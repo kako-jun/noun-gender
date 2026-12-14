@@ -1,0 +1,55 @@
+{
+  "en": "wartime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Period during war",
+      "tr": {
+        "fr": {
+          "word": "temps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kriegszeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tiempos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tempo di guerra",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tempo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "военное время",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زمن حرب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "युद्धकाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

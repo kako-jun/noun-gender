@@ -1,0 +1,58 @@
+{
+  "en": "squadron",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An operational unit in an air force consisting of two or more flights of aircraft",
+      "example_en": "The fighter jet squadron conducted training exercises over the ocean every week for pilot readiness.",
+      "tr": {
+        "fr": {
+          "word": "escadron",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Staffel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escuadrón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "squadrone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esquadrão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "эскадрилья",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्क्वाड्रन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a principal division of an armored or cavalry regiment"
+  ],
+  "retired": []
+}

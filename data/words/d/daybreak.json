@@ -1,0 +1,58 @@
+{
+  "en": "daybreak",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time in the morning when daylight first appears",
+      "example_en": "Quiet daybreak brought peaceful stillness to the sleeping town before sunrise today.",
+      "tr": {
+        "fr": {
+          "word": "point du jour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tagesanbruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amanhecer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рассвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بزوغ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रभात",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "dawn or sunrise"
+  ],
+  "retired": []
+}

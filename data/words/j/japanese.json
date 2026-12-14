@@ -1,0 +1,59 @@
+{
+  "en": "japanese",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Japanese",
+      "gloss_en": "A native or national of Japan",
+      "example_en": "Learning Japanese language and culture required years of dedication and consistent daily practice.",
+      "tr": {
+        "fr": {
+          "word": "japonais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Japaner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "japonés",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giapponese",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "japonês",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "японец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ياباني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जापानी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the language spoken in Japan"
+  ],
+  "retired": []
+}

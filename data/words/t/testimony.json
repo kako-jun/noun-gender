@@ -1,0 +1,58 @@
+{
+  "en": "testimony",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A formal written or spoken statement, especially one given in a court of law",
+      "example_en": "The witness testimony provided crucial evidence that helped the jury reach a guilty verdict.",
+      "tr": {
+        "fr": {
+          "word": "témoignage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeugnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "testimonio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "testimonianza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "testemunho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "показание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شهادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गवाही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "evidence or proof of something"
+  ],
+  "retired": []
+}

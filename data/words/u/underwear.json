@@ -1,0 +1,55 @@
+{
+  "en": "underwear",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Clothing worn under other clothes",
+      "tr": {
+        "fr": {
+          "word": "sous-vêtement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unterwäsche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ropa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "biancheria intima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "roupa íntima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нижнее бельё",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملابس داخلية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंतर्वस्त्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

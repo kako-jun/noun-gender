@@ -1,0 +1,58 @@
+{
+  "en": "simmer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state or temperature just below boiling point",
+      "example_en": "The chef recommended reducing the sauce to a gentle simmer for maximum flavor development.",
+      "tr": {
+        "fr": {
+          "word": "frémissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Köcheln",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cocción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sobbollimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fervura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кипение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غليان خفيف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उबाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a state of barely suppressed anger or laughter"
+  ],
+  "retired": []
+}

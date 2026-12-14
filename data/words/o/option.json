@@ -1,0 +1,58 @@
+{
+  "en": "option",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing that is or may be chosen",
+      "example_en": "The best option among available choices required extremely careful consideration before deciding.",
+      "tr": {
+        "fr": {
+          "word": "option",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Option",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "opción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "opzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "opção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вариант",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خيار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विकल्प",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the freedom or ability to choose"
+  ],
+  "retired": []
+}

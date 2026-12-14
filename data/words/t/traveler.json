@@ -1,0 +1,55 @@
+{
+  "en": "traveler",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person who travels",
+      "tr": {
+        "fr": {
+          "word": "voyageur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reisender",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "viajero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "viaggiatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "viajante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "путешественник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسافر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "यात्री",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

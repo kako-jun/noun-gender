@@ -1,0 +1,56 @@
+{
+  "en": "llama",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A domesticated South American pack animal of the camel family, with woolly fleece and long neck",
+      "example_en": "The Andean llama carries heavy supplies through difficult mountain terrain efficiently without complaint.",
+      "tr": {
+        "fr": {
+          "word": "lama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lama",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "llama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lhama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лама",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لاما",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लामा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

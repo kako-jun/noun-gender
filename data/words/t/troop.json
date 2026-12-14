@@ -1,0 +1,55 @@
+{
+  "en": "troop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Group of soldiers",
+      "tr": {
+        "fr": {
+          "word": "troupe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Truppe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tropa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "truppa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tropa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отряд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टुकड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

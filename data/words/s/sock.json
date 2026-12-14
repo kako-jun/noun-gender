@@ -1,0 +1,56 @@
+{
+  "en": "sock",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A garment for the foot and lower part of the leg, typically knitted from wool, cotton, or nylon",
+      "example_en": "The warm woolen sock kept his foot comfortable during the cold winter hiking expedition.",
+      "tr": {
+        "fr": {
+          "word": "chaussette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Socke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calcetín",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calzino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "meia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "носок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جورب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मोज़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

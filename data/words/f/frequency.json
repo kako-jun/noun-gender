@@ -1,0 +1,56 @@
+{
+  "en": "frequency",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The rate at which something occurs or is repeated over a particular period of time or in a given sample",
+      "example_en": "The radio broadcast frequency provided clear signal transmission throughout the metropolitan region.",
+      "tr": {
+        "fr": {
+          "word": "fréquence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Häufigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "frecuencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frequenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "frequência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "частота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تردد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवृत्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

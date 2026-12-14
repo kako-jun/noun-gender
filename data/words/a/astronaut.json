@@ -1,0 +1,58 @@
+{
+  "en": "astronaut",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is trained to travel in a spacecraft",
+      "example_en": "The experienced astronaut spent six months conducting scientific experiments aboard the international space station.",
+      "tr": {
+        "fr": {
+          "word": "astronaute",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Astronaut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "astronauta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "astronauta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "astronauta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "космонавт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رائد فضاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंतरिक्ष यात्री",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a space traveler"
+  ],
+  "retired": []
+}

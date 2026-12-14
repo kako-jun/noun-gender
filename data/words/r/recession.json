@@ -1,0 +1,56 @@
+{
+  "en": "recession",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A period of temporary economic decline during which trade and industrial activity are reduced",
+      "example_en": "The economic recession was a period of temporary decline affecting employment rates nationwide severely.",
+      "tr": {
+        "fr": {
+          "word": "récession",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rezession",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recesión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "recessione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recessão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рецессия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ركود",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंदी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

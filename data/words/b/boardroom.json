@@ -1,0 +1,56 @@
+{
+  "en": "boardroom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A room in which a board of directors regularly meets",
+      "example_en": "The executive boardroom features a long mahogany table and comfortable leather chairs.",
+      "tr": {
+        "fr": {
+          "word": "salle de conseil",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sitzungssaal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sala de juntas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sala del consiglio",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зал заседаний",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاعة اجتماعات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बोर्डरूम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

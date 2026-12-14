@@ -1,0 +1,58 @@
+{
+  "en": "mom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "One's mother",
+      "example_en": "The loving devoted mom prepared nutritious healthy meals for the entire family every day.",
+      "tr": {
+        "fr": {
+          "word": "maman",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mamá",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mamma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mamãe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мама",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माँ",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an informal or affectionate term for mother"
+  ],
+  "retired": []
+}

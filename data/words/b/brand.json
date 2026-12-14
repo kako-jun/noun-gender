@@ -1,0 +1,55 @@
+{
+  "en": "brand",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A type of product made by a company",
+      "tr": {
+        "fr": {
+          "word": "marque",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Marke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "marca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "marca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бренд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्रांड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

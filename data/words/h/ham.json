@@ -1,0 +1,58 @@
+{
+  "en": "ham",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Meat from the upper part of a pig's leg salted and dried or smoked",
+      "example_en": "The delicious smoked ham was expertly carved and served with traditional accompaniments at the elegant holiday dinner feast.",
+      "tr": {
+        "fr": {
+          "word": "jambon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schinken",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jamón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prosciutto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "presunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ветчина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لحم خنزير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हैम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an excessively theatrical actor"
+  ],
+  "retired": []
+}

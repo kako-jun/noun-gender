@@ -1,0 +1,58 @@
+{
+  "en": "crusade",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A vigorous campaign for political, social, or religious change",
+      "example_en": "The environmental crusade inspired widespread community cleanup efforts successfully throughout the entire city.",
+      "tr": {
+        "fr": {
+          "word": "croisade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kreuzzug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cruzada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "crociata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cruzada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крестовый поход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حملة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धर्मयुद्ध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a medieval military expedition"
+  ],
+  "retired": []
+}

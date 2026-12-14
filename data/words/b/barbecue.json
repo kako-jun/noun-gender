@@ -1,0 +1,56 @@
+{
+  "en": "barbecue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A meal or gathering at which meat, fish, or other food is cooked outdoors on a rack over an open fire",
+      "example_en": "The neighborhood barbecue brought families together for delicious grilled food and friendly conversation.",
+      "tr": {
+        "fr": {
+          "word": "barbecue",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grillfest",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barbacoa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "barbecue",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "churrasco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "барбекю",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شواء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बारबेक्यू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

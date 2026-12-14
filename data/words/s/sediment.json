@@ -1,0 +1,58 @@
+{
+  "en": "sediment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Matter that settles to the bottom of a liquid",
+      "example_en": "The sediment at the bottom of the lake contained important geological evidence from thousands of years ago.",
+      "tr": {
+        "fr": {
+          "word": "sédiment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sediment",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sedimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sedimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sedimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осадок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رواسب",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तलछट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "particulate matter transported by water or wind"
+  ],
+  "retired": []
+}

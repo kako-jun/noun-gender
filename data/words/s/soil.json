@@ -1,0 +1,56 @@
+{
+  "en": "soil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The upper layer of earth in which plants grow, a black or dark brown material typically consisting of a mixture of organic remains, clay, and rock particles",
+      "example_en": "The fertile soil in the valley produces abundant crops year after year without depletion.",
+      "tr": {
+        "fr": {
+          "word": "sol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Boden",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tierra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "suolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "solo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "почва",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تربة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिट्टी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

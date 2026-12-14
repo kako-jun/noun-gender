@@ -1,0 +1,58 @@
+{
+  "en": "grumble",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A complaint uttered in a low or indistinct tone",
+      "example_en": "The employee's persistent grumble about workplace conditions eventually prompted management to schedule a formal meeting with staff.",
+      "tr": {
+        "fr": {
+          "word": "grognement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gemurre",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "queja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "brontolìo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resmungo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ворчание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تذمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बड़बड़ाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a rumbling sound"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "injection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of forcing a liquid, especially a drug, into the body with a syringe",
+      "example_en": "Flu vaccination required a single injection for effective seasonal protection against common virus strains.",
+      "tr": {
+        "fr": {
+          "word": "injection",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spritze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inyección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "iniezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "injeção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инъекция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حقنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इंजेक्शन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the introduction of something forcefully"
+  ],
+  "retired": []
+}

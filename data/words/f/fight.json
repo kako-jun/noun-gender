@@ -1,0 +1,56 @@
+{
+  "en": "fight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A violent confrontation or struggle",
+      "example_en": "The epic championship fight determined the winner after twelve intense and grueling rounds.",
+      "tr": {
+        "fr": {
+          "word": "combat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kampf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pelea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "combattimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "luta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бой",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قتال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लड़ाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "chart",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Graph",
+      "tr": {
+        "fr": {
+          "word": "graphique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diagramm",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gráfico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grafico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gráfico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "график",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مخطط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चार्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "attainment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or fact of achieving a goal toward which one has worked",
+      "example_en": "Her impressive educational attainment opened doors to numerous excellent career opportunities worldwide.",
+      "tr": {
+        "fr": {
+          "word": "accomplissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Errungenschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "logro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raggiungimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conquista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "достижение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنجاز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्राप्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an accomplishment"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "sentence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of words that is complete in itself, typically containing a subject and predicate",
+      "example_en": "The judge pronounced the sentence after carefully considering all the evidence presented during the lengthy criminal trial.",
+      "tr": {
+        "fr": {
+          "word": "phrase",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Satz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frase",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sentença",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предложение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جملة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वाक्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

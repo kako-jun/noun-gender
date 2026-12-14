@@ -1,0 +1,58 @@
+{
+  "en": "bishop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A senior member of the Christian clergy having spiritual and administrative authority",
+      "example_en": "The bishop oversees dozens of churches and performs important religious ceremonies throughout the diocese.",
+      "tr": {
+        "fr": {
+          "word": "évêque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bischof",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "obispo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vescovo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bispo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "епископ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسقف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिशप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a chess piece"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "insecurity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Uncertainty or anxiety about oneself",
+      "example_en": "Her insecurity about public speaking prevented her from pursuing leadership opportunities that required regular presentations to groups.",
+      "tr": {
+        "fr": {
+          "word": "insécurité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unsicherheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inseguridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "insicurezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "insegurança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "незащищённость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انعدام أمن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "असुरक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "lack of confidence",
+    "the state of being open to danger or threat"
+  ],
+  "retired": []
+}

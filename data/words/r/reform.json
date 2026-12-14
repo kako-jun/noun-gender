@@ -1,0 +1,58 @@
+{
+  "en": "reform",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The improvement of something by correcting errors or removing defects",
+      "example_en": "The educational reform was the improvement of something by correcting errors improving student achievement.",
+      "tr": {
+        "fr": {
+          "word": "réforme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reform",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reforma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riforma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reforma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "реформа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إصلاح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुधार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a change for the better"
+  ],
+  "retired": []
+}

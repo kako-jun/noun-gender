@@ -1,0 +1,56 @@
+{
+  "en": "pirozhki",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small baked or fried bun with a variety of fillings, common in Russian cuisine",
+      "example_en": "Homemade pirozhki filled with seasoned cabbage and beef satisfied hungry travelers at the Russian roadside restaurant.",
+      "tr": {
+        "fr": {
+          "word": "pirozhki",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Piroschki",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pirozhki",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pirozhki",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pirozhki",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пирожки",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيروشكي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पिरोज़की",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

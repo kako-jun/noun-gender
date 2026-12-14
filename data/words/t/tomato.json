@@ -1,0 +1,55 @@
+{
+  "en": "tomato",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Red fruit",
+      "tr": {
+        "fr": {
+          "word": "tomate",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tomate",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tomate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pomodoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tomate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "помидор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طماطم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टमाटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "fault",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An unattractive or unsatisfactory feature, especially in a piece of work or in a person's character",
+      "example_en": "An electrical fault in the wiring caused a dangerous fire hazard in the building.",
+      "tr": {
+        "fr": {
+          "word": "défaut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fehler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "falla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "difetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "falha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "недостаток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطأ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

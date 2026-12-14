@@ -1,0 +1,58 @@
+{
+  "en": "acquaintance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person one knows slightly but who is not a close friend",
+      "example_en": "I bumped into an old acquaintance from high school at the grocery store yesterday.",
+      "tr": {
+        "fr": {
+          "word": "connaissance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bekanntschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conocido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conoscente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conhecido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "знакомый",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معرفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिचित",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "knowledge or experience of something"
+  ],
+  "retired": []
+}

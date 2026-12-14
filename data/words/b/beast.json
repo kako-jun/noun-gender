@@ -1,0 +1,58 @@
+{
+  "en": "beast",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An animal, especially a large or dangerous four-footed one",
+      "example_en": "The legendary beast in folklore was said to guard treasure hidden deep in mountain caves.",
+      "tr": {
+        "fr": {
+          "word": "bête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bestie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bestia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bestia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зверь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وحش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जानवर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an inhumanly cruel or wicked person"
+  ],
+  "retired": []
+}

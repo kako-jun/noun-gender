@@ -1,0 +1,55 @@
+{
+  "en": "challenge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Difficulty",
+      "tr": {
+        "fr": {
+          "word": "défi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herausforderung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desafío",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sfida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desafio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вызов",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحدي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चुनौती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

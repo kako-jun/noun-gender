@@ -1,0 +1,56 @@
+{
+  "en": "skin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The thin layer of tissue forming the natural outer covering of the body of a person or animal",
+      "example_en": "The dermatologist examined her skin carefully for any signs of sun damage or abnormalities.",
+      "tr": {
+        "fr": {
+          "word": "peau",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haut",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "piel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pele",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кожа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جلد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "त्वचा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

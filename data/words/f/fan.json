@@ -1,0 +1,58 @@
+{
+  "en": "fan",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An apparatus with rotating blades that creates a current of air for cooling or ventilation",
+      "example_en": "The ceiling fan circulated cool air throughout the room during hot summer nights.",
+      "tr": {
+        "fr": {
+          "word": "ventilateur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ventilator",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ventilador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ventilatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ventilador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вентилятор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مروحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पंखा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who has a strong interest in or admiration for a particular person or thing"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "cathedral",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Large church",
+      "tr": {
+        "fr": {
+          "word": "cathédrale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kathedrale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "catedral",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cattedrale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "catedral",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "собор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كاتدرائية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गिरजाघर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

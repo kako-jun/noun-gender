@@ -1,0 +1,59 @@
+{
+  "en": "grip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A firm hold or tight grasp",
+      "example_en": "Tennis players need a strong, secure grip for delivering powerful serves during competitive matches.",
+      "tr": {
+        "fr": {
+          "word": "prise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Griff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agarre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "presa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aperto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "захват",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पकड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the part of something designed to be held",
+    "control or understanding"
+  ],
+  "retired": []
+}

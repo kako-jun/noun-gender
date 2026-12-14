@@ -1,0 +1,58 @@
+{
+  "en": "overflow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The excess or surplus not able to be accommodated by available space",
+      "example_en": "River overflow flooded agricultural fields during spring thaw, damaging crops and infrastructure.",
+      "tr": {
+        "fr": {
+          "word": "débordement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überlauf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desbordamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trabocco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "transbordamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "переполнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فيضان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अतिप्रवाह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the flowing over of a liquid"
+  ],
+  "retired": []
+}

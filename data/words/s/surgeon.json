@@ -1,0 +1,56 @@
+{
+  "en": "surgeon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A medical practitioner qualified to practice surgery",
+      "example_en": "The skilled heart surgeon performed the complicated bypass operation with precision and expertise saving lives.",
+      "tr": {
+        "fr": {
+          "word": "chirurgien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chirurg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cirujano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chirurgo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cirurgião",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хирург",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جراح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शल्य चिकित्सक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

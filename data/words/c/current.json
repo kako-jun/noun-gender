@@ -1,0 +1,58 @@
+{
+  "en": "current",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A body of water or air moving in a definite direction",
+      "example_en": "The strong ocean current carried debris across the Pacific Ocean for miles.",
+      "tr": {
+        "fr": {
+          "word": "courant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strömung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corriente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corrente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corrente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "течение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تيار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धारा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the flow of electric charge"
+  ],
+  "retired": []
+}

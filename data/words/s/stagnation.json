@@ -1,0 +1,58 @@
+{
+  "en": "stagnation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of not flowing or moving",
+      "example_en": "The economic stagnation persisted for years despite government efforts to stimulate growth and investment.",
+      "tr": {
+        "fr": {
+          "word": "stagnation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stagnation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estancamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stagnazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estagnação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "застой",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ركود",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ठहराव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "lack of activity, growth, or development"
+  ],
+  "retired": []
+}

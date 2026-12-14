@@ -1,0 +1,55 @@
+{
+  "en": "unconscious",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Not awake",
+      "tr": {
+        "fr": {
+          "word": "inconscient",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewusstlosigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inconsciente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incoscienza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inconsciente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бессознательное",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فاقد الوعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेहोश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

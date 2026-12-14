@@ -1,0 +1,57 @@
+{
+  "en": "renaissance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Renaissance",
+      "gloss_en": "The revival of art and literature under the influence of classical models in 14th-16th century Europe",
+      "example_en": "The Italian Renaissance was the revival of art and literature producing magnificent artistic masterpieces.",
+      "tr": {
+        "fr": {
+          "word": "Renaissance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Renaissance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Renacimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Rinascimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Renascimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Ренессанс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نهضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुनर्जागरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

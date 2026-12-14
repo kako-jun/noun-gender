@@ -1,0 +1,58 @@
+{
+  "en": "inequality",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Difference in size, degree, circumstances, etc.",
+      "example_en": "The obvious inequality in the distribution of resources between departments created tension among employees and managers.",
+      "tr": {
+        "fr": {
+          "word": "inégalité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ungleichheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desigualdad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disuguaglianza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desigualdade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "неравенство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عدم مساواة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "असमानता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "lack of equality"
+  ],
+  "retired": []
+}

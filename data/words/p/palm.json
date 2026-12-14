@@ -1,0 +1,58 @@
+{
+  "en": "palm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The inner surface of the hand between wrist and fingers",
+      "example_en": "The fortune teller examined palm lines, predicting future events with mysterious confidence.",
+      "tr": {
+        "fr": {
+          "word": "paume",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Handfläche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "palma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "palmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "palma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ладонь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हथेली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a tropical tree with unbranched trunk crowned by large leaves"
+  ],
+  "retired": []
+}

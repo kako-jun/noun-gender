@@ -1,0 +1,56 @@
+{
+  "en": "racism",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Prejudice, discrimination, or antagonism by an individual, community, or institution against a person on racial grounds",
+      "example_en": "Institutional racism affects equal access to education, healthcare, employment, and housing opportunities for minority groups systematically.",
+      "tr": {
+        "fr": {
+          "word": "racisme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rassismus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "racismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "razzismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "racismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расизм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عنصرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नस्लवाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

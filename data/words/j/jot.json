@@ -1,0 +1,56 @@
+{
+  "en": "jot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very small amount or the briefest moment",
+      "example_en": "She made a quick jot in her notebook to capture the important point mentioned during the meeting.",
+      "tr": {
+        "fr": {
+          "word": "note",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Notiz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apunte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "appunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anotação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "капля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिंदु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "voltage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Electrical pressure",
+      "tr": {
+        "fr": {
+          "word": "tension",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spannung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "voltaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "voltaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "voltagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "напряжение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جهد كهربائي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वोल्टेज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "mesh",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Material made of a network of wire or thread",
+      "example_en": "The extremely fine wire mesh effectively filtered microscopic impurities from the water supply very efficiently.",
+      "tr": {
+        "fr": {
+          "word": "maille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Masche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "malla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "malha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сетка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شبكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an interlaced structure"
+  ],
+  "retired": []
+}

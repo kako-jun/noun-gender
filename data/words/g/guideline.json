@@ -1,0 +1,56 @@
+{
+  "en": "guideline",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A general rule, principle, or piece of advice designed to guide behavior or action",
+      "example_en": "Following the safety guideline carefully prevents accidents and injuries in industrial work environments with heavy machinery operation.",
+      "tr": {
+        "fr": {
+          "word": "directive",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Richtlinie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "directriz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "linea guida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "diretriz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "руководство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبدأ توجيهي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दिशानिर्देश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

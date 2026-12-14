@@ -1,0 +1,56 @@
+{
+  "en": "giraffe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large African mammal with a very long neck and legs, distinctive coat pattern, and horn-like ossicones",
+      "example_en": "The tall giraffe easily reached fresh green leaves twenty feet above the African savanna ground.",
+      "tr": {
+        "fr": {
+          "word": "girafe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Giraffe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jirafa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giraffa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "girafa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жираф",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زرافة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जिराफ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

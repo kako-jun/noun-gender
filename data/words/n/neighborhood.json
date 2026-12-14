@@ -1,0 +1,58 @@
+{
+  "en": "neighborhood",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A district or community within a town or city",
+      "example_en": "The quiet safe neighborhood provided an ideal environment for raising young children.",
+      "tr": {
+        "fr": {
+          "word": "quartier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nachbarschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vecindario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quartiere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vizinhança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "район",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पड़ोस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the area surrounding a particular place"
+  ],
+  "retired": []
+}

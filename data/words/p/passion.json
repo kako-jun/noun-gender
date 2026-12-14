@@ -1,0 +1,58 @@
+{
+  "en": "passion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Strong barely controllable emotion",
+      "example_en": "The artistic passion drove creative expression powerfully throughout her life.",
+      "tr": {
+        "fr": {
+          "word": "passion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leidenschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pasión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "paixão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "страсть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شغف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जुनून",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an intense desire or enthusiasm for something"
+  ],
+  "retired": []
+}

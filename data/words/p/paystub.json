@@ -1,0 +1,56 @@
+{
+  "en": "paystub",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A document accompanying a paycheck showing earned wages and deductions",
+      "example_en": "The detailed monthly paystub documented all earnings and deductions for records.",
+      "tr": {
+        "fr": {
+          "word": "bulletin de paie",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gehaltsabrechnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recibo de pago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cedolino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contracheque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расчётный листок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قسيمة راتب",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वेतन पर्ची",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

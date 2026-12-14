@@ -1,0 +1,59 @@
+{
+  "en": "act",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing done",
+      "example_en": "His courageous act of saving the drowning child earned him widespread public recognition.",
+      "tr": {
+        "fr": {
+          "word": "acte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Akt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "atto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "действие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فعل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a deed",
+    "a written law or decree passed by a legislative body"
+  ],
+  "retired": []
+}

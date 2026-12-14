@@ -1,0 +1,58 @@
+{
+  "en": "crash",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A violent collision between vehicles or with an obstacle",
+      "example_en": "The stock market crash devastated many investor portfolios completely in single day.",
+      "tr": {
+        "fr": {
+          "word": "accident",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zusammenstoß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "choque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "schianto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крушение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحطم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुर्घटना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden catastrophic failure"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "player",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person taking part in a sport or game",
+      "example_en": "The basketball player was a person taking part in sport who scored winning shot.",
+      "tr": {
+        "fr": {
+          "word": "joueur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spieler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jugador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giocatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jogador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "игрок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لاعب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खिलाड़ी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who plays a musical instrument"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "sue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The act of instituting legal proceedings against someone",
+      "example_en": "The legal sue against the company sought compensation for damages caused by defective products.",
+      "tr": {
+        "fr": {
+          "word": "poursuite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "demanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "causa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "processo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "судебное разбирательство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دعوى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुकदमा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a lawsuit"
+  ],
+  "retired": []
+}

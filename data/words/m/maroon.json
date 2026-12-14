@@ -1,0 +1,58 @@
+{
+  "en": "maroon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A brownish-red color",
+      "example_en": "She chose a beautiful brownish-red maroon color for her new living room curtains and pillows.",
+      "tr": {
+        "fr": {
+          "word": "bordeaux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kastanienbraun",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "granate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marrone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "castanho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бордовый цвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لون بني محمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूरा लाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person marooned on a desolate island or coast"
+  ],
+  "retired": []
+}

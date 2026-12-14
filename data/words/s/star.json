@@ -1,0 +1,58 @@
+{
+  "en": "star",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fixed luminous point in the night sky which is a large, remote incandescent body like the sun",
+      "example_en": "The bright North star guided travelers and navigators for centuries before modern navigation systems.",
+      "tr": {
+        "fr": {
+          "word": "étoile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stern",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estrella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estrela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "звезда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نجم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a famous or exceptionally talented performer"
+  ],
+  "retired": []
+}

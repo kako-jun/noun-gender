@@ -1,0 +1,56 @@
+{
+  "en": "guilt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fact of having committed a specified or implied offense or crime",
+      "example_en": "Overwhelming guilt prevented him from sleeping peacefully after the terrible accident.",
+      "tr": {
+        "fr": {
+          "word": "culpabilité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schuld",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "culpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "culpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذنب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपराधबोध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

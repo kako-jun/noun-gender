@@ -1,0 +1,58 @@
+{
+  "en": "crime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An action or omission that constitutes an offense punishable by law",
+      "example_en": "Organized crime threatened community safety and peace significantly in the neighborhood today.",
+      "tr": {
+        "fr": {
+          "word": "crime",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbrechen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "crimen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "crimine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crime",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "преступление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جريمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपराध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "illegal activity"
+  ],
+  "retired": []
+}

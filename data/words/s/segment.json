@@ -1,0 +1,56 @@
+{
+  "en": "segment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Each of the parts into which something is or may be divided",
+      "example_en": "The market research team analyzed each customer segment separately to identify distinct patterns in purchasing behavior clearly.",
+      "tr": {
+        "fr": {
+          "word": "segment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Segment",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "segmento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "segmento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "segmento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сегмент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جزء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

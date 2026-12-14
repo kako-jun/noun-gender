@@ -1,0 +1,56 @@
+{
+  "en": "soup",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A liquid dish, typically made by boiling meat, fish, or vegetables in stock or water",
+      "example_en": "The homemade vegetable soup simmered on the stove for hours developing rich complex flavors.",
+      "tr": {
+        "fr": {
+          "word": "soupe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Suppe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sopa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zuppa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sopa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "суп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شوربة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

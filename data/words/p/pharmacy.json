@@ -1,0 +1,56 @@
+{
+  "en": "pharmacy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A store where medicinal drugs are prepared, dispensed, and sold to the public",
+      "example_en": "The local pharmacy was a store where medicinal drugs were prepared and dispensed daily.",
+      "tr": {
+        "fr": {
+          "word": "pharmacie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Apotheke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "farmacia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "farmacia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "farmácia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аптека",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيدلية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दवाखाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

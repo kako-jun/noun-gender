@@ -1,0 +1,56 @@
+{
+  "en": "brazil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Brazil",
+      "gloss_en": "Large South American country",
+      "tr": {
+        "fr": {
+          "word": "Brésil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brasilien",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Brasil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Brasile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Brasil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Бразилия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برازيل",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्राज़ील",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

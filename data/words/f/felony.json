@@ -1,0 +1,56 @@
+{
+  "en": "felony",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A crime, typically one involving violence, regarded as more serious than a misdemeanor",
+      "example_en": "The grand theft felony conviction resulted in a lengthy prison sentence for the defendant.",
+      "tr": {
+        "fr": {
+          "word": "crime",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbrechen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "delito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "crimine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crime",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "уголовное преступление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جناية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गंभीर अपराध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

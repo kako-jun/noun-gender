@@ -1,0 +1,56 @@
+{
+  "en": "decrease",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process or result of becoming smaller or fewer in size, amount, or intensity",
+      "example_en": "The population decrease worried city planners and officials greatly about future growth.",
+      "tr": {
+        "fr": {
+          "word": "diminution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abnahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disminución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diminuzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "diminuição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "уменьшение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انخفاض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

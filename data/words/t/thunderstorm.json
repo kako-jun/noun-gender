@@ -1,0 +1,57 @@
+{
+  "en": "thunderstorm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Storm with lightning and thunder",
+      "tr": {
+        "fr": {
+          "word": "orage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewitter",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tormenta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "temporale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tempestade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гроза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاصفة رعدية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तूफान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "electrical storm"
+  ],
+  "retired": []
+}

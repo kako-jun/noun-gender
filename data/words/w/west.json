@@ -1,0 +1,55 @@
+{
+  "en": "west",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Direction",
+      "tr": {
+        "fr": {
+          "word": "ouest",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Westen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oeste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ovest",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oeste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غرب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पश्चिम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

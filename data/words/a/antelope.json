@@ -1,0 +1,56 @@
+{
+  "en": "antelope",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A swift-running deerlike ruminant mammal with smooth hair and upward-pointing horns",
+      "example_en": "The swift antelope gracefully bounded across the open savanna avoiding predators with ease.",
+      "tr": {
+        "fr": {
+          "word": "antilope",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Antilope",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "antílope",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "antilope",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "antílope",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "антилопа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ظبي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मृग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "tailor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person whose occupation is making fitted clothes such as suits, pants, and jackets to fit individual customers",
+      "example_en": "The experienced tailor made custom alterations ensuring the suit fit perfectly for the wedding.",
+      "tr": {
+        "fr": {
+          "word": "tailleur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schneider",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sastre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sarto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alfaiate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "портной",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خياط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दर्जी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

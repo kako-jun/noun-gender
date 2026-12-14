@@ -1,0 +1,56 @@
+{
+  "en": "summer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The warmest season of the year, coming between spring and autumn",
+      "example_en": "The hot summer months brought vacations, outdoor activities, and relief from school routines for children.",
+      "tr": {
+        "fr": {
+          "word": "été",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sommer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "verano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "estate",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "verão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лето",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गर्मी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "x-ray",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Medical imaging",
+      "tr": {
+        "fr": {
+          "word": "radiographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Röntgenbild",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "radiografía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "radiografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "raio-x",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рентген",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أشعة سينية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एक्स-रे",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

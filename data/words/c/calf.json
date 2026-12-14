@@ -1,0 +1,55 @@
+{
+  "en": "calf",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Young cow",
+      "tr": {
+        "fr": {
+          "word": "veau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kalb",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ternero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vitello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bezerro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "теленок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عجل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बछड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

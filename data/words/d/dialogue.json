@@ -1,0 +1,56 @@
+{
+  "en": "dialogue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Conversation between two or more people as a feature of a book, play, or film",
+      "example_en": "Meaningful dialogue resolved longstanding family conflict peacefully and successfully after many attempts.",
+      "tr": {
+        "fr": {
+          "word": "dialogue",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dialog",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diálogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dialogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "diálogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "диалог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حوار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संवाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

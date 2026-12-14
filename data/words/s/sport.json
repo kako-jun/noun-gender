@@ -1,0 +1,56 @@
+{
+  "en": "sport",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An activity involving physical exertion and skill in which an individual or team competes against another or others for entertainment",
+      "example_en": "The popular sport requires years of training and dedication to reach professional competitive levels.",
+      "tr": {
+        "fr": {
+          "word": "sport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رياضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

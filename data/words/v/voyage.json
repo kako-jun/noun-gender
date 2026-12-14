@@ -1,0 +1,55 @@
+{
+  "en": "voyage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Long journey by sea",
+      "tr": {
+        "fr": {
+          "word": "voyage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Seereise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "viaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "viaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "viagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "путешествие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رحلة بحرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समुद्री यात्रा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

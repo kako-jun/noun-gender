@@ -1,0 +1,55 @@
+{
+  "en": "tights",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Close-fitting leg garment",
+      "tr": {
+        "fr": {
+          "word": "collant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strumpfhose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "medias",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calzamaglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "meia-calça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "колготки",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جوارب ضيقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चुस्त पोशाक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "chick",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Young bird, especially chicken",
+      "tr": {
+        "fr": {
+          "word": "poussin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Küken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "polluelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pulcino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "filhote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цыплёнок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كتكوت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चूजा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

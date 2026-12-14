@@ -1,0 +1,58 @@
+{
+  "en": "accord",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An official agreement or treaty",
+      "example_en": "The two nations signed a historic peace accord ending decades of bitter conflict.",
+      "tr": {
+        "fr": {
+          "word": "accord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abkommen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acuerdo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "соглашение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اتفاق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समझौता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "harmony or conformity in opinion or feeling"
+  ],
+  "retired": []
+}

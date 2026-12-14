@@ -1,0 +1,58 @@
+{
+  "en": "silver",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A precious shiny grayish-white metal, the chemical element of atomic number 47",
+      "example_en": "The antique silver tea set had been passed down through generations of the family.",
+      "tr": {
+        "fr": {
+          "word": "argent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Silber",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "argento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "серебро",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चांदी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "coins made from silver or from a metal that resembles silver"
+  ],
+  "retired": []
+}

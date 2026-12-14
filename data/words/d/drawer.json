@@ -1,0 +1,56 @@
+{
+  "en": "drawer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A storage compartment without a lid made to slide horizontally in and out of a desk or cabinet",
+      "example_en": "The kitchen drawer organized cooking utensils neatly and efficiently for daily use.",
+      "tr": {
+        "fr": {
+          "word": "tiroir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schublade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cajón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cassetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gaveta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ящик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "درج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दराज",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

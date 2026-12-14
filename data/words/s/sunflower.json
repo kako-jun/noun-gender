@@ -1,0 +1,56 @@
+{
+  "en": "sunflower",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tall North American plant of the daisy family, with very large golden-rayed flowers",
+      "example_en": "The tall sunflower turned its face toward the sun following the light throughout the day.",
+      "tr": {
+        "fr": {
+          "word": "tournesol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sonnenblume",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "girasol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "girasole",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "girassol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подсолнух",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عباد الشمس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूरजमुखी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

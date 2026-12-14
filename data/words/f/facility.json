@@ -1,0 +1,58 @@
+{
+  "en": "facility",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place, amenity, or piece of equipment provided for a particular purpose",
+      "example_en": "The modern medical facility provided state-of-the-art equipment and excellent patient care.",
+      "tr": {
+        "fr": {
+          "word": "installation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einrichtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "instalación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "struttura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "instalação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "объект",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منشأة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुविधा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an ability to do or learn something well and easily"
+  ],
+  "retired": []
+}

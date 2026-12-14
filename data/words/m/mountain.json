@@ -1,0 +1,56 @@
+{
+  "en": "mountain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large natural elevation of the earth's surface rising abruptly from the surrounding level",
+      "example_en": "The extremely tall mountain challenged even experienced climbers with steep slopes and dangerous conditions.",
+      "tr": {
+        "fr": {
+          "word": "montagne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Berg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "montaña",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "montagna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "montanha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гора",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جبل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्वत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

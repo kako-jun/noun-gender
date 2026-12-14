@@ -1,0 +1,58 @@
+{
+  "en": "appraisal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An assessment of the value or quality of something",
+      "example_en": "The professional home appraisal determined that the property's current market value exceeded expectations.",
+      "tr": {
+        "fr": {
+          "word": "évaluation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewertung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tasación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "valutazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avaliação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оценка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقييم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूल्यांकन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal valuation of property"
+  ],
+  "retired": []
+}

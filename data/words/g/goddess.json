@@ -1,0 +1,58 @@
+{
+  "en": "goddess",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A female deity worshipped in a polytheistic religion",
+      "example_en": "The ancient stone goddess statue inspired reverence and devotion among faithful pilgrims for centuries.",
+      "tr": {
+        "fr": {
+          "word": "déesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Göttin",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deusa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "богиня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إلهة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "देवी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a woman who is greatly admired for her beauty or qualities"
+  ],
+  "retired": []
+}

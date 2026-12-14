@@ -1,0 +1,58 @@
+{
+  "en": "kind",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of people or things having similar characteristics",
+      "example_en": "This particular kind of rare orchid requires extremely special handling and very specific growing conditions.",
+      "tr": {
+        "fr": {
+          "word": "sorte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Art",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вид",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a category or type"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "success",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The accomplishment of an aim or purpose",
+      "example_en": "The remarkable business success came after years of hard work, setbacks, and persistent determination.",
+      "tr": {
+        "fr": {
+          "word": "succès",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erfolg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "éxito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "successo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sucesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "успех",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نجاح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सफलता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the attainment of popularity or profit"
+  ],
+  "retired": []
+}

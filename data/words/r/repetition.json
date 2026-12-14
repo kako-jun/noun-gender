@@ -1,0 +1,58 @@
+{
+  "en": "repetition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of repeating something that has already been said or written",
+      "example_en": "The daily repetition was the action of repeating something improving piano playing skills significantly.",
+      "tr": {
+        "fr": {
+          "word": "répétition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wiederholung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "repetición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ripetizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "repetição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "повторение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تكرار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुनरावृत्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "recurrence of an action or event"
+  ],
+  "retired": []
+}

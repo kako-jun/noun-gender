@@ -1,0 +1,56 @@
+{
+  "en": "indication",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sign or piece of information that indicates something",
+      "example_en": "The fever was a clear indication of infection requiring immediate antibiotic treatment.",
+      "tr": {
+        "fr": {
+          "word": "indication",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anzeichen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "indicación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "indicazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "indicação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "признак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إشارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संकेत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

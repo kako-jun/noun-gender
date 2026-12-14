@@ -1,0 +1,58 @@
+{
+  "en": "course",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The route or direction followed by something",
+      "example_en": "The advanced mathematics course challenged even the most eager and dedicated students.",
+      "tr": {
+        "fr": {
+          "word": "cours",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kurs",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "curso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "curso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "курс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دورة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाठ्यक्रम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a series of lectures or lessons in a subject"
+  ],
+  "retired": []
+}

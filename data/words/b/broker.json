@@ -1,0 +1,55 @@
+{
+  "en": "broker",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Agent",
+      "tr": {
+        "fr": {
+          "word": "courtier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Makler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corredor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intermediario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corretor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "брокер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وسيط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दलाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

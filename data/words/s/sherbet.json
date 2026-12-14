@@ -1,0 +1,56 @@
+{
+  "en": "sherbet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A frozen dessert made with fruit juice added to milk or cream, egg white, or gelatin",
+      "example_en": "The lemon sherbet served between courses cleansed the palate and prepared diners for the next flavorful dish.",
+      "tr": {
+        "fr": {
+          "word": "sorbet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sorbet",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sorbete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sorbetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sorvete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "щербет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شربات",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शर्बत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

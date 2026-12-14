@@ -1,0 +1,58 @@
+{
+  "en": "diplomacy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The profession or skill of managing international relations",
+      "example_en": "Skillful diplomacy prevented regional war conflict successfully today through patient careful negotiations.",
+      "tr": {
+        "fr": {
+          "word": "diplomatie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diplomatie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diplomacia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diplomazia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "diplomacia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дипломатия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دبلوماسية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कूटनीति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "tact in dealing with people"
+  ],
+  "retired": []
+}

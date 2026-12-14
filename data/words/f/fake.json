@@ -1,0 +1,58 @@
+{
+  "en": "fake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing that is not genuine",
+      "example_en": "The expensive fake painting deceived collectors and experts for many years successfully.",
+      "tr": {
+        "fr": {
+          "word": "faux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fälschung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "falsificación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "falso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "falsificação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подделка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مزيف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नकली",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a forgery or sham"
+  ],
+  "retired": []
+}

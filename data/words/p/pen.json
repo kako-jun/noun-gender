@@ -1,0 +1,56 @@
+{
+  "en": "pen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A writing instrument using ink to leave marks on paper or other surfaces",
+      "example_en": "The elegant pen used ink to leave marks on paper and other writing surfaces.",
+      "tr": {
+        "fr": {
+          "word": "stylo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stift",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bolígrafo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "penna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caneta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ручка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قلم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कलम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

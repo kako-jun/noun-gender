@@ -1,0 +1,58 @@
+{
+  "en": "pressure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Continuous physical force exerted on or against an object by something in contact with it",
+      "example_en": "The blood pressure was continuous physical force exerted by blood against artery walls internally.",
+      "tr": {
+        "fr": {
+          "word": "pression",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Druck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "presión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pressione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pressão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "давление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضغط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दबाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "urgent demands or requirements"
+  ],
+  "retired": []
+}

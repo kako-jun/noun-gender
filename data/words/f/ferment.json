@@ -1,0 +1,56 @@
+{
+  "en": "ferment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Agitation and excitement among a group of people, typically concerning major change and leading to trouble or violence",
+      "example_en": "The natural ferment process transformed grape juice into wine over several months.",
+      "tr": {
+        "fr": {
+          "word": "fermentation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gärung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fermento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fermento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fermento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "брожение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تخمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किण्वन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

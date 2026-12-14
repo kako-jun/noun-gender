@@ -1,0 +1,56 @@
+{
+  "en": "emotion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A natural instinctive state of mind deriving from one's circumstances, mood, or relationships with others",
+      "example_en": "Overwhelming emotion brought tears to her eyes during the graduation ceremony.",
+      "tr": {
+        "fr": {
+          "word": "émotion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Emotion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "emoción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "emozione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "emoção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "эмоция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاطفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भावना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

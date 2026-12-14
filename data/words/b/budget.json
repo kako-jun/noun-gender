@@ -1,0 +1,55 @@
+{
+  "en": "budget",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Plan",
+      "tr": {
+        "fr": {
+          "word": "budget",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Budget",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "presupuesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bilancio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "orçamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бюджет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ميزانية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बजट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

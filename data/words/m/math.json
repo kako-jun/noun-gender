@@ -1,0 +1,56 @@
+{
+  "en": "math",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The abstract science of number, quantity, and space, studied in its own right or applied to other disciplines",
+      "example_en": "Advanced math courses require strong logical thinking skills and systematic problem-solving abilities to master complex concepts.",
+      "tr": {
+        "fr": {
+          "word": "mathématiques",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mathematik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "matemática",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "matematica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "matemática",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "математика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رياضيات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गणित",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

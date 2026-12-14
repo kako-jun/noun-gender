@@ -1,0 +1,58 @@
+{
+  "en": "syrup",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thick sweet liquid made by dissolving sugar in boiling water, often used for preserving fruit",
+      "example_en": "The thick maple syrup drizzled over pancakes added natural sweetness to the breakfast meal.",
+      "tr": {
+        "fr": {
+          "word": "sirop",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sirup",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jarabe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sciroppo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "xarope",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сироп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شراب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चाशनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thick sweet liquid containing medicine or used as a drink"
+  ],
+  "retired": []
+}

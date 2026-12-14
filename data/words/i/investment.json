@@ -1,0 +1,56 @@
+{
+  "en": "investment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of investing money for profit or material result",
+      "example_en": "The strategic investment in technology yielded substantial returns over the following decade.",
+      "tr": {
+        "fr": {
+          "word": "investissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Investition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inversión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "investimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "investimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инвестиция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استثمار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निवेश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "hamster",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small rodent with a short tail and large cheek pouches for carrying food, kept as a pet",
+      "example_en": "The golden hamster stored food in its expandable cheek pouches before carrying it back to the nest.",
+      "tr": {
+        "fr": {
+          "word": "hamster",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hamster",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hámster",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "criceto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hamster",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хомяк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هامستر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हैम्स्टर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "nude",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A representation of a naked human figure",
+      "example_en": "The classical nude sculpture demonstrated the artist's mastery of human anatomy.",
+      "tr": {
+        "fr": {
+          "word": "nu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Akt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desnudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обнажённая натура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नग्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a naked person"
+  ],
+  "retired": []
+}

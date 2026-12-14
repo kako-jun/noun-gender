@@ -1,0 +1,58 @@
+{
+  "en": "mail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Letters and parcels sent by post",
+      "example_en": "The daily mail delivery consistently brought important business correspondence and personal letters regularly each afternoon.",
+      "tr": {
+        "fr": {
+          "word": "courrier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Post",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "correo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "posta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "correio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "почта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بريد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डाक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the system of collecting and delivering such items"
+  ],
+  "retired": []
+}

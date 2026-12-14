@@ -1,0 +1,56 @@
+{
+  "en": "glacier",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A slowly moving mass or river of ice formed by the accumulation and compaction of snow",
+      "example_en": "The massive Alaskan glacier has retreated significantly over recent decades due to climate change effects and warming temperatures.",
+      "tr": {
+        "fr": {
+          "word": "glacier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gletscher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "glaciar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ghiacciaio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "geleira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ледник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نهر جليدي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हिमनद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

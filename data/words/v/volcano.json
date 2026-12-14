@@ -1,0 +1,55 @@
+{
+  "en": "volcano",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Mountain with molten rock",
+      "tr": {
+        "fr": {
+          "word": "volcan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vulkan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "volcán",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vulcano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vulcão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вулкан",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بركان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ज्वालामुखी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

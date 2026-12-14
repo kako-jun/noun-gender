@@ -1,0 +1,58 @@
+{
+  "en": "delay",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A period of time by which something is late or postponed",
+      "example_en": "The unexpected flight delay frustrated anxious travelers significantly today at the airport.",
+      "tr": {
+        "fr": {
+          "word": "retard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verzögerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "retraso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ritardo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atraso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "задержка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تأخير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विलंब",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of delaying"
+  ],
+  "retired": []
+}

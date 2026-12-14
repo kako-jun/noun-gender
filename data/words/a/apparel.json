@@ -1,0 +1,56 @@
+{
+  "en": "apparel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Clothing, especially of a particular kind or for a particular use",
+      "example_en": "The boutique specializes in high-quality athletic apparel designed specifically for professional marathon runners.",
+      "tr": {
+        "fr": {
+          "word": "vêtement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bekleidung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vestimenta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abbigliamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vestuário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "одежда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملابس",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिधान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

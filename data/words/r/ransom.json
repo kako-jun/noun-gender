@@ -1,0 +1,56 @@
+{
+  "en": "ransom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sum of money or other payment demanded or paid for the release of a prisoner",
+      "example_en": "The kidnappers demanded an enormous ransom for the businessman's safe return to his worried family members.",
+      "tr": {
+        "fr": {
+          "word": "rançon",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lösegeld",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rescate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riscatto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resgate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выкуп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فدية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फिरौती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

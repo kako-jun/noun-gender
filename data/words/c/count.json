@@ -1,0 +1,58 @@
+{
+  "en": "count",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A determination of the total number of something",
+      "example_en": "The final count of votes determined the winner of the election.",
+      "tr": {
+        "fr": {
+          "word": "compte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zählung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recuento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conteggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подсчёт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गिनती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a point for consideration in an argument"
+  ],
+  "retired": []
+}

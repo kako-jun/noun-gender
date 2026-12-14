@@ -1,0 +1,56 @@
+{
+  "en": "hiking",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The activity of going for long walks, especially in the country or woods",
+      "example_en": "Mountain hiking builds physical endurance while providing spectacular scenic views and opportunities for wildlife observation in nature.",
+      "tr": {
+        "fr": {
+          "word": "randonnée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wandern",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "senderismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "escursionismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caminhada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пеший туризм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنزه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैदल यात्रा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

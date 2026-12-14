@@ -1,0 +1,56 @@
+{
+  "en": "knife",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An instrument composed of a blade fixed into a handle, used for cutting or as a weapon",
+      "example_en": "The extremely sharp chef's knife efficiently sliced through fresh vegetables quickly and with minimal effort.",
+      "tr": {
+        "fr": {
+          "word": "couteau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Messer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuchillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coltello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "faca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нож",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سكين",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चाकू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "upstairs",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Upper floor",
+      "tr": {
+        "fr": {
+          "word": "étage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Obergeschoss",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "piso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piano superiore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "andar superior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "верхний этаж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طابق علوي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊपरी मंजिल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

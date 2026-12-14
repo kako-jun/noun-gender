@@ -1,0 +1,58 @@
+{
+  "en": "shell",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The hard protective outer case of a mollusk or crustacean",
+      "example_en": "The empty shell washed ashore after the mollusk inside had died and decayed completely away.",
+      "tr": {
+        "fr": {
+          "word": "coquille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "concha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conchiglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "concha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "раковина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صدفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खोल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a hollow projectile"
+  ],
+  "retired": []
+}

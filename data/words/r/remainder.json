@@ -1,0 +1,58 @@
+{
+  "en": "remainder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A part, number, or quantity that is left over",
+      "example_en": "The math remainder was a part that was left over challenging elementary school students.",
+      "tr": {
+        "fr": {
+          "word": "reste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rest",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "resto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "restante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "остаток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "باقي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शेष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "what remains after other parts have been completed"
+  ],
+  "retired": []
+}

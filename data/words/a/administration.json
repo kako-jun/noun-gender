@@ -1,0 +1,58 @@
+{
+  "en": "administration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process or activity of running a business, organization, or system",
+      "example_en": "The university administration announced significant changes to the academic calendar for next year.",
+      "tr": {
+        "fr": {
+          "word": "administration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verwaltung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "administración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "amministrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "administração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "администрация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إدارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रशासन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the management of public affairs"
+  ],
+  "retired": []
+}

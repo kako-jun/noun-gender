@@ -1,0 +1,55 @@
+{
+  "en": "dread",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Great fear or apprehension",
+      "tr": {
+        "fr": {
+          "word": "effroi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Angst",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "temor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "paura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pavor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "страх",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رعب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

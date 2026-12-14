@@ -1,0 +1,56 @@
+{
+  "en": "injury",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An instance of being injured",
+      "example_en": "The sports injury prevented the athlete from competing in the championship tournament.",
+      "tr": {
+        "fr": {
+          "word": "blessure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verletzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lesión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "infortunio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lesão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "травма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إصابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चोट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

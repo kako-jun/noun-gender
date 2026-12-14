@@ -1,0 +1,58 @@
+{
+  "en": "pot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rounded container used for cooking or storage",
+      "example_en": "The clay pot was a rounded container used for cooking and simmering the vegetable stew.",
+      "tr": {
+        "fr": {
+          "word": "pot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Topf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "olla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pentola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "panela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "горшок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وعاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बर्तन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the total amount of money staked in gambling"
+  ],
+  "retired": []
+}

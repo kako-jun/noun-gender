@@ -1,0 +1,56 @@
+{
+  "en": "machine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An apparatus using mechanical power and having several parts, each with a definite function",
+      "example_en": "The sophisticated complex machine efficiently automated the entire manufacturing production process from start to finish.",
+      "tr": {
+        "fr": {
+          "word": "machine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Maschine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "máquina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "macchina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "máquina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "машина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "آلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मशीन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

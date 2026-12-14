@@ -1,0 +1,58 @@
+{
+  "en": "taxation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The levying of tax",
+      "example_en": "The progressive system of taxation requires higher earners to pay a greater percentage of income.",
+      "tr": {
+        "fr": {
+          "word": "imposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Besteuerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tributación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tassazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tributação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "налогообложение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرض الضرائب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कराधान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "money paid as tax"
+  ],
+  "retired": []
+}

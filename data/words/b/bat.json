@@ -1,0 +1,58 @@
+{
+  "en": "bat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flying nocturnal mammal with modified forelimbs forming wings",
+      "example_en": "The small brown bat uses echolocation to navigate and hunt insects in complete darkness.",
+      "tr": {
+        "fr": {
+          "word": "chauve-souris",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fledermaus",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "murciélago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pipistrello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "morcego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "летучая мышь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خفاش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चमगादड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an implement with a handle and solid surface for hitting a ball"
+  ],
+  "retired": []
+}

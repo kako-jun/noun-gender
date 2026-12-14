@@ -1,0 +1,55 @@
+{
+  "en": "bowl",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Dish",
+      "tr": {
+        "fr": {
+          "word": "bol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tazón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ciotola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tigela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чаша",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وعاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कटोरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

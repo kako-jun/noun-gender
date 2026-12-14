@@ -1,0 +1,56 @@
+{
+  "en": "ladder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of equipment consisting of a series of bars or steps between two upright supports, used for climbing",
+      "example_en": "The extension ladder enabled the roofer to safely reach high construction areas on buildings.",
+      "tr": {
+        "fr": {
+          "word": "échelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leiter",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escalera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лестница",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीढ़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

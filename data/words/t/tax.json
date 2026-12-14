@@ -1,0 +1,56 @@
+{
+  "en": "tax",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A compulsory contribution to state revenue, levied by the government on workers' income and business profits",
+      "example_en": "The annual income tax return must be filed by the April deadline to avoid penalties.",
+      "tr": {
+        "fr": {
+          "word": "impôt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Steuer",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "impuesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tassa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "imposto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "налог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضريبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "backup",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Help or support",
+      "example_en": "Regular data backup prevented catastrophic information loss when the computer system crashed unexpectedly.",
+      "tr": {
+        "fr": {
+          "word": "sauvegarde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sicherung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "respaldo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "backup",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reserva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "резервная копия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نسخة احتياطية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बैकअप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing that can be called on if necessary as a substitute"
+  ],
+  "retired": []
+}

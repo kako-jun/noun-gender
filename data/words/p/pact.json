@@ -1,0 +1,58 @@
+{
+  "en": "pact",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A formal agreement between individuals or parties",
+      "example_en": "The peace pact ended decades of territorial conflict between the two neighboring nations.",
+      "tr": {
+        "fr": {
+          "word": "pacte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pakt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pacto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "patto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pacto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пакт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ميثاق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संधि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a treaty or compact"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "imperative",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An essential or urgent thing",
+      "example_en": "Environmental protection became a moral imperative for ensuring the future survival of generations.",
+      "tr": {
+        "fr": {
+          "word": "impératif",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Imperativ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "imperativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "imperativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "imperativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "императив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضرورة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनिवार्यता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a command or instruction",
+    "the mood of a verb expressing command"
+  ],
+  "retired": []
+}

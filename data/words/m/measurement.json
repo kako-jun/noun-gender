@@ -1,0 +1,58 @@
+{
+  "en": "measurement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of measuring something",
+      "example_en": "The precise accurate measurement ensured that the custom furniture fit perfectly in the available space exactly.",
+      "tr": {
+        "fr": {
+          "word": "mesure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Messung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "medición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "misurazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "medição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "измерение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قياس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माप",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the size or amount of something ascertained by measuring"
+  ],
+  "retired": []
+}

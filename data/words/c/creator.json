@@ -1,0 +1,58 @@
+{
+  "en": "creator",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or thing that brings something into existence",
+      "example_en": "The talented creator produced innovative and original digital artwork for the exhibition.",
+      "tr": {
+        "fr": {
+          "word": "créateur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schöpfer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "creador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "creatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "criador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "создатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خالق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सृष्टिकर्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one who originates or produces"
+  ],
+  "retired": []
+}

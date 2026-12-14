@@ -1,0 +1,56 @@
+{
+  "en": "roof",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The structure forming the upper covering of a building or vehicle",
+      "example_en": "The new solar panels installed on the roof generate enough electricity to power the entire household daily.",
+      "tr": {
+        "fr": {
+          "word": "toit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dach",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "techo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "telhado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крыша",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سقف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "shower",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A brief and usually light fall of rain, hail, sleet, or snow",
+      "example_en": "The morning shower helped wake him up and prepare for the long day ahead.",
+      "tr": {
+        "fr": {
+          "word": "douche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dusche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ducha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "doccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chuveiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "душ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دُش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बौछार",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a cubicle or bath in which a person stands under a spray of water"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "bucket",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Container with handle",
+      "tr": {
+        "fr": {
+          "word": "seau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eimer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cubo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "secchio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "balde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ведро",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دلو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाल्टी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

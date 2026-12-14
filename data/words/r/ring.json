@@ -1,0 +1,58 @@
+{
+  "en": "ring",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small circular band worn on a finger as ornament or token of marriage",
+      "example_en": "The wedding ring was a small circular band worn on finger symbolizing eternal love.",
+      "tr": {
+        "fr": {
+          "word": "anneau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ring",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кольцо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خاتم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंगूठी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a circular or spiral course"
+  ],
+  "retired": []
+}

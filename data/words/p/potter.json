@@ -1,0 +1,58 @@
+{
+  "en": "potter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who makes pottery",
+      "example_en": "The skilled potter shaped clay vessels on a spinning wheel using traditional techniques.",
+      "tr": {
+        "fr": {
+          "word": "potier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Töpfer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alfarero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vasaio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oleiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гончар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فخاري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुम्हार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "ceramic ware such as earthenware or porcelain"
+  ],
+  "retired": []
+}

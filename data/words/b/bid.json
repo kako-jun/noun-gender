@@ -1,0 +1,58 @@
+{
+  "en": "bid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An offer to pay a particular amount for something",
+      "example_en": "The winning bid at the auction secured the valuable antique furniture for the collector.",
+      "tr": {
+        "fr": {
+          "word": "offre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gebot",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oferta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "offerta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lance",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ставка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बोली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an attempt or effort to achieve something"
+  ],
+  "retired": []
+}

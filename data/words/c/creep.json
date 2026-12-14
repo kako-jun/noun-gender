@@ -1,0 +1,58 @@
+{
+  "en": "creep",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Slow movement, especially forward with the body close to the ground",
+      "example_en": "The gradual soil creep affected the hillside's structural stability over many years.",
+      "tr": {
+        "fr": {
+          "word": "progression",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kriechen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arrastre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "movimento lento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rastejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ползучесть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زحف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेंगने की गति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "gradual deformation"
+  ],
+  "retired": []
+}

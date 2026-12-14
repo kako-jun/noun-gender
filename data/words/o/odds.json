@@ -1,0 +1,56 @@
+{
+  "en": "odds",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The chances or likelihood of something happening or being the case",
+      "example_en": "The betting odds favored the experienced racing horse in the competition.",
+      "tr": {
+        "fr": {
+          "word": "cotes",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chancen",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "probabilidades",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "probabilità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "probabilidades",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шансы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احتمالات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संभावना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

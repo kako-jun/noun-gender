@@ -1,0 +1,58 @@
+{
+  "en": "domain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of territory owned or controlled by a ruler or government",
+      "example_en": "The website domain generated significant online traffic every day from visitors worldwide.",
+      "tr": {
+        "fr": {
+          "word": "domaine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Domäne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dominio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dominio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "domínio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "домен",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्षेत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sphere of activity or knowledge"
+  ],
+  "retired": []
+}

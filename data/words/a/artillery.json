@@ -1,0 +1,58 @@
+{
+  "en": "artillery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Large-caliber guns used in warfare on land",
+      "example_en": "The heavy artillery unit provided crucial fire support during the challenging military operation.",
+      "tr": {
+        "fr": {
+          "word": "artillerie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Artillerie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "artillería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "artiglieria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "artilharia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "артиллерия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدفعية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तोपखाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "military detachments using such weapons"
+  ],
+  "retired": []
+}

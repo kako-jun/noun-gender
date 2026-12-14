@@ -1,0 +1,55 @@
+{
+  "en": "vicinity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Nearby area",
+      "tr": {
+        "fr": {
+          "word": "voisinage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Umgebung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vecindad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vicinanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vizinhança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "окрестность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جوار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आस-पास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

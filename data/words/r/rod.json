@@ -1,0 +1,58 @@
+{
+  "en": "rod",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thin straight bar, especially of wood or metal",
+      "example_en": "The metal rod serves as essential structural support for the entire construction framework system.",
+      "tr": {
+        "fr": {
+          "word": "tige",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stange",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "asta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прут",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قضيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a stick or wand"
+  ],
+  "retired": []
+}

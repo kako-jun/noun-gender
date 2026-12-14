@@ -1,0 +1,56 @@
+{
+  "en": "stocking",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Either of a pair of close-fitting nylon garments covering the foot and leg worn by women",
+      "example_en": "The silk stocking had a small run that was barely visible under the hemline.",
+      "tr": {
+        "fr": {
+          "word": "bas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strumpf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "media",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "meia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чулок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جورب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मोज़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

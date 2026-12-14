@@ -1,0 +1,58 @@
+{
+  "en": "shop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building or part of a building where goods or services are sold",
+      "example_en": "The local coffee shop became a popular meeting place for students and freelancers.",
+      "tr": {
+        "fr": {
+          "word": "boutique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschäft",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tienda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "negozio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "loja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "магазин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متجر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुकान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a workshop or studio"
+  ],
+  "retired": []
+}

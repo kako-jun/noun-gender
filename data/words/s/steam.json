@@ -1,0 +1,56 @@
+{
+  "en": "steam",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The vapor into which water is converted when heated, forming a white mist of minute water droplets in the air",
+      "example_en": "The hot steam from the pressure cooker filled the kitchen with delicious cooking aromas.",
+      "tr": {
+        "fr": {
+          "word": "vapeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dampf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vapor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vapore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vapor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بخار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भाप",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

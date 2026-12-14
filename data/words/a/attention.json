@@ -1,0 +1,58 @@
+{
+  "en": "attention",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Notice taken of someone or something",
+      "example_en": "The speaker's remarkable attention to detail made her presentation extremely informative and engaging.",
+      "tr": {
+        "fr": {
+          "word": "attention",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufmerksamkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "atención",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attenzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atenção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "внимание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انتباه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ध्यान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the regarding of someone or something as interesting or important"
+  ],
+  "retired": []
+}

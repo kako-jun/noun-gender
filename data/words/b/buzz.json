@@ -1,0 +1,55 @@
+{
+  "en": "buzz",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Humming sound",
+      "tr": {
+        "fr": {
+          "word": "bourdonnement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Summen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "zumbido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ronzio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "zumbido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жужжание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طنين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भिनभिनाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

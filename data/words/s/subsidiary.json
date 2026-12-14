@@ -1,0 +1,56 @@
+{
+  "en": "subsidiary",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A company controlled by a holding company or larger corporation",
+      "example_en": "The international subsidiary operates independently but reports financial results to the parent corporation quarterly.",
+      "tr": {
+        "fr": {
+          "word": "filiale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tochtergesellschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "subsidiaria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "filiale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "subsidiária",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дочерняя компания",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شركة فرعية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहायक कंपनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

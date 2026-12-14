@@ -1,0 +1,56 @@
+{
+  "en": "pluto",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dwarf planet that is usually farther from the sun than Neptune, the ninth largest body orbiting the sun",
+      "example_en": "Distant Pluto orbits beyond Neptune in the cold outer solar system as a dwarf planet since reclassification.",
+      "tr": {
+        "fr": {
+          "word": "Pluton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pluto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Plutón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "plutone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "plutão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Плутон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بلوتو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्लूटो",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

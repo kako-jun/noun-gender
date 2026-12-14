@@ -1,0 +1,55 @@
+{
+  "en": "combat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fighting",
+      "tr": {
+        "fr": {
+          "word": "combat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kampf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "combate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "combattimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "combate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бой",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قتال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "युद्ध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

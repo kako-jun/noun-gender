@@ -1,0 +1,55 @@
+{
+  "en": "tone",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sound",
+      "tr": {
+        "fr": {
+          "word": "ton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tom",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نغمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

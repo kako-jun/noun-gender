@@ -1,0 +1,58 @@
+{
+  "en": "crescent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The curved shape of the waxing or waning moon",
+      "example_en": "The silver crescent illuminated the midnight sky beautifully tonight under the stars.",
+      "tr": {
+        "fr": {
+          "word": "croissant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Halbmond",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "media luna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mezzaluna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crescente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полумесяц",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هلال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अर्धचंद्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an object or design with this shape"
+  ],
+  "retired": []
+}

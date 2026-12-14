@@ -1,0 +1,58 @@
+{
+  "en": "bedroom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A room for sleeping in",
+      "example_en": "The spacious master bedroom features a walk-in closet and private bathroom with garden views.",
+      "tr": {
+        "fr": {
+          "word": "chambre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlafzimmer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dormitorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "camera da letto",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quarto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спальня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غرفة نوم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शयनकक्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a room furnished with one or more beds"
+  ],
+  "retired": []
+}

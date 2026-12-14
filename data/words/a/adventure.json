@@ -1,0 +1,56 @@
+{
+  "en": "adventure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An unusual and exciting, typically hazardous, experience or activity",
+      "example_en": "Their backpacking adventure through Southeast Asia lasted six exciting and memorable months.",
+      "tr": {
+        "fr": {
+          "word": "aventure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abenteuer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aventura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "avventura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aventura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приключение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مغامرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साहसिक कार्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

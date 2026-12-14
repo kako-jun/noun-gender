@@ -1,0 +1,58 @@
+{
+  "en": "renown",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The condition of being known or talked about by many people",
+      "example_en": "The international renown was the condition of being known by many following Nobel Prize.",
+      "tr": {
+        "fr": {
+          "word": "renommée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruhm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "renombre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "renome",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "известность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شهرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ख्याति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "widespread fame or reputation"
+  ],
+  "retired": []
+}

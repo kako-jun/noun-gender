@@ -1,0 +1,56 @@
+{
+  "en": "field",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of open land, especially one planted with crops or pasture, typically bounded by hedges or fences",
+      "example_en": "The vast wheat field stretched endlessly toward the distant horizon under clear skies.",
+      "tr": {
+        "fr": {
+          "word": "champ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Feld",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "campo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "campo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "campo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поле",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حقل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

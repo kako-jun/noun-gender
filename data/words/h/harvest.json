@@ -1,0 +1,58 @@
+{
+  "en": "harvest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process or period of gathering crops from the fields",
+      "example_en": "The abundant autumn harvest provided essential food supplies for winter storage in rural communities.",
+      "tr": {
+        "fr": {
+          "word": "récolte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ernte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cosecha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raccolto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colheita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "урожай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حصاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फसल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the season's yield or crop"
+  ],
+  "retired": []
+}

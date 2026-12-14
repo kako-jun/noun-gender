@@ -1,0 +1,55 @@
+{
+  "en": "cave",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Underground hollow",
+      "tr": {
+        "fr": {
+          "word": "grotte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Höhle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cueva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grotta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caverna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пещера",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كهف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुफा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

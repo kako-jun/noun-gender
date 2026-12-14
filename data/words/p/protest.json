@@ -1,0 +1,58 @@
+{
+  "en": "protest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A statement or action expressing disapproval of or objection to something",
+      "example_en": "The peaceful protest was a statement expressing disapproval demanding social justice reform loudly.",
+      "tr": {
+        "fr": {
+          "word": "protestation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Protest",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "protesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "protesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "protesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "протест",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احتجاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विरोध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal declaration of dissent"
+  ],
+  "retired": []
+}

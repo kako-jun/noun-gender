@@ -1,0 +1,58 @@
+{
+  "en": "doorway",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An entrance to a room or building through a door",
+      "example_en": "The narrow doorway required careful sideways maneuvering to pass through safely today.",
+      "tr": {
+        "fr": {
+          "word": "embrasure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Türöffnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "entrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "entrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дверной проем",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدخل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "द्वार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an opening for access"
+  ],
+  "retired": []
+}

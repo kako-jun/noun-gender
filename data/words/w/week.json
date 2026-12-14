@@ -1,0 +1,55 @@
+{
+  "en": "week",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A period of seven days",
+      "tr": {
+        "fr": {
+          "word": "semaine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Woche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "semana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "settimana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "semana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "неделя",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسبوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सप्ताह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

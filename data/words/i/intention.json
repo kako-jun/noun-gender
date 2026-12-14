@@ -1,0 +1,58 @@
+{
+  "en": "intention",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing intended",
+      "example_en": "His sincere intention was to help others succeed despite personal challenges.",
+      "tr": {
+        "fr": {
+          "word": "intention",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Absicht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intención",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intenzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "intenção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "намерение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इरादा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an aim or plan"
+  ],
+  "retired": []
+}

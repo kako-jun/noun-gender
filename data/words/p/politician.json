@@ -1,0 +1,56 @@
+{
+  "en": "politician",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person active in party politics or holding or seeking elected office in government",
+      "example_en": "The experienced politician navigated complex legislative negotiations skillfully to achieve policy goals.",
+      "tr": {
+        "fr": {
+          "word": "politicien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Politiker",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "político",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "politico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "político",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "политик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سياسي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजनेता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

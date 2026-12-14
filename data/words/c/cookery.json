@@ -1,0 +1,58 @@
+{
+  "en": "cookery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The practice or skill of preparing and cooking food",
+      "example_en": "French cookery techniques have significantly influenced worldwide culinary traditions over many centuries.",
+      "tr": {
+        "fr": {
+          "word": "cuisine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kochkunst",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cocina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cucina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "culinária",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кулинария",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाक कला",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "culinary arts"
+  ],
+  "retired": []
+}

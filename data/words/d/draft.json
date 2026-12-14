@@ -1,0 +1,58 @@
+{
+  "en": "draft",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A preliminary version of a piece of writing",
+      "example_en": "A cold draft made the room uncomfortably chilly tonight near the window.",
+      "tr": {
+        "fr": {
+          "word": "brouillon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entwurf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "borrador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bozza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rascunho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "черновик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسودة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मसौदा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a current of cool air in a confined space"
+  ],
+  "retired": []
+}

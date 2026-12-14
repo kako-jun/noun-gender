@@ -1,0 +1,58 @@
+{
+  "en": "sunrise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time in the morning when the sun appears or full daylight arrives",
+      "example_en": "The spectacular sunrise over the ocean was worth waking up early to witness from the beach.",
+      "tr": {
+        "fr": {
+          "word": "lever du soleil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sonnenaufgang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amanecer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amanhecer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "восход солнца",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شروق الشمس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूर्योदय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the colors and light visible in the sky at sunrise"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "candle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Wax light source",
+      "tr": {
+        "fr": {
+          "word": "bougie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kerze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "candela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свеча",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شمعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मोमबत्ती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "personality",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The combination of characteristics or qualities that form an individual's distinctive character",
+      "example_en": "The outgoing personality was the combination of characteristics that formed her distinctive character.",
+      "tr": {
+        "fr": {
+          "word": "personnalité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Persönlichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "personalidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "personalità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "personalidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "личность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شخصية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यक्तित्व",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

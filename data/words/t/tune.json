@@ -1,0 +1,55 @@
+{
+  "en": "tune",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Melody",
+      "tr": {
+        "fr": {
+          "word": "mélodie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Melodie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "melodía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "melodia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "melodia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мелодия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لحن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धुन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "kangaroo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large plant-eating marsupial with powerful hind legs for jumping, a long tail for balance, native to Australia",
+      "example_en": "The red kangaroo hops efficiently across the Australian outback terrain using powerful hind legs.",
+      "tr": {
+        "fr": {
+          "word": "kangourou",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Känguru",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "canguro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "canguro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "canguru",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кенгуру",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كنغر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंगारू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

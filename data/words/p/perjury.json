@@ -1,0 +1,56 @@
+{
+  "en": "perjury",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The offense of willfully telling an untruth while under oath in a court of law",
+      "example_en": "The witness perjury involved willfully telling an untruth while under oath in the courtroom.",
+      "tr": {
+        "fr": {
+          "word": "parjure",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meineid",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "perjurio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spergiuro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perjúrio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лжесвидетельство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شهادة زور",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झूठी गवाही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

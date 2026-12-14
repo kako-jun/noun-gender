@@ -1,0 +1,58 @@
+{
+  "en": "mouse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small rodent with a pointed snout and long tail",
+      "example_en": "The tiny field mouse scurried quickly across the kitchen floor when it heard footsteps.",
+      "tr": {
+        "fr": {
+          "word": "souris",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Maus",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ratón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "topo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мышь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فأر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चूहा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a hand-operated device for computers"
+  ],
+  "retired": []
+}

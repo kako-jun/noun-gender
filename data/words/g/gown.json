@@ -1,0 +1,58 @@
+{
+  "en": "gown",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long elegant dress worn on formal occasions",
+      "example_en": "The elegant silk gown flowed gracefully behind her as she walked down the aisle.",
+      "tr": {
+        "fr": {
+          "word": "robe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kleid",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vestido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vestido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "платье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثوب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गाउन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a loose robe worn by professionals such as judges or academics"
+  ],
+  "retired": []
+}

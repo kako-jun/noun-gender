@@ -1,0 +1,58 @@
+{
+  "en": "incentive",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something that motivates or encourages one to do something",
+      "example_en": "The financial incentive successfully motivated employees to exceed their quarterly sales targets consistently.",
+      "tr": {
+        "fr": {
+          "word": "incitation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anreiz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "incentivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incentivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "incentivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стимул",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حافز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रोत्साहन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a payment or reward offered to stimulate effort"
+  ],
+  "retired": []
+}

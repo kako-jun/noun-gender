@@ -1,0 +1,58 @@
+{
+  "en": "jail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place for the confinement of people accused or convicted of crimes",
+      "example_en": "The county jail housed temporary inmates who were awaiting their trial dates.",
+      "tr": {
+        "fr": {
+          "word": "prison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gefängnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cárcel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prigione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cadeia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тюрьма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سجن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जेल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a detention facility"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "installment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sum of money due as one of several equal payments for something, spread over an agreed period",
+      "example_en": "The affordable monthly installment payment plan made the expensive furniture accessible to families with limited budgets.",
+      "tr": {
+        "fr": {
+          "word": "versement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rate",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prestação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "взнос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قسط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किस्त",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

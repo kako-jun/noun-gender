@@ -1,0 +1,56 @@
+{
+  "en": "elbow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The joint between the forearm and the upper arm",
+      "example_en": "The tennis player injured her elbow during the championship match last weekend.",
+      "tr": {
+        "fr": {
+          "word": "coude",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ellbogen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "codo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gomito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cotovelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "локоть",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोहनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

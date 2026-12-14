@@ -1,0 +1,55 @@
+{
+  "en": "coffee",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Drink",
+      "tr": {
+        "fr": {
+          "word": "café",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kaffee",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "café",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "caffè",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "café",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кофе",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قهوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कॉफी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

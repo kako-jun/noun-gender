@@ -1,0 +1,58 @@
+{
+  "en": "registry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place or office where registers or records are kept",
+      "example_en": "The wedding registry was a place where registers are kept containing gift preferences carefully.",
+      "tr": {
+        "fr": {
+          "word": "registre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Registratur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "registro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anagrafe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "registro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "регистратура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكتب سجلات",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रजिस्ट्री",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an official list or record"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "talk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Communication by spoken words",
+      "example_en": "The motivational talk inspired the team to work harder toward achieving their ambitious goals.",
+      "tr": {
+        "fr": {
+          "word": "discussion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gespräch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "charla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "discorso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conversa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "беседа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حديث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वार्ता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a conversation or discussion",
+    "a formal address or discourse"
+  ],
+  "retired": []
+}

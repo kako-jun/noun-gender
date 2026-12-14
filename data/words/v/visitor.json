@@ -1,0 +1,55 @@
+{
+  "en": "visitor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person who visits",
+      "tr": {
+        "fr": {
+          "word": "visiteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Besucher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "visitante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "visitatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "visitante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "посетитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زائر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आगंतुक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

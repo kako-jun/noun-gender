@@ -1,0 +1,56 @@
+{
+  "en": "sermon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A talk on a religious or moral subject, especially one given during a church service and based on a passage from the Bible",
+      "example_en": "The Sunday sermon addressed community values, personal responsibility, and moral behavior from biblical passages and teachings.",
+      "tr": {
+        "fr": {
+          "word": "sermon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Predigt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sermón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sermone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sermão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проповедь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपदेश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

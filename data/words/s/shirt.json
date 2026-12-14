@@ -1,0 +1,56 @@
+{
+  "en": "shirt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A garment for the upper body made of cotton or a similar fabric, with a collar and sleeves",
+      "example_en": "The white dress shirt was required attire for all employees at the formal event.",
+      "tr": {
+        "fr": {
+          "word": "chemise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hemd",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "camisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "camicia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "camisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рубашка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قميص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमीज़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

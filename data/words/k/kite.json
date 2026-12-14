@@ -1,0 +1,56 @@
+{
+  "en": "kite",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A lightweight toy consisting of a frame covered with thin material, flown in the wind on the end of a string",
+      "example_en": "The colorful kite soared high above the beach on a windy afternoon delighting children.",
+      "tr": {
+        "fr": {
+          "word": "cerf-volant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drachen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cometa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aquilone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pipa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воздушный змей",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طائرة ورقية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पतंग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

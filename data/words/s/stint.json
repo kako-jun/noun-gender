@@ -1,0 +1,58 @@
+{
+  "en": "stint",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person's fixed or allotted period of work",
+      "example_en": "His three-year military stint provided valuable discipline and work experience for future career opportunities.",
+      "tr": {
+        "fr": {
+          "word": "période",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeitraum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "período",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "periodo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "período",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "период работы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فترة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवधि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a limitation of supply or effort"
+  ],
+  "retired": []
+}

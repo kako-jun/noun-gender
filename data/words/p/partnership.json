@@ -1,0 +1,58 @@
+{
+  "en": "partnership",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being a partner",
+      "example_en": "The successful business partnership required mutual trust constantly to maintain relationships.",
+      "tr": {
+        "fr": {
+          "word": "partenariat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Partnerschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asociación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "partnership",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parceria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "партнёрство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شراكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साझेदारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an association of two or more people as partners"
+  ],
+  "retired": []
+}

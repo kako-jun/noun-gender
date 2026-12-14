@@ -1,0 +1,56 @@
+{
+  "en": "cooking",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The practice or skill of preparing food by combining and heating ingredients",
+      "example_en": "Home cooking brings the entire family together happily every single evening.",
+      "tr": {
+        "fr": {
+          "word": "cuisine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kochen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cocina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cucina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cozinha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "готовка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खाना पकाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "size",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The relative extent of something",
+      "example_en": "The large size of the apartment made it perfect for a growing family with children.",
+      "tr": {
+        "fr": {
+          "word": "taille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Größe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tamaño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dimensione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tamanho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "размер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حجم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a measurement or extent of something",
+    "each of the classes into which garments are divided"
+  ],
+  "retired": []
+}

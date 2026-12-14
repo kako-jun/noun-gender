@@ -1,0 +1,56 @@
+{
+  "en": "snail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mollusk with a single spiral shell into which the whole body can be withdrawn",
+      "example_en": "The garden snail moved slowly across the damp path leaving a visible slime trail behind.",
+      "tr": {
+        "fr": {
+          "word": "escargot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnecke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caracol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lumaca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caracol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "улитка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حلزون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घोंघा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "attraction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or power of evoking interest, pleasure, or liking for someone or something",
+      "example_en": "The museum's main attraction is an enormous dinosaur skeleton displayed in the central hall.",
+      "tr": {
+        "fr": {
+          "word": "attraction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Attraktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "atracción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "притяжение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جذب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आकर्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

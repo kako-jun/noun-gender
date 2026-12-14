@@ -1,0 +1,56 @@
+{
+  "en": "photographer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who takes photographs, either professionally or as a hobby",
+      "example_en": "The wedding photographer was a person who takes photographs professionally to capture special moments.",
+      "tr": {
+        "fr": {
+          "word": "photographe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fotograf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fotógrafo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fotografo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fotógrafo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фотограф",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फोटोग्राफर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

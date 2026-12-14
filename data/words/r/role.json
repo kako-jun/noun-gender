@@ -1,0 +1,58 @@
+{
+  "en": "role",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The function assumed or part played by a person in a particular situation",
+      "example_en": "The leading role was the function assumed by person launching successful acting career.",
+      "tr": {
+        "fr": {
+          "word": "rôle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rolle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "papel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ruolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "papel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "роль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूमिका",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an actor's part in a play or film"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "deputy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person appointed to act as a substitute for another",
+      "example_en": "The sheriff deputy patrolled rural county roads regularly every day for safety.",
+      "tr": {
+        "fr": {
+          "word": "adjoint",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stellvertreter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diputado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deputado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заместитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نائب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a parliamentary representative"
+  ],
+  "retired": []
+}

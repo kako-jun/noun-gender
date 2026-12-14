@@ -1,0 +1,58 @@
+{
+  "en": "dinosaur",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fossil reptile of the Mesozoic era, often reaching enormous size",
+      "example_en": "The Tyrannosaurus dinosaur dominated the prehistoric landscape millions of years ago completely.",
+      "tr": {
+        "fr": {
+          "word": "dinosaure",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dinosaurier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dinosaurio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dinosauro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dinossauro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "динозавр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ديناصور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डायनासोर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an outdated thing"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "mosque",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building used for public Islamic worship",
+      "example_en": "The magnificent mosque featured intricate geometric patterns and beautiful calligraphy everywhere throughout.",
+      "tr": {
+        "fr": {
+          "word": "mosquée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Moschee",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mezquita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "moschea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mesquita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мечеть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسجد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मस्जिद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

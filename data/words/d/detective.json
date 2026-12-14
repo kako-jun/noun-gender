@@ -1,0 +1,56 @@
+{
+  "en": "detective",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person, especially a police officer, whose occupation is to investigate crimes",
+      "example_en": "The private detective solved the mysterious disappearance case successfully after months investigating.",
+      "tr": {
+        "fr": {
+          "word": "détective",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Detektiv",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "detective",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "detective",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "detetive",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "детектив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محقق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जासूस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

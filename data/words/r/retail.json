@@ -1,0 +1,56 @@
+{
+  "en": "retail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sale of goods to the public in relatively small quantities for use or consumption rather than for resale",
+      "example_en": "The small business shifted from wholesale to retail operations for better profit margins and direct customer relationships.",
+      "tr": {
+        "fr": {
+          "word": "vente au détail",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einzelhandel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "venta al por menor",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vendita al dettaglio",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "varejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "розничная торговля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تجزئة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खुदरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

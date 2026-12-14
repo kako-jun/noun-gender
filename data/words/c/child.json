@@ -1,0 +1,58 @@
+{
+  "en": "child",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A young human being below the age of puberty",
+      "example_en": "The child asked questions constantly about everything observed in the natural world.",
+      "tr": {
+        "fr": {
+          "word": "enfant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kind",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "niño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bambino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "criança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ребёнок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طفل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बच्चा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a son or daughter of any age"
+  ],
+  "retired": []
+}

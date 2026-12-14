@@ -1,0 +1,58 @@
+{
+  "en": "bargain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An agreement between two or more parties as to what each party will do for the other",
+      "example_en": "The incredible bargain at the clearance sale saved her over two hundred dollars.",
+      "tr": {
+        "fr": {
+          "word": "affaire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnäppchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ganga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "affare",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pechincha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сделка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صفقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सौदा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something bought cheaply"
+  ],
+  "retired": []
+}

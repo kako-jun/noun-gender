@@ -1,0 +1,56 @@
+{
+  "en": "lipstick",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A colored cosmetic applied to the lips from a small solid stick",
+      "example_en": "Vintage red lipstick shades from the nineteen-fifties complemented the retro fashion theme at the themed party.",
+      "tr": {
+        "fr": {
+          "word": "rouge à lèvres",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lippenstift",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lápiz labial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rossetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "batom",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "помада",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أحمر شفاه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लिपस्टिक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

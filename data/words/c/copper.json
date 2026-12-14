@@ -1,0 +1,56 @@
+{
+  "en": "copper",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A reddish-brown metallic chemical element used for electrical wiring and construction",
+      "example_en": "Pure copper conducts electricity efficiently throughout electrical circuits reliably without significant loss.",
+      "tr": {
+        "fr": {
+          "word": "cuivre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kupfer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cobre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cobre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "медь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نحاس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तांबा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "shovel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tool resembling a spade with a broad blade and typically upturned sides, used for moving coal, earth, snow, or other material",
+      "example_en": "The heavy-duty shovel made clearing snow from the driveway much easier and faster.",
+      "tr": {
+        "fr": {
+          "word": "pelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schaufel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pá",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лопата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجرفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेलचा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

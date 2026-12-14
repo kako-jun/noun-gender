@@ -1,0 +1,58 @@
+{
+  "en": "extract",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A preparation containing the active ingredient of a substance in concentrated form",
+      "example_en": "Vanilla extract added rich flavor and aroma to the homemade chocolate cake.",
+      "tr": {
+        "fr": {
+          "word": "extrait",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Extrakt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "extracto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "estratto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "extrato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экстракт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستخلص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a short passage taken from a piece of writing, music, or film"
+  ],
+  "retired": []
+}

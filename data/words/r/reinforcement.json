@@ -1,0 +1,58 @@
+{
+  "en": "reinforcement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of reinforcing or strengthening",
+      "example_en": "The steel reinforcement was the action of strengthening concrete foundation significantly improving building stability.",
+      "tr": {
+        "fr": {
+          "word": "renforcement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verstärkung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "refuerzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rinforzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reforço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "усиление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعزيز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुदृढ़ीकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "additional personnel sent to increase strength"
+  ],
+  "retired": []
+}

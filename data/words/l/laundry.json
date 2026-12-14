@@ -1,0 +1,56 @@
+{
+  "en": "laundry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Clothes and linens that need to be washed or that have been newly washed",
+      "example_en": "The weekly laundry routine on Sunday mornings kept the entire family wardrobe consistently clean and fresh.",
+      "tr": {
+        "fr": {
+          "word": "lessive",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wäsche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ropa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bucato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lavanderia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бельё",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غسيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कपड़े",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

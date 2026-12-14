@@ -1,0 +1,56 @@
+{
+  "en": "attempt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An effort to achieve or complete a difficult task or action",
+      "example_en": "His first attempt at writing a novel was surprisingly successful and received positive reviews.",
+      "tr": {
+        "fr": {
+          "word": "tentative",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Versuch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tentativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tentativa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "попытка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محاولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रयास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

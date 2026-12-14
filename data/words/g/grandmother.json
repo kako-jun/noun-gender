@@ -1,0 +1,56 @@
+{
+  "en": "grandmother",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The mother of one's father or mother",
+      "example_en": "The loving grandmother baked fresh cookies for her grandchildren every Sunday afternoon.",
+      "tr": {
+        "fr": {
+          "word": "grand-mère",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Großmutter",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abuela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nonna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avó",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бабушка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दादी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

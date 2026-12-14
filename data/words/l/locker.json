@@ -1,0 +1,56 @@
+{
+  "en": "locker",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small lockable compartment or cabinet for storing personal belongings, typically in a public or shared facility",
+      "example_en": "The gym locker secured personal belongings during workout sessions in the public facility.",
+      "tr": {
+        "fr": {
+          "word": "casier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schließfach",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "casillero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "armadietto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "armário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шкафчик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خزانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लॉकर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

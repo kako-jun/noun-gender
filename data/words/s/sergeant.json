@@ -1,0 +1,56 @@
+{
+  "en": "sergeant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A noncommissioned officer in the armed forces or police ranking below an officer and above a corporal",
+      "example_en": "The experienced military sergeant trained new recruits in proper protocol, discipline, and tactical skills for combat operations.",
+      "tr": {
+        "fr": {
+          "word": "sergent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Feldwebel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sargento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sergente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sargento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сержант",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رقيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सार्जेंट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

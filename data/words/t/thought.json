@@ -1,0 +1,58 @@
+{
+  "en": "thought",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An idea or opinion produced by thinking or occurring suddenly in the mind",
+      "example_en": "The brilliant thought came to him suddenly while he was taking a morning shower.",
+      "tr": {
+        "fr": {
+          "word": "pensée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gedanke",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pensamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pensiero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pensamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мысль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فكرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action or process of thinking"
+  ],
+  "retired": []
+}

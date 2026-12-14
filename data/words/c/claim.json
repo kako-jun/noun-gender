@@ -1,0 +1,55 @@
+{
+  "en": "claim",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "State something is true or demand as a right",
+      "tr": {
+        "fr": {
+          "word": "revendication",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anspruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reclamo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rivendicazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reivindicação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "утверждение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مطالبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दावा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

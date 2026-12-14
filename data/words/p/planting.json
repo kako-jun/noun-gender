@@ -1,0 +1,56 @@
+{
+  "en": "planting",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of placing a seed, bulb, or plant in the ground so that it can grow",
+      "example_en": "Spring planting season includes vegetables, herbs, and flowering annuals in the carefully prepared garden beds with compost.",
+      "tr": {
+        "fr": {
+          "word": "plantation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bepflanzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plantación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piantagione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "plantio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "посадка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زراعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रोपण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

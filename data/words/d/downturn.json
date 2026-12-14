@@ -1,0 +1,58 @@
+{
+  "en": "downturn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A decline in economic, business, or other activity",
+      "example_en": "The recent economic downturn has severely affected small businesses throughout the entire region this quarter.",
+      "tr": {
+        "fr": {
+          "word": "baisse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abschwung",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "declive",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ribasso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "declínio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انحدار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंदी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a downward trend"
+  ],
+  "retired": []
+}

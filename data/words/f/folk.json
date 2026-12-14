@@ -1,0 +1,56 @@
+{
+  "en": "folk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "People",
+      "example_en": "The local folk preserved ancient cultural traditions through storytelling and traditional music performances.",
+      "tr": {
+        "fr": {
+          "word": "peuple",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Volk",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "povo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "народ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लोग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

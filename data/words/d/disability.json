@@ -1,0 +1,56 @@
+{
+  "en": "disability",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A physical or mental condition that limits movements, senses, or activities",
+      "example_en": "Physical disability never limited personal achievements and success in life despite challenges.",
+      "tr": {
+        "fr": {
+          "word": "handicap",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Behinderung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "discapacidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disabilità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deficiência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инвалидность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعاقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विकलांगता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

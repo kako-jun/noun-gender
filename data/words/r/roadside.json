@@ -1,0 +1,58 @@
+{
+  "en": "roadside",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The strip of land beside a road",
+      "example_en": "The broken-down car sat on the narrow roadside while the driver waited for emergency assistance to arrive.",
+      "tr": {
+        "fr": {
+          "word": "bord de route",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Straßenrand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "borde de carretera",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ciglio della strada",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "beira-da-estrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обочина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جانب طريق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सड़क किनारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "situated or positioned at the side of a road"
+  ],
+  "retired": []
+}

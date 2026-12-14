@@ -1,0 +1,58 @@
+{
+  "en": "mess",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dirty or untidy state",
+      "example_en": "The terrible kitchen mess after cooking the elaborate dinner required thorough cleaning and significant effort.",
+      "tr": {
+        "fr": {
+          "word": "désordre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Durcheinander",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desorden",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disordine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bagunça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "беспорядок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فوضى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गड़बड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a situation that is confused and full of problems"
+  ],
+  "retired": []
+}

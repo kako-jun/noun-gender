@@ -1,0 +1,58 @@
+{
+  "en": "cramp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A painful involuntary contraction of a muscle",
+      "example_en": "The painful leg cramp interrupted the marathon runner's pace during the race.",
+      "tr": {
+        "fr": {
+          "word": "crampe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krampf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calambre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "crampo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cãibra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "судорога",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشنج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऐंठन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a restriction or limitation on freedom"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "bank",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A financial establishment that uses money deposited by customers for investment",
+      "example_en": "The local bank offers competitive interest rates on savings accounts and home mortgages.",
+      "tr": {
+        "fr": {
+          "word": "banque",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bank",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "banco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "banca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "banco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "банк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بنك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बैंक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the land alongside a river"
+  ],
+  "retired": []
+}

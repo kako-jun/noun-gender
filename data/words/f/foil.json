@@ -1,0 +1,56 @@
+{
+  "en": "foil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Metal hammered or rolled into a thin flexible sheet, used chiefly for covering or wrapping food",
+      "example_en": "The aluminum foil wrapped leftovers perfectly, preserving freshness and preventing food spoilage.",
+      "tr": {
+        "fr": {
+          "word": "papier aluminium",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Folie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "papel de aluminio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "foglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "papel alumínio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фольга",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رقائق",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पन्नी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

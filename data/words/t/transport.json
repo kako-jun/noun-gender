@@ -1,0 +1,58 @@
+{
+  "en": "transport",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A means of carrying people or goods",
+      "example_en": "Public transport provides affordable and environmentally friendly travel options for millions of urban commuters daily.",
+      "tr": {
+        "fr": {
+          "word": "transport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Transportmittel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "transporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trasporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "transporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "транспорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिवहन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a vehicle or conveyance system"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "reign",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The period during which a sovereign rules",
+      "example_en": "The peaceful reign was the period during which sovereign ruled bringing prosperity to kingdom.",
+      "tr": {
+        "fr": {
+          "word": "règne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herrschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reinado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "regno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reinado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "правление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حكم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शासनकाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the period during which someone holds a position of power"
+  ],
+  "retired": []
+}

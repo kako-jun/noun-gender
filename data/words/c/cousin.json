@@ -1,0 +1,58 @@
+{
+  "en": "cousin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A child of one's uncle or aunt",
+      "example_en": "My first cousin visited our family during the summer holidays every year.",
+      "tr": {
+        "fr": {
+          "word": "cousin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Cousin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "primo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cugino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "primo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "двоюродный брат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ابن عم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चचेरा भाई",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a relative descended from a common ancestor"
+  ],
+  "retired": []
+}

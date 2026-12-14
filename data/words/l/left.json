@@ -1,0 +1,56 @@
+{
+  "en": "left",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The side or direction that is on the west when one is facing north",
+      "example_en": "The political left in many countries has traditionally advocated strongly for progressive social welfare policies.",
+      "tr": {
+        "fr": {
+          "word": "gauche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Linke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "izquierda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sinistra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esquerda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "левая сторона",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يسار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वाम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

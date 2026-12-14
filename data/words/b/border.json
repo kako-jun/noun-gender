@@ -1,0 +1,55 @@
+{
+  "en": "border",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Boundary",
+      "tr": {
+        "fr": {
+          "word": "frontière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grenze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "frontera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "confine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fronteira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "граница",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حدود",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीमा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

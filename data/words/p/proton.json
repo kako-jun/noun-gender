@@ -1,0 +1,56 @@
+{
+  "en": "proton",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A stable subatomic particle with positive electric charge found in atomic nuclei",
+      "example_en": "The atomic nucleus contains proton and neutron particles held together by strong force.",
+      "tr": {
+        "fr": {
+          "word": "proton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Proton",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "protón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "protone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "próton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "протон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بروتون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रोटॉन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

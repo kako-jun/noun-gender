@@ -1,0 +1,58 @@
+{
+  "en": "pilgrim",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who journeys to a sacred place for religious reasons",
+      "example_en": "The medieval pilgrim traveled hundreds of miles to visit sacred shrine for spiritual purposes.",
+      "tr": {
+        "fr": {
+          "word": "pèlerin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pilger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "peregrino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pellegrino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peregrino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "паломник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तीर्थयात्री",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one of the English settlers in Plymouth colony"
+  ],
+  "retired": []
+}

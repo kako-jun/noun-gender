@@ -1,0 +1,58 @@
+{
+  "en": "explosion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A violent and destructive shattering or blowing apart of something",
+      "example_en": "The controlled explosion demolished the unsafe building safely without causing collateral damage.",
+      "tr": {
+        "fr": {
+          "word": "explosion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Explosion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "explosión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esplosione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "explosão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "взрыв",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انفجار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विस्फोट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden outburst of something such as noise, light, or violent emotion"
+  ],
+  "retired": []
+}

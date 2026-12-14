@@ -1,0 +1,58 @@
+{
+  "en": "ingredient",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Any of the foods or substances combined to make a particular dish or product",
+      "example_en": "The secret ingredient made grandmother's cookies irresistibly delicious and unique among family recipes.",
+      "tr": {
+        "fr": {
+          "word": "ingrédient",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zutat",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ingrediente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ingrediente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ingrediente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ингредиент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सामग्री",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a component element"
+  ],
+  "retired": []
+}

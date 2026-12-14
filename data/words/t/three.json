@@ -1,0 +1,58 @@
+{
+  "en": "three",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The cardinal number that is the sum of two and one",
+      "example_en": "The number three holds special significance in many cultures, religions, and mathematical patterns throughout human history.",
+      "tr": {
+        "fr": {
+          "word": "trois",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tres",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "três",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тройка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثلاثة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तीन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a set of this many people or items"
+  ],
+  "retired": []
+}

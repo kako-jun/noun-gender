@@ -1,0 +1,56 @@
+{
+  "en": "guarantee",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A formal promise or assurance that certain conditions will be fulfilled, especially regarding quality or durability of a product",
+      "example_en": "The comprehensive manufacturer guarantee covered all product defects and malfunctions for two full years.",
+      "tr": {
+        "fr": {
+          "word": "garantie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Garantie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "garantía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "garanzia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "garantia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гарантия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضمان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गारंटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

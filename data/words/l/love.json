@@ -1,0 +1,58 @@
+{
+  "en": "love",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An intense feeling of deep affection",
+      "example_en": "Their deep true love for each other successfully conquered all obstacles and challenges throughout many years.",
+      "tr": {
+        "fr": {
+          "word": "amour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Liebe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "amore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "любовь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रेम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing that one loves"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "vegetable",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Edible plant",
+      "tr": {
+        "fr": {
+          "word": "légume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gemüse",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vegetal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "verdura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vegetal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "овощ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خضار",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सब्जी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

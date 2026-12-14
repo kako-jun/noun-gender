@@ -1,0 +1,58 @@
+{
+  "en": "stereo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sound system that is designed to play recordings through two or more separate channels",
+      "example_en": "The high-quality stereo system delivered crystal clear sound throughout the entire living room space.",
+      "tr": {
+        "fr": {
+          "word": "chaîne stéréo",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stereoanlage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estéreo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stereo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estéreo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стереосистема",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ستيريو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्टीरियो",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "stereophonic sound"
+  ],
+  "retired": []
+}

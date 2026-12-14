@@ -1,0 +1,58 @@
+{
+  "en": "duck",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A waterbird with a broad blunt bill, short legs, and webbed feet",
+      "example_en": "The wild duck swam gracefully across the pond in early morning.",
+      "tr": {
+        "fr": {
+          "word": "canard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anatra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "утка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बत्तख",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the act of lowering the head quickly"
+  ],
+  "retired": []
+}

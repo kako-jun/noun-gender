@@ -1,0 +1,58 @@
+{
+  "en": "hose",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flexible tube for conveying water or other fluids",
+      "example_en": "The flexible garden hose sprayed cooling water across the lawn during prolonged drought conditions.",
+      "tr": {
+        "fr": {
+          "word": "tuyau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlauch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "manguera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tubo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mangueira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шланг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خرطوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "close-fitting garments covering the legs and feet"
+  ],
+  "retired": []
+}

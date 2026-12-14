@@ -1,0 +1,59 @@
+{
+  "en": "margin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The edge or border of something",
+      "example_en": "The profit margin determines business sustainability and potential for future growth and expansion.",
+      "tr": {
+        "fr": {
+          "word": "marge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "margen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "margine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "margem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поле",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هامش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हाशिया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an amount by which something is won",
+    "the difference between cost and selling price"
+  ],
+  "retired": []
+}

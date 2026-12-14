@@ -1,0 +1,56 @@
+{
+  "en": "poison",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance capable of causing illness or death when introduced into or absorbed by a living organism",
+      "example_en": "Rat poison required careful storage away from children and pets for safety reasons.",
+      "tr": {
+        "fr": {
+          "word": "poison",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gift",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "veneno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "veleno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "veneno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "яд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जहर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

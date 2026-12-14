@@ -1,0 +1,55 @@
+{
+  "en": "clench",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Tight grip",
+      "tr": {
+        "fr": {
+          "word": "serrement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Griff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agarre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stretta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aperto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сжатие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कसना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

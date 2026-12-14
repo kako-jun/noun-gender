@@ -1,0 +1,58 @@
+{
+  "en": "rarity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or quality of being rare",
+      "example_en": "The rarity of this particular butterfly species makes it an extremely valuable discovery for conservation biologists worldwide.",
+      "tr": {
+        "fr": {
+          "word": "rareté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Seltenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rareza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rarità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "raridade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "редкость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ندرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुर्लभता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thing that is rare, especially one having particular value"
+  ],
+  "retired": []
+}

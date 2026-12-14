@@ -1,0 +1,56 @@
+{
+  "en": "emperor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sovereign ruler of great power and rank, especially one ruling an empire",
+      "example_en": "The Roman emperor ruled vast territories across Europe, Africa, and Asia.",
+      "tr": {
+        "fr": {
+          "word": "empereur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kaiser",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "emperador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "imperatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "imperador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "император",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إمبراطور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सम्राट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

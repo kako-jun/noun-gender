@@ -1,0 +1,57 @@
+{
+  "en": "classmate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fellow student in same class",
+      "tr": {
+        "fr": {
+          "word": "camarade",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klassenkamerad",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "compañero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "compagno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colega",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "одноклассник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زميل صف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहपाठी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "school companion"
+  ],
+  "retired": []
+}

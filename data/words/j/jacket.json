@@ -1,0 +1,56 @@
+{
+  "en": "jacket",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An outer garment extending to the waist or hips, typically having sleeves and a fastening down the front",
+      "example_en": "The leather jacket protected the motorcyclist from cold wind during the long ride.",
+      "tr": {
+        "fr": {
+          "word": "veste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jacke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "chaqueta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giacca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jaqueta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "куртка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سترة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जैकेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

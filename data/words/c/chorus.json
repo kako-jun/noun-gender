@@ -1,0 +1,55 @@
+{
+  "en": "chorus",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Group of singers",
+      "tr": {
+        "fr": {
+          "word": "chœur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "coro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كورس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोरस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

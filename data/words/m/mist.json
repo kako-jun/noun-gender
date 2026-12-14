@@ -1,0 +1,56 @@
+{
+  "en": "mist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cloud of tiny water droplets suspended in the atmosphere near ground level reducing visibility",
+      "example_en": "Morning mist shrouded the valley floor, creating an ethereal, mysterious atmosphere.",
+      "tr": {
+        "fr": {
+          "word": "brume",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nebel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "niebla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "foschia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "névoa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "туман",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضباب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धुंध",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

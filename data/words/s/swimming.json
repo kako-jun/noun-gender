@@ -1,0 +1,56 @@
+{
+  "en": "swimming",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sport or activity of propelling oneself through water using the limbs",
+      "example_en": "Regular swimming exercise strengthens muscles and improves cardiovascular fitness without stressing joints like running does.",
+      "tr": {
+        "fr": {
+          "word": "natation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwimmen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "natación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nuoto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "natação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "плавание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سباحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तैराकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

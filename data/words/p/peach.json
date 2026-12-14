@@ -1,0 +1,56 @@
+{
+  "en": "peach",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A soft round fruit with fuzzy yellow-pink skin, juicy orange-pink flesh, and a hard stone",
+      "example_en": "The ripe peach had soft fuzzy skin and incredibly juicy flesh that dripped everywhere.",
+      "tr": {
+        "fr": {
+          "word": "pêche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pfirsich",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "melocotón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pesca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pêssego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "персик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خوخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आड़ू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

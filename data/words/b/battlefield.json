@@ -1,0 +1,58 @@
+{
+  "en": "battlefield",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The piece of ground on which a battle is or was fought",
+      "example_en": "The historic battlefield has been preserved as a solemn memorial to fallen soldiers.",
+      "tr": {
+        "fr": {
+          "word": "champ de bataille",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlachtfeld",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "campo de batalla",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "campo di battaglia",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "campo de batalha",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поле битвы",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ساحة معركة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "युद्धक्षेत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an area of conflict or disagreement"
+  ],
+  "retired": []
+}

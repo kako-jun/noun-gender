@@ -1,0 +1,58 @@
+{
+  "en": "mediation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Intervention in a dispute to resolve it",
+      "example_en": "The skilled professional mediation successfully resolved the contentious contract dispute between the two companies.",
+      "tr": {
+        "fr": {
+          "word": "médiation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vermittlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mediación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mediazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mediação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "посредничество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وساطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मध्यस्थता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of mediating"
+  ],
+  "retired": []
+}

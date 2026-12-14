@@ -1,0 +1,56 @@
+{
+  "en": "table",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of furniture with a flat top and one or more legs, providing a level surface for eating, writing, or working at",
+      "example_en": "The antique dining table seated twelve people comfortably for holiday meals and family gatherings.",
+      "tr": {
+        "fr": {
+          "word": "table",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tisch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tavolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طاولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मेज",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

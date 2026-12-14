@@ -1,0 +1,58 @@
+{
+  "en": "gust",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden strong rush of wind",
+      "example_en": "The unexpected gust lifted leaves and debris high into the air before scattering them across the residential neighborhood.",
+      "tr": {
+        "fr": {
+          "word": "rafale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Windstoß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ráfaga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raffica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rajada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "порыв",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झोंका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a brief burst of rain, sound, or emotion"
+  ],
+  "retired": []
+}

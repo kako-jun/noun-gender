@@ -1,0 +1,59 @@
+{
+  "en": "blessing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "God's favor and protection",
+      "example_en": "The priest's blessing provided spiritual comfort to the family during their time of grief.",
+      "tr": {
+        "fr": {
+          "word": "bénédiction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Segen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bendición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "benedizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bênção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "благословение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بركة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आशीर्वाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a prayer asking for divine favor",
+    "something promoting happiness or welfare"
+  ],
+  "retired": []
+}

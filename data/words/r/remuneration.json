@@ -1,0 +1,58 @@
+{
+  "en": "remuneration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Money paid for work or services",
+      "example_en": "The fair remuneration was money paid for work attracting skilled professional candidates successfully.",
+      "tr": {
+        "fr": {
+          "word": "rémunération",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vergütung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "remuneración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "retribuzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "remuneração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вознаграждение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أجر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पारिश्रमिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "payment for services rendered or losses incurred"
+  ],
+  "retired": []
+}

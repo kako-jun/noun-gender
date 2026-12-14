@@ -1,0 +1,55 @@
+{
+  "en": "vine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Climbing plant",
+      "tr": {
+        "fr": {
+          "word": "vigne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rebe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enredadera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "videira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лоза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

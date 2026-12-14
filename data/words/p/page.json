@@ -1,0 +1,58 @@
+{
+  "en": "page",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "One side of a sheet of paper in a book",
+      "example_en": "The blank page awaited creative writing inspiration from the author.",
+      "tr": {
+        "fr": {
+          "word": "page",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Seite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "página",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pagina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "página",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "страница",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صفحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पृष्ठ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a section of data displayed on a screen"
+  ],
+  "retired": []
+}

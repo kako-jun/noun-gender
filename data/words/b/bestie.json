@@ -1,0 +1,58 @@
+{
+  "en": "bestie",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "One's best friend",
+      "example_en": "Her bestie has been her closest friend and confidant since elementary school days.",
+      "tr": {
+        "fr": {
+          "word": "meilleur ami",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Freund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mejor amigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "migliore amico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "melhor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лучшая подруга",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أفضل صديق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सबसे अच्छा दोस्त",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person's closest companion"
+  ],
+  "retired": []
+}

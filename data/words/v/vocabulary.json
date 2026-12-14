@@ -1,0 +1,55 @@
+{
+  "en": "vocabulary",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Words known",
+      "tr": {
+        "fr": {
+          "word": "vocabulaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wortschatz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vocabulario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vocabolario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vocabulário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "словарный запас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مفردات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शब्दावली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "universe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "All of space and time",
+      "tr": {
+        "fr": {
+          "word": "univers",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Universum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "universo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "universo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "universo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вселенная",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्रह्मांड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

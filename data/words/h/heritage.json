@@ -1,0 +1,58 @@
+{
+  "en": "heritage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Property that is or may be inherited",
+      "example_en": "The family heritage included valuable farmland, antique furniture, and precious heirlooms passed down through many generations.",
+      "tr": {
+        "fr": {
+          "word": "patrimoine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erbe",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "herencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "patrimonio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "herança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наследие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تراث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विरासत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "valued objects and qualities such as cultural traditions"
+  ],
+  "retired": []
+}

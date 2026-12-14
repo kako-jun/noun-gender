@@ -1,0 +1,56 @@
+{
+  "en": "fate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The development of events beyond a person's control, regarded as determined by a supernatural power",
+      "example_en": "An unexpected twist of fate changed the entire course of their lives dramatically.",
+      "tr": {
+        "fr": {
+          "word": "destin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schicksal",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "destino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "destino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "destino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "судьба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قدر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भाग्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

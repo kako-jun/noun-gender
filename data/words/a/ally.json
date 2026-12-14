@@ -1,0 +1,58 @@
+{
+  "en": "ally",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state formally cooperating with another for military or other purposes",
+      "example_en": "Canada has been a trusted ally of the United States for over a century.",
+      "tr": {
+        "fr": {
+          "word": "allié",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbündeter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aliado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alleato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aliado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "союзник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حليف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मित्र राष्ट्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or organization that cooperates with another"
+  ],
+  "retired": []
+}

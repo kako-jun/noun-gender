@@ -1,0 +1,55 @@
+{
+  "en": "brain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Organ",
+      "tr": {
+        "fr": {
+          "word": "cerveau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gehirn",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cerebro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cervello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cérebro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мозг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دماغ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मस्तिष्क",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "blush",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A reddening of the face as a sign of embarrassment or shame",
+      "example_en": "The involuntary blush revealed her embarrassment at being caught off guard by the question.",
+      "tr": {
+        "fr": {
+          "word": "rougeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erröten",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rubor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rossore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rubor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "румянец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احمرار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शरमाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "pink or pale red tint"
+  ],
+  "retired": []
+}

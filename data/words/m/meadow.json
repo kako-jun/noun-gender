@@ -1,0 +1,56 @@
+{
+  "en": "meadow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of grassland, especially one used for hay",
+      "example_en": "The sunny open meadow was filled completely with hundreds of colorful wildflowers blooming naturally everywhere.",
+      "tr": {
+        "fr": {
+          "word": "prairie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wiese",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pradera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "луг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घास का मैदान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

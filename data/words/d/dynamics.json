@@ -1,0 +1,58 @@
+{
+  "en": "dynamics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of mechanics concerned with motion and forces",
+      "example_en": "Family dynamics changed significantly after the divorce proceedings concluded and settled.",
+      "tr": {
+        "fr": {
+          "word": "dynamique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dynamik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dinámica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dinamica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dinâmica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "динамика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ديناميات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गतिशीलता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the forces producing motion or change"
+  ],
+  "retired": []
+}

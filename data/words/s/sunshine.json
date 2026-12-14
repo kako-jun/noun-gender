@@ -1,0 +1,56 @@
+{
+  "en": "sunshine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Direct sunlight unbroken by cloud, especially over a comparatively large area",
+      "example_en": "The bright sunshine improved everyone's mood after days of gray cloudy weather and rain.",
+      "tr": {
+        "fr": {
+          "word": "ensoleillement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sonnenschein",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sole",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "солнечное сияние",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أشعة الشمس",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धूप",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

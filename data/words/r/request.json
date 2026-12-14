@@ -1,0 +1,58 @@
+{
+  "en": "request",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of asking politely or formally for something",
+      "example_en": "The urgent request was an act of asking politely demanding immediate management attention.",
+      "tr": {
+        "fr": {
+          "word": "demande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bitte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "solicitud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "richiesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pedido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "просьба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طلب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुरोध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thing asked for"
+  ],
+  "retired": []
+}

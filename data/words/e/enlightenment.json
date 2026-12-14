@@ -1,0 +1,58 @@
+{
+  "en": "enlightenment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of enlightening or the state of being enlightened",
+      "example_en": "The Age of Enlightenment emphasized reason, science, and intellectual progress throughout Europe.",
+      "tr": {
+        "fr": {
+          "word": "illumination",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufklärung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ilustración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "illuminismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "iluminismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "просвещение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنوير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ज्ञानोदय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a European intellectual movement of the late 17th and 18th centuries emphasizing reason and individualism"
+  ],
+  "retired": []
+}

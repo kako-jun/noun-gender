@@ -1,0 +1,58 @@
+{
+  "en": "establishment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of establishing something or being established",
+      "example_en": "The fine dining establishment attracted wealthy clientele from across the metropolitan area.",
+      "tr": {
+        "fr": {
+          "word": "établissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Etablissement",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "establecimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stabilimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estabelecimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "учреждение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مؤسسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्थापना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a business organization, public institution, or household"
+  ],
+  "retired": []
+}

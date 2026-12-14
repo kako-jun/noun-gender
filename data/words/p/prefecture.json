@@ -1,0 +1,58 @@
+{
+  "en": "prefecture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A district under the government of an administrator",
+      "example_en": "The Japanese prefecture was a district under government of an administrator with regional authority.",
+      "tr": {
+        "fr": {
+          "word": "préfecture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Präfektur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prefectura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prefettura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prefeitura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "префектура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محافظة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रांत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an administrative division in certain countries"
+  ],
+  "retired": []
+}

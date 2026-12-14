@@ -1,0 +1,58 @@
+{
+  "en": "theater",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building or outdoor area in which plays and other dramatic performances are given",
+      "example_en": "The historic downtown theater has been entertaining audiences with plays and musicals for over a century.",
+      "tr": {
+        "fr": {
+          "word": "théâtre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Theater",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "teatro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "teatro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "teatro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "театр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسرح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रंगमंच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the activity or profession of acting in, producing, directing, or writing plays"
+  ],
+  "retired": []
+}

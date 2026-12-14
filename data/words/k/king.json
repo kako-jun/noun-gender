@@ -1,0 +1,56 @@
+{
+  "en": "king",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The male ruler of an independent state, especially one who inherits the position by right of birth",
+      "example_en": "The wise and just king governed his prosperous kingdom with exceptional fairness for many decades.",
+      "tr": {
+        "fr": {
+          "word": "roi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "König",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rey",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "re",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rei",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "король",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

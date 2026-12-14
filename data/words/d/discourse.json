@@ -1,0 +1,58 @@
+{
+  "en": "discourse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Written or spoken communication or debate",
+      "example_en": "Intellectual discourse elevated academic conference discussions significantly today among scholars present.",
+      "tr": {
+        "fr": {
+          "word": "discours",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diskurs",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "discurso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "discorso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "discurso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дискурс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रवचन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal discussion of a topic"
+  ],
+  "retired": []
+}

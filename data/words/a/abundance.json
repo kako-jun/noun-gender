@@ -1,0 +1,58 @@
+{
+  "en": "abundance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very large quantity of something",
+      "example_en": "The garden provided an abundance of fresh vegetables throughout the entire growing season.",
+      "tr": {
+        "fr": {
+          "word": "abondance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überfluss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abundancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abbondanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abundância",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изобилие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وفرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रचुरता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "plentifulness"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "geography",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The study of the physical features of the earth and its atmosphere, and of human activity affecting and affected by these",
+      "example_en": "Physical geography explores the natural features of mountains, rivers, oceans, and climate patterns worldwide.",
+      "tr": {
+        "fr": {
+          "word": "géographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "geografía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "geografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "geografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "география",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جغرافيا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूगोल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

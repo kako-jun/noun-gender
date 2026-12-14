@@ -1,0 +1,56 @@
+{
+  "en": "kidney",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Each of a pair of organs in the abdominal cavity that filter waste products from the blood and produce urine",
+      "example_en": "The donated kidney saved the patient's life through successful transplant surgery at the hospital.",
+      "tr": {
+        "fr": {
+          "word": "rein",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Niere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "riñón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rene",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "почка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كلية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुर्दा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

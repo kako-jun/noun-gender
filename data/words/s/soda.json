@@ -1,0 +1,58 @@
+{
+  "en": "soda",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Carbonated water",
+      "example_en": "The carbonated soda contains high amounts of sugar and artificial flavoring that many consider unhealthy.",
+      "tr": {
+        "fr": {
+          "word": "soda",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Limonade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gaseosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bibita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "refrigerante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "газировка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشروب غازي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सोडा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sweet carbonated drink"
+  ],
+  "retired": []
+}

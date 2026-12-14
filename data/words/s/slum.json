@@ -1,0 +1,56 @@
+{
+  "en": "slum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A squalid and overcrowded urban street or district inhabited by very poor people",
+      "example_en": "The urban slum lacked basic infrastructure like clean water, sanitation, and adequate housing for residents.",
+      "tr": {
+        "fr": {
+          "word": "taudis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Slum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barrio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "baraccopoli",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "favela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "трущоба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حي فقير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झुग्गी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

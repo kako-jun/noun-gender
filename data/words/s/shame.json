@@ -1,0 +1,56 @@
+{
+  "en": "shame",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A painful feeling of humiliation or distress caused by the consciousness of wrong or foolish behavior",
+      "example_en": "The overwhelming shame prevented him from attending the high school reunion this year.",
+      "tr": {
+        "fr": {
+          "word": "honte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Scham",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vergüenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vergogna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vergonha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стыд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خجل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शर्म",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

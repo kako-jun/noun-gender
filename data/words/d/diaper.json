@@ -1,0 +1,56 @@
+{
+  "en": "diaper",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of absorbent material wrapped around a baby's bottom to catch excrement",
+      "example_en": "The cloth diaper provided eco-friendly baby care effectively for parents and environment.",
+      "tr": {
+        "fr": {
+          "word": "couche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Windel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pañal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pannolino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fralda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подгузник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حفاضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डायपर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

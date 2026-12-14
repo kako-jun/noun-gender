@@ -1,0 +1,55 @@
+{
+  "en": "cage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Enclosure for animals",
+      "tr": {
+        "fr": {
+          "word": "cage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Käfig",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jaula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gabbia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gaiola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "клетка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قفص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पिंजरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

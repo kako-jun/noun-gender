@@ -1,0 +1,58 @@
+{
+  "en": "gift",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing given willingly to someone without payment",
+      "example_en": "The thoughtful birthday gift brought genuine joy and appreciation to the recipient.",
+      "tr": {
+        "fr": {
+          "word": "cadeau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschenk",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "regalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "regalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "presente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подарок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هدية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपहार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a natural ability or talent"
+  ],
+  "retired": []
+}

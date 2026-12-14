@@ -1,0 +1,58 @@
+{
+  "en": "beverage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A drink other than water",
+      "example_en": "The refreshing cold beverage helped marathon runners recover and rehydrate after the race.",
+      "tr": {
+        "fr": {
+          "word": "boisson",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Getränk",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bebida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bevanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bebida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "напиток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشروب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "any drinkable liquid"
+  ],
+  "retired": []
+}

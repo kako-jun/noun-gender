@@ -1,0 +1,58 @@
+{
+  "en": "impeachment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of calling into question the integrity or validity of something",
+      "example_en": "The impeachment of the witness's credibility undermined the entire case presented by the prosecution in court.",
+      "tr": {
+        "fr": {
+          "word": "mise en accusation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Amtsenthebung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "juicio político",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "impeachment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "impeachment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "импичмент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عزل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "महाभियोग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "charging a public official with misconduct"
+  ],
+  "retired": []
+}

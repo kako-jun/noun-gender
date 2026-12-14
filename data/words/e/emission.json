@@ -1,0 +1,56 @@
+{
+  "en": "emission",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The production and discharge of something, especially gas or radiation",
+      "example_en": "The factory's carbon emission levels exceeded environmental regulation standards this quarter.",
+      "tr": {
+        "fr": {
+          "word": "émission",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Emission",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "emisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "emissione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "emissão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выброс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انبعاث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्सर्जन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

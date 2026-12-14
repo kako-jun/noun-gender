@@ -1,0 +1,58 @@
+{
+  "en": "magician",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person with magical powers",
+      "example_en": "The highly skilled professional magician made a live rabbit disappear completely in front of astonished witnesses.",
+      "tr": {
+        "fr": {
+          "word": "magicien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Magier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mágico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фокусник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ساحر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जादूगर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who performs tricks for entertainment"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "test",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A procedure intended to establish the quality, performance, or reliability of something",
+      "example_en": "The comprehensive standardized test measured students' knowledge across multiple academic subject areas thoroughly.",
+      "tr": {
+        "fr": {
+          "word": "test",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Test",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prueba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "test",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "teste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тест",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اختبار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परीक्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an examination of a person's knowledge or proficiency"
+  ],
+  "retired": []
+}

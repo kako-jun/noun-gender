@@ -1,0 +1,56 @@
+{
+  "en": "malt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Barley or other grain that has been steeped, germinated, and dried, used for brewing or distilling",
+      "example_en": "Barley malt provides essential sugar content for the beer fermentation process in brewing.",
+      "tr": {
+        "fr": {
+          "word": "malt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Malz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "malta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "malto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "malte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "солод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شعير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माल्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

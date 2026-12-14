@@ -1,0 +1,56 @@
+{
+  "en": "pension",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A regular payment made to a person who has retired from employment or reached a specified age",
+      "example_en": "The monthly pension was a regular payment made to the person who had retired.",
+      "tr": {
+        "fr": {
+          "word": "pension",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pensión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pensione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pensão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пенсия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معاش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेंशन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "beam",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long sturdy piece of squared timber or metal used in building",
+      "example_en": "The thick steel beam supports the entire weight of the building's upper floors.",
+      "tr": {
+        "fr": {
+          "word": "poutre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Balken",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "viga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "viga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "балка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عارضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किरण",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a ray or shaft of light"
+  ],
+  "retired": []
+}

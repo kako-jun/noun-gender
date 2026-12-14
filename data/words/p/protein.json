@@ -1,0 +1,56 @@
+{
+  "en": "protein",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Any of a class of nitrogenous organic compounds consisting of large molecules composed of one or more chains of amino acids",
+      "example_en": "Dietary protein builds muscle tissue, supports immune function, and provides essential amino acids for bodily processes.",
+      "tr": {
+        "fr": {
+          "word": "protéine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Protein",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "proteína",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "proteina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "proteína",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "белок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بروتين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रोटीन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

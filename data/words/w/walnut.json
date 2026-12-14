@@ -1,0 +1,55 @@
+{
+  "en": "walnut",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Edible nut",
+      "tr": {
+        "fr": {
+          "word": "noix",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Walnuss",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nuez",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "noce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "noz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грецкий орех",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جوز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अखरोट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "housekeeping",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The management of household affairs",
+      "example_en": "Efficient housekeeping requires careful planning, organization skills, and attention to detail in managing daily domestic responsibilities.",
+      "tr": {
+        "fr": {
+          "word": "entretien ménager",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haushaltsführung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "limpieza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pulizie domestiche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "limpeza doméstica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "домашнее хозяйство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدبير منزلي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गृहप्रबंधन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "operations such as record-keeping or maintenance in an organization"
+  ],
+  "retired": []
+}

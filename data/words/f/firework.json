@@ -1,0 +1,56 @@
+{
+  "en": "firework",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A device containing gunpowder and other combustible chemicals that causes spectacular effects and explosions when ignited, used for display or in celebrations",
+      "example_en": "The spectacular firework display illuminated the night sky during Independence Day celebrations.",
+      "tr": {
+        "fr": {
+          "word": "feu d'artifice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Feuerwerk",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pirotecnia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fuoco d'artificio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pirotecnia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фейерверк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألعاب نارية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आतिशबाजी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

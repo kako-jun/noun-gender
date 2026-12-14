@@ -1,0 +1,58 @@
+{
+  "en": "idleness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being inactive, lazy, or not working",
+      "example_en": "Summer idleness gave students valuable opportunity to pursue personal interests and creative hobbies.",
+      "tr": {
+        "fr": {
+          "word": "oisiveté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Untätigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ociosidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ozio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ociosidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "безделье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خمول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आलस्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "avoidance of work or activity"
+  ],
+  "retired": []
+}

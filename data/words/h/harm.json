@@ -1,0 +1,56 @@
+{
+  "en": "harm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Physical injury, especially that which is deliberately inflicted",
+      "example_en": "The accident caused serious physical harm requiring immediate medical attention and hospitalization.",
+      "tr": {
+        "fr": {
+          "word": "mal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schaden",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "daño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "danno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вред",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضرر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नुकसान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "garlic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pungent-smelling bulbous plant of the onion family, widely used as a seasoning in cooking",
+      "example_en": "Fresh garlic cloves enhanced the flavor of Mediterranean dishes with their robust pungent aroma.",
+      "tr": {
+        "fr": {
+          "word": "ail",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knoblauch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ajo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чеснок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लहसुन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

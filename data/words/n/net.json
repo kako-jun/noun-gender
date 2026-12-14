@@ -1,0 +1,58 @@
+{
+  "en": "net",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A length of open-meshed material used for catching fish or other objects",
+      "example_en": "The commercial fishing net caught dozens of silvery fish during the morning's work.",
+      "tr": {
+        "fr": {
+          "word": "filet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Netz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "red",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rede",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сеть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شبكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "remaining after deductions"
+  ],
+  "retired": []
+}

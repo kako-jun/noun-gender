@@ -1,0 +1,58 @@
+{
+  "en": "cry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A loud inarticulate shout or scream expressing emotion",
+      "example_en": "The baby's cry awakened all the sleeping household members in the night.",
+      "tr": {
+        "fr": {
+          "word": "cri",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schrei",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "grito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صرخة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चीख",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an urgent appeal or entreaty"
+  ],
+  "retired": []
+}

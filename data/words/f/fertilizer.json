@@ -1,0 +1,56 @@
+{
+  "en": "fertilizer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A chemical or natural substance added to soil or land to increase its fertility",
+      "example_en": "Organic fertilizer enriched the garden soil naturally without harmful chemical additives or pesticides.",
+      "tr": {
+        "fr": {
+          "word": "engrais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dünger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fertilizante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fertilizzante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fertilizante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "удобрение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سماد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उर्वरक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

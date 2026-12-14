@@ -1,0 +1,58 @@
+{
+  "en": "maid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A female domestic servant",
+      "example_en": "The efficient hotel maid cleaned all assigned rooms thoroughly every morning before checkout time.",
+      "tr": {
+        "fr": {
+          "word": "femme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dienstmädchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "criada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cameriera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empregada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "горничная",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خادمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नौकरानी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a young unmarried woman"
+  ],
+  "retired": []
+}

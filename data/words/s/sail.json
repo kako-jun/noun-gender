@@ -1,0 +1,56 @@
+{
+  "en": "sail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of material extended on a mast to catch the wind and propel a boat or ship",
+      "example_en": "The white sail was a piece of material extended on mast catching wind.",
+      "tr": {
+        "fr": {
+          "word": "voile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Segel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "парус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شراع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

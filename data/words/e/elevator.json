@@ -1,0 +1,56 @@
+{
+  "en": "elevator",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A platform or compartment housed in a shaft for raising and lowering people or things to different floors or levels",
+      "example_en": "The broken elevator forced office workers to climb twelve flights of stairs.",
+      "tr": {
+        "fr": {
+          "word": "ascenseur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufzug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ascensor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ascensore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "elevador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лифт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصعد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लिफ्ट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

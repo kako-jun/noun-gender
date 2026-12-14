@@ -1,0 +1,58 @@
+{
+  "en": "exposure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being exposed to contact with something",
+      "example_en": "Media exposure increased the celebrity's public recognition and commercial endorsement opportunities dramatically.",
+      "tr": {
+        "fr": {
+          "word": "exposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Belichtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "exposición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esposizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exposição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воздействие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जोखिम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the revelation of an identity or fact, especially one that is concealed or likely to arouse disapproval"
+  ],
+  "retired": []
+}

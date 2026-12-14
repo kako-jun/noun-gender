@@ -1,0 +1,58 @@
+{
+  "en": "push",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The application of force to something to move it away",
+      "example_en": "A gentle push helped child overcome fear of playground swing during recess time.",
+      "tr": {
+        "fr": {
+          "word": "poussée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stoß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empujón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spinta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empurrão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "толчок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دفع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धक्का",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a vigorous effort to do or obtain something"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "bathroom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A room containing a bathtub or shower and typically a toilet and sink",
+      "example_en": "The renovated bathroom features elegant marble countertops and a luxurious rainfall shower.",
+      "tr": {
+        "fr": {
+          "word": "salle de bain",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Badezimmer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "baño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bagno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "banheiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ванная",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حمام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्नानघर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

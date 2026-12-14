@@ -1,0 +1,56 @@
+{
+  "en": "sulfur",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The chemical element of atomic number 16, a yellow combustible nonmetal",
+      "example_en": "The chemical element sulfur is essential for industrial processes and occurs naturally in volcanic regions.",
+      "tr": {
+        "fr": {
+          "word": "soufre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwefel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "azufre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zolfo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "enxofre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сера",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كبريت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सल्फर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "review",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A formal assessment or examination of something with the possibility of change",
+      "example_en": "The movie review was a formal assessment of something influencing weekend entertainment choices today.",
+      "tr": {
+        "fr": {
+          "word": "critique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewertung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reseña",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "recensione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "revisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обзор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مراجعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समीक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a critical appraisal of a book or play"
+  ],
+  "retired": []
+}

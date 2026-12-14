@@ -1,0 +1,56 @@
+{
+  "en": "profit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A financial gain resulting from the difference between revenue received and expenses incurred",
+      "example_en": "The quarterly profit was a financial gain resulting from difference between revenue and expenses.",
+      "tr": {
+        "fr": {
+          "word": "profit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewinn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ganancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "profitto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lucro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прибыль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ربح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लाभ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

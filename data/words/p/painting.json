@@ -1,0 +1,58 @@
+{
+  "en": "painting",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process or art of using paint",
+      "example_en": "The beautiful oil painting captured the sunset's brilliant colors perfectly.",
+      "tr": {
+        "fr": {
+          "word": "peinture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gemälde",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pintura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dipinto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pintura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "картина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لوحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चित्रकारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a painted picture"
+  ],
+  "retired": []
+}

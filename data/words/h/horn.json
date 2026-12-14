@@ -1,0 +1,58 @@
+{
+  "en": "horn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hard permanent outgrowth on the head of some animals",
+      "example_en": "The French horn produced rich, melodious sounds in orchestral performances at the concert hall.",
+      "tr": {
+        "fr": {
+          "word": "corne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Horn",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuerno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chifre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सींग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a wind instrument made from or shaped like an animal horn"
+  ],
+  "retired": []
+}

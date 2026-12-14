@@ -1,0 +1,58 @@
+{
+  "en": "death",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or fact of dying or being killed",
+      "example_en": "A peaceful death ended years of painful illness suffering for the patient.",
+      "tr": {
+        "fr": {
+          "word": "mort",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tod",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "muerte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "morte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "morte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "смерть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मृत्यु",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the end of life"
+  ],
+  "retired": []
+}

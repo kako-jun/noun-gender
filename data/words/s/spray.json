@@ -1,0 +1,58 @@
+{
+  "en": "spray",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Liquid that is blown or driven through the air in the form of tiny drops",
+      "example_en": "The ocean spray from the crashing waves soaked everyone standing near the rocky shoreline.",
+      "tr": {
+        "fr": {
+          "word": "vaporisation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spray",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rocío",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spruzzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "borrifo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "брызги",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رذاذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छिड़काव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a stem or small branch of a tree or plant"
+  ],
+  "retired": []
+}

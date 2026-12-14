@@ -1,0 +1,56 @@
+{
+  "en": "crane",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large tall machine used for moving heavy objects by suspending them from a projecting arm",
+      "example_en": "The tower crane lifted heavy steel beams to the top floor safely.",
+      "tr": {
+        "fr": {
+          "word": "grue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kran",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "grúa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gru",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "guindaste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кран",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رافعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्रेन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

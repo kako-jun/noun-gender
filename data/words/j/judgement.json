@@ -1,0 +1,58 @@
+{
+  "en": "judgement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ability to make considered decisions or come to sensible conclusions",
+      "example_en": "His poor judgement in business matters ultimately led to several costly and avoidable mistakes.",
+      "tr": {
+        "fr": {
+          "word": "jugement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Urteilsvermögen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "juicio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giudizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "julgamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "суждение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حكم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्णय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an opinion or conclusion"
+  ],
+  "retired": []
+}

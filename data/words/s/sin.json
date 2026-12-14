@@ -1,0 +1,56 @@
+{
+  "en": "sin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An immoral act considered to be a transgression against divine law",
+      "example_en": "According to religious doctrine, the sin of pride is considered one of the seven deadly sins.",
+      "tr": {
+        "fr": {
+          "word": "péché",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sünde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pecado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "peccato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pecado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грех",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطيئة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

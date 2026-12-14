@@ -1,0 +1,58 @@
+{
+  "en": "landing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A level area at the top of a staircase or between flights of stairs",
+      "example_en": "The smooth aircraft landing required skilled pilot coordination and precise judgment under pressure.",
+      "tr": {
+        "fr": {
+          "word": "atterrissage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Landung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aterrizaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "atterraggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pouso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лестничная площадка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هبوط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उतरना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the act of coming down to the ground"
+  ],
+  "retired": []
+}

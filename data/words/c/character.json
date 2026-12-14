@@ -1,0 +1,55 @@
+{
+  "en": "character",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person",
+      "tr": {
+        "fr": {
+          "word": "personnage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Charakter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "personaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "personaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "personagem",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "персонаж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شخصية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पात्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

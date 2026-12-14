@@ -1,0 +1,56 @@
+{
+  "en": "ambassador",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An accredited diplomat sent by a country as its official representative to a foreign country",
+      "example_en": "The diplomatic ambassador skillfully negotiated complex trade agreements between the two nations for mutual economic benefit.",
+      "tr": {
+        "fr": {
+          "word": "ambassadeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Botschafter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "embajador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ambasciatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "embaixador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "посол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سفير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजदूत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

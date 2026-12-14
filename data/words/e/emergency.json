@@ -1,0 +1,56 @@
+{
+  "en": "emergency",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A serious, unexpected, and often dangerous situation requiring immediate action",
+      "example_en": "The medical emergency necessitated calling an ambulance for immediate hospital transport.",
+      "tr": {
+        "fr": {
+          "word": "urgence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Notfall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "emergencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "emergenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "emergência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чрезвычайная ситуация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طوارئ",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आपातकाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "championship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Competition for title",
+      "tr": {
+        "fr": {
+          "word": "championnat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meisterschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "campeonato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "campionato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "campeonato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чемпионат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चैम्पियनशिप",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

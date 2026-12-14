@@ -1,0 +1,58 @@
+{
+  "en": "stem",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The main body or stalk of a plant or shrub",
+      "example_en": "The long green stem of the rose supported the beautiful red flower perfectly in the vase.",
+      "tr": {
+        "fr": {
+          "word": "tige",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stamm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caule",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стебель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جذع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the main upright timber or metal piece at the bow of a ship"
+  ],
+  "retired": []
+}

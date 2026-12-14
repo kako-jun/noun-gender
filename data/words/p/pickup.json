@@ -1,0 +1,58 @@
+{
+  "en": "pickup",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small truck with an open back for carrying loads",
+      "example_en": "The farm pickup was a small truck with an open back for transporting fresh produce.",
+      "tr": {
+        "fr": {
+          "word": "camionnette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pickup",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "camioneta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "camioncino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caminhonete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пикап",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شاحنة صغيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पिकअप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the act of collecting someone or something"
+  ],
+  "retired": []
+}

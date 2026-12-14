@@ -1,0 +1,56 @@
+{
+  "en": "pea",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small round green vegetable",
+      "example_en": "The fresh pea burst with sweetness when bitten during summer harvest time.",
+      "tr": {
+        "fr": {
+          "word": "pois",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erbse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "guisante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pisello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ervilha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "горох",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بازلاء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "snake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long limbless reptile that has no eyelids, a short tail, and jaws that are capable of considerable extension",
+      "example_en": "The poisonous snake coiled defensively when the hiker accidentally approached too close to its hiding spot.",
+      "tr": {
+        "fr": {
+          "word": "serpent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlange",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "serpiente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "serpente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cobra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "змея",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثعبان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सांप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

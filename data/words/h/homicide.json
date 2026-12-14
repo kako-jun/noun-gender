@@ -1,0 +1,58 @@
+{
+  "en": "homicide",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The deliberate and unlawful killing of one person by another",
+      "example_en": "Police investigators thoroughly examined the suspected homicide scene using advanced forensic evidence analysis.",
+      "tr": {
+        "fr": {
+          "word": "homicide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Totschlag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "homicidio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "omicidio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "homicídio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "убийство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قتل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हत्या",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "murder or manslaughter"
+  ],
+  "retired": []
+}

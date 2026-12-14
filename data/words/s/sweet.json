@@ -1,0 +1,58 @@
+{
+  "en": "sweet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small shaped piece of confectionery made with sugar",
+      "example_en": "The chocolate sweet melted slowly on her tongue releasing rich cocoa flavor gradually.",
+      "tr": {
+        "fr": {
+          "word": "bonbon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Süßigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dulce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dolce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "doce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "конфета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حلوى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिठाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sweet dish forming a course of a meal"
+  ],
+  "retired": []
+}

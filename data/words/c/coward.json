@@ -1,0 +1,58 @@
+{
+  "en": "coward",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who lacks courage to face danger, difficulty, or pain",
+      "example_en": "The accused coward ultimately proved his bravery under extreme pressure and danger.",
+      "tr": {
+        "fr": {
+          "word": "lâche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Feigling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cobarde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "codardo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "covarde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "трус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جبان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कायर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one who shows fear"
+  ],
+  "retired": []
+}

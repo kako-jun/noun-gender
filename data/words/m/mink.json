@@ -1,0 +1,58 @@
+{
+  "en": "mink",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small semiaquatic carnivorous mammal prized for its fur",
+      "example_en": "The small semiaquatic carnivorous mink is prized for its soft and luxurious brown fur worldwide.",
+      "tr": {
+        "fr": {
+          "word": "vison",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nerz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "visón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "visone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vison",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "норка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिंक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the fur of this animal"
+  ],
+  "retired": []
+}

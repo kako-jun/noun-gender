@@ -1,0 +1,58 @@
+{
+  "en": "rot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of decay caused by bacterial or fungal action",
+      "example_en": "The rot caused by persistent moisture damage had weakened the wooden foundation beyond any possible repair.",
+      "tr": {
+        "fr": {
+          "word": "pourriture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fäulnis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "podredumbre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marciume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "podridão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гниль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عفونة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सड़न",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "decomposition"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "wine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Alcoholic beverage",
+      "tr": {
+        "fr": {
+          "word": "vin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wein",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вино",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نبيذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शराब",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

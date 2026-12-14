@@ -1,0 +1,58 @@
+{
+  "en": "cross",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mark or shape formed by two intersecting lines",
+      "example_en": "The wooden cross marked the historic battlefield location permanently for future generations.",
+      "tr": {
+        "fr": {
+          "word": "croix",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kreuz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cruz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "croce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cruz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крест",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صليب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्रॉस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an upright post with a transverse beam"
+  ],
+  "retired": []
+}

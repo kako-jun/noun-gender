@@ -1,0 +1,58 @@
+{
+  "en": "friendship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The emotions or conduct of friends",
+      "example_en": "Their lifelong friendship survived geographical distance, life changes, and challenging circumstances successfully.",
+      "tr": {
+        "fr": {
+          "word": "amitié",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Freundschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amistad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "amicizia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amizade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дружба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صداقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोस्ती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state of being friends"
+  ],
+  "retired": []
+}

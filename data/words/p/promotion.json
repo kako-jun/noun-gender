@@ -1,0 +1,58 @@
+{
+  "en": "promotion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Activity that supports or encourages a cause or venture",
+      "example_en": "The product promotion was activity that supported and encouraged the cause and venture successfully.",
+      "tr": {
+        "fr": {
+          "word": "promotion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beförderung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "promoción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "promozione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "promoção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "продвижение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترقية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पदोन्नति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "advancement to a higher position or rank"
+  ],
+  "retired": []
+}

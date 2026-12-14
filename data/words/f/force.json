@@ -1,0 +1,56 @@
+{
+  "en": "force",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Strength or energy as an attribute of physical action or movement",
+      "example_en": "The powerful natural force of the earthquake destroyed buildings and infrastructure throughout the region.",
+      "tr": {
+        "fr": {
+          "word": "force",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kraft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fuerza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "forza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "força",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сила",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "slug",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tough-skinned terrestrial mollusk that typically lacks a shell and secretes a film of mucus for protection",
+      "example_en": "The garden slug left a distinctive silvery trail across the sidewalk during the damp night.",
+      "tr": {
+        "fr": {
+          "word": "limace",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnecke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "babosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lumaca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lesma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слизень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رخويات أرضية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घोंघा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a bullet"
+  ],
+  "retired": []
+}

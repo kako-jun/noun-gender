@@ -1,0 +1,58 @@
+{
+  "en": "oasis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fertile spot in a desert where water is found",
+      "example_en": "The desert oasis sustained the traveling caravan safely with fresh water.",
+      "tr": {
+        "fr": {
+          "word": "oasis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Oase",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oasis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "oasi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oásis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оазис",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "واحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मरूद्यान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a pleasant area or period in the midst of difficulty"
+  ],
+  "retired": []
+}

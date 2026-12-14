@@ -1,0 +1,56 @@
+{
+  "en": "card",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of thick, stiff paper or thin pasteboard, used for various purposes such as playing games, sending greetings, or identification",
+      "example_en": "The playing card was drawn from the deck during the game.",
+      "tr": {
+        "fr": {
+          "word": "carte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Karte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tarjeta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cartão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "карта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطاقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्ड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

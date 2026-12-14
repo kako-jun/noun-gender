@@ -1,0 +1,56 @@
+{
+  "en": "device",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing made or adapted for a particular purpose, especially a mechanical or electronic contrivance",
+      "example_en": "The smart device simplified many daily household tasks effectively and saved time.",
+      "tr": {
+        "fr": {
+          "word": "appareil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gerät",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dispositivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dispositivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dispositivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "устройство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جهاز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

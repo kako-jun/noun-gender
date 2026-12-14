@@ -1,0 +1,56 @@
+{
+  "en": "penny",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A coin representing one cent in US currency or one hundredth of a pound in British currency",
+      "example_en": "The lucky penny represented one cent in currency and brought unexpected good fortune.",
+      "tr": {
+        "fr": {
+          "word": "penny",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Penny",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "centavo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "centesimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "centavo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пенни",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैसा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

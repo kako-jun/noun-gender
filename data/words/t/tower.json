@@ -1,0 +1,56 @@
+{
+  "en": "tower",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Tall narrow structure",
+      "example_en": "The Eiffel Tower is a famous tall narrow structure recognized worldwide instantly.",
+      "tr": {
+        "fr": {
+          "word": "tour",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Turm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "torre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "torre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "torre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "башня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मीनार",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

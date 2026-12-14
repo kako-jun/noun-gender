@@ -1,0 +1,56 @@
+{
+  "en": "signature",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person's name written in a distinctive way as a form of identification or authorization",
+      "example_en": "The president's signature on the document made the new legislation officially binding and enforceable.",
+      "tr": {
+        "fr": {
+          "word": "signature",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unterschrift",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "firma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "firma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assinatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подпись",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توقيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हस्ताक्षर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

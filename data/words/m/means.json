@@ -1,0 +1,58 @@
+{
+  "en": "means",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An action or system by which a result is achieved",
+      "example_en": "Their quite limited financial means required extremely careful budget planning and frugal spending habits always.",
+      "tr": {
+        "fr": {
+          "word": "moyen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mittel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "medio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mezzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "meio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "средство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وسيلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साधन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "financial resources"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "liar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who tells lies",
+      "example_en": "The compulsive habitual liar gradually destroyed all trust in his personal and professional relationships over time.",
+      "tr": {
+        "fr": {
+          "word": "menteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lügner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mentiroso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bugiardo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mentiroso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лжец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كاذب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झूठा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "someone who makes false statements with intent to deceive"
+  ],
+  "retired": []
+}

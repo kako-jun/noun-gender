@@ -1,0 +1,56 @@
+{
+  "en": "gaze",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A steady or intent look directed at something or someone",
+      "example_en": "Her steady gaze followed the migrating birds as they flew across the clear autumn sky.",
+      "tr": {
+        "fr": {
+          "word": "regard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blick",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mirada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sguardo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "olhar fixo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "взгляд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نظرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टकटकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "tuesday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Tuesday",
+      "gloss_en": "Second day of week",
+      "tr": {
+        "fr": {
+          "word": "mardi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dienstag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "martes",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "martedì",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "terça-feira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вторник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثلاثاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंगलवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

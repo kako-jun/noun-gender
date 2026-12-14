@@ -1,0 +1,55 @@
+{
+  "en": "tiger",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Large striped cat",
+      "tr": {
+        "fr": {
+          "word": "tigre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tiger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tigre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tigre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tigre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тигр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाघ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "relish",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Great enjoyment derived from something",
+      "example_en": "The great relish was enjoyment derived from something adding excitement to daily activities.",
+      "tr": {
+        "fr": {
+          "word": "plaisir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Genuss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deleite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gusto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prazer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "удовольствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استمتاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आनंद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a condiment eaten with plain food to add flavor"
+  ],
+  "retired": []
+}

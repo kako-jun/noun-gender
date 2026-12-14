@@ -1,0 +1,58 @@
+{
+  "en": "heel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The back part of the human foot below the ankle",
+      "example_en": "The painful blister on her heel made walking quite difficult during the long hiking expedition.",
+      "tr": {
+        "fr": {
+          "word": "talon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ferse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "talón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tallone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "calcanhar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пятка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كعب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the part of a shoe or boot supporting this"
+  ],
+  "retired": []
+}

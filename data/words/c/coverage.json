@@ -1,0 +1,58 @@
+{
+  "en": "coverage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The extent to which something is covered or dealt with",
+      "example_en": "Comprehensive medical coverage protected the family against unexpected health expenses throughout the year.",
+      "tr": {
+        "fr": {
+          "word": "couverture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abdeckung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cobertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "copertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cobertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "покрытие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تغطية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कवरेज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "protection provided by insurance"
+  ],
+  "retired": []
+}

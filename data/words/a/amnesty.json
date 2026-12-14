@@ -1,0 +1,58 @@
+{
+  "en": "amnesty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An official pardon for people who have been convicted of political offenses",
+      "example_en": "The government declared amnesty for political prisoners as part of the comprehensive peace agreement.",
+      "tr": {
+        "fr": {
+          "word": "amnistie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Amnestie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amnistía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "amnistia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anistia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "амнистия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عفو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आम माफी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an undertaking not to prosecute"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "company",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Business",
+      "tr": {
+        "fr": {
+          "word": "entreprise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unternehmen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empresa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "azienda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empresa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "компания",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شركة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंपनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

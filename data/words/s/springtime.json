@@ -1,0 +1,58 @@
+{
+  "en": "springtime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The season of spring",
+      "example_en": "The beautiful springtime weather brings flowers, warmer temperatures, and longer daylight hours to enjoy.",
+      "tr": {
+        "fr": {
+          "word": "printemps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frühling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "primavera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "primavera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "primavera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "весна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فصل الربيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वसंत ऋतु",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the early stages of growth or development"
+  ],
+  "retired": []
+}

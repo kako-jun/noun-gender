@@ -1,0 +1,58 @@
+{
+  "en": "gamble",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of gambling",
+      "example_en": "The gamble on the roulette table resulted in a substantial loss of nearly five hundred dollars.",
+      "tr": {
+        "fr": {
+          "word": "pari",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glücksspiel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apuesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scommessa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aposta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "азартная игра",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقامرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जुआ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a risky action undertaken with the hope of success or profit"
+  ],
+  "retired": []
+}

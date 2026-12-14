@@ -1,0 +1,56 @@
+{
+  "en": "form",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The visible shape or configuration of something",
+      "example_en": "The detailed application form required complete personal information and employment history from applicants.",
+      "tr": {
+        "fr": {
+          "word": "formulaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Form",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "formulario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "modulo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "formulário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "форма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نموذج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रूप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "pesticide",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A chemical substance used to kill insects, rodents, fungi, or unwanted plants",
+      "example_en": "The organic pesticide was a chemical substance used to kill insects without harming environment.",
+      "tr": {
+        "fr": {
+          "word": "pesticide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pestizid",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pesticida",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pesticida",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pesticida",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пестицид",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبيد حشري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कीटनाशक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

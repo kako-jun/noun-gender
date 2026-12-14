@@ -1,0 +1,56 @@
+{
+  "en": "advertisement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A notice or announcement in a public medium promoting a product, service, or event",
+      "example_en": "The television advertisement featured catchy music and memorable imagery to attract potential customers.",
+      "tr": {
+        "fr": {
+          "word": "publicité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Werbung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anuncio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pubblicità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anúncio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "реклама",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعلان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विज्ञापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

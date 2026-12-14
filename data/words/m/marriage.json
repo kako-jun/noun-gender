@@ -1,0 +1,56 @@
+{
+  "en": "marriage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The legally or formally recognized union of two people as partners in a relationship",
+      "example_en": "A genuinely happy successful marriage requires consistent mutual respect and open honest understanding between partners.",
+      "tr": {
+        "fr": {
+          "word": "mariage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ehe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "matrimonio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "matrimonio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "casamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "брак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زواج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विवाह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "pollen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fine powdery substance, typically yellow, consisting of microscopic grains discharged from the male part of a flower",
+      "example_en": "Spring pollen from flowering trees triggers seasonal allergies in sensitive individuals, causing sneezing and watery eyes.",
+      "tr": {
+        "fr": {
+          "word": "pollen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pollen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "polen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "polline",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pólen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пыльца",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حبوب لقاح",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परागकण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

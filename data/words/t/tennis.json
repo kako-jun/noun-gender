@@ -1,0 +1,56 @@
+{
+  "en": "tennis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A game in which two or four players strike a ball with rackets over a net stretched across a court",
+      "example_en": "Professional tennis players train for hours daily to maintain the fitness required for competition.",
+      "tr": {
+        "fr": {
+          "word": "tennis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tennis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tenis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tennis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tênis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "теннис",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنس",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टेनिस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

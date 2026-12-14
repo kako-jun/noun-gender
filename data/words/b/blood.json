@@ -1,0 +1,58 @@
+{
+  "en": "blood",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The red liquid that circulates in the arteries and veins of humans and animals",
+      "example_en": "The donated blood saved the accident victim's life during the emergency surgery.",
+      "tr": {
+        "fr": {
+          "word": "sang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blut",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sangre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sangue",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sangue",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кровь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खून",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "family relationship"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "lilac",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A Eurasian shrub or small tree with fragrant violet, pink, or white blossoms",
+      "example_en": "Spring lilac blooms filled the garden air with sweet fragrance during warm May afternoons.",
+      "tr": {
+        "fr": {
+          "word": "lilas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flieder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lila",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lillà",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lilás",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сирень",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ليلك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बकायन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a pale pinkish-violet color"
+  ],
+  "retired": []
+}

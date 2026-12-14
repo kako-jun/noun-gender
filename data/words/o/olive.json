@@ -1,0 +1,56 @@
+{
+  "en": "olive",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small oval fruit with a hard pit and bitter flesh, used for oil and food",
+      "example_en": "The Mediterranean olive enhanced the salad flavor perfectly with brininess.",
+      "tr": {
+        "fr": {
+          "word": "olive",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Olive",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aceituna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "oliva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "azeitona",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "олива",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زيتون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जैतून",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

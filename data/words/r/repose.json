@@ -1,0 +1,58 @@
+{
+  "en": "repose",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state of rest, sleep, or tranquility",
+      "example_en": "The afternoon repose was a state of rest and tranquility refreshing tired mind.",
+      "tr": {
+        "fr": {
+          "word": "repos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruhe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reposo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riposo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "repouso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "покой",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विश्राम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "composed manner or peaceful appearance"
+  ],
+  "retired": []
+}

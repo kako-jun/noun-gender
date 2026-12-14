@@ -1,0 +1,55 @@
+{
+  "en": "value",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Worth",
+      "tr": {
+        "fr": {
+          "word": "valeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wert",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "valor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "valore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "valor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ценность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قيمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूल्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

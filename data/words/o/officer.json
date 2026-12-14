@@ -1,0 +1,58 @@
+{
+  "en": "officer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person holding a position of authority in the armed services or police",
+      "example_en": "The police officer directed traffic safely through the intersection today.",
+      "tr": {
+        "fr": {
+          "word": "officier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Offizier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oficial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ufficiale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oficial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "офицер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضابط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिकारी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a holder of a public office"
+  ],
+  "retired": []
+}

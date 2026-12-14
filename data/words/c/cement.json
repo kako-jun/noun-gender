@@ -1,0 +1,55 @@
+{
+  "en": "cement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Building material",
+      "tr": {
+        "fr": {
+          "word": "ciment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cemento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cemento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цемент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إسمنت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीमेंट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

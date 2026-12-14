@@ -1,0 +1,58 @@
+{
+  "en": "party",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A social gathering of invited guests",
+      "example_en": "The birthday party celebrated the milestone achievement joyfully with friends.",
+      "tr": {
+        "fr": {
+          "word": "fête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Feier",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fiesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "festa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "festa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вечеринка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حفلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पार्टी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formally constituted political group"
+  ],
+  "retired": []
+}

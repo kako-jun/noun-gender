@@ -1,0 +1,56 @@
+{
+  "en": "housework",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Regular work done in housekeeping, especially cleaning and tidying",
+      "example_en": "Weekend housework included doing laundry, vacuuming carpets, cleaning bathrooms, and shopping for groceries for the week.",
+      "tr": {
+        "fr": {
+          "word": "tâches ménagères",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hausarbeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tareas domésticas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lavori domestici",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trabalho doméstico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "домашняя работа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمل منزلي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घर का काम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "button",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fastener",
+      "tr": {
+        "fr": {
+          "word": "bouton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knopf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "botón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bottone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "botão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пуговица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बटन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

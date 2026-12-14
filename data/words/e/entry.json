@@ -1,0 +1,58 @@
+{
+  "en": "entry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of going or coming in",
+      "example_en": "The diary entry recorded the most significant events of that memorable day.",
+      "tr": {
+        "fr": {
+          "word": "entrée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eintrag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "entrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "voce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "entrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запись",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دخول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रविष्टि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an item written or printed in a diary, list, ledger, or reference book"
+  ],
+  "retired": []
+}

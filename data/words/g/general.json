@@ -1,0 +1,58 @@
+{
+  "en": "general",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A senior military officer of the highest rank",
+      "example_en": "The retired military general shared powerful wartime experiences with eager students during history class.",
+      "tr": {
+        "fr": {
+          "word": "général",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "General",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "general",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "generale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "general",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "генерал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنرال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जनरल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a commander of an army"
+  ],
+  "retired": []
+}

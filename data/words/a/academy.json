@@ -1,0 +1,58 @@
+{
+  "en": "academy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place of study or training in a special field",
+      "example_en": "She was accepted into a prestigious military academy after rigorous entrance examinations.",
+      "tr": {
+        "fr": {
+          "word": "académie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Akademie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "academia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accademia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "academia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "академия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أكاديمية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अकादमी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an institution of secondary or higher learning"
+  ],
+  "retired": []
+}

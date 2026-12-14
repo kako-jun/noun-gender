@@ -1,0 +1,56 @@
+{
+  "en": "neighbor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person living next door to or very near to another",
+      "example_en": "The friendly helpful neighbor immediately assisted during the sudden family emergency yesterday evening.",
+      "tr": {
+        "fr": {
+          "word": "voisin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nachbar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vecino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vicino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vizinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сосед",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पड़ोसी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

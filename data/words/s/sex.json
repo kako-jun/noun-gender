@@ -1,0 +1,58 @@
+{
+  "en": "sex",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Either of the two main categories into which humans and most other living things are divided on the basis of their reproductive functions",
+      "example_en": "The doctor confirmed the baby's sex during the routine ultrasound examination appointment yesterday.",
+      "tr": {
+        "fr": {
+          "word": "sexe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschlecht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sexo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sexo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लिंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "physical activity in which people touch each other's bodies for pleasure"
+  ],
+  "retired": []
+}

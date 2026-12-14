@@ -1,0 +1,55 @@
+{
+  "en": "top",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Summit",
+      "tr": {
+        "fr": {
+          "word": "sommet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gipfel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cumbre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "topo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вершина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिखर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

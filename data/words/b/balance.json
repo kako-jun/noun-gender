@@ -1,0 +1,58 @@
+{
+  "en": "balance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An even distribution of weight enabling someone or something to remain upright and steady",
+      "example_en": "Maintaining proper balance while walking on ice requires careful attention and slow deliberate movements.",
+      "tr": {
+        "fr": {
+          "word": "équilibre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gleichgewicht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "equilibrio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "equilibrio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "equilíbrio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "баланс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توازن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संतुलन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a condition of equal distribution"
+  ],
+  "retired": []
+}

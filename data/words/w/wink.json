@@ -1,0 +1,58 @@
+{
+  "en": "wink",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A quick closing of one eye",
+      "example_en": "The playful wink across the crowded room signaled a shared secret between the old friends.",
+      "tr": {
+        "fr": {
+          "word": "clin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zwinkern",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "guiño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "strizzatina d'occhio",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "piscada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подмигивание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غمزة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंख झपकाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a brief signal or hint"
+  ],
+  "retired": []
+}

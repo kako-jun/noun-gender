@@ -1,0 +1,56 @@
+{
+  "en": "plaster",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A soft mixture of lime with sand or cement and water for spreading on walls, ceilings, or other structures",
+      "example_en": "Wet plaster covered damaged wall sections completely, creating a smooth surface for painting after drying thoroughly.",
+      "tr": {
+        "fr": {
+          "word": "plâtre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gips",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "yeso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intonaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "штукатурка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جبس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पलस्तर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

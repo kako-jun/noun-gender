@@ -1,0 +1,56 @@
+{
+  "en": "electricity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A form of energy resulting from the existence of charged particles such as electrons or protons",
+      "example_en": "The thunderstorm caused a complete loss of electricity throughout the neighborhood.",
+      "tr": {
+        "fr": {
+          "word": "électricité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elektrizität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "electricidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elettricità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eletricidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "электричество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كهرباء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिजली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

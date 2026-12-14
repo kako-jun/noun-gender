@@ -1,0 +1,58 @@
+{
+  "en": "shatter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The result of shattering or being shattered",
+      "example_en": "The loud shatter of glass echoed through the empty warehouse when the heavy crate fell from the shelf.",
+      "tr": {
+        "fr": {
+          "word": "fracas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zerbrechen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rotura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frantumazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estilhaço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разрушение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحطم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टूटना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "fragments or pieces"
+  ],
+  "retired": []
+}

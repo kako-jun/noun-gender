@@ -1,0 +1,58 @@
+{
+  "en": "reputation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The beliefs or opinions that are generally held about someone or something",
+      "example_en": "The professional reputation was the beliefs generally held about someone requiring years of excellence.",
+      "tr": {
+        "fr": {
+          "word": "réputation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reputación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "reputazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reputação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "репутация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سمعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिष्ठा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "widespread good standing"
+  ],
+  "retired": []
+}

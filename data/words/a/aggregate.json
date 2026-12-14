@@ -1,0 +1,58 @@
+{
+  "en": "aggregate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A whole formed by combining several disparate elements",
+      "example_en": "The aggregate of individual donations exceeded one million dollars for the charitable fundraising campaign.",
+      "tr": {
+        "fr": {
+          "word": "agrégat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aggregat",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agregado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aggregato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "agregado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "совокупность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجموع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समुच्चय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sum total of many separate items"
+  ],
+  "retired": []
+}

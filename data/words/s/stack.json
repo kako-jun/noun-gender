@@ -1,0 +1,58 @@
+{
+  "en": "stack",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pile of objects, typically one that is neatly arranged",
+      "example_en": "The tall stack of books on the desk needed to be organized and filed away.",
+      "tr": {
+        "fr": {
+          "word": "pile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stapel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pila",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pila",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pilha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стопка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كومة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ढेर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a chimney or vertical exhaust pipe"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "couple",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Two individuals of the same sort considered together",
+      "example_en": "The young couple celebrated their twenty-fifth wedding anniversary happily with family.",
+      "tr": {
+        "fr": {
+          "word": "couple",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Paar",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pareja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coppia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "casal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пара",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زوج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जोड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "two people in a romantic relationship"
+  ],
+  "retired": []
+}

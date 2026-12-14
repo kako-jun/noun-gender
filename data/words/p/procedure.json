@@ -1,0 +1,58 @@
+{
+  "en": "procedure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An established or official way of doing something",
+      "example_en": "The surgical procedure was an established way of doing something requiring specialized medical expertise.",
+      "tr": {
+        "fr": {
+          "word": "procédure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verfahren",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "procedimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "procedura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "procedimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "процедура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إجراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रक्रिया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a series of actions conducted in a certain order"
+  ],
+  "retired": []
+}

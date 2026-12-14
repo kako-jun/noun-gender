@@ -1,0 +1,58 @@
+{
+  "en": "inauguration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The beginning or introduction of a system, policy, or period",
+      "example_en": "The inauguration of the new healthcare system marked a significant turning point in national policy reform.",
+      "tr": {
+        "fr": {
+          "word": "inauguration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Amtseinführung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inauguración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inaugurazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inauguração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инаугурация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنصيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उद्घाटन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a ceremony marking the beginning"
+  ],
+  "retired": []
+}

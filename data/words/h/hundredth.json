@@ -1,0 +1,58 @@
+{
+  "en": "hundredth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Constituting number one hundred in a sequence",
+      "example_en": "The hundredth position in the final race standings still earned the competitor respect for completing the difficult course.",
+      "tr": {
+        "fr": {
+          "word": "centième",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hundertstel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "centésimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "centesimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "centésimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сотый",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مائة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सौवां",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "each of one hundred equal parts"
+  ],
+  "retired": []
+}

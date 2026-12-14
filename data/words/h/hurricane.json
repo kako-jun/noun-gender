@@ -1,0 +1,56 @@
+{
+  "en": "hurricane",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A severe tropical storm with violent winds rotating around a calm center, occurring in the Atlantic Ocean",
+      "example_en": "The catastrophic category five hurricane completely devastated coastal communities with destructive winds and flooding.",
+      "tr": {
+        "fr": {
+          "word": "ouragan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hurrikan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "huracán",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "uragano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "furacão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ураган",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعصار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तूफान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

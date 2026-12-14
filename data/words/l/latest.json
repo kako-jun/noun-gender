@@ -1,0 +1,58 @@
+{
+  "en": "latest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The most recent news or information",
+      "example_en": "The breaking latest news story revealed shocking details about the ongoing political corruption scandal.",
+      "tr": {
+        "fr": {
+          "word": "nouveauté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Neueste",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "novedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "novità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "novidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "новости",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "آخر المستجدات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ताजा खबर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that has appeared or been produced most recently"
+  ],
+  "retired": []
+}

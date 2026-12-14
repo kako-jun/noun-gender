@@ -1,0 +1,56 @@
+{
+  "en": "listener",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who listens, especially one who does so attentively",
+      "example_en": "An active listener provides emotional support during difficult conversations by giving full attention without interrupting or judging.",
+      "tr": {
+        "fr": {
+          "word": "auditeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zuhörer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oyente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ascoltatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ouvinte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слушатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستمع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "श्रोता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

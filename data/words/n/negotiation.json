@@ -1,0 +1,58 @@
+{
+  "en": "negotiation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Discussion aimed at reaching an agreement",
+      "example_en": "The complex contract negotiation lasted several weeks with lawyers from both companies.",
+      "tr": {
+        "fr": {
+          "word": "négociation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verhandlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "negociación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "negoziazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "negociação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "переговоры",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مفاوضات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बातचीत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action or process of negotiating"
+  ],
+  "retired": []
+}

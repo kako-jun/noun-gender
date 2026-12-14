@@ -1,0 +1,56 @@
+{
+  "en": "hair",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Any of the fine threadlike strands growing from the skin of humans, mammals, and some other animals",
+      "example_en": "Long flowing hair cascaded down her shoulders during the formal evening event.",
+      "tr": {
+        "fr": {
+          "word": "cheveu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haar",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cabello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "capelli",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cabelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "волосы",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شعر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "underwater",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Below water surface",
+      "tr": {
+        "fr": {
+          "word": "sous-marin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unterwasser",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fondo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "subacqueo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "subaquático",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подводный мир",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحت الماء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पानी के नीचे",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

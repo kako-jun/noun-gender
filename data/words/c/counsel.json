@@ -1,0 +1,58 @@
+{
+  "en": "counsel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Advice given formally or professionally",
+      "example_en": "Wise counsel from experienced mentors helped navigate difficult career decisions successfully over time.",
+      "tr": {
+        "fr": {
+          "word": "conseil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consiglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conselho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "совет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نصيحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परामर्श",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a barrister or group of barristers representing a party"
+  ],
+  "retired": []
+}

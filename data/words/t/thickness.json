@@ -1,0 +1,58 @@
+{
+  "en": "thickness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The distance through an object, as distinct from width or height",
+      "example_en": "The wall thickness was measured carefully to ensure proper insulation and structural integrity standards.",
+      "tr": {
+        "fr": {
+          "word": "épaisseur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dicke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "grosor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spessore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espessura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "толщина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سمك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मोटाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a layer of material"
+  ],
+  "retired": []
+}

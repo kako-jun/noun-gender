@@ -1,0 +1,59 @@
+{
+  "en": "twelve",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The cardinal number that is the sum of eleven and one",
+      "example_en": "There are twelve cardinal number that is the sum months in one year.",
+      "tr": {
+        "fr": {
+          "word": "douze",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zwölf",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "doce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dodici",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "doze",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дюжина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اثنا عشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बारह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a dozen",
+    "a set of this many items"
+  ],
+  "retired": []
+}

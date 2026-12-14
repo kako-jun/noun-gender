@@ -1,0 +1,56 @@
+{
+  "en": "insecticide",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance used for killing insects",
+      "example_en": "Organic insecticide protects valuable crops from pest damage without harming beneficial pollinating insects like bees and butterflies.",
+      "tr": {
+        "fr": {
+          "word": "insecticide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Insektizid",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "insecticida",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "insetticida",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inseticida",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инсектицид",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبيد حشري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कीटनाशक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "destiny",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The events that will necessarily happen to a particular person or thing in the future",
+      "example_en": "Personal destiny is shaped by daily choices and actions throughout entire life.",
+      "tr": {
+        "fr": {
+          "word": "destin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schicksal",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "destino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "destino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "destino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "судьба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قدر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नियति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "fate"
+  ],
+  "retired": []
+}

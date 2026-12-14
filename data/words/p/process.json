@@ -1,0 +1,58 @@
+{
+  "en": "process",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A series of actions or steps taken to achieve a particular end",
+      "example_en": "The manufacturing process was a series of actions taken to achieve particular end result.",
+      "tr": {
+        "fr": {
+          "word": "processus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prozess",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "proceso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "processo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "processo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "процесс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عملية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रक्रिया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a natural series of changes"
+  ],
+  "retired": []
+}

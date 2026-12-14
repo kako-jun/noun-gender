@@ -1,0 +1,58 @@
+{
+  "en": "honor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "High respect or great esteem",
+      "example_en": "Military honor recognizes soldiers who demonstrate exceptional courage and sacrifice in battle.",
+      "tr": {
+        "fr": {
+          "word": "honneur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ehre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "honor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "onore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "honra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "честь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شرف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सम्मान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "adherence to what is right or to a conventional standard of conduct"
+  ],
+  "retired": []
+}

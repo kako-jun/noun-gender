@@ -1,0 +1,56 @@
+{
+  "en": "hammer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tool with a heavy metal head mounted at right angles on a handle, used for driving nails or breaking things",
+      "example_en": "The heavy construction hammer drove thick metal stakes deep into the hard ground surface.",
+      "tr": {
+        "fr": {
+          "word": "marteau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hammer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "martillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "martello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "martelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "молоток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مطرقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हथौड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

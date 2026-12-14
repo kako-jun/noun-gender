@@ -1,0 +1,58 @@
+{
+  "en": "heat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being hot",
+      "example_en": "The intense summer heat made outdoor activities uncomfortable during midday hours.",
+      "tr": {
+        "fr": {
+          "word": "chaleur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hitze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "calor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жара",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حرارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गर्मी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "high temperature"
+  ],
+  "retired": []
+}

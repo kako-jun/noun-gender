@@ -1,0 +1,58 @@
+{
+  "en": "bolt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A metal pin or bar that slides into a socket to fasten a door or window",
+      "example_en": "The bright lightning bolt illuminated the entire stormy sky for a brief instant.",
+      "tr": {
+        "fr": {
+          "word": "éclair",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bolzen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cerrojo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bullone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parafuso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "болт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برغي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बोल्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a flash of lightning"
+  ],
+  "retired": []
+}

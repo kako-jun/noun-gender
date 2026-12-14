@@ -1,0 +1,58 @@
+{
+  "en": "bankruptcy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being completely lacking in money or resources",
+      "example_en": "The company's bankruptcy filing resulted in thousands of employees losing their jobs overnight.",
+      "tr": {
+        "fr": {
+          "word": "faillite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bankrott",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bancarrota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fallimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "falência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "банкротство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إفلاس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दिवालियापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "legal insolvency declared in court"
+  ],
+  "retired": []
+}

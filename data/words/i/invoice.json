@@ -1,0 +1,56 @@
+{
+  "en": "invoice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A detailed list of goods shipped or services rendered, with an account of costs and charges",
+      "example_en": "The detailed invoice itemized all charges for professional services rendered during the consultation period.",
+      "tr": {
+        "fr": {
+          "word": "facture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rechnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "factura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fattura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "счет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فاتورة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बीजक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

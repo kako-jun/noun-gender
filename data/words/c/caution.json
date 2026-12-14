@@ -1,0 +1,55 @@
+{
+  "en": "caution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Care",
+      "tr": {
+        "fr": {
+          "word": "prudence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorsicht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "precaución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cautela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cautela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осторожность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حذر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सावधानी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "rejection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The dismissing or refusing of a proposal, idea, or person",
+      "example_en": "The job rejection was the dismissing of a person motivating career improvement efforts strongly.",
+      "tr": {
+        "fr": {
+          "word": "rejet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ablehnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rechazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rifiuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rejeição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отказ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رفض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अस्वीकृति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the body's refusal to accept transplanted tissue"
+  ],
+  "retired": []
+}

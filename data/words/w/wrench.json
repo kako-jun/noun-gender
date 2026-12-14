@@ -1,0 +1,55 @@
+{
+  "en": "wrench",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Tool for gripping",
+      "tr": {
+        "fr": {
+          "word": "clé",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schraubenschlüssel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "llave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chiave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гаечный ключ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مفتاح ربط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिंच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

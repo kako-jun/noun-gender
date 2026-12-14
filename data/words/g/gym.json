@@ -1,0 +1,58 @@
+{
+  "en": "gym",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A room or building equipped for gymnastics, games, and physical training",
+      "example_en": "The local community gym offered diverse fitness classes for members of all ages and abilities.",
+      "tr": {
+        "fr": {
+          "word": "gymnase",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fitnessstudio",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gimnasio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "palestra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "academia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спортзал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صالة رياضية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यायामशाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a gymnasium"
+  ],
+  "retired": []
+}

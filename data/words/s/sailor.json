@@ -1,0 +1,56 @@
+{
+  "en": "sailor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who works as a member of the crew of a commercial or naval ship or boat",
+      "example_en": "The experienced sailor was a person who worked as crew navigating treacherous waters.",
+      "tr": {
+        "fr": {
+          "word": "marin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Matrose",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "marinero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marinaio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "marinheiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "моряк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بحار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाविक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

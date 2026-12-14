@@ -1,0 +1,58 @@
+{
+  "en": "optics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The scientific study of sight and the behavior of light",
+      "example_en": "The physics professor specializes in optics, which is the scientific study of sight and light behavior.",
+      "tr": {
+        "fr": {
+          "word": "optique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Optik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "óptica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ottica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "óptica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оптика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بصريات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रकाशिकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "lenses, mirrors, and other devices used in this field"
+  ],
+  "retired": []
+}

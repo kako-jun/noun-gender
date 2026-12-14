@@ -1,0 +1,56 @@
+{
+  "en": "hunter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who hunts wild animals for food, sport, or population control",
+      "example_en": "The experienced hunter carefully tracked deer through dense forest undergrowth using traditional tracking methods.",
+      "tr": {
+        "fr": {
+          "word": "chasseur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jäger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cazador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cacciatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caçador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "охотник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صياد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिकारी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

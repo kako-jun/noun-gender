@@ -1,0 +1,58 @@
+{
+  "en": "manner",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A way in which something is done or happens",
+      "example_en": "His consistently polite professional manner impressed potential clients during important business meetings and negotiations.",
+      "tr": {
+        "fr": {
+          "word": "manière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Art",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "manera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maniera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "maneira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "манера",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طريقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ढंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "social behavior or customs"
+  ],
+  "retired": []
+}

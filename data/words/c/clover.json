@@ -1,0 +1,55 @@
+{
+  "en": "clover",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Three-leafed plant",
+      "tr": {
+        "fr": {
+          "word": "trèfle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klee",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trébol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trifoglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trevo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "клевер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نفل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तिपतिया घास",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

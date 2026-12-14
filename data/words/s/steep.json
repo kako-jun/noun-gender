@@ -1,0 +1,58 @@
+{
+  "en": "steep",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mountain slope rising at a sharp angle",
+      "example_en": "The rocky steep challenged even the most experienced mountain climbers with its difficult terrain.",
+      "tr": {
+        "fr": {
+          "word": "pente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Steilhang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pendiente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pendio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "precipício",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крутизна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منحدر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ढाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a precipitous place or incline"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "liquid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance that flows freely but is of constant volume, having consistency like water or oil",
+      "example_en": "The cleaning liquid removed stubborn stains from fabric surfaces without damaging delicate fibers.",
+      "tr": {
+        "fr": {
+          "word": "liquide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flüssigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "líquido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "liquido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "líquido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жидкость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سائل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तरल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

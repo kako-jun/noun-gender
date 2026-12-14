@@ -1,0 +1,59 @@
+{
+  "en": "mad",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Mentally ill or insane",
+      "example_en": "The village mad wandered the narrow streets daily muttering strange ancient prophecies to passing strangers.",
+      "tr": {
+        "fr": {
+          "word": "fou",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verrückter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "loco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pazzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "louco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "безумец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شخص مجنون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पागल व्यक्ति",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "extremely annoyed",
+    "very enthusiastic"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "cheek",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Side of face",
+      "tr": {
+        "fr": {
+          "word": "joue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wange",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mejilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bochecha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "щека",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

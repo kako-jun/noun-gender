@@ -1,0 +1,55 @@
+{
+  "en": "choke",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Device controlling airflow",
+      "tr": {
+        "fr": {
+          "word": "starter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drosselklappe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estrangulador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "valvola dell'aria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estrangulador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заслонка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خنق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चोक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

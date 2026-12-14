@@ -1,0 +1,58 @@
+{
+  "en": "testament",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person's will, especially the part relating to personal property",
+      "example_en": "The legal testament specified how the estate should be divided among family members after death.",
+      "tr": {
+        "fr": {
+          "word": "testament",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Testament",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "testamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "testamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "testamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "завещание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وصية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वसीयत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that serves as a sign or evidence of a specified fact"
+  ],
+  "retired": []
+}

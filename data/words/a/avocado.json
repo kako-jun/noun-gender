@@ -1,0 +1,56 @@
+{
+  "en": "avocado",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pear-shaped fruit with rough leathery skin, smooth oily edible flesh, and a large stone",
+      "example_en": "The perfectly ripe avocado was ideal for making fresh guacamole for the party.",
+      "tr": {
+        "fr": {
+          "word": "avocat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Avocado",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aguacate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "avocado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abacate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "авокадо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أفوكادو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एवोकाडो",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

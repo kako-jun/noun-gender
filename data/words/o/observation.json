@@ -1,0 +1,58 @@
+{
+  "en": "observation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of observing something carefully",
+      "example_en": "The scientific observation revealed unexpected animal behavior patterns in nature.",
+      "tr": {
+        "fr": {
+          "word": "observation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beobachtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "observación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "osservazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "observação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наблюдение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملاحظة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवलोकन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a statement based on something seen"
+  ],
+  "retired": []
+}

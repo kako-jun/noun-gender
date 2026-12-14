@@ -1,0 +1,58 @@
+{
+  "en": "panther",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A leopard, especially a black one",
+      "example_en": "The black panther prowled silently through dense jungle undergrowth hunting for prey.",
+      "tr": {
+        "fr": {
+          "word": "panthère",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Panther",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pantera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pantera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pantera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пантера",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فهد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तेंदुआ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "in North America, another term for cougar or mountain lion"
+  ],
+  "retired": []
+}

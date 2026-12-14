@@ -1,0 +1,58 @@
+{
+  "en": "oil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A viscous liquid derived from petroleum",
+      "example_en": "The olive oil enhanced Mediterranean cooking perfectly with rich flavor.",
+      "tr": {
+        "fr": {
+          "word": "huile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Öl",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aceite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "olio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "óleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "масло",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زيت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तेल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "any of various thick liquids that do not dissolve in water"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "orange",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A round juicy citrus fruit with bright reddish-yellow rind",
+      "example_en": "Florida orange groves produce millions of pounds annually for juice production and fresh consumption.",
+      "tr": {
+        "fr": {
+          "word": "orange",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Orange",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "naranja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "laranja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "апельсин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برتقالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संतरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the color between red and yellow in the spectrum"
+  ],
+  "retired": []
+}

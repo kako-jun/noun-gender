@@ -1,0 +1,58 @@
+{
+  "en": "creed",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A system of religious belief",
+      "example_en": "The ancient creed guided the community's moral values faithfully for many generations.",
+      "tr": {
+        "fr": {
+          "word": "credo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glaubensbekenntnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "credo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "credo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "credo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кредо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقيدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पंथ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a set of fundamental beliefs or guiding principles"
+  ],
+  "retired": []
+}

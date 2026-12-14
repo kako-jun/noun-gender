@@ -1,0 +1,55 @@
+{
+  "en": "doughnut",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A ring-shaped fried sweet pastry",
+      "tr": {
+        "fr": {
+          "word": "beignet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krapfen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rosquilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ciambella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rosquinha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пончик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دونات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डोनट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

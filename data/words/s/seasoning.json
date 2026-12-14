@@ -1,0 +1,56 @@
+{
+  "en": "seasoning",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Salt, herbs, or spices added to food to enhance its flavor",
+      "example_en": "The chef's special seasoning blend enhanced the flavor of the grilled vegetables without overwhelming their natural taste.",
+      "tr": {
+        "fr": {
+          "word": "assaisonnement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewürz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "condimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "condimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tempero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приправа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توابل",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मसाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

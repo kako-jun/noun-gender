@@ -1,0 +1,56 @@
+{
+  "en": "amount",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A quantity of something, typically the total of a thing or things in number, size, value, or extent",
+      "example_en": "The total amount of rainfall this year has broken all previous records in the region.",
+      "tr": {
+        "fr": {
+          "word": "montant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Betrag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cantidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quantità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quantia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "количество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كمية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राशि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

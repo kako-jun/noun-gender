@@ -1,0 +1,58 @@
+{
+  "en": "irritation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of feeling annoyed, impatient, or slightly angry",
+      "example_en": "Skin irritation resulted from an allergic reaction to chemical ingredients in the laundry detergent.",
+      "tr": {
+        "fr": {
+          "word": "irritation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reizung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "irritación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "irritazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "irritação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "раздражение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تهيج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जलन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "inflammation or soreness of a body part"
+  ],
+  "retired": []
+}

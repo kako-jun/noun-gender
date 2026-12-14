@@ -1,0 +1,55 @@
+{
+  "en": "window",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Opening",
+      "tr": {
+        "fr": {
+          "word": "fenêtre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fenster",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ventana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "finestra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "janela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "окно",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نافذة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खिड़की",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

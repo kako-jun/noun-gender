@@ -1,0 +1,55 @@
+{
+  "en": "boot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Footwear",
+      "tr": {
+        "fr": {
+          "word": "botte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stiefel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stivale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ботинок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حذاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जूता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "sweater",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A knitted garment typically with long sleeves, worn over the upper body",
+      "example_en": "The hand-knitted wool sweater kept her warm during cold winter evenings by the fireplace.",
+      "tr": {
+        "fr": {
+          "word": "pull",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pullover",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suéter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maglione",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suéter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свитер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سترة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वेटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

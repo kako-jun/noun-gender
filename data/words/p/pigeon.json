@@ -1,0 +1,56 @@
+{
+  "en": "pigeon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A stout-bodied bird with short legs, small head, and cooing voice, found in cities and wild habitats",
+      "example_en": "The urban pigeon adapted successfully to city environments worldwide, thriving in human habitats.",
+      "tr": {
+        "fr": {
+          "word": "pigeon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Taube",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paloma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piccione",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pombo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "голубь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حمامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कबूतर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

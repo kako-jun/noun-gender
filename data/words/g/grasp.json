@@ -1,0 +1,58 @@
+{
+  "en": "grasp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A firm hold or grip",
+      "example_en": "A firm grasp on the rope helped him safely climb the steep rocky cliff.",
+      "tr": {
+        "fr": {
+          "word": "prise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Griff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agarre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "presa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aperto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "захват",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पकड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "understanding or comprehension of something"
+  ],
+  "retired": []
+}

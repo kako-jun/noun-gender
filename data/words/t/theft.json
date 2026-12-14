@@ -1,0 +1,56 @@
+{
+  "en": "theft",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or crime of stealing",
+      "example_en": "The jewelry theft from the museum was carefully planned and executed by professional criminals.",
+      "tr": {
+        "fr": {
+          "word": "vol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diebstahl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "robo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "furto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "roubo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кража",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चोरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

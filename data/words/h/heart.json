@@ -1,0 +1,56 @@
+{
+  "en": "heart",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hollow muscular organ that pumps the blood through the circulatory system by rhythmic contraction and dilation",
+      "example_en": "The human heart pumps blood continuously throughout the body every single day.",
+      "tr": {
+        "fr": {
+          "word": "cœur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corazón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cuore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coração",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сердце",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قلب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दिल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

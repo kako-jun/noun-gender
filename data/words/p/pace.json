@@ -1,0 +1,58 @@
+{
+  "en": "pace",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A single step taken when walking or running",
+      "example_en": "The steady consistent running pace maintained marathon endurance effectively throughout races.",
+      "tr": {
+        "fr": {
+          "word": "pas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tempo",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ritmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "темп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وتيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "speed in walking or moving"
+  ],
+  "retired": []
+}

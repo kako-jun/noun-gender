@@ -1,0 +1,56 @@
+{
+  "en": "riot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A violent disturbance of the peace by a crowd of people acting together",
+      "example_en": "The riot erupted after the controversial verdict, resulting in widespread property damage and numerous arrests downtown.",
+      "tr": {
+        "fr": {
+          "word": "émeute",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufruhr",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disturbio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sommossa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tumulto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бунт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شغب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दंगा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

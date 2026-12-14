@@ -1,0 +1,58 @@
+{
+  "en": "power",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ability or capacity to do something or act in a particular way",
+      "example_en": "The electric power was the ability to do something and act in particular ways.",
+      "tr": {
+        "fr": {
+          "word": "pouvoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Macht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "poder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "potere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "poder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сила",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शक्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "physical strength or force"
+  ],
+  "retired": []
+}

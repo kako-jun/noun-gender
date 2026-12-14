@@ -1,0 +1,58 @@
+{
+  "en": "rate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A measure, quantity, or frequency measured against another quantity or measure",
+      "example_en": "The interest rate was a measure of frequency measured against another quantity affecting payments.",
+      "tr": {
+        "fr": {
+          "word": "taux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rate",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tasa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tasso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "taxa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ставка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معدل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a fixed price or charge"
+  ],
+  "retired": []
+}

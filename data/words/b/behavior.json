@@ -1,0 +1,58 @@
+{
+  "en": "behavior",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The way in which one acts or conducts oneself, especially toward others",
+      "example_en": "The child's disruptive behavior in class concerned teachers and prompted a parent conference.",
+      "tr": {
+        "fr": {
+          "word": "comportement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verhalten",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comportamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "comportamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comportamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поведение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلوك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यवहार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the way in which an animal or person responds"
+  ],
+  "retired": []
+}

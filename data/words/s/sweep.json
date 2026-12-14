@@ -1,0 +1,58 @@
+{
+  "en": "sweep",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act or instance of sweeping",
+      "example_en": "The daily sweep of the floors kept the restaurant kitchen clean and met health inspection standards.",
+      "tr": {
+        "fr": {
+          "word": "balayage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kehren",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barrido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spazzata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "varredura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подметание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كنس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सफाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a long, swift curving movement"
+  ],
+  "retired": []
+}

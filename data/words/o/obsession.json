@@ -1,0 +1,58 @@
+{
+  "en": "obsession",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being obsessed with someone or something",
+      "example_en": "The unhealthy obsession interfered with daily functioning and normal activities.",
+      "tr": {
+        "fr": {
+          "word": "obsession",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Besessenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "obsesión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ossessione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "obsessão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "одержимость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هوس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जुनून",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an idea that continually preoccupies thoughts"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "safety",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The condition of being protected from or unlikely to cause danger, risk, or injury",
+      "example_en": "The workplace safety was the condition of being protected from danger preventing accidents.",
+      "tr": {
+        "fr": {
+          "word": "sécurité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sicherheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "seguridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sicurezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "segurança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "безопасность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुरक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

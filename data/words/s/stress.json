@@ -1,0 +1,58 @@
+{
+  "en": "stress",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Pressure or tension exerted on a material object",
+      "example_en": "Chronic work-related stress can lead to serious health problems if not properly managed over time.",
+      "tr": {
+        "fr": {
+          "word": "stress",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stress",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estrés",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stress",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estresse",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стресс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضغط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तनाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a state of mental or emotional strain resulting from demanding circumstances"
+  ],
+  "retired": []
+}

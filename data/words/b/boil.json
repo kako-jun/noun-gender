@@ -1,0 +1,58 @@
+{
+  "en": "boil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The temperature at which a liquid bubbles and turns to vapor",
+      "example_en": "The rolling boil indicates the water has reached the proper temperature for cooking pasta.",
+      "tr": {
+        "fr": {
+          "word": "ébullition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Siedepunkt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ebullición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ebollizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fervura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кипение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غليان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उबाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an inflamed pus-filled swelling on the skin"
+  ],
+  "retired": []
+}

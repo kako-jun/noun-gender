@@ -1,0 +1,55 @@
+{
+  "en": "cabbage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Leafy vegetable",
+      "tr": {
+        "fr": {
+          "word": "chou",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kohl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "col",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cavolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "repolho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "капуста",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملفوف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पत्तागोभी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "serpent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large snake, especially one depicted in religious or mythological contexts",
+      "example_en": "The golden serpent depicted in ancient mythology symbolized wisdom, healing, and the cycle of death and rebirth.",
+      "tr": {
+        "fr": {
+          "word": "serpent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlange",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "serpiente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "serpente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "serpente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "змей",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثعبان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सर्प",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

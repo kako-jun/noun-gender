@@ -1,0 +1,55 @@
+{
+  "en": "census",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Population count",
+      "tr": {
+        "fr": {
+          "word": "recensement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Volkszählung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "censo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "censimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "censo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перепись",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إحصاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जनगणना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

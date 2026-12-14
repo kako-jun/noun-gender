@@ -1,0 +1,57 @@
+{
+  "en": "mexico",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Mexico",
+      "gloss_en": "A country in the southern portion of North America",
+      "example_en": "Visiting beautiful Mexico for vacation revealed incredibly rich culture and fascinating ancient history throughout.",
+      "tr": {
+        "fr": {
+          "word": "Mexique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mexiko",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "México",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Messico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "México",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Мексика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "المكسيك",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मेक्सिको",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

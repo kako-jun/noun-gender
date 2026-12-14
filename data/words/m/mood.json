@@ -1,0 +1,58 @@
+{
+  "en": "mood",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A temporary state of mind or feeling",
+      "example_en": "The positive cheerful mood throughout the office significantly improved workplace productivity and helpful cooperation.",
+      "tr": {
+        "fr": {
+          "word": "humeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stimmung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "humor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "umore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "humor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "настроение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مزاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मनोदशा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the atmosphere or pervading tone of something"
+  ],
+  "retired": []
+}

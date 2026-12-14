@@ -1,0 +1,58 @@
+{
+  "en": "beta",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The second letter of the Greek alphabet",
+      "example_en": "The software beta version contains bugs that need fixing before the official public release.",
+      "tr": {
+        "fr": {
+          "word": "bêta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beta",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "beta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "beta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "beta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيتا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बीटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a preliminary version of a piece of software or product"
+  ],
+  "retired": []
+}

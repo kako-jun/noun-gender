@@ -1,0 +1,56 @@
+{
+  "en": "prison",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building where people are legally held as punishment for crimes or while awaiting trial",
+      "example_en": "The maximum security prison was a building where people were legally held as punishment.",
+      "tr": {
+        "fr": {
+          "word": "prison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gefängnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prigione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тюрьма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سجن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जेल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

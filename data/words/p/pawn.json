@@ -1,0 +1,58 @@
+{
+  "en": "pawn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A chess piece of the smallest size and value",
+      "example_en": "The sacrificed pawn advanced the strategic chess position during the game.",
+      "tr": {
+        "fr": {
+          "word": "pion",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bauer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "peón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pedone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пешка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيدق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्यादा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person used by others for their own purposes"
+  ],
+  "retired": []
+}

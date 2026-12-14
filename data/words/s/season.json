@@ -1,0 +1,58 @@
+{
+  "en": "season",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Each of four divisions of the year marked by particular weather patterns",
+      "example_en": "The autumn season was each of four divisions of year bringing colorful falling leaves.",
+      "tr": {
+        "fr": {
+          "word": "saison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jahreszeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stagione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сезон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فصل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मौसम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a fixed time when something takes place"
+  ],
+  "retired": []
+}

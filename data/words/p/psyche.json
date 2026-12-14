@@ -1,0 +1,58 @@
+{
+  "en": "psyche",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The human soul, mind, or spirit",
+      "example_en": "Psychologists study the human psyche to understand complex behavior patterns and mental processes.",
+      "tr": {
+        "fr": {
+          "word": "psyché",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Psyche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "psique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "psiche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "psique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "психика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نفس",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मानस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the totality of human conscious and unconscious mind"
+  ],
+  "retired": []
+}

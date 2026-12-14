@@ -1,0 +1,56 @@
+{
+  "en": "forest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large area covered chiefly with trees and undergrowth",
+      "example_en": "The ancient forest provided habitat for countless wildlife species and diverse plant life.",
+      "tr": {
+        "fr": {
+          "word": "forêt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wald",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bosque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "foresta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "floresta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лес",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जंगल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

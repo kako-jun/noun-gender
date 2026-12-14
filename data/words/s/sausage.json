@@ -1,0 +1,56 @@
+{
+  "en": "sausage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Minced meat seasoned and encased in a cylindrical skin, typically sold raw to be grilled or fried",
+      "example_en": "The spicy sausage was minced meat seasoned and encased in cylindrical skin adding flavor.",
+      "tr": {
+        "fr": {
+          "word": "saucisse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wurst",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salchicha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salsiccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "salsicha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "колбаса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقانق",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सॉसेज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

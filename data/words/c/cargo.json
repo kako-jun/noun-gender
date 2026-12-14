@@ -1,0 +1,55 @@
+{
+  "en": "cargo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Freight",
+      "tr": {
+        "fr": {
+          "word": "cargaison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fracht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "груз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شحنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

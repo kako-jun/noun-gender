@@ -1,0 +1,58 @@
+{
+  "en": "nip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sharp bite or pinch",
+      "example_en": "The gentle nip from the puppy reminded everyone about establishing clear boundaries.",
+      "tr": {
+        "fr": {
+          "word": "pincement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kneifen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pellizco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pizzico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "beliscão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "укус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चुटकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small quantity of liquor"
+  ],
+  "retired": []
+}

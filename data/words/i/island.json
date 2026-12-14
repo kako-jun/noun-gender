@@ -1,0 +1,56 @@
+{
+  "en": "island",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of land surrounded by water",
+      "example_en": "The remote tropical island offered pristine beaches and crystal-clear waters for visitors.",
+      "tr": {
+        "fr": {
+          "word": "île",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Insel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "isla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "isola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ilha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "остров",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جزيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "द्वीप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

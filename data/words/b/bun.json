@@ -1,0 +1,55 @@
+{
+  "en": "bun",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Small bread",
+      "tr": {
+        "fr": {
+          "word": "petit pain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brötchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bollo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "panino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pãozinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "булочка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كعكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

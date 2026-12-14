@@ -1,0 +1,56 @@
+{
+  "en": "peninsula",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of land almost entirely surrounded by water but connected to the mainland by an isthmus",
+      "example_en": "The rocky peninsula was almost entirely surrounded by water but connected to the mainland.",
+      "tr": {
+        "fr": {
+          "word": "péninsule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Halbinsel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "península",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "penisola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "península",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полуостров",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شبه جزيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रायद्वीप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

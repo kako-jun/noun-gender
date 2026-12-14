@@ -1,0 +1,58 @@
+{
+  "en": "painter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An artist who paints pictures",
+      "example_en": "The impressionist painter captured light effects in outdoor scenes using bold brushstrokes.",
+      "tr": {
+        "fr": {
+          "word": "peintre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Maler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pintor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pittore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pintor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "художник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رسام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चित्रकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person whose job is painting buildings or structures"
+  ],
+  "retired": []
+}

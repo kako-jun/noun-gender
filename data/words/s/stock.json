@@ -1,0 +1,58 @@
+{
+  "en": "stock",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The goods or merchandise kept on the premises of a business or warehouse and available for sale or distribution",
+      "example_en": "The company stock price fluctuated wildly in response to quarterly earnings reports and market news.",
+      "tr": {
+        "fr": {
+          "word": "stock",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bestand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "existencias",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scorta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estoque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مخزون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्टॉक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the capital raised by a company through the issue of shares"
+  ],
+  "retired": []
+}

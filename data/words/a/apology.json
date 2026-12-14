@@ -1,0 +1,58 @@
+{
+  "en": "apology",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A regretful acknowledgment of an offense or failure",
+      "example_en": "His sincere apology for the hurtful comments helped repair their damaged friendship over time.",
+      "tr": {
+        "fr": {
+          "word": "excuse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entschuldigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disculpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scusa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desculpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "извинение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اعتذار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माफी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a reasoned argument defending something"
+  ],
+  "retired": []
+}

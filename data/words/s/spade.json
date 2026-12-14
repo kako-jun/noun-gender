@@ -1,0 +1,56 @@
+{
+  "en": "spade",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tool with a sharp-edged, typically rectangular, metal blade and a long handle, used for digging or cutting earth, sand, turf, etc.",
+      "example_en": "The sharp metal spade made digging in the hard clay soil much easier than anticipated.",
+      "tr": {
+        "fr": {
+          "word": "bêche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spaten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vanga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pá",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лопата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجرفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फावड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

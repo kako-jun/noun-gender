@@ -1,0 +1,58 @@
+{
+  "en": "grotesque",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very ugly or comically distorted figure, creature, or image",
+      "example_en": "The architectural grotesque carved into the cathedral's facade displayed fantastical creatures with exaggerated features and distorted proportions.",
+      "tr": {
+        "fr": {
+          "word": "grotesque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Groteske",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "grotesco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grottesco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grotesco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гротеск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غريب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विचित्र आकृति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a style of decorative art"
+  ],
+  "retired": []
+}

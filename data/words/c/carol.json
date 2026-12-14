@@ -1,0 +1,55 @@
+{
+  "en": "carol",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Christmas song",
+      "tr": {
+        "fr": {
+          "word": "chant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weihnachtslied",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "villancico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "canto natalizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cântico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "колядка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترنيمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कैरोल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

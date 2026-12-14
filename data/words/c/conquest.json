@@ -1,0 +1,57 @@
+{
+  "en": "conquest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Act of conquering",
+      "tr": {
+        "fr": {
+          "word": "conquête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eroberung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conquista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conquista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conquista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "завоевание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فتح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विजय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "conquered territory"
+  ],
+  "retired": []
+}

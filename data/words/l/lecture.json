@@ -1,0 +1,56 @@
+{
+  "en": "lecture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An educational talk to an audience, especially one of students in a university",
+      "example_en": "The professor's engaging lecture clearly explained several complex scientific concepts to undergraduate students very effectively.",
+      "tr": {
+        "fr": {
+          "word": "conférence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vortrag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conferencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "palestra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лекция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محاضرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्याख्यान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

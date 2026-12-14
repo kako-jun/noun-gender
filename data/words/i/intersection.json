@@ -1,0 +1,58 @@
+{
+  "en": "intersection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A point or line common to lines or surfaces that intersect",
+      "example_en": "The mathematician carefully calculated the intersection of the two geometric planes to solve the complex spatial problem.",
+      "tr": {
+        "fr": {
+          "word": "intersection",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kreuzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intersección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intersezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "interseção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пересечение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقاطع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चौराहा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place where two or more roads meet"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "missile",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An object or weapon forcibly propelled at a target, either by hand or mechanically, especially an explosive rocket",
+      "example_en": "The guided missile system provides precise targeting capabilities for military defense operations.",
+      "tr": {
+        "fr": {
+          "word": "missile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rakete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "misil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "missile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "míssil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ракета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صاروخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिसाइल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

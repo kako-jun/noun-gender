@@ -1,0 +1,55 @@
+{
+  "en": "trial",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Test",
+      "tr": {
+        "fr": {
+          "word": "procès",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prozess",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "juicio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "processo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "julgamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "испытание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محاكمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परीक्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

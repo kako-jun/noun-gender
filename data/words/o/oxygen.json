@@ -1,0 +1,56 @@
+{
+  "en": "oxygen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A colorless, odorless reactive gas constituting about one-fifth of the atmosphere, essential for respiration",
+      "example_en": "Atmospheric oxygen enables cellular respiration in living organisms, supporting life on Earth.",
+      "tr": {
+        "fr": {
+          "word": "oxygène",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sauerstoff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oxígeno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ossigeno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oxigênio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кислород",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أكسجين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऑक्सीजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

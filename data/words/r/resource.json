@@ -1,0 +1,56 @@
+{
+  "en": "resource",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A stock or supply of money, materials, staff, and other assets that can be drawn on for support",
+      "example_en": "The natural resource was a stock of money and materials requiring sustainable management practices.",
+      "tr": {
+        "fr": {
+          "word": "ressource",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ressource",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recurso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risorsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recurso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ресурс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مورد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संसाधन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

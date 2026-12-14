@@ -1,0 +1,56 @@
+{
+  "en": "fruit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sweet and fleshy product of a tree or other plant that contains seed and can be eaten as food",
+      "example_en": "Fresh tropical fruit provided essential vitamins, minerals, and natural sweetness in the diet.",
+      "tr": {
+        "fr": {
+          "word": "fruit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frucht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fruta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frutta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fruta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фрукт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فاكهة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

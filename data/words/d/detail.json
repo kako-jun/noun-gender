@@ -1,0 +1,58 @@
+{
+  "en": "detail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An individual feature, fact, or item",
+      "example_en": "A tiny detail made the entire artwork shine brilliantly in the gallery.",
+      "tr": {
+        "fr": {
+          "word": "détail",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Detail",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "detalle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dettaglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "detalhe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "деталь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تفصيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विवरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small part of something regarded separately"
+  ],
+  "retired": []
+}

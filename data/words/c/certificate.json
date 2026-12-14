@@ -1,0 +1,55 @@
+{
+  "en": "certificate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Official document",
+      "tr": {
+        "fr": {
+          "word": "certificat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zertifikat",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "certificado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "certificato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "certificado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сертификат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شهادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रमाणपत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

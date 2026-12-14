@@ -1,0 +1,58 @@
+{
+  "en": "alarm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An anxious awareness of danger",
+      "example_en": "The sudden alarm she felt upon hearing footsteps behind her in the dark alley was overwhelming.",
+      "tr": {
+        "fr": {
+          "word": "alarme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Alarm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alarma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "allarme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alarme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тревога",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنذار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिंता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a device that makes a loud noise to alert people of danger or wake them"
+  ],
+  "retired": []
+}

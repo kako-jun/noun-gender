@@ -1,0 +1,55 @@
+{
+  "en": "wonder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Amazement",
+      "tr": {
+        "fr": {
+          "word": "émerveillement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Staunen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asombro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "meraviglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "admiração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изумление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دهشة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आश्चर्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

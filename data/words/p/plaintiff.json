@@ -1,0 +1,58 @@
+{
+  "en": "plaintiff",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who brings a case against another in a court of law",
+      "example_en": "The injured plaintiff sought compensation for medical expenses through civil lawsuit proceedings.",
+      "tr": {
+        "fr": {
+          "word": "plaignant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kläger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "demandante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "querelante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "autor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "истец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वादी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the complaining party in a lawsuit"
+  ],
+  "retired": []
+}

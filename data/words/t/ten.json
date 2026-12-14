@@ -1,0 +1,59 @@
+{
+  "en": "ten",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of five and two",
+      "example_en": "The recipe requires ten large eggs and three cups of flour for proper consistency.",
+      "tr": {
+        "fr": {
+          "word": "dix",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zehn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diez",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dieci",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dez",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "десятка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عشرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than nine",
+    "the base of the decimal system"
+  ],
+  "retired": []
+}

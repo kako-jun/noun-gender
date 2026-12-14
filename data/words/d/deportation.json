@@ -1,0 +1,58 @@
+{
+  "en": "deportation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of deporting a foreigner from a country",
+      "example_en": "Immigration deportation separated families permanently and tragically today despite appeals and protests.",
+      "tr": {
+        "fr": {
+          "word": "déportation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abschiebung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deportación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deportazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deportação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "депортация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترحيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्वासन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "expulsion from a place"
+  ],
+  "retired": []
+}

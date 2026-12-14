@@ -1,0 +1,56 @@
+{
+  "en": "meeting",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An assembly of people for a particular purpose, especially for discussion",
+      "example_en": "The important board meeting addressed several critical company policy changes requiring immediate executive attention.",
+      "tr": {
+        "fr": {
+          "word": "réunion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Treffen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reunión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riunione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reunião",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "встреча",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اجتماع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बैठक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "sultan",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A Muslim sovereign",
+      "example_en": "The powerful sultan ruled the vast empire with absolute authority for over thirty prosperous years.",
+      "tr": {
+        "fr": {
+          "word": "sultan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sultan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sultán",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sultano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sultão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "султан",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلطان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुल्तान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the ruler of an Islamic country"
+  ],
+  "retired": []
+}

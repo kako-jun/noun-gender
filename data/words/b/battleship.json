@@ -1,0 +1,56 @@
+{
+  "en": "battleship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A heavy warship of the largest type with the most powerful guns and armor",
+      "example_en": "The massive battleship dominated naval operations with its powerful guns and heavy armor plating.",
+      "tr": {
+        "fr": {
+          "word": "cuirassé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlachtschiff",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acorazado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corazzata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "encouraçado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "линкор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بارجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "युद्धपोत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

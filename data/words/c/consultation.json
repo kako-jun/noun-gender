@@ -1,0 +1,56 @@
+{
+  "en": "consultation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A meeting with an expert to seek advice or discuss a specific matter",
+      "example_en": "The medical consultation revealed important health concerns that needed immediate professional attention.",
+      "tr": {
+        "fr": {
+          "word": "consultation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Konsultation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consulta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consultazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "consulta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "консультация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استشارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परामर्श",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

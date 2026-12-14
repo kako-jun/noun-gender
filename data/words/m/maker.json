@@ -1,0 +1,58 @@
+{
+  "en": "maker",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or company that manufactures or produces something",
+      "example_en": "The independent furniture maker crafted beautiful custom pieces for clients using traditional woodworking techniques.",
+      "tr": {
+        "fr": {
+          "word": "fabricant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hersteller",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fabricante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fabbricante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fabricante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "производитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صانع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्माता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a creator or manufacturer"
+  ],
+  "retired": []
+}

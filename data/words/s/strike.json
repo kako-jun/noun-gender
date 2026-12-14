@@ -1,0 +1,58 @@
+{
+  "en": "strike",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A refusal to work organized by a body of employees as a form of protest",
+      "example_en": "The labor strike by factory workers demanded better wages and safer working conditions from management.",
+      "tr": {
+        "fr": {
+          "word": "grève",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Streik",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "huelga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sciopero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "greve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "забастовка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إضراب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हड़ताल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an attack, especially a military air attack"
+  ],
+  "retired": []
+}

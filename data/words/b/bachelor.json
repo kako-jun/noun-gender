@@ -1,0 +1,58 @@
+{
+  "en": "bachelor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A man who is not and has never been married",
+      "example_en": "The confirmed bachelor enjoyed his independent lifestyle and had no interest in marriage whatsoever.",
+      "tr": {
+        "fr": {
+          "word": "célibataire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Junggeselle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "soltero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scapolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "solteiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "холостяк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أعزب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुंवारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who holds an undergraduate degree"
+  ],
+  "retired": []
+}

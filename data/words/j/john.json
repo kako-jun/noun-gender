@@ -1,0 +1,58 @@
+{
+  "en": "john",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A common given name for males",
+      "example_en": "My friend John has a remarkable ability to arrive punctually for every meeting and appointment.",
+      "tr": {
+        "fr": {
+          "word": "Jean",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "John",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Juan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Giovanni",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "João",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Джон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जॉन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a toilet or bathroom"
+  ],
+  "retired": []
+}

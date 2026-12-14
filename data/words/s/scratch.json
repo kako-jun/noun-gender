@@ -1,0 +1,58 @@
+{
+  "en": "scratch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mark or wound made by scratching",
+      "example_en": "The deep scratch was a mark made by scratching marring expensive car paint.",
+      "tr": {
+        "fr": {
+          "word": "égratignure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kratzer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rasguño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "graffio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arranhão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "царапина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خدش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खरोंच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the starting point in a race or competition from which handicaps are measured"
+  ],
+  "retired": []
+}

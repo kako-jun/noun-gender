@@ -1,0 +1,55 @@
+{
+  "en": "chemical",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Substance",
+      "tr": {
+        "fr": {
+          "word": "produit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chemikalie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "químico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sostanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "substância",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вещество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مادة كيميائية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रसायन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

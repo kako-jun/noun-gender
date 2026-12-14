@@ -1,0 +1,58 @@
+{
+  "en": "arrival",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of arriving",
+      "example_en": "The arrival of spring brings warmer weather, blooming flowers, and longer daylight hours.",
+      "tr": {
+        "fr": {
+          "word": "arrivée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ankunft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "llegada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arrivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chegada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прибытие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وصول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आगमन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who has just arrived at a place"
+  ],
+  "retired": []
+}

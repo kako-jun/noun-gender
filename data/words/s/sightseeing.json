@@ -1,0 +1,56 @@
+{
+  "en": "sightseeing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The activity of visiting places of interest in a particular location",
+      "example_en": "The sightseeing tour included visits to famous landmarks, museums, and historic neighborhoods throughout the city.",
+      "tr": {
+        "fr": {
+          "word": "tourisme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Besichtigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "turismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "turismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "turismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осмотр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سياحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दर्शनीय-स्थल-भ्रमण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

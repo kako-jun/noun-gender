@@ -1,0 +1,56 @@
+{
+  "en": "railway",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A track or set of tracks made of steel rails along which passenger and freight trains run",
+      "example_en": "The high-speed railway connected major cities efficiently, reducing travel time significantly.",
+      "tr": {
+        "fr": {
+          "word": "chemin de fer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eisenbahn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ferrocarril",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ferrovia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ferrovia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "железная дорога",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سكة حديدية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेलवे",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

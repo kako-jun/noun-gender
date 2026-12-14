@@ -1,0 +1,58 @@
+{
+  "en": "lord",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A man of noble rank or high office",
+      "example_en": "The powerful feudal lord controlled vast agricultural estates and hundreds of peasants throughout the medieval region.",
+      "tr": {
+        "fr": {
+          "word": "seigneur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herr",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "señor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "signore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "senhor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лорд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वामी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a master or ruler"
+  ],
+  "retired": []
+}

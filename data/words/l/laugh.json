@@ -1,0 +1,58 @@
+{
+  "en": "laugh",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of laughing",
+      "example_en": "His hearty contagious laugh echoed loudly throughout the crowded restaurant and made everyone smile happily.",
+      "tr": {
+        "fr": {
+          "word": "rire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lachen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "risa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "risada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "смех",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضحك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हंसी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the sound produced when laughing"
+  ],
+  "retired": []
+}

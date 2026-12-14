@@ -1,0 +1,57 @@
+{
+  "en": "scotland",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Scotland",
+      "gloss_en": "A country forming the northernmost part of Great Britain and the United Kingdom",
+      "example_en": "The scenic Scotland was a country forming northernmost part of Britain attracting tourists.",
+      "tr": {
+        "fr": {
+          "word": "Écosse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schottland",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Escocia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Scozia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Escócia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Шотландия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إسكتلندا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्कॉटलैंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

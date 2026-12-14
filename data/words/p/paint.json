@@ -1,0 +1,58 @@
+{
+  "en": "paint",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A colored substance spread over a surface to protect or decorate it",
+      "example_en": "Lead-free paint ensures safety in children's bedrooms and play areas throughout the home.",
+      "tr": {
+        "fr": {
+          "word": "peinture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Farbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pintura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vernice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tinta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "краска",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طلاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "cosmetics applied to the face"
+  ],
+  "retired": []
+}

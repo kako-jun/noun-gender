@@ -1,0 +1,58 @@
+{
+  "en": "balloon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A brightly colored rubber sac inflated with air and used as a toy or decoration",
+      "example_en": "The colorful helium balloon floated high above the outdoor birthday party celebration.",
+      "tr": {
+        "fr": {
+          "word": "ballon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ballon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "globo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "palloncino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "balão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بالون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुब्बारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large bag filled with gas"
+  ],
+  "retired": []
+}

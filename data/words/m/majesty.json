@@ -1,0 +1,58 @@
+{
+  "en": "majesty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Impressive stateliness or beauty",
+      "example_en": "The royal majesty of the king commanded deep respect and reverence from all loyal subjects.",
+      "tr": {
+        "fr": {
+          "word": "majesté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Majestät",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "majestad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maestà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "majestade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "величество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جلالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "महिमा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a title given to a sovereign or their wife"
+  ],
+  "retired": []
+}

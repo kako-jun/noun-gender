@@ -1,0 +1,58 @@
+{
+  "en": "outset",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The start or beginning of something",
+      "example_en": "Project challenges appeared at the outset, requiring immediate attention and problem-solving skills.",
+      "tr": {
+        "fr": {
+          "word": "début",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anfang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comienzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "início",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "начало",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بداية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुरुआत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the initial stage or commencement"
+  ],
+  "retired": []
+}

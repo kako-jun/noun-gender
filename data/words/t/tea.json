@@ -1,0 +1,58 @@
+{
+  "en": "tea",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hot drink made by infusing the dried crushed leaves of an Asian plant in boiling water",
+      "example_en": "The hot cup of green tea provided a soothing break during the stressful workday.",
+      "tr": {
+        "fr": {
+          "word": "thé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tee",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "té",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tè",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chá",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شاي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चाय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a light afternoon meal"
+  ],
+  "retired": []
+}

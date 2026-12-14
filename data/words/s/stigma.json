@@ -1,0 +1,58 @@
+{
+  "en": "stigma",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mark of disgrace associated with a particular circumstance, quality, or person",
+      "example_en": "The social stigma surrounding mental illness prevents many people from seeking necessary professional help and treatment.",
+      "tr": {
+        "fr": {
+          "word": "stigmate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stigma",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estigma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stigma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estigma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стигма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وصمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कलंक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the part of a pistil that receives the pollen during pollination"
+  ],
+  "retired": []
+}

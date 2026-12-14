@@ -1,0 +1,56 @@
+{
+  "en": "farmhouse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A house attached to a farm, especially the main house in which the farmer lives",
+      "example_en": "The charming rustic farmhouse welcomed visitors with warmth and traditional country hospitality.",
+      "tr": {
+        "fr": {
+          "word": "ferme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bauernhaus",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "casa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "casale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quinta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фермерский дом",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيت المزرعة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेत का घर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

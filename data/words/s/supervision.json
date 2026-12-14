@@ -1,0 +1,56 @@
+{
+  "en": "supervision",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of supervising someone or something",
+      "example_en": "The project required constant adult supervision to ensure safety and proper procedures were followed.",
+      "tr": {
+        "fr": {
+          "word": "supervision",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufsicht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "supervisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "supervisione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "supervisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "надзор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إشراف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्यवेक्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "hold",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Grip",
+      "example_en": "The wrestler's firm hold prevented his opponent from escaping during the match.",
+      "tr": {
+        "fr": {
+          "word": "prise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Griff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agarre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "presa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pegada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "захват",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पकड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

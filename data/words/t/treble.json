@@ -1,0 +1,55 @@
+{
+  "en": "treble",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "High-pitched sound",
+      "tr": {
+        "fr": {
+          "word": "aigu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sopran",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "acuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "agudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дискант",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صوت عالي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तीव्र स्वर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

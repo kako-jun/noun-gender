@@ -1,0 +1,55 @@
+{
+  "en": "watch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Timepiece",
+      "tr": {
+        "fr": {
+          "word": "montre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Uhr",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reloj",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orologio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "relógio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "часы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ساعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

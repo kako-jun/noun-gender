@@ -1,0 +1,58 @@
+{
+  "en": "plan",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A detailed proposal or scheme for achieving or doing something",
+      "example_en": "The business plan was a detailed proposal for achieving the company's growth strategy carefully.",
+      "tr": {
+        "fr": {
+          "word": "plan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Plan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "plano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "план",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "योजना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an intention or arrangement"
+  ],
+  "retired": []
+}

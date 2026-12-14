@@ -1,0 +1,56 @@
+{
+  "en": "tariff",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tax or duty to be paid on a particular class of imports or exports",
+      "example_en": "The new import tariff raised prices on foreign goods to protect domestic industries from competition.",
+      "tr": {
+        "fr": {
+          "word": "tarif",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zoll",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arancel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tariffa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tarifa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тариф",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعريفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टैरिफ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

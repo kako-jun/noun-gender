@@ -1,0 +1,58 @@
+{
+  "en": "shudder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of shuddering",
+      "example_en": "A cold shudder ran down her spine when she heard the strange noise.",
+      "tr": {
+        "fr": {
+          "word": "frisson",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schauder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escalofrío",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "brivido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estremecimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дрожь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رعشة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंपकंपी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden feeling of fear or horror"
+  ],
+  "retired": []
+}

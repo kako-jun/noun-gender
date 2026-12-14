@@ -1,0 +1,58 @@
+{
+  "en": "offer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An expression of readiness to do or give something if desired",
+      "example_en": "The generous offer exceeded all expectations significantly and surprised everyone.",
+      "tr": {
+        "fr": {
+          "word": "offre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Angebot",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oferta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "offerta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oferta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предложение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रस्ताव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a proposal"
+  ],
+  "retired": []
+}

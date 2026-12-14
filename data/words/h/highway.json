@@ -1,0 +1,56 @@
+{
+  "en": "highway",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A main road, especially one connecting major towns or cities",
+      "example_en": "The intercity highway system efficiently connected rural areas to major urban centers throughout the region.",
+      "tr": {
+        "fr": {
+          "word": "autoroute",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Autobahn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "autopista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "autostrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rodovia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шоссе",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طريق سريع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजमार्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "panic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sudden uncontrollable fear or anxiety, often causing wildly unthinking behavior",
+      "example_en": "Stock market panic triggered widespread economic uncertainty and financial instability among investors.",
+      "tr": {
+        "fr": {
+          "word": "panique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Panik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pánico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "panico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pânico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "паника",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذعر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घबराहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden widespread alarm about financial matters"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "sweetheart",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person with whom someone is having a romantic relationship",
+      "example_en": "Her high school sweetheart eventually became her husband after years of dating and commitment.",
+      "tr": {
+        "fr": {
+          "word": "chéri",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schatz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "novio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "innamorato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "namorado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "возлюбленная",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حبيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रेमी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a particularly lovable or pleasing person or thing"
+  ],
+  "retired": []
+}

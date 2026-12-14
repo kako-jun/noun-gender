@@ -1,0 +1,56 @@
+{
+  "en": "statue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A carved or cast figure of a person or animal, especially one that is life-size or larger",
+      "example_en": "The bronze statue of the city's founder stands prominently in the central plaza downtown.",
+      "tr": {
+        "fr": {
+          "word": "statue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Statue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estatua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "statua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estátua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "статуя",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمثال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूर्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "spider",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An eight-legged predatory arachnid with an unsegmented body consisting of a fused head and thorax and a rounded abdomen",
+      "example_en": "The large black spider spun an intricate web between the branches of the garden shrub.",
+      "tr": {
+        "fr": {
+          "word": "araignée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spinne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "araña",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ragno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aranha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "паук",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عنكبوت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मकड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

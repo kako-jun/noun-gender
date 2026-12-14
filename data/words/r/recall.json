@@ -1,0 +1,58 @@
+{
+  "en": "recall",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or faculty of remembering something learned or experienced",
+      "example_en": "The perfect recall was the action of remembering something learned helping pass examination today.",
+      "tr": {
+        "fr": {
+          "word": "rappel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erinnerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recuerdo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recordação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воспоминание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استدعاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्मरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an official order to return a product"
+  ],
+  "retired": []
+}

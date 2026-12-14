@@ -1,0 +1,58 @@
+{
+  "en": "ruler",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person exercising government or dominion",
+      "example_en": "The wise ruler was a person exercising government governing kingdom justly and fairly.",
+      "tr": {
+        "fr": {
+          "word": "dirigeant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herrscher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gobernante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sovrano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "governante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "правитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حاكم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शासक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a straight strip marked to measure length"
+  ],
+  "retired": []
+}

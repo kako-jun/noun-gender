@@ -1,0 +1,56 @@
+{
+  "en": "arrow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A projectile with a pointed head and feathered tail, shot from a bow",
+      "example_en": "The ancient arrow discovered by archaeologists still had its original stone point intact.",
+      "tr": {
+        "fr": {
+          "word": "flèche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pfeil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "flecha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "freccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "flecha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стрела",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سهم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तीर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

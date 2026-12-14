@@ -1,0 +1,56 @@
+{
+  "en": "redwood",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very tall coniferous tree with reddish wood found in California and Oregon",
+      "example_en": "The giant redwood was a very tall coniferous tree with reddish wood found California.",
+      "tr": {
+        "fr": {
+          "word": "séquoia",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mammutbaum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "secoya",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sequoia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sequoia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "секвойя",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خشب أحمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेडवुड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

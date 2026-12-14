@@ -1,0 +1,58 @@
+{
+  "en": "parcel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An object or collection wrapped in paper for carrying or sending by mail",
+      "example_en": "The mystery parcel contained vintage photographs from an unknown sender with no return address.",
+      "tr": {
+        "fr": {
+          "word": "colis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Paket",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paquete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pacco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pacote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "посылка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पार्सल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a quantity or amount"
+  ],
+  "retired": []
+}

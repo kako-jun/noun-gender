@@ -1,0 +1,58 @@
+{
+  "en": "pants",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An outer garment covering the body from waist to ankles, with separate sections for each leg",
+      "example_en": "Waterproof pants protected hikers during rainy mountain expeditions in challenging weather conditions.",
+      "tr": {
+        "fr": {
+          "word": "pantalon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pantalones",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pantaloni",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "calças",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "брюки",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بنطال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैंट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "trousers"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "seaweed",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Large algae growing in the sea or on rocks below the high-water mark",
+      "example_en": "Dried seaweed is used in Japanese cuisine for wrapping sushi rolls and adding nutritious minerals to soups.",
+      "tr": {
+        "fr": {
+          "word": "algue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Seetang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alga marinha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "водоросли",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طحالب بحرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समुद्री शैवाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

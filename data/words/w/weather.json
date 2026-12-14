@@ -1,0 +1,55 @@
+{
+  "en": "weather",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Climate",
+      "tr": {
+        "fr": {
+          "word": "météo",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wetter",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "clima",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tempo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "clima",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "погода",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طقس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मौसम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

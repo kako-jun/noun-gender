@@ -1,0 +1,58 @@
+{
+  "en": "crop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cultivated plant grown as food for humans or fodder for livestock",
+      "example_en": "The wheat crop promised an abundant autumn harvest this year for farmers.",
+      "tr": {
+        "fr": {
+          "word": "récolte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ernte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cultivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raccolto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colheita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "урожай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محصول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फसल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a harvest of such plants"
+  ],
+  "retired": []
+}

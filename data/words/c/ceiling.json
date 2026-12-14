@@ -1,0 +1,55 @@
+{
+  "en": "ceiling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Roof",
+      "tr": {
+        "fr": {
+          "word": "plafond",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Decke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "techo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soffitto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "teto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "потолок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سقف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

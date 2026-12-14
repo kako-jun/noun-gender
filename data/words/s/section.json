@@ -1,0 +1,58 @@
+{
+  "en": "section",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Any of the more or less distinct parts into which something is divided",
+      "example_en": "The newspaper section was any of distinct parts focused on local sports coverage.",
+      "tr": {
+        "fr": {
+          "word": "section",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abschnitt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "seção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "раздел",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قسم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुभाग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a distinct group within a larger body"
+  ],
+  "retired": []
+}

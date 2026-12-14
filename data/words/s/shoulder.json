@@ -1,0 +1,56 @@
+{
+  "en": "shoulder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The upper joint of each of a person's arms and the part of the body between this and the neck",
+      "example_en": "The shoulder injury from the car accident required months of intensive physical therapy.",
+      "tr": {
+        "fr": {
+          "word": "épaule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schulter",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hombro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spalla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ombro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "плечо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كتف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंधा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

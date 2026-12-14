@@ -1,0 +1,58 @@
+{
+  "en": "nurse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person trained to care for the sick or infirm",
+      "example_en": "The experienced nurse provided compassionate patient care throughout the night shift.",
+      "tr": {
+        "fr": {
+          "word": "infirmière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krankenschwester",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enfermera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "infermiera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "enfermeira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "медсестра",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممرضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नर्स",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a woman employed to look after young children"
+  ],
+  "retired": []
+}

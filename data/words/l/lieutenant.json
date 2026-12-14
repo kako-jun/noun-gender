@@ -1,0 +1,58 @@
+{
+  "en": "lieutenant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A commissioned officer in the armed forces ranking below captain",
+      "example_en": "The navy lieutenant commanded patrol boat operations in coastal waters during the mission.",
+      "tr": {
+        "fr": {
+          "word": "lieutenant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leutnant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "teniente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tenente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tenente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лейтенант",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملازم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लेफ्टिनेंट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a deputy or substitute acting for a superior"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "towel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of thick absorbent cloth or paper used for drying oneself or wiping things dry",
+      "tr": {
+        "fr": {
+          "word": "serviette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Handtuch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "toalla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "asciugamano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "toalha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полотенце",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منشفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तौलिया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

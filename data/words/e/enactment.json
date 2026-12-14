@@ -1,0 +1,58 @@
+{
+  "en": "enactment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of passing a bill into law",
+      "example_en": "The enactment of comprehensive environmental legislation required years of negotiation among competing political parties.",
+      "tr": {
+        "fr": {
+          "word": "promulgation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erlass",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "promulgación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "promulgazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "promulgação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "принятие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشريع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिनियमन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the act of making something legally enforceable through legislative action"
+  ],
+  "retired": []
+}

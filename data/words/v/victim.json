@@ -1,0 +1,55 @@
+{
+  "en": "victim",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sufferer",
+      "tr": {
+        "fr": {
+          "word": "victime",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Opfer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "víctima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vittima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vítima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жертва",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضحية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पीड़ित",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

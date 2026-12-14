@@ -1,0 +1,55 @@
+{
+  "en": "wool",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sheep hair",
+      "tr": {
+        "fr": {
+          "word": "laine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wolle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lã",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шерсть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صوف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

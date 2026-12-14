@@ -1,0 +1,58 @@
+{
+  "en": "mixer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A machine or device for mixing things",
+      "example_en": "The electric kitchen mixer is a machine used for blending ingredients together quickly and efficiently.",
+      "tr": {
+        "fr": {
+          "word": "mixeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mixer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "batidora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "miscelatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "misturador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "миксер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خلاط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिक्सर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a soft drink that can be mixed with alcohol"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "vault",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Secure room",
+      "tr": {
+        "fr": {
+          "word": "chambre forte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tresor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bóveda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "volta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cofre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хранилище",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خزنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तिजोरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

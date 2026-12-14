@@ -1,0 +1,58 @@
+{
+  "en": "rhythm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strong, regular repeated pattern of movement or sound",
+      "example_en": "The steady rhythm of the drum beats guided dancers as they moved gracefully across the floor.",
+      "tr": {
+        "fr": {
+          "word": "rythme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rhythmus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ritmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ritmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ritmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ритм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيقاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a systematic arrangement of musical sounds"
+  ],
+  "retired": []
+}

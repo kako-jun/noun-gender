@@ -1,0 +1,56 @@
+{
+  "en": "issue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An important topic or problem for debate or discussion",
+      "example_en": "Climate change is the most pressing environmental issue facing humanity today.",
+      "tr": {
+        "fr": {
+          "word": "question",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Problem",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "questione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "questão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вопрос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قضية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुद्दा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

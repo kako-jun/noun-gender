@@ -1,0 +1,58 @@
+{
+  "en": "relationship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The way in which two or more people or things are connected",
+      "example_en": "The healthy relationship was the way in which two people are connected requiring trust.",
+      "tr": {
+        "fr": {
+          "word": "relation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verhältnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "relación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "relazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "relacionamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отношения",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علاقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिश्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state of being connected by blood or marriage"
+  ],
+  "retired": []
+}

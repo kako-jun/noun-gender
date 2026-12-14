@@ -1,0 +1,58 @@
+{
+  "en": "infantry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Soldiers marching or fighting on foot",
+      "example_en": "The infantry marched through muddy terrain carrying heavy equipment and supplies on their long journey forward.",
+      "tr": {
+        "fr": {
+          "word": "infanterie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Infanterie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "infantería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fanteria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "infantaria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пехота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشاة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैदल सेना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the part of an army made up of such soldiers"
+  ],
+  "retired": []
+}

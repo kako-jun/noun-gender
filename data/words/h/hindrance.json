@@ -1,0 +1,58 @@
+{
+  "en": "hindrance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing that provides resistance, delay, or obstruction to something or someone",
+      "example_en": "Excessive bureaucratic hindrance significantly slowed the emergency response during the critical crisis situation.",
+      "tr": {
+        "fr": {
+          "word": "obstacle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hindernis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "obstáculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ostacolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "obstáculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "помеха",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عائق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाधा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an impediment"
+  ],
+  "retired": []
+}

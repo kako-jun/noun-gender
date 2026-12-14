@@ -1,0 +1,56 @@
+{
+  "en": "ice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Frozen water, a brittle transparent crystalline solid",
+      "example_en": "The thick ice covering the lake created perfect conditions for winter skating.",
+      "tr": {
+        "fr": {
+          "word": "glace",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hielo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ghiaccio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лёд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جليد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बर्फ",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

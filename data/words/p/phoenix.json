@@ -1,0 +1,56 @@
+{
+  "en": "phoenix",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mythical bird that cyclically burns itself to death and is reborn from the ashes",
+      "example_en": "The legendary phoenix was a mythical bird that cyclically burned itself and was reborn.",
+      "tr": {
+        "fr": {
+          "word": "phénix",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Phönix",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fénix",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fenice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fênix",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "феникс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عنقاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फीनिक्स",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

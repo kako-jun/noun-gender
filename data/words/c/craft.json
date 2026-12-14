@@ -1,0 +1,58 @@
+{
+  "en": "craft",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An activity involving skill in making things by hand",
+      "example_en": "Traditional craft techniques preserved important cultural heritage beautifully over many generations throughout history.",
+      "tr": {
+        "fr": {
+          "word": "artisanat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Handwerk",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "artesanía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "artigianato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "artesanato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ремесло",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حرفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिल्प",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a boat or aircraft"
+  ],
+  "retired": []
+}

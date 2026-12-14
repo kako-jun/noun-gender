@@ -1,0 +1,56 @@
+{
+  "en": "dentist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person qualified to treat diseases and conditions affecting the teeth and gums",
+      "example_en": "The family dentist recommended regular preventive care for optimal health and hygiene.",
+      "tr": {
+        "fr": {
+          "word": "dentiste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zahnarzt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dentista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dentista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dentista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стоматолог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبيب أسنان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दंत चिकित्सक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

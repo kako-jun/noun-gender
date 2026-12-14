@@ -1,0 +1,59 @@
+{
+  "en": "kingdom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A country, state, or territory ruled by a king or queen",
+      "example_en": "The medieval kingdom expanded its territory through strategic alliances and military warfare campaigns.",
+      "tr": {
+        "fr": {
+          "word": "royaume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Königreich",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "regno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "королевство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مملكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राज्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a realm or domain",
+    "a major category in biological classification"
+  ],
+  "retired": []
+}

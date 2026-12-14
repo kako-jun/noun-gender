@@ -1,0 +1,58 @@
+{
+  "en": "number",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An arithmetical value expressing quantity",
+      "example_en": "The lucky number brought unexpected lottery winnings to the fortunate winner.",
+      "tr": {
+        "fr": {
+          "word": "nombre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zahl",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "número",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "numero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "número",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "число",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رقم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संख्या",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a single issue of a magazine"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "newspaper",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A printed publication consisting of folded unstapled sheets containing news and articles",
+      "example_en": "The morning newspaper contained important local community stories and regional events coverage.",
+      "tr": {
+        "fr": {
+          "word": "journal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeitung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "periódico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giornale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jornal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "газета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جريدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समाचार पत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

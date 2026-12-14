@@ -1,0 +1,56 @@
+{
+  "en": "custard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sweet dessert made with milk, eggs, and sugar, often served as a sauce",
+      "example_en": "The vanilla custard topped the fresh fruit tart perfectly at the party.",
+      "tr": {
+        "fr": {
+          "word": "crème anglaise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vanillesoße",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "natillas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "crema",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "creme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заварной крем",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كاستارد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कस्टर्ड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

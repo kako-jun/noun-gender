@@ -1,0 +1,55 @@
+{
+  "en": "drain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A channel for carrying away liquid",
+      "tr": {
+        "fr": {
+          "word": "drain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abfluss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desagüe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scarico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dreno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصرف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

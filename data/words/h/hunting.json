@@ -1,0 +1,56 @@
+{
+  "en": "hunting",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The activity of pursuing and killing wild animals or game, especially for food or sport",
+      "example_en": "Subsistence hunting provides essential food for many indigenous communities living in remote areas with limited commercial access.",
+      "tr": {
+        "fr": {
+          "word": "chasse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jagd",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "caccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "охота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

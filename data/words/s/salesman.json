@@ -1,0 +1,56 @@
+{
+  "en": "salesman",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A man whose job involves selling or promoting commercial products to customers or clients",
+      "example_en": "The experienced salesman was a man whose job involved selling closing deals consistently.",
+      "tr": {
+        "fr": {
+          "word": "vendeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verkäufer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vendedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "venditore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vendedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "продавец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بائع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विक्रेता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

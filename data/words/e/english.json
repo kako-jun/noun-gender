@@ -1,0 +1,57 @@
+{
+  "en": "english",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "English",
+      "gloss_en": "The language of England, now widely used in many varieties throughout the world",
+      "example_en": "The English language has become the dominant medium for international business communication.",
+      "tr": {
+        "fr": {
+          "word": "anglais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Englisch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inglés",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inglese",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inglês",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "английский язык",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنجليزية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंग्रेजी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

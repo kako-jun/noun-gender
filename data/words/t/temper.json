@@ -1,0 +1,58 @@
+{
+  "en": "temper",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person's state of mind seen in terms of their being angry or calm",
+      "example_en": "His quick temper often caused problems in relationships both personal and professional throughout life.",
+      "tr": {
+        "fr": {
+          "word": "tempérament",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Temperament",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "temperamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "temperamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "temperamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нрав",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مزاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिजाज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the degree of hardness and elasticity in steel or other metal"
+  ],
+  "retired": []
+}

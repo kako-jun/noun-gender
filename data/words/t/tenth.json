@@ -1,0 +1,58 @@
+{
+  "en": "tenth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Constituting number ten in a sequence",
+      "example_en": "She finished in tenth place out of fifty competitors in the challenging marathon race.",
+      "tr": {
+        "fr": {
+          "word": "dixième",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zehntel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "décimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "decimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "décimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "десятая часть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दसवां",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "each of ten equal parts into which something is divided"
+  ],
+  "retired": []
+}

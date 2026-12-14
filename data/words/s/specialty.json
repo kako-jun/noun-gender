@@ -1,0 +1,56 @@
+{
+  "en": "specialty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pursuit, area of study, or skill to which someone has devoted much time and effort and in which they are expert",
+      "example_en": "The restaurant's specialty is fresh seafood prepared with unique regional spices and cooking techniques.",
+      "tr": {
+        "fr": {
+          "word": "spécialité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spezialität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "especialidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "specialità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "especialidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "специальность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تخصص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विशेषता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

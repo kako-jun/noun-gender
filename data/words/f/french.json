@@ -1,0 +1,57 @@
+{
+  "en": "french",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "French",
+      "gloss_en": "The language of France, also used in parts of Belgium, Switzerland, and Canada and in several other countries",
+      "example_en": "Learning the French language opened doors to appreciate rich cultural heritage and literature.",
+      "tr": {
+        "fr": {
+          "word": "français",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Französisch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "francés",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "francese",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "francês",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "французский язык",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرنسية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फ्रेंच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

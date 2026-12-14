@@ -1,0 +1,58 @@
+{
+  "en": "suck",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of sucking something",
+      "example_en": "The vacuum's powerful suck removed deeply embedded dirt from carpet fibers efficiently and thoroughly.",
+      "tr": {
+        "fr": {
+          "word": "succion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Saugen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "succión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aspirazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sucção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сосание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "امتصاص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चुसकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sound made by the movement of liquid in a confined space"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "eruption",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act or instance of erupting",
+      "example_en": "The volcanic eruption sent ash clouds thousands of feet into the atmosphere.",
+      "tr": {
+        "fr": {
+          "word": "éruption",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausbruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "erupción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "eruzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "erupção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "извержение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثوران",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विस्फोट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden outbreak of something, typically something unwelcome or noisy"
+  ],
+  "retired": []
+}

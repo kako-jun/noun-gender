@@ -1,0 +1,56 @@
+{
+  "en": "fill",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An amount of something that is as much as one wants or can bear",
+      "example_en": "The sand fill leveled the construction site ground perfectly for the building foundation.",
+      "tr": {
+        "fr": {
+          "word": "remplissage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Füllung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "relleno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riempimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "enchimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заполнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حشوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भराव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "miracle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A surprising and welcome event not explicable by natural or scientific laws, attributed to divine agency",
+      "example_en": "The medical miracle defied doctors' prognosis, enabling complete recovery against all odds.",
+      "tr": {
+        "fr": {
+          "word": "miracle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wunder",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "milagro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "miracolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "milagre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чудо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معجزة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चमत्कार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

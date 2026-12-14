@@ -1,0 +1,58 @@
+{
+  "en": "subject",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or thing that is being discussed, described, or dealt with",
+      "example_en": "The controversial subject of the debate generated strong opinions on both sides of the argument.",
+      "tr": {
+        "fr": {
+          "word": "sujet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Thema",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soggetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предмет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موضوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विषय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a branch of knowledge studied or taught"
+  ],
+  "retired": []
+}

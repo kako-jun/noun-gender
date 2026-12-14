@@ -1,0 +1,56 @@
+{
+  "en": "servant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who performs duties for others, especially a person employed in a house on domestic duties",
+      "example_en": "The loyal servant had worked faithfully for the aristocratic family for over forty years without complaint ever.",
+      "tr": {
+        "fr": {
+          "word": "domestique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diener",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sirviente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "servitore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "servo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слуга",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خادم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नौकर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

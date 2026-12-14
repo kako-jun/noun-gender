@@ -1,0 +1,58 @@
+{
+  "en": "replacement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of replacing someone or something",
+      "example_en": "The part replacement was the action of replacing something restoring machine functionality completely today.",
+      "tr": {
+        "fr": {
+          "word": "remplacement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ersatz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reemplazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sostituzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "substituição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "замена",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استبدال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिस्थापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing that takes the place of another"
+  ],
+  "retired": []
+}

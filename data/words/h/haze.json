@@ -1,0 +1,56 @@
+{
+  "en": "haze",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A slight obscuration of the lower atmosphere, typically caused by fine suspended particles creating reduced visibility",
+      "example_en": "The morning haze lifted gradually as the sun rose, revealing distant mountain peaks clearly.",
+      "tr": {
+        "fr": {
+          "word": "brume",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dunst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "neblina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "foschia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "névoa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дымка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضباب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धुंध",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

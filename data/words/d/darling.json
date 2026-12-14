@@ -1,0 +1,58 @@
+{
+  "en": "darling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A beloved person",
+      "example_en": "My sweetest darling melted grandmother's loving heart with smiles every single day.",
+      "tr": {
+        "fr": {
+          "word": "chéri",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Liebling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cariño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tesoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "querido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "любимый",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حبيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रिय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "someone who is loved dearly and treated with affection"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "curfew",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A regulation requiring people to remain indoors during specified hours, typically at night",
+      "example_en": "The evening curfew kept teenagers safely indoors every night during troubled times.",
+      "tr": {
+        "fr": {
+          "word": "couvre-feu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausgangssperre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "toque de queda",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coprifuoco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "toque de recolher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "комендантский час",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حظر تجول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कर्फ्यू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

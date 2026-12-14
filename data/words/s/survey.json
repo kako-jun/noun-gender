@@ -1,0 +1,58 @@
+{
+  "en": "survey",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A general view, examination, or description of someone or something",
+      "example_en": "The comprehensive survey collected opinions from thousands of residents about community development priorities and concerns.",
+      "tr": {
+        "fr": {
+          "word": "enquête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Umfrage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "encuesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "indagine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pesquisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "опрос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सर्वेक्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an investigation of the opinions or experience of a group of people"
+  ],
+  "retired": []
+}

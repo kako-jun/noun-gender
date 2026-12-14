@@ -1,0 +1,58 @@
+{
+  "en": "crust",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The tough outer part of a loaf of bread",
+      "example_en": "The crispy pizza crust provided the perfect foundation for toppings on the pie.",
+      "tr": {
+        "fr": {
+          "word": "croûte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kruste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corteza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "crosta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crosta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "корка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قشرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the hard outer layer of something"
+  ],
+  "retired": []
+}

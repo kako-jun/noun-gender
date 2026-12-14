@@ -1,0 +1,56 @@
+{
+  "en": "industry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Economic activity concerned with the processing of raw materials and manufacture of goods in factories",
+      "example_en": "The automotive industry employs millions of workers worldwide in manufacturing and support roles.",
+      "tr": {
+        "fr": {
+          "word": "industrie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Industrie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "industria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "industria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "indústria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "промышленность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صناعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उद्योग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "biscuit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small baked unleavened cake, typically crisp, flat, and sweet",
+      "example_en": "The flaky buttermilk biscuit perfectly complemented the hearty Southern breakfast with gravy.",
+      "tr": {
+        "fr": {
+          "word": "biscuit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Keks",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "galleta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "biscotto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "biscoito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "печенье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بسكويت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिस्कुट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a soft bread roll"
+  ],
+  "retired": []
+}

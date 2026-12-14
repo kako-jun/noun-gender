@@ -1,0 +1,56 @@
+{
+  "en": "flat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of rooms forming an individual residence, typically on one floor and within a larger building",
+      "example_en": "The downtown flat offered convenient access to shops, restaurants, and public transportation options.",
+      "tr": {
+        "fr": {
+          "word": "appartement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wohnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apartamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "appartamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "apartamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "квартира",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फ्लैट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "vineyard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Grape growing area",
+      "tr": {
+        "fr": {
+          "word": "vignoble",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weinberg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "viñedo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vigneto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vinhedo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "виноградник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दाख की बारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

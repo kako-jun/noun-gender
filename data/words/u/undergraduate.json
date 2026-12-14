@@ -1,0 +1,55 @@
+{
+  "en": "undergraduate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "University student",
+      "tr": {
+        "fr": {
+          "word": "étudiant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Student",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estudiante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "studente universitario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "universitário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "студент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طالب جامعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्नातक छात्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

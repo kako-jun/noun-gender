@@ -1,0 +1,56 @@
+{
+  "en": "sauce",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A liquid or semi-liquid substance served with food to add moistness and flavor",
+      "example_en": "The tomato sauce was a liquid substance served with food adding moistness flavor.",
+      "tr": {
+        "fr": {
+          "word": "sauce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Soße",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "molho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "соус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صلصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चटनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

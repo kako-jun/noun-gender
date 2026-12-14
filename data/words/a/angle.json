@@ -1,0 +1,56 @@
+{
+  "en": "angle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The space between two intersecting lines or surfaces at or close to the point where they meet",
+      "example_en": "The photographer carefully adjusted the camera angle to capture the perfect sunset composition.",
+      "tr": {
+        "fr": {
+          "word": "angle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Winkel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ángulo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "angolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ângulo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "угол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زاوية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

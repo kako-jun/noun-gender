@@ -1,0 +1,55 @@
+{
+  "en": "burden",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Load",
+      "tr": {
+        "fr": {
+          "word": "fardeau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Last",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fardello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fardo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бремя",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عبء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बोझ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

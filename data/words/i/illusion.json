@@ -1,0 +1,58 @@
+{
+  "en": "illusion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A false perception or belief",
+      "example_en": "The optical illusion cleverly tricked the brain into perceiving impossible geometric shapes and patterns.",
+      "tr": {
+        "fr": {
+          "word": "illusion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Illusion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ilusión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "illusione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ilusão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "иллюзия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وهم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भ्रम",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that appears real or true but is deceptive or misinterpreted"
+  ],
+  "retired": []
+}

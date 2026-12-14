@@ -1,0 +1,56 @@
+{
+  "en": "marsh",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of low-lying land that is flooded in wet seasons or at high tide, characterized by grasses and reeds",
+      "example_en": "The salt marsh ecosystem supports diverse wildlife populations including birds and aquatic species.",
+      "tr": {
+        "fr": {
+          "word": "marais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sumpf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pantano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "palude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pântano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "болото",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستنقع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दलदल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

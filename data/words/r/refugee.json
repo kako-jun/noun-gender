@@ -1,0 +1,56 @@
+{
+  "en": "refugee",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person forced to leave their country to escape war, persecution, or natural disaster",
+      "example_en": "The war refugee was a person forced to leave country escaping war persecution disaster.",
+      "tr": {
+        "fr": {
+          "word": "réfugié",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flüchtling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "refugiado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rifugiato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "refugiado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "беженец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لاجئ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शरणार्थी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

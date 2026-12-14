@@ -1,0 +1,56 @@
+{
+  "en": "overcoat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long warm coat worn over other clothing, especially outdoors in cold weather",
+      "example_en": "The wool overcoat provided warmth during harsh winter weather and freezing temperatures.",
+      "tr": {
+        "fr": {
+          "word": "pardessus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mantel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abrigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soprabito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sobretudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пальто",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معطف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ओवरकोट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

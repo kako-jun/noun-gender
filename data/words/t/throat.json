@@ -1,0 +1,55 @@
+{
+  "en": "throat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Neck passage",
+      "tr": {
+        "fr": {
+          "word": "gorge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rachen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "garganta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "garganta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "горло",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حلق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

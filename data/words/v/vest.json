@@ -1,0 +1,55 @@
+{
+  "en": "vest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sleeveless garment",
+      "tr": {
+        "fr": {
+          "word": "gilet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "chaleco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gilet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жилет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صدرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बनियान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

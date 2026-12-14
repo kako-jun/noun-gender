@@ -1,0 +1,58 @@
+{
+  "en": "tan",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A brown shade of skin developed by pale-skinned people after exposure to the sun",
+      "example_en": "The summer tan from outdoor work faded gradually during the winter months spent mostly indoors.",
+      "tr": {
+        "fr": {
+          "word": "bronzage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bräune",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bronceado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abbronzatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bronzeado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "загар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سمرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रंजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a yellowish-brown color"
+  ],
+  "retired": []
+}

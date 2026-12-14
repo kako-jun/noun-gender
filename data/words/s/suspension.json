@@ -1,0 +1,58 @@
+{
+  "en": "suspension",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of suspending someone or something or the condition of being suspended",
+      "example_en": "The vehicle suspension system absorbs shocks from rough roads providing a smoother more comfortable ride.",
+      "tr": {
+        "fr": {
+          "word": "suspension",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufhängung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suspensión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sospensione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suspensão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подвеска",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعليق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निलंबन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the system of springs and shock absorbers by which a vehicle is cushioned from road conditions"
+  ],
+  "retired": []
+}

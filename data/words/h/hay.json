@@ -1,0 +1,56 @@
+{
+  "en": "hay",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Grass that has been mown and dried for use as animal fodder",
+      "example_en": "Fresh hay provided essential nutrition for horses during the cold winter months on the farm.",
+      "tr": {
+        "fr": {
+          "word": "foin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heu",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "heno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fieno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "feno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сено",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूखी घास",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

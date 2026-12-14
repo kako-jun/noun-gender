@@ -1,0 +1,55 @@
+{
+  "en": "choice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Option",
+      "tr": {
+        "fr": {
+          "word": "choix",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wahl",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "elección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scelta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escolha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выбор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خيار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विकल्प",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

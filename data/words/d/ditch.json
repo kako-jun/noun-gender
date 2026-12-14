@@ -1,0 +1,58 @@
+{
+  "en": "ditch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A narrow channel dug to hold or carry water",
+      "example_en": "The irrigation ditch watered agricultural crops efficiently every day on the farm.",
+      "tr": {
+        "fr": {
+          "word": "fossé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Graben",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "zanja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fossato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "канава",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خندق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a trench for drainage or irrigation"
+  ],
+  "retired": []
+}

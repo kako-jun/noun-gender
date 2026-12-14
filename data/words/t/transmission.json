@@ -1,0 +1,55 @@
+{
+  "en": "transmission",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sending information",
+      "tr": {
+        "fr": {
+          "word": "transmission",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Übertragung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "transmisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trasmissione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "transmissão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "передача",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إرسال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रसारण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "wasp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Stinging insect",
+      "tr": {
+        "fr": {
+          "word": "guêpe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wespe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "avispa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vespa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vespa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زنبور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ततैया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

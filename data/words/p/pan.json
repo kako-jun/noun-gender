@@ -1,0 +1,58 @@
+{
+  "en": "pan",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A metal container used for cooking food in",
+      "example_en": "The cast iron pan distributed heat evenly for perfect cooking of delicate dishes.",
+      "tr": {
+        "fr": {
+          "word": "casserole",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pfanne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sartén",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "padella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "panela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сковорода",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقلاة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कड़ाही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a hollow in the ground where natural deposits collect"
+  ],
+  "retired": []
+}

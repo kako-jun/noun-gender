@@ -1,0 +1,58 @@
+{
+  "en": "induction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of inducting someone to a position or organization",
+      "example_en": "The formal induction ceremony welcomed new members into the prestigious honor society with traditional rituals yesterday.",
+      "tr": {
+        "fr": {
+          "word": "induction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Induktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inducción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "induzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "indução",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "индукция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استقراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दीक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the inference of a general law"
+  ],
+  "retired": []
+}

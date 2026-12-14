@@ -1,0 +1,56 @@
+{
+  "en": "gram",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A metric unit of mass equal to one thousandth of a kilogram",
+      "example_en": "The precise recipe called for exactly fifty grams of flour to achieve perfect consistency.",
+      "tr": {
+        "fr": {
+          "word": "gramme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gramm",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gramo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grammo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грамм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غرام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ग्राम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

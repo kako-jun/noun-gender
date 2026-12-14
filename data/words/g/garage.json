@@ -1,0 +1,56 @@
+{
+  "en": "garage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building or shed for housing a motor vehicle or vehicles",
+      "example_en": "The cluttered garage needed thorough organization and cleaning to accommodate both vehicles comfortably.",
+      "tr": {
+        "fr": {
+          "word": "garage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Garage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "garaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "garage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "garagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гараж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرآب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गैराज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

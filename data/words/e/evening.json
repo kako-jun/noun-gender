@@ -1,0 +1,56 @@
+{
+  "en": "evening",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The period of time at the end of the day, usually from about 6 p.m. to bedtime",
+      "example_en": "The quiet summer evening was perfect for relaxing on the porch with family.",
+      "tr": {
+        "fr": {
+          "word": "soir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abend",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tarde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "noite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вечер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مساء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शाम",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

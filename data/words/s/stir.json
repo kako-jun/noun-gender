@@ -1,0 +1,58 @@
+{
+  "en": "stir",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A slight physical movement",
+      "example_en": "The gentle stir of the pot prevented the sauce from burning on the bottom.",
+      "tr": {
+        "fr": {
+          "word": "mouvement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rühren",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "movimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "movimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mexida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "движение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحريك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हलचल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a commotion or excited reaction"
+  ],
+  "retired": []
+}

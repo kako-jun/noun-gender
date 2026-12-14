@@ -1,0 +1,58 @@
+{
+  "en": "release",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of setting someone or something free",
+      "example_en": "The prisoner release was the action of setting someone free following legal appeal victory.",
+      "tr": {
+        "fr": {
+          "word": "libération",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Freilassung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "liberación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rilascio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "liberação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "освобождение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إطلاق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिहाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of making information or recordings available"
+  ],
+  "retired": []
+}

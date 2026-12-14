@@ -1,0 +1,58 @@
+{
+  "en": "offense",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A breach of a law or rule",
+      "example_en": "The traffic offense resulted in license suspension for six months.",
+      "tr": {
+        "fr": {
+          "word": "infraction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vergehen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "delito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "reato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ofensa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "правонарушение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جريمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपराध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "annoyance or resentment"
+  ],
+  "retired": []
+}

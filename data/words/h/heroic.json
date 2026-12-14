@@ -1,0 +1,58 @@
+{
+  "en": "heroic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act or quality showing great courage",
+      "example_en": "The firefighter's heroic actions courageously saved an entire family from the burning building overnight.",
+      "tr": {
+        "fr": {
+          "word": "héroïsme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heldentat",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "heroicidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "eroismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ato heroico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "героизм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वीरता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "behavior that is admirably brave or noble"
+  ],
+  "retired": []
+}

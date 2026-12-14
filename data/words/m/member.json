@@ -1,0 +1,58 @@
+{
+  "en": "member",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or organization belonging to a group",
+      "example_en": "The extremely active club member contributed significantly to many successful club activities and special events.",
+      "tr": {
+        "fr": {
+          "word": "membre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mitglied",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "miembro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "membro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "membro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "член",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عضو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सदस्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a part of a complex structure"
+  ],
+  "retired": []
+}

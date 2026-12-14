@@ -1,0 +1,58 @@
+{
+  "en": "consulate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The office or residence of a consul",
+      "example_en": "The consulate assisted citizens who had lost their passports while traveling abroad.",
+      "tr": {
+        "fr": {
+          "word": "consulat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Konsulat",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consulado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consolato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "consulado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "консульство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قنصلية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वाणिज्य दूतावास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a diplomatic mission below embassy rank"
+  ],
+  "retired": []
+}

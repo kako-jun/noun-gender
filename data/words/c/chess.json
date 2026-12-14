@@ -1,0 +1,55 @@
+{
+  "en": "chess",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Board game",
+      "tr": {
+        "fr": {
+          "word": "échecs",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schach",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ajedrez",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scacchi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "xadrez",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шахматы",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شطرنج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शतरंज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

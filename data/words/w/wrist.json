@@ -1,0 +1,55 @@
+{
+  "en": "wrist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Joint between hand and arm",
+      "tr": {
+        "fr": {
+          "word": "poignet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Handgelenk",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "muñeca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "polso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pulso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запястье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معصم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कलाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

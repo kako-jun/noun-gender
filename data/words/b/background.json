@@ -1,0 +1,58 @@
+{
+  "en": "background",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of a scene or picture that forms a setting",
+      "example_en": "Her extensive scientific background made her an ideal candidate for the research position.",
+      "tr": {
+        "fr": {
+          "word": "arrière-plan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hintergrund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "antecedentes",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sfondo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fundo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خلفية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पृष्ठभूमि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person's education, experience, and social circumstances"
+  ],
+  "retired": []
+}

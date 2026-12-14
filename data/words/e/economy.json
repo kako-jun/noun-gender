@@ -1,0 +1,56 @@
+{
+  "en": "economy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The wealth and resources of a country or region in terms of production and consumption",
+      "example_en": "The national economy recovered from recession gradually over years with government intervention.",
+      "tr": {
+        "fr": {
+          "word": "économie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wirtschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "economía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "economia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "economia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экономика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اقتصاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अर्थव्यवस्था",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

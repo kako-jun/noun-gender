@@ -1,0 +1,58 @@
+{
+  "en": "purpose",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The reason for which something is done or created",
+      "example_en": "The life purpose was the reason for which something was done motivating daily actions.",
+      "tr": {
+        "fr": {
+          "word": "but",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zweck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "propósito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scopo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "propósito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उद्देश्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an intended or desired result"
+  ],
+  "retired": []
+}

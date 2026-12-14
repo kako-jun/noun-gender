@@ -1,0 +1,55 @@
+{
+  "en": "cartoon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Animated film",
+      "tr": {
+        "fr": {
+          "word": "dessin animé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeichentrickfilm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dibujo animado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cartone animato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desenho animado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мультфильм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رسوم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्टून",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

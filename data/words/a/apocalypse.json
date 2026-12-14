@@ -1,0 +1,58 @@
+{
+  "en": "apocalypse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The complete final destruction of the world as described in biblical prophecy",
+      "example_en": "Ancient prophecies describe an apocalypse that would end civilization as humanity knows it.",
+      "tr": {
+        "fr": {
+          "word": "apocalypse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Apokalypse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apocalipsis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "apocalisse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "apocalipse",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "апокалипсис",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نهاية عالم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रलय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an event involving catastrophic damage"
+  ],
+  "retired": []
+}

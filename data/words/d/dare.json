@@ -1,0 +1,58 @@
+{
+  "en": "dare",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A challenge to do something dangerous or foolhardy",
+      "example_en": "A childhood dare led to a lifelong friendship bond between the boys.",
+      "tr": {
+        "fr": {
+          "word": "défi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mutprobe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desafío",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sfida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desafio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вызов",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحدٍ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चुनौती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of daring"
+  ],
+  "retired": []
+}

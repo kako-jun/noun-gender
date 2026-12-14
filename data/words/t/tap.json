@@ -1,0 +1,58 @@
+{
+  "en": "tap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A device by which a flow of liquid or gas from a pipe or container can be controlled",
+      "example_en": "The leaking kitchen tap wasted water and required repair by a professional plumber soon.",
+      "tr": {
+        "fr": {
+          "word": "robinet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wasserhahn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "grifo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rubinetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "torneira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кран",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صنبور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a quick light blow or the sound of such a blow"
+  ],
+  "retired": []
+}

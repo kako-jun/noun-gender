@@ -1,0 +1,56 @@
+{
+  "en": "research",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The systematic investigation into and study of materials and sources to establish facts and reach new conclusions",
+      "example_en": "The medical research was the systematic investigation into materials establishing facts discovering breakthrough treatment.",
+      "tr": {
+        "fr": {
+          "word": "recherche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Forschung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "investigación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricerca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pesquisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "исследование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بحث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुसंधान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

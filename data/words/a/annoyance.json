@@ -1,0 +1,58 @@
+{
+  "en": "annoyance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The feeling or state of being annoyed",
+      "example_en": "The persistent annoyance of construction noise made it impossible to concentrate on important work.",
+      "tr": {
+        "fr": {
+          "word": "agacement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ärger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "molestia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fastidio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aborrecimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "раздражение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إزعاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झुंझलाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that causes irritation or displeasure"
+  ],
+  "retired": []
+}

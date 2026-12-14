@@ -1,0 +1,55 @@
+{
+  "en": "buyer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who purchases something",
+      "tr": {
+        "fr": {
+          "word": "acheteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Käufer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comprador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "acquirente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comprador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "покупатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشترٍ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खरीदार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

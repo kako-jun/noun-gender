@@ -1,0 +1,56 @@
+{
+  "en": "mutation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The changing of the structure of a gene, resulting in a variant form that may be transmitted to offspring",
+      "example_en": "Genetic mutation can cause beneficial adaptations in organisms that improve survival and reproduction in changing environments.",
+      "tr": {
+        "fr": {
+          "word": "mutation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mutation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mutación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mutazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mutação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мутация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طفرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्परिवर्तन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

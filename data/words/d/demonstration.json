@@ -1,0 +1,58 @@
+{
+  "en": "demonstration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of showing the existence or truth of something",
+      "example_en": "The peaceful demonstration effectively expressed community concerns to officials at city hall.",
+      "tr": {
+        "fr": {
+          "word": "manifestation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Demonstration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "demostración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dimostrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "demonstração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "демонстрация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مظاهرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रदर्शन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a public meeting or march"
+  ],
+  "retired": []
+}

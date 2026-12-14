@@ -1,0 +1,55 @@
+{
+  "en": "check",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Verify",
+      "tr": {
+        "fr": {
+          "word": "vérification",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überprüfung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "verificación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "verifica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "verificação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проверка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فحص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जाँच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

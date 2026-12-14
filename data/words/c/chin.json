@@ -1,0 +1,55 @@
+{
+  "en": "chin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Lower jaw",
+      "tr": {
+        "fr": {
+          "word": "menton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kinn",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barbilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "queixo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подбородок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذقن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ठुड्डी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

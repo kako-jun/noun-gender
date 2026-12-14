@@ -1,0 +1,58 @@
+{
+  "en": "payoff",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A payment made to someone",
+      "example_en": "The illegal corruption payoff influenced government contract decisions and undermined trust.",
+      "tr": {
+        "fr": {
+          "word": "pot-de-vin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auszahlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "soborno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tangente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recompensa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выплата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رشوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भुगतान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a return on investment or effort"
+  ],
+  "retired": []
+}

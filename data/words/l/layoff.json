@@ -1,0 +1,56 @@
+{
+  "en": "layoff",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A discharge of a worker or workers from employment, especially as a cost-cutting measure",
+      "example_en": "The unfortunate mass layoff during the recession negatively affected hundreds of dedicated long-term workers and families.",
+      "tr": {
+        "fr": {
+          "word": "licenciement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entlassung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "despido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "licenziamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "demissão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "увольнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسريح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छंटनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

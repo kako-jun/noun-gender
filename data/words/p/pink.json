@@ -1,0 +1,59 @@
+{
+  "en": "pink",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pale red color",
+      "example_en": "Cherry blossom pink symbolized spring renewal in Japanese culture and traditional art forms.",
+      "tr": {
+        "fr": {
+          "word": "rose",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rosa",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rosa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rosa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rosa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "розовый",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وردي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुलाबी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a herbaceous Eurasian plant with sweet-smelling pink or white flowers",
+    "the best condition or degree"
+  ],
+  "retired": []
+}

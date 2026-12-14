@@ -1,0 +1,56 @@
+{
+  "en": "eraser",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An object, typically a piece of soft rubber or plastic, used to remove pencil marks",
+      "example_en": "The pink rubber eraser removed pencil marks cleanly without damaging the paper.",
+      "tr": {
+        "fr": {
+          "word": "gomme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Radiergummi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "borrador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gomma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "borracha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ластик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممحاة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रबड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

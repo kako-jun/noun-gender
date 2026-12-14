@@ -1,0 +1,56 @@
+{
+  "en": "council",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A body of people elected or appointed to make decisions or give advice on a particular matter",
+      "example_en": "The city council approved funding for a new public park yesterday.",
+      "tr": {
+        "fr": {
+          "word": "conseil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consiglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conselho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "совет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجلس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिषद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

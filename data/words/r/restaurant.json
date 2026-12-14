@@ -1,0 +1,56 @@
+{
+  "en": "restaurant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place where people pay to sit and eat meals prepared and served on the premises",
+      "example_en": "The fine restaurant was a place where people paid to eat meals prepared on premises.",
+      "tr": {
+        "fr": {
+          "word": "restaurant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Restaurant",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "restaurante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ristorante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "restaurante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ресторан",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مطعم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेस्तरां",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

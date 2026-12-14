@@ -1,0 +1,55 @@
+{
+  "en": "xanadu",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Idyllic place",
+      "tr": {
+        "fr": {
+          "word": "paradis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Idylle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paraíso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "luogo idilliaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lugar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "идиллия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكان مثالي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वर्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

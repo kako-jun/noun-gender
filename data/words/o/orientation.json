@@ -1,0 +1,58 @@
+{
+  "en": "orientation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The determination of the relative position of something or someone",
+      "example_en": "The orientation of the building determines how much sunlight enters through the windows each day.",
+      "tr": {
+        "fr": {
+          "word": "orientation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Orientierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "orientación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orientamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "orientação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ориентация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توجيه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभिविन्यास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of orienting someone or something"
+  ],
+  "retired": []
+}

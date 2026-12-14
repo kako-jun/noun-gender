@@ -1,0 +1,56 @@
+{
+  "en": "mob",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large crowd of people, especially one that is disorderly and intent on violence",
+      "example_en": "The angry violent mob gathered outside the government building protesting controversial new legislation.",
+      "tr": {
+        "fr": {
+          "word": "foule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mob",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "turba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "folla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "turba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "толпа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حشد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भीड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "perch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A horizontal rod or branch where birds rest",
+      "example_en": "The wooden perch provided a horizontal rod where the colorful bird could rest comfortably.",
+      "tr": {
+        "fr": {
+          "word": "perchoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sitzstange",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "percha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trespolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "poleiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "насест",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجثم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बसेरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a freshwater fish with spiny fins"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "narration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The act of telling a story or giving an account of something",
+      "example_en": "Audiobook narration brought characters to life through expressive voice acting and dramatic interpretation.",
+      "tr": {
+        "fr": {
+          "word": "narration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erzählung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "narración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "narrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "narração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "повествование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वर्णन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a spoken commentary accompanying a film or broadcast"
+  ],
+  "retired": []
+}

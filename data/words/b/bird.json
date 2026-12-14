@@ -1,0 +1,56 @@
+{
+  "en": "bird",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A warm-blooded egg-laying vertebrate animal distinguished by the possession of feathers and wings",
+      "example_en": "The migratory bird travels thousands of miles twice annually between breeding and wintering grounds.",
+      "tr": {
+        "fr": {
+          "word": "oiseau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vogel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pájaro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "uccello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pássaro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "птица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طائر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पक्षी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

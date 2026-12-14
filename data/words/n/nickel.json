@@ -1,0 +1,58 @@
+{
+  "en": "nickel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A silvery-white metal chemical element",
+      "example_en": "The shiny nickel coin could buy penny candy at the store yesterday.",
+      "tr": {
+        "fr": {
+          "word": "nickel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nickel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "níquel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nichel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "níquel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "никель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نيكل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निकल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a five-cent coin"
+  ],
+  "retired": []
+}

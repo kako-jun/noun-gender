@@ -1,0 +1,56 @@
+{
+  "en": "opinion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A view or judgment formed about something, not necessarily based on fact or knowledge",
+      "example_en": "The expert opinion influenced policy decision making significantly at meetings.",
+      "tr": {
+        "fr": {
+          "word": "opinion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meinung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "opinión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "opinione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "opinião",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رأي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

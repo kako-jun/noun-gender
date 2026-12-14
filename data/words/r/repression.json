@@ -1,0 +1,58 @@
+{
+  "en": "repression",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of subduing someone or something by force",
+      "example_en": "The political repression was the action of subduing someone by force silencing opposition voices.",
+      "tr": {
+        "fr": {
+          "word": "répression",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unterdrückung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "represión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "repressione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "repressão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подавление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قمع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दमन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the restraint or suppression of thoughts or desires"
+  ],
+  "retired": []
+}

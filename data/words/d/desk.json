@@ -1,0 +1,56 @@
+{
+  "en": "desk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of furniture with a flat or sloped surface for writing and often with drawers",
+      "example_en": "The standing desk improved office worker posture significantly today and reduced pain.",
+      "tr": {
+        "fr": {
+          "word": "bureau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schreibtisch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escritorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scrivania",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "письменный стол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكتب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मेज",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

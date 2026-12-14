@@ -1,0 +1,55 @@
+{
+  "en": "yesterday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Day before today",
+      "tr": {
+        "fr": {
+          "word": "hier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gestern",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ayer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ieri",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ontem",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вчера",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

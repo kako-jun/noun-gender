@@ -1,0 +1,58 @@
+{
+  "en": "sailing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of traveling by boat using sails",
+      "example_en": "The ocean sailing was the action of traveling by boat offering peaceful weekend escape.",
+      "tr": {
+        "fr": {
+          "word": "navigation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Segeln",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "navegación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "navigazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "navegação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "парусный спорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إبحار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नौकायन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the sport or pastime of operating sailboats"
+  ],
+  "retired": []
+}

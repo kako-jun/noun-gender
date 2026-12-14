@@ -1,0 +1,59 @@
+{
+  "en": "irish",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Irish",
+      "gloss_en": "A native or national of Ireland, or a person of descent from Ireland",
+      "example_en": "The Irish living in Boston maintain strong cultural connections through community organizations, festivals, and traditional celebrations annually.",
+      "tr": {
+        "fr": {
+          "word": "Irlandais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "irlandés",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "irlandese",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "irlandês",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ирландец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أيرلندي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आयरिश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the Goidelic language spoken in Ireland"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "confidence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Trust",
+      "tr": {
+        "fr": {
+          "word": "confiance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vertrauen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "confianza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fiducia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "confiança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "уверенность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आत्मविश्वास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

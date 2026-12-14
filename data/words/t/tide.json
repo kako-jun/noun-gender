@@ -1,0 +1,55 @@
+{
+  "en": "tide",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Rise and fall of sea",
+      "tr": {
+        "fr": {
+          "word": "marée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tide",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "marea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "maré",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прилив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ज्वार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

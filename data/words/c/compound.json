@@ -1,0 +1,55 @@
+{
+  "en": "compound",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Mixture",
+      "tr": {
+        "fr": {
+          "word": "composé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbindung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "compuesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "composto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "composto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "соединение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مركب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "यौगिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

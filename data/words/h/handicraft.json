@@ -1,0 +1,56 @@
+{
+  "en": "handicraft",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An activity involving the making of decorative domestic or other objects by hand",
+      "example_en": "Traditional handicraft techniques are passed down through generations, preserving cultural heritage and artisan skills for future communities.",
+      "tr": {
+        "fr": {
+          "word": "artisanat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Handwerk",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "artesanía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "artigianato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "artesanato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ремесло",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صناعة يدوية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हस्तशिल्प",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

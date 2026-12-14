@@ -1,0 +1,58 @@
+{
+  "en": "exile",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being barred from one's native country, typically for political or punitive reasons",
+      "example_en": "The political exile lasted twenty years before the dissident could return home safely.",
+      "tr": {
+        "fr": {
+          "word": "exil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Exil",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "exilio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esilio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exílio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изгнание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منفى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्वासन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who lives away from their native country"
+  ],
+  "retired": []
+}

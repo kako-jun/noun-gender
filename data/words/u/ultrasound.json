@@ -1,0 +1,55 @@
+{
+  "en": "ultrasound",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "High-frequency sound waves",
+      "tr": {
+        "fr": {
+          "word": "échographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ultraschall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ultrasonido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ecografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ultrassom",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ультразвук",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موجات فوق صوتية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अल्ट्रासाउंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

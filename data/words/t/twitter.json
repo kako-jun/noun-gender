@@ -1,0 +1,55 @@
+{
+  "en": "twitter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Bird chirping",
+      "tr": {
+        "fr": {
+          "word": "gazouillis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gezwitscher",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gorjeo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cinguettio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chilrear",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "щебетание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تغريد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चहचहाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

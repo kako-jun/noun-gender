@@ -1,0 +1,56 @@
+{
+  "en": "genome",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The complete set of genes or genetic material present in a cell or organism",
+      "example_en": "The Human Genome Project successfully mapped the complete genome, revolutionizing medical research and treatment possibilities for diseases.",
+      "tr": {
+        "fr": {
+          "word": "génome",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Genom",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "genoma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "genoma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "genoma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "геном",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جينوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जीनोम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

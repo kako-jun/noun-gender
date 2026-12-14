@@ -1,0 +1,58 @@
+{
+  "en": "glare",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strong and dazzling light",
+      "example_en": "The strong and dazzling glare from the oncoming headlights temporarily blinded the driver during nighttime highway travel.",
+      "tr": {
+        "fr": {
+          "word": "éblouissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blendung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resplandor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bagliore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "brilho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ослепительный свет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وهج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चकाचौंध",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a fierce or angry stare"
+  ],
+  "retired": []
+}

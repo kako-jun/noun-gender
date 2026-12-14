@@ -1,0 +1,56 @@
+{
+  "en": "needle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very fine slender piece of metal with a point at one end and a hole or eye for thread at the other",
+      "example_en": "The sharp sewing needle pierced the thick denim fabric with surprising ease during the alterations and repairs.",
+      "tr": {
+        "fr": {
+          "word": "aiguille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nadel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aguja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "agulha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "игла",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إبرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "fool",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who acts unwisely or imprudently",
+      "example_en": "The old fool ignored repeated warnings about obvious dangers ahead on the path.",
+      "tr": {
+        "fr": {
+          "word": "imbécile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Narr",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tonto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sciocco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дурак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أحمق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूर्ख",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a silly person"
+  ],
+  "retired": []
+}

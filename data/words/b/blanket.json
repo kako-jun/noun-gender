@@ -1,0 +1,58 @@
+{
+  "en": "blanket",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large piece of woolen or similar material used as a covering for warmth",
+      "example_en": "The warm wool blanket kept us comfortable during the cold winter camping trip.",
+      "tr": {
+        "fr": {
+          "word": "couverture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Decke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "manta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coperta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cobertor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "одеяло",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطانية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंबल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thick covering mass"
+  ],
+  "retired": []
+}

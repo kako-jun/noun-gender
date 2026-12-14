@@ -1,0 +1,58 @@
+{
+  "en": "capture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The act of catching or seizing",
+      "example_en": "The capture of the enemy fortress marked a decisive turning point in the military campaign.",
+      "tr": {
+        "fr": {
+          "word": "capture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gefangennahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "captura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cattura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "captura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "захват",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पकड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an arrest or photograph"
+  ],
+  "retired": []
+}

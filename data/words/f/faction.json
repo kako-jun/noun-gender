@@ -1,0 +1,56 @@
+{
+  "en": "faction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small organized dissenting group within a larger one, especially in politics",
+      "example_en": "The rebel faction within the political party challenged the established leadership openly.",
+      "tr": {
+        "fr": {
+          "word": "faction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fraktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "facción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "facção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фракция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فصيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

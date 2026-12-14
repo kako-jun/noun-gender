@@ -1,0 +1,58 @@
+{
+  "en": "sanction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A threatened penalty for disobeying a law or rule",
+      "example_en": "The economic sanction was a threatened penalty for disobeying law restricting international trade.",
+      "tr": {
+        "fr": {
+          "word": "sanction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sanktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sanción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sanzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sanção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "санкция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقوبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिबंध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "official permission or approval for an action"
+  ],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "ireland",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Ireland",
+      "gloss_en": "An island in the British Isles, lying west of Great Britain, divided into two political entities",
+      "example_en": "Emerald Ireland attracts millions of tourists annually seeking Celtic heritage, stunning landscapes, and traditional Irish music culture.",
+      "tr": {
+        "fr": {
+          "word": "Irlande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Irland",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Irlanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Irlanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Irlanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Ирландия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أيرلندا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आयरलैंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

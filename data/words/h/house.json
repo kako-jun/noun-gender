@@ -1,0 +1,56 @@
+{
+  "en": "house",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building for human habitation, especially one that is lived in by a family or small group of people",
+      "example_en": "The Victorian house featured intricate architectural details and beautiful stained glass windows.",
+      "tr": {
+        "fr": {
+          "word": "maison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haus",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "casa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "casa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "casa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дом",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मकान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

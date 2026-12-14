@@ -1,0 +1,56 @@
+{
+  "en": "gain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An increase in wealth or resources",
+      "example_en": "The substantial stock market gain exceeded investors' expectations and financial projections this quarter.",
+      "tr": {
+        "fr": {
+          "word": "gain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewinn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ganancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guadagno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ganho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прирост",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكسب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लाभ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

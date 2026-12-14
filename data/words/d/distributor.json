@@ -1,0 +1,58 @@
+{
+  "en": "distributor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An agent who supplies goods to stores",
+      "example_en": "The authorized distributor supplied genuine replacement parts to customers across the region.",
+      "tr": {
+        "fr": {
+          "word": "distributeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verteiler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "distribuidor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "distributore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "distribuidor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дистрибьютор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موزع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वितरक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a device in an engine for passing current to spark plugs"
+  ],
+  "retired": []
+}

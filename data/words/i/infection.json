@@ -1,0 +1,56 @@
+{
+  "en": "infection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of infecting or the state of being infected",
+      "example_en": "The bacterial infection spread rapidly without proper antibiotic treatment and medical care.",
+      "tr": {
+        "fr": {
+          "word": "infection",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Infektion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "infección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "infezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "infecção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инфекция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عدوى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संक्रमण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

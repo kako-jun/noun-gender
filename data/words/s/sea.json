@@ -1,0 +1,58 @@
+{
+  "en": "sea",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The expanse of salt water that covers most of the earth's surface",
+      "example_en": "The calm sea was the expanse of salt water reflecting golden sunset beautifully.",
+      "tr": {
+        "fr": {
+          "word": "mer",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mare",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "море",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بحر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समुद्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a roughly definable area of ocean"
+  ],
+  "retired": []
+}

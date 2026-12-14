@@ -1,0 +1,58 @@
+{
+  "en": "merchant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or company involved in wholesale trade",
+      "example_en": "The successful merchant gradually built a thriving profitable import business through hard work and dedication.",
+      "tr": {
+        "fr": {
+          "word": "marchand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Händler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comerciante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mercante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comerciante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "торговец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تاجر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यापारी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a retail trader"
+  ],
+  "retired": []
+}

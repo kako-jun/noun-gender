@@ -1,0 +1,59 @@
+{
+  "en": "pass",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A route through or over mountains",
+      "example_en": "The mountain pass challenged experienced hiking groups with steep terrain.",
+      "tr": {
+        "fr": {
+          "word": "col",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pass",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "passagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दर्रा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a permit for entry",
+    "an act of passing in sports"
+  ],
+  "retired": []
+}

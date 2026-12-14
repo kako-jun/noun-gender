@@ -1,0 +1,58 @@
+{
+  "en": "thick",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The thickest part of something",
+      "example_en": "In the thick of battle, soldiers must make split-second decisions that determine life or death.",
+      "tr": {
+        "fr": {
+          "word": "épaisseur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dicke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spessore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гуща",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سُمك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सबसे मोटा भाग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the busiest or most crowded or active part"
+  ],
+  "retired": []
+}

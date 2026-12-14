@@ -1,0 +1,58 @@
+{
+  "en": "disturbance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The interruption of a settled and peaceful condition",
+      "example_en": "The noise disturbance violated community peace ordinance regulations clearly according to law.",
+      "tr": {
+        "fr": {
+          "word": "perturbation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Störung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "perturbación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disturbo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perturbação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "беспорядок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إزعاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गड़बड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "agitation or emotional upset"
+  ],
+  "retired": []
+}

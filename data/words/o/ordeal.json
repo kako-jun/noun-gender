@@ -1,0 +1,58 @@
+{
+  "en": "ordeal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very unpleasant and prolonged experience",
+      "example_en": "The three-day ordeal in the hospital was a very unpleasant and prolonged experience for everyone.",
+      "tr": {
+        "fr": {
+          "word": "épreuve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tortur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calvario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calvario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "provação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "испытание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परीक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an ancient test of guilt or innocence by subjecting the accused"
+  ],
+  "retired": []
+}

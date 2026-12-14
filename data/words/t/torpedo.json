@@ -1,0 +1,55 @@
+{
+  "en": "torpedo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cigar-shaped self-propelled underwater missile designed to be fired from a ship or submarine",
+      "tr": {
+        "fr": {
+          "word": "torpille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Torpedo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "torpedo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "siluro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "torpedo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "торпеда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طوربيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टारपीडो",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

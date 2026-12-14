@@ -1,0 +1,58 @@
+{
+  "en": "beat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A main accent or rhythmic unit in music or poetry",
+      "example_en": "The steady rhythmic beat of the drums drove dancers to move energetically across the floor.",
+      "tr": {
+        "fr": {
+          "word": "rythme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ritmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "battito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "batida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ритм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نبضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ताल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a regular patrol or routine"
+  ],
+  "retired": []
+}

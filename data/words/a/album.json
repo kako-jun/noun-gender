@@ -1,0 +1,58 @@
+{
+  "en": "album",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A collection of recordings issued as a single item",
+      "example_en": "The band's new album features twelve original songs and debuts next Friday on streaming platforms.",
+      "tr": {
+        "fr": {
+          "word": "album",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Album",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "álbum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "album",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "álbum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "альбом",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألبوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एल्बम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a book of blank pages for collecting photographs or stamps"
+  ],
+  "retired": []
+}

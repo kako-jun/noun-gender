@@ -1,0 +1,58 @@
+{
+  "en": "drawing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A picture or diagram made with a pencil, pen, or crayon",
+      "example_en": "The pencil drawing captured the subject's likeness perfectly today in the studio.",
+      "tr": {
+        "fr": {
+          "word": "dessin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeichnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dibujo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disegno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desenho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рисунок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رسم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ड्राइंग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the art of making such pictures"
+  ],
+  "retired": []
+}

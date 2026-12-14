@@ -1,0 +1,56 @@
+{
+  "en": "guess",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An estimate or supposition made without sufficient information",
+      "example_en": "My initial guess about the answer turned out to be completely incorrect.",
+      "tr": {
+        "fr": {
+          "word": "supposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vermutung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suposición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ipotesi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "palpite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "догадка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تخمين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

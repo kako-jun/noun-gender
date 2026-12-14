@@ -1,0 +1,56 @@
+{
+  "en": "potato",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A starchy plant tuber widely grown as a vegetable crop and food staple",
+      "example_en": "The Irish potato famine demonstrated dangerous dependence on single crop for survival.",
+      "tr": {
+        "fr": {
+          "word": "pomme de terre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kartoffel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "papa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "patata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "batata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "картофель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطاطس",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आलू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

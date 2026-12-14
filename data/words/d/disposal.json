@@ -1,0 +1,58 @@
+{
+  "en": "disposal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of getting rid of something",
+      "example_en": "Proper waste disposal required following environmental protocols strictly always by law.",
+      "tr": {
+        "fr": {
+          "word": "élimination",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entsorgung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "eliminación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "smaltimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eliminação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "утилизация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تخلص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निपटान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the arrangement or positioning of something"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "yield",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A harvest or production",
+      "example_en": "The crop yield from the fertile farmland exceeded expectations due to favorable weather conditions.",
+      "tr": {
+        "fr": {
+          "word": "récolte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ertrag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cosecha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raccolto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colheita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "урожай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محصول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपज",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the amount produced or returned"
+  ],
+  "retired": []
+}

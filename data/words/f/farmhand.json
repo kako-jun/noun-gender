@@ -1,0 +1,56 @@
+{
+  "en": "farmhand",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who works on a farm",
+      "example_en": "The experienced farmhand operated heavy machinery safely and efficiently during harvest time.",
+      "tr": {
+        "fr": {
+          "word": "ouvrier agricole",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Landarbeiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "peón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bracciante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "работник фермы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عامل مزرعة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेत मजदूर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

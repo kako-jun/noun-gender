@@ -1,0 +1,56 @@
+{
+  "en": "market",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A regular gathering of people for the purchase and sale of provisions and other goods",
+      "example_en": "The bustling farmers market was completely full of fresh locally grown produce and artisanal goods.",
+      "tr": {
+        "fr": {
+          "word": "marché",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Markt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mercado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mercato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mercado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рынок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाजार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

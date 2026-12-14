@@ -1,0 +1,55 @@
+{
+  "en": "unknown",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Not known",
+      "tr": {
+        "fr": {
+          "word": "inconnu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unbekannte",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desconocido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sconosciuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desconhecido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "неизвестное",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجهول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अज्ञात",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

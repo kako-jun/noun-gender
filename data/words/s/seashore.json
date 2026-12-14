@@ -1,0 +1,58 @@
+{
+  "en": "seashore",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of sandy, stony, or rocky land bordering and level with the sea",
+      "example_en": "The family spent the entire afternoon collecting shells and building sandcastles on the beautiful sandy seashore.",
+      "tr": {
+        "fr": {
+          "word": "rivage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meeresküste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "orilla del mar",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riva del mare",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "litoral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "морской берег",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شاطئ بحر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समुद्र तट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the shore of a sea"
+  ],
+  "retired": []
+}

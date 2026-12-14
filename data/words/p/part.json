@@ -1,0 +1,56 @@
+{
+  "en": "part",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece or segment of something that is combined with others to make a whole",
+      "example_en": "The critical missing part prevented the entire machine operation until replaced.",
+      "tr": {
+        "fr": {
+          "word": "partie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Teil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "часть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جزء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भाग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

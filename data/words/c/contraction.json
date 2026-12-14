@@ -1,0 +1,58 @@
+{
+  "en": "contraction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of becoming smaller",
+      "example_en": "The painful muscle contraction caused a sudden and very uncomfortable leg cramp.",
+      "tr": {
+        "fr": {
+          "word": "contraction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kontraktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contracción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сокращение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انقباض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संकुचन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a shortened form of a word or phrase"
+  ],
+  "retired": []
+}

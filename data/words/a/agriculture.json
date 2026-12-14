@@ -1,0 +1,56 @@
+{
+  "en": "agriculture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The science or practice of farming, including cultivation of the soil and rearing of animals",
+      "example_en": "Modern agriculture relies heavily on advanced technology to maximize crop yields and minimize environmental impact.",
+      "tr": {
+        "fr": {
+          "word": "agriculture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Landwirtschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agricultura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "agricoltura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "agricultura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "земледелие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زراعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कृषि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

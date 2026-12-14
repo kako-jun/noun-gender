@@ -1,0 +1,58 @@
+{
+  "en": "trim",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Decoration or ornamentation",
+      "example_en": "The elegant gold trim around the picture frame added a sophisticated touch to the artwork.",
+      "tr": {
+        "fr": {
+          "word": "garniture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zierleiste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rifinitura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acabamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отделка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زخرفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सजावट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state of being neat and orderly"
+  ],
+  "retired": []
+}

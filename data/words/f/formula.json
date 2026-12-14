@@ -1,0 +1,56 @@
+{
+  "en": "formula",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mathematical relationship or rule expressed in symbols",
+      "example_en": "The chemical formula precisely described the molecular structure and composition of the compound.",
+      "tr": {
+        "fr": {
+          "word": "formule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Formel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fórmula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "formula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fórmula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "формула",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معادلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

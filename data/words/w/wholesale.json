@@ -1,0 +1,55 @@
+{
+  "en": "wholesale",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Selling in large quantities",
+      "tr": {
+        "fr": {
+          "word": "gros",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Großhandel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mayoreo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ingrosso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atacado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оптовая продажа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيع بالجملة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "थोक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

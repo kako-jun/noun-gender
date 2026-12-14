@@ -1,0 +1,56 @@
+{
+  "en": "lung",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Each of the pair of organs in the chest that enable breathing",
+      "example_en": "The badly damaged lung from years of smoking required complex surgical repair and lengthy painful recovery.",
+      "tr": {
+        "fr": {
+          "word": "poumon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lunge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pulmón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "polmone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pulmão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лёгкое",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رئة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फेफड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

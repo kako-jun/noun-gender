@@ -1,0 +1,55 @@
+{
+  "en": "veil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Face covering",
+      "tr": {
+        "fr": {
+          "word": "voile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schleier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "velo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "velo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "véu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вуаль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حجاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घूंघट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

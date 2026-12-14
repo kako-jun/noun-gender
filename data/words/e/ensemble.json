@@ -1,0 +1,58 @@
+{
+  "en": "ensemble",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of musicians, actors, or dancers who perform together",
+      "example_en": "The string ensemble performed classical compositions beautifully at the symphony hall.",
+      "tr": {
+        "fr": {
+          "word": "ensemble",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ensemble",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conjunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "complesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conjunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ансамбль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समूह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a group of items viewed as a whole rather than individually"
+  ],
+  "retired": []
+}

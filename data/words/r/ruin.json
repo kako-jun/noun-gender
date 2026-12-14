@@ -1,0 +1,58 @@
+{
+  "en": "ruin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The physical destruction or disintegration of something",
+      "example_en": "The ancient ruin was the remains of building that had been destroyed historically.",
+      "tr": {
+        "fr": {
+          "word": "ruine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ruina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rovina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ruína",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "руина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خراب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खंडहर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the remains of a building that has been destroyed"
+  ],
+  "retired": []
+}

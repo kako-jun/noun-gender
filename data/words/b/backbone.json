@@ -1,0 +1,58 @@
+{
+  "en": "backbone",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The series of vertebrae extending from the skull to pelvis",
+      "example_en": "The human backbone consists of thirty-three individual vertebrae stacked vertically in a flexible column.",
+      "tr": {
+        "fr": {
+          "word": "colonne vertébrale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rückgrat",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "columna vertebral",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spina dorsale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coluna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "позвоночник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمود فقري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रीढ़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the main support of a structure"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "notice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Notification or warning of something",
+      "example_en": "The unexpected eviction notice arrived in the mail this morning.",
+      "tr": {
+        "fr": {
+          "word": "avis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mitteilung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aviso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "avviso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aviso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "уведомление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إشعار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूचना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the fact of observing or paying attention to something"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "riddle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A question or statement intentionally phrased to require ingenuity in finding its answer",
+      "example_en": "The ancient riddle carved into the temple wall puzzled archaeologists for decades before being finally solved.",
+      "tr": {
+        "fr": {
+          "word": "énigme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rätsel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acertijo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "indovinello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "enigma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "загадка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لغز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहेली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

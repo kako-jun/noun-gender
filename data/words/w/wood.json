@@ -1,0 +1,55 @@
+{
+  "en": "wood",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Timber",
+      "tr": {
+        "fr": {
+          "word": "bois",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Holz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "madera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "legno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "madeira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "древесина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خشب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लकड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

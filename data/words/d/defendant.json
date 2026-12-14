@@ -1,0 +1,56 @@
+{
+  "en": "defendant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An individual or entity accused or sued in a court of law",
+      "example_en": "The innocent defendant successfully proved his alibi during the trial with witnesses.",
+      "tr": {
+        "fr": {
+          "word": "accusé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Angeklagter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acusado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "imputato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "réu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ответчик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متهم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिवादी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

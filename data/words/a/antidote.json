@@ -1,0 +1,58 @@
+{
+  "en": "antidote",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A medicine taken or given to counteract a particular poison",
+      "example_en": "The emergency room keeps an antidote readily available for treating potentially fatal snakebite victims.",
+      "tr": {
+        "fr": {
+          "word": "antidote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gegengift",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "antídoto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "antidoto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "antídoto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "противоядие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترياق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मारक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that counteracts an unpleasant situation"
+  ],
+  "retired": []
+}

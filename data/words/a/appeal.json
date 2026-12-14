@@ -1,0 +1,58 @@
+{
+  "en": "appeal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A serious or urgent request",
+      "example_en": "The charity's emotional appeal for emergency donations raised over two million dollars in just one week.",
+      "tr": {
+        "fr": {
+          "word": "appel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Appell",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apelación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "appello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "apelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обращение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نداء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपील",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the quality of being attractive or interesting"
+  ],
+  "retired": []
+}

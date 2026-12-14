@@ -1,0 +1,58 @@
+{
+  "en": "pleasure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of happy satisfaction and enjoyment",
+      "example_en": "The simple pleasure was a feeling of happy satisfaction and enjoyment every single day.",
+      "tr": {
+        "fr": {
+          "word": "plaisir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vergnügen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "placer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piacere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prazer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "удовольствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आनंद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an event or activity that provides such feelings"
+  ],
+  "retired": []
+}

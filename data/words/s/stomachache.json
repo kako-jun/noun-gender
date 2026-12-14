@@ -1,0 +1,56 @@
+{
+  "en": "stomachache",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Pain in a person's belly or stomach",
+      "example_en": "The severe stomachache indicated possible food poisoning from the restaurant meal last night.",
+      "tr": {
+        "fr": {
+          "word": "mal de ventre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Magenschmerzen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dolor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mal di stomaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dor de estômago",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "боль в животе",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألم معدة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेटदर्द",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "wage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Salary",
+      "tr": {
+        "fr": {
+          "word": "salaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lohn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "salário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зарплата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أجر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वेतन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "map",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A diagrammatic representation of an area showing physical features and political boundaries",
+      "example_en": "The detailed topographic map clearly showed every single hiking trail throughout the extensive national park.",
+      "tr": {
+        "fr": {
+          "word": "carte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Karte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mapa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mappa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mapa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "карта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خريطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नक्शा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "london",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "London",
+      "gloss_en": "The capital city of England and the United Kingdom, situated on the River Thames",
+      "example_en": "Visiting historic London for the first time revealed incredibly rich history and diverse vibrant culture.",
+      "tr": {
+        "fr": {
+          "word": "Londres",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "London",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Londres",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Londra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Londres",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Лондон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لندن",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लंदन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "loaf",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A quantity of bread that is shaped and baked in one piece and usually sliced before being eaten",
+      "example_en": "The fresh bread loaf emerged from the bakery oven aromatic, golden brown, and still steaming hot.",
+      "tr": {
+        "fr": {
+          "word": "pain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Laib",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hogaza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pagnotta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "буханка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رغيف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डबलरोटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

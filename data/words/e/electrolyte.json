@@ -1,0 +1,56 @@
+{
+  "en": "electrolyte",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A liquid or gel that contains ions and can be decomposed by electrolysis",
+      "example_en": "Sports drinks contain essential electrolyte minerals like sodium and potassium to maintain proper hydration during intense exercise.",
+      "tr": {
+        "fr": {
+          "word": "électrolyte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elektrolyt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "electrolito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elettrolita",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eletrólito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "электролит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إلكتروليت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इलेक्ट्रोलाइट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "kit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of articles, equipment, or tools needed for a specific purpose",
+      "example_en": "The first aid kit contained essential supplies for treating medical emergencies in remote locations.",
+      "tr": {
+        "fr": {
+          "word": "trousse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausrüstung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "equipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "kit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "kit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "комплект",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the clothing and items required for an activity"
+  ],
+  "retired": []
+}

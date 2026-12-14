@@ -1,0 +1,58 @@
+{
+  "en": "crow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large black bird of the corvid family with a harsh call",
+      "example_en": "The black crow cawed loudly from the tall oak tree every morning.",
+      "tr": {
+        "fr": {
+          "word": "corbeau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krähe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuervo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corvo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corvo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ворона",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غراب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कौआ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the cry of a rooster"
+  ],
+  "retired": []
+}

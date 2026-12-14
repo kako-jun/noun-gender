@@ -1,0 +1,58 @@
+{
+  "en": "speed",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The rate at which someone or something is able to move or operate",
+      "example_en": "The incredible speed of modern computers allows complex calculations to be completed in milliseconds.",
+      "tr": {
+        "fr": {
+          "word": "vitesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschwindigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "velocidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "velocità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "velocidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скорость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "rapidity of movement or action"
+  ],
+  "retired": []
+}

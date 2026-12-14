@@ -1,0 +1,56 @@
+{
+  "en": "destination",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The place to which someone or something is going or being sent",
+      "example_en": "The tropical destination offered a relaxing vacation escape paradise for tired travelers.",
+      "tr": {
+        "fr": {
+          "word": "destination",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ziel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "destino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "destinazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "destino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "назначение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وجهة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गंतव्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

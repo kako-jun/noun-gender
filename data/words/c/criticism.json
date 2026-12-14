@@ -1,0 +1,58 @@
+{
+  "en": "criticism",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The expression of disapproval based on perceived faults",
+      "example_en": "Constructive criticism improved the writing quality substantially over time with continued practice.",
+      "tr": {
+        "fr": {
+          "word": "critique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kritik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "crítica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "critica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crítica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "критика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आलोचना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "analysis and judgment of merits and faults"
+  ],
+  "retired": []
+}

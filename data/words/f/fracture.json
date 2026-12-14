@@ -1,0 +1,56 @@
+{
+  "en": "fracture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The cracking or breaking of a hard object or material",
+      "example_en": "The bone fracture required immediate medical attention, casting, and weeks of recovery time.",
+      "tr": {
+        "fr": {
+          "word": "fracture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fractura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frattura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fratura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перелом",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كسر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फ्रैक्चर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

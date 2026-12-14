@@ -1,0 +1,56 @@
+{
+  "en": "meteor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small body of matter from outer space entering the earth's atmosphere",
+      "example_en": "The bright shooting meteor streaked dramatically across the dark night sky during the annual shower.",
+      "tr": {
+        "fr": {
+          "word": "météore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meteor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "meteoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "meteora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "meteoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "метеор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نيزك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उल्का",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

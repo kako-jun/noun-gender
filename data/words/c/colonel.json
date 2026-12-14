@@ -1,0 +1,55 @@
+{
+  "en": "colonel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Military officer",
+      "tr": {
+        "fr": {
+          "word": "colonel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Oberst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "coronel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colonnello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coronel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полковник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कर्नल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

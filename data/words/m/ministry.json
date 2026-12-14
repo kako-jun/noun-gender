@@ -1,0 +1,58 @@
+{
+  "en": "ministry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A government department led by a minister",
+      "example_en": "The education ministry implemented new curriculum standards nationwide to improve student achievement levels.",
+      "tr": {
+        "fr": {
+          "word": "ministère",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ministerium",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ministerio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ministero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ministério",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "министерство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وزارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंत्रालय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the work, vocation, or period of service of a religious minister"
+  ],
+  "retired": []
+}

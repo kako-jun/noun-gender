@@ -1,0 +1,55 @@
+{
+  "en": "citizen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Resident",
+      "tr": {
+        "fr": {
+          "word": "citoyen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bürger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ciudadano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cittadino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cidadão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гражданин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مواطن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नागरिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

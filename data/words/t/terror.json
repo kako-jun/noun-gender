@@ -1,0 +1,58 @@
+{
+  "en": "terror",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Extreme fear",
+      "example_en": "The sudden terror gripped her when she realized she was lost in the dark forest.",
+      "tr": {
+        "fr": {
+          "word": "terreur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Terror",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "terror",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "terrore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "terror",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ужас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رعب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आतंक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the use of such fear to intimidate people, especially for political reasons"
+  ],
+  "retired": []
+}

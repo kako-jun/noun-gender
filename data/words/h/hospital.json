@@ -1,0 +1,56 @@
+{
+  "en": "hospital",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An institution providing medical and surgical treatment and nursing care for sick or injured people",
+      "example_en": "The modern hospital provided excellent medical care using advanced technology and equipment.",
+      "tr": {
+        "fr": {
+          "word": "hôpital",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krankenhaus",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hospital",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ospedale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hospital",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "больница",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستشفى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अस्पताल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

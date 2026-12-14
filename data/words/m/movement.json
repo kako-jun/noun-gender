@@ -1,0 +1,58 @@
+{
+  "en": "movement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of moving",
+      "example_en": "The civil rights movement changed society fundamentally and forever through persistent peaceful activism.",
+      "tr": {
+        "fr": {
+          "word": "mouvement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewegung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "movimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "movimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "movimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "движение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حركة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंदोलन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a group of people working together to advance shared ideas"
+  ],
+  "retired": []
+}

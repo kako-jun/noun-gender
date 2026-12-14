@@ -1,0 +1,58 @@
+{
+  "en": "trespass",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An illegal entry or intrusion",
+      "example_en": "The property owner posted clear warning signs prohibiting trespass on the privately owned agricultural land.",
+      "tr": {
+        "fr": {
+          "word": "intrusion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hausfriedensbruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intrusión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trasgressione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "invasão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вторжение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعدي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अतिक्रमण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a wrongdoing or violation"
+  ],
+  "retired": []
+}

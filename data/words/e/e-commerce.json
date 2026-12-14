@@ -1,0 +1,55 @@
+{
+  "en": "e-commerce",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Commercial transactions via internet",
+      "tr": {
+        "fr": {
+          "word": "commerce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "E-Commerce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comercio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "commercio elettronico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comércio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "электронная торговля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تجارة إلكترونية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ई-कॉमर्स",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

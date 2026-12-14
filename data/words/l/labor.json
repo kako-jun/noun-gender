@@ -1,0 +1,58 @@
+{
+  "en": "labor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Work, especially physical work",
+      "example_en": "Years of hard physical labor on the family farm built strong character and developed valuable practical skills.",
+      "tr": {
+        "fr": {
+          "word": "travail",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trabajo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lavoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trabalho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "труд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "श्रम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "workers considered as a group"
+  ],
+  "retired": []
+}

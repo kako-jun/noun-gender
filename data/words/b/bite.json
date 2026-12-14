@@ -1,0 +1,59 @@
+{
+  "en": "bite",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of biting something",
+      "example_en": "The painful mosquito bite swelled up and itched terribly for several days afterward.",
+      "tr": {
+        "fr": {
+          "word": "morsure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Biss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mordida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "morso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mordida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "укус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "काटना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a wound inflicted by biting",
+    "a mouthful of food"
+  ],
+  "retired": []
+}

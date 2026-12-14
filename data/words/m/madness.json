@@ -1,0 +1,58 @@
+{
+  "en": "madness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being mentally ill, especially severely",
+      "example_en": "The artist's creative madness and unconventional thinking inspired several brilliant artistic breakthroughs and innovations.",
+      "tr": {
+        "fr": {
+          "word": "folie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wahnsinn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "locura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "follia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "loucura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "безумие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पागलपन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "extremely foolish behavior"
+  ],
+  "retired": []
+}

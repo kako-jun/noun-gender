@@ -1,0 +1,58 @@
+{
+  "en": "landscape",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "All the visible features of an area of land, often considered in terms of aesthetic appeal",
+      "example_en": "The dramatic mountain landscape inspired painters and photographers for centuries with natural beauty.",
+      "tr": {
+        "fr": {
+          "word": "paysage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Landschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paisaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "paesaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "paisagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ландшафт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منظر طبيعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिदृश्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a picture representing such scenery"
+  ],
+  "retired": []
+}

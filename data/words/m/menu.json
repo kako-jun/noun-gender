@@ -1,0 +1,58 @@
+{
+  "en": "menu",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A list of dishes available in a restaurant",
+      "example_en": "The creative restaurant menu featured seasonal fresh ingredients and innovative regional specialties throughout the year.",
+      "tr": {
+        "fr": {
+          "word": "menu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Speisekarte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "menú",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "menu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cardápio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "меню",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قائمة طعام",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मेनू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a list of commands or options"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "toothache",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Pain in tooth",
+      "tr": {
+        "fr": {
+          "word": "mal de dents",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zahnschmerz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dolor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mal di denti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dor de dente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зубная боль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألم الأسنان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दांत का दर्द",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

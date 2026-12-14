@@ -1,0 +1,56 @@
+{
+  "en": "juice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The liquid obtained from or present in fruit or vegetables",
+      "example_en": "Fresh orange juice squeezed that morning provided essential vitamins and natural energy for the day.",
+      "tr": {
+        "fr": {
+          "word": "jus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Saft",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jugo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "succo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عصير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

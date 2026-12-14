@@ -1,0 +1,58 @@
+{
+  "en": "satisfaction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fulfillment of one's wishes, expectations, or needs",
+      "example_en": "The job satisfaction was fulfillment of wishes and expectations improving workplace productivity significantly.",
+      "tr": {
+        "fr": {
+          "word": "satisfaction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zufriedenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "satisfacción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soddisfazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "satisfação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "удовлетворение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رضا",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संतुष्टि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the payment of a debt or fulfillment of obligation"
+  ],
+  "retired": []
+}

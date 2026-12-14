@@ -1,0 +1,58 @@
+{
+  "en": "crown",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An ornamental headdress worn by a monarch as a symbol of sovereignty",
+      "example_en": "The jeweled crown symbolized royal authority and sovereign power throughout the kingdom.",
+      "tr": {
+        "fr": {
+          "word": "couronne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krone",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corona",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corona",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coroa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "корона",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुकुट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the top part of something"
+  ],
+  "retired": []
+}

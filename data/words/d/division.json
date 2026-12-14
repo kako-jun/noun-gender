@@ -1,0 +1,58 @@
+{
+  "en": "division",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of separating something into parts",
+      "example_en": "Math division challenged elementary school students learning arithmetic today in the classroom.",
+      "tr": {
+        "fr": {
+          "word": "division",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Teilung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "división",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "divisione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "divisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "деление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قسمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विभाजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a major unit or section of an organization"
+  ],
+  "retired": []
+}

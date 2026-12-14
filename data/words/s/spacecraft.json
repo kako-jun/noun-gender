@@ -1,0 +1,56 @@
+{
+  "en": "spacecraft",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A vehicle used for traveling in space",
+      "example_en": "The unmanned spacecraft traveled millions of miles to reach the distant planet and collect data.",
+      "tr": {
+        "fr": {
+          "word": "vaisseau spatial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Raumfahrzeug",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "navicella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nave espacial",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "космический корабль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مركبة فضائية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंतरिक्ष यान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

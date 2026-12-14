@@ -1,0 +1,58 @@
+{
+  "en": "cancellation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Act of calling off or annulling",
+      "tr": {
+        "fr": {
+          "word": "annulation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stornierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cancelación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cancellazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cancelamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отмена",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إلغاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रद्दीकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "postal marking",
+    "reservation withdrawal"
+  ],
+  "retired": []
+}

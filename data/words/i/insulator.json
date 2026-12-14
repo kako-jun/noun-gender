@@ -1,0 +1,56 @@
+{
+  "en": "insulator",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing or substance used for insulation, especially a device preventing the passage of electricity",
+      "example_en": "The ceramic insulator prevents dangerous electrical current from traveling through metal power line towers to the ground.",
+      "tr": {
+        "fr": {
+          "word": "isolant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Isolator",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aislante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "isolante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "isolante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изолятор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عازل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रोधक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

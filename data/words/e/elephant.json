@@ -1,0 +1,56 @@
+{
+  "en": "elephant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very large mammal with a long trunk, large ears, and tusks, native to Africa and southern Asia",
+      "example_en": "The massive African elephant roamed freely across the vast savanna plains.",
+      "tr": {
+        "fr": {
+          "word": "éléphant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elefant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "elefante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elefante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "elefante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हाथी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "lookout",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place from which to keep watch",
+      "example_en": "The high mountain lookout tower allowed rangers to spot dangerous forest fires very early each morning.",
+      "tr": {
+        "fr": {
+          "word": "guet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausguck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mirador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vedetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "posto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наблюдательный пункт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرصد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निगरानी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person stationed to keep watch for danger"
+  ],
+  "retired": []
+}

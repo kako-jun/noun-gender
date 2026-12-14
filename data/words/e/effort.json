@@ -1,0 +1,56 @@
+{
+  "en": "effort",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A vigorous or determined attempt to accomplish something",
+      "example_en": "The team's collaborative effort resulted in completing the project ahead of schedule.",
+      "tr": {
+        "fr": {
+          "word": "effort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anstrengung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esfuerzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sforzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esforço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "усилие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جهد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रयास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

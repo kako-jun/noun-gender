@@ -1,0 +1,58 @@
+{
+  "en": "dazzle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being extremely bright, impressive, or skillful",
+      "example_en": "The sunlight dazzle temporarily made driving dangerous this morning on the highway.",
+      "tr": {
+        "fr": {
+          "word": "éblouissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blendung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deslumbramiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abbagliamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deslumbramento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ослепление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بهرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चकाचौंध",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "brightness that blinds temporarily"
+  ],
+  "retired": []
+}

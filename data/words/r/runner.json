@@ -1,0 +1,59 @@
+{
+  "en": "runner",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who runs, especially in a specified way",
+      "example_en": "The marathon runner was a person who ran crossing finish line triumphantly today.",
+      "tr": {
+        "fr": {
+          "word": "coureur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Läufer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corredor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corridore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corredor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бегун",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عداء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धावक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a rod or groove along which something slides",
+    "a messenger"
+  ],
+  "retired": []
+}

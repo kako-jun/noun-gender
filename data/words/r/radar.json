@@ -1,0 +1,56 @@
+{
+  "en": "radar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A system for detecting the presence, direction, distance, and speed of objects by sending out radio waves",
+      "example_en": "Weather radar detected the approaching severe thunderstorm system, allowing meteorologists to issue timely warnings to residents.",
+      "tr": {
+        "fr": {
+          "word": "radar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Radar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "radar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "radar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "radar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "радар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رادار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रडार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

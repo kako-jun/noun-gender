@@ -1,0 +1,55 @@
+{
+  "en": "care",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Attention",
+      "tr": {
+        "fr": {
+          "word": "soin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pflege",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuidado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cuidado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "забота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رعاية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "देखभाल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

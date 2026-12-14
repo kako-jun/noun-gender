@@ -1,0 +1,58 @@
+{
+  "en": "divorce",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The legal dissolution of a marriage by a court",
+      "example_en": "The amicable divorce protected children's emotional welfare throughout proceedings with both parents.",
+      "tr": {
+        "fr": {
+          "word": "divorce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Scheidung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "divorcio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "divorzio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "divórcio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "развод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طلاق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तलाक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a separation or split between things"
+  ],
+  "retired": []
+}

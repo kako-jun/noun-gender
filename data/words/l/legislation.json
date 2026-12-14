@@ -1,0 +1,58 @@
+{
+  "en": "legislation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Laws considered collectively",
+      "example_en": "The new comprehensive environmental legislation effectively protected numerous endangered species from human-caused extinction threats.",
+      "tr": {
+        "fr": {
+          "word": "législation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gesetzgebung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "legislación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "legislazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "legislação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "законодательство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشريع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कानून",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of making or enacting laws"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "carriage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Horse-drawn vehicle",
+      "tr": {
+        "fr": {
+          "word": "voiture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kutsche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carruaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carrozza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carruagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "карета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عربة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गाड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

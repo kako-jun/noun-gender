@@ -1,0 +1,56 @@
+{
+  "en": "fuse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A safety device consisting of a strip of wire that melts and breaks an electric circuit if the current exceeds a safe level",
+      "example_en": "The electrical fuse melted and broke the circuit automatically, protecting the house from dangerous power surges effectively.",
+      "tr": {
+        "fr": {
+          "word": "fusible",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sicherung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fusible",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fusibile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fusível",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предохранитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فتيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फ्यूज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

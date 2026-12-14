@@ -1,0 +1,55 @@
+{
+  "en": "chemistry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Science of matter",
+      "tr": {
+        "fr": {
+          "word": "chimie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chemie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "química",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chimica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "química",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "химия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كيمياء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रसायन विज्ञान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

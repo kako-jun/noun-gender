@@ -1,0 +1,56 @@
+{
+  "en": "hero",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is admired or idealized for courage, outstanding achievements, or noble qualities",
+      "example_en": "The firefighter became a local hero after rescuing children from the burning building.",
+      "tr": {
+        "fr": {
+          "word": "héros",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Held",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "héroe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "eroe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "herói",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "герой",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नायक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

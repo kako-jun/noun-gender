@@ -1,0 +1,58 @@
+{
+  "en": "meal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An occasion when food is eaten",
+      "example_en": "The delicious homemade family meal brought everyone together around the dining table every single evening.",
+      "tr": {
+        "fr": {
+          "word": "repas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mahlzeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pasto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "refeição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "еда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وجبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भोजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the food eaten on such an occasion"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "monster",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large frightening imaginary creature",
+      "example_en": "The terrifying hidden monster in the story terrorized innocent villagers during long dark nights.",
+      "tr": {
+        "fr": {
+          "word": "monstre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Monster",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "monstruo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mostro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "monstro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "монстр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وحش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राक्षस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an inhumanly cruel or wicked person"
+  ],
+  "retired": []
+}

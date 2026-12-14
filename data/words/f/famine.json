@@ -1,0 +1,56 @@
+{
+  "en": "famine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Extreme scarcity of food",
+      "example_en": "The devastating famine caused widespread suffering and affected millions of vulnerable people.",
+      "tr": {
+        "fr": {
+          "word": "famine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hungersnot",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hambruna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carestia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fome",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "голод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجاعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अकाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

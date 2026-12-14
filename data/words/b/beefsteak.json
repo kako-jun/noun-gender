@@ -1,0 +1,56 @@
+{
+  "en": "beefsteak",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thick slice of lean beef, especially from the rump, typically cooked by broiling or frying",
+      "example_en": "The thick juicy beefsteak was grilled to medium-rare perfection with herb butter.",
+      "tr": {
+        "fr": {
+          "word": "bifteck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beefsteak",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bistec",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bistecca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bife",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бифштекс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شريحة لحم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बीफस्टेक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

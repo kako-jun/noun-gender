@@ -1,0 +1,56 @@
+{
+  "en": "saturn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sixth planet from the sun, known for its prominent ring system made of ice and rock particles",
+      "example_en": "The beautiful saturn was the sixth planet from sun known for prominent ring.",
+      "tr": {
+        "fr": {
+          "word": "saturne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Saturn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "saturno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Saturno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Saturno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Сатурн",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زحل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शनि",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

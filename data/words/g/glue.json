@@ -1,0 +1,56 @@
+{
+  "en": "glue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An adhesive substance used for sticking objects or materials together",
+      "example_en": "The strong industrial glue permanently bonded the broken ceramic pieces back together securely.",
+      "tr": {
+        "fr": {
+          "word": "colle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klebstoff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pegamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "клей",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गोंद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

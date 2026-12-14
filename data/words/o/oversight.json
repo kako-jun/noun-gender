@@ -1,0 +1,58 @@
+{
+  "en": "oversight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An unintentional failure to notice or do something",
+      "example_en": "Regulatory oversight prevents financial institutions from taking excessive risks with depositors' money.",
+      "tr": {
+        "fr": {
+          "word": "surveillance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufsicht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "supervisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "supervisione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "supervisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "надзор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إشراف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निगरानी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "supervision or watchful care"
+  ],
+  "retired": []
+}

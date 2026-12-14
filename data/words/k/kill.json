@@ -1,0 +1,58 @@
+{
+  "en": "kill",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of killing, especially of one animal by another",
+      "example_en": "The unexpected late frost kill completely destroyed all the delicate plants in the entire garden overnight.",
+      "tr": {
+        "fr": {
+          "word": "tuée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tötung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "matanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "uccisione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "morte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "убийство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قتل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the number killed"
+  ],
+  "retired": []
+}

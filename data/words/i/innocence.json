@@ -1,0 +1,59 @@
+{
+  "en": "innocence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state, quality, or fact of being innocent",
+      "example_en": "Childhood innocence gradually faded through exposure to the world's harsh realities and difficult truths.",
+      "tr": {
+        "fr": {
+          "word": "innocence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unschuld",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inocencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "innocenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inocência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "невинность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "براءة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्दोषता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "freedom from guilt or sin",
+    "naivety or lack of experience"
+  ],
+  "retired": []
+}

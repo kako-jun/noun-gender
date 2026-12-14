@@ -1,0 +1,58 @@
+{
+  "en": "joy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of great pleasure and happiness",
+      "example_en": "Pure joy filled the entire room the moment the newborn baby smiled for the very first time.",
+      "tr": {
+        "fr": {
+          "word": "joie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Freude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alegría",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gioia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alegria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "радость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आनंद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a source of delight"
+  ],
+  "retired": []
+}

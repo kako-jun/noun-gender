@@ -1,0 +1,58 @@
+{
+  "en": "extreme",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The highest or most intense degree of something",
+      "example_en": "The weather reached an extreme that challenged survival skills of experienced mountaineers.",
+      "tr": {
+        "fr": {
+          "word": "extrême",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Extrem",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "extremo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "estremo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "extremo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крайность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حد أقصى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चरम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "either of two things that are as different from each other as possible"
+  ],
+  "retired": []
+}

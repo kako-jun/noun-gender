@@ -1,0 +1,56 @@
+{
+  "en": "equator",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An imaginary line drawn around the earth equally distant from both poles, dividing the earth into northern and southern hemispheres",
+      "example_en": "The equator is an imaginary line dividing Earth into northern and southern hemispheres.",
+      "tr": {
+        "fr": {
+          "word": "équateur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Äquator",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ecuador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "equatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "equador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экватор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خط الاستواء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूमध्य रेखा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

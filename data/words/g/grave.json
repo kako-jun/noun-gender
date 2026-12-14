@@ -1,0 +1,58 @@
+{
+  "en": "grave",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hole dug in the ground for a coffin or corpse",
+      "example_en": "Fresh flowers decorated her beloved grandmother's grave in the peaceful cemetery every Sunday morning.",
+      "tr": {
+        "fr": {
+          "word": "tombe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grab",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tumba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tomba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "túmulo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "могила",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कब्र",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place of burial"
+  ],
+  "retired": []
+}

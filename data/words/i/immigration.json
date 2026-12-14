@@ -1,0 +1,58 @@
+{
+  "en": "immigration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of coming to live permanently in a foreign country",
+      "example_en": "Mass immigration significantly enriched cultural diversity in urban areas throughout the nineteenth century.",
+      "tr": {
+        "fr": {
+          "word": "immigration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einwanderung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inmigración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "immigrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "imigração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "иммиграция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هجرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आप्रवासन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the influx of people into a region"
+  ],
+  "retired": []
+}

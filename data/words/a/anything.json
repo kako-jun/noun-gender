@@ -1,0 +1,58 @@
+{
+  "en": "anything",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Used to refer to a thing no matter what",
+      "example_en": "Anything left in the refrigerator over the weekend will be thrown away on Monday morning.",
+      "tr": {
+        "fr": {
+          "word": "n'importe quoi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sache",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cualquier cosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "qualsiasi cosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "qualquer coisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вещь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أي شيء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुछ भी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something of any kind"
+  ],
+  "retired": []
+}

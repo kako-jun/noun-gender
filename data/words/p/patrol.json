@@ -1,0 +1,56 @@
+{
+  "en": "patrol",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of keeping watch over an area by regularly walking or traveling around it",
+      "example_en": "The security patrol prevented nighttime break-ins effectively around the building.",
+      "tr": {
+        "fr": {
+          "word": "patrouille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Patrouille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "patrulla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pattuglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "patrulha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "патруль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دورية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गश्त",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

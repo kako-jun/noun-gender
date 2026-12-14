@@ -1,0 +1,58 @@
+{
+  "en": "plateau",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of relatively level high ground",
+      "example_en": "The Colorado plateau displays stunning geological formations carved by wind and water erosion.",
+      "tr": {
+        "fr": {
+          "word": "plateau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Plateau",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "meseta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "altopiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "planalto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "плато",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هضبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पठार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a state of little or no change following a period of activity or progress"
+  ],
+  "retired": []
+}

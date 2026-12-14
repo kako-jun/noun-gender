@@ -1,0 +1,55 @@
+{
+  "en": "tumor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Abnormal growth",
+      "tr": {
+        "fr": {
+          "word": "tumeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tumor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tumor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tumore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tumor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "опухоль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ورم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ट्यूमर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

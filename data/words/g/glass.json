@@ -1,0 +1,56 @@
+{
+  "en": "glass",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hard, brittle substance, typically transparent or translucent, made by fusing sand with soda, lime, and sometimes other ingredients and cooling rapidly",
+      "example_en": "Broken glass scattered dangerously across the sidewalk after the storefront window shattered.",
+      "tr": {
+        "fr": {
+          "word": "verre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glas",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vidrio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vetro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vidro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стекло",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زجاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कांच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

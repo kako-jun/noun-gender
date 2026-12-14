@@ -1,0 +1,56 @@
+{
+  "en": "rinse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of washing something with clean water to remove soap, detergent, or dirt",
+      "example_en": "A final rinse with clean water removed soap residue from the delicate fabric after hand washing.",
+      "tr": {
+        "fr": {
+          "word": "rinçage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spülung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enjuague",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risciacquo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "enxágue",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полоскание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شطف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुल्ला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

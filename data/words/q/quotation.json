@@ -1,0 +1,58 @@
+{
+  "en": "quotation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of words taken from text or speech and repeated by someone other than original author",
+      "example_en": "The inspirational quotation motivated students during difficult examinations and challenging study periods.",
+      "tr": {
+        "fr": {
+          "word": "citation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zitat",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "citazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "citação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цитата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اقتباس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उद्धरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "estimated price"
+  ],
+  "retired": []
+}

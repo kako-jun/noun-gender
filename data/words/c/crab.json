@@ -1,0 +1,56 @@
+{
+  "en": "crab",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A crustacean with a broad flat shell and pincers, typically walking sideways",
+      "example_en": "Fresh crab provided a delicious and special seafood dinner for the celebration.",
+      "tr": {
+        "fr": {
+          "word": "crabe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krabbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cangrejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "granchio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caranguejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "краб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرطان بحري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "केकड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

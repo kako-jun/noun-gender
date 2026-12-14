@@ -1,0 +1,59 @@
+{
+  "en": "punch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A blow with the fist",
+      "example_en": "The powerful punch was a blow with the fist that knocked opponent down heavily.",
+      "tr": {
+        "fr": {
+          "word": "coup de poing",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "puñetazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pugno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "soco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "удар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لكمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घूंसा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a tool or machine for making holes or indentations",
+    "a drink made from mixed ingredients"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "furrow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long narrow trench made in the ground by a plow, especially for planting seeds or irrigation",
+      "example_en": "The farmer's plow created straight furrow lines across the fertile field in preparation for spring planting season.",
+      "tr": {
+        "fr": {
+          "word": "sillon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Furche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "surco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "solco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sulco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "борозда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أخدود",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खांचा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "bibliography",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A list of books referred to in a scholarly work",
+      "example_en": "The comprehensive bibliography lists over two hundred sources consulted for the research dissertation.",
+      "tr": {
+        "fr": {
+          "word": "bibliographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bibliographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bibliografía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bibliografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bibliografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "библиография",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مراجع",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ग्रंथ सूची",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a list of works by a specific author"
+  ],
+  "retired": []
+}

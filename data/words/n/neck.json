@@ -1,0 +1,56 @@
+{
+  "en": "neck",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of the body connecting the head to the rest of the body",
+      "example_en": "The stiff painful neck resulted from sleeping in the wrong position all night.",
+      "tr": {
+        "fr": {
+          "word": "cou",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hals",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "collo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pescoço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шея",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رقبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गर्दन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

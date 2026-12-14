@@ -1,0 +1,56 @@
+{
+  "en": "deadline",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The latest time or date by which something should be completed or submitted",
+      "example_en": "The project deadline motivated the entire team to work harder every day.",
+      "tr": {
+        "fr": {
+          "word": "date limite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frist",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fecha límite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scadenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крайний срок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موعد نهائي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समय सीमा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

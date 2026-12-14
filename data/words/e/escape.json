@@ -1,0 +1,58 @@
+{
+  "en": "escape",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of breaking free from confinement or control",
+      "example_en": "The prisoner's daring escape from maximum security prison shocked law enforcement officials.",
+      "tr": {
+        "fr": {
+          "word": "évasion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flucht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escape",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fuga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fuga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "побег",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هروب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पलायन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a means of escaping from a place or situation"
+  ],
+  "retired": []
+}

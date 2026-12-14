@@ -1,0 +1,58 @@
+{
+  "en": "falsehood",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being untrue",
+      "example_en": "The witness's obvious falsehood during testimony destroyed credibility completely in court.",
+      "tr": {
+        "fr": {
+          "word": "mensonge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lüge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "falsedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "falsità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "falsidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ложь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كذب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "असत्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a lie"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "ambulance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A vehicle specially equipped for taking sick or injured people to and from the hospital",
+      "example_en": "Paramedics rushed the seriously injured cyclist to the hospital emergency room in a fully equipped ambulance.",
+      "tr": {
+        "fr": {
+          "word": "ambulance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krankenwagen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ambulancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ambulanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ambulância",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скорая помощь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيارة إسعاف",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एम्बुलेंस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

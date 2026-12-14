@@ -1,0 +1,59 @@
+{
+  "en": "sunday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Sunday",
+      "gloss_en": "The day of the week before Monday and following Saturday",
+      "example_en": "The peaceful Sunday morning was spent reading the newspaper and enjoying a leisurely brunch.",
+      "tr": {
+        "fr": {
+          "word": "dimanche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sonntag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "domingo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "domenica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "domingo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воскресенье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أحد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रविवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a day traditionally observed as a day of rest and worship by most Christians"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "blackboard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large board with a smooth dark surface attached to a wall for writing on with chalk",
+      "example_en": "The teacher wrote complex equations across the entire blackboard during the advanced calculus lecture.",
+      "tr": {
+        "fr": {
+          "word": "tableau noir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tafel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pizarrón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lavagna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quadro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доска",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سبورة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "श्यामपट्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "lettuce",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cultivated plant of the daisy family with edible leaves used in salads",
+      "example_en": "The fresh crisp lettuce from the garden provided wonderful crunchy texture to the daily lunch sandwich.",
+      "tr": {
+        "fr": {
+          "word": "laitue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Salat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lechuga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lattuga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alface",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "салат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सलाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

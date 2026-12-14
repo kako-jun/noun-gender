@@ -1,0 +1,58 @@
+{
+  "en": "print",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The text appearing in a book or other printed publication",
+      "example_en": "The small print was the text appearing in the contract that required careful reading.",
+      "tr": {
+        "fr": {
+          "word": "imprimé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Druck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "impresión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stampa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "impressão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "печать",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طباعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छपाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a picture or design produced by printing"
+  ],
+  "retired": []
+}

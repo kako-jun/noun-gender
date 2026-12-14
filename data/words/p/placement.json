@@ -1,0 +1,58 @@
+{
+  "en": "placement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of putting someone or something in a particular place or position",
+      "example_en": "Job placement services helped graduates find career opportunities matching their skills and interests.",
+      "tr": {
+        "fr": {
+          "word": "placement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Platzierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "colocación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "collocamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colocação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "размещение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنسيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नियुक्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the finding of a home or job for someone"
+  ],
+  "retired": []
+}

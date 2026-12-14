@@ -1,0 +1,58 @@
+{
+  "en": "substance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular kind of matter with uniform properties",
+      "example_en": "The mysterious white substance found at the scene was sent to the laboratory for analysis.",
+      "tr": {
+        "fr": {
+          "word": "substance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Substanz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sustancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sostanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "substância",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вещество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पदार्थ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the real physical matter of which a person or thing consists"
+  ],
+  "retired": []
+}

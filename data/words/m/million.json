@@ -1,0 +1,58 @@
+{
+  "en": "million",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of a thousand and a thousand",
+      "example_en": "One million is the number equivalent to the product of a thousand and a thousand.",
+      "tr": {
+        "fr": {
+          "word": "million",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Million",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "millón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "milione",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "milhão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "миллион",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مليون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दस लाख",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "1,000,000"
+  ],
+  "retired": []
+}

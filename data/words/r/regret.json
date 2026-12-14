@@ -1,0 +1,56 @@
+{
+  "en": "regret",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of sadness, repentance, or disappointment over an occurrence or something done or not done",
+      "example_en": "The deep regret was a feeling of sadness following hasty decision making mistake.",
+      "tr": {
+        "fr": {
+          "word": "regret",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bedauern",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arrepentimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rimpianto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arrependimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сожаление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ندم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पछतावा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

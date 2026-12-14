@@ -1,0 +1,58 @@
+{
+  "en": "remedy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A medicine or treatment for a disease or injury",
+      "example_en": "The herbal remedy was a medicine for disease providing natural healing alternative treatment.",
+      "tr": {
+        "fr": {
+          "word": "remède",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heilmittel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "remedio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rimedio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "remédio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лекарство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a means of counteracting or eliminating something undesirable"
+  ],
+  "retired": []
+}

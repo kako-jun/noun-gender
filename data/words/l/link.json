@@ -1,0 +1,58 @@
+{
+  "en": "link",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A relationship between two things or situations",
+      "example_en": "The helpful website link provided immediate convenient access to numerous valuable educational resources and materials.",
+      "tr": {
+        "fr": {
+          "word": "lien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbindung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enlace",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "collegamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ligação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "связь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رابط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लिंक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a ring or loop in a chain"
+  ],
+  "retired": []
+}

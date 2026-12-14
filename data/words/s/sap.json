@@ -1,0 +1,59 @@
+{
+  "en": "sap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fluid in plants that circulates through the vascular system",
+      "example_en": "The maple sap was the fluid in plants that circulated producing delicious natural syrup.",
+      "tr": {
+        "fr": {
+          "word": "sève",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Saft",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "savia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "linfa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "seiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عصارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "vigor or energy",
+    "a foolish person"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "influenza",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A highly contagious viral infection of the respiratory tract causing fever, aches, and severe weakness",
+      "example_en": "The seasonal influenza outbreak closed schools throughout the district for two weeks in January.",
+      "tr": {
+        "fr": {
+          "word": "grippe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grippe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gripe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "influenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gripe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грипп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنفلونزا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इन्फ्लूएंजा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

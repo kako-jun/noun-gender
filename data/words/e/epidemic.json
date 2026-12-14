@@ -1,0 +1,56 @@
+{
+  "en": "epidemic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A widespread occurrence of an infectious disease in a community at a particular time",
+      "example_en": "The influenza epidemic spread rapidly through schools and affected thousands of students.",
+      "tr": {
+        "fr": {
+          "word": "épidémie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Epidemie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "epidemia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "epidemia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "epidemia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "эпидемия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وباء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "महामारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

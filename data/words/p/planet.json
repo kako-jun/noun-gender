@@ -1,0 +1,55 @@
+{
+  "en": "planet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A celestial body moving in elliptical orbit around a star, especially the sun, and shining by reflected light",
+      "tr": {
+        "fr": {
+          "word": "planète",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Planet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "planeta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pianeta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "planeta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "планета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كوكب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ग्रह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

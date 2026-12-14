@@ -1,0 +1,58 @@
+{
+  "en": "drive",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A trip or journey in a vehicle",
+      "example_en": "The scenic drive revealed beautiful mountain vistas along way through the countryside.",
+      "tr": {
+        "fr": {
+          "word": "trajet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fahrt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "viaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "viaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "passeio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поездка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رحلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सवारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a strong motivation or urge to achieve something"
+  ],
+  "retired": []
+}

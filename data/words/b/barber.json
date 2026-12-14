@@ -1,0 +1,56 @@
+{
+  "en": "barber",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who cuts hair, especially men's hair, as an occupation",
+      "example_en": "The experienced barber gave perfect haircuts and offered interesting conversation to all customers.",
+      "tr": {
+        "fr": {
+          "word": "barbier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Barbier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barbero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "barbiere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "barbeiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "парикмахер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حلاق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाई",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

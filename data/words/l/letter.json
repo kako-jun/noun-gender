@@ -1,0 +1,56 @@
+{
+  "en": "letter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A written, typed, or printed communication sent by mail or messenger",
+      "example_en": "The heartfelt handwritten love letter expressed his deepest feelings and emotions absolutely beautifully and sincerely.",
+      "tr": {
+        "fr": {
+          "word": "lettre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brief",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lettera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "письмо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رسالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

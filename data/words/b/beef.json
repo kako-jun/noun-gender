@@ -1,0 +1,58 @@
+{
+  "en": "beef",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The flesh of a cow, bull, or ox used as food",
+      "example_en": "The tender grass-fed beef was cooked perfectly and melted in your mouth deliciously.",
+      "tr": {
+        "fr": {
+          "word": "bœuf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rindfleisch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carne de res",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "manzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "говядина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لحم بقري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गोमांस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a complaint or grievance"
+  ],
+  "retired": []
+}

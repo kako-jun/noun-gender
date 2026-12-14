@@ -1,0 +1,55 @@
+{
+  "en": "case",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Situation",
+      "tr": {
+        "fr": {
+          "word": "cas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "caso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "случай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्थिति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

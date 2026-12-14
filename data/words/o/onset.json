@@ -1,0 +1,58 @@
+{
+  "en": "onset",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The beginning of something, especially something unpleasant",
+      "example_en": "The winter onset brought freezing temperatures suddenly to the region.",
+      "tr": {
+        "fr": {
+          "word": "début",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beginn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inicio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "início",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "начало",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بداية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुरुआत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an attack or assault"
+  ],
+  "retired": []
+}

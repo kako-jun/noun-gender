@@ -1,0 +1,56 @@
+{
+  "en": "protocol",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The official procedure or system of rules governing affairs of state or diplomatic occasions",
+      "example_en": "Diplomatic protocol strictly dictates proper etiquette for international meetings between heads of state and government officials.",
+      "tr": {
+        "fr": {
+          "word": "protocole",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Protokoll",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "protocolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "protocollo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "protocolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "протокол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بروتوكول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रोटोकॉल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

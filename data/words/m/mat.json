@@ -1,0 +1,58 @@
+{
+  "en": "mat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of coarse material placed on a floor for people to wipe their feet on",
+      "example_en": "The coarse mat at the entrance helps people wipe their muddy feet before entering the house.",
+      "tr": {
+        "fr": {
+          "word": "tapis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Matte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tappetino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tapete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "коврик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حصيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चटाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small rug"
+  ],
+  "retired": []
+}

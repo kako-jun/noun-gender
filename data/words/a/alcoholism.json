@@ -1,0 +1,58 @@
+{
+  "en": "alcoholism",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Addiction to the consumption of alcoholic liquor",
+      "example_en": "Treating alcoholism effectively requires professional intervention, ongoing support, and strong personal commitment to recovery.",
+      "tr": {
+        "fr": {
+          "word": "alcoolisme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Alkoholismus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alcoholismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alcolismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alcoolismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "алкоголизм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إدمان كحول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शराबबंदी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a chronic disease characterized by uncontrolled drinking"
+  ],
+  "retired": []
+}

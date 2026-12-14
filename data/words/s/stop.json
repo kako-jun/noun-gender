@@ -1,0 +1,58 @@
+{
+  "en": "stop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cessation of movement or operation",
+      "example_en": "The bus stop shelter protected waiting passengers from rain and harsh weather conditions.",
+      "tr": {
+        "fr": {
+          "word": "arrêt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haltestelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fermata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "остановка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توقف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पड़ाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place designated for a bus or train to halt and allow passengers to board or disembark"
+  ],
+  "retired": []
+}

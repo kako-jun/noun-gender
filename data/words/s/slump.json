@@ -1,0 +1,56 @@
+{
+  "en": "slump",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden severe or prolonged fall in the price, value, or amount of something",
+      "example_en": "The housing market slump caused property values to decline significantly over several consecutive years.",
+      "tr": {
+        "fr": {
+          "word": "effondrement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einbruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caída",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "crollo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "queda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انخفاض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गिरावट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

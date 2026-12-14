@@ -1,0 +1,56 @@
+{
+  "en": "grasshopper",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A plant-eating insect with long hind legs that are used for jumping and for producing a chirping sound",
+      "example_en": "The bright green grasshopper blended perfectly with the summer lawn grass, making it nearly invisible to predators.",
+      "tr": {
+        "fr": {
+          "word": "sauterelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heuschrecke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "saltamontes",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cavalletta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gafanhoto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кузнечик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جندب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टिड्डी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

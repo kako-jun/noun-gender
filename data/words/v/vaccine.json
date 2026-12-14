@@ -1,0 +1,55 @@
+{
+  "en": "vaccine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Medicine preventing disease",
+      "tr": {
+        "fr": {
+          "word": "vaccin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Impfstoff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vacuna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vaccino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vacina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вакцина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لقاح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टीका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

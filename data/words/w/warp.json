@@ -1,0 +1,58 @@
+{
+  "en": "warp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A distortion or bend",
+      "example_en": "The warp in the wooden boards occurred due to excessive moisture exposure during the rainy season.",
+      "tr": {
+        "fr": {
+          "word": "déformation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verformung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deformación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deformazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "distorção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "искривление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشوه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विकृति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a twisted or deformed state"
+  ],
+  "retired": []
+}

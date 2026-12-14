@@ -1,0 +1,58 @@
+{
+  "en": "four",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of two and two",
+      "example_en": "The dealer revealed the four of hearts during the final hand of poker.",
+      "tr": {
+        "fr": {
+          "word": "quatre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vier",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuatro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quattro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quatro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "четвёрка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أربعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than three"
+  ],
+  "retired": []
+}

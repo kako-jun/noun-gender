@@ -1,0 +1,58 @@
+{
+  "en": "creature",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An animal or being, especially a non-human one",
+      "example_en": "The mystical creature inhabited the depths of the ancient mysterious forest forever.",
+      "tr": {
+        "fr": {
+          "word": "créature",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschöpf",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "criatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "creatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "criatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "существо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مخلوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्राणी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person of a specified kind"
+  ],
+  "retired": []
+}

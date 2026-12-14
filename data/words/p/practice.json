@@ -1,0 +1,59 @@
+{
+  "en": "practice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The actual application or use of an idea or method",
+      "example_en": "The medical practice was the actual application of ideas requiring continuous education and updates.",
+      "tr": {
+        "fr": {
+          "word": "pratique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Praxis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "práctica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pratica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prática",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "практика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممارسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभ्यास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "repeated exercise to improve skill",
+    "a business providing professional services"
+  ],
+  "retired": []
+}

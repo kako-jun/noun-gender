@@ -1,0 +1,58 @@
+{
+  "en": "flop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A total failure",
+      "example_en": "The expensive movie flop disappointed critics, audiences, and studio executives alike completely.",
+      "tr": {
+        "fr": {
+          "word": "échec",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Misserfolg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fracaso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fiasco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fracasso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "провал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فشل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "असफलता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a heavy, loose, and ungainly movement or sound"
+  ],
+  "retired": []
+}

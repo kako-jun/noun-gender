@@ -1,0 +1,55 @@
+{
+  "en": "watermelon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Large green fruit",
+      "tr": {
+        "fr": {
+          "word": "pastèque",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wassermelone",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sandía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anguria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "melancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "арбуз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطيخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तरबूज़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

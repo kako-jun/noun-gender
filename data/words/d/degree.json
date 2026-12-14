@@ -1,0 +1,58 @@
+{
+  "en": "degree",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The amount, level, or extent to which something happens or is present",
+      "example_en": "The master's degree opened many career advancement opportunities widely for the graduate.",
+      "tr": {
+        "fr": {
+          "word": "diplôme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grad",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "grado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "степень",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "درجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डिग्री",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an academic award"
+  ],
+  "retired": []
+}

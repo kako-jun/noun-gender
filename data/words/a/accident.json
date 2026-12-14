@@ -1,0 +1,56 @@
+{
+  "en": "accident",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An unfortunate incident that happens unexpectedly and unintentionally, typically resulting in damage or injury",
+      "example_en": "The highway accident caused significant traffic delays during the morning rush hour.",
+      "tr": {
+        "fr": {
+          "word": "accident",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unfall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "accidente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incidente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acidente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "авария",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حادث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुर्घटना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

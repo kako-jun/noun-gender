@@ -1,0 +1,58 @@
+{
+  "en": "slack",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of a rope or line that is not held taut",
+      "example_en": "The rope had too much slack and needed to be tightened for proper safety.",
+      "tr": {
+        "fr": {
+          "word": "mou",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Durchhang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "holgura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lasco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "folga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слабина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تراخٍ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ढीलापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a spell of inactivity or laziness"
+  ],
+  "retired": []
+}

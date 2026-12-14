@@ -1,0 +1,58 @@
+{
+  "en": "stoop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A porch with steps in front of a house or other building",
+      "example_en": "The front stoop of the brownstone building served as a neighborhood gathering place in summer.",
+      "tr": {
+        "fr": {
+          "word": "perron",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Veranda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "porche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "veranda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "varanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крыльцо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شرفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बरामदा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a forward inclination of the head and shoulders"
+  ],
+  "retired": []
+}

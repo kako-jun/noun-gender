@@ -1,0 +1,58 @@
+{
+  "en": "crawl",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of moving forward on hands and knees",
+      "example_en": "The baby's first crawl excited the proud parents immensely and brought tears.",
+      "tr": {
+        "fr": {
+          "word": "rampement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kriechen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gateo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "strisciamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rastejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ползание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زحف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेंगने की क्रिया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a slow rate of movement"
+  ],
+  "retired": []
+}

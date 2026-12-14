@@ -1,0 +1,58 @@
+{
+  "en": "baby",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very young child, especially one newly or recently born",
+      "example_en": "The newborn baby weighed exactly seven pounds and had bright blue eyes and blonde hair.",
+      "tr": {
+        "fr": {
+          "word": "bébé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Baby",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bebé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bambino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bebê",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "младенец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رضيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बच्चा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a young animal"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "sun",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The star around which the earth orbits",
+      "example_en": "The bright morning sun rose over the horizon painting the sky in shades of orange and pink.",
+      "tr": {
+        "fr": {
+          "word": "soleil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sonne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sole",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "солнце",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شمس",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूर्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the light or warmth received from the earth's sun"
+  ],
+  "retired": []
+}

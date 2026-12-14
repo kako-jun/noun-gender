@@ -1,0 +1,55 @@
+{
+  "en": "eggplant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Purple vegetable with soft flesh",
+      "tr": {
+        "fr": {
+          "word": "aubergine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aubergine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "berenjena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "melanzana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "berinjela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "баклажан",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "باذنجان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बैंगन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

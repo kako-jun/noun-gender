@@ -1,0 +1,56 @@
+{
+  "en": "apartment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A suite of rooms forming one residence, typically on one floor of a building",
+      "example_en": "The spacious downtown apartment features stunning panoramic views of the city skyline and harbor.",
+      "tr": {
+        "fr": {
+          "word": "appartement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wohnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apartamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "appartamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "apartamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "квартира",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपार्टमेंट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

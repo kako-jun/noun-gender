@@ -1,0 +1,56 @@
+{
+  "en": "apostrophe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A punctuation mark used to indicate possession or the omission of letters or numbers",
+      "example_en": "Remember to include an apostrophe when writing possessive nouns in formal English grammar.",
+      "tr": {
+        "fr": {
+          "word": "apostrophe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Apostroph",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apóstrofo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "apostrofo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "apóstrofo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "апостроф",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فاصلة عليا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विस्मयादिबोधक चिह्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

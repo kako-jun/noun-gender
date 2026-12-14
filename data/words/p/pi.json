@@ -1,0 +1,56 @@
+{
+  "en": "pi",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The mathematical constant approximately equal to 3.14159, representing the ratio of a circle's circumference to its diameter",
+      "example_en": "The mathematical pi was the constant approximately equal to the ratio of circle's circumference.",
+      "tr": {
+        "fr": {
+          "word": "pi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pi",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pi greco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пи",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "باي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाई",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

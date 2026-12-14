@@ -1,0 +1,58 @@
+{
+  "en": "royalty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "People of royal blood or status",
+      "example_en": "European royalty gathered at the palace for the grand wedding celebration attended by thousands of guests.",
+      "tr": {
+        "fr": {
+          "word": "royauté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Königtum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "realeza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "regalità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "realeza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "королевская власть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملكية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजघराना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sum paid to a patentee for the use of a patent or to an author or composer"
+  ],
+  "retired": []
+}

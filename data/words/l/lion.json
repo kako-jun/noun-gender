@@ -1,0 +1,56 @@
+{
+  "en": "lion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large tawny-colored cat that lives in prides, primarily found in Africa, known as the king of beasts",
+      "example_en": "The African lion pride hunts cooperatively for large prey across the savanna grasslands.",
+      "tr": {
+        "fr": {
+          "word": "lion",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Löwe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "león",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "leone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "leão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лев",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शेर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

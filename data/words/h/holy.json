@@ -1,0 +1,58 @@
+{
+  "en": "holy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something dedicated to religious use or considered sacred",
+      "example_en": "Devout pilgrims visited the holy sites seeking spiritual enlightenment, blessing, and religious inspiration.",
+      "tr": {
+        "fr": {
+          "word": "saint",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heilige",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "santidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "santità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "santo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "святость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قديس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तीर्थस्थान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "associated with God or divine power"
+  ],
+  "retired": []
+}

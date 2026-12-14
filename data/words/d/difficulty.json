@@ -1,0 +1,58 @@
+{
+  "en": "difficulty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or condition of being difficult",
+      "example_en": "The math difficulty challenged even advanced students significantly in the course.",
+      "tr": {
+        "fr": {
+          "word": "difficulté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwierigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dificultad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "difficoltà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dificuldade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "трудность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صعوبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कठिनाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a problem or obstacle"
+  ],
+  "retired": []
+}

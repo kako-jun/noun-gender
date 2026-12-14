@@ -1,0 +1,56 @@
+{
+  "en": "farmer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who owns or manages a farm",
+      "example_en": "The hardworking farmer tended crops from dawn until dusk throughout the growing season.",
+      "tr": {
+        "fr": {
+          "word": "agriculteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bauer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agricultor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contadino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fazendeiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фермер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مزارع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किसान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

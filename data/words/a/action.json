@@ -1,0 +1,56 @@
+{
+  "en": "action",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fact or process of doing something to achieve a particular purpose",
+      "example_en": "Immediate action was necessary to prevent the situation from escalating into a full crisis.",
+      "tr": {
+        "fr": {
+          "word": "action",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Handlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "azione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "действие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्रवाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

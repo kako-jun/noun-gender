@@ -1,0 +1,58 @@
+{
+  "en": "dream",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A series of thoughts, images, and sensations occurring during sleep",
+      "example_en": "A childhood dream became a successful adult career eventually through hard work.",
+      "tr": {
+        "fr": {
+          "word": "rêve",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Traum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sueño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sogno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sonho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мечта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حلم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सपना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a cherished aspiration"
+  ],
+  "retired": []
+}

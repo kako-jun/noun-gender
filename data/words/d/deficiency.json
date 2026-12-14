@@ -1,0 +1,58 @@
+{
+  "en": "deficiency",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A lack or shortage of something essential or required",
+      "example_en": "The vitamin deficiency gradually caused serious health problems over time without treatment.",
+      "tr": {
+        "fr": {
+          "word": "carence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mangel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deficiencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deficiência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "недостаток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an inadequacy or failing"
+  ],
+  "retired": []
+}

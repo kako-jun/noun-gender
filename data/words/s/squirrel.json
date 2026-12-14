@@ -1,0 +1,56 @@
+{
+  "en": "squirrel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An agile tree-dwelling rodent with a bushy tail, typically feeding on nuts and seeds",
+      "example_en": "The busy squirrel gathered and stored acorns in preparation for the long cold winter ahead.",
+      "tr": {
+        "fr": {
+          "word": "écureuil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eichhörnchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ardilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scoiattolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esquilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "белка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سنجاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गिलहरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

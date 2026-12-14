@@ -1,0 +1,58 @@
+{
+  "en": "mine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An excavation in the earth for extracting coal, metal ores, or minerals",
+      "example_en": "The abandoned copper mine became a habitat for endangered bat species after operations ceased.",
+      "tr": {
+        "fr": {
+          "word": "mine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bergwerk",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "miniera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шахта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منجم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खदान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an abundant source of something"
+  ],
+  "retired": []
+}

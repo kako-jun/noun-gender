@@ -1,0 +1,58 @@
+{
+  "en": "lap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The flat area between the waist and knees of a seated person",
+      "example_en": "The exciting final lap of the championship race ultimately determined the winner in dramatic fashion.",
+      "tr": {
+        "fr": {
+          "word": "tour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schoß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "regazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grembo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "круг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حضن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गोद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one circuit of a racetrack"
+  ],
+  "retired": []
+}

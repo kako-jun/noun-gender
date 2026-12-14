@@ -1,0 +1,58 @@
+{
+  "en": "pupil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A student in school",
+      "example_en": "The eager pupil asked thoughtful questions during science lessons, demonstrating curiosity and engagement.",
+      "tr": {
+        "fr": {
+          "word": "élève",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schüler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alumno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alunno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aluno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ученик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تلميذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छात्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the dark circular opening in center of iris of eye regulating amount of light entering"
+  ],
+  "retired": []
+}

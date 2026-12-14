@@ -1,0 +1,56 @@
+{
+  "en": "office",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A room or building where business or professional duties are carried out",
+      "example_en": "The corner office overlooked busy city streets from high above.",
+      "tr": {
+        "fr": {
+          "word": "bureau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Büro",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oficina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ufficio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escritório",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "офис",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكتب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यालय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "creation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of bringing something into existence",
+      "example_en": "The artistic creation inspired countless visitors at the museum with its beauty.",
+      "tr": {
+        "fr": {
+          "word": "création",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schöpfung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "creación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "creazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "criação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "творение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خلق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सृष्टि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that has been made"
+  ],
+  "retired": []
+}

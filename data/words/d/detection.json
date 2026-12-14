@@ -1,0 +1,58 @@
+{
+  "en": "detection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of identifying the presence of something concealed",
+      "example_en": "Early cancer detection significantly improves treatment outcomes for patients according to studies.",
+      "tr": {
+        "fr": {
+          "word": "détection",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erkennung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "detección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rilevamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "detecção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обнаружение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كشف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पता लगाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "discovery"
+  ],
+  "retired": []
+}

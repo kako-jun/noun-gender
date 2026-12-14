@@ -1,0 +1,59 @@
+{
+  "en": "russian",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Russian",
+      "gloss_en": "A native or inhabitant of Russia",
+      "example_en": "The native Russian was an inhabitant of Russia teaching language classes fluently every day.",
+      "tr": {
+        "fr": {
+          "word": "Russe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Russe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ruso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "russo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "russo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "русский",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "روسي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रूसी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the East Slavic language spoken in Russia"
+  ],
+  "retired": []
+}

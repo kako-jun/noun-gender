@@ -1,0 +1,56 @@
+{
+  "en": "half-life",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time taken for the radioactivity of a specified isotope to fall to half its original value",
+      "example_en": "The radioactive half-life of carbon-14 enables archaeologists to accurately date ancient artifacts and historical fossils reliably.",
+      "tr": {
+        "fr": {
+          "word": "demi-vie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Halbwertszeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vida media",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "emivita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "meia-vida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "период полураспада",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نصف عمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अर्ध-जीवन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

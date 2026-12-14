@@ -1,0 +1,58 @@
+{
+  "en": "inventor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who creates or designs something that has never been made before",
+      "example_en": "The brilliant inventor held dozens of patents for innovative technologies in electronics and engineering.",
+      "tr": {
+        "fr": {
+          "word": "inventeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erfinder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inventor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inventore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inventor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изобретатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مخترع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आविष्कारक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one who devises new processes"
+  ],
+  "retired": []
+}

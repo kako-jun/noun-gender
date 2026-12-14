@@ -1,0 +1,56 @@
+{
+  "en": "supervisor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who supervises a person or an activity",
+      "example_en": "The factory supervisor monitored production quality and managed a team of twenty assembly line workers.",
+      "tr": {
+        "fr": {
+          "word": "superviseur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorgesetzter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "supervisor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "supervisore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "supervisor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "супервайзер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشرف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्यवेक्षक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

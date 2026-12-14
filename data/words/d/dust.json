@@ -1,0 +1,58 @@
+{
+  "en": "dust",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fine dry powder consisting of tiny particles of earth or waste matter",
+      "example_en": "Thick dust covered abandoned furniture completely over years in the attic.",
+      "tr": {
+        "fr": {
+          "word": "poussière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Staub",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "polvo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "polvere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "poeira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пыль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غبار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धूल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the remains of the dead"
+  ],
+  "retired": []
+}

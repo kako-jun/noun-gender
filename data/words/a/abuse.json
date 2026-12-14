@@ -1,0 +1,58 @@
+{
+  "en": "abuse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The improper use of something",
+      "example_en": "Substance abuse remains a serious public health crisis affecting millions of families.",
+      "tr": {
+        "fr": {
+          "word": "abus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Missbrauch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abuso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abuso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abuso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "злоупотребление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إساءة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुरुपयोग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "cruel and violent treatment of a person or animal"
+  ],
+  "retired": []
+}

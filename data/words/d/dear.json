@@ -1,0 +1,59 @@
+{
+  "en": "dear",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A beloved or cherished person",
+      "example_en": "My dear grandmother shared wonderful wisdom stories with us every evening happily.",
+      "tr": {
+        "fr": {
+          "word": "cher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Liebling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "querido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "caro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "querido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дорогой",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عزيز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रिय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "someone regarded with affection",
+    "an endearing form of address"
+  ],
+  "retired": []
+}

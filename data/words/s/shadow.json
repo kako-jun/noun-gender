@@ -1,0 +1,56 @@
+{
+  "en": "shadow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dark area or shape produced by a body coming between rays of light and a surface",
+      "example_en": "The shadow of the tall building covered the entire street during late afternoon hours.",
+      "tr": {
+        "fr": {
+          "word": "ombre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schatten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sombra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ombra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sombra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тень",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ظل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परछाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

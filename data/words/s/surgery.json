@@ -1,0 +1,58 @@
+{
+  "en": "surgery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of medical practice that treats injuries, diseases, and deformities by manual and instrumental operations",
+      "example_en": "The emergency surgery lasted for eight hours as doctors worked to repair the extensive injuries.",
+      "tr": {
+        "fr": {
+          "word": "chirurgie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Operation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cirugía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chirurgia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cirurgia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "операция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جراحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शल्य चिकित्सा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place where a doctor or dentist treats patients"
+  ],
+  "retired": []
+}

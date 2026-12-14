@@ -1,0 +1,56 @@
+{
+  "en": "email",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Messages distributed by electronic means from one computer user to one or more recipients via a network",
+      "example_en": "The urgent email required an immediate response from the department head.",
+      "tr": {
+        "fr": {
+          "word": "courriel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "E-Mail",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "correo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "email",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "email",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "электронная почта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بريد إلكتروني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ईमेल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

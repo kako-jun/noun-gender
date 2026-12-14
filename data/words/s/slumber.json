@@ -1,0 +1,56 @@
+{
+  "en": "slumber",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sleep, especially of a specified duration or type",
+      "example_en": "The peaceful slumber was interrupted by loud noises from construction work next door.",
+      "tr": {
+        "fr": {
+          "word": "sommeil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlummer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sueño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sonno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дрёма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غفوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निद्रा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

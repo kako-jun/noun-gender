@@ -1,0 +1,56 @@
+{
+  "en": "entity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing with distinct and independent existence",
+      "example_en": "The corporation established a separate legal entity to manage international operations independently.",
+      "tr": {
+        "fr": {
+          "word": "entité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "entidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "entità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "entidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сущность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كيان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इकाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

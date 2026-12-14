@@ -1,0 +1,58 @@
+{
+  "en": "dwarf",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A member of a mythical race of short, stocky humanlike creatures",
+      "example_en": "In fantasy literature, the dwarf character is typically portrayed as a skilled warrior and miner.",
+      "tr": {
+        "fr": {
+          "word": "nain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zwerg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "карлик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قزم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बौना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an unusually small person"
+  ],
+  "retired": []
+}

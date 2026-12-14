@@ -1,0 +1,56 @@
+{
+  "en": "cop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A police officer who enforces law and maintains public order",
+      "example_en": "The neighborhood cop knew all the local residents personally by name.",
+      "tr": {
+        "fr": {
+          "word": "flic",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Polizist",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "policía",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "poliziotto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "policial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полицейский",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شرطي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुलिसकर्मी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "graze",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A slight injury where the skin is scraped",
+      "example_en": "The minor graze on her elbow healed quickly after she applied antiseptic ointment and covered it with protective bandaging.",
+      "tr": {
+        "fr": {
+          "word": "écorchure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weide",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pasto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pascolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arranhão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выпас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खरोंच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of feeding on growing grass"
+  ],
+  "retired": []
+}

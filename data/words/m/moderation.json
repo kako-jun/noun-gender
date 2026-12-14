@@ -1,0 +1,58 @@
+{
+  "en": "moderation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The avoidance of excess or extremes",
+      "example_en": "Practicing moderation in alcohol consumption consistently prevented serious health problems and dangerous addiction.",
+      "tr": {
+        "fr": {
+          "word": "modération",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mäßigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "moderación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "moderazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "moderação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "умеренность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اعتدال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संयम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of moderating"
+  ],
+  "retired": []
+}

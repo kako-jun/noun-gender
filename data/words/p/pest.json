@@ -1,0 +1,56 @@
+{
+  "en": "pest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A destructive insect or animal that attacks crops, food, livestock, or property",
+      "example_en": "The destructive pest was an insect that attacked crops and damaged vegetables severely.",
+      "tr": {
+        "fr": {
+          "word": "nuisible",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schädling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plaga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parassita",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "praga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вредитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "آفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कीट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

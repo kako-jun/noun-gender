@@ -1,0 +1,58 @@
+{
+  "en": "art",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The expression or application of human creative skill and imagination, typically in visual form",
+      "example_en": "The museum's extraordinary collection of art includes masterpieces from every major historical period.",
+      "tr": {
+        "fr": {
+          "word": "art",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kunst",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "искусство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कला",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "works produced by such skill"
+  ],
+  "retired": []
+}

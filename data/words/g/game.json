@@ -1,0 +1,56 @@
+{
+  "en": "game",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A form of play or sport, especially a competitive one played according to rules and decided by skill, strength, or luck",
+      "example_en": "The intense chess game required strategic thinking, patience, and careful planning from both players.",
+      "tr": {
+        "fr": {
+          "word": "jeu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spiel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "juego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gioco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "игра",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لعبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

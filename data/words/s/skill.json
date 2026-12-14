@@ -1,0 +1,58 @@
+{
+  "en": "skill",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ability to do something well",
+      "example_en": "The technical skill required to perform brain surgery takes many years of training and practice.",
+      "tr": {
+        "fr": {
+          "word": "compétence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fähigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "habilidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abilità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "habilidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "навык",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कौशल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "expertise"
+  ],
+  "retired": []
+}

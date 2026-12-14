@@ -1,0 +1,55 @@
+{
+  "en": "woman",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An adult female human being",
+      "tr": {
+        "fr": {
+          "word": "femme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frau",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mujer",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "donna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mulher",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "женщина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "امرأة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "महिला",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "earring",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Piece of jewelry worn on the ear",
+      "tr": {
+        "fr": {
+          "word": "boucle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ohrring",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orecchino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "brinco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "серьга",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कर्णफूल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

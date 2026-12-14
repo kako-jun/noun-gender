@@ -1,0 +1,58 @@
+{
+  "en": "deal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An agreement entered into by two or more parties for mutual benefit",
+      "example_en": "The business deal created very profitable partnership opportunities together for both companies.",
+      "tr": {
+        "fr": {
+          "word": "accord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abkommen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сделка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صفقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सौदा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a particular arrangement"
+  ],
+  "retired": []
+}

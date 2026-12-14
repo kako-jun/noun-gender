@@ -1,0 +1,58 @@
+{
+  "en": "bathe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Wash by immersing one's body in water",
+      "example_en": "An evening bathe in the ocean refreshes tired swimmers after a long hot day.",
+      "tr": {
+        "fr": {
+          "word": "bain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Baden",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "baño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bagno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "banho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "купание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استحمام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्नान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the act of swimming or washing in open water"
+  ],
+  "retired": []
+}

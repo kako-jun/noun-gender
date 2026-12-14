@@ -1,0 +1,58 @@
+{
+  "en": "stage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A point, period, or step in a process or development",
+      "example_en": "The theatrical stage was set with elaborate scenery and props for the evening's dramatic performance.",
+      "tr": {
+        "fr": {
+          "word": "étape",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bühne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escenario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fase",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "palco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сцена",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرحلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a raised floor or platform on which actors, entertainers, or speakers perform"
+  ],
+  "retired": []
+}

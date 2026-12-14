@@ -1,0 +1,58 @@
+{
+  "en": "termination",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of terminating something or the fact of being terminated",
+      "example_en": "The employment termination was handled professionally with proper notice and severance compensation provided.",
+      "tr": {
+        "fr": {
+          "word": "résiliation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beendigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "terminación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cessazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rescisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прекращение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنهاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समाप्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an ending or result of a specified kind"
+  ],
+  "retired": []
+}

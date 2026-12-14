@@ -1,0 +1,58 @@
+{
+  "en": "sovereignty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Supreme power or authority",
+      "example_en": "The nation fiercely defended its sovereignty against any interference in domestic affairs by foreign powers.",
+      "tr": {
+        "fr": {
+          "word": "souveraineté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Souveränität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "soberanía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sovranità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "soberania",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "суверенитет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संप्रभुता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the authority of a state to govern itself"
+  ],
+  "retired": []
+}

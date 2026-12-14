@@ -1,0 +1,58 @@
+{
+  "en": "roman",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A citizen or soldier of the ancient republic or empire centered in Italy",
+      "example_en": "The ancient Roman aqueduct system demonstrated remarkable engineering skill that modern architects still study and admire today.",
+      "tr": {
+        "fr": {
+          "word": "Romain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Römer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "romano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "romano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "romano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "римлянин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "روماني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रोमन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person from the historical city that was capital of this civilization"
+  ],
+  "retired": []
+}

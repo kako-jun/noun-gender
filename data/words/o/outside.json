@@ -1,0 +1,58 @@
+{
+  "en": "outside",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The external side or surface of something",
+      "example_en": "The cold outside required heavy winter clothing for any activities.",
+      "tr": {
+        "fr": {
+          "word": "extérieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Außenseite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "exterior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esterno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exterior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "снаружи",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خارج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाहर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the area beyond the confines of something"
+  ],
+  "retired": []
+}

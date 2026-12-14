@@ -1,0 +1,58 @@
+{
+  "en": "dope",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A drug taken illegally for recreational purposes",
+      "example_en": "The police raid uncovered an illegal dope operation successfully in the building.",
+      "tr": {
+        "fr": {
+          "word": "drogue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Droge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "droga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "droga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "droga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наркотик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مخدر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नशीली दवा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an illegal performance-enhancing substance"
+  ],
+  "retired": []
+}

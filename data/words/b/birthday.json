@@ -1,0 +1,58 @@
+{
+  "en": "birthday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The anniversary of the day on which a person was born",
+      "example_en": "The surprise birthday party completely shocked the guest of honor who suspected nothing.",
+      "tr": {
+        "fr": {
+          "word": "anniversaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geburtstag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cumpleaños",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "compleanno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aniversário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "день рождения",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عيد ميلاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जन्मदिन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the day of one's birth"
+  ],
+  "retired": []
+}

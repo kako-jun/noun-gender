@@ -1,0 +1,58 @@
+{
+  "en": "cover",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something laid over an object to protect or conceal it",
+      "example_en": "The waterproof cover protected outdoor furniture from rain and weather damage effectively.",
+      "tr": {
+        "fr": {
+          "word": "couverture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abdeckung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cubierta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "copertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cobertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "покрытие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غطاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "shelter or protection from danger"
+  ],
+  "retired": []
+}

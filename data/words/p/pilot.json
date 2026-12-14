@@ -1,0 +1,56 @@
+{
+  "en": "pilot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who operates the controls of an aircraft or spacecraft during flight",
+      "example_en": "The airline pilot was a person who operated the controls of aircraft during the flight.",
+      "tr": {
+        "fr": {
+          "word": "pilote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pilot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "piloto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pilota",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "piloto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пилот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طيار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पायलट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "disapproval",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Possession or expression of an unfavorable opinion",
+      "example_en": "Parental disapproval changed the teenager's behavior patterns significantly over time for better.",
+      "tr": {
+        "fr": {
+          "word": "désapprobation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Missbilligung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desaprobación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disapprovazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desaprovação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "неодобрение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استياء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अस्वीकृति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "condemnation or censure"
+  ],
+  "retired": []
+}

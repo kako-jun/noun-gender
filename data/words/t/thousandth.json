@@ -1,0 +1,56 @@
+{
+  "en": "thousandth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Ordinal number for 1000",
+      "example_en": "She celebrated being the one thousandth customer to receive a special prize.",
+      "tr": {
+        "fr": {
+          "word": "millième",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tausendstel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "milésimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "millesimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "milésimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тысячная",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جزء ألفي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हजारवां",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

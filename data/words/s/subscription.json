@@ -1,0 +1,58 @@
+{
+  "en": "subscription",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of making or agreeing to make an advance payment in order to receive or participate in something",
+      "example_en": "The annual magazine subscription provided twelve issues delivered directly to the home address monthly.",
+      "tr": {
+        "fr": {
+          "word": "abonnement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abonnement",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suscripción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abbonamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assinatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подписка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اشتراك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सदस्यता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a payment for consecutive issues of a newspaper or magazine"
+  ],
+  "retired": []
+}

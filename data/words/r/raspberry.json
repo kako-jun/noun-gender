@@ -1,0 +1,56 @@
+{
+  "en": "raspberry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An edible soft fruit related to blackberry, consisting of cluster of reddish-pink drupelets",
+      "example_en": "Fresh raspberry added sweetness to summer dessert platters and fruit salad combinations.",
+      "tr": {
+        "fr": {
+          "word": "framboise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Himbeere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "frambuesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lampone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "framboesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "малина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रसभरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

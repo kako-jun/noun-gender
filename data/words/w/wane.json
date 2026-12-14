@@ -1,0 +1,58 @@
+{
+  "en": "wane",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A gradual decrease or decline",
+      "example_en": "The wane of public interest in the scandal became evident as news coverage decreased steadily.",
+      "tr": {
+        "fr": {
+          "word": "déclin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwinden",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mengua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "declino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "declínio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "убывание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تناقص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ह्रास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the phase of the moon when it appears to shrink"
+  ],
+  "retired": []
+}

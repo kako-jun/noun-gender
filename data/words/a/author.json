@@ -1,0 +1,58 @@
+{
+  "en": "author",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A writer of a book, article, or report",
+      "example_en": "The bestselling author signed copies of her latest mystery novel at the bookstore yesterday.",
+      "tr": {
+        "fr": {
+          "word": "auteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Autor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "autor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "autore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "autor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "автор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مؤلف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लेखक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an originator or creator of something"
+  ],
+  "retired": []
+}

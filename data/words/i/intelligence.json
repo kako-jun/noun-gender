@@ -1,0 +1,56 @@
+{
+  "en": "intelligence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ability to acquire and apply knowledge and skills",
+      "example_en": "Artificial intelligence technology is transforming industries and changing how people work daily.",
+      "tr": {
+        "fr": {
+          "word": "intelligence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Intelligenz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inteligencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intelligenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inteligência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "интеллект",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذكاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बुद्धि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

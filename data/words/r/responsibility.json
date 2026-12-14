@@ -1,0 +1,58 @@
+{
+  "en": "responsibility",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or fact of having a duty to deal with something",
+      "example_en": "The parental responsibility was the state of having duty requiring constant vigilant attention.",
+      "tr": {
+        "fr": {
+          "word": "responsabilité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verantwortung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "responsabilidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "responsabilità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "responsabilidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ответственность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسؤولية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जिम्मेदारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the opportunity or ability to act independently"
+  ],
+  "retired": []
+}

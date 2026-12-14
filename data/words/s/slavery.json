@@ -1,0 +1,58 @@
+{
+  "en": "slavery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being a slave",
+      "example_en": "The abolition of slavery marked a turning point in the nation's history and moral development.",
+      "tr": {
+        "fr": {
+          "word": "esclavage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sklaverei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esclavitud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "schiavitù",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escravidão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рабство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عبودية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दासता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the practice or system of owning slaves"
+  ],
+  "retired": []
+}

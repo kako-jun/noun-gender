@@ -1,0 +1,58 @@
+{
+  "en": "lesson",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A period of learning or teaching",
+      "example_en": "The weekly piano lesson with the experienced teacher steadily improved her musical technique and precise timing.",
+      "tr": {
+        "fr": {
+          "word": "leçon",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lektion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "урок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "درس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सबक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an experience that teaches something"
+  ],
+  "retired": []
+}

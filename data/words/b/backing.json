@@ -1,0 +1,58 @@
+{
+  "en": "backing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Help or support",
+      "example_en": "Strong financial backing from investors enabled the startup company to launch successfully.",
+      "tr": {
+        "fr": {
+          "word": "soutien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unterstützung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "respaldo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sostegno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "apoio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поддержка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دعم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समर्थन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a layer of material forming the back of something"
+  ],
+  "retired": []
+}

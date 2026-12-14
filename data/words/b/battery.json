@@ -1,0 +1,58 @@
+{
+  "en": "battery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A container consisting of one or more cells carrying an electric charge",
+      "example_en": "The rechargeable battery provides reliable power for the emergency flashlight during blackouts.",
+      "tr": {
+        "fr": {
+          "word": "batterie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Batterie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "batería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "batteria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bateria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "батарея",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطارية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बैटरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of unlawful physical violence on a person"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "peep",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A quick or furtive look",
+      "example_en": "The furtive peep around the corner revealed the hidden location of the treasure.",
+      "tr": {
+        "fr": {
+          "word": "coup d'œil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blick",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ojeada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sguardo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espreitadela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подглядывание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نظرة خلسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झलक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the high-pitched sound made by young birds"
+  ],
+  "retired": []
+}

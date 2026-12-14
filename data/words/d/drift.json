@@ -1,0 +1,58 @@
+{
+  "en": "drift",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A slow movement caused by current",
+      "example_en": "The continental drift over millions of years has dramatically reshaped Earth's geographical landscape and climate.",
+      "tr": {
+        "fr": {
+          "word": "dérive",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drift",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deriva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deriva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deriva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дрейф",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انجراف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बहाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a gradual deviation from a course"
+  ],
+  "retired": []
+}

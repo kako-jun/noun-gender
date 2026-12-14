@@ -1,0 +1,56 @@
+{
+  "en": "falcon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A diurnal bird of prey with long pointed wings and a notched beak, typically catching prey by diving on it from above",
+      "example_en": "The peregrine falcon dove at incredible speeds to capture prey in mid-flight.",
+      "tr": {
+        "fr": {
+          "word": "faucon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Falke",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "halcón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "falco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "falcão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сокол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صقر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

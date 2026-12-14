@@ -1,0 +1,56 @@
+{
+  "en": "mortgage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A legal agreement by which a bank lends money in exchange for ownership of property",
+      "example_en": "The home mortgage application required proof of steady income and excellent credit history.",
+      "tr": {
+        "fr": {
+          "word": "hypothèque",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hypothek",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hipoteca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mutuo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hipoteca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ипотека",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رهن عقاري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बंधक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

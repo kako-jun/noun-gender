@@ -1,0 +1,55 @@
+{
+  "en": "building",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Structure",
+      "tr": {
+        "fr": {
+          "word": "bâtiment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gebäude",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "edificio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "edificio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "edifício",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "здание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبنى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इमारत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

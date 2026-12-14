@@ -1,0 +1,56 @@
+{
+  "en": "auction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A public sale in which goods or property are sold to the highest bidder",
+      "example_en": "The charity auction raised over one hundred thousand dollars for local children's hospital programs.",
+      "tr": {
+        "fr": {
+          "word": "enchère",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "subasta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "asta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "leilão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аукцион",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مزاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नीलामी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

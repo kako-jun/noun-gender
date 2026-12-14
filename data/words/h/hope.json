@@ -1,0 +1,56 @@
+{
+  "en": "hope",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of expectation and desire for a certain thing to happen",
+      "example_en": "The patient's hope for recovery remained strong despite challenging medical circumstances.",
+      "tr": {
+        "fr": {
+          "word": "espoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hoffnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esperanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "speranza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esperança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "надежда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आशा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

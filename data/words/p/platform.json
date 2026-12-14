@@ -1,0 +1,58 @@
+{
+  "en": "platform",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A raised level surface on which people or things can stand",
+      "example_en": "The train platform was a raised level surface on which passengers waited for trains.",
+      "tr": {
+        "fr": {
+          "word": "plateforme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Plattform",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plataforma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piattaforma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "plataforma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "платформа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a raised structure beside railway tracks"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "barrier",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fence or other obstacle that prevents movement or access",
+      "example_en": "The language barrier made communication between the two groups extremely difficult and frustrating.",
+      "tr": {
+        "fr": {
+          "word": "barrière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Barriere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barrera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "barriera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "barreira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "барьер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حاجز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाधा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an obstacle or circumstance that keeps people apart"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "grace",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Simple elegance or refinement of movement",
+      "example_en": "The professional ballerina moved across the stage with natural grace, elegance, and precise control.",
+      "tr": {
+        "fr": {
+          "word": "grâce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anmut",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gracia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grazia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "graça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رشاقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुग्रह",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "courteous goodwill",
+    "a period allowed for payment before a debt becomes due"
+  ],
+  "retired": []
+}

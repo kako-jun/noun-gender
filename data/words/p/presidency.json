@@ -1,0 +1,58 @@
+{
+  "en": "presidency",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The office, position, or term of a president",
+      "example_en": "The historic presidency was the office and position and term of the president's power.",
+      "tr": {
+        "fr": {
+          "word": "présidence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Präsidentschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "presidencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "presidenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "presidência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "президентство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رئاسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राष्ट्रपति पद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the period during which a president holds office"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "wireless",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Without wires",
+      "tr": {
+        "fr": {
+          "word": "sans-fil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drahtlosverbindung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inalámbrico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "wireless",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sem",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "беспроводная связь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لاسلكي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेतार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

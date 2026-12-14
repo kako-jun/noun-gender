@@ -1,0 +1,56 @@
+{
+  "en": "hare",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fast-running, long-eared mammal resembling a large rabbit, with very long hind legs",
+      "example_en": "The Arctic hare changes its coat color seasonally for effective camouflage against predators.",
+      "tr": {
+        "fr": {
+          "word": "lièvre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hase",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "liebre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lepre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lebre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заяц",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرنب بري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खरगोश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

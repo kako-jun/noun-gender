@@ -1,0 +1,56 @@
+{
+  "en": "ape",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large primate that lacks a tail, including the gorilla, chimpanzee, orangutan, and gibbon",
+      "example_en": "The intelligent great ape demonstrated remarkable problem-solving abilities using simple wooden tools.",
+      "tr": {
+        "fr": {
+          "word": "singe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Menschenaffe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "simio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scimmia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "macaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обезьяна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वानर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

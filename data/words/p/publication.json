@@ -1,0 +1,58 @@
+{
+  "en": "publication",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The preparation and issuing of a book, journal, or piece of music for public sale",
+      "example_en": "The scientific publication was the preparation of a journal presenting groundbreaking research findings today.",
+      "tr": {
+        "fr": {
+          "word": "publication",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Veröffentlichung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "publicación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pubblicazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "publicação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "публикация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रकाशन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a published work"
+  ],
+  "retired": []
+}

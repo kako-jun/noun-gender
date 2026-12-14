@@ -1,0 +1,56 @@
+{
+  "en": "deadlock",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A situation in which no progress can be made because of fundamental disagreement",
+      "example_en": "The negotiation deadlock frustrated both parties equally and completely during lengthy talks.",
+      "tr": {
+        "fr": {
+          "word": "impasse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stillstand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "punto muerto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "impasse",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тупик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طريق مسدود",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गतिरोध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

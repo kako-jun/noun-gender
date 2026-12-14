@@ -1,0 +1,58 @@
+{
+  "en": "dismissal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The act of ordering or allowing someone to leave",
+      "example_en": "The unfair dismissal violated employment contract terms clearly according to labor law.",
+      "tr": {
+        "fr": {
+          "word": "licenciement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entlassung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "despido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "licenziamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "demissão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "увольнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فصل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बर्खास्तगी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "removal from employment or office"
+  ],
+  "retired": []
+}

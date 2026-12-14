@@ -1,0 +1,55 @@
+{
+  "en": "calendar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Date system",
+      "tr": {
+        "fr": {
+          "word": "calendrier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kalender",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calendario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calendario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "calendário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "календарь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقويم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कैलेंडर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

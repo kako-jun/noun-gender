@@ -1,0 +1,58 @@
+{
+  "en": "healing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of making or becoming sound or healthy again",
+      "example_en": "The healing of the broken bone proceeded normally under medical supervision and required several weeks of rest.",
+      "tr": {
+        "fr": {
+          "word": "guérison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heilung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "curación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guarigione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "исцеление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شفاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "restoration to health"
+  ],
+  "retired": []
+}

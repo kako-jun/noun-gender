@@ -1,0 +1,56 @@
+{
+  "en": "gesture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A movement of part of the body, especially a hand or head, to express an idea or meaning",
+      "example_en": "The simple hand gesture conveyed more meaning than words could possibly express in that moment.",
+      "tr": {
+        "fr": {
+          "word": "geste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жест",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيماءة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इशारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "shore",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The land along the edge of a sea, lake, or other large body of water",
+      "example_en": "Children built elaborate sandcastles along the shore while their parents relaxed under colorful beach umbrellas nearby.",
+      "tr": {
+        "fr": {
+          "word": "rivage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ufer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "orilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "praia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "берег",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شاطئ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

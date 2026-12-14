@@ -1,0 +1,56 @@
+{
+  "en": "rabbit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A burrowing gregarious plant-eating mammal with long ears, long hind legs, and short tail",
+      "example_en": "The wild rabbit multiplied rapidly in favorable environmental conditions with abundant food supply.",
+      "tr": {
+        "fr": {
+          "word": "lapin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kaninchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coniglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coelho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кролик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرنب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खरगोश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

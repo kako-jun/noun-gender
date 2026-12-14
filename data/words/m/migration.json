@@ -1,0 +1,58 @@
+{
+  "en": "migration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Seasonal movement of animals from one region to another",
+      "example_en": "Animal migration follows seasonal patterns for breeding and feeding in different geographic regions.",
+      "tr": {
+        "fr": {
+          "word": "migration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Migration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "migración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "migrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "migração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "миграция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هجرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रवास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "movement of people to a new area for settlement"
+  ],
+  "retired": []
+}

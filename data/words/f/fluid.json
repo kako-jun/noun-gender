@@ -1,0 +1,58 @@
+{
+  "en": "fluid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance that has no fixed shape and yields easily to external pressure",
+      "example_en": "The brake fluid level required immediate checking and refilling for safe vehicle operation.",
+      "tr": {
+        "fr": {
+          "word": "fluide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flüssigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fluido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fluido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fluido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жидкость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سائل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तरल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a gas or (especially) a liquid"
+  ],
+  "retired": []
+}

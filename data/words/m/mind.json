@@ -1,0 +1,58 @@
+{
+  "en": "mind",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The element of a person that enables thought, perception, and feeling",
+      "example_en": "Her exceptionally sharp analytical mind solved extremely complex mathematical problems quickly and efficiently without help.",
+      "tr": {
+        "fr": {
+          "word": "esprit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geist",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разум",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "intellect or memory"
+  ],
+  "retired": []
+}

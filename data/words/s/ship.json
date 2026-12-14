@@ -1,0 +1,56 @@
+{
+  "en": "ship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large seagoing vessel propelled by sail or power for transporting people or cargo",
+      "example_en": "The massive cargo ship transported thousands of shipping containers across the Pacific Ocean to international ports monthly.",
+      "tr": {
+        "fr": {
+          "word": "navire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schiff",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "navio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "корабль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سفينة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जहाज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

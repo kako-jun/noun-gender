@@ -1,0 +1,56 @@
+{
+  "en": "outbreak",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden occurrence or eruption of something unwelcome, especially war, disease, or unrest",
+      "example_en": "The viral outbreak required immediate quarantine and contact tracing to prevent further spread.",
+      "tr": {
+        "fr": {
+          "word": "épidémie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausbruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "brote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "epidemia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "surto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вспышка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تفش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रकोप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

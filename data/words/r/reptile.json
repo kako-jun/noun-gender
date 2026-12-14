@@ -1,0 +1,56 @@
+{
+  "en": "reptile",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cold-blooded vertebrate animal with scaly skin that typically lays soft-shelled eggs on land",
+      "example_en": "The desert reptile was a cold-blooded vertebrate animal adapted to extreme temperature conditions.",
+      "tr": {
+        "fr": {
+          "word": "reptile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reptil",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reptil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rettile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "réptil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пресмыкающееся",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زاحف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सरीसृप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

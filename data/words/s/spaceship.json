@@ -1,0 +1,56 @@
+{
+  "en": "spaceship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A spacecraft, especially one controlled by a crew",
+      "example_en": "The alien spaceship in the science fiction movie featured advanced technology beyond human understanding.",
+      "tr": {
+        "fr": {
+          "word": "vaisseau spatial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Raumschiff",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "astronave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "astronave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nave espacial",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "космический корабль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سفينة فضائية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंतरिक्ष जहाज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

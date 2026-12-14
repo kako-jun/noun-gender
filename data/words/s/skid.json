@@ -1,0 +1,58 @@
+{
+  "en": "skid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of skidding or sliding",
+      "example_en": "The tire skid marks on the wet pavement indicated the driver had braked suddenly.",
+      "tr": {
+        "fr": {
+          "word": "dérapage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schleudern",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "derrape",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "slittamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "derrapagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "занос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انزلاق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फिसलन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a runner attached to the underside of an aircraft for use when landing on snow or grass"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "limit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A point or level beyond which something does not or may not extend or pass",
+      "example_en": "The posted speed limit on the highway was designed to ensure safety for all drivers and passengers.",
+      "tr": {
+        "fr": {
+          "word": "limite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grenze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "límite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "limite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "limite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лимит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीमा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

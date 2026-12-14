@@ -1,0 +1,58 @@
+{
+  "en": "supply",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A stock or amount of something supplied or available for use",
+      "example_en": "The emergency water supply was sufficient to last the isolated community through the entire winter season.",
+      "tr": {
+        "fr": {
+          "word": "approvisionnement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorrat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suministro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fornitura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suprimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إمداد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आपूर्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of providing what is needed or wanted"
+  ],
+  "retired": []
+}

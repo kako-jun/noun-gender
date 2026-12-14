@@ -1,0 +1,55 @@
+{
+  "en": "chew",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Bite and grind with teeth",
+      "tr": {
+        "fr": {
+          "word": "mastication",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kauvorgang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "masticación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "masticazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mastigação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жевание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مضغ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चबाने की क्रिया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

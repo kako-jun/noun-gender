@@ -1,0 +1,57 @@
+{
+  "en": "february",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "February",
+      "gloss_en": "The second month of the year, in the northern hemisphere usually considered the last month of winter",
+      "example_en": "Cold February weather brought snow, ice, and freezing temperatures to northern regions.",
+      "tr": {
+        "fr": {
+          "word": "février",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Februar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "febrero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "febbraio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fevereiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "февраль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فبراير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फरवरी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "forehead",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of the face above the eyebrows",
+      "example_en": "Perspiration on his forehead revealed the intense physical exertion during the workout.",
+      "tr": {
+        "fr": {
+          "word": "front",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stirn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "frente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fronte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "testa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лоб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جبهة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माथा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

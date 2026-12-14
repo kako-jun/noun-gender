@@ -1,0 +1,56 @@
+{
+  "en": "law",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The system of rules that a particular country or community recognizes as regulating the actions of its members",
+      "example_en": "The strict anti-discrimination law effectively prevented unfair treatment in workplace hiring decisions and employee promotions.",
+      "tr": {
+        "fr": {
+          "word": "loi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gesetz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ley",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "legge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "закон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قانون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कानून",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

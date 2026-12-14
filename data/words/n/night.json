@@ -1,0 +1,58 @@
+{
+  "en": "night",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The period of darkness in each twenty-four hours",
+      "example_en": "The beautiful starry night inspired romantic evening walks through the peaceful quiet park.",
+      "tr": {
+        "fr": {
+          "word": "nuit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nacht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "noche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "notte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "noite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ночь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ليل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रात",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the time from sunset to sunrise"
+  ],
+  "retired": []
+}

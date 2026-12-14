@@ -1,0 +1,58 @@
+{
+  "en": "settlement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place, typically one that has previously been uninhabited, where people establish a community",
+      "example_en": "The early settlement relied on the river for fresh water and transportation needs.",
+      "tr": {
+        "fr": {
+          "word": "établissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Siedlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asentamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "insediamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assentamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поселение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستوطنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बस्ती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an official agreement intended to resolve a dispute"
+  ],
+  "retired": []
+}

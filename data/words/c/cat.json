@@ -1,0 +1,55 @@
+{
+  "en": "cat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Feline",
+      "tr": {
+        "fr": {
+          "word": "chat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Katze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gatto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिल्ली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

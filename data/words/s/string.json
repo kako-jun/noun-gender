@@ -1,0 +1,58 @@
+{
+  "en": "string",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Material consisting of threads of cotton, hemp, or other material twisted together to form a thin length",
+      "example_en": "The guitar string broke during the middle of the concert requiring a quick replacement.",
+      "tr": {
+        "fr": {
+          "word": "ficelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuerda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "верёвка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خيط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डोरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a piece of such material"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "faith",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Complete trust or confidence in someone or something",
+      "example_en": "Strong religious faith sustained the family through incredibly difficult and challenging times.",
+      "tr": {
+        "fr": {
+          "word": "foi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glaube",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fede",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fé",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вера",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيمان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विश्वास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "strong belief in God or in the doctrines of a religion"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "wrestling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Combat sport",
+      "tr": {
+        "fr": {
+          "word": "lutte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ringen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lucha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lotta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "luta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "борьба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصارعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुश्ती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

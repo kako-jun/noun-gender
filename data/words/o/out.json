@@ -1,0 +1,58 @@
+{
+  "en": "out",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A way of escape from a problem or dilemma",
+      "example_en": "The lawyer found an out from the difficult legal problem by discovering an obscure loophole.",
+      "tr": {
+        "fr": {
+          "word": "dehors",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausweg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fuori",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fora",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مخرج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाहर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a means of avoiding something"
+  ],
+  "retired": []
+}

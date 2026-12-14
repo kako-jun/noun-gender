@@ -1,0 +1,58 @@
+{
+  "en": "presumption",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An idea that is taken to be true on the basis of probability",
+      "example_en": "The legal presumption was an idea taken to be true on basis of probability.",
+      "tr": {
+        "fr": {
+          "word": "présomption",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vermutung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "presunción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "presunzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "presunção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предположение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "افتراض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "behavior perceived as arrogant or disrespectful"
+  ],
+  "retired": []
+}

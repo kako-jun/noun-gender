@@ -1,0 +1,57 @@
+{
+  "en": "mars",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Mars",
+      "gloss_en": "The fourth planet from the sun in the solar system, known as the Red Planet due to iron oxide on its surface",
+      "example_en": "Space exploration missions target Mars for potential human colonization in future decades.",
+      "tr": {
+        "fr": {
+          "word": "Mars",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mars",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Marte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Marte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Marte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Марс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "المريخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंगल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "tremble",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A shake or quiver",
+      "example_en": "A slight tremble in her voice revealed the anxiety she felt before delivering the important presentation.",
+      "tr": {
+        "fr": {
+          "word": "tremblement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zittern",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "temblor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tremore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tremor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дрожь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رعشة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंपन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "nervous shaking or vibration"
+  ],
+  "retired": []
+}

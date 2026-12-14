@@ -1,0 +1,56 @@
+{
+  "en": "flock",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A number of birds of one kind feeding, resting, or traveling together",
+      "example_en": "The large flock of migrating geese flew south in perfect formation during autumn.",
+      "tr": {
+        "fr": {
+          "word": "volée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwarm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bandada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stormo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bando",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стая",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झुंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

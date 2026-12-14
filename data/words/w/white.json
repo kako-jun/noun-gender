@@ -1,0 +1,59 @@
+{
+  "en": "white",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The color of fresh snow or milk",
+      "example_en": "Pure white color of fresh snow or milk symbolized peace in many cultures.",
+      "tr": {
+        "fr": {
+          "word": "blanc",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weiß",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "blanco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bianco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "branco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "белый цвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أبيض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सफेद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the lightest color",
+    "a pigment or substance of this color"
+  ],
+  "retired": []
+}

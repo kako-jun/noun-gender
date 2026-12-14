@@ -1,0 +1,58 @@
+{
+  "en": "contact",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A meeting or communication with someone",
+      "example_en": "The valuable business contact provided crucial industry insights and important professional connections.",
+      "tr": {
+        "fr": {
+          "word": "contact",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kontakt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contacto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contatto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "контакт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اتصال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संपर्क",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person one knows who may be useful"
+  ],
+  "retired": []
+}

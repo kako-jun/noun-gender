@@ -1,0 +1,58 @@
+{
+  "en": "hood",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A covering for the head and neck with an opening for the face",
+      "example_en": "The waterproof rain hood protected hikers from the downpour during the challenging mountain expedition.",
+      "tr": {
+        "fr": {
+          "word": "capuche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kapuze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "capucha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cappuccio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "capuz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "капюшон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غطاء رأس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टोपी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the hinged metal cover over an engine"
+  ],
+  "retired": []
+}

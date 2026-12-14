@@ -1,0 +1,57 @@
+{
+  "en": "bounty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something given generously",
+      "tr": {
+        "fr": {
+          "word": "récompense",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Belohnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recompensa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricompensa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dádiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "награда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكافأة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपहार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a reward paid for killing or capturing someone"
+  ],
+  "retired": []
+}

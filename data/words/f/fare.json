@@ -1,0 +1,56 @@
+{
+  "en": "fare",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The money a passenger on public transportation has to pay",
+      "example_en": "The bus fare increased significantly during peak commuting hours for urban travelers.",
+      "tr": {
+        "fr": {
+          "word": "tarif",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fahrpreis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tarifa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tariffa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tarifa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "плата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أجرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किराया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

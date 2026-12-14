@@ -1,0 +1,58 @@
+{
+  "en": "slaughterhouse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place where animals are slaughtered for food",
+      "example_en": "The modern slaughterhouse follows strict regulations to ensure humane treatment of animals throughout processing.",
+      "tr": {
+        "fr": {
+          "word": "abattoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlachthaus",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "matadero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mattatoio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "matadouro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бойня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسلخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बूचड़खाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an abattoir"
+  ],
+  "retired": []
+}

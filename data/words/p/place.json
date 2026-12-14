@@ -1,0 +1,58 @@
+{
+  "en": "place",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular position, point, or area in space",
+      "example_en": "The special place was a particular position in space that held cherished childhood memories.",
+      "tr": {
+        "fr": {
+          "word": "lieu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lugar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "luogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lugar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "место",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्थान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a location with specific characteristics"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "eye",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The organ of sight in humans and vertebrate animals",
+      "example_en": "The eagle's sharp eye detected tiny movements from hundreds of feet in the air.",
+      "tr": {
+        "fr": {
+          "word": "œil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auge",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ojo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "occhio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "olho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "глаз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عين",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंख",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

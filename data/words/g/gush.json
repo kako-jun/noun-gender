@@ -1,0 +1,58 @@
+{
+  "en": "gush",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rapid and plentiful stream or burst of something",
+      "example_en": "The powerful gush of water from the broken main flooded the entire street within just minutes of the rupture.",
+      "tr": {
+        "fr": {
+          "word": "jaillissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "chorro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zampillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jorro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدفق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फुहार",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an effusive display of sentiment or enthusiasm"
+  ],
+  "retired": []
+}

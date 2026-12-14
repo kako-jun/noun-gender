@@ -1,0 +1,58 @@
+{
+  "en": "anyone",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Any person or people",
+      "example_en": "Anyone caught cheating on the examination will face immediate suspension from the university.",
+      "tr": {
+        "fr": {
+          "word": "n'importe qui",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Person",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cualquiera",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chiunque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alguém",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "человек",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أي أحد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोई भी व्यक्ति",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "used to refer to a hypothetical person"
+  ],
+  "retired": []
+}

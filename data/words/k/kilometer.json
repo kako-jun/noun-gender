@@ -1,0 +1,56 @@
+{
+  "en": "kilometer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A metric unit of measurement equal to 1,000 meters or approximately 0.62 miles",
+      "example_en": "Marathon race distance equals exactly 42.195 kilometers of continuous running on paved roads.",
+      "tr": {
+        "fr": {
+          "word": "kilomètre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kilometer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "kilómetro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chilometro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quilômetro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "километр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كيلومتر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किलोमीटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

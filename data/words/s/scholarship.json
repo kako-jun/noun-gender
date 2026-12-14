@@ -1,0 +1,58 @@
+{
+  "en": "scholarship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Academic study or achievement at a high level",
+      "example_en": "The scholarship achievement was academic study at high level providing excellence in field.",
+      "tr": {
+        "fr": {
+          "word": "bourse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stipendium",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "beca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "borsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bolsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стипендия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छात्रवृत्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a grant made to support a student's education"
+  ],
+  "retired": []
+}

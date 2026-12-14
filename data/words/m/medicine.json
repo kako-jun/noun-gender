@@ -1,0 +1,56 @@
+{
+  "en": "medicine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The science or practice of diagnosing, treating, and preventing disease",
+      "example_en": "Traditional herbal medicine has provided natural healing remedies for various common ailments throughout human history.",
+      "tr": {
+        "fr": {
+          "word": "médecine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Medizin",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "medicina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "medicina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "medicina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "медицина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिकित्सा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

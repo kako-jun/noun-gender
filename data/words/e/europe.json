@@ -1,0 +1,57 @@
+{
+  "en": "europe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Europe",
+      "gloss_en": "A continent in the Northern Hemisphere, separated from Africa by the Mediterranean Sea and from Asia by the Ural Mountains",
+      "example_en": "Medieval Europe experienced profound cultural transformations during the Renaissance period.",
+      "tr": {
+        "fr": {
+          "word": "Europe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Europa",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Europa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Europa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Europa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Европа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أوروبا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "यूरोप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

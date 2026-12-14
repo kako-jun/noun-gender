@@ -1,0 +1,58 @@
+{
+  "en": "anniversary",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The date on which an event took place in a previous year",
+      "example_en": "They celebrated their golden wedding anniversary surrounded by children, grandchildren, and close friends.",
+      "tr": {
+        "fr": {
+          "word": "anniversaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jubiläum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aniversario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anniversario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aniversário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "годовщина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذكرى سنوية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वर्षगांठ",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the annual celebration of this date"
+  ],
+  "retired": []
+}

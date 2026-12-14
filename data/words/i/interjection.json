@@ -1,0 +1,58 @@
+{
+  "en": "interjection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An abrupt emphatic remark made as an interruption",
+      "example_en": "The sudden interjection changed the conversation direction completely and unexpectedly during the meeting.",
+      "tr": {
+        "fr": {
+          "word": "interjection",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Interjektion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "interjección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "interiezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "interjeição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "междометие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدخل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विस्मयादिबोधक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a word expressing emotion in grammar"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "snowstorm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A heavy fall of snow, especially with a high wind",
+      "example_en": "The severe winter snowstorm brought transportation to a complete standstill throughout the entire region.",
+      "tr": {
+        "fr": {
+          "word": "tempête de neige",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schneesturm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tormenta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tempesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nevasca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "метель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاصفة ثلجية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बर्फीला तूफान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

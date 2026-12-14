@@ -1,0 +1,58 @@
+{
+  "en": "economist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An expert in economics",
+      "example_en": "The renowned economist published groundbreaking research on international trade policy and global financial market dynamics.",
+      "tr": {
+        "fr": {
+          "word": "économiste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ökonom",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "economista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "economista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "economista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экономист",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اقتصادي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अर्थशास्त्री",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who studies or writes about economic theory and policy"
+  ],
+  "retired": []
+}

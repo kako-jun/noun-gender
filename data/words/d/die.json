@@ -1,0 +1,58 @@
+{
+  "en": "die",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A device for cutting or molding material into a particular shape",
+      "example_en": "The six-sided die determined the game outcome fairly every turn tonight.",
+      "tr": {
+        "fr": {
+          "word": "dé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Würfel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кубик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पासा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "singular form of dice"
+  ],
+  "retired": []
+}

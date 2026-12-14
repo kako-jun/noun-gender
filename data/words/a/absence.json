@@ -1,0 +1,58 @@
+{
+  "en": "absence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being away from a place or person",
+      "example_en": "His frequent absence from work raised concerns among his colleagues and supervisors.",
+      "tr": {
+        "fr": {
+          "word": "absence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abwesenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ausencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ausência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отсутствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غياب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुपस्थिति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a lack or deficiency of something"
+  ],
+  "retired": []
+}

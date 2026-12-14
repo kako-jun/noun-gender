@@ -1,0 +1,55 @@
+{
+  "en": "wheelchair",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Chair with wheels for disabled",
+      "tr": {
+        "fr": {
+          "word": "fauteuil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rollstuhl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "silla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sedia a rotelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cadeira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инвалидная коляска",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرسي متحرك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्हीलचेयर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

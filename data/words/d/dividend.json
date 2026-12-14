@@ -1,0 +1,56 @@
+{
+  "en": "dividend",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sum of money paid regularly by a company to its shareholders from profits",
+      "example_en": "The quarterly dividend rewarded loyal patient investors consistently today with good returns.",
+      "tr": {
+        "fr": {
+          "word": "dividende",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dividende",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dividendo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dividendo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dividendo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дивиденд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرباح",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लाभांश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

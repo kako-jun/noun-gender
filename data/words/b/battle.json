@@ -1,0 +1,58 @@
+{
+  "en": "battle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sustained fight between large organized armed forces",
+      "example_en": "The decisive battle changed the course of the entire war and determined the nation's fate.",
+      "tr": {
+        "fr": {
+          "word": "bataille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlacht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "batalla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "battaglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "batalha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "битва",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معركة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "युद्ध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a lengthy and difficult conflict or struggle"
+  ],
+  "retired": []
+}

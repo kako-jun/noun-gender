@@ -1,0 +1,58 @@
+{
+  "en": "grind",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or result of grinding something",
+      "example_en": "The daily grind of commuting and office work left him exhausted by the end of every single week.",
+      "tr": {
+        "fr": {
+          "word": "corvée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mahlen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "molienda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "macinatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rotina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "помол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طحن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पीसना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a crushing or grating sound or motion"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "noon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Twelve o'clock in the day",
+      "example_en": "The high noon sun brought scorching heat to the desert landscape.",
+      "tr": {
+        "fr": {
+          "word": "midi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mittag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mediodía",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mezzogiorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "meio-dia",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полдень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ظهر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोपहर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "midday"
+  ],
+  "retired": []
+}

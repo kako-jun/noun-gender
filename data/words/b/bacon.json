@@ -1,0 +1,58 @@
+{
+  "en": "bacon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Cured meat from the back or sides of a pig",
+      "example_en": "The smell of sizzling bacon cooking in the pan filled the entire kitchen every morning.",
+      "tr": {
+        "fr": {
+          "word": "bacon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Speck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tocino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pancetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bacon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бекон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لحم خنزير مقدد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेकन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "sliced and fried strips of pork"
+  ],
+  "retired": []
+}

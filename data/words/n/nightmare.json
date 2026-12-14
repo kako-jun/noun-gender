@@ -1,0 +1,58 @@
+{
+  "en": "nightmare",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A frightening or unpleasant dream",
+      "example_en": "The recurring nightmare disturbed her peaceful sleep almost every night for weeks.",
+      "tr": {
+        "fr": {
+          "word": "cauchemar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Albtraum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pesadilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incubo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pesadelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кошмар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كابوس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुःस्वप्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a terrifying or very unpleasant experience"
+  ],
+  "retired": []
+}

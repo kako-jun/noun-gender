@@ -1,0 +1,58 @@
+{
+  "en": "superconductor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance capable of becoming superconducting at sufficiently low temperatures",
+      "example_en": "The experimental superconductor material conducts electricity with zero resistance at extremely low temperatures near absolute zero.",
+      "tr": {
+        "fr": {
+          "word": "supraconducteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Supraleiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "superconductor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "superconduttore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "supercondutor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сверхпроводник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موصل فائق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अतिचालक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a material with zero electrical resistance"
+  ],
+  "retired": []
+}

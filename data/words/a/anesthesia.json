@@ -1,0 +1,56 @@
+{
+  "en": "anesthesia",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Insensitivity to pain, especially as artificially induced by the administration of gases or the injection of drugs",
+      "example_en": "Local anesthesia numbed her gums completely during the dental procedure, preventing pain while allowing her consciousness.",
+      "tr": {
+        "fr": {
+          "word": "anesthésie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anästhesie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anestesia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anestesia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anestesia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "анестезия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تخدير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेहोशी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

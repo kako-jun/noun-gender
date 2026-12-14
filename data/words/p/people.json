@@ -1,0 +1,56 @@
+{
+  "en": "people",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Human beings in general or considered collectively as a group or community",
+      "example_en": "The local people welcomed visiting tourists warmly to their small coastal community yesterday.",
+      "tr": {
+        "fr": {
+          "word": "peuple",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leute",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "povo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "люди",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ناس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लोग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

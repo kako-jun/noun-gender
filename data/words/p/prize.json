@@ -1,0 +1,58 @@
+{
+  "en": "prize",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing given as a reward to a winner or in recognition of achievement",
+      "example_en": "The Nobel prize was a thing given as reward in recognition of outstanding achievement.",
+      "tr": {
+        "fr": {
+          "word": "prix",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Preis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "premio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "premio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prêmio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جائزة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुरस्कार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something highly valued or prized"
+  ],
+  "retired": []
+}

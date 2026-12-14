@@ -1,0 +1,59 @@
+{
+  "en": "america",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "America",
+      "gloss_en": "A landmass comprising North and South continents",
+      "example_en": "America encompasses diverse landscapes ranging from arctic tundra to tropical beaches across vast distances.",
+      "tr": {
+        "fr": {
+          "word": "Amérique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Amerika",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "América",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "America",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "América",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Америка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمريكا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अमेरिका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "commonly used to refer to the United States"
+  ],
+  "retired": []
+}

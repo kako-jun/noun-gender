@@ -1,0 +1,58 @@
+{
+  "en": "flight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of flying through the air",
+      "example_en": "The international flight departed exactly on schedule despite challenging weather conditions at the airport.",
+      "tr": {
+        "fr": {
+          "word": "vol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vuelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "volo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "voo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полёт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رحلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उड़ान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a journey made by air, especially a scheduled journey on an airline"
+  ],
+  "retired": []
+}

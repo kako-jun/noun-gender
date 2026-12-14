@@ -1,0 +1,58 @@
+{
+  "en": "pine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An evergreen coniferous tree with needle-shaped leaves growing in clusters",
+      "example_en": "The towering pine forest provided habitat for wildlife species throughout the mountainous region.",
+      "tr": {
+        "fr": {
+          "word": "pin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kiefer",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pinheiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сосна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صنوبر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "देवदार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the wood of this tree"
+  ],
+  "retired": []
+}

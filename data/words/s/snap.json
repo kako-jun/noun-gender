@@ -1,0 +1,58 @@
+{
+  "en": "snap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden, sharp cracking sound or movement",
+      "example_en": "The loud snap of the breaking branch echoed through the quiet forest startling nearby wildlife.",
+      "tr": {
+        "fr": {
+          "word": "claquement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knacken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "chasquido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "schiocco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "щелчок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चटकन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a crisp, brittle biscuit"
+  ],
+  "retired": []
+}

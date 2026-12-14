@@ -1,0 +1,56 @@
+{
+  "en": "hypothesis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A proposed explanation or educated guess made on the basis of limited evidence as a starting point for investigation",
+      "example_en": "The scientific hypothesis required rigorous experimental validation before acceptance by the research community.",
+      "tr": {
+        "fr": {
+          "word": "hypothèse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hypothese",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hipótesis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ipotesi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hipótese",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гипотеза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرضية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिकल्पना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

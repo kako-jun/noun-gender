@@ -1,0 +1,58 @@
+{
+  "en": "shelter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place giving temporary protection from bad weather or danger",
+      "example_en": "The emergency shelter provided temporary housing for families displaced by the devastating natural disaster.",
+      "tr": {
+        "fr": {
+          "word": "abri",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unterkunft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "refugio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rifugio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abrigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "убежище",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملجأ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आश्रय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a shielded or safe condition"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "drink",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A liquid that can be swallowed as refreshment or nourishment",
+      "example_en": "A refreshing drink cooled the overheated summer workers quickly during the break.",
+      "tr": {
+        "fr": {
+          "word": "boisson",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Getränk",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bebida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bevanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bebida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "напиток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشروب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an alcoholic beverage"
+  ],
+  "retired": []
+}

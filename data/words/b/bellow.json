@@ -1,0 +1,58 @@
+{
+  "en": "bellow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A deep roaring shout or cry",
+      "example_en": "The angry bull's loud bellow echoed across the entire pasture warning everyone nearby.",
+      "tr": {
+        "fr": {
+          "word": "beuglement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brüllen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bramido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ruggito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bramido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рёв",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خوار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दहाड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the loud deep cry characteristic of a bull"
+  ],
+  "retired": []
+}

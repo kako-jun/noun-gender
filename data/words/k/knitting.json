@@ -1,0 +1,58 @@
+{
+  "en": "knitting",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The craft or action of creating fabric from yarn using needles or a machine",
+      "example_en": "Relaxing knitting created warm scarves, mittens, and sweaters for winter weather while providing meditative stress relief.",
+      "tr": {
+        "fr": {
+          "word": "tricot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stricken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tejido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tricô",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вязание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حياكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बुनाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "needlework"
+  ],
+  "retired": []
+}

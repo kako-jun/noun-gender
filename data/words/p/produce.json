@@ -1,0 +1,58 @@
+{
+  "en": "produce",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Things that have been produced or grown, especially agricultural products",
+      "example_en": "The fresh produce included things that had been grown attracting health-conscious grocery shoppers.",
+      "tr": {
+        "fr": {
+          "word": "produits",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erzeugnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "productos agrícolas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prodotto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "produto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "продукция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منتجات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपज",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "fresh fruits and vegetables"
+  ],
+  "retired": []
+}

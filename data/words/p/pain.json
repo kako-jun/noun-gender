@@ -1,0 +1,58 @@
+{
+  "en": "pain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Highly unpleasant physical sensation caused by illness or injury",
+      "example_en": "The severe chronic pain in her back required ongoing medical management regularly.",
+      "tr": {
+        "fr": {
+          "word": "douleur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schmerz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dolor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dolore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dor",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "боль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दर्द",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "mental suffering or distress"
+  ],
+  "retired": []
+}

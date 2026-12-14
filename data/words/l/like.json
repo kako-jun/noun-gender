@@ -1,0 +1,58 @@
+{
+  "en": "like",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing or things that one likes or prefers",
+      "example_en": "Everyone has different likes when it comes to choosing music, movies, books, and other forms of entertainment.",
+      "tr": {
+        "fr": {
+          "word": "chose appréciée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorliebe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "semejanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "simile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "semelhança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "симпатия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعجاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पसंद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a similar person or thing"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "spot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A round or roundish mark or stain",
+      "example_en": "The scenic mountain spot offered breathtaking views of the valley and surrounding peaks below.",
+      "tr": {
+        "fr": {
+          "word": "endroit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fleck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lugar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "macchia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "local",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "место",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بقعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्थान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a particular place or location"
+  ],
+  "retired": []
+}

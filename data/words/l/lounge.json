@@ -1,0 +1,58 @@
+{
+  "en": "lounge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A public room in a hotel or other building for relaxing in",
+      "example_en": "The comfortable airport lounge provided quiet relaxing space for business travelers between connecting international flights.",
+      "tr": {
+        "fr": {
+          "word": "salon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lounge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salotto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "salão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лаунж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विश्राम कक्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sitting room in a house"
+  ],
+  "retired": []
+}

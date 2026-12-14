@@ -1,0 +1,55 @@
+{
+  "en": "bone",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Skeleton part",
+      "tr": {
+        "fr": {
+          "word": "os",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knochen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hueso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "osso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "osso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عظم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हड्डी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

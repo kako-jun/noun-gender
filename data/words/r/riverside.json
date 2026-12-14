@@ -1,0 +1,56 @@
+{
+  "en": "riverside",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ground along a riverbank",
+      "example_en": "Families enjoyed peaceful picnics along the scenic riverside on sunny summer afternoons with children playing nearby.",
+      "tr": {
+        "fr": {
+          "word": "rive",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flussufer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ribera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riva del fiume",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "margem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "берег реки",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضفة نهر",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नदी किनारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

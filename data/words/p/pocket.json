@@ -1,0 +1,58 @@
+{
+  "en": "pocket",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small bag sewn into or on clothing for carrying small articles",
+      "example_en": "The hidden pocket concealed valuables during travel adventures in unfamiliar foreign countries.",
+      "tr": {
+        "fr": {
+          "word": "poche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tasche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bolsillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tasca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bolso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "карман",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जेब",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small isolated area or group"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "barley",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hardy cereal grain with coarse bristles extending from the ears, used for food and brewing",
+      "example_en": "The farmer planted barley in the fertile fields for brewing and livestock feed.",
+      "tr": {
+        "fr": {
+          "word": "orge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gerste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cebada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cevada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ячмень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شعير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जौ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

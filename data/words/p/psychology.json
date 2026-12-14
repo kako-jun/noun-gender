@@ -1,0 +1,56 @@
+{
+  "en": "psychology",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The scientific study of the human mind and its functions, especially those affecting behavior",
+      "example_en": "The cognitive psychology was the scientific study of human mind explaining learning processes clearly.",
+      "tr": {
+        "fr": {
+          "word": "psychologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Psychologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "psicología",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "psicologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "psicologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "психология",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علم نفس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मनोविज्ञान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

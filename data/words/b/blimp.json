@@ -1,0 +1,58 @@
+{
+  "en": "blimp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small nonrigid airship or barrage balloon",
+      "example_en": "The advertising blimp floated slowly above the stadium during the championship football game.",
+      "tr": {
+        "fr": {
+          "word": "dirigeable",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Luftschiff",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dirigible",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dirigibile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dirigível",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дирижабль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منطاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्लिम्प",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an airship without an internal framework"
+  ],
+  "retired": []
+}

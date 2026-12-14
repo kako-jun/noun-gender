@@ -1,0 +1,58 @@
+{
+  "en": "stalk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The main stem of a herbaceous plant",
+      "example_en": "The tall corn stalk swayed gently in the warm summer breeze in the farm field.",
+      "tr": {
+        "fr": {
+          "word": "tige",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stängel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gambo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caule",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стебель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ساق",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a stealthy pursuit of someone or something"
+  ],
+  "retired": []
+}

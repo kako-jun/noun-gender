@@ -1,0 +1,56 @@
+{
+  "en": "rationale",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of reasons or a logical basis for a course of action or a particular belief",
+      "example_en": "The scientific rationale supported the new vaccination protocol implementation based on extensive clinical trials and research data.",
+      "tr": {
+        "fr": {
+          "word": "justification",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Begründung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "justificación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "logica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "justificativa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обоснование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبرر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तर्क",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

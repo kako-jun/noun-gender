@@ -1,0 +1,58 @@
+{
+  "en": "off",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state of being inactive or not functioning",
+      "example_en": "The work schedule off provided much-needed rest for the exhausted staff.",
+      "tr": {
+        "fr": {
+          "word": "arrêt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auszeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apagado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riposo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desligamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выходной",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيقاف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निष्क्रियता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the beginning or starting point of something"
+  ],
+  "retired": []
+}

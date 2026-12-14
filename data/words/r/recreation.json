@@ -1,0 +1,58 @@
+{
+  "en": "recreation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Activity done for enjoyment when not working",
+      "example_en": "The outdoor recreation was activity done for enjoyment providing healthy stress relief regularly.",
+      "tr": {
+        "fr": {
+          "word": "loisir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erholung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recreación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricreazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recreação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отдых",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترفيه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मनोरंजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action or process of creating something again"
+  ],
+  "retired": []
+}

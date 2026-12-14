@@ -1,0 +1,58 @@
+{
+  "en": "element",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fundamental or essential part or component of something",
+      "example_en": "Carbon is a fundamental element found in all organic compounds and living organisms.",
+      "tr": {
+        "fr": {
+          "word": "élément",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Element",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "elemento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elemento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "elemento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "элемент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عنصر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तत्व",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a chemical substance that cannot be broken down into simpler substances"
+  ],
+  "retired": []
+}

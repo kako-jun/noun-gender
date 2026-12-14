@@ -1,0 +1,55 @@
+{
+  "en": "burial",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Funeral interment",
+      "tr": {
+        "fr": {
+          "word": "enterrement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bestattung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "entierro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sepoltura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sepultamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "погребение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دفن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दफन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

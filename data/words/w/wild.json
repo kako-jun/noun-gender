@@ -1,0 +1,55 @@
+{
+  "en": "wild",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Wilderness",
+      "tr": {
+        "fr": {
+          "word": "nature",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wildnis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "naturaleza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "natura selvaggia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "natureza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дикая природа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जंगल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

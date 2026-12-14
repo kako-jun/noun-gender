@@ -1,0 +1,58 @@
+{
+  "en": "manufacture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The making of goods or articles by hand or machinery, especially on a large scale",
+      "example_en": "Automobile manufacture requires precise assembly line coordination and strict quality control standards throughout production.",
+      "tr": {
+        "fr": {
+          "word": "fabrication",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herstellung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fabricación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fabbricazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fabricação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "производство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تصنيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्माण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of producing"
+  ],
+  "retired": []
+}

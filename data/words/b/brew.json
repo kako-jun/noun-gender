@@ -1,0 +1,55 @@
+{
+  "en": "brew",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Beverage made by brewing",
+      "tr": {
+        "fr": {
+          "word": "breuvage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gebräu",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bebida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "birra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bebida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "напиток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشروب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

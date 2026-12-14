@@ -1,0 +1,56 @@
+{
+  "en": "biology",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The study of living organisms, divided into many specialized fields covering their morphology, physiology, and behavior",
+      "example_en": "Molecular biology research has revolutionized our understanding of genetics and heredity.",
+      "tr": {
+        "fr": {
+          "word": "biologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Biologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "biología",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "biologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "biologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "биология",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علم الأحياء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जीवविज्ञान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

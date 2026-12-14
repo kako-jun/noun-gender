@@ -1,0 +1,58 @@
+{
+  "en": "awareness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Knowledge or perception of a situation or fact",
+      "example_en": "Public awareness about climate change has increased dramatically over the past two decades.",
+      "tr": {
+        "fr": {
+          "word": "conscience",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewusstsein",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conciencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consapevolezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "consciência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осведомлённость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जागरूकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "concern about and well-informed interest in a subject"
+  ],
+  "retired": []
+}

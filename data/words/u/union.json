@@ -1,0 +1,55 @@
+{
+  "en": "union",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Joining",
+      "tr": {
+        "fr": {
+          "word": "syndicat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vereinigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "unión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "unione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "união",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "союз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اتحاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संघ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

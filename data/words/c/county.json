@@ -1,0 +1,56 @@
+{
+  "en": "county",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A territorial division of some countries for administrative or political purposes",
+      "example_en": "The rural county elected conservative officials in local elections last Tuesday.",
+      "tr": {
+        "fr": {
+          "word": "comté",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Landkreis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "condado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "condado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "округ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقاطعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "काउंटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

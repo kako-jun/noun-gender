@@ -1,0 +1,58 @@
+{
+  "en": "delicacy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something good to eat that is expensive or rare",
+      "example_en": "The local delicacy attracted many curious food tourists annually to the region.",
+      "tr": {
+        "fr": {
+          "word": "délicatesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Delikatesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "delicadeza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prelibatezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "iguaria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "деликатес",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طعام شهي",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यंजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "fineness or intricacy of texture"
+  ],
+  "retired": []
+}

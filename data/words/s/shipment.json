@@ -1,0 +1,58 @@
+{
+  "en": "shipment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of shipping goods",
+      "example_en": "The urgent shipment of medical supplies arrived at the disaster zone within forty-eight hours of the earthquake.",
+      "tr": {
+        "fr": {
+          "word": "expédition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sendung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "envío",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spedizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "remessa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отправка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شحنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माल भेजना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a consignment of goods shipped"
+  ],
+  "retired": []
+}

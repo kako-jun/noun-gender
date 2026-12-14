@@ -1,0 +1,55 @@
+{
+  "en": "chicken",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Poultry",
+      "tr": {
+        "fr": {
+          "word": "poulet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Huhn",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pollo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pollo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "galinha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "курица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دجاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुर्गी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

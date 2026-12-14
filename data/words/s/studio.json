@@ -1,0 +1,58 @@
+{
+  "en": "studio",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A room where an artist, photographer, sculptor, etc., works",
+      "example_en": "The artist's studio was filled with paintings, sculptures, and creative works in various stages of completion.",
+      "tr": {
+        "fr": {
+          "word": "studio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Atelier",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estudio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "studio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estúdio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "студия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استوديو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्टूडियो",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a room from which television or radio programs are broadcast"
+  ],
+  "retired": []
+}

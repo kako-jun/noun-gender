@@ -1,0 +1,58 @@
+{
+  "en": "grocery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A grocer's store or business",
+      "example_en": "The neighborhood grocery stocks fresh organic produce and specialty items sourced directly from local family farms nearby.",
+      "tr": {
+        "fr": {
+          "word": "épicerie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lebensmittel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comestibles",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "generi alimentari",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mercearia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бакалея",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بقالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किराना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "items of food sold in such a store or supermarket"
+  ],
+  "retired": []
+}

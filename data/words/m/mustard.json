@@ -1,0 +1,56 @@
+{
+  "en": "mustard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pungent-tasting yellow or brown paste made from crushed seeds, used as a condiment",
+      "example_en": "Dijon mustard enhanced sandwich flavor with sharp tanginess and distinctive taste.",
+      "tr": {
+        "fr": {
+          "word": "moutarde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Senf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mostaza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "senape",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mostarda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "горчица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خردل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सरसों",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

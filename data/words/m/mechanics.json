@@ -1,0 +1,58 @@
+{
+  "en": "mechanics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of applied mathematics dealing with motion and forces",
+      "example_en": "Studying advanced mechanics in engineering school explained precisely how complex machines operate efficiently together.",
+      "tr": {
+        "fr": {
+          "word": "mécanique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mechanik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mecánica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "meccanica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mecânica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "механика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ميكانيكا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "यांत्रिकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the machinery or working parts"
+  ],
+  "retired": []
+}

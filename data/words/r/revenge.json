@@ -1,0 +1,56 @@
+{
+  "en": "revenge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of inflicting harm or punishment in return for a wrong or injury suffered",
+      "example_en": "His quest for revenge consumed his thoughts and ultimately led to his own tragic downfall.",
+      "tr": {
+        "fr": {
+          "word": "vengeance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rache",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "venganza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vendetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vingança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "месть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انتقام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बदला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

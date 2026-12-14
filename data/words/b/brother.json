@@ -1,0 +1,55 @@
+{
+  "en": "brother",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Male sibling",
+      "tr": {
+        "fr": {
+          "word": "frère",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bruder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hermano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fratello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "irmão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "брат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भाई",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

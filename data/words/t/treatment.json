@@ -1,0 +1,55 @@
+{
+  "en": "treatment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Care",
+      "tr": {
+        "fr": {
+          "word": "traitement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Behandlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tratamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trattamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tratamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лечение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

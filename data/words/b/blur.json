@@ -1,0 +1,58 @@
+{
+  "en": "blur",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing that cannot be seen or heard clearly",
+      "example_en": "The motion blur in the photograph creates a dynamic sense of speed and movement.",
+      "tr": {
+        "fr": {
+          "word": "flou",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unschärfe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desenfoque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sfocatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "borrão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "размытие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضبابية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धुंधलापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "lack of clarity or definition"
+  ],
+  "retired": []
+}

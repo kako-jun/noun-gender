@@ -1,0 +1,56 @@
+{
+  "en": "cushion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A soft bag of cloth filled with padding material used for sitting or leaning on",
+      "example_en": "The soft velvet cushion provided comfortable seating support on the wooden chair.",
+      "tr": {
+        "fr": {
+          "word": "coussin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kissen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cojín",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cuscino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "almofada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подушка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وسادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गद्दी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

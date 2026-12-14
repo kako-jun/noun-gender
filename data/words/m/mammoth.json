@@ -1,0 +1,58 @@
+{
+  "en": "mammoth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large extinct elephant with a hairy coat and long curved tusks",
+      "example_en": "Woolly mammoth fossils reveal important information about Ice Age ecosystem conditions and climate.",
+      "tr": {
+        "fr": {
+          "word": "mammouth",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mammut",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mamut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mammut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mamute",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мамонт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ماموث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मैमथ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something enormous in size"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "availability",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being able to be used or obtained",
+      "example_en": "The hotel's availability during peak summer season is extremely limited, so book reservations early.",
+      "tr": {
+        "fr": {
+          "word": "disponibilité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verfügbarkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disponibilidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disponibilità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "disponibilidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доступность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توفر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपलब्धता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state of being free to do something"
+  ],
+  "retired": []
+}

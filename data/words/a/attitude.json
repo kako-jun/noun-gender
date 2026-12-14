@@ -1,0 +1,58 @@
+{
+  "en": "attitude",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A settled way of thinking or feeling about someone or something",
+      "example_en": "Her consistently positive attitude helps the entire team overcome obstacles and achieve ambitious goals.",
+      "tr": {
+        "fr": {
+          "word": "attitude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einstellung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "actitud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "atteggiamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atitude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отношение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موقف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दृष्टिकोण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a position of the body"
+  ],
+  "retired": []
+}

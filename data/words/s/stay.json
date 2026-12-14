@@ -1,0 +1,58 @@
+{
+  "en": "stay",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A period of staying somewhere, in particular as a visitor or guest",
+      "example_en": "The extended hospital stay was necessary for recovery from the complicated surgical procedure last week.",
+      "tr": {
+        "fr": {
+          "word": "séjour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufenthalt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soggiorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estadia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пребывание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إقامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रवास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a suspension or postponement of judicial proceedings"
+  ],
+  "retired": []
+}

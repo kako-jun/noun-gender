@@ -1,0 +1,56 @@
+{
+  "en": "sleep",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A condition of body and mind that typically recurs for several hours every night, in which the nervous system is relatively inactive",
+      "example_en": "The quality of sleep significantly affects physical health, mental wellbeing, and daily cognitive functioning.",
+      "tr": {
+        "fr": {
+          "word": "sommeil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlaf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sueño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sonno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नींद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

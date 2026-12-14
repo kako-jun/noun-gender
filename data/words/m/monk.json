@@ -1,0 +1,56 @@
+{
+  "en": "monk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A member of a religious community of men living under vows of poverty and obedience",
+      "example_en": "The devoted Buddhist monk spent his entire life in prayer and peaceful meditation.",
+      "tr": {
+        "fr": {
+          "word": "moine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mönch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "monje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "monaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "monge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "монах",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راهب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भिक्षु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

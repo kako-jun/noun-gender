@@ -1,0 +1,56 @@
+{
+  "en": "mammal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A warm-blooded vertebrate animal having skin more or less covered with hair, nourishing young with milk",
+      "example_en": "The blue whale is the largest mammal on Earth, reaching lengths over one hundred feet long.",
+      "tr": {
+        "fr": {
+          "word": "mammifère",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Säugetier",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mamífero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mammifero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mamífero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "млекопитающее",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثديي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्तनधारी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

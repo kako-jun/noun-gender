@@ -1,0 +1,56 @@
+{
+  "en": "ms",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A title used before the surname or full name of a woman regardless of her marital status",
+      "example_en": "Business correspondence typically uses Ms as a professional courtesy title regardless of marital status for women.",
+      "tr": {
+        "fr": {
+          "word": "mademoiselle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frau",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "señorita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "signora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "senhora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "госпожа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "آنسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुश्री",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

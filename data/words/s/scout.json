@@ -1,0 +1,58 @@
+{
+  "en": "scout",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person sent ahead to gather information",
+      "example_en": "The talent scout was a person sent ahead to gather information discovering promising athletes.",
+      "tr": {
+        "fr": {
+          "word": "éclaireur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kundschafter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "explorador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esploratore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "batedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разведчик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كشاف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्काउट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a member of the youth organization focused on outdoor activities and character building"
+  ],
+  "retired": []
+}

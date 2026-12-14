@@ -1,0 +1,55 @@
+{
+  "en": "vase",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Container for flowers",
+      "tr": {
+        "fr": {
+          "word": "vase",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vase",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "florero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vaso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vaso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ваза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مزهرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फूलदान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "shape",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The external form or appearance characteristic of someone or something",
+      "example_en": "The unique shape of the building made it an instantly recognizable landmark downtown.",
+      "tr": {
+        "fr": {
+          "word": "forme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Form",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "forma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "forma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "forma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "форма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شكل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the outline of an area or figure"
+  ],
+  "retired": []
+}

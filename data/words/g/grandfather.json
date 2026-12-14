@@ -1,0 +1,56 @@
+{
+  "en": "grandfather",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The father of one's father or mother",
+      "example_en": "My grandfather shared fascinating stories about his childhood experiences during wartime.",
+      "tr": {
+        "fr": {
+          "word": "grand-père",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Großvater",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abuelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nonno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avô",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дедушка",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दादा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

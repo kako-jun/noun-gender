@@ -1,0 +1,56 @@
+{
+  "en": "luck",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Success or failure apparently brought by chance rather than one's own actions",
+      "example_en": "The beginner's incredible luck at the poker table helped him win the very first game easily.",
+      "tr": {
+        "fr": {
+          "word": "chance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glück",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suerte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fortuna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sorte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "удача",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حظ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भाग्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

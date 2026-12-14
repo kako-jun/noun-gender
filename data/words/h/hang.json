@@ -1,0 +1,58 @@
+{
+  "en": "hang",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The way in which something hangs or falls",
+      "example_en": "The professional gallery curator evaluated the hang of every artwork to ensure optimal visual impact and proper lighting.",
+      "tr": {
+        "fr": {
+          "word": "tombé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufhängen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "colgadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "impiccagione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pendência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подвешивание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعليق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लटकना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the particular way something is done or understood"
+  ],
+  "retired": []
+}

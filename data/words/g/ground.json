@@ -1,0 +1,56 @@
+{
+  "en": "ground",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The solid surface of the earth",
+      "example_en": "The solid ground beneath our feet provides stable foundation for all structures.",
+      "tr": {
+        "fr": {
+          "word": "sol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Boden",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "terreno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "земля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرض",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जमीन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

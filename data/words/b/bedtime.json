@@ -1,0 +1,58 @@
+{
+  "en": "bedtime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The usual time when someone goes to bed",
+      "example_en": "Establishing a consistent bedtime routine helps children fall asleep easily and sleep soundly.",
+      "tr": {
+        "fr": {
+          "word": "heure du coucher",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlafenszeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hora de dormir",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ora di andare a letto",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hora de dormir",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "время сна",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وقت النوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सोने का समय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the time at which one goes to sleep"
+  ],
+  "retired": []
+}

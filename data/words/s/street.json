@@ -1,0 +1,56 @@
+{
+  "en": "street",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A public road in a city or town, typically with houses and buildings on one or both sides",
+      "example_en": "The narrow cobblestone street in the old town center was closed to vehicle traffic.",
+      "tr": {
+        "fr": {
+          "word": "rue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Straße",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "strada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "улица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شارع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सड़क",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "refusal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act or instance of refusing or declining something",
+      "example_en": "The polite refusal was an act of refusing something declining unwanted dinner invitation yesterday.",
+      "tr": {
+        "fr": {
+          "word": "refus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ablehnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "negativa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rifiuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recusa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отказ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رفض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इनकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an expression or declaration of unwillingness"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "keynote",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A prevailing tone or central theme",
+      "example_en": "The keynote of her entire campaign focused on economic opportunity and job creation for middle-class families nationwide.",
+      "tr": {
+        "fr": {
+          "word": "note dominante",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grundton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "discurso principal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nota chiave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nota-chave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "основа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقطة أساسية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुख्य भाषण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the note on which a key is based",
+    "a speech setting forth policy"
+  ],
+  "retired": []
+}

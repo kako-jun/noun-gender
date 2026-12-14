@@ -1,0 +1,58 @@
+{
+  "en": "tackle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The equipment required for a task or sport",
+      "example_en": "The fishing tackle box contained hooks, lures, lines, and other equipment for catching different species.",
+      "tr": {
+        "fr": {
+          "word": "équipement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausrüstung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "equipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attrezzatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "equipamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "снасть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معدات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a mechanism consisting of ropes, pulley blocks, and hooks for lifting heavy objects"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "past",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time before the present",
+      "example_en": "The distant past revealed fascinating historical secrets through archaeological discoveries.",
+      "tr": {
+        "fr": {
+          "word": "passé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vergangenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pasado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "passado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прошлое",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ماضي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूतकाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "gone by in time and no longer existing"
+  ],
+  "retired": []
+}

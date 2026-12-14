@@ -1,0 +1,58 @@
+{
+  "en": "distribution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of sharing something out among people",
+      "example_en": "Food distribution helped disaster relief efforts across affected regions during the crisis.",
+      "tr": {
+        "fr": {
+          "word": "distribution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verteilung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "distribución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "distribuzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "distribuição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "распределение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توزيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वितरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the way something is distributed"
+  ],
+  "retired": []
+}

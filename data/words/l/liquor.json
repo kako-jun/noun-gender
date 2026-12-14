@@ -1,0 +1,58 @@
+{
+  "en": "liquor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Alcoholic drink, especially distilled spirits",
+      "example_en": "Distilled liquor ages in wooden barrels, developing complex flavors over many years.",
+      "tr": {
+        "fr": {
+          "word": "liqueur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnaps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "licor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "liquore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "licor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ликёр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشروب كحولي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शराब",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "water or other liquid in which food has been cooked"
+  ],
+  "retired": []
+}

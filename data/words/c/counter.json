@@ -1,0 +1,58 @@
+{
+  "en": "counter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long flat-topped fixture used for transactions or displaying goods",
+      "example_en": "The kitchen counter displayed freshly baked morning pastries beautifully for the family.",
+      "tr": {
+        "fr": {
+          "word": "comptoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Theke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mostrador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bancone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "balcão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прилавок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طاولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "काउंटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an opposing force or factor"
+  ],
+  "retired": []
+}

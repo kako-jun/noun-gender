@@ -1,0 +1,56 @@
+{
+  "en": "raisin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A partially dried grape, typically dark and wrinkled, used in baking and confectionery",
+      "example_en": "Oatmeal cookies contained plump raisin pieces for natural sweetness without refined sugar.",
+      "tr": {
+        "fr": {
+          "word": "raisin sec",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rosine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pasa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "uva passa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "passa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изюм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زبيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किशमिश",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

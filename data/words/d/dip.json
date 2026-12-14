@@ -1,0 +1,58 @@
+{
+  "en": "dip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A brief swim or immersion in water",
+      "example_en": "The stock market dip concerned many nervous investors today across the nation.",
+      "tr": {
+        "fr": {
+          "word": "baisse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eintauchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inmersión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tuffo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mergulho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "падение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انخفاض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गोता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thick sauce for dipping food"
+  ],
+  "retired": []
+}

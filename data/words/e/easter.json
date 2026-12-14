@@ -1,0 +1,56 @@
+{
+  "en": "easter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Easter",
+      "gloss_en": "Christian festival celebrating resurrection",
+      "tr": {
+        "fr": {
+          "word": "Pâques",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ostern",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Pascua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Pasqua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Páscoa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Пасха",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عيد الفصح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ईस्टर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

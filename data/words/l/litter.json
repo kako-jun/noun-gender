@@ -1,0 +1,58 @@
+{
+  "en": "litter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Trash or waste material left lying in an open or public place",
+      "example_en": "The cat litter required daily cleaning to maintain hygiene and prevent unpleasant odors.",
+      "tr": {
+        "fr": {
+          "word": "litière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Streu",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "basura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lettiera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lixo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мусор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قمامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कूड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a group of young animals born at one time"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "lightning",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A natural electrical discharge of very short duration and high voltage between a cloud and the ground or within clouds",
+      "example_en": "Bright lightning bolts illuminated the stormy sky for split seconds during the thunderstorm.",
+      "tr": {
+        "fr": {
+          "word": "éclair",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blitz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rayo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fulmine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "relâmpago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "молния",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिजली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

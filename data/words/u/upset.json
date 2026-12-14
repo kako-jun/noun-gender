@@ -1,0 +1,55 @@
+{
+  "en": "upset",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Distressed",
+      "tr": {
+        "fr": {
+          "word": "trouble",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verstimmung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "malestar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disturbo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perturbação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расстройство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اضطراب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उथल-पुथल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

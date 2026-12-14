@@ -1,0 +1,58 @@
+{
+  "en": "dish",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A shallow container for cooking or serving food",
+      "example_en": "The traditional dish represented cultural heritage perfectly and deliciously at the feast.",
+      "tr": {
+        "fr": {
+          "word": "plat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gericht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piatto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "блюдо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यंजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a particular variety of prepared food"
+  ],
+  "retired": []
+}

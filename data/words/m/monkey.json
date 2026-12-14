@@ -1,0 +1,56 @@
+{
+  "en": "monkey",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small to medium-sized primate typically having a long tail",
+      "example_en": "The playful monkey swung skillfully through jungle trees with remarkable agility and natural grace.",
+      "tr": {
+        "fr": {
+          "word": "singe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Affe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scimmia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "macaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обезьяна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बंदर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "hand",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The end part of a person's arm beyond the wrist, including the palm, fingers, and thumb",
+      "example_en": "The surgeon's steady hand performed the delicate operation with remarkable precision.",
+      "tr": {
+        "fr": {
+          "word": "main",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hand",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mano",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mano",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рука",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يد",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हाथ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

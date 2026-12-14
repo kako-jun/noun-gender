@@ -1,0 +1,55 @@
+{
+  "en": "turtle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Reptile with shell",
+      "tr": {
+        "fr": {
+          "word": "tortue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schildkröte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tortuga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tartaruga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tartaruga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "черепаха",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلحفاة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कछुआ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

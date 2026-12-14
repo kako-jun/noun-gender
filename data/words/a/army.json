@@ -1,0 +1,58 @@
+{
+  "en": "army",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An organized military force equipped for fighting on land",
+      "example_en": "The highly trained army conducted extensive training exercises in the remote mountainous terrain.",
+      "tr": {
+        "fr": {
+          "word": "armée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Armee",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ejército",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esercito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exército",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "армия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جيش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सेना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large organized group working toward a goal"
+  ],
+  "retired": []
+}

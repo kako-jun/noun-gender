@@ -1,0 +1,56 @@
+{
+  "en": "telephone",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A system for transmitting voices over a distance using wire or radio, by converting acoustic vibrations to electrical signals",
+      "example_en": "The ringing telephone interrupted the quiet afternoon and brought urgent news from abroad.",
+      "tr": {
+        "fr": {
+          "word": "téléphone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Telefon",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "teléfono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "telefono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "telefone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "телефон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هاتف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टेलीफोन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

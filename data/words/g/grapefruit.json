@@ -1,0 +1,56 @@
+{
+  "en": "grapefruit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large round yellow citrus fruit with an acid juicy pulp and a slightly bitter taste",
+      "example_en": "Fresh pink grapefruit provides excellent vitamin C and adds a refreshing tanginess to healthy breakfast meals every morning.",
+      "tr": {
+        "fr": {
+          "word": "pamplemousse",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grapefruit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pomelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pompelmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "toranja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грейпфрут",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جريب فروت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चकोतरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

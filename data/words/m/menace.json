@@ -1,0 +1,58 @@
+{
+  "en": "menace",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or thing that is likely to cause harm",
+      "example_en": "The growing community menace from vandalism required immediate collective action together from concerned residents.",
+      "tr": {
+        "fr": {
+          "word": "menace",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bedrohung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amenaza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "minaccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ameaça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "угроза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تهديد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खतरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a threatening quality or atmosphere"
+  ],
+  "retired": []
+}

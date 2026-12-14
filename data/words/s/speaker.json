@@ -1,0 +1,59 @@
+{
+  "en": "speaker",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who speaks",
+      "example_en": "The keynote speaker delivered an inspiring presentation about innovation and entrepreneurship to the conference attendees.",
+      "tr": {
+        "fr": {
+          "word": "orateur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sprecher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "orador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "oratore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "orador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оратор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متحدث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वक्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "someone who delivers a speech or lecture",
+    "a loudspeaker"
+  ],
+  "retired": []
+}

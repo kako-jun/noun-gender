@@ -1,0 +1,58 @@
+{
+  "en": "admiral",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A commander of a fleet or naval squadron",
+      "example_en": "The decorated admiral commanded the naval fleet during numerous critical military operations.",
+      "tr": {
+        "fr": {
+          "word": "amiral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Admiral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "almirante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ammiraglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "almirante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "адмирал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أميرال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एडमिरल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a naval officer of very high rank"
+  ],
+  "retired": []
+}

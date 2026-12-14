@@ -1,0 +1,55 @@
+{
+  "en": "cleanser",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Substance used for cleaning",
+      "tr": {
+        "fr": {
+          "word": "nettoyant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reinigungsmittel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "limpiador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "detergente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "limpador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "очиститель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منظف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सफाई करने वाला पदार्थ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

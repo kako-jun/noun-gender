@@ -1,0 +1,58 @@
+{
+  "en": "state",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The particular condition that someone or something is in at a specific time",
+      "example_en": "The sovereign state maintains its own government, laws, and borders independent of external control.",
+      "tr": {
+        "fr": {
+          "word": "état",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Staat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "государство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राज्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a nation or territory considered as an organized political community"
+  ],
+  "retired": []
+}

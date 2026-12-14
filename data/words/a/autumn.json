@@ -1,0 +1,56 @@
+{
+  "en": "autumn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The season after summer and before winter, when crops are gathered and leaves fall",
+      "example_en": "Autumn transforms forests into spectacular displays of brilliant red, orange, and golden yellow colors.",
+      "tr": {
+        "fr": {
+          "word": "automne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herbst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "otoño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "autunno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "outono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осень",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خريف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शरद ऋतु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

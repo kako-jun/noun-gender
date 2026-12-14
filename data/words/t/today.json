@@ -1,0 +1,55 @@
+{
+  "en": "today",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "This present day",
+      "tr": {
+        "fr": {
+          "word": "aujourd'hui",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heute",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hoy",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "oggi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hoje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сегодня",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

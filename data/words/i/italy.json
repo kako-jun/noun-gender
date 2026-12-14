@@ -1,0 +1,57 @@
+{
+  "en": "italy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Italy",
+      "gloss_en": "A country in southern Europe comprising the boot-shaped peninsula extending into the Mediterranean Sea",
+      "example_en": "Italy boasts rich cultural heritage, stunning architecture, and world-renowned cuisine throughout regions.",
+      "tr": {
+        "fr": {
+          "word": "Italie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Italien",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Italia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Italia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Itália",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Италия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيطاليا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इटली",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

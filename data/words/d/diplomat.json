@@ -1,0 +1,58 @@
+{
+  "en": "diplomat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An official representing a country abroad",
+      "example_en": "The experienced diplomat successfully negotiated the peace treaty carefully between nations yesterday.",
+      "tr": {
+        "fr": {
+          "word": "diplomate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diplomat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diplomático",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diplomatico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "diplomata",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дипломат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دبلوماسي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजनयिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person skilled in dealing with people tactfully"
+  ],
+  "retired": []
+}

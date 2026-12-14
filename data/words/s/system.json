@@ -1,0 +1,58 @@
+{
+  "en": "system",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of things working together as parts of a mechanism or an interconnecting network",
+      "example_en": "The complex computer system manages all aspects of the company's operations from inventory to payroll.",
+      "tr": {
+        "fr": {
+          "word": "système",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "System",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sistema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sistema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sistema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "система",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نظام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रणाली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a set of principles or procedures"
+  ],
+  "retired": []
+}

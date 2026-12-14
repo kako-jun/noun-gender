@@ -1,0 +1,56 @@
+{
+  "en": "asteroid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small rocky body orbiting the sun, typically found in the belt between Mars and Jupiter",
+      "example_en": "Astronomers carefully track asteroid trajectories to predict any potential collision risk with Earth.",
+      "tr": {
+        "fr": {
+          "word": "astéroïde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Asteroid",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asteroide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "asteroide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "asteroide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "астероид",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كويكب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्षुद्रग्रह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

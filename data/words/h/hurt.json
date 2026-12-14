@@ -1,0 +1,56 @@
+{
+  "en": "hurt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Physical pain or injury",
+      "example_en": "The physical hurt from the injury required weeks of treatment and rehabilitation.",
+      "tr": {
+        "fr": {
+          "word": "blessure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verletzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dolor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dolore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ferimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "боль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चोट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

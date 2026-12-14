@@ -1,0 +1,58 @@
+{
+  "en": "cost",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The amount of money needed to purchase or accomplish something",
+      "example_en": "The project cost exceeded the original budget estimates significantly by several thousand.",
+      "tr": {
+        "fr": {
+          "word": "coût",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kosten",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "es": {
+          "word": "costo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "costo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "custo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стоимость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تكلفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लागत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the price paid for something"
+  ],
+  "retired": []
+}

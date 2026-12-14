@@ -1,0 +1,56 @@
+{
+  "en": "graduation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The successful completion of a course of study at a school or university, marked by the conferring of a diploma or degree",
+      "example_en": "The college graduation ceremony marked the beginning of her professional career and adult independence.",
+      "tr": {
+        "fr": {
+          "word": "remise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abschluss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "graduación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "laurea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "formatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выпуск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تخرج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्नातक उपाधि",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

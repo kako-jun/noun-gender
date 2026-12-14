@@ -1,0 +1,58 @@
+{
+  "en": "discount",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A deduction from the usual cost of something",
+      "example_en": "The student discount made expensive textbooks more affordable for struggling college students.",
+      "tr": {
+        "fr": {
+          "word": "réduction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rabatt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "descuento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sconto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desconto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скидка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خصم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छूट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a percentage taken off a price"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "red",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The color at the long wavelength end of the visible spectrum",
+      "example_en": "The bright red was the color at long wavelength end signaling immediate danger.",
+      "tr": {
+        "fr": {
+          "word": "rouge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rot",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rojo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rosso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vermelho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "красный",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أحمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an object or substance with this color"
+  ],
+  "retired": []
+}

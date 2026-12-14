@@ -1,0 +1,56 @@
+{
+  "en": "abbey",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building or buildings occupied by a community of monks or nuns",
+      "example_en": "The historic abbey housed monks for over five hundred years.",
+      "tr": {
+        "fr": {
+          "word": "abbaye",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abtei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abadía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abbazia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abadia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аббатство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मठ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

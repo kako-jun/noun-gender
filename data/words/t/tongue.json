@@ -1,0 +1,55 @@
+{
+  "en": "tongue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Oral muscle",
+      "tr": {
+        "fr": {
+          "word": "langue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zunge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lengua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lingua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "língua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "язык",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لسان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जीभ",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

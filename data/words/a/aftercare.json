@@ -1,0 +1,56 @@
+{
+  "en": "aftercare",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Care of a person after a stay in a hospital or treatment for a medical condition",
+      "example_en": "Comprehensive aftercare following surgery is crucial for ensuring complete recovery and preventing complications.",
+      "tr": {
+        "fr": {
+          "word": "suivi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nachsorge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuidado posterior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assistenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pós-tratamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "реабилитация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رعاية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपचारोत्तर देखभाल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

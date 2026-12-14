@@ -1,0 +1,58 @@
+{
+  "en": "mint",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An aromatic plant native to temperate regions of the Old World",
+      "example_en": "Fresh mint leaves from the garden added a refreshing flavor to the summer iced tea and cocktails.",
+      "tr": {
+        "fr": {
+          "word": "menthe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Minze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "menta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "menta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hortelã",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мята",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نعناع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुदीना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place where money is coined"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "taste",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sensation of flavor perceived in the mouth and throat on contact with a substance",
+      "example_en": "His refined taste in art and music reflected years of study and cultural exposure.",
+      "tr": {
+        "fr": {
+          "word": "goût",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschmack",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gusto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gusto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gosto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вкус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person's liking for particular flavors"
+  ],
+  "retired": []
+}

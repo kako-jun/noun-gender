@@ -1,0 +1,58 @@
+{
+  "en": "downtown",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The central business district of a city",
+      "example_en": "Busy downtown attracted shoppers and tourists every single day throughout the year.",
+      "tr": {
+        "fr": {
+          "word": "centre-ville",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Innenstadt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "centro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "centro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "centro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "центр города",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وسط المدينة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शहर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the main or central area of a town"
+  ],
+  "retired": []
+}

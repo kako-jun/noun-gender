@@ -1,0 +1,58 @@
+{
+  "en": "admission",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A statement acknowledging the truth of something",
+      "example_en": "His voluntary admission of wrongdoing demonstrated genuine remorse and personal integrity to everyone.",
+      "tr": {
+        "fr": {
+          "word": "admission",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufnahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "admisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ammissione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "admissão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "признание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रवेश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process or fact of entering or being allowed to enter a place"
+  ],
+  "retired": []
+}

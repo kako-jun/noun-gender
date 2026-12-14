@@ -1,0 +1,58 @@
+{
+  "en": "sponsor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or organization that provides funds for a project or activity carried out by another",
+      "example_en": "The corporate sponsor provided significant financial support for the youth sports program and facilities.",
+      "tr": {
+        "fr": {
+          "word": "sponsor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sponsor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "patrocinador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sponsor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "patrocinador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спонсор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راعٍ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रायोजक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who introduces and supports a proposal for legislation"
+  ],
+  "retired": []
+}

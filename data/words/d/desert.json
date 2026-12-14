@@ -1,0 +1,56 @@
+{
+  "en": "desert",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A barren area of landscape with little precipitation and sparse vegetation",
+      "example_en": "The vast Sahara desert spans multiple African countries completely across the continent.",
+      "tr": {
+        "fr": {
+          "word": "désert",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wüste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desierto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deserto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deserto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пустыня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صحراء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेगिस्तान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

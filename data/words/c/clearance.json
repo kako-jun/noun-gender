@@ -1,0 +1,55 @@
+{
+  "en": "clearance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Permission",
+      "tr": {
+        "fr": {
+          "word": "autorisation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Genehmigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "autorización",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "autorizzazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "autorização",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разрешение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تصريح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुमति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

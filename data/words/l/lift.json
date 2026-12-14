@@ -1,0 +1,58 @@
+{
+  "en": "lift",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of lifting",
+      "example_en": "The gentle helpful lift from a kind stranger helped the elderly person reach the high shelf easily.",
+      "tr": {
+        "fr": {
+          "word": "ascenseur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufzug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "elevación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sollevamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "elevação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подъём",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رفع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उठान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a device for moving people or things between floors of a building"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "gross",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An amount equal to twelve dozen",
+      "example_en": "The merchant ordered one gross of buttons from the supplier to ensure adequate inventory for upcoming production needs.",
+      "tr": {
+        "fr": {
+          "word": "grosse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gros",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bruto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "валовой доход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إجمالي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सकल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the total before deductions",
+    "something unattractively large or bloated"
+  ],
+  "retired": []
+}

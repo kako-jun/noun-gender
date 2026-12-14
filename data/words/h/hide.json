@@ -1,0 +1,56 @@
+{
+  "en": "hide",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The skin of an animal, especially when tanned or dressed for use",
+      "example_en": "The tanned animal hide provided durable leather material for crafting boots, saddles, and other long-lasting products.",
+      "tr": {
+        "fr": {
+          "word": "peau",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haut",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "piel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "couro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шкура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جلد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खाल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

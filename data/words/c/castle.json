@@ -1,0 +1,55 @@
+{
+  "en": "castle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fortress",
+      "tr": {
+        "fr": {
+          "word": "château",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Burg",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "castillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "castello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "castelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "замок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قلعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

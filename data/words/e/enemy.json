@@ -1,0 +1,56 @@
+{
+  "en": "enemy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is actively opposed or hostile to someone or something",
+      "example_en": "The former enemy became a trusted ally after years of diplomacy.",
+      "tr": {
+        "fr": {
+          "word": "ennemi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Feind",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enemigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nemico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inimigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "враг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عدو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुश्मन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

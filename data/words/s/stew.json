@@ -1,0 +1,56 @@
+{
+  "en": "stew",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dish of meat and vegetables cooked slowly in liquid in a closed dish or pan",
+      "example_en": "The hearty beef stew simmered for hours creating tender meat and flavorful vegetables in rich broth.",
+      "tr": {
+        "fr": {
+          "word": "ragoût",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eintopf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "guiso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stufato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ensopado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тушёное мясо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يخنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्ट्यू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

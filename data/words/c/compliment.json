@@ -1,0 +1,55 @@
+{
+  "en": "compliment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Polite expression of praise",
+      "tr": {
+        "fr": {
+          "word": "compliment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kompliment",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cumplido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "complimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "elogio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "комплимент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إطراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रशंसा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

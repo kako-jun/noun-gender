@@ -1,0 +1,56 @@
+{
+  "en": "supplier",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or organization that provides something needed or wanted",
+      "example_en": "The reliable supplier delivered raw materials on time ensuring the factory could maintain production schedules.",
+      "tr": {
+        "fr": {
+          "word": "fournisseur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lieferant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "proveedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fornitore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fornecedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поставщик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مورد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आपूर्तिकर्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

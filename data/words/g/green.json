@@ -1,0 +1,59 @@
+{
+  "en": "green",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The color between blue and yellow in the spectrum",
+      "example_en": "Fresh vibrant green dominated the spring landscape after months of cold, barren winter weather.",
+      "tr": {
+        "fr": {
+          "word": "vert",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grün",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "color verde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "verde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "verde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зелёный цвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خضرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हरा रंग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a piece of grassy public land",
+    "permission or approval to proceed"
+  ],
+  "retired": []
+}

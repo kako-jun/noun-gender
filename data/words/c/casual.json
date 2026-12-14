@@ -1,0 +1,55 @@
+{
+  "en": "casual",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Informal wear",
+      "tr": {
+        "fr": {
+          "word": "tenue décontractée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Freizeitkleidung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ropa casual",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abbigliamento casual",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "roupa informal",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "повседневная одежда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملابس غير رسمية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनौपचारिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

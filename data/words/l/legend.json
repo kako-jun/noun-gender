@@ -1,0 +1,58 @@
+{
+  "en": "legend",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A traditional story sometimes regarded as historical but not authenticated",
+      "example_en": "The fascinating local legend told mysterious stories about the supposedly haunted abandoned mansion on the hill.",
+      "tr": {
+        "fr": {
+          "word": "légende",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Legende",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "leyenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "leggenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "легенда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسطورة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कथा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an extremely famous or notorious person"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "prayer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A solemn request for help or expression of thanks addressed to a deity or sacred object",
+      "example_en": "The evening prayer was a solemn request for help addressed to a deity daily.",
+      "tr": {
+        "fr": {
+          "word": "prière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gebet",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "preghiera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "молитва",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صلاة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रार्थना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

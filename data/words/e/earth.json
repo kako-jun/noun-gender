@@ -1,0 +1,59 @@
+{
+  "en": "earth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The planet on which we live",
+      "example_en": "Rich earth supported abundant plant growth in gardens throughout the growing season.",
+      "tr": {
+        "fr": {
+          "word": "terre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tierra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "terra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "terra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "земля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرض",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पृथ्वी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the substance of the land surface",
+    "soil or clay"
+  ],
+  "retired": []
+}

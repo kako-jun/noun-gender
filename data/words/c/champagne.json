@@ -1,0 +1,55 @@
+{
+  "en": "champagne",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sparkling wine",
+      "tr": {
+        "fr": {
+          "word": "champagne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Champagner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "champán",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "champagne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "champanhe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шампанское",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شمبانيا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शैम्पेन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

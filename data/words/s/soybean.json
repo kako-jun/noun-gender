@@ -1,0 +1,56 @@
+{
+  "en": "soybean",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A plant of the pea family that is grown for its edible beans and oil",
+      "example_en": "The soybean crop provides valuable protein for both human consumption and animal feed worldwide.",
+      "tr": {
+        "fr": {
+          "word": "soja",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sojabohne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "soja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "soja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "соя",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فول الصويا",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सोयाबीन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

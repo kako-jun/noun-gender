@@ -1,0 +1,56 @@
+{
+  "en": "beetle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An insect with hard wing cases that fold over the back",
+      "example_en": "The iridescent green beetle crawled slowly across the forest floor searching for food.",
+      "tr": {
+        "fr": {
+          "word": "scarabée",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Käfer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escarabajo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scarabeo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "besouro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жук",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خنفساء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भृंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

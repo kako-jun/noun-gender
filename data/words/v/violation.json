@@ -1,0 +1,55 @@
+{
+  "en": "violation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Breaking of rule",
+      "tr": {
+        "fr": {
+          "word": "violation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verstoß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "violación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "violazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "violação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нарушение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انتهاك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उल्लंघन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

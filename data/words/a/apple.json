@@ -1,0 +1,56 @@
+{
+  "en": "apple",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The round fruit of a tree of the rose family, typically with crisp flesh and red or green skin",
+      "example_en": "The crisp organic apple from the farmer's market tasted incredibly sweet and refreshing.",
+      "tr": {
+        "fr": {
+          "word": "pomme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Apfel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "manzana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "maçã",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "яблоко",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تفاحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सेब",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

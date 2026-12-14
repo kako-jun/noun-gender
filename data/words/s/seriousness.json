@@ -1,0 +1,56 @@
+{
+  "en": "seriousness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality or state of being serious, grave, or earnest in demeanor, appearance, or attitude",
+      "example_en": "The doctor's grave expression conveyed the seriousness of the medical diagnosis to the worried patient and family.",
+      "tr": {
+        "fr": {
+          "word": "sérieux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ernst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "seriedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "serietà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "seriedade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "серьёзность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جدية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गंभीरता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "mile",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A unit of linear measure equal to 5,280 feet or 1,760 yards, approximately 1.609 kilometers",
+      "example_en": "Marathon distance covers exactly 26.2 miles through city streets and residential neighborhoods.",
+      "tr": {
+        "fr": {
+          "word": "mile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "milla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "miglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "milha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "миля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ميل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मील",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

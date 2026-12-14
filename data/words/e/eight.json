@@ -1,0 +1,58 @@
+{
+  "en": "eight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of two and four",
+      "example_en": "The number eight appeared repeatedly in the winning lottery ticket combination.",
+      "tr": {
+        "fr": {
+          "word": "huit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Acht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ocho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "otto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "восьмерка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثمانية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आठ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than seven"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "retrial",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A second or further trial on the same issues and with the same parties",
+      "example_en": "Defense lawyers formally requested a retrial based on newly discovered evidence that could exonerate their client completely.",
+      "tr": {
+        "fr": {
+          "word": "nouveau procès",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wiederaufnahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nuevo juicio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nuovo processo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "novo-julgamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "повторное рассмотрение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعادة محاكمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुनः सुनवाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "cleanliness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or quality of being clean or keeping clean",
+      "example_en": "Strict hospital cleanliness standards prevent infection spread among vulnerable patients and protect healthcare workers from exposure.",
+      "tr": {
+        "fr": {
+          "word": "propreté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sauberkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "limpieza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pulizia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "limpeza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чистота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نظافة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वच्छता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the practice of keeping oneself or one's surroundings clean"
+  ],
+  "retired": []
+}

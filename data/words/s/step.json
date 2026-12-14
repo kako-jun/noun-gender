@@ -1,0 +1,58 @@
+{
+  "en": "step",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act or movement of putting one leg in front of the other in walking or running",
+      "example_en": "The first step toward solving the problem is acknowledging that a problem actually exists.",
+      "tr": {
+        "fr": {
+          "word": "pas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schritt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "passo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шаг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कदम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a flat surface on which to place one's foot when moving from one level to another"
+  ],
+  "retired": []
+}

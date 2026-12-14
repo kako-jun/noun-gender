@@ -1,0 +1,58 @@
+{
+  "en": "inefficiency",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of not achieving maximum productivity",
+      "example_en": "The manufacturing process suffered from serious inefficiency that reduced daily output by almost thirty percent consistently.",
+      "tr": {
+        "fr": {
+          "word": "inefficacité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ineffizienz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ineficiencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inefficienza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ineficiência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "неэффективность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عدم كفاءة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अक्षमता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "failure to make the best use of time or resources"
+  ],
+  "retired": []
+}

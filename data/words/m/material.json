@@ -1,0 +1,58 @@
+{
+  "en": "material",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The matter from which a thing is or can be made",
+      "example_en": "The high-quality durable material used in clothing construction ensured long-lasting durability and exceptional comfort.",
+      "tr": {
+        "fr": {
+          "word": "matériau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Material",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "material",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "materiale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "material",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "материал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सामग्री",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "cloth or fabric"
+  ],
+  "retired": []
+}

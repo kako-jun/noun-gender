@@ -1,0 +1,56 @@
+{
+  "en": "robbery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of taking property unlawfully from a person or place by force or threat of force",
+      "example_en": "The daring museum robbery involved sophisticated planning and resulted in the theft of priceless Renaissance artwork pieces.",
+      "tr": {
+        "fr": {
+          "word": "vol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Raub",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "robo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rapina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "roubo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ограбление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डकैती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "saddle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A seat fastened on the back of a horse or other animal for the purpose of riding",
+      "example_en": "The leather saddle was a seat fastened on horse back providing comfortable riding.",
+      "tr": {
+        "fr": {
+          "word": "selle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sattel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "silla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "седло",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "काठी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

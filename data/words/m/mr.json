@@ -1,0 +1,56 @@
+{
+  "en": "mr",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A title used before a surname or full name to address or refer to a man",
+      "example_en": "The respected Mr. Thompson taught mathematics at the high school for three decades.",
+      "tr": {
+        "fr": {
+          "word": "monsieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herr",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "señor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "signor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "senhor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мистер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "श्री",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

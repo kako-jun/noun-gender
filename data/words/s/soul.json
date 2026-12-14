@@ -1,0 +1,58 @@
+{
+  "en": "soul",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The spiritual or immaterial part of a human being or animal, regarded as immortal",
+      "example_en": "The artist believed that music speaks directly to the soul in ways words cannot.",
+      "tr": {
+        "fr": {
+          "word": "âme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Seele",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "душа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "روح",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आत्मा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person's moral or emotional nature"
+  ],
+  "retired": []
+}

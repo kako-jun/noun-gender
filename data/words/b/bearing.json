@@ -1,0 +1,58 @@
+{
+  "en": "bearing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person's way of standing or moving",
+      "example_en": "Her confident bearing and professional demeanor impressed the interview committee immediately.",
+      "tr": {
+        "fr": {
+          "word": "allure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haltung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "porte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "portamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "postura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осанка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यवहार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the direction or position of something relative to a fixed point"
+  ],
+  "retired": []
+}

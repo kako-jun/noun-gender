@@ -1,0 +1,58 @@
+{
+  "en": "festival",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A day or period of celebration, typically a religious commemoration",
+      "example_en": "The international music festival attracted thousands of enthusiastic fans from around the world.",
+      "tr": {
+        "fr": {
+          "word": "festival",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Festival",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "festival",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "festival",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "festival",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фестиваль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهرجان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्सव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an organized series of concerts, plays, or films, typically one held annually in the same place"
+  ],
+  "retired": []
+}

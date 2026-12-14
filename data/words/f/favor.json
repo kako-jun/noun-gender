@@ -1,0 +1,56 @@
+{
+  "en": "favor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of kindness beyond what is due or usual",
+      "example_en": "The neighbor's small favor during a crisis helped prevent a much larger problem.",
+      "tr": {
+        "fr": {
+          "word": "faveur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gefallen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "favor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "favore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "favor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "одолжение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معروف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एहसान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

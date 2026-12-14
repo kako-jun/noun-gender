@@ -1,0 +1,58 @@
+{
+  "en": "basin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A bowl for washing, typically attached to a wall and having faucets",
+      "example_en": "The ceramic basin collects rainwater from the roof for watering the garden naturally.",
+      "tr": {
+        "fr": {
+          "word": "bassin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Becken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuenca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bacino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bacia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "таз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حوض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेसिन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a circular or oval valley or natural depression"
+  ],
+  "retired": []
+}

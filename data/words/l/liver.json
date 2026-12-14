@@ -1,0 +1,56 @@
+{
+  "en": "liver",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large glandular organ in the abdomen that secretes bile and processes toxins, proteins, and carbohydrates",
+      "example_en": "A healthy liver filters blood and produces essential proteins necessary for proper bodily functions.",
+      "tr": {
+        "fr": {
+          "word": "foie",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leber",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hígado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fegato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fígado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "печень",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كبد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जिगर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

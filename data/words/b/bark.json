@@ -1,0 +1,58 @@
+{
+  "en": "bark",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sharp explosive cry of a dog, fox, or seal",
+      "example_en": "The loud persistent bark of the neighbor's dog kept everyone awake all night long.",
+      "tr": {
+        "fr": {
+          "word": "aboiement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bellen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ladrido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abbaio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "latido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نباح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भौंक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the tough exterior covering of a tree"
+  ],
+  "retired": []
+}

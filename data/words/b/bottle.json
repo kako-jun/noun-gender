@@ -1,0 +1,55 @@
+{
+  "en": "bottle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Container for liquids",
+      "tr": {
+        "fr": {
+          "word": "bouteille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flasche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "botella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bottiglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "garrafa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бутылка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زجاجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बोतल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

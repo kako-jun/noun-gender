@@ -1,0 +1,58 @@
+{
+  "en": "pepper",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pungent hot-tasting spice from dried berries",
+      "example_en": "The pungent pepper came from dried berries and added hot-tasting spice to the dish.",
+      "tr": {
+        "fr": {
+          "word": "poivre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pfeffer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pimienta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pepe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pimenta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فلفل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिर्च",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sweet vegetable of the capsicum family"
+  ],
+  "retired": []
+}

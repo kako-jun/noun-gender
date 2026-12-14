@@ -1,0 +1,55 @@
+{
+  "en": "breath",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Air",
+      "tr": {
+        "fr": {
+          "word": "souffle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Atem",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aliento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "respiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "respiração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дыхание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نفس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सांस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

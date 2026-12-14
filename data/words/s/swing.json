@@ -1,0 +1,58 @@
+{
+  "en": "swing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A seat suspended by ropes or chains, on which someone may sit and move back and forth",
+      "example_en": "The playground swing moved back and forth as children took turns pushing each other higher.",
+      "tr": {
+        "fr": {
+          "word": "balançoire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schaukel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "columpio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "altalena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "balanço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "качели",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرجوحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झूला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of swinging"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "whisper",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Soft quiet speech",
+      "tr": {
+        "fr": {
+          "word": "chuchotement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flüstern",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "susurro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sussurro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sussurro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шёпот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "همس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फुसफुसाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

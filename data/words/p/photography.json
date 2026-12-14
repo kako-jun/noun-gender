@@ -1,0 +1,56 @@
+{
+  "en": "photography",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The art, application, and practice of creating images by recording light on a sensitive medium",
+      "example_en": "The nature photography was the art and practice of creating images by recording light.",
+      "tr": {
+        "fr": {
+          "word": "photographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fotografie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fotografía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fotografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fotografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фотография",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تصوير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फोटोग्राफी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

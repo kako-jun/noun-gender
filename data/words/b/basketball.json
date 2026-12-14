@@ -1,0 +1,56 @@
+{
+  "en": "basketball",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A game played between two teams of five players who score by throwing a ball through a netted hoop",
+      "example_en": "College basketball tournaments generate tremendous excitement among passionate fans every March.",
+      "tr": {
+        "fr": {
+          "word": "basketball",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Basketball",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "baloncesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pallacanestro",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "basquete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "баскетбол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرة سلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बास्केटबॉल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

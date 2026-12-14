@@ -1,0 +1,58 @@
+{
+  "en": "stake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strong wooden or metal post with a point at one end, driven into the ground to support something",
+      "example_en": "The wooden stake was driven deep into the ground to support the young tree sapling.",
+      "tr": {
+        "fr": {
+          "word": "pieu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pfahl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estaca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "palo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estaca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وتد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खूंटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sum of money gambled or wagered"
+  ],
+  "retired": []
+}

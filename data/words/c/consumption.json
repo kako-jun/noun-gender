@@ -1,0 +1,56 @@
+{
+  "en": "consumption",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of using up a resource or eating and drinking something",
+      "example_en": "Energy consumption increases significantly during extremely cold winter months in northern regions.",
+      "tr": {
+        "fr": {
+          "word": "consommation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbrauch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consumo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consumo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "consumo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "потребление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استهلاك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खपत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

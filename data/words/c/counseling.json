@@ -1,0 +1,56 @@
+{
+  "en": "counseling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The provision of professional assistance and guidance in resolving personal or psychological problems",
+      "example_en": "Professional counseling supported the emotional healing process after trauma for many months.",
+      "tr": {
+        "fr": {
+          "word": "conseil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beratung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asesoramiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consulenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aconselhamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "консультирование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إرشاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परामर्श",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

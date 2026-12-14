@@ -1,0 +1,58 @@
+{
+  "en": "third",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Constituting number three in a sequence",
+      "example_en": "The final third of the game determined which team would advance to the championship round.",
+      "tr": {
+        "fr": {
+          "word": "tiers",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drittel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tercio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "terzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "terço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "треть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثلث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तीसरा भाग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "each of three equal parts into which something is divided"
+  ],
+  "retired": []
+}

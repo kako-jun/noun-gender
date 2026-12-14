@@ -1,0 +1,56 @@
+{
+  "en": "disease",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A disorder of structure or function in a living organism that produces specific symptoms",
+      "example_en": "The rare disease required specialized treatment protocol and care from expert doctors.",
+      "tr": {
+        "fr": {
+          "word": "maladie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krankheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enfermedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "malattia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "doença",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "болезнь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बीमारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

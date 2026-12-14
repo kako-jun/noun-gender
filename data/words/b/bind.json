@@ -1,0 +1,58 @@
+{
+  "en": "bind",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A problematic or difficult situation",
+      "example_en": "The difficult bind forced her to choose between career advancement and family obligations.",
+      "tr": {
+        "fr": {
+          "word": "situation difficile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zwickmühle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aprieto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "difficoltà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aperto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "затруднительное положение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ورطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बंधन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the act of tying or fastening something tightly"
+  ],
+  "retired": []
+}

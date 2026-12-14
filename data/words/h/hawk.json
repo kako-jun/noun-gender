@@ -1,0 +1,56 @@
+{
+  "en": "hawk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A bird of prey with broad rounded wings and a long tail, known for its keen eyesight and hunting abilities",
+      "example_en": "The red-tailed hawk circled overhead, hunting patiently for small mammals in the open field.",
+      "tr": {
+        "fr": {
+          "word": "faucon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Habicht",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "halcón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "falco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "falcão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ястреб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صقر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

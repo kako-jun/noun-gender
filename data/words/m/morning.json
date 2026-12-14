@@ -1,0 +1,56 @@
+{
+  "en": "morning",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The period of time between midnight and noon, especially from sunrise to noon",
+      "example_en": "The quiet peaceful morning offered the perfect time for personal reflection and planning the day.",
+      "tr": {
+        "fr": {
+          "word": "matin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Morgen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mañana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mattina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "manhã",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "утро",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صباح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुबह",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

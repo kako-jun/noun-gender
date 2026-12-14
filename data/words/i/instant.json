@@ -1,0 +1,59 @@
+{
+  "en": "instant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A precise moment in time",
+      "example_en": "The urgent decision required an instant response to the emergency situation without delay.",
+      "tr": {
+        "fr": {
+          "word": "instant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Augenblick",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "instante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "istante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "instante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мгновение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لحظة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a very brief period",
+    "happening immediately without delay"
+  ],
+  "retired": []
+}

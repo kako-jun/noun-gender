@@ -1,0 +1,56 @@
+{
+  "en": "cucumber",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long cylindrical green-skinned fruit with watery flesh, eaten as a vegetable",
+      "example_en": "The crisp cucumber provided refreshing texture to the salad at summer lunch.",
+      "tr": {
+        "fr": {
+          "word": "concombre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gurke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pepino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cetriolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pepino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "огурец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خيار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खीरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

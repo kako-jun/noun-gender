@@ -1,0 +1,56 @@
+{
+  "en": "piano",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large musical instrument with a keyboard, producing sound by hammers striking strings when keys are pressed",
+      "example_en": "The grand piano was a large musical instrument with keyboard producing sound by hammers.",
+      "tr": {
+        "fr": {
+          "word": "piano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klavier",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "piano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pianoforte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "piano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фортепиано",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيانو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पियानो",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

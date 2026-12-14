@@ -1,0 +1,58 @@
+{
+  "en": "theory",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A supposition or a system of ideas intended to explain something",
+      "example_en": "The scientific theory explains natural phenomena through testable hypotheses and empirical evidence gathered systematically.",
+      "tr": {
+        "fr": {
+          "word": "théorie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Theorie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "teoría",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "teoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "teoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "теория",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نظرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिद्धांत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an idea used to account for a situation or justify an action"
+  ],
+  "retired": []
+}

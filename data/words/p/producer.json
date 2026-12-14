@@ -1,0 +1,58 @@
+{
+  "en": "producer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person, company, or country that makes, grows, or supplies goods or services",
+      "example_en": "The movie producer was a person who financed and supplied resources for film project.",
+      "tr": {
+        "fr": {
+          "word": "producteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Produzent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "productor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "produttore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "produtor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "производитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منتج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्माता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one who finances theatrical productions"
+  ],
+  "retired": []
+}

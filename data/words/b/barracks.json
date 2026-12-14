@@ -1,0 +1,56 @@
+{
+  "en": "barracks",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building or group of buildings used to house soldiers",
+      "example_en": "The military barracks housed over five hundred soldiers in basic but functional accommodations.",
+      "tr": {
+        "fr": {
+          "word": "caserne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kaserne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuartel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "caserma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quartel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "казарма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثكنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बैरक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

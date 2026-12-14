@@ -1,0 +1,56 @@
+{
+  "en": "tail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The hindmost part of an animal, especially when prolonged beyond the rest of the body",
+      "example_en": "The dog's tail wagged enthusiastically whenever his owner came home from work each evening.",
+      "tr": {
+        "fr": {
+          "word": "queue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwanz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cauda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хвост",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पूंछ",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

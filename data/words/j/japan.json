@@ -1,0 +1,57 @@
+{
+  "en": "japan",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Japan",
+      "gloss_en": "An island country in East Asia consisting of four main islands and numerous smaller ones",
+      "example_en": "Visiting Japan for the first time revealed a fascinating blend of ancient tradition and modernity.",
+      "tr": {
+        "fr": {
+          "word": "Japon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Japan",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Japón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Giappone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Japão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Япония",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اليابان",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जापान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "curiosity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strong desire to know or learn something",
+      "example_en": "The child's curiosity sparked a lifelong passion for learning everything about world.",
+      "tr": {
+        "fr": {
+          "word": "curiosité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Neugier",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "curiosidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "curiosità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "curiosidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "любопытство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فضول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जिज्ञासा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an unusual or interesting object or fact"
+  ],
+  "retired": []
+}

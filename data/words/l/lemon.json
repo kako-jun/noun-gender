@@ -1,0 +1,56 @@
+{
+  "en": "lemon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pale yellow oval citrus fruit with thick skin and fragrant acidic juice",
+      "example_en": "The fresh lemon juice squeezed over grilled seafood added a wonderful bright zesty flavor profile.",
+      "tr": {
+        "fr": {
+          "word": "citron",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zitrone",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "limón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "limone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "limão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лимон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ليمون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नींबू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "rush",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden quick movement toward something or someone",
+      "example_en": "The morning rush was a sudden quick movement toward workplace creating heavy traffic.",
+      "tr": {
+        "fr": {
+          "word": "ruée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ansturm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pressa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спешка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اندفاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भीड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden strong demand for a commodity"
+  ],
+  "retired": []
+}

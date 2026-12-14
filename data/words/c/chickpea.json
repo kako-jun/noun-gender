@@ -1,0 +1,57 @@
+{
+  "en": "chickpea",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Round edible seed",
+      "tr": {
+        "fr": {
+          "word": "pois",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kichererbse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "garbanzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cece",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grão-de-bico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нут",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حمص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "garbanzo bean"
+  ],
+  "retired": []
+}

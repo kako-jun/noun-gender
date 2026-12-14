@@ -1,0 +1,58 @@
+{
+  "en": "sandy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Covered with or consisting of sand",
+      "example_en": "The beach sandy area was covered with sand feeling warm beneath bare summer feet.",
+      "tr": {
+        "fr": {
+          "word": "sablonneux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sandfläche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arenal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "area sabbiosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "área arenosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "песчаность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منطقة رملية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेतीली जगह",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "having a yellowish-brown color resembling sand"
+  ],
+  "retired": []
+}

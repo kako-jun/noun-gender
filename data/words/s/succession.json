@@ -1,0 +1,58 @@
+{
+  "en": "succession",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A number of people or things sharing a specified characteristic and following one after the other",
+      "example_en": "The line of succession to the throne follows strict rules established centuries ago by law.",
+      "tr": {
+        "fr": {
+          "word": "succession",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nachfolge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sucesión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "successione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sucessão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "последовательность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خلافة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्तराधिकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action or process of inheriting a title or office"
+  ],
+  "retired": []
+}

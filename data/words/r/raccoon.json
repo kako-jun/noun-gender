@@ -1,0 +1,56 @@
+{
+  "en": "raccoon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A grayish-brown American mammal that has a foxlike face with a black mask and a ringed tail",
+      "example_en": "The clever urban raccoon adapted to city life by scavenging garbage bins and living in attics.",
+      "tr": {
+        "fr": {
+          "word": "raton laveur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Waschbär",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mapache",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "procione",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "guaxinim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "енот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راكون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रैकून",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

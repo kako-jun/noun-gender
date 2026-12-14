@@ -1,0 +1,57 @@
+{
+  "en": "breadth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Width",
+      "tr": {
+        "fr": {
+          "word": "largeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Breite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anchura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "larghezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "largura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ширина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चौड़ाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "extent from side to side"
+  ],
+  "retired": []
+}

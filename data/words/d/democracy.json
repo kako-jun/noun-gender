@@ -1,0 +1,58 @@
+{
+  "en": "democracy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A system of government by the whole population through elected representatives",
+      "example_en": "Modern democracy requires informed and active citizen participation always in the process.",
+      "tr": {
+        "fr": {
+          "word": "démocratie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Demokratie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "democracia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "democrazia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "democracia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "демократия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ديمقراطية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लोकतंत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "equality"
+  ],
+  "retired": []
+}

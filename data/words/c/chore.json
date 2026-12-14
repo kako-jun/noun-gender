@@ -1,0 +1,57 @@
+{
+  "en": "chore",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Routine household task",
+      "tr": {
+        "fr": {
+          "word": "corvée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hausarbeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tarea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "faccenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tarefa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обязанность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهمة منزلية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घरेलू कार्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "unpleasant but necessary job"
+  ],
+  "retired": []
+}

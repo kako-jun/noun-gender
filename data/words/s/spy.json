@@ -1,0 +1,56 @@
+{
+  "en": "spy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who secretly collects and reports information on the activities, movements, and plans of an enemy or competitor",
+      "example_en": "The undercover spy gathered classified intelligence information for years without detection by enemy security forces.",
+      "tr": {
+        "fr": {
+          "word": "espion",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spion",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espía",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espião",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шпион",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جاسوس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जासूस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

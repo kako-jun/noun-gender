@@ -1,0 +1,59 @@
+{
+  "en": "gospel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The teaching or revelation of Christ",
+      "example_en": "The church choir sang traditional gospel hymns beautifully during the Sunday morning worship service.",
+      "tr": {
+        "fr": {
+          "word": "évangile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Evangelium",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "evangelio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vangelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "evangelho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "евангелие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنجيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुसमाचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thing regarded as absolutely true",
+    "a style of fervent evangelical religious music"
+  ],
+  "retired": []
+}

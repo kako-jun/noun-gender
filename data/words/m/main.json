@@ -1,0 +1,58 @@
+{
+  "en": "main",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A principal pipe carrying water or gas to buildings",
+      "example_en": "The catastrophically broken water main flooded the entire residential street with thousands of gallons rapidly.",
+      "tr": {
+        "fr": {
+          "word": "conduite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hauptleitung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tubería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conduttura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "principal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "магистраль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أنبوب رئيسي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुख्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the open ocean"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "owner",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who owns something",
+      "example_en": "The business owner expanded operations successfully nationwide over several years.",
+      "tr": {
+        "fr": {
+          "word": "propriétaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eigentümer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dueño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "proprietario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "proprietário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "владелец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مالك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मालिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a proprietor of a business"
+  ],
+  "retired": []
+}

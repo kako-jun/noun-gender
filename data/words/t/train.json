@@ -1,0 +1,55 @@
+{
+  "en": "train",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Railway vehicle",
+      "tr": {
+        "fr": {
+          "word": "train",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tren",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "treno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trem",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поезд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेलगाड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

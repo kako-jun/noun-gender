@@ -1,0 +1,58 @@
+{
+  "en": "text",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A book or other written or printed work, regarded in terms of its content rather than its physical form",
+      "example_en": "The ancient religious text contained wisdom and teachings that influenced civilizations for thousands of years.",
+      "tr": {
+        "fr": {
+          "word": "texte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Text",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "texto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "testo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "texto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "текст",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाठ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the main body of written or printed material"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "madam",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A polite or respectful form of address for a woman",
+      "example_en": "The polite sales clerk asked respectfully, may I help you find something today, Madam?",
+      "tr": {
+        "fr": {
+          "word": "madame",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gnädige Frau",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "señora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "signora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "senhora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мадам",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيدتي",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "महोदया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "analyst",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who conducts analysis or is skilled in analysis",
+      "example_en": "The financial analyst reviewed quarterly earnings reports carefully to provide investment recommendations to institutional clients.",
+      "tr": {
+        "fr": {
+          "word": "analyste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Analyst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "analista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "analista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "analista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аналитик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محلل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विश्लेषक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "someone who examines something in detail"
+  ],
+  "retired": []
+}

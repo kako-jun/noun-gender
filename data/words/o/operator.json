@@ -1,0 +1,58 @@
+{
+  "en": "operator",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who operates equipment or a machine",
+      "example_en": "The skilled machine operator maintained equipment efficiency daily throughout production.",
+      "tr": {
+        "fr": {
+          "word": "opérateur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bediener",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "operador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "operatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "operador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оператор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشغل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऑपरेटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or company that runs a business"
+  ],
+  "retired": []
+}

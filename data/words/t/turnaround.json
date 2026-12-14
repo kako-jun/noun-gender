@@ -1,0 +1,55 @@
+{
+  "en": "turnaround",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Complete change",
+      "tr": {
+        "fr": {
+          "word": "revirement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wende",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cambio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "svolta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reviravolta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разворот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تغيير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिवर्तन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

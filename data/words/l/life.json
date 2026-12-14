@@ -1,0 +1,58 @@
+{
+  "en": "life",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The condition that distinguishes animals and plants from inorganic matter",
+      "example_en": "Her overall quality of daily life improved dramatically through adopting consistently healthy lifestyle choices and habits.",
+      "tr": {
+        "fr": {
+          "word": "vie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leben",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жизнь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حياة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जीवन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the existence of an individual"
+  ],
+  "retired": []
+}

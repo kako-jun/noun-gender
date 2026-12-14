@@ -1,0 +1,58 @@
+{
+  "en": "method",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular procedure for accomplishing something",
+      "example_en": "The scientifically proven method achieved remarkably consistent results every single time without fail.",
+      "tr": {
+        "fr": {
+          "word": "méthode",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Methode",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "método",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "metodo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "método",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "метод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طريقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विधि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "orderliness of thought or behavior"
+  ],
+  "retired": []
+}

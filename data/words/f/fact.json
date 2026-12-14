@@ -1,0 +1,56 @@
+{
+  "en": "fact",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing that is known or proved to be true",
+      "example_en": "The scientific fact supported the researcher's hypothesis through rigorous experimental evidence.",
+      "tr": {
+        "fr": {
+          "word": "fait",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tatsache",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hecho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fatto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "факт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حقيقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तथ्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "waterfall",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Water falling from height",
+      "tr": {
+        "fr": {
+          "word": "cascade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wasserfall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cascada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cascata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cachoeira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "водопад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شلال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झरना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

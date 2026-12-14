@@ -1,0 +1,56 @@
+{
+  "en": "sky",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The region of the atmosphere and outer space seen from the earth",
+      "example_en": "The clear evening sky revealed thousands of stars and several visible planets to observers.",
+      "tr": {
+        "fr": {
+          "word": "ciel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Himmel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cielo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cielo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "céu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "небо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سماء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आकाश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

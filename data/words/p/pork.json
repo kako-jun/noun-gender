@@ -1,0 +1,56 @@
+{
+  "en": "pork",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The flesh of a pig used as food, especially when uncured",
+      "example_en": "Barbecued pork served with traditional coleslaw and cornbread delighted guests at summer picnic.",
+      "tr": {
+        "fr": {
+          "word": "porc",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schweinefleisch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cerdo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maiale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carne de porco",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свинина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لحم خنزير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूअर का मांस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

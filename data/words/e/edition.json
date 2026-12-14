@@ -1,0 +1,58 @@
+{
+  "en": "edition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular form or version of a published text",
+      "example_en": "The first edition book was extremely valuable to collectors around the world.",
+      "tr": {
+        "fr": {
+          "word": "édition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausgabe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "edición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "edizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "edição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "издание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संस्करण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "all copies of a book issued at one time"
+  ],
+  "retired": []
+}

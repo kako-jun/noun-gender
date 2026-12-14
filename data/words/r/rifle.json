@@ -1,0 +1,56 @@
+{
+  "en": "rifle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A firearm designed to be fired from the shoulder, with a long spirally grooved barrel",
+      "example_en": "The hunter cleaned his rifle carefully after each use to maintain its accuracy and prevent rust damage.",
+      "tr": {
+        "fr": {
+          "word": "fusil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewehr",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rifle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fucile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rifle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "винтовка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بندقية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राइफल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

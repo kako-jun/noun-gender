@@ -1,0 +1,57 @@
+{
+  "en": "brace",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Support structure",
+      "tr": {
+        "fr": {
+          "word": "support",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stütze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "soporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "supporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "опора",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دعامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "pair"
+  ],
+  "retired": []
+}

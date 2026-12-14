@@ -1,0 +1,57 @@
+{
+  "en": "calculus",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Branch of mathematics dealing with derivatives and integrals",
+      "tr": {
+        "fr": {
+          "word": "calcul",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Analysis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cálculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calcolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cálculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "математический анализ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حساب تفاضلي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कलन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "medical deposit"
+  ],
+  "retired": []
+}

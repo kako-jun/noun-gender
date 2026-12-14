@@ -1,0 +1,56 @@
+{
+  "en": "evidence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The available body of facts or information indicating whether a belief or proposition is true or valid",
+      "example_en": "Forensic evidence presented at trial proved conclusive in determining the defendant's guilt.",
+      "tr": {
+        "fr": {
+          "word": "preuve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beweis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "evidencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prova",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "evidência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доказательство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دليل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साक्ष्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

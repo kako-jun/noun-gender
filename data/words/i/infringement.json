@@ -1,0 +1,58 @@
+{
+  "en": "infringement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of breaking the terms of a law, agreement, or right",
+      "example_en": "Copyright infringement resulted in substantial financial penalties and legal consequences for the company.",
+      "tr": {
+        "fr": {
+          "word": "infraction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verstoß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "infracción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "violazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "infração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нарушение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انتهاك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उल्लंघन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a violation or breach"
+  ],
+  "retired": []
+}

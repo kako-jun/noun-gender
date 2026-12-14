@@ -1,0 +1,58 @@
+{
+  "en": "potluck",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A meal or party to which each of the guests contributes a dish",
+      "example_en": "Everyone brought homemade dishes to the potluck, creating a delicious variety of international foods and flavors.",
+      "tr": {
+        "fr": {
+          "word": "repas-partage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zufallsessen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comida compartida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pranzo condiviso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prato-coletivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обед в складчину",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وجبة جماعية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पॉटलक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "whatever is available without planning"
+  ],
+  "retired": []
+}

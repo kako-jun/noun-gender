@@ -1,0 +1,56 @@
+{
+  "en": "jug",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large container for liquids with a narrow mouth and a handle",
+      "example_en": "The large ceramic jug held fresh cold water for serving during the family dinner gathering.",
+      "tr": {
+        "fr": {
+          "word": "cruche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jarra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "brocca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jarro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кувшин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إبريق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

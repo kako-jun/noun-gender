@@ -1,0 +1,56 @@
+{
+  "en": "entail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something that is required as a necessary accompaniment or result of something else",
+      "example_en": "The construction project will entail significant investment and careful planning over months.",
+      "tr": {
+        "fr": {
+          "word": "conséquence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erfordernis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "implicación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conseguenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "requisito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "необходимость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متطلب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवश्यकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

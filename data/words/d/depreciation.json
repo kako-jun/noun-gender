@@ -1,0 +1,56 @@
+{
+  "en": "depreciation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A decrease in the value of an asset over time due to wear and tear or obsolescence",
+      "example_en": "Car depreciation significantly reduced the resale value over years of use gradually.",
+      "tr": {
+        "fr": {
+          "word": "dépréciation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abschreibung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "depreciación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deprezzamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "depreciação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "амортизация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انخفاض قيمة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूल्यह्रास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

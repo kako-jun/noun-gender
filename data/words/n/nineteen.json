@@ -1,0 +1,58 @@
+{
+  "en": "nineteen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the sum of ten and nine",
+      "example_en": "The age nineteen marked an important independence milestone year for most young adults.",
+      "tr": {
+        "fr": {
+          "word": "dix-neuf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Neunzehn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diecinueve",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diciannove",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dezenove",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "девятнадцать",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسعة عشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उन्नीस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than eighteen"
+  ],
+  "retired": []
+}

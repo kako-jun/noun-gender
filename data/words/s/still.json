@@ -1,0 +1,59 @@
+{
+  "en": "still",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Deep silence and calm",
+      "example_en": "The morning still of the lake's surface created a perfect mirror reflection of surrounding mountains.",
+      "tr": {
+        "fr": {
+          "word": "calme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "quietud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quietude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тишина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سكون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शांति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a photograph as opposed to a video",
+    "an apparatus for distilling alcoholic drinks"
+  ],
+  "retired": []
+}

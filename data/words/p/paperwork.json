@@ -1,0 +1,56 @@
+{
+  "en": "paperwork",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Routine work involving written documents such as forms, records, or letters",
+      "example_en": "Bureaucratic paperwork significantly delayed the immigration application process by requiring extensive documentation and verification procedures repeatedly.",
+      "tr": {
+        "fr": {
+          "word": "paperasse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schreibarbeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "papeleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scartoffie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "papelada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бумажная работа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أعمال ورقية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कागजी काम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

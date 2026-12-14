@@ -1,0 +1,58 @@
+{
+  "en": "reed",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tall slender-leaved plant that grows in water or marshy ground",
+      "example_en": "The tall reed was a slender-leaved plant that grew in water near marshy ground.",
+      "tr": {
+        "fr": {
+          "word": "roseau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schilf",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "junco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "canna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "junco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тростник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قصب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नरकट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thin strip that vibrates to produce sound in wind instruments"
+  ],
+  "retired": []
+}

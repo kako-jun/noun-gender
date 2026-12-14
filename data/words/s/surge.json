@@ -1,0 +1,58 @@
+{
+  "en": "surge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden powerful forward or upward movement",
+      "example_en": "The sudden power surge damaged sensitive electronic equipment throughout the office building requiring expensive repairs.",
+      "tr": {
+        "fr": {
+          "word": "montée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anstieg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oleada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ondata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "surto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "всплеск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उछाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden large temporary increase"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "assurance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A positive declaration intended to give confidence",
+      "example_en": "The manager's confident assurance helped calm anxious employees worried about potential layoffs.",
+      "tr": {
+        "fr": {
+          "word": "assurance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zusicherung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "seguridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "garanzia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "garantia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "уверенность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضمان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आश्वासन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "confidence or certainty in one's abilities"
+  ],
+  "retired": []
+}

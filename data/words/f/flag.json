@@ -1,0 +1,56 @@
+{
+  "en": "flag",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of cloth or similar material, typically oblong or square, attachable by one edge to a pole or rope and used as the symbol or emblem of a country or institution",
+      "example_en": "The national flag waved proudly in strong winds above the government building daily.",
+      "tr": {
+        "fr": {
+          "word": "drapeau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flagge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bandera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bandiera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bandeira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "флаг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झंडा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

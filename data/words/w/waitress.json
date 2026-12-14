@@ -1,0 +1,55 @@
+{
+  "en": "waitress",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Female restaurant server",
+      "tr": {
+        "fr": {
+          "word": "serveuse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kellnerin",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mesera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cameriera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "garçonete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "официантка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نادلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वेट्रेस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

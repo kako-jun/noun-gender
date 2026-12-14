@@ -1,0 +1,58 @@
+{
+  "en": "asylum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The protection granted by a nation to someone who has fled their native country",
+      "example_en": "The government granted political asylum to refugees fleeing persecution and violence in their homeland.",
+      "tr": {
+        "fr": {
+          "word": "asile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Asyl",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "asilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "asilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "убежище",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لجوء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शरण",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an institution for care of people"
+  ],
+  "retired": []
+}

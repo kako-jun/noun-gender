@@ -1,0 +1,56 @@
+{
+  "en": "marble",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hard crystalline metamorphic rock capable of taking a high polish, used in sculpture and architecture",
+      "example_en": "Carrara marble provided exquisite material for Renaissance masterpieces by Michelangelo and other sculptors.",
+      "tr": {
+        "fr": {
+          "word": "marbre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Marmor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mármol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mármore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мрамор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رخام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संगमरमर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

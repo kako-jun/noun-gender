@@ -1,0 +1,58 @@
+{
+  "en": "rear",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The back part of something, especially a building or vehicle",
+      "example_en": "The car rear was the back part of vehicle sustaining damage during collision yesterday.",
+      "tr": {
+        "fr": {
+          "word": "arrière",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rückseite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parte trasera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "retro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "traseira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "задняя",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مؤخرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पिछला भाग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the space behind something"
+  ],
+  "retired": []
+}

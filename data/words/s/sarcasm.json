@@ -1,0 +1,58 @@
+{
+  "en": "sarcasm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The use of irony to mock or convey contempt",
+      "example_en": "The sharp sarcasm was the use of irony to mock concealing underlying feelings.",
+      "tr": {
+        "fr": {
+          "word": "sarcasme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sarkasmus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sarcasmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sarcasmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sarcasmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сарказм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سخرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यंग्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "sharp bitter or cutting expression or remark"
+  ],
+  "retired": []
+}

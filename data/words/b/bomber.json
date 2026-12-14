@@ -1,0 +1,55 @@
+{
+  "en": "bomber",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Aircraft designed to drop bombs",
+      "tr": {
+        "fr": {
+          "word": "bombardier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bomber",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bombardero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bombardiere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bombardeiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бомбардировщик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاذفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बमवर्षक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

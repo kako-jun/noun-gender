@@ -1,0 +1,55 @@
+{
+  "en": "will",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Intention",
+      "tr": {
+        "fr": {
+          "word": "volonté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wille",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "voluntad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "volontà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vontade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إرادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इच्छा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

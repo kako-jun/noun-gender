@@ -1,0 +1,58 @@
+{
+  "en": "backache",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A prolonged pain in one's back",
+      "example_en": "His persistent backache made sitting at the computer desk extremely uncomfortable for long periods.",
+      "tr": {
+        "fr": {
+          "word": "mal de dos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rückenschmerzen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dolor de espalda",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mal di schiena",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dor nas costas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "боль в спине",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألم الظهر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमरदर्द",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "discomfort or pain in the back area"
+  ],
+  "retired": []
+}

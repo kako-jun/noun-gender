@@ -1,0 +1,58 @@
+{
+  "en": "positive",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A good, affirmative, or constructive quality or attribute",
+      "example_en": "The test result was a false positive, causing unnecessary worry and stress.",
+      "tr": {
+        "fr": {
+          "word": "positif",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Positiv",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "positivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "positivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "positivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "положительное",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيجابي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सकारात्मक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an image showing light and dark as in original scene"
+  ],
+  "retired": []
+}

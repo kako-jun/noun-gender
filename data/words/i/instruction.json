@@ -1,0 +1,58 @@
+{
+  "en": "instruction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A direction or order telling someone what to do",
+      "example_en": "Clear instruction from the manual helped users assemble the furniture correctly and safely.",
+      "tr": {
+        "fr": {
+          "word": "instruction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anweisung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "instrucción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "istruzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "instrução",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инструкция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعليمات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्देश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "detailed information on how something should be done or operated"
+  ],
+  "retired": []
+}

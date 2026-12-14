@@ -1,0 +1,58 @@
+{
+  "en": "offensive",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An attacking military campaign",
+      "example_en": "The military offensive advanced through enemy territory successfully despite resistance.",
+      "tr": {
+        "fr": {
+          "word": "offensive",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Offensive",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ofensiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "offensiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ofensiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наступление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هجوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आक्रमण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an organized campaign with a particular aim"
+  ],
+  "retired": []
+}

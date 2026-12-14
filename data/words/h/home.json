@@ -1,0 +1,56 @@
+{
+  "en": "home",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The place where one lives permanently, especially as a member of a family or household",
+      "example_en": "A comfortable home provides shelter, security, and emotional well-being for families.",
+      "tr": {
+        "fr": {
+          "word": "maison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heim",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hogar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "casa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дом",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منزل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "pumpkin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large rounded orange-yellow fruit with thick shell and edible flesh, grown as vegetable",
+      "example_en": "The giant pumpkin weighed over 1000 pounds at harvest festival, breaking local records.",
+      "tr": {
+        "fr": {
+          "word": "citrouille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kürbis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calabaza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zucca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abóbora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тыква",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يقطين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कद्दू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

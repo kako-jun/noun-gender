@@ -1,0 +1,58 @@
+{
+  "en": "disaster",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden event causing great damage or loss of life",
+      "example_en": "The natural disaster displaced thousands of families from homes during the crisis.",
+      "tr": {
+        "fr": {
+          "word": "catastrophe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Katastrophe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desastre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disastro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desastre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бедствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كارثة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आपदा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a calamitous event"
+  ],
+  "retired": []
+}

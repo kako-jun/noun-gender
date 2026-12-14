@@ -1,0 +1,55 @@
+{
+  "en": "venture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Business undertaking",
+      "tr": {
+        "fr": {
+          "word": "entreprise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unternehmen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empresa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "impresa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empreendimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предприятие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشروع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उद्यम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "defense",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of defending from or resisting attack",
+      "example_en": "The strong defense prevented enemy territorial advance successfully today during the battle.",
+      "tr": {
+        "fr": {
+          "word": "défense",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verteidigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "defensa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "difesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "defesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оборона",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دفاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "arguments presented to support a case"
+  ],
+  "retired": []
+}

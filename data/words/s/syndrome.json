@@ -1,0 +1,56 @@
+{
+  "en": "syndrome",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of symptoms that consistently occur together or a condition characterized by a set of associated symptoms",
+      "example_en": "The genetic syndrome causes a variety of developmental and health problems requiring specialized medical care.",
+      "tr": {
+        "fr": {
+          "word": "syndrome",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Syndrom",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "síndrome",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sindrome",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "síndrome",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "синдром",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متلازمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिंड्रोम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

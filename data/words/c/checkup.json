@@ -1,0 +1,57 @@
+{
+  "en": "checkup",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thorough medical or dental examination to detect any problems",
+      "tr": {
+        "fr": {
+          "word": "examen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Untersuchung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "chequeo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "controllo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обследование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فحص طبي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जाँच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a routine health inspection"
+  ],
+  "retired": []
+}

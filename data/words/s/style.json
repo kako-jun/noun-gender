@@ -1,0 +1,58 @@
+{
+  "en": "style",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A manner of doing something",
+      "example_en": "The architectural style of the building reflected the design trends popular during the early twentieth century.",
+      "tr": {
+        "fr": {
+          "word": "style",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стиль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسلوب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शैली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a distinctive appearance, typically determined by the principles according to which something is designed"
+  ],
+  "retired": []
+}

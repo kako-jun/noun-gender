@@ -1,0 +1,56 @@
+{
+  "en": "curse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A solemn utterance intended to invoke supernatural harm on someone or something",
+      "example_en": "The ancient curse supposedly protected the sacred burial ground from intruders forever.",
+      "tr": {
+        "fr": {
+          "word": "malédiction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fluch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "maldición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maledizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "maldição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проклятие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لعنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "श्राप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

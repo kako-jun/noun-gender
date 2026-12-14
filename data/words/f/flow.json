@@ -1,0 +1,56 @@
+{
+  "en": "flow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or fact of moving along in a steady, continuous stream",
+      "example_en": "The river's flow increased dramatically after several days of heavy rainfall upstream.",
+      "tr": {
+        "fr": {
+          "word": "flux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fluss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "flujo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "flusso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fluxo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدفق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रवाह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

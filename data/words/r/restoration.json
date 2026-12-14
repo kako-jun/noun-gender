@@ -1,0 +1,58 @@
+{
+  "en": "restoration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of returning something to a former owner, place, or condition",
+      "example_en": "Art restoration revealed original colors beneath aged varnish on centuries-old paintings.",
+      "tr": {
+        "fr": {
+          "word": "restauration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Restaurierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "restauración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "restauro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "restauração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "реставрация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترميم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बहाली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of repairing or renovating"
+  ],
+  "retired": []
+}

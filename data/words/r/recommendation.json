@@ -1,0 +1,58 @@
+{
+  "en": "recommendation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A suggestion or proposal as to the best course of action",
+      "example_en": "The doctor recommendation was a suggestion as to best course of action leading consultation.",
+      "tr": {
+        "fr": {
+          "word": "recommandation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Empfehlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recomendación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raccomandazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recomendação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рекомендация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توصية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिफारिश",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a favorable statement about someone's character"
+  ],
+  "retired": []
+}

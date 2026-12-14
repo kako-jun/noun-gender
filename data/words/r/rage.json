@@ -1,0 +1,59 @@
+{
+  "en": "rage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Violent uncontrollable anger",
+      "example_en": "Drivers experienced road rage during heavy traffic congestion on highway during rush hour.",
+      "tr": {
+        "fr": {
+          "word": "rage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wut",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rabia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rabbia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "raiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ярость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غضب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्रोध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a vehement desire or passion",
+    "an instance of aggressive behavior"
+  ],
+  "retired": []
+}

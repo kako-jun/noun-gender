@@ -1,0 +1,58 @@
+{
+  "en": "barrel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cylindrical container bulging out in the middle, traditionally made of wooden staves",
+      "example_en": "The oak barrel imparts complex flavors to whiskey during years of careful aging.",
+      "tr": {
+        "fr": {
+          "word": "tonneau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fass",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barril",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "barile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "barril",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бочка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برميل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बैरल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the tube of a gun"
+  ],
+  "retired": []
+}

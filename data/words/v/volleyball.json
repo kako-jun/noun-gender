@@ -1,0 +1,55 @@
+{
+  "en": "volleyball",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Team sport with net",
+      "tr": {
+        "fr": {
+          "word": "volley-ball",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Volleyball",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "voleibol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pallavolo",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vôlei",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "волейбол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرة طائرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वॉलीबॉल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

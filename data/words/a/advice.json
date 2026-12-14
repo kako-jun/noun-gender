@@ -1,0 +1,56 @@
+{
+  "en": "advice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Guidance or recommendations concerning prudent future action, typically given by someone regarded as knowledgeable",
+      "example_en": "His grandmother's wise advice about patience and perseverance has guided him throughout his life.",
+      "tr": {
+        "fr": {
+          "word": "conseil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consiglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conselho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "совет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نصيحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सलाह",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

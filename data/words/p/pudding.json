@@ -1,0 +1,58 @@
+{
+  "en": "pudding",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dessert with a creamy consistency",
+      "example_en": "The smooth vanilla pudding had a creamy consistency that delighted children and adults at the party.",
+      "tr": {
+        "fr": {
+          "word": "pudding",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pudding",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pudín",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "budino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pudim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пудинг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بودينغ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हलवा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sweet or savory steamed dish made with flour"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "loss",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fact or process of losing something or someone",
+      "example_en": "The devastating financial loss during the market crash forced the family to sell their home immediately.",
+      "tr": {
+        "fr": {
+          "word": "perte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verlust",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pérdida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "perdita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "потеря",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خسارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हानि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state of no longer having something"
+  ],
+  "retired": []
+}

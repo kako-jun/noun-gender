@@ -1,0 +1,55 @@
+{
+  "en": "claw",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sharp nail",
+      "tr": {
+        "fr": {
+          "word": "griffe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kralle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "garra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "artiglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "garra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "коготь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مخلب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पंजा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

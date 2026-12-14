@@ -1,0 +1,55 @@
+{
+  "en": "centimeter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Metric length unit",
+      "tr": {
+        "fr": {
+          "word": "centimètre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zentimeter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "centímetro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "centimetro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "centímetro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сантиметр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سنتيمتر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सेंटीमीटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

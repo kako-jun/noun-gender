@@ -1,0 +1,56 @@
+{
+  "en": "lemonade",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A drink made from lemon juice, water, and sugar",
+      "example_en": "The ice-cold homemade lemonade perfectly refreshed all the visitors during the extremely hot summer afternoon.",
+      "tr": {
+        "fr": {
+          "word": "limonade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Limonade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "limonada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "limonata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "limonada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лимонад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عصير ليمون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नींबू पानी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

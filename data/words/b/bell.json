@@ -1,0 +1,56 @@
+{
+  "en": "bell",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hollow metal object in the shape of a cup that makes a ringing sound when struck",
+      "example_en": "The church bell rings loudly every Sunday morning calling the congregation to worship.",
+      "tr": {
+        "fr": {
+          "word": "cloche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glocke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "campana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "campana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "колокол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جرس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घंटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

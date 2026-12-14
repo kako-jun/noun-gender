@@ -1,0 +1,58 @@
+{
+  "en": "justice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Just behavior or treatment",
+      "example_en": "The principle of blind justice is designed to ensure completely equal treatment under the law.",
+      "tr": {
+        "fr": {
+          "word": "justice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gerechtigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "justicia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giustizia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "justiça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "правосудие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عدالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "न्याय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the quality of being fair and reasonable"
+  ],
+  "retired": []
+}

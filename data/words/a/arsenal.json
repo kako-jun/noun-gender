@@ -1,0 +1,58 @@
+{
+  "en": "arsenal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A collection of weapons and military equipment stored by a country or person",
+      "example_en": "The military arsenal contained sophisticated weapons and equipment for various combat scenarios.",
+      "tr": {
+        "fr": {
+          "word": "arsenal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arsenal",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arsenal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arsenale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arsenal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "арсенал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترسانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शस्त्रागार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a store of resources"
+  ],
+  "retired": []
+}

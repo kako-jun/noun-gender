@@ -1,0 +1,56 @@
+{
+  "en": "artichoke",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A Mediterranean plant with thistlelike flowerheads that are eaten as a vegetable",
+      "example_en": "The steamed artichoke served with melted butter makes an excellent appetizer for elegant dinners.",
+      "tr": {
+        "fr": {
+          "word": "artichaut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Artischocke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alcachofa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carciofo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alcachofra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "артишок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرضي شوكي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आर्टिचोक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "contract",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A written or spoken agreement that is intended to be enforceable by law",
+      "example_en": "The legal contract clearly defined all responsibilities and obligations for both parties.",
+      "tr": {
+        "fr": {
+          "word": "contrat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vertrag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contrato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contratto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contrato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "контракт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुबंध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

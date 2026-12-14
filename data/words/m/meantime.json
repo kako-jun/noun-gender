@@ -1,0 +1,56 @@
+{
+  "en": "meantime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The intervening period of time between two events",
+      "example_en": "The project meantime between major phases allowed adequate time for thorough preparation for next steps.",
+      "tr": {
+        "fr": {
+          "word": "intervalle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zwischenzeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ínterin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frattempo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ínterim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "промежуток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غضون ذلك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मध्यांतर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

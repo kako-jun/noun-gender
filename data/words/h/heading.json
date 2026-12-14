@@ -1,0 +1,58 @@
+{
+  "en": "heading",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A title at the head of a page or section of text",
+      "example_en": "The chapter heading organized the textbook content into clear, logical sections for student learning.",
+      "tr": {
+        "fr": {
+          "word": "titre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überschrift",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "encabezado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intestazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "título",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заголовок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عنوان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शीर्षक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the direction or course of a ship or aircraft"
+  ],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "brink",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Edge of steep place",
+      "tr": {
+        "fr": {
+          "word": "bord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "borde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orlo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "beira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "край",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حافة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किनारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "verge"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "aristocracy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The highest class in certain societies, especially those with a hereditary nobility",
+      "example_en": "The wealthy aristocracy lived in magnificent estates while common people struggled in poverty.",
+      "tr": {
+        "fr": {
+          "word": "aristocratie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aristokratie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aristocracia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aristocrazia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aristocracia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аристократия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرستقراطية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभिजात वर्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "government by the nobility"
+  ],
+  "retired": []
+}

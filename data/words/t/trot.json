@@ -1,0 +1,55 @@
+{
+  "en": "trot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Horse gait",
+      "tr": {
+        "fr": {
+          "word": "trot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Trab",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trotto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рысь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هرولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सरपट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

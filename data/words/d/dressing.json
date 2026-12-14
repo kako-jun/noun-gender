@@ -1,0 +1,55 @@
+{
+  "en": "dressing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sauce for salads or wound covering",
+      "tr": {
+        "fr": {
+          "word": "sauce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dressing",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aderezo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "condimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "molho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "соус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صلصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सॉस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

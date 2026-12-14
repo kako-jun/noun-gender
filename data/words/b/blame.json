@@ -1,0 +1,58 @@
+{
+  "en": "blame",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Responsibility for a fault or wrong",
+      "example_en": "The unfair blame for the project's failure damaged team morale and created lasting resentment.",
+      "tr": {
+        "fr": {
+          "word": "blâme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schuld",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "culpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "culpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the act of assigning responsibility for a bad outcome"
+  ],
+  "retired": []
+}

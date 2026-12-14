@@ -1,0 +1,55 @@
+{
+  "en": "cereal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Breakfast food",
+      "tr": {
+        "fr": {
+          "word": "céréale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Getreide",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cereal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cereale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cereal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хлопья",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حبوب",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनाज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

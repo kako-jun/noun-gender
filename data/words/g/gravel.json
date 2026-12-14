@@ -1,0 +1,56 @@
+{
+  "en": "gravel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Loose rounded or angular stones larger than grains of sand but smaller than pebbles",
+      "example_en": "Crushed gravel was carefully laid underneath the concrete foundation to provide drainage and prevent moisture problems later.",
+      "tr": {
+        "fr": {
+          "word": "gravier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kies",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "grava",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ghiaia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cascalho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гравий",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حصى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बजरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

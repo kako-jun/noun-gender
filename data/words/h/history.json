@@ -1,0 +1,56 @@
+{
+  "en": "history",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The study of past events, particularly in human affairs",
+      "example_en": "The study of history helps us understand present circumstances through past events.",
+      "tr": {
+        "fr": {
+          "word": "histoire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschichte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "historia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "storia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "história",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "история",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تاريخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इतिहास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

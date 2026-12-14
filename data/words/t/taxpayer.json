@@ -1,0 +1,56 @@
+{
+  "en": "taxpayer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who pays taxes",
+      "example_en": "The frustrated taxpayer questioned how government officials were spending public money and resources.",
+      "tr": {
+        "fr": {
+          "word": "contribuable",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Steuerzahler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contribuyente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contribuente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contribuinte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "налогоплательщик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دافع ضرائب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "करदाता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

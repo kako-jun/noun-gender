@@ -1,0 +1,58 @@
+{
+  "en": "disk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flat thin circular object",
+      "example_en": "The computer disk stored important backup data securely for the company.",
+      "tr": {
+        "fr": {
+          "word": "disque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Scheibe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "disco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "диск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डिस्क",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a data storage device for computers"
+  ],
+  "retired": []
+}

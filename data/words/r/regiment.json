@@ -1,0 +1,58 @@
+{
+  "en": "regiment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A permanent unit of an army typically commanded by a colonel",
+      "example_en": "The infantry regiment was a permanent unit of army commanded by colonel preparing deployment.",
+      "tr": {
+        "fr": {
+          "word": "régiment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Regiment",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "regimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "reggimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "regimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فوج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेजिमेंट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large organized body of people"
+  ],
+  "retired": []
+}

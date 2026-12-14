@@ -1,0 +1,56 @@
+{
+  "en": "fuel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Material such as coal, gas, or oil that is burned to produce heat or power",
+      "example_en": "High-quality aviation fuel improved engine performance and efficiency during long-distance flights significantly.",
+      "tr": {
+        "fr": {
+          "word": "carburant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kraftstoff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "combustible",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carburante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "combustível",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "топливо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وقود",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ईंधन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

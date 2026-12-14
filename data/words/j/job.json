@@ -1,0 +1,58 @@
+{
+  "en": "job",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A paid position of regular employment",
+      "example_en": "The new job offer came with significantly better salary and comprehensive benefits package.",
+      "tr": {
+        "fr": {
+          "word": "emploi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trabajo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lavoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "emprego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "работа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وظيفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नौकरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a task or piece of work"
+  ],
+  "retired": []
+}

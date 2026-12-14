@@ -1,0 +1,58 @@
+{
+  "en": "gum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The firm connective tissue in the mouth that surrounds the base of the teeth",
+      "example_en": "Chewing gum helped her maintain focus and concentration during long, tedious meetings at work.",
+      "tr": {
+        "fr": {
+          "word": "gencive",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zahnfleisch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "encía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gomma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gengiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "десна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لثة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मसूड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sticky substance exuded by some trees and shrubs"
+  ],
+  "retired": []
+}

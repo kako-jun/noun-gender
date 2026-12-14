@@ -1,0 +1,58 @@
+{
+  "en": "sum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular amount of money",
+      "example_en": "The large sum of money donated to the charity funded programs for underprivileged children.",
+      "tr": {
+        "fr": {
+          "word": "somme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Summe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "somma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "soma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сумма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبلغ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राशि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the total amount resulting from the addition of two or more numbers, amounts, or items"
+  ],
+  "retired": []
+}

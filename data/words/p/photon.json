@@ -1,0 +1,56 @@
+{
+  "en": "photon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An elementary particle representing a quantum of light or other electromagnetic radiation",
+      "example_en": "The single photon was an elementary particle representing a quantum of light energy.",
+      "tr": {
+        "fr": {
+          "word": "photon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Photon",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fotón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fotone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fóton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фотон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فوتون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फोटॉन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

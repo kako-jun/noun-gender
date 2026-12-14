@@ -1,0 +1,55 @@
+{
+  "en": "valuation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Assessment of worth",
+      "tr": {
+        "fr": {
+          "word": "évaluation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewertung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "valoración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "valutazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avaliação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оценка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقييم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूल्यांकन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

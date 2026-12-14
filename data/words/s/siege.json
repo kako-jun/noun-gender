@@ -1,0 +1,56 @@
+{
+  "en": "siege",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A military operation in which enemy forces surround a town or building, cutting off essential supplies",
+      "example_en": "The prolonged siege lasted for months, cutting off all supplies to the fortified city.",
+      "tr": {
+        "fr": {
+          "word": "siège",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Belagerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asedio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assedio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cerco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осада",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حصار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घेराबंदी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

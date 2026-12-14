@@ -1,0 +1,56 @@
+{
+  "en": "duke",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A male holding the highest hereditary title in the British and certain other peerages",
+      "example_en": "The wealthy duke owned vast estate lands across region for many generations.",
+      "tr": {
+        "fr": {
+          "word": "duc",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herzog",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "duque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "duca",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "duque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "герцог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ड्यूक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "fellow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A man or boy",
+      "example_en": "The friendly fellow helped carry heavy luggage up the steep stairs cheerfully.",
+      "tr": {
+        "fr": {
+          "word": "homme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kerl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "compañero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "compagno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sujeito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "человек",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زميل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साथी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person in the same position, involved in the same activity, or otherwise associated with another"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "scribble",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Writing done carelessly or hurriedly",
+      "example_en": "The child scribble was writing done carelessly covering entire paper surface messily.",
+      "tr": {
+        "fr": {
+          "word": "gribouillage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gekritzel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "garabato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scarabocchio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rabisco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "каракули",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شخبطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "काटना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "meaningless marks or lines made with pen or pencil"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "peanut",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An edible seed that grows underground in a wrinkled shell, rich in protein and oils",
+      "example_en": "The roasted peanut grew underground in a wrinkled shell and was rich in protein.",
+      "tr": {
+        "fr": {
+          "word": "cacahuète",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erdnuss",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cacahuete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arachide",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amendoim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "арахис",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فول سوداني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूंगफली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

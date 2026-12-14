@@ -1,0 +1,58 @@
+{
+  "en": "scrawl",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Writing done in a hurried careless way that is difficult to read",
+      "example_en": "The doctor scrawl was writing done in hurried careless way confusing pharmacy staff.",
+      "tr": {
+        "fr": {
+          "word": "griffonnage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gekritzel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "garabato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scarabocchio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rabisco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "каракули",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خربشة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घसीटना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an example of hasty handwriting"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "honeymoon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A vacation spent together by a newly married couple",
+      "example_en": "The newlyweds planned an exotic honeymoon to tropical islands with pristine beaches and luxurious resort accommodations.",
+      "tr": {
+        "fr": {
+          "word": "lune de miel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flitterwochen",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "luna de miel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "luna di miele",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lua de mel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "медовый месяц",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شهر عسل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हनीमून",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an initial period of enthusiasm or goodwill"
+  ],
+  "retired": []
+}

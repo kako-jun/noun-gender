@@ -1,0 +1,58 @@
+{
+  "en": "production",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of making or manufacturing from components or raw materials",
+      "example_en": "The car production was the action of making vehicles from components to meet demand.",
+      "tr": {
+        "fr": {
+          "word": "production",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Produktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "producción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "produzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "produção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "производство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنتاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्पादन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the total amount produced"
+  ],
+  "retired": []
+}

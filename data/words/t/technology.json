@@ -1,0 +1,58 @@
+{
+  "en": "technology",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The application of scientific knowledge for practical purposes",
+      "example_en": "Modern medical technology enables doctors to diagnose and treat diseases that were once considered incurable.",
+      "tr": {
+        "fr": {
+          "word": "technologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Technologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tecnología",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tecnologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tecnologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "технология",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تكنولوجيا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रौद्योगिकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "machinery and equipment developed from such knowledge"
+  ],
+  "retired": []
+}

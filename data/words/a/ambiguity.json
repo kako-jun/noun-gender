@@ -1,0 +1,58 @@
+{
+  "en": "ambiguity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being open to more than one interpretation",
+      "example_en": "The legal contract's ambiguity regarding payment terms led to serious disputes between the parties.",
+      "tr": {
+        "fr": {
+          "word": "ambiguïté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mehrdeutigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ambigüedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ambiguità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ambiguidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "двусмысленность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غموض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अस्पष्टता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "inexactness or uncertainty of meaning"
+  ],
+  "retired": []
+}

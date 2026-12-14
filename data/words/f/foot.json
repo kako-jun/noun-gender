@@ -1,0 +1,56 @@
+{
+  "en": "foot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The lower extremity of the leg below the ankle, on which a person stands or walks",
+      "example_en": "The injured foot prevented the athlete from participating in the championship marathon race.",
+      "tr": {
+        "fr": {
+          "word": "pied",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fuß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pie",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piede",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стопа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قدم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "instinct",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An innate, typically fixed pattern of behavior in animals in response to stimuli",
+      "example_en": "Motherly instinct powerfully protected children from potential dangers in unfamiliar situations and environments.",
+      "tr": {
+        "fr": {
+          "word": "instinct",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Instinkt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "instinto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "istinto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "instinto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инстинкт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غريزة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहज ज्ञान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "natural intuitive knowledge"
+  ],
+  "retired": []
+}

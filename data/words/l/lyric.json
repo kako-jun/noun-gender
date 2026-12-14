@@ -1,0 +1,58 @@
+{
+  "en": "lyric",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The words of a song",
+      "example_en": "The poetic song lyric conveyed profound deep emotional meaning beautifully through carefully chosen vivid words.",
+      "tr": {
+        "fr": {
+          "word": "parole",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Text",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "letra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "testo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "letra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "текст",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كلمات أغنية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गीत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "expressing the writer's emotions in an imaginative and beautiful way"
+  ],
+  "retired": []
+}

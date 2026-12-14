@@ -1,0 +1,55 @@
+{
+  "en": "class",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Group",
+      "tr": {
+        "fr": {
+          "word": "classe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klasse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "clase",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "classe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "turma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "класс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वर्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

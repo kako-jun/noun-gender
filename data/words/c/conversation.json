@@ -1,0 +1,56 @@
+{
+  "en": "conversation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An informal exchange of ideas through spoken words between two or more people",
+      "example_en": "Meaningful conversation over family dinner strengthened bonds significantly every single evening together.",
+      "tr": {
+        "fr": {
+          "word": "conversation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gespräch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conversación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conversazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conversa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разговор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محادثة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बातचीत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

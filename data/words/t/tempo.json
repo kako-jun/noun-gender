@@ -1,0 +1,58 @@
+{
+  "en": "tempo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The speed at which a passage of music is played",
+      "example_en": "The orchestra conductor increased the tempo during the finale building to an exciting climax.",
+      "tr": {
+        "fr": {
+          "word": "tempo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tempo",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tempo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tempo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ritmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "темп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيقاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the rate or speed of motion or activity"
+  ],
+  "retired": []
+}

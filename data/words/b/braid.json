@@ -1,0 +1,55 @@
+{
+  "en": "braid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Woven strands of hair or thread",
+      "tr": {
+        "fr": {
+          "word": "tresse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zopf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "treccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "коса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضفيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चोटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

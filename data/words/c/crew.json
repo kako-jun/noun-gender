@@ -1,0 +1,56 @@
+{
+  "en": "crew",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of people who work together on a ship, aircraft, or other vehicle",
+      "example_en": "The film crew worked tirelessly through the challenging night shoot until dawn.",
+      "tr": {
+        "fr": {
+          "word": "équipage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mannschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tripulación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "equipaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tripulação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экипаж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طاقم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

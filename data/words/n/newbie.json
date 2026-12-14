@@ -1,0 +1,58 @@
+{
+  "en": "newbie",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is new to a subject or activity",
+      "example_en": "The helpful newbie asked many intelligent questions during the comprehensive orientation session.",
+      "tr": {
+        "fr": {
+          "word": "débutant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Neuling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "novato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "principiante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "novato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "новичок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبتدئ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नवागंतुक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a novice"
+  ],
+  "retired": []
+}

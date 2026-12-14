@@ -1,0 +1,55 @@
+{
+  "en": "warship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Military vessel",
+      "tr": {
+        "fr": {
+          "word": "navire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kriegsschiff",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "buque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nave da guerra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "navio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "военный корабль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سفينة حربية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "युद्धपोत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

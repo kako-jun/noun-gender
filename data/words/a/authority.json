@@ -1,0 +1,58 @@
+{
+  "en": "authority",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The power or right to give orders, make decisions, and enforce obedience",
+      "example_en": "The local health authority issued strict guidelines for restaurants during the public health crisis.",
+      "tr": {
+        "fr": {
+          "word": "autorité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Behörde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "autoridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "autorità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "autoridade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "власть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिकारी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or organization having power"
+  ],
+  "retired": []
+}

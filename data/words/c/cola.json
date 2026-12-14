@@ -1,0 +1,55 @@
+{
+  "en": "cola",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Carbonated soft drink",
+      "tr": {
+        "fr": {
+          "word": "cola",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Cola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кола",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كولا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

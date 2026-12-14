@@ -1,0 +1,56 @@
+{
+  "en": "access",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The means or opportunity to approach, enter, or use something",
+      "example_en": "The library card provides students with free access to thousands of digital resources.",
+      "tr": {
+        "fr": {
+          "word": "accès",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zugang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acceso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доступ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وصول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहुंच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

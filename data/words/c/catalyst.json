@@ -1,0 +1,55 @@
+{
+  "en": "catalyst",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Substance speeding chemical reaction",
+      "tr": {
+        "fr": {
+          "word": "catalyseur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Katalysator",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "catalizador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "catalizzatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "catalisador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "катализатор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محفز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्प्रेरक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

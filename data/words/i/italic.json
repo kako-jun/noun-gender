@@ -1,0 +1,56 @@
+{
+  "en": "italic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A style of typeface with letters that slope to the right, used especially for emphasis",
+      "example_en": "The elegant italic font style emphasized important passages throughout the historical manuscript for readers' attention clearly.",
+      "tr": {
+        "fr": {
+          "word": "italique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kursivschrift",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cursiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corsivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "itálico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "курсив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مائل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तिरछा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

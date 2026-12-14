@@ -1,0 +1,56 @@
+{
+  "en": "discovery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of finding or learning something for the first time",
+      "example_en": "The scientific discovery revolutionized medical treatment approaches completely in the field forever.",
+      "tr": {
+        "fr": {
+          "word": "découverte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entdeckung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "descubrimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scoperta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "descoberta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "открытие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اكتشاف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खोज",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

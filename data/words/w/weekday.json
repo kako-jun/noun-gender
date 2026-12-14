@@ -1,0 +1,55 @@
+{
+  "en": "weekday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Monday to Friday",
+      "tr": {
+        "fr": {
+          "word": "jour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wochentag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "día",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giorno feriale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dia",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "будний день",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يوم عمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यदिवस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

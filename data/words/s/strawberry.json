@@ -1,0 +1,56 @@
+{
+  "en": "strawberry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sweet soft red fruit with a seed-studded surface",
+      "example_en": "The fresh strawberry was perfectly ripe with bright red color and sweet juicy flavor.",
+      "tr": {
+        "fr": {
+          "word": "fraise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erdbeere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fresa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fragola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "morango",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "клубника",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فراولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्ट्रॉबेरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

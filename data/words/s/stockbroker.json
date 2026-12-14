@@ -1,0 +1,56 @@
+{
+  "en": "stockbroker",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A broker who buys and sells securities on a stock exchange on behalf of clients",
+      "example_en": "The experienced stockbroker managed investment portfolios worth millions of dollars for wealthy clients successfully.",
+      "tr": {
+        "fr": {
+          "word": "courtier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Börsenmakler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corredor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "agente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corretor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "биржевой маклер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سمسار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शेयर दलाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

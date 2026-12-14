@@ -1,0 +1,58 @@
+{
+  "en": "sponge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A primitive sedentary aquatic invertebrate with a soft porous body",
+      "example_en": "The natural sea sponge absorbs water efficiently and lasts longer than synthetic alternatives for cleaning.",
+      "tr": {
+        "fr": {
+          "word": "éponge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwamm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esponja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spugna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esponja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "губка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إسفنج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्पंज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a piece of a soft, light, porous substance used for washing"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "audience",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The assembled spectators or listeners at a public event",
+      "example_en": "The enthusiastic audience rewarded the performers with thunderous applause and multiple standing ovations.",
+      "tr": {
+        "fr": {
+          "word": "public",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Publikum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "audiencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pubblico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "audiência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аудитория",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جمهور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दर्शक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal meeting with an important person"
+  ],
+  "retired": []
+}

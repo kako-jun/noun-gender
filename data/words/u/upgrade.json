@@ -1,0 +1,55 @@
+{
+  "en": "upgrade",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Improvement",
+      "tr": {
+        "fr": {
+          "word": "amélioration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbesserung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mejora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aggiornamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aprimoramento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "улучшение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترقية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उन्नयन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

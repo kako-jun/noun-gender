@@ -1,0 +1,58 @@
+{
+  "en": "real",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Actually existing as a thing or occurring in fact",
+      "example_en": "The real diamond was actually existing as a thing occurring in fact unlike imitations.",
+      "tr": {
+        "fr": {
+          "word": "réel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wirklichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "real",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "realtà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "real",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "реальность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حقيقي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "असली चीज़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "genuine rather than artificial or illusory"
+  ],
+  "retired": []
+}

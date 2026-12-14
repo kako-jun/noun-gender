@@ -1,0 +1,56 @@
+{
+  "en": "constellation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of stars forming a recognizable pattern in the night sky",
+      "example_en": "The Orion constellation is easily recognizable in the clear winter night sky.",
+      "tr": {
+        "fr": {
+          "word": "constellation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sternbild",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "constelación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "costellazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "constelação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "созвездие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كوكبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तारामंडल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

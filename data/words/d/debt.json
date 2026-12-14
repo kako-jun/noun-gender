@@ -1,0 +1,56 @@
+{
+  "en": "debt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something, typically money, that is owed or due to another party",
+      "example_en": "Student debt motivated strong career advancement goals for graduates entering the workforce.",
+      "tr": {
+        "fr": {
+          "word": "dette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schuld",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deuda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "debito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dívida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "долг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऋण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

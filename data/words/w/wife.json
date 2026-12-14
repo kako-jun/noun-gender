@@ -1,0 +1,55 @@
+{
+  "en": "wife",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Married woman",
+      "tr": {
+        "fr": {
+          "word": "épouse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ehefrau",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esposa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "moglie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esposa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жена",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زوجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पत्नी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

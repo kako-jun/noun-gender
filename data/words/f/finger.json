@@ -1,0 +1,56 @@
+{
+  "en": "finger",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Each of the four slender jointed parts attached to either hand (or five, if the thumb is included)",
+      "example_en": "The pianist's nimble finger movements across the keyboard created beautiful melodic harmonies.",
+      "tr": {
+        "fr": {
+          "word": "doigt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Finger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dedo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dedo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "палец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إصبع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उंगली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

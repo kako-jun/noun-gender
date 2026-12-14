@@ -1,0 +1,58 @@
+{
+  "en": "probation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The release of an offender under supervision as an alternative to imprisonment",
+      "example_en": "The probation was the release of offender under supervision as alternative to imprisonment successfully.",
+      "tr": {
+        "fr": {
+          "word": "probation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewährung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "libertad condicional",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "libertà vigilata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "liberdade condicional",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "испытательный срок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مراقبة سلوك",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिवीक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a process of testing suitability"
+  ],
+  "retired": []
+}

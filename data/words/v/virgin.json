@@ -1,0 +1,55 @@
+{
+  "en": "virgin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person who has never had sex",
+      "tr": {
+        "fr": {
+          "word": "vierge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jungfrau",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "virgen",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vergine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "virgem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "девственник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عذراء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुंवारा व्यक्ति",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

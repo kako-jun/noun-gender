@@ -1,0 +1,56 @@
+{
+  "en": "prediction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A statement about what will or might happen in the future based on knowledge or evidence",
+      "example_en": "The weather prediction was a statement about what might happen in future based on knowledge.",
+      "tr": {
+        "fr": {
+          "word": "prédiction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorhersage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "predicción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "predizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "previsão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предсказание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنبؤ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भविष्यवाणी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "dollar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The basic monetary unit of the United States and several other countries",
+      "example_en": "The silver dollar dated from the nineteenth century era of American history.",
+      "tr": {
+        "fr": {
+          "word": "dollar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dollar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dólar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dollaro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dólar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доллар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دولار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डॉलर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

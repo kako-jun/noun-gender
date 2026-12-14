@@ -1,0 +1,56 @@
+{
+  "en": "two",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Number 2",
+      "example_en": "She bought two number 2 tickets to the concert for herself and friend.",
+      "tr": {
+        "fr": {
+          "word": "deux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zwei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "due",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dois",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "двойка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اثنان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दो",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

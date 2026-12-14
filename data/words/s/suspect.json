@@ -1,0 +1,56 @@
+{
+  "en": "suspect",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person thought to be guilty of a crime or offense",
+      "example_en": "The prime suspect in the investigation was questioned extensively by detectives about his whereabouts.",
+      "tr": {
+        "fr": {
+          "word": "suspect",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verdächtiger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sospechoso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sospettato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suspeito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подозреваемый",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشتبه به",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संदिग्ध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

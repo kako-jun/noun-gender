@@ -1,0 +1,56 @@
+{
+  "en": "interior",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The inner or indoor part of something",
+      "example_en": "The building's interior featured modern design with minimalist furniture and natural lighting.",
+      "tr": {
+        "fr": {
+          "word": "intérieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Inneres",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "interior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "interno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "interior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "интерьер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "داخل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंतरिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

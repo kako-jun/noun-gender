@@ -1,0 +1,56 @@
+{
+  "en": "horse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large plant-eating domesticated mammal with solid hoofs and a flowing mane and tail, used for riding, racing, and to carry and pull loads",
+      "example_en": "The powerful horse galloped freely across the open meadow in the morning.",
+      "tr": {
+        "fr": {
+          "word": "cheval",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pferd",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caballo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cavallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cavalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лошадь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حصان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घोड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

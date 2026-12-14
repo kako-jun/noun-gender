@@ -1,0 +1,58 @@
+{
+  "en": "bible",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The Christian scriptures consisting of Old and New Testaments",
+      "example_en": "The ancient bible contains sacred religious texts that guide millions of believers worldwide.",
+      "tr": {
+        "fr": {
+          "word": "bible",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bibel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "biblia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bibbia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bíblia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "библия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنجيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाइबिल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an authoritative reference book"
+  ],
+  "retired": []
+}

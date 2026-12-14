@@ -1,0 +1,58 @@
+{
+  "en": "countenance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person's face or facial expression",
+      "example_en": "His serious countenance reflected deep concentration and thoughtful consideration of complex problems.",
+      "tr": {
+        "fr": {
+          "word": "visage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Antlitz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "semblante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "espressione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "semblante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лицо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وجه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चेहरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "composure or self-control shown in one's appearance"
+  ],
+  "retired": []
+}

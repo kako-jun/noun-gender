@@ -1,0 +1,58 @@
+{
+  "en": "provision",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of providing or supplying something for use",
+      "example_en": "The food provision was the action of supplying something for use sustaining expedition members.",
+      "tr": {
+        "fr": {
+          "word": "provision",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Versorgung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "provisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fornitura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "provisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обеспечение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توفير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रावधान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a condition or requirement in a legal document"
+  ],
+  "retired": []
+}

@@ -1,0 +1,60 @@
+{
+  "en": "greek",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Greek",
+      "gloss_en": "A native or inhabitant of Greece",
+      "example_en": "Ancient Greek philosophy, art, and literature profoundly influenced modern Western thought and civilization.",
+      "tr": {
+        "fr": {
+          "word": "Grec",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grieche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "griego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "greco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грек",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يوناني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "यूनानी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person of Greek descent",
+    "the Hellenic language"
+  ],
+  "retired": []
+}

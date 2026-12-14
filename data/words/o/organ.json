@@ -1,0 +1,58 @@
+{
+  "en": "organ",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A part of an organism with a specific vital function",
+      "example_en": "The transplant organ saved the patient's life through successful surgical intervention at hospital.",
+      "tr": {
+        "fr": {
+          "word": "organe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Organ",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "órgano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "organo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "órgão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "орган",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عضو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large musical instrument with pipes and keyboard"
+  ],
+  "retired": []
+}

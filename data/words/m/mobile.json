@@ -1,0 +1,58 @@
+{
+  "en": "mobile",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A decorative structure suspended to turn freely in the air",
+      "example_en": "The modern mobile phone connected people across vast distances instantly with remarkable communication technology.",
+      "tr": {
+        "fr": {
+          "word": "mobile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mobile",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "móvil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cellulare",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "móbile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мобильный телефон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هاتف متحرك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मोबाइल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a cellular telephone device"
+  ],
+  "retired": []
+}

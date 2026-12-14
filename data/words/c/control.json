@@ -1,0 +1,58 @@
+{
+  "en": "control",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The power to direct or influence people or events",
+      "example_en": "Quality control processes ensure that defective products never reach customers or markets.",
+      "tr": {
+        "fr": {
+          "word": "contrôle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kontrolle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "control",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "controllo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "controle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "контроль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحكم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नियंत्रण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "regulation or restraint of activity"
+  ],
+  "retired": []
+}

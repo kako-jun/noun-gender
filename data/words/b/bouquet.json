@@ -1,0 +1,55 @@
+{
+  "en": "bouquet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Arrangement of flowers",
+      "tr": {
+        "fr": {
+          "word": "bouquet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blumenstrauß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ramo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bouquet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "buquê",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "букет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "باقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुलदस्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "sparrow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small finch-like Old World bird related to the weaverbirds, typically with brown and gray plumage",
+      "example_en": "The common house sparrow built its nest under the eaves of the old barn.",
+      "tr": {
+        "fr": {
+          "word": "moineau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spatz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gorrión",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pardal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воробей",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عصفور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गौरैया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "reconnaissance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Military observation of a region to locate an enemy or ascertain strategic features",
+      "example_en": "The aerial reconnaissance was military observation of region to locate enemy troop movements today.",
+      "tr": {
+        "fr": {
+          "word": "reconnaissance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufklärung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reconocimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricognizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reconhecimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разведка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استطلاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टोही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

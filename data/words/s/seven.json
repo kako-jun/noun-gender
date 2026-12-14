@@ -1,0 +1,58 @@
+{
+  "en": "seven",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the sum of three and four",
+      "tr": {
+        "fr": {
+          "word": "sept",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sieben",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "siete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sette",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "семёрка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سبعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सात",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than six",
+    "7"
+  ],
+  "retired": []
+}

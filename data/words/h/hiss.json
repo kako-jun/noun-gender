@@ -1,0 +1,58 @@
+{
+  "en": "hiss",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sharp sibilant sound as of the letter 's'",
+      "example_en": "The loud hiss coming from the radiator valve indicated a dangerous steam leak requiring immediate repair attention.",
+      "tr": {
+        "fr": {
+          "word": "sifflement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zischen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "siseo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sibilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assobio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шипение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فحيح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फुफकार",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an expression of disapproval or derision"
+  ],
+  "retired": []
+}

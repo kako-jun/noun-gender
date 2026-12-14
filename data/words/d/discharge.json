@@ -1,0 +1,58 @@
+{
+  "en": "discharge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of releasing someone from a duty, job, or institution",
+      "example_en": "Hospital discharge required complete recovery confirmation from doctors before leaving the facility.",
+      "tr": {
+        "fr": {
+          "word": "libération",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entlassung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dimissione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "descarga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выписка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إفراج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्वहन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "emission of liquid or gas"
+  ],
+  "retired": []
+}

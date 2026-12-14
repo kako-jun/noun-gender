@@ -1,0 +1,55 @@
+{
+  "en": "clothes",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Clothing",
+      "tr": {
+        "fr": {
+          "word": "vêtements",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kleidung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ropa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vestiti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "roupas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "одежда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملابس",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कपड़े",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

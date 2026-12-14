@@ -1,0 +1,58 @@
+{
+  "en": "pardon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of forgiving or being forgiven for an error or offense",
+      "example_en": "The presidential pardon commuted criminal sentences before execution, sparking public debate.",
+      "tr": {
+        "fr": {
+          "word": "pardon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Begnadigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "perdón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "perdono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perdão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "помилование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عفو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्षमा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a remission of legal consequences of a crime"
+  ],
+  "retired": []
+}

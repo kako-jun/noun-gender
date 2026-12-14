@@ -1,0 +1,58 @@
+{
+  "en": "possibility",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing that may happen or be the case",
+      "example_en": "The remote possibility was a thing that may happen even though chances seemed quite low.",
+      "tr": {
+        "fr": {
+          "word": "possibilité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Möglichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "posibilidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "possibilità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "possibilidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "возможность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احتمال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संभावना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state or fact of being possible"
+  ],
+  "retired": []
+}

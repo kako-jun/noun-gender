@@ -1,0 +1,58 @@
+{
+  "en": "insurgent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person fighting against a government or invading force",
+      "example_en": "The guerrilla insurgent effectively used hit-and-run tactics against the occupying military forces.",
+      "tr": {
+        "fr": {
+          "word": "insurgé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufständischer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "insurgente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ribelle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "insurgente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "повстанец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متمرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विद्रोही",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a rebel participating in an armed rebellion"
+  ],
+  "retired": []
+}

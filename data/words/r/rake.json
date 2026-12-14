@@ -1,0 +1,56 @@
+{
+  "en": "rake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An implement consisting of a pole with a crossbar toothed like a comb at the end, used for drawing together cut grass",
+      "example_en": "The gardener used a metal rake to collect fallen autumn leaves into neat piles for composting.",
+      "tr": {
+        "fr": {
+          "word": "râteau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rechen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rastrillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rastrello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ancinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грабли",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجرفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

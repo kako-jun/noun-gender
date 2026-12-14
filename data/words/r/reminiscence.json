@@ -1,0 +1,58 @@
+{
+  "en": "reminiscence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A story told about a past event remembered by the narrator",
+      "example_en": "The childhood reminiscence was a story told about past event bringing warm feelings.",
+      "tr": {
+        "fr": {
+          "word": "réminiscence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reminiszenz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reminiscencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "reminiscenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reminiscência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воспоминание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استرجاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संस्मरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the enjoyable recollection of past events"
+  ],
+  "retired": []
+}

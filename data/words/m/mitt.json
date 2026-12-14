@@ -1,0 +1,56 @@
+{
+  "en": "mitt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A glove with two sections, one for the thumb and the other for all four fingers",
+      "example_en": "The catcher's thick leather mitt helped handle fast pitches safely without injuring the hand during the game.",
+      "tr": {
+        "fr": {
+          "word": "moufle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fausthandschuh",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "manopla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guanto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "luva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рукавица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قفاز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दस्ताना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

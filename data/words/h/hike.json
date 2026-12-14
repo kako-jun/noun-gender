@@ -1,0 +1,58 @@
+{
+  "en": "hike",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long walk, especially in the country or wilderness",
+      "example_en": "The scenic hike through beautiful wilderness trails lasted over six hours and covered more than fifteen miles.",
+      "tr": {
+        "fr": {
+          "word": "randonnée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wanderung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caminata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "escursione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caminhada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رحلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लंबी पैदल यात्रा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an increase in prices or costs"
+  ],
+  "retired": []
+}

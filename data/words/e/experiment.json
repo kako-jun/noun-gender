@@ -1,0 +1,56 @@
+{
+  "en": "experiment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A scientific procedure undertaken to make a discovery, test a hypothesis, or demonstrate a known fact",
+      "example_en": "The groundbreaking scientific experiment confirmed theoretical predictions about particle behavior accurately.",
+      "tr": {
+        "fr": {
+          "word": "expérience",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Experiment",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "experimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esperimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "experimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "эксперимент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تجربة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रयोग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

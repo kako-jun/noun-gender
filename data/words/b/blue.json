@@ -1,0 +1,58 @@
+{
+  "en": "blue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The color of clear sky or deep sea",
+      "example_en": "The deep blue of the Caribbean ocean contrasts beautifully with the white sandy beaches.",
+      "tr": {
+        "fr": {
+          "word": "bleu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blau",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "azul",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "blu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "azul",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "синий цвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أزرق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नीला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "such color or pigment"
+  ],
+  "retired": []
+}

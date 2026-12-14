@@ -1,0 +1,56 @@
+{
+  "en": "shred",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strip of some material, such as paper, cloth, or food, that has been torn, cut, or scraped from something larger",
+      "example_en": "Not a single shred of evidence linked the suspect to the crime scene.",
+      "tr": {
+        "fr": {
+          "word": "lambeau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fetzen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trozo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "brandello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fragmento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "клочок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قصاصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टुकड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "tread",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A footstep",
+      "example_en": "The worn tire tread indicated that replacement would be necessary before the upcoming winter season.",
+      "tr": {
+        "fr": {
+          "word": "marche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tritt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pisada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "battistrada",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "piso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "протектор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पदचाप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the surface of a tire or stair"
+  ],
+  "retired": []
+}

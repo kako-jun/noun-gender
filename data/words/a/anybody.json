@@ -1,0 +1,58 @@
+{
+  "en": "anybody",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Any person or people",
+      "example_en": "Anybody interested in volunteering for the community project should attend tonight's informational meeting.",
+      "tr": {
+        "fr": {
+          "word": "quelqu'un",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Person",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alguien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chiunque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "qualquer um",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "человек",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أي شخص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोई भी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person of importance or authority"
+  ],
+  "retired": []
+}

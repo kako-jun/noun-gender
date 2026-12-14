@@ -1,0 +1,58 @@
+{
+  "en": "desktop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The working surface of a desk",
+      "example_en": "A clean desktop enhanced productivity and focus greatly today during work hours.",
+      "tr": {
+        "fr": {
+          "word": "bureau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Desktop",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escritorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "área de trabalho",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рабочий стол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سطح المكتب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डेस्कटॉप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the working area of a computer screen"
+  ],
+  "retired": []
+}

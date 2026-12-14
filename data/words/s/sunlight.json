@@ -1,0 +1,59 @@
+{
+  "en": "sunlight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Light from the sun",
+      "example_en": "The warm sunlight streaming through the window created a bright cheerful atmosphere in the room.",
+      "tr": {
+        "fr": {
+          "word": "lumière du soleil",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sonnenlicht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "luz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "luce solare",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "luz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "солнечный свет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضوء الشمس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूर्य का प्रकाश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "natural daylight",
+    "solar illumination"
+  ],
+  "retired": []
+}

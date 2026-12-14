@@ -1,0 +1,55 @@
+{
+  "en": "toll",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fee for road use",
+      "tr": {
+        "fr": {
+          "word": "péage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gebühr",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "peaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pedaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pedágio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пошлина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رسم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुल्क",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

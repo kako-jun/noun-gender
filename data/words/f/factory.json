@@ -1,0 +1,56 @@
+{
+  "en": "factory",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building or group of buildings where goods are manufactured or assembled chiefly by machine",
+      "example_en": "The automobile factory employed thousands of workers and produced vehicles efficiently daily.",
+      "tr": {
+        "fr": {
+          "word": "usine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fabrik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fábrica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fabbrica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fábrica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фабрика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصنع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कारखाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

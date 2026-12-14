@@ -1,0 +1,56 @@
+{
+  "en": "payroll",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A list of a company's employees and the amount of money they are to be paid",
+      "example_en": "The company payroll system included comprehensive benefits and deductions for employees.",
+      "tr": {
+        "fr": {
+          "word": "paie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lohnliste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nómina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "libro paga",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "folha de pagamento",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "платёжная ведомость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كشوف رواتب",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वेतन सूची",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "alliance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A union or association formed for mutual benefit between countries or organizations",
+      "example_en": "The military alliance between neighboring countries has maintained regional security for fifty years.",
+      "tr": {
+        "fr": {
+          "word": "alliance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Allianz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alianza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alleanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aliança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "альянс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحالف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गठबंधन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

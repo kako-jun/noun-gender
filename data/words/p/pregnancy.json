@@ -1,0 +1,56 @@
+{
+  "en": "pregnancy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The condition of carrying a developing embryo or fetus within the female body",
+      "example_en": "The first pregnancy was the condition of carrying a developing embryo within female body.",
+      "tr": {
+        "fr": {
+          "word": "grossesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwangerschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "embarazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gravidanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gravidez",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "беременность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गर्भावस्था",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

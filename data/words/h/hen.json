@@ -1,0 +1,56 @@
+{
+  "en": "hen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A female bird, especially an adult female chicken kept for its eggs or meat",
+      "example_en": "The free-range hen produced fresh eggs daily for the local farmer's market customers.",
+      "tr": {
+        "fr": {
+          "word": "poule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Henne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gallina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gallina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "galinha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "курица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دجاجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुर्गी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

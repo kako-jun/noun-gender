@@ -1,0 +1,56 @@
+{
+  "en": "fishing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The activity of catching fish, either for food or as a sport",
+      "example_en": "Deep-sea fishing required specialized equipment, technical skills, and knowledge of ocean conditions.",
+      "tr": {
+        "fr": {
+          "word": "pêche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fischfang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pesca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pesca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pesca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рыболовство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيد السمك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मछली पकड़ना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

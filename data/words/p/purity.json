@@ -1,0 +1,58 @@
+{
+  "en": "purity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Freedom from adulteration or contamination",
+      "example_en": "Water purity testing ensures safe drinking supply standards meet health regulations and requirements.",
+      "tr": {
+        "fr": {
+          "word": "pureté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reinheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pureza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "purezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pureza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чистота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुद्धता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state or quality of being pure"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "human",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A member of the species Homo sapiens",
+      "example_en": "Every human being deserves respect, dignity, and equal rights under the law.",
+      "tr": {
+        "fr": {
+          "word": "humain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mensch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "humano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "essere umano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "humano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "человек",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنسان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मानव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person as distinguished from an animal or machine"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "stair",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Each of a set of fixed steps",
+      "example_en": "The narrow wooden stair creaked loudly under the weight of people climbing to the attic.",
+      "tr": {
+        "fr": {
+          "word": "marche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stufe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escalón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scalino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "degrau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ступенька",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "درجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीढ़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a single step in a flight of stairs"
+  ],
+  "retired": []
+}

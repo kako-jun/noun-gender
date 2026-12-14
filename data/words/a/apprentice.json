@@ -1,0 +1,58 @@
+{
+  "en": "apprentice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is learning a trade from a skilled employer",
+      "example_en": "The young apprentice learned traditional woodworking techniques from an experienced master craftsman over several years.",
+      "tr": {
+        "fr": {
+          "word": "apprenti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lehrling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aprendiz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "apprendista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aprendiz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подмастерье",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متدرب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रशिक्षु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person legally bound to work for another"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "starch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An odorless tasteless white substance occurring widely in plant tissue and obtained chiefly from cereals and potatoes",
+      "example_en": "The powdered starch thickened the sauce to the perfect consistency for serving over pasta.",
+      "tr": {
+        "fr": {
+          "word": "amidon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stärke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "almidón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "amido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крахмал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نشاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्टार्च",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

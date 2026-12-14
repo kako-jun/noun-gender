@@ -1,0 +1,58 @@
+{
+  "en": "tumble",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden fall or drop",
+      "example_en": "The gymnast's tumble across the mat demonstrated incredible strength, flexibility, and precise athletic control.",
+      "tr": {
+        "fr": {
+          "word": "chute",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sturz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caída",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "caduta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "queda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "падение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سقوط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गिरावट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a rolling movement"
+  ],
+  "retired": []
+}

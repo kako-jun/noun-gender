@@ -1,0 +1,56 @@
+{
+  "en": "north",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The direction toward the point of the horizon ninety degrees counterclockwise from east",
+      "example_en": "The magnetic north pole guided compass navigation accurately for travelers.",
+      "tr": {
+        "fr": {
+          "word": "nord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Norden",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "norte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "norte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "север",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شمال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्तर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

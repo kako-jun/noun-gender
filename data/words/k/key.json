@@ -1,0 +1,58 @@
+{
+  "en": "key",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small piece of shaped metal used to operate a lock",
+      "example_en": "The lost apartment key prevented any access to the building until a locksmith arrived hours later.",
+      "tr": {
+        "fr": {
+          "word": "clé",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlüssel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "llave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chiave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ключ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مفتاح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चाबी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something of crucial importance"
+  ],
+  "retired": []
+}

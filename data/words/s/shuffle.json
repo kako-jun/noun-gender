@@ -1,0 +1,58 @@
+{
+  "en": "shuffle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A slow dragging walk",
+      "example_en": "The dealer performed a thorough shuffle of the cards before starting the poker game.",
+      "tr": {
+        "fr": {
+          "word": "traînement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlurfen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arrastre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trascinamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arrastamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шарканье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خلط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घसीटना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of shuffling a deck of cards"
+  ],
+  "retired": []
+}

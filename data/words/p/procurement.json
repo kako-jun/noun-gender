@@ -1,0 +1,56 @@
+{
+  "en": "procurement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of obtaining or procuring something, especially supplies or equipment for an organization",
+      "example_en": "The government procurement was the action of obtaining supplies following strict bidding procedures carefully.",
+      "tr": {
+        "fr": {
+          "word": "approvisionnement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beschaffung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adquisición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "approvvigionamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aquisição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "закупка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खरीद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

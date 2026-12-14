@@ -1,0 +1,58 @@
+{
+  "en": "junction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A point where two or more things are joined",
+      "example_en": "The extremely busy traffic junction required synchronized traffic lights to ensure pedestrian and vehicle safety.",
+      "tr": {
+        "fr": {
+          "word": "jonction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kreuzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cruce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incrocio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "junção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перекрёсток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقاطع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जंक्शन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place where roads or railway lines meet"
+  ],
+  "retired": []
+}

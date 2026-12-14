@@ -1,0 +1,56 @@
+{
+  "en": "rash",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of redness and spots on a person's skin, appearing especially as a result of allergy or illness",
+      "example_en": "The itchy allergic rash appeared suddenly after direct contact with poison ivy leaves during the hiking trip.",
+      "tr": {
+        "fr": {
+          "word": "éruption",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausschlag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sarpullido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "eruzione cutanea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "erupção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сыпь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طفح جلدي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चकत्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

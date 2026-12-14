@@ -1,0 +1,58 @@
+{
+  "en": "cultivation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of preparing and using land for crops",
+      "example_en": "Organic cultivation improved soil health naturally over many years on the farm.",
+      "tr": {
+        "fr": {
+          "word": "culture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anbau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cultivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coltivazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cultivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "возделывание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زراعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of developing or improving something"
+  ],
+  "retired": []
+}

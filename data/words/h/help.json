@@ -1,0 +1,58 @@
+{
+  "en": "help",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of helping someone to do something",
+      "example_en": "The neighbor's timely help during the emergency prevented a much worse disaster.",
+      "tr": {
+        "fr": {
+          "word": "aide",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hilfe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ayuda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aiuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ajuda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "помощь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مساعدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मदद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "assistance"
+  ],
+  "retired": []
+}

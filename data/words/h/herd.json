@@ -1,0 +1,56 @@
+{
+  "en": "herd",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large group of animals, especially hoofed mammals, that live, feed, or migrate together",
+      "example_en": "The large cattle herd migrated seasonally, following natural grassland patterns across the open plains.",
+      "tr": {
+        "fr": {
+          "word": "troupeau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rebaño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mandria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rebanho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стадо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झुंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "arctic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The regions around the North Pole",
+      "example_en": "The Arctic region experiences extreme temperatures and six months of continuous winter darkness annually.",
+      "tr": {
+        "fr": {
+          "word": "Arctique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arktis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Ártico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "artico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Ártico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Арктика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطب شمالي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आर्कटिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the ocean and surrounding land masses in the far north"
+  ],
+  "retired": []
+}

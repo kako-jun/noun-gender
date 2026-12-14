@@ -1,0 +1,58 @@
+{
+  "en": "ear",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The organ of hearing and balance in humans and other vertebrates",
+      "example_en": "A sharp ear detected subtle musical changes in composition during the performance.",
+      "tr": {
+        "fr": {
+          "word": "oreille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ohr",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oído",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orecchio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "orelha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ухо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أذن",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "sensitivity to sound or music"
+  ],
+  "retired": []
+}

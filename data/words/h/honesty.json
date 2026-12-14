@@ -1,0 +1,58 @@
+{
+  "en": "honesty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being honest",
+      "example_en": "Her unwavering honesty earned her a reputation for trustworthiness and integrity among colleagues and business partners.",
+      "tr": {
+        "fr": {
+          "word": "honnêteté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ehrlichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "honestidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "onestà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "honestidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "честность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صدق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ईमानदारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "fairness and straightforwardness of conduct"
+  ],
+  "retired": []
+}

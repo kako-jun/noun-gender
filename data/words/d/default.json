@@ -1,0 +1,56 @@
+{
+  "en": "default",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Failure to fulfill an obligation, especially to repay a loan or appear in court",
+      "example_en": "The loan default resulted in foreclosure proceedings unfortunately today for the family.",
+      "tr": {
+        "fr": {
+          "word": "défaut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausfall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "incumplimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inadempienza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inadimplência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "неисполнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقصير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चूक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

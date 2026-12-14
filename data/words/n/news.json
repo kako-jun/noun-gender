@@ -1,0 +1,56 @@
+{
+  "en": "news",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Newly received or noteworthy information, especially about recent events",
+      "example_en": "The breaking news bulletin interrupted regular television programming immediately with urgent information.",
+      "tr": {
+        "fr": {
+          "word": "nouvelles",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nachricht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "noticia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "notizia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "notícia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "новости",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أخبار",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समाचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

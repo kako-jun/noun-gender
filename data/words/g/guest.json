@@ -1,0 +1,56 @@
+{
+  "en": "guest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is invited to visit the home of or take part in a function organized by another",
+      "example_en": "The honored guest delivered an inspiring speech at the anniversary celebration dinner.",
+      "tr": {
+        "fr": {
+          "word": "invité",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gast",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "invitado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ospite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "convidado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гость",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضيف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मेहमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

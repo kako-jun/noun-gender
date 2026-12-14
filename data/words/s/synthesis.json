@@ -1,0 +1,58 @@
+{
+  "en": "synthesis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The combination of ideas to form a theory or system",
+      "example_en": "The chemical synthesis of the new compound required precise laboratory conditions and careful timing.",
+      "tr": {
+        "fr": {
+          "word": "synthèse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Synthese",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "síntesis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sintesi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "síntese",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "синтез",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تركيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संश्लेषण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the production of chemical compounds by reaction from simpler materials"
+  ],
+  "retired": []
+}

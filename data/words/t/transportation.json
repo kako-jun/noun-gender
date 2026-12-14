@@ -1,0 +1,55 @@
+{
+  "en": "transportation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Travel",
+      "tr": {
+        "fr": {
+          "word": "transport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Transport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "transporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trasporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "transporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "транспортировка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिवहन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

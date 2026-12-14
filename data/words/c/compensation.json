@@ -1,0 +1,55 @@
+{
+  "en": "compensation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Payment",
+      "tr": {
+        "fr": {
+          "word": "compensation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entschädigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "compensación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "compenso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "compensação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "компенсация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعويض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुआवजा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

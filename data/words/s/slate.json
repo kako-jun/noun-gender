@@ -1,0 +1,58 @@
+{
+  "en": "slate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fine-grained gray, green, or bluish metamorphic rock easily split into smooth, flat pieces",
+      "example_en": "The clean slate approach allowed the new manager to implement fresh ideas without preconceptions.",
+      "tr": {
+        "fr": {
+          "word": "ardoise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schiefer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pizarra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ardesia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ardósia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сланец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لوح أردواز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्लेट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a flat piece of slate used as roofing material or writing surface"
+  ],
+  "retired": []
+}

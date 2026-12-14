@@ -1,0 +1,56 @@
+{
+  "en": "locust",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large grasshopper that can migrate in vast destructive swarms over great distances, stripping vegetation",
+      "example_en": "Migratory locust swarms devastated agricultural crops across vast regions, causing widespread famine.",
+      "tr": {
+        "fr": {
+          "word": "sauterelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heuschrecke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "langosta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "locusta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gafanhoto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "саранча",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جرادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टिड्डी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

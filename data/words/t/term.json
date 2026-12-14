@@ -1,0 +1,58 @@
+{
+  "en": "term",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A word or phrase used to describe a thing or to express a concept",
+      "example_en": "The scientific term for the condition is difficult to pronounce and remember for patients.",
+      "tr": {
+        "fr": {
+          "word": "terme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Begriff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "término",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "termine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "termo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "термин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصطلح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शब्द",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a fixed or limited period for which something lasts"
+  ],
+  "retired": []
+}

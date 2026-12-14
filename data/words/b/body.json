@@ -1,0 +1,58 @@
+{
+  "en": "body",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The physical structure of a person or animal",
+      "example_en": "The human body is an incredibly complex system of interconnected organs and biological processes.",
+      "tr": {
+        "fr": {
+          "word": "corps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Körper",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuerpo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corpo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corpo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тело",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جسم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शरीर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the main or central part of something"
+  ],
+  "retired": []
+}

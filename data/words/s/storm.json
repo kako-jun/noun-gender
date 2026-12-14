@@ -1,0 +1,55 @@
+{
+  "en": "storm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A violent disturbance of the atmosphere with strong winds and usually rain, thunder, lightning, or snow",
+      "tr": {
+        "fr": {
+          "word": "tempête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sturm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tormenta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tempesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tempestade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "буря",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاصفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तूफान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

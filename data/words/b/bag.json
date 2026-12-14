@@ -1,0 +1,58 @@
+{
+  "en": "bag",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A container made of flexible material with an opening at the top",
+      "example_en": "The sturdy canvas bag can carry heavy groceries without tearing or breaking.",
+      "tr": {
+        "fr": {
+          "word": "sac",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tasche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bolsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "borsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bolsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сумка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حقيبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "थैला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a piece of luggage"
+  ],
+  "retired": []
+}

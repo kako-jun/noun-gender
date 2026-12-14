@@ -1,0 +1,56 @@
+{
+  "en": "tent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A portable shelter made of cloth, supported by one or more poles and stretched tight by cords or loops attached to pegs",
+      "example_en": "The waterproof camping tent protected against rain and wind during the mountain backpacking expedition.",
+      "tr": {
+        "fr": {
+          "word": "tente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zelt",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tienda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "палатка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خيمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तंबू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

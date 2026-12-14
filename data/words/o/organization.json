@@ -1,0 +1,58 @@
+{
+  "en": "organization",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An organized body of people with a particular purpose",
+      "example_en": "The charity organization helped homeless families daily throughout the city.",
+      "tr": {
+        "fr": {
+          "word": "organisation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Organisation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "organización",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "organizzazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "organização",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "организация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منظمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संगठन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of organizing something"
+  ],
+  "retired": []
+}

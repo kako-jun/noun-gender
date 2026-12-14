@@ -1,0 +1,56 @@
+{
+  "en": "canada",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Canada",
+      "gloss_en": "North American country",
+      "tr": {
+        "fr": {
+          "word": "Canada",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kanada",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Canadá",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Canada",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Canadá",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Канада",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كندا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कनाडा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

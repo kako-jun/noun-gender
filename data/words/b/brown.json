@@ -1,0 +1,55 @@
+{
+  "en": "brown",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Color",
+      "tr": {
+        "fr": {
+          "word": "brun",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Braun",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "marrón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marrone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "marrom",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

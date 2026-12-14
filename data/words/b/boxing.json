@@ -1,0 +1,55 @@
+{
+  "en": "boxing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sport of fighting with fists",
+      "tr": {
+        "fr": {
+          "word": "boxe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Boxen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "boxeo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pugilato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "boxe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бокс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملاكمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुक्केबाजी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

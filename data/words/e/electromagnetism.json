@@ -1,0 +1,58 @@
+{
+  "en": "electromagnetism",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The interaction of electric currents or fields and magnetic fields",
+      "example_en": "The physics professor explained the fundamental principles of electromagnetism using simple demonstrations with magnets and wires.",
+      "tr": {
+        "fr": {
+          "word": "électromagnétisme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elektromagnetismus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "electromagnetismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elettromagnetismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eletromagnetismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "электромагнетизм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كهرومغناطيسية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विद्युत चुंबकत्व",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "magnetism produced by electric charge"
+  ],
+  "retired": []
+}

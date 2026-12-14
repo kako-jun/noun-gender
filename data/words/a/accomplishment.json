@@ -1,0 +1,58 @@
+{
+  "en": "accomplishment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something that has been achieved successfully",
+      "example_en": "Completing her doctoral dissertation was her proudest academic accomplishment to date.",
+      "tr": {
+        "fr": {
+          "word": "réalisation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Errungenschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "logro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "realizzazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "realização",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "достижение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنجاز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपलब्धि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an activity that a person can do well"
+  ],
+  "retired": []
+}

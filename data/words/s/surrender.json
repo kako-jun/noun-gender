@@ -1,0 +1,58 @@
+{
+  "en": "surrender",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of surrendering",
+      "example_en": "The formal military surrender ended years of bloody conflict and paved the way for peace.",
+      "tr": {
+        "fr": {
+          "word": "reddition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kapitulation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rendición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "resa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rendição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "капитуляция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استسلام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आत्मसमर्पण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "capitulation"
+  ],
+  "retired": []
+}

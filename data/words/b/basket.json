@@ -1,0 +1,56 @@
+{
+  "en": "basket",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A container used to hold or carry things, typically made from interwoven strips of cane or wire",
+      "example_en": "The woven wicker basket holds fresh vegetables from the weekly farmer's market.",
+      "tr": {
+        "fr": {
+          "word": "panier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Korb",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "корзина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टोकरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

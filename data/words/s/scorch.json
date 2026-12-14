@@ -1,0 +1,58 @@
+{
+  "en": "scorch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The burning or charring of the surface of something with flame or heat",
+      "example_en": "The iron scorch was the burning of surface with heat marking expensive silk dress.",
+      "tr": {
+        "fr": {
+          "word": "brûlure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brandfleck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "quemadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bruciatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "queimadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ожог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حرق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झुलसना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a mark made by scorching"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "risk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A situation involving exposure to danger",
+      "example_en": "The financial risk was a situation involving exposure to danger requiring careful planning.",
+      "tr": {
+        "fr": {
+          "word": "risque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Risiko",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "riesgo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rischio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "risco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "риск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जोखिम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the possibility that something unpleasant or unwelcome will happen"
+  ],
+  "retired": []
+}

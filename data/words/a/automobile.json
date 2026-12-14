@@ -1,0 +1,56 @@
+{
+  "en": "automobile",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A road vehicle, typically with four wheels, powered by an internal combustion engine",
+      "example_en": "The invention of the automobile fundamentally transformed transportation and society in the twentieth century.",
+      "tr": {
+        "fr": {
+          "word": "automobile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Automobil",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "automóvil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "automobile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "automóvel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "автомобиль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऑटोमोबाइल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

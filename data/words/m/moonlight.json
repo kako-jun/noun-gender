@@ -1,0 +1,58 @@
+{
+  "en": "moonlight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The light of the moon",
+      "example_en": "The romantic moonlight danced gracefully across the calm lake surface on the clear night.",
+      "tr": {
+        "fr": {
+          "word": "clair de lune",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mondlicht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "luz de luna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chiaro di luna",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "luar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лунный свет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضوء القمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चांदनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "light provided by the moon"
+  ],
+  "retired": []
+}

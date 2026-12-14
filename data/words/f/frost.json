@@ -1,0 +1,56 @@
+{
+  "en": "frost",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thin layer of ice crystals formed on surfaces when water vapor freezes in cold temperatures",
+      "example_en": "Morning frost covered the garden plants with delicate sparkling ice crystals during early winter.",
+      "tr": {
+        "fr": {
+          "word": "gel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frost",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escarcha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "brina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "geada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мороз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صقيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

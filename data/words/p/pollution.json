@@ -1,0 +1,56 @@
+{
+  "en": "pollution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The presence in the environment of substances or things that have harmful or poisonous effects",
+      "example_en": "The air pollution was the presence in environment of substances having harmful poisonous effects.",
+      "tr": {
+        "fr": {
+          "word": "pollution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verschmutzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contaminación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inquinamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "poluição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "загрязнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تلوث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रदूषण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

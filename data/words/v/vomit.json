@@ -1,0 +1,58 @@
+{
+  "en": "vomit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Expelled stomach contents",
+      "example_en": "The presence of vomit indicated that the patient was suffering from severe food poisoning or illness.",
+      "tr": {
+        "fr": {
+          "word": "vomi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erbrochenes",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vómito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vomito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vômito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рвота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قيء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उल्टी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "matter ejected from the stomach"
+  ],
+  "retired": []
+}

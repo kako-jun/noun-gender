@@ -1,0 +1,56 @@
+{
+  "en": "hoodie",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hooded sweatshirt, jacket, or other garment worn casually",
+      "example_en": "The comfortable cotton hoodie provided warmth during cool evening walks through the neighborhood park in autumn.",
+      "tr": {
+        "fr": {
+          "word": "sweat à capuche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kapuzenpullover",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sudadera con capucha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "felpa con cappuccio",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "moletom com capuz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "толстовка с капюшоном",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قلنسوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हुडी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

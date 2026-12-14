@@ -1,0 +1,55 @@
+{
+  "en": "workweek",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Working days of week",
+      "tr": {
+        "fr": {
+          "word": "semaine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeitswoche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "semana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "settimana lavorativa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "semana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рабочая неделя",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسبوع عمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्य सप्ताह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

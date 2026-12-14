@@ -1,0 +1,55 @@
+{
+  "en": "electron",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Negatively charged particle in atom",
+      "tr": {
+        "fr": {
+          "word": "électron",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elektron",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "electrón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elettrone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "elétron",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "электрон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إلكترون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इलेक्ट्रॉन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

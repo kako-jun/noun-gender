@@ -1,0 +1,55 @@
+{
+  "en": "volunteer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person who offers help freely",
+      "tr": {
+        "fr": {
+          "word": "bénévole",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Freiwilliger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "voluntario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "volontario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "voluntário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доброволец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متطوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वयंसेवक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

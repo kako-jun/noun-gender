@@ -1,0 +1,56 @@
+{
+  "en": "database",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A structured set of data held in a computer system, accessible in various ways",
+      "example_en": "The customer database contained valuable business information for analysis and strategic planning.",
+      "tr": {
+        "fr": {
+          "word": "base de données",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Datenbank",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "base de datos",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "database",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "banco de dados",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "база данных",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاعدة بيانات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डेटाबेस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

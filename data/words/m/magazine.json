@@ -1,0 +1,58 @@
+{
+  "en": "magazine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A periodical publication containing articles and illustrations",
+      "example_en": "The popular fashion magazine featured the latest seasonal trends and styles from international runway shows.",
+      "tr": {
+        "fr": {
+          "word": "magazine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeitschrift",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "revista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rivista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "revista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "журнал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पत्रिका",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a chamber for holding cartridges"
+  ],
+  "retired": []
+}

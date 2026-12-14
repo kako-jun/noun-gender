@@ -1,0 +1,58 @@
+{
+  "en": "cycle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A series of events that are regularly repeated in the same order",
+      "example_en": "The natural water cycle sustains all of earth's diverse ecosystems continuously forever.",
+      "tr": {
+        "fr": {
+          "word": "cycle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zyklus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ciclo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ciclo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ciclo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цикл",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دورة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चक्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a complete sequence"
+  ],
+  "retired": []
+}

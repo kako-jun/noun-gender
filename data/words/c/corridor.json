@@ -1,0 +1,58 @@
+{
+  "en": "corridor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A passage in a building with rooms opening off it",
+      "example_en": "The narrow hospital corridor echoed with footsteps day and night continuously.",
+      "tr": {
+        "fr": {
+          "word": "couloir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Korridor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corredor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corridoio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corredor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "коридор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गलियारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a strip of territory connecting two areas"
+  ],
+  "retired": []
+}

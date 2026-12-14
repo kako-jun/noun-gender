@@ -1,0 +1,56 @@
+{
+  "en": "beach",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pebbly or sandy shore, especially by the ocean between high- and low-water marks",
+      "example_en": "The beautiful sandy beach attracts thousands of tourists seeking sunshine and ocean recreation.",
+      "tr": {
+        "fr": {
+          "word": "plage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "playa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spiaggia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "praia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пляж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شاطئ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समुद्र तट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

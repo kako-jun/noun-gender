@@ -1,0 +1,56 @@
+{
+  "en": "topping",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Food placed on top",
+      "example_en": "Pizza topping includes various food placed on top of the crust for flavor.",
+      "tr": {
+        "fr": {
+          "word": "garniture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Belag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cobertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "condimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cobertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "начинка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टॉपिंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

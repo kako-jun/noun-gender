@@ -1,0 +1,56 @@
+{
+  "en": "singer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who sings, especially professionally",
+      "example_en": "The talented opera singer captivated the audience with her powerful voice and dramatic stage presence.",
+      "tr": {
+        "fr": {
+          "word": "chanteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sänger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cantante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cantante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cantor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "певец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مغني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गायक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

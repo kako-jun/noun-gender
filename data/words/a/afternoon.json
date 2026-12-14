@@ -1,0 +1,58 @@
+{
+  "en": "afternoon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time from noon or lunchtime to evening",
+      "example_en": "The lazy summer afternoon stretched peacefully ahead with nothing urgent demanding immediate attention.",
+      "tr": {
+        "fr": {
+          "word": "après-midi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nachmittag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tarde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pomeriggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tarde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полдень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بعد الظهر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोपहर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the later part of the day"
+  ],
+  "retired": []
+}

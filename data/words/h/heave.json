@@ -1,0 +1,58 @@
+{
+  "en": "heave",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of lifting or pulling something with great effort",
+      "example_en": "The massive heave required to move the boulder exhausted all the workers on the construction site today.",
+      "tr": {
+        "fr": {
+          "word": "soulèvement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heben",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empuje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sollevamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esforço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подъём",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رفع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उठाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a strong throw"
+  ],
+  "retired": []
+}

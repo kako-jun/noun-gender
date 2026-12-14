@@ -1,0 +1,58 @@
+{
+  "en": "smell",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The faculty or power of perceiving odors or scents by means of the organs in the nose",
+      "example_en": "The pleasant smell of fresh bread baking filled the entire neighborhood every morning regularly.",
+      "tr": {
+        "fr": {
+          "word": "odeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "olfato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "odore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cheiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запах",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رائحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गंध",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a quality in something that is perceived by the faculty of smell"
+  ],
+  "retired": []
+}

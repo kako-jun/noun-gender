@@ -1,0 +1,58 @@
+{
+  "en": "refinement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The improvement or clarification of something by making small changes",
+      "example_en": "The oil refinement was the improvement of something by making changes producing gasoline from crude.",
+      "tr": {
+        "fr": {
+          "word": "raffinement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verfeinerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "refinamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raffinamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "refinamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "усовершенствование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحسين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिष्करण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "cultured elegance in behavior or manner"
+  ],
+  "retired": []
+}

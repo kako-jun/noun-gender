@@ -1,0 +1,58 @@
+{
+  "en": "estimation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of forming an approximate judgment of the value, worth, or quality of something",
+      "example_en": "The accurate estimation of project completion time required careful analysis of data.",
+      "tr": {
+        "fr": {
+          "word": "estimation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einschätzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estimación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "valutazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estimação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оценивание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقييم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आकलन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a judgment of the worth or character of someone or something"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "dice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Small cubes with faces marked with spots numbering one to six, used in games of chance",
+      "example_en": "The lucky dice rolled a winning combination perfectly again during the game.",
+      "tr": {
+        "fr": {
+          "word": "dés",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Würfel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dados",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dados",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кости",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पासा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

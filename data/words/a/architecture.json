@@ -1,0 +1,58 @@
+{
+  "en": "architecture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The art or practice of designing and constructing buildings",
+      "example_en": "The cathedral's magnificent Gothic architecture attracts millions of tourists and pilgrims every year.",
+      "tr": {
+        "fr": {
+          "word": "architecture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Architektur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arquitectura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "architettura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arquitetura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "архитектура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वास्तुकला",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the style in which buildings are designed"
+  ],
+  "retired": []
+}

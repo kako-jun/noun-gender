@@ -1,0 +1,56 @@
+{
+  "en": "bail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The temporary release of an accused person awaiting trial, on condition of a sum of money as security",
+      "example_en": "The judge set bail at fifty thousand dollars pending the defendant's trial date.",
+      "tr": {
+        "fr": {
+          "word": "caution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kaution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fianza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cauzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fiança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "залог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كفالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जमानत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

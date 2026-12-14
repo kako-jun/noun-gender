@@ -1,0 +1,58 @@
+{
+  "en": "coup",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden violent seizure of power from a government",
+      "example_en": "The military coup destabilized the region's political balance dramatically and caused chaos.",
+      "tr": {
+        "fr": {
+          "word": "coup",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Staatsstreich",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "golpe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colpo di stato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "golpe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "переворот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انقلاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तख्तापलट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a notable or successful stroke or action"
+  ],
+  "retired": []
+}

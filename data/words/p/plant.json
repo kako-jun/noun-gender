@@ -1,0 +1,56 @@
+{
+  "en": "plant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A living organism that typically grows in soil, has leaves and roots, and produces its own food through photosynthesis",
+      "example_en": "The tropical plant was a living organism that typically grows in soil with leaves.",
+      "tr": {
+        "fr": {
+          "word": "plante",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pflanze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "planta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pianta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "planta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "растение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نبات",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पौधा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

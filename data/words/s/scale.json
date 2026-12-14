@@ -1,0 +1,58 @@
+{
+  "en": "scale",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A graduated range of values forming a standard system for measuring or grading something",
+      "example_en": "The Richter scale was a graduated range of values forming standard system measuring earthquakes.",
+      "tr": {
+        "fr": {
+          "word": "échelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Skala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шкала",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقياس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैमाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a device for weighing"
+  ],
+  "retired": []
+}

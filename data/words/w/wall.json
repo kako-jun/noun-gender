@@ -1,0 +1,55 @@
+{
+  "en": "wall",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Barrier",
+      "tr": {
+        "fr": {
+          "word": "mur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mauer",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "muro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "muro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parede",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стена",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جدار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दीवार",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

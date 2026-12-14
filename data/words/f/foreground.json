@@ -1,0 +1,56 @@
+{
+  "en": "foreground",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of a view that is nearest to the observer, especially in a picture or photograph",
+      "example_en": "The painting's detailed foreground contrasted beautifully with the soft, blurred background scenery.",
+      "tr": {
+        "fr": {
+          "word": "premier plan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vordergrund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "primer plano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "primo piano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "primeiro plano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "передний план",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقدمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अग्रभूमि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

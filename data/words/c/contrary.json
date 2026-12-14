@@ -1,0 +1,58 @@
+{
+  "en": "contrary",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The opposite or reverse of something",
+      "example_en": "The evidence unexpectedly pointed to a completely contrary conclusion than originally expected.",
+      "tr": {
+        "fr": {
+          "word": "contraire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gegenteil",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contrario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contrario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contrário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "противоположность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عكس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विपरीत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a completely different situation or statement"
+  ],
+  "retired": []
+}

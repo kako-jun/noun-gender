@@ -1,0 +1,55 @@
+{
+  "en": "canopy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Overhead covering",
+      "tr": {
+        "fr": {
+          "word": "auvent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überdachung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dosel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "baldacchino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dossel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "навес",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مظلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छतरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

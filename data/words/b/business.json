@@ -1,0 +1,55 @@
+{
+  "en": "business",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Commerce",
+      "tr": {
+        "fr": {
+          "word": "commerce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschäft",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "negocio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "affari",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "negócio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бизнес",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تجارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यवसाय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

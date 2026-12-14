@@ -1,0 +1,58 @@
+{
+  "en": "recognition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Identification of someone or something from previous encounters or knowledge",
+      "example_en": "The facial recognition was identification of someone from previous knowledge unlocking smartphone security system.",
+      "tr": {
+        "fr": {
+          "word": "reconnaissance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erkennung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reconocimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riconoscimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reconhecimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "распознавание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعرف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहचान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "acknowledgment of validity or merit"
+  ],
+  "retired": []
+}

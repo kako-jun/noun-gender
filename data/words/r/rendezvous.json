@@ -1,0 +1,58 @@
+{
+  "en": "rendezvous",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A meeting at an agreed time and place",
+      "example_en": "The secret rendezvous was a meeting at agreed time and place occurring midnight.",
+      "tr": {
+        "fr": {
+          "word": "rendez-vous",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rendezvous",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "appuntamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "encontro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свидание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موعد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुलाकात",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place appointed for people to meet"
+  ],
+  "retired": []
+}

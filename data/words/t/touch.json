@@ -1,0 +1,55 @@
+{
+  "en": "touch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Contact",
+      "tr": {
+        "fr": {
+          "word": "toucher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Berührung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contacto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contatto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "toque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прикосновение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لمسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्पर्श",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

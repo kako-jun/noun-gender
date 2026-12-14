@@ -1,0 +1,56 @@
+{
+  "en": "sign",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An object, quality, or event whose presence or occurrence indicates the probable presence or occurrence of something else",
+      "example_en": "The large neon sign outside the restaurant attracted customers from blocks away every night.",
+      "tr": {
+        "fr": {
+          "word": "signe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeichen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "señal",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "segno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sinal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "знак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لافتة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिह्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

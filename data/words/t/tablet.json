@@ -1,0 +1,58 @@
+{
+  "en": "tablet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flat slab of stone, clay, or wood, used especially for an inscription",
+      "example_en": "The prescription tablet should be taken twice daily with food to minimize potential side effects.",
+      "tr": {
+        "fr": {
+          "word": "comprimé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tablette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tableta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "compressa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comprimido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "таблетка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गोली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small measured amount of a medicine or drug"
+  ],
+  "retired": []
+}

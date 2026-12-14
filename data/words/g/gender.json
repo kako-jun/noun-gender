@@ -1,0 +1,56 @@
+{
+  "en": "gender",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Either of the two sexes (male and female), especially when considered with reference to social and cultural differences rather than biological ones",
+      "example_en": "Grammatical gender affects noun declensions and adjective agreements in many European languages significantly.",
+      "tr": {
+        "fr": {
+          "word": "genre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschlecht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "género",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "genere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gênero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "род",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लिंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

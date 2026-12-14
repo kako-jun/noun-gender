@@ -1,0 +1,58 @@
+{
+  "en": "silence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Complete absence of sound",
+      "example_en": "The awkward silence in the room lasted for several uncomfortable minutes after the announcement.",
+      "tr": {
+        "fr": {
+          "word": "silence",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "silencio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "silenzio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "silêncio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тишина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صمت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मौन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the fact or state of abstaining from speech"
+  ],
+  "retired": []
+}

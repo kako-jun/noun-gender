@@ -1,0 +1,58 @@
+{
+  "en": "man",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An adult human male",
+      "example_en": "The wise old man generously shared valuable life lessons and practical wisdom with younger generations freely.",
+      "tr": {
+        "fr": {
+          "word": "homme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mann",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hombre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "uomo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "homem",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мужчина",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رجل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुरुष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a human being of either sex"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "close",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "End",
+      "tr": {
+        "fr": {
+          "word": "fin",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ende",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cierre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "конец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نهاية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

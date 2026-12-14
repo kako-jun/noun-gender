@@ -1,0 +1,56 @@
+{
+  "en": "auditorium",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of a theater, concert hall, or other public building where the audience sits",
+      "example_en": "The packed auditorium erupted with excitement after the symphony orchestra's magnificent final movement.",
+      "tr": {
+        "fr": {
+          "word": "auditorium",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auditorium",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "auditorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "auditorium",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "auditório",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аудитория",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सभागार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

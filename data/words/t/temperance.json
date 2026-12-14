@@ -1,0 +1,58 @@
+{
+  "en": "temperance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Abstinence from alcoholic drink",
+      "example_en": "The temperance movement advocated for prohibition of alcohol in the early twentieth century America.",
+      "tr": {
+        "fr": {
+          "word": "tempérance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mäßigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "templanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "temperanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "temperança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воздержание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اعتدال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संयम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "moderation or self-restraint in action or statement"
+  ],
+  "retired": []
+}

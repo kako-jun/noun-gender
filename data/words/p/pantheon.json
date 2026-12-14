@@ -1,0 +1,58 @@
+{
+  "en": "pantheon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "All the gods of a people or religion collectively",
+      "example_en": "The ancient pantheon of Egyptian deities included Ra, Osiris, Isis, and many other powerful divine beings.",
+      "tr": {
+        "fr": {
+          "word": "panthéon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pantheon",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "panteón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pantheon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "panteão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пантеон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجمع آلهة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "देवमंदिर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a building in which the illustrious dead are buried"
+  ],
+  "retired": []
+}

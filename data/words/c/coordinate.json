@@ -1,0 +1,56 @@
+{
+  "en": "coordinate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A value that specifies the position of a point on a line, surface, or in space",
+      "example_en": "The GPS coordinate pinpointed the exact location with remarkable precision and accuracy.",
+      "tr": {
+        "fr": {
+          "word": "coordonnée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Koordinate",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "coordenada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coordinata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coordenada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "координата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إحداثي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्देशांक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

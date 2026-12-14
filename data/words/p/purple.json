@@ -1,0 +1,58 @@
+{
+  "en": "purple",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A color intermediate between red and blue",
+      "example_en": "The beautiful purple color of the sunset sky blended red and blue hues magnificently over the horizon.",
+      "tr": {
+        "fr": {
+          "word": "violet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Violett",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "púrpura",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "viola",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "roxo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фиолетовый цвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لون بنفسجي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बैंगनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "cloth or clothing of this color, especially as formerly worn by royalty"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "queen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The female ruler of an independent state",
+      "example_en": "The British queen was the female ruler of independent state celebrating platinum jubilee magnificently.",
+      "tr": {
+        "fr": {
+          "word": "reine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Königin",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "regina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rainha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "королева",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रानी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the wife of a king",
+    "a reproductive female in social insect colonies"
+  ],
+  "retired": []
+}

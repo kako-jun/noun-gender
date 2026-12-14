@@ -1,0 +1,58 @@
+{
+  "en": "monotone",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A continuing sound that is unchanging in pitch",
+      "example_en": "The professor's boring monotone voice unfortunately put many students to sleep regularly during lectures.",
+      "tr": {
+        "fr": {
+          "word": "monotonie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Monotonie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "monotonía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "monotonia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "monotonia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "монотонность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نبرة رتيبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एक स्वर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a single tone without harmony"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "underground",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Below ground",
+      "tr": {
+        "fr": {
+          "word": "souterrain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Untergrund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "subterráneo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sotterraneo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "subterrâneo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подполье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحت الأرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूमिगत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

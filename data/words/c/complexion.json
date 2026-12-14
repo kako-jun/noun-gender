@@ -1,0 +1,55 @@
+{
+  "en": "complexion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Natural color and appearance of skin",
+      "tr": {
+        "fr": {
+          "word": "teint",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Teint",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cutis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carnagione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tez",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цвет лица",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بشرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रंगत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

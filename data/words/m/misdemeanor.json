@@ -1,0 +1,58 @@
+{
+  "en": "misdemeanor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A minor wrongdoing or offense",
+      "example_en": "The traffic violation constituted a minor misdemeanor requiring a court appearance and fine.",
+      "tr": {
+        "fr": {
+          "word": "délit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vergehen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "delito menor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "reato minore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contravenção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проступок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुष्कर्म",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a crime less serious than a felony"
+  ],
+  "retired": []
+}

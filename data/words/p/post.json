@@ -1,0 +1,59 @@
+{
+  "en": "post",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A position of paid employment",
+      "example_en": "The senior post was a position of paid employment requiring extensive management experience today.",
+      "tr": {
+        "fr": {
+          "word": "poste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Posten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "puesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incarico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cargo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "должность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منصب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a piece of wood or metal fixed upright in the ground",
+    "a location or station"
+  ],
+  "retired": []
+}

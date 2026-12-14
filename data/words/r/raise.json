@@ -1,0 +1,59 @@
+{
+  "en": "raise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An increase in salary or wages",
+      "example_en": "The merit-based raise rewarded employee performance and dedication to company success.",
+      "tr": {
+        "fr": {
+          "word": "augmentation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erhöhung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aumento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aumento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aumento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "повышение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زيادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वृद्धि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an increase in stake or bid",
+    "an act of lifting something"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "eagle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large bird of prey with a massive hooked bill and long broad wings",
+      "example_en": "The majestic eagle soared high above mountain peaks in the sky.",
+      "tr": {
+        "fr": {
+          "word": "aigle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Adler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "águila",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aquila",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "águia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "орел",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نسر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चील",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

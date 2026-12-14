@@ -1,0 +1,58 @@
+{
+  "en": "energy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The strength and vitality required for sustained physical or mental activity",
+      "example_en": "Solar energy provides a sustainable alternative to fossil fuels for electricity generation.",
+      "tr": {
+        "fr": {
+          "word": "énergie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Energie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "energía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "energia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "energia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "энергия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طاقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊर्जा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "power derived from the utilization of physical or chemical resources"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "bounce",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Rebound after hitting surface",
+      "tr": {
+        "fr": {
+          "word": "rebond",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abprall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rebote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rimbalzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ricochete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отскок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ارتداد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उछाल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

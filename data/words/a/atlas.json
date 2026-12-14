@@ -1,0 +1,58 @@
+{
+  "en": "atlas",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A book of maps or charts",
+      "example_en": "The geography student consulted a detailed atlas to locate obscure countries and remote islands.",
+      "tr": {
+        "fr": {
+          "word": "atlas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Atlas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "atlas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "atlante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atlas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "атлас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أطلس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मानचित्रावली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a collection of illustrations or diagrams on any subject"
+  ],
+  "retired": []
+}

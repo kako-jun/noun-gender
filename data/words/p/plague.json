@@ -1,0 +1,58 @@
+{
+  "en": "plague",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A contagious bacterial disease causing fever and delirium",
+      "example_en": "The bubonic plague devastated European populations during medieval times, killing millions of people.",
+      "tr": {
+        "fr": {
+          "word": "peste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pest",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plaga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "peste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чума",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طاعون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्लेग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "any widespread affliction or calamity"
+  ],
+  "retired": []
+}

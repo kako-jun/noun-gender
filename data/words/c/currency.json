@@ -1,0 +1,56 @@
+{
+  "en": "currency",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A system of money in general use in a particular country at a particular time",
+      "example_en": "Digital currency revolutionized global financial systems dramatically in recent years around world.",
+      "tr": {
+        "fr": {
+          "word": "devise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Währung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "moneda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "valuta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "moeda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "валюта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عملة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुद्रा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

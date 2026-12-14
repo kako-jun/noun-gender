@@ -1,0 +1,56 @@
+{
+  "en": "curtain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of material suspended at the top to form a covering or screen at a window or door",
+      "example_en": "The silk curtain filtered bright morning sunlight beautifully throughout the elegant room.",
+      "tr": {
+        "fr": {
+          "word": "rideau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorhang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cortina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cortina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "занавес",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ستارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्दा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

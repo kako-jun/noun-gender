@@ -1,0 +1,56 @@
+{
+  "en": "list",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A number of connected items or names written consecutively, typically one below the other",
+      "example_en": "The detailed organized shopping list helped make the weekly grocery store visit much more efficient.",
+      "tr": {
+        "fr": {
+          "word": "liste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Liste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "список",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قائمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूची",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

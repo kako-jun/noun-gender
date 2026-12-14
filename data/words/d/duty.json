@@ -1,0 +1,58 @@
+{
+  "en": "duty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A moral or legal obligation",
+      "example_en": "Civic duty motivated active community participation and volunteering regularly among citizens.",
+      "tr": {
+        "fr": {
+          "word": "devoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pflicht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deber",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dovere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dever",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обязанность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "واجب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कर्तव्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a task or action required as part of one's job"
+  ],
+  "retired": []
+}

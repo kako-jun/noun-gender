@@ -1,0 +1,56 @@
+{
+  "en": "fowl",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A bird of a type kept for its eggs or meat, such as a chicken or turkey",
+      "example_en": "The farm fowl provided fresh eggs daily for the family's breakfast needs.",
+      "tr": {
+        "fr": {
+          "word": "volaille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geflügel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ave de corral",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pollame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "домашняя птица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دواجن",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुर्गी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

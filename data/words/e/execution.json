@@ -1,0 +1,58 @@
+{
+  "en": "execution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The carrying out or putting into effect of a plan, order, or course of action",
+      "example_en": "The flawless execution of the business plan impressed investors and stakeholders alike.",
+      "tr": {
+        "fr": {
+          "word": "exécution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausführung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ejecución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esecuzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "execução",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "исполнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنفيذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निष्पादन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the putting to death of a condemned person"
+  ],
+  "retired": []
+}

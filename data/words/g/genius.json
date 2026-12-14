@@ -1,0 +1,58 @@
+{
+  "en": "genius",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Exceptional intellectual or creative power or natural ability",
+      "example_en": "The mathematical genius solved extremely complex equations effortlessly without using any computational assistance.",
+      "tr": {
+        "fr": {
+          "word": "génie",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Genie",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "genio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "genio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gênio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гений",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عبقري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिभाशाली व्यक्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person with such ability"
+  ],
+  "retired": []
+}

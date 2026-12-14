@@ -1,0 +1,56 @@
+{
+  "en": "fence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A barrier, railing, or other upright structure, typically of wood or wire, enclosing an area of ground to mark a boundary, control access, or prevent escape",
+      "example_en": "The white picket fence surrounded the cottage garden and defined property boundaries clearly.",
+      "tr": {
+        "fr": {
+          "word": "clôture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zaun",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cerca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "recinzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cerca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "забор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سياج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "interchange",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of interchanging things",
+      "example_en": "The interchange of ideas during the scientific conference led to several innovative collaborative research projects among participants.",
+      "tr": {
+        "fr": {
+          "word": "échangeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Austausch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intercambio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scambio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "intercâmbio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обмен",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تبادل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आदान-प्रदान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an exchange",
+    "a road junction on several levels"
+  ],
+  "retired": []
+}

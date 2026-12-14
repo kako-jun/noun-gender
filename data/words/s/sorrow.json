@@ -1,0 +1,56 @@
+{
+  "en": "sorrow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of deep distress caused by loss, disappointment, or other misfortune suffered by oneself or others",
+      "example_en": "The deep sorrow following the loss was overwhelming and took years to process fully.",
+      "tr": {
+        "fr": {
+          "word": "chagrin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kummer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tristeza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dolore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tristeza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скорбь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حزن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुःख",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

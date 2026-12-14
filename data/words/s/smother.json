@@ -1,0 +1,58 @@
+{
+  "en": "smother",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mass of something that stifles or obscures",
+      "example_en": "The excessive parental smother prevented the teenager from developing independence and self-reliance skills.",
+      "tr": {
+        "fr": {
+          "word": "étouffement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erstickung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sofocación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soffocamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sufocamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "удушье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كتلة خانقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a welter or multitude"
+  ],
+  "retired": []
+}

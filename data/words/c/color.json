@@ -1,0 +1,55 @@
+{
+  "en": "color",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Hue",
+      "tr": {
+        "fr": {
+          "word": "couleur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Farbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "color",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cor",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

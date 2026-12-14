@@ -1,0 +1,58 @@
+{
+  "en": "scrutiny",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Critical observation or examination",
+      "example_en": "The public scrutiny was critical observation examining political candidate thoroughly before election campaign.",
+      "tr": {
+        "fr": {
+          "word": "examen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prüfung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escrutinio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scrutinio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escrutínio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изучение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدقيق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जांच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "close and thorough investigation or inspection"
+  ],
+  "retired": []
+}

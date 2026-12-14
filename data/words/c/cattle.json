@@ -1,0 +1,55 @@
+{
+  "en": "cattle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Cows and bulls",
+      "tr": {
+        "fr": {
+          "word": "bétail",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vieh",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ganado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bestiame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ماشية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मवेशी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

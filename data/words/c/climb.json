@@ -1,0 +1,55 @@
+{
+  "en": "climb",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Ascent",
+      "tr": {
+        "fr": {
+          "word": "ascension",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufstieg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ascenso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "subida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "восхождение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسلق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चढ़ाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

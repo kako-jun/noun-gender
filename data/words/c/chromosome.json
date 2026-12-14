@@ -1,0 +1,55 @@
+{
+  "en": "chromosome",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "DNA structure",
+      "tr": {
+        "fr": {
+          "word": "chromosome",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chromosom",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cromosoma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cromosoma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cromossomo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хромосома",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كروموسوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुणसूत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

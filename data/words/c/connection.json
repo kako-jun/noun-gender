@@ -1,0 +1,55 @@
+{
+  "en": "connection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Link",
+      "tr": {
+        "fr": {
+          "word": "connexion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbindung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conexión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "connessione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conexão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "связь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اتصال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संबंध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

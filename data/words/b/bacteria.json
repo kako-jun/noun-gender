@@ -1,0 +1,58 @@
+{
+  "en": "bacteria",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Microscopic single-celled organisms that can exist in diverse environments",
+      "example_en": "Harmful bacteria in contaminated food caused a serious outbreak of food poisoning affecting dozens.",
+      "tr": {
+        "fr": {
+          "word": "bactérie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bakterien",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bacteria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "batteri",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bactéria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бактерии",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بكتيريا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जीवाणु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "some cause disease"
+  ],
+  "retired": []
+}

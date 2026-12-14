@@ -1,0 +1,58 @@
+{
+  "en": "snarl",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act or sound of snarling",
+      "example_en": "The traffic snarl on the highway caused delays of several hours during rush hour.",
+      "tr": {
+        "fr": {
+          "word": "grondement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knurren",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enredo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "groviglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "engarrafamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рык",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुर्राहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a tangled or knotted mass"
+  ],
+  "retired": []
+}

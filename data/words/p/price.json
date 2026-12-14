@@ -1,0 +1,56 @@
+{
+  "en": "price",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The amount of money expected, required, or given in payment for something",
+      "example_en": "The gasoline price was the amount of money required in payment for the commodity.",
+      "tr": {
+        "fr": {
+          "word": "prix",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Preis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "precio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prezzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "preço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цена",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سعر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कीमत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "prince",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The son of a monarch",
+      "example_en": "The young prince was the son of a monarch who prepared for future responsibilities.",
+      "tr": {
+        "fr": {
+          "word": "prince",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prinz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "príncipe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "principe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "príncipe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "принц",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजकुमार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a male royal ruler of a small state",
+    "a man of noble rank"
+  ],
+  "retired": []
+}

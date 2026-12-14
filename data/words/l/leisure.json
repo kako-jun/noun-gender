@@ -1,0 +1,58 @@
+{
+  "en": "leisure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Free time when one is not working or occupied",
+      "example_en": "Their favorite weekend leisure activities typically included hiking through nature trails and reading novels quietly.",
+      "tr": {
+        "fr": {
+          "word": "loisir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Freizeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ocio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tempo libero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lazer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "досуг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وقت فراغ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवकाश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "use of free time for enjoyment"
+  ],
+  "retired": []
+}

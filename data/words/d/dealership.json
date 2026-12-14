@@ -1,0 +1,56 @@
+{
+  "en": "dealership",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A business that is authorized to sell a particular product, especially vehicles",
+      "example_en": "The automotive dealership significantly expanded its inventory selection recently to attract buyers.",
+      "tr": {
+        "fr": {
+          "word": "concession",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Händler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "concesionario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "concessionaria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "concessionária",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дилерский центр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وكالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डीलरशिप",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

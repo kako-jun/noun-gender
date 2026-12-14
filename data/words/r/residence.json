@@ -1,0 +1,58 @@
+{
+  "en": "residence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person's home, especially large or official one",
+      "example_en": "The ambassador's residence hosted diplomatic receptions and cultural events throughout the year.",
+      "tr": {
+        "fr": {
+          "word": "résidence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wohnsitz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "residencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "residenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "residência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "резиденция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إقامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निवास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the fact of living in a place"
+  ],
+  "retired": []
+}

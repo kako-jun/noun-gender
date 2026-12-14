@@ -1,0 +1,56 @@
+{
+  "en": "orchard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of land planted with fruit trees or nut trees",
+      "example_en": "The apple orchard produced abundant fruit during the autumn harvest season for making cider and fresh pies.",
+      "tr": {
+        "fr": {
+          "word": "verger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Obstgarten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "huerto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frutteto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pomar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фруктовый сад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بستان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बगीचा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

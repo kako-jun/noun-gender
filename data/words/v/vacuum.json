@@ -1,0 +1,55 @@
+{
+  "en": "vacuum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Empty space",
+      "tr": {
+        "fr": {
+          "word": "vide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vakuum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vacío",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vuoto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vácuo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вакуум",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فراغ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्वात",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

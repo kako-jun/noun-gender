@@ -1,0 +1,56 @@
+{
+  "en": "livestock",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Farm animals regarded as an asset, especially cattle, sheep, pigs, and poultry",
+      "example_en": "Organic livestock farming avoids antibiotics and synthetic hormones in animal feed and care.",
+      "tr": {
+        "fr": {
+          "word": "bétail",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vieh",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ganado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bestiame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ماشية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पशुधन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

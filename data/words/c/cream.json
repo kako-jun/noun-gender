@@ -1,0 +1,56 @@
+{
+  "en": "cream",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The thick white or pale yellow fatty liquid that rises to the top of milk",
+      "example_en": "Fresh whipped cream topped the delicious strawberry dessert beautifully for the guests.",
+      "tr": {
+        "fr": {
+          "word": "crème",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sahne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "crema",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "panna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "creme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сливки",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كريمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्रीम",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

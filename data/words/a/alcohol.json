@@ -1,0 +1,58 @@
+{
+  "en": "alcohol",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A colorless volatile flammable liquid produced by fermentation of sugars",
+      "example_en": "The doctor strongly advised him to avoid alcohol consumption while taking the prescribed medication.",
+      "tr": {
+        "fr": {
+          "word": "alcool",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Alkohol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alcohol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alcol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "álcool",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "алкоголь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كحول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शराब",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "drinks containing this intoxicating liquid"
+  ],
+  "retired": []
+}

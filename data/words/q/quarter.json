@@ -1,0 +1,58 @@
+{
+  "en": "quarter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Each of four equal or corresponding parts into which something is divided",
+      "example_en": "The business quarter was each of four equal parts showing improved financial performance results.",
+      "tr": {
+        "fr": {
+          "word": "trimestre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Viertel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trimestre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trimestre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trimestre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "четверть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ربع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तिमाही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a period of three months"
+  ],
+  "retired": []
+}

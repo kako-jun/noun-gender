@@ -1,0 +1,56 @@
+{
+  "en": "jaw",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Either of the two bones forming the framework of the mouth and holding the teeth",
+      "example_en": "The broken jaw from the accident required immediate surgery and weeks of careful healing.",
+      "tr": {
+        "fr": {
+          "word": "mâchoire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kiefer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mandíbula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mascella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mandíbula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "челюсть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जबड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "transfer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Movement",
+      "tr": {
+        "fr": {
+          "word": "transfert",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Übertragung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "transferencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trasferimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "transferência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перевод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्थानांतरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

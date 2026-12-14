@@ -1,0 +1,59 @@
+{
+  "en": "regard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Attention to or concern for something",
+      "example_en": "The mutual regard was attention to something strengthening professional working relationship bonds significantly.",
+      "tr": {
+        "fr": {
+          "word": "considération",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rücksicht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consideración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riguardo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "consideração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отношение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اعتبار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ध्यान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "high opinion or esteem",
+    "a gaze directed at someone"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "belief",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An acceptance that something exists or is true, especially without proof",
+      "example_en": "Her strong belief in social justice motivated decades of tireless advocacy and activism.",
+      "tr": {
+        "fr": {
+          "word": "croyance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glaube",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "creencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "convinzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crença",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вера",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اعتقاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विश्वास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "trust or confidence in something"
+  ],
+  "retired": []
+}

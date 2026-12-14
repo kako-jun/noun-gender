@@ -1,0 +1,58 @@
+{
+  "en": "savor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A characteristic taste, flavor, or smell of something",
+      "example_en": "The chocolate savor was a characteristic taste lingering pleasantly after eating delicious dessert.",
+      "tr": {
+        "fr": {
+          "word": "saveur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschmack",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sabor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sapore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sabor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вкус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نكهة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the quality that makes something interesting"
+  ],
+  "retired": []
+}

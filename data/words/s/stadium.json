@@ -1,0 +1,56 @@
+{
+  "en": "stadium",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large athletic or sports ground with tiers of seats for spectators",
+      "example_en": "The new sports stadium can accommodate over seventy thousand fans for major events and games.",
+      "tr": {
+        "fr": {
+          "word": "stade",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stadion",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estadio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stadio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estádio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стадион",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملعب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्टेडियम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "break",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pause or interruption in continuity",
+      "tr": {
+        "fr": {
+          "word": "pause",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pause",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pausa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pausa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pausa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перерыв",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استراحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विराम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an instance of breaking or being broken",
+    "a gap or opening"
+  ],
+  "retired": []
+}

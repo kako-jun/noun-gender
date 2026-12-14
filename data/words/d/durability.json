@@ -1,0 +1,58 @@
+{
+  "en": "durability",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ability to withstand wear, pressure, or damage",
+      "example_en": "Consumers increasingly value durability when purchasing expensive electronics to ensure long-term value and avoid frequent replacements.",
+      "tr": {
+        "fr": {
+          "word": "durabilité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haltbarkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "durabilidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "durata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "durabilidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "долговечность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टिकाऊपन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the quality of being hard-wearing or long-lasting"
+  ],
+  "retired": []
+}

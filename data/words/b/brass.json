@@ -1,0 +1,57 @@
+{
+  "en": "brass",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Yellow metal alloy",
+      "tr": {
+        "fr": {
+          "word": "laiton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Messing",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "latón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ottone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "latão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "латунь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نحاس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पीतल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "musical instruments"
+  ],
+  "retired": []
+}

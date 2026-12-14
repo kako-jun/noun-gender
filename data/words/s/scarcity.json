@@ -1,0 +1,58 @@
+{
+  "en": "scarcity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being scarce or in short supply",
+      "example_en": "The water scarcity was the state of being in short supply threatening community.",
+      "tr": {
+        "fr": {
+          "word": "pénurie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knappheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escasez",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scarsità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escassez",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нехватка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ندرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "lack or shortage of something"
+  ],
+  "retired": []
+}

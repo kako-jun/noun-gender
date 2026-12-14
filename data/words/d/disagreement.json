@@ -1,0 +1,58 @@
+{
+  "en": "disagreement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Lack of consensus or approval",
+      "example_en": "Political disagreement sparked heated public debate across media outlets throughout the country.",
+      "tr": {
+        "fr": {
+          "word": "désaccord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meinungsverschiedenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desacuerdo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disaccordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desacordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разногласие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خلاف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "असहमति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a difference of opinion leading to dispute"
+  ],
+  "retired": []
+}

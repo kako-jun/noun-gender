@@ -1,0 +1,58 @@
+{
+  "en": "application",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A formal request to an authority for something",
+      "example_en": "The university application requires three letters of recommendation from teachers or professional supervisors.",
+      "tr": {
+        "fr": {
+          "word": "candidature",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewerbung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "solicitud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "domanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aplicação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заявление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طلب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवेदन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of putting something into operation"
+  ],
+  "retired": []
+}

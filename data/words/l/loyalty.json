@@ -1,0 +1,58 @@
+{
+  "en": "loyalty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being loyal",
+      "example_en": "His unwavering loyalty to colleagues and company values earned widespread respect throughout the entire organization universally.",
+      "tr": {
+        "fr": {
+          "word": "loyauté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Loyalität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lealtad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lealtà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lealdade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "преданность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ولاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निष्ठा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "faithfulness to commitments or obligations"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "broth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Soup liquid",
+      "tr": {
+        "fr": {
+          "word": "bouillon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brühe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caldo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "brodo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caldo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бульон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शोरबा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "employer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or organization that employs people",
+      "example_en": "The employer offered comprehensive health benefits and retirement plans to all staff.",
+      "tr": {
+        "fr": {
+          "word": "employeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeitgeber",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empleador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "datore di lavoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empregador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "работодатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صاحب عمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नियोक्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

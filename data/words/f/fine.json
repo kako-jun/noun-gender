@@ -1,0 +1,56 @@
+{
+  "en": "fine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sum of money exacted as a penalty by a court of law or other authority",
+      "example_en": "The parking fine for illegal parking was surprisingly expensive and difficult to contest.",
+      "tr": {
+        "fr": {
+          "word": "amende",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geldstrafe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "multa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "multa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "multa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "штраф",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غرامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जुर्माना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

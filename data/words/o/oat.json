@@ -1,0 +1,56 @@
+{
+  "en": "oat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cereal plant cultivated for its edible grains",
+      "example_en": "The steel-cut oat provided nutritious fiber for a healthy breakfast.",
+      "tr": {
+        "fr": {
+          "word": "avoine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hafer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "avena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "avena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aveia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "овёс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شوفان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

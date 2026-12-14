@@ -1,0 +1,58 @@
+{
+  "en": "dessert",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sweet course eaten at the end of a meal",
+      "example_en": "The chocolate dessert concluded the perfect dinner experience beautifully for all guests.",
+      "tr": {
+        "fr": {
+          "word": "dessert",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nachtisch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "postre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dolce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sobremesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "десерт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حلوى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिठाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a treat or confection served after the main course"
+  ],
+  "retired": []
+}

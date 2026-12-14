@@ -1,0 +1,56 @@
+{
+  "en": "fair",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A gathering of stalls and amusements for public entertainment",
+      "example_en": "The annual county fair featured agricultural exhibits, carnival rides, and live entertainment.",
+      "tr": {
+        "fr": {
+          "word": "foire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jahrmarkt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "feria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fiera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "feira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ярмарка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मेला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

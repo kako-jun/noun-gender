@@ -1,0 +1,58 @@
+{
+  "en": "devil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An evil spirit or demon in religious traditions",
+      "example_en": "The mythological devil tempted humans toward wickedness and sin according to stories.",
+      "tr": {
+        "fr": {
+          "word": "diable",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Teufel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diablo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diavolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "demônio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дьявол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شيطان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शैतान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a cruel or mischievous person"
+  ],
+  "retired": []
+}

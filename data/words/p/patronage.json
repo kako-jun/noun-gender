@@ -1,0 +1,58 @@
+{
+  "en": "patronage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The support given by a patron",
+      "example_en": "The artistic patronage supported struggling local musicians financially for years.",
+      "tr": {
+        "fr": {
+          "word": "patronage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schirmherrschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "patrocinio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "patrocinio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "patrocínio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "покровительство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رعاية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संरक्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the regular custom attracted by a shop or business"
+  ],
+  "retired": []
+}

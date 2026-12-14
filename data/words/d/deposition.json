@@ -1,0 +1,58 @@
+{
+  "en": "deposition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of deposing someone from office",
+      "example_en": "The witness deposition revealed crucial evidence details during proceedings in the case.",
+      "tr": {
+        "fr": {
+          "word": "déposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Absetzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deposición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deposizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "depoimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "показание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شهادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बयान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "law evidence given under oath by a witness"
+  ],
+  "retired": []
+}

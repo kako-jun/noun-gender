@@ -1,0 +1,58 @@
+{
+  "en": "agent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who acts on behalf of another person or group",
+      "example_en": "The literary agent negotiated a lucrative publishing contract on behalf of her bestselling author client.",
+      "tr": {
+        "fr": {
+          "word": "agent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Agent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "agente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "agente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "агент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وكيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एजेंट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing that takes an active role or produces a specified effect"
+  ],
+  "retired": []
+}

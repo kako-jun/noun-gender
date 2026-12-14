@@ -1,0 +1,56 @@
+{
+  "en": "sesame",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tall annual herbaceous plant of tropical and subtropical areas, grown for its oil-rich seeds",
+      "example_en": "Toasted sesame seeds add a distinctive nutty flavor and pleasant crunchy texture to many traditional Asian dishes.",
+      "tr": {
+        "fr": {
+          "word": "sésame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sesam",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sésamo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sesamo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gergelim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кунжут",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سمسم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तिल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

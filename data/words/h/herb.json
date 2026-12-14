@@ -1,0 +1,56 @@
+{
+  "en": "herb",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A plant or plant part valued for its medicinal, savory, or aromatic qualities",
+      "example_en": "The medicinal herb provided a natural, effective remedy for digestive problems without side effects.",
+      "tr": {
+        "fr": {
+          "word": "herbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kraut",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hierba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "erba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "erva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "трава",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عشب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जड़ी-बूटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

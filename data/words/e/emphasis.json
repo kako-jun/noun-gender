@@ -1,0 +1,56 @@
+{
+  "en": "emphasis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Special importance, value, or prominence given to something",
+      "example_en": "The professor placed special emphasis on critical thinking skills throughout the course.",
+      "tr": {
+        "fr": {
+          "word": "emphase",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Betonung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "énfasis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "enfasi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ênfase",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "акцент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تأكيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जोर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

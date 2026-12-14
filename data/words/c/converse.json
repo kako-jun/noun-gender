@@ -1,0 +1,58 @@
+{
+  "en": "converse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The opposite or reverse of a statement or proposition",
+      "example_en": "The logical converse of the mathematical statement challenged the original theorem completely.",
+      "tr": {
+        "fr": {
+          "word": "inverse",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Umkehrung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inverso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contrario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inverso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "противоположность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معكوس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विपर्यय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an inverted relationship"
+  ],
+  "retired": []
+}

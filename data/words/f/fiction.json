@@ -1,0 +1,56 @@
+{
+  "en": "fiction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Literature in the form of prose, especially short stories and novels, that describes imaginary events and people",
+      "example_en": "Science fiction literature explores imaginative possibilities of future technological advances and societies.",
+      "tr": {
+        "fr": {
+          "word": "fiction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fiktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ficción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "narrativa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ficção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "художественная литература",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خيال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कथा साहित्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

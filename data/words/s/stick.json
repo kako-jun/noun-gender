@@ -1,0 +1,58 @@
+{
+  "en": "stick",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thin piece of wood that has fallen or been cut off a tree",
+      "example_en": "The sturdy wooden stick served as a walking aid during the long mountain hiking trek.",
+      "tr": {
+        "fr": {
+          "word": "bâton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stock",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "palo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bastone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "graveto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "палка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عصا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thin piece of wood used for support in walking or as a weapon"
+  ],
+  "retired": []
+}

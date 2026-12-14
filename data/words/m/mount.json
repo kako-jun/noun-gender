@@ -1,0 +1,58 @@
+{
+  "en": "mount",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A backing or setting on which something is fixed for display",
+      "example_en": "The sturdy camera mount held all equipment perfectly steady during the entire filming process.",
+      "tr": {
+        "fr": {
+          "word": "support",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Halterung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "soporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "supporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крепление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاعدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आधार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a mountain or hill"
+  ],
+  "retired": []
+}

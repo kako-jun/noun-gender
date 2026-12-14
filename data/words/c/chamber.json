@@ -1,0 +1,55 @@
+{
+  "en": "chamber",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Room",
+      "tr": {
+        "fr": {
+          "word": "chambre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kammer",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cámara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "camera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "câmara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "палата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غرفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कक्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

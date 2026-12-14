@@ -1,0 +1,59 @@
+{
+  "en": "endowment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of endowing something or someone",
+      "example_en": "The university's substantial endowment funded scholarships for underprivileged students annually.",
+      "tr": {
+        "fr": {
+          "word": "dotation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stiftung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dotación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dotazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "doação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пожертвование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وقف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an income or form of property given or bequeathed to someone",
+    "a quality or ability possessed or inherited by someone"
+  ],
+  "retired": []
+}

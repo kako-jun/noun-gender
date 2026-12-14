@@ -1,0 +1,55 @@
+{
+  "en": "comet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Celestial body with bright tail",
+      "tr": {
+        "fr": {
+          "word": "comète",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Komet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cometa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cometa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cometa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "комета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مذنب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धूमकेतु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

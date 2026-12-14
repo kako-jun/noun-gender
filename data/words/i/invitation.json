@@ -1,0 +1,56 @@
+{
+  "en": "invitation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A written or verbal request inviting someone to go somewhere or to do something",
+      "example_en": "The formal wedding invitation arrived by mail weeks before the scheduled ceremony.",
+      "tr": {
+        "fr": {
+          "word": "invitation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einladung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "invitación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "invito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "convite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приглашение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دعوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निमंत्रण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

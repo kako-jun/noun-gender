@@ -1,0 +1,55 @@
+{
+  "en": "butler",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Chief male servant",
+      "tr": {
+        "fr": {
+          "word": "majordome",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Butler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mayordomo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maggiordomo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mordomo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дворецкий",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كبير خدم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कारिंदा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

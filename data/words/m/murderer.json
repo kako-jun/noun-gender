@@ -1,0 +1,56 @@
+{
+  "en": "murderer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who commits the crime of unlawfully killing another human being with intent",
+      "example_en": "The convicted murderer received a life sentence without possibility of parole for the crime.",
+      "tr": {
+        "fr": {
+          "word": "meurtrier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mörder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asesino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assassino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assassino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "убийца",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاتل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हत्यारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "venus",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Second planet from sun",
+      "tr": {
+        "fr": {
+          "word": "vénus",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Venus",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "venus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "venere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Vênus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "венера",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زهرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुक्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

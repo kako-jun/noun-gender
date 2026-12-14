@@ -1,0 +1,58 @@
+{
+  "en": "glory",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "High honor, praise, or distinction earned by notable achievements",
+      "example_en": "The Olympic victory brought tremendous national glory to her country and inspired young athletes.",
+      "tr": {
+        "fr": {
+          "word": "gloire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruhm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gloria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gloria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "glória",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слава",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गौरव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "magnificence or great beauty"
+  ],
+  "retired": []
+}

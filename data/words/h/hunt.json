@@ -1,0 +1,56 @@
+{
+  "en": "hunt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of hunting wild animals or game",
+      "example_en": "The annual hunt for wild game followed strict regulations to protect wildlife populations.",
+      "tr": {
+        "fr": {
+          "word": "chasse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jagd",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cacería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "caccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "охота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

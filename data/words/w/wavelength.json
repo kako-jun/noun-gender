@@ -1,0 +1,55 @@
+{
+  "en": "wavelength",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Distance between wave peaks",
+      "tr": {
+        "fr": {
+          "word": "longueur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wellenlänge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "longitud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lunghezza d'onda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comprimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "длина волны",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طول موجي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तरंगदैर्ध्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

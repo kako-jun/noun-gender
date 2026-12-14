@@ -1,0 +1,56 @@
+{
+  "en": "monopoly",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The exclusive possession or control of the supply of a commodity or service",
+      "example_en": "The company's market monopoly significantly stifled healthy competition and discouraged innovation throughout the industry.",
+      "tr": {
+        "fr": {
+          "word": "monopole",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Monopol",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "monopolio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "monopolio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "monopólio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "монополия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احتكار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एकाधिकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

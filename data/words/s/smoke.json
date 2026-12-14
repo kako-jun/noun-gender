@@ -1,0 +1,56 @@
+{
+  "en": "smoke",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A visible suspension of carbon or other particles in air, typically one emitted from a burning substance",
+      "example_en": "The thick black smoke from the factory chimney violated environmental regulations and air quality standards.",
+      "tr": {
+        "fr": {
+          "word": "fumée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rauch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "humo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fumo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fumaça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дым",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دخان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धुआं",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

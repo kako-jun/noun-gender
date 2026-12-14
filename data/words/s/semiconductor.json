@@ -1,0 +1,56 @@
+{
+  "en": "semiconductor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A solid substance that has conductivity between that of an insulator and that of most metals",
+      "example_en": "The silicon semiconductor technology revolutionized computing by enabling transistors to be miniaturized on integrated circuit chips.",
+      "tr": {
+        "fr": {
+          "word": "semi-conducteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Halbleiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "semiconductor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "semiconduttore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "semicondutor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полупроводник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شبه موصل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अर्धचालक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

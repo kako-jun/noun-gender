@@ -1,0 +1,58 @@
+{
+  "en": "dance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A series of movements matching the speed and rhythm of music",
+      "example_en": "The wedding dance celebrated the couple's joyful union together with all guests.",
+      "tr": {
+        "fr": {
+          "word": "danse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tanz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "baile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "danza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "танец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رقص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नृत्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a social gathering for dancing"
+  ],
+  "retired": []
+}

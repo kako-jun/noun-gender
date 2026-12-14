@@ -1,0 +1,58 @@
+{
+  "en": "juror",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A member of a jury",
+      "example_en": "The conscientious juror listened extremely carefully to all witness testimony throughout the lengthy trial.",
+      "tr": {
+        "fr": {
+          "word": "juré",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschworener",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jurado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giurato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jurado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "присяжный",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محلف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जूरर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who serves on a jury in a legal trial"
+  ],
+  "retired": []
+}

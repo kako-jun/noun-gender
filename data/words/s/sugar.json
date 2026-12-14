@@ -1,0 +1,56 @@
+{
+  "en": "sugar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sweet crystalline substance obtained from various plants, especially cane and beet, used as a sweetener",
+      "example_en": "The white granulated sugar dissolved quickly in the hot coffee sweetening it to taste.",
+      "tr": {
+        "fr": {
+          "word": "sucre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zucker",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "azúcar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zucchero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "açúcar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сахар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سكر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चीनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

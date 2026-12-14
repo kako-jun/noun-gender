@@ -1,0 +1,58 @@
+{
+  "en": "haul",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A quantity of something that has been stolen or is possessed illegally",
+      "example_en": "The police recovered a massive haul of stolen jewelry and valuable electronics from the burglar's hidden warehouse.",
+      "tr": {
+        "fr": {
+          "word": "butin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "transporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trasporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перевозка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बरामद माल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the distance to be covered in a journey"
+  ],
+  "retired": []
+}

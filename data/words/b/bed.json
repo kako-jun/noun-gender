@@ -1,0 +1,58 @@
+{
+  "en": "bed",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of furniture for sleep or rest, typically a framework with a mattress",
+      "example_en": "The comfortable bed with memory foam mattress ensures restful sleep every single night.",
+      "tr": {
+        "fr": {
+          "word": "lit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bett",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "letto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кровать",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिस्तर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the bottom of the sea or a river"
+  ],
+  "retired": []
+}

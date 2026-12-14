@@ -1,0 +1,56 @@
+{
+  "en": "mining",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process or industry of extracting coal, minerals, or other valuable materials from the earth",
+      "example_en": "Coal mining operations provided employment for rural communities for several generations of families.",
+      "tr": {
+        "fr": {
+          "word": "exploitation minière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bergbau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "minería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "estrazione mineraria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mineração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "горное дело",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعدين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खनन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

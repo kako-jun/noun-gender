@@ -1,0 +1,56 @@
+{
+  "en": "amphibian",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cold-blooded vertebrate animal capable of living both on land and in water",
+      "example_en": "A frog is an amphibian that undergoes metamorphosis from aquatic tadpole to terrestrial adult form remarkably.",
+      "tr": {
+        "fr": {
+          "word": "amphibien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Amphibie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anfibio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anfibio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anfíbio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "земноводное",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برمائي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उभयचर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

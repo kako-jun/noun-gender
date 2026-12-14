@@ -1,0 +1,58 @@
+{
+  "en": "irrigation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The artificial application of water to land to assist in growing crops",
+      "example_en": "Drip irrigation conserves water while maintaining optimal crop productivity in arid agricultural regions.",
+      "tr": {
+        "fr": {
+          "word": "irrigation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewässerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "irrigación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "irrigazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "irrigação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "орошение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिंचाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the supply of water to land through channels"
+  ],
+  "retired": []
+}

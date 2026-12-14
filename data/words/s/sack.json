@@ -1,0 +1,58 @@
+{
+  "en": "sack",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large bag made of strong material for storing or carrying goods",
+      "example_en": "The potato sack was a large bag made of strong material storing harvest efficiently.",
+      "tr": {
+        "fr": {
+          "word": "sac",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sack",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "saco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sacco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "saco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мешок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كيس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बोरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "dismissal from employment"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "fishery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place where fish are reared for commercial purposes",
+      "example_en": "The commercial fishery provided employment for hundreds of coastal community residents annually.",
+      "tr": {
+        "fr": {
+          "word": "pêcherie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fischerei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pesquería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pescheria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "piscicultura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рыбное хозяйство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصيد أسماك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मत्स्यपालन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the occupation or industry of catching or rearing fish"
+  ],
+  "retired": []
+}

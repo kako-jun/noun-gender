@@ -1,0 +1,56 @@
+{
+  "en": "fitness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The condition of being physically fit and healthy",
+      "example_en": "Regular physical fitness training improved cardiovascular health and overall well-being measurably over time.",
+      "tr": {
+        "fr": {
+          "word": "condition physique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fitness",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "condición física",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "forma fisica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aptidão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "физическая форма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لياقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फिटनेस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

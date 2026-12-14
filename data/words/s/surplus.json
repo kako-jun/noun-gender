@@ -1,0 +1,58 @@
+{
+  "en": "surplus",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An amount of something left over when requirements have been met",
+      "example_en": "The government budget surplus allowed for tax cuts and increased spending on infrastructure improvements.",
+      "tr": {
+        "fr": {
+          "word": "excédent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überschuss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "excedente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "surplus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "excedente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "излишек",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فائض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिशेष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an excess of production or supply"
+  ],
+  "retired": []
+}

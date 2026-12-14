@@ -1,0 +1,56 @@
+{
+  "en": "shoe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A covering for the foot, typically made of leather, having a sturdy sole and not reaching above the ankle",
+      "example_en": "The comfortable running shoe featured advanced cushioning technology to prevent injury and improve performance.",
+      "tr": {
+        "fr": {
+          "word": "chaussure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schuh",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "zapato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scarpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sapato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "туфля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حذاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जूता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "appreciation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The recognition and enjoyment of the good qualities of someone or something",
+      "example_en": "Her deep appreciation for classical music began after attending a magnificent symphony concert.",
+      "tr": {
+        "fr": {
+          "word": "appréciation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wertschätzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apreciación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "apprezzamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "apreciação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "признательность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقدير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रशंसा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "gratitude for something"
+  ],
+  "retired": []
+}

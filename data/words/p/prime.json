@@ -1,0 +1,58 @@
+{
+  "en": "prime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or time of greatest vigor or success in life",
+      "example_en": "The athlete prime was the state of greatest vigor occurring during the twenties.",
+      "tr": {
+        "fr": {
+          "word": "apogée",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blütezeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apogeo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "apice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "auge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расцвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أوج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रमुख",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a service of morning prayer in the Christian Church"
+  ],
+  "retired": []
+}

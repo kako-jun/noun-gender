@@ -1,0 +1,55 @@
+{
+  "en": "workplace",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Location of work",
+      "tr": {
+        "fr": {
+          "word": "lieu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeitsplatz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lugar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "luogo di lavoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "local",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "место работы",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكان عمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यस्थल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

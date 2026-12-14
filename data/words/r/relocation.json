@@ -1,0 +1,56 @@
+{
+  "en": "relocation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of moving to a new place and establishing one's home or business there",
+      "example_en": "The job relocation was the action of moving to new place requiring family adjustment.",
+      "tr": {
+        "fr": {
+          "word": "déménagement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Umzug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reubicación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trasferimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "realocação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "переезд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्थानांतरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

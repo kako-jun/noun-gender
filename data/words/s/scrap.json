@@ -1,0 +1,58 @@
+{
+  "en": "scrap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small piece or amount of something, especially remaining from something larger",
+      "example_en": "The metal scrap was a small piece of something remaining providing recycling income.",
+      "tr": {
+        "fr": {
+          "word": "déchet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stück",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "chatarra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rottame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fragmento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обрывок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قصاصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टुकड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "discarded metal for reprocessing"
+  ],
+  "retired": []
+}

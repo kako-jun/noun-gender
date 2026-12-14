@@ -1,0 +1,56 @@
+{
+  "en": "manager",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person responsible for controlling or administering an organization or group of staff",
+      "example_en": "The experienced project manager skillfully guided the diverse team through every phase of the difficult project.",
+      "tr": {
+        "fr": {
+          "word": "gestionnaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Manager",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gerente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "manager",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gerente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "менеджер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रबंधक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

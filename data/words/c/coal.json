@@ -1,0 +1,55 @@
+{
+  "en": "coal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Black combustible rock",
+      "tr": {
+        "fr": {
+          "word": "charbon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kohle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carbón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carbone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carvão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "уголь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فحم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोयला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

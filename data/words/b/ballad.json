@@ -1,0 +1,58 @@
+{
+  "en": "ballad",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A poem or song narrating a story in short stanzas",
+      "example_en": "The romantic ballad tells a tragic love story through beautiful lyrics and haunting melody.",
+      "tr": {
+        "fr": {
+          "word": "ballade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ballade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "balada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ballata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "balada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "баллада",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قصيدة غنائية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गाथा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a slow sentimental song"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "grammar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The whole system and structure of a language, including rules for forming words and combining them into sentences",
+      "example_en": "Proper grammar and punctuation significantly improve written communication clarity and professional credibility in business.",
+      "tr": {
+        "fr": {
+          "word": "grammaire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grammatik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gramática",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grammatica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gramática",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грамматика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قواعد",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्याकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

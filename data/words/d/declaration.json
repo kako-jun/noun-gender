@@ -1,0 +1,58 @@
+{
+  "en": "declaration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A formal or explicit statement or announcement",
+      "example_en": "The independence declaration established new national sovereignty and freedom for the people.",
+      "tr": {
+        "fr": {
+          "word": "déclaration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erklärung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "declaración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dichiarazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "declaração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "декларация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعلان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घोषणा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a document containing such a statement"
+  ],
+  "retired": []
+}

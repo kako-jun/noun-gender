@@ -1,0 +1,58 @@
+{
+  "en": "stamp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small adhesive piece of paper recording payment of postage",
+      "example_en": "The rare postage stamp from the nineteenth century was valued at thousands of dollars.",
+      "tr": {
+        "fr": {
+          "word": "timbre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Briefmarke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "francobollo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "selo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "марка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طابع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डाक टिकट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an instrument for stamping a pattern or mark"
+  ],
+  "retired": []
+}

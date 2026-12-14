@@ -1,0 +1,56 @@
+{
+  "en": "perfume",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fragrant liquid typically made from essential oils, applied to the body to give a pleasant smell",
+      "example_en": "The French perfume was a fragrant liquid made from essential oils applied to skin.",
+      "tr": {
+        "fr": {
+          "word": "parfum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Parfüm",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "perfume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "profumo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perfume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "духи",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عطر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

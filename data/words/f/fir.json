@@ -1,0 +1,56 @@
+{
+  "en": "fir",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An evergreen coniferous tree with upright cones and flat needle-shaped leaves, typically arranged in two rows",
+      "example_en": "The tall fir tree provided year-round shade and beautiful greenery in the backyard.",
+      "tr": {
+        "fr": {
+          "word": "sapin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tanne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abeto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abeto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пихта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنوب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "देवदार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "pinch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A grip or squeeze of something between finger and thumb",
+      "example_en": "A gentle pinch of salt enhanced flavor without overpowering the taste of delicate dishes.",
+      "tr": {
+        "fr": {
+          "word": "pincée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pizca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pizzico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pitada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "щепотка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رشة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चुटकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an amount that can be held between finger and thumb"
+  ],
+  "retired": []
+}

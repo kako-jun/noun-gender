@@ -1,0 +1,56 @@
+{
+  "en": "feel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sensation given by an object or material when touched",
+      "example_en": "The soft cashmere fabric had a luxurious feel against sensitive skin surfaces.",
+      "tr": {
+        "fr": {
+          "word": "sensation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gefühl",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sensación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sensazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "toque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ощущение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملمس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुभूति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

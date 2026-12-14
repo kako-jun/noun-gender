@@ -1,0 +1,58 @@
+{
+  "en": "slant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sloping position or direction",
+      "example_en": "The political slant of the newspaper article was obvious to most readers and critics.",
+      "tr": {
+        "fr": {
+          "word": "inclinaison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Neigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inclinación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inclinazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inclinação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наклон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ميل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झुकाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a particular point of view from which something is seen or presented"
+  ],
+  "retired": []
+}

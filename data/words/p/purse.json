@@ -1,0 +1,59 @@
+{
+  "en": "purse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small pouch for carrying money, typically used by women",
+      "example_en": "The leather purse contained identification and emergency contact information for travel safety.",
+      "tr": {
+        "fr": {
+          "word": "sac à main",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geldbörse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bolso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "borsetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bolsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кошелёк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محفظة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्स",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "financial resources",
+    "a sum of money as prize"
+  ],
+  "retired": []
+}

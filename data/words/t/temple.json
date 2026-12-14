@@ -1,0 +1,58 @@
+{
+  "en": "temple",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building devoted to the worship of a god or gods",
+      "example_en": "The ancient Buddhist temple attracted pilgrims who traveled great distances to pray and meditate.",
+      "tr": {
+        "fr": {
+          "word": "temple",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tempel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "templo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tempio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "templo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "храм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معبد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंदिर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the flat part either side of the head between the forehead and the ear"
+  ],
+  "retired": []
+}

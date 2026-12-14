@@ -1,0 +1,58 @@
+{
+  "en": "fur",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The short, fine, soft hair of certain animals",
+      "example_en": "The cat's soft fur felt incredibly smooth and warm when I gently stroked its back this morning.",
+      "tr": {
+        "fr": {
+          "word": "fourrure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pelz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "piel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pelliccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мех",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the skin of an animal with fur on it"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "apprehension",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Anxiety or fear that something bad or unpleasant will happen",
+      "example_en": "His apprehension about the upcoming surgery was completely natural and perfectly understandable.",
+      "tr": {
+        "fr": {
+          "word": "appréhension",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Besorgnis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aprensión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "apprensione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "apreensão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "опасение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خوف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आशंका",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "understanding or grasp of something"
+  ],
+  "retired": []
+}

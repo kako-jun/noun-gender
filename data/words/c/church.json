@@ -1,0 +1,55 @@
+{
+  "en": "church",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Religious building",
+      "tr": {
+        "fr": {
+          "word": "église",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kirche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "iglesia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chiesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "igreja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "церковь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كنيسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चर्च",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

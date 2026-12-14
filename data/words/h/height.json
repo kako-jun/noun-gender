@@ -1,0 +1,56 @@
+{
+  "en": "height",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The measurement from base to top or (of a standing person) from head to foot",
+      "example_en": "The basketball player's exceptional height provided significant competitive advantage on the court.",
+      "tr": {
+        "fr": {
+          "word": "hauteur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Höhe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "altura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "altezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "altura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "высота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ارتفاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊंचाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

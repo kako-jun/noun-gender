@@ -1,0 +1,58 @@
+{
+  "en": "agreement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Harmony or accordance in opinion or feeling",
+      "example_en": "There was general agreement among team members that the project deadline needed to be extended.",
+      "tr": {
+        "fr": {
+          "word": "accord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vereinbarung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acuerdo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "соглашение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اتفاقية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहमति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a negotiated arrangement between parties as to a course of action"
+  ],
+  "retired": []
+}

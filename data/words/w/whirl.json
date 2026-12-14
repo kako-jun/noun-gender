@@ -1,0 +1,58 @@
+{
+  "en": "whirl",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rapid rotating motion",
+      "example_en": "The whirl of autumn leaves created a beautiful dancing pattern as they fell from the trees.",
+      "tr": {
+        "fr": {
+          "word": "tourbillon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wirbeln",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "giro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "turbinio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rotação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вращение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دوران",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घूर्णन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a spinning or swirling movement"
+  ],
+  "retired": []
+}

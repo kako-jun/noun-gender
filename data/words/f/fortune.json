@@ -1,0 +1,58 @@
+{
+  "en": "fortune",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Chance or luck as an external, arbitrary force affecting human affairs",
+      "example_en": "The family fortune was built gradually through wise investments and careful financial planning.",
+      "tr": {
+        "fr": {
+          "word": "fortune",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vermögen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fortuna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fortuna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fortuna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "судьба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثروة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भाग्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large amount of money or assets"
+  ],
+  "retired": []
+}

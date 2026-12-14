@@ -1,0 +1,58 @@
+{
+  "en": "bay",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A broad inlet of the sea where the land curves inward",
+      "example_en": "The sheltered bay provides safe anchorage for fishing boats during severe ocean storms.",
+      "tr": {
+        "fr": {
+          "word": "baie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bucht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bahía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "baia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "baía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "залив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خليج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खाड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a recess or space in a wall"
+  ],
+  "retired": []
+}

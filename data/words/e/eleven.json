@@ -1,0 +1,59 @@
+{
+  "en": "eleven",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the sum of six and five",
+      "example_en": "The number eleven comes immediately after ten and before twelve in the standard counting sequence.",
+      "tr": {
+        "fr": {
+          "word": "onze",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elf",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "once",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "undici",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "onze",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "одиннадцать",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أحد عشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ग्यारह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than ten",
+    "11"
+  ],
+  "retired": []
+}

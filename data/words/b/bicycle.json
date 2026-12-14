@@ -1,0 +1,56 @@
+{
+  "en": "bicycle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A vehicle composed of two wheels held in a frame one behind the other, propelled by pedals",
+      "example_en": "The new electric bicycle makes the daily commute to work much easier and faster.",
+      "tr": {
+        "fr": {
+          "word": "bicyclette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fahrrad",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bicicleta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bicicletta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bicicleta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "велосипед",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دراجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साइकिल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

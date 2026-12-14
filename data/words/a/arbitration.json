@@ -1,0 +1,58 @@
+{
+  "en": "arbitration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The use of an arbitrator to settle a dispute",
+      "example_en": "The labor arbitration process successfully resolved the contentious contract dispute between union and management.",
+      "tr": {
+        "fr": {
+          "word": "arbitrage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schiedsverfahren",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arbitraje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arbitrato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arbitragem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "арбитраж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحكيم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मध्यस्थता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the submission of a dispute to an unbiased third party"
+  ],
+  "retired": []
+}

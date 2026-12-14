@@ -1,0 +1,56 @@
+{
+  "en": "assessment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The evaluation or estimation of the nature, quality, or ability of someone or something",
+      "example_en": "The comprehensive psychological assessment provided valuable insights into the patient's mental health condition.",
+      "tr": {
+        "fr": {
+          "word": "évaluation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewertung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "evaluación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "valutazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avaliação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оценка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقييم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूल्यांकन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

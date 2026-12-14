@@ -1,0 +1,55 @@
+{
+  "en": "ellipsis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Omission of words from speech or writing",
+      "tr": {
+        "fr": {
+          "word": "ellipse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auslassung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "elipsis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ellissi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "elipse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "многоточие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حذف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लोप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

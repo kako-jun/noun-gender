@@ -1,0 +1,58 @@
+{
+  "en": "level",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A position on a scale of amount, quantity, extent, or quality",
+      "example_en": "The dangerous water level in the swollen river rose alarmingly during the prolonged period of heavy rainfall.",
+      "tr": {
+        "fr": {
+          "word": "niveau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ebene",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nivel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "livello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nível",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "уровень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستوى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्तर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a horizontal plane or line"
+  ],
+  "retired": []
+}

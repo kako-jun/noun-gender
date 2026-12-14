@@ -1,0 +1,55 @@
+{
+  "en": "worship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Religious devotion",
+      "tr": {
+        "fr": {
+          "word": "culte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gottesdienst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adoración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "culto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "adoração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "религиозное поклонение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عبادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पूजा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

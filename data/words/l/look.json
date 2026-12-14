@@ -1,0 +1,58 @@
+{
+  "en": "look",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of directing one's gaze",
+      "example_en": "A single sharp disapproving look from the teacher immediately revealed her hidden displeasure and growing concern.",
+      "tr": {
+        "fr": {
+          "word": "regard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blick",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mirada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sguardo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "olhar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "взгляд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نظرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नज़र",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the appearance of someone or something"
+  ],
+  "retired": []
+}

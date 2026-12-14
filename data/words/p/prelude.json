@@ -1,0 +1,58 @@
+{
+  "en": "prelude",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An action or event serving as an introduction to something more important",
+      "example_en": "The diplomatic prelude was an action serving as introduction to the important peace negotiations.",
+      "tr": {
+        "fr": {
+          "word": "prélude",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorspiel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "preludio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "preludio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prelúdio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прелюдия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقدمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रस्तावना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an introductory piece of music"
+  ],
+  "retired": []
+}

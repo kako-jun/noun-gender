@@ -1,0 +1,58 @@
+{
+  "en": "mirror",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A reflective surface showing an image of what is in front of it",
+      "example_en": "The large bathroom mirror reflected the bright morning sunlight throughout the entire room beautifully.",
+      "tr": {
+        "fr": {
+          "word": "miroir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spiegel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "specchio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espelho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зеркало",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرآة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दर्पण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something regarded as accurately representing"
+  ],
+  "retired": []
+}

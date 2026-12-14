@@ -1,0 +1,58 @@
+{
+  "en": "mixture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance made by mixing other substances together",
+      "example_en": "The experimental chemical mixture unexpectedly produced surprising reaction results that researchers hadn't anticipated.",
+      "tr": {
+        "fr": {
+          "word": "mélange",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gemisch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mezcla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "miscuglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mistura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "смесь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خليط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिश्रण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a combination"
+  ],
+  "retired": []
+}

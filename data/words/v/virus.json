@@ -1,0 +1,55 @@
+{
+  "en": "virus",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Infection",
+      "tr": {
+        "fr": {
+          "word": "virus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Virus",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "virus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "virus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vírus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вирус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فيروس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विषाणु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "tuberculosis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Infectious disease",
+      "example_en": "Tuberculosis infectious disease remains a serious health problem in many developing countries around world.",
+      "tr": {
+        "fr": {
+          "word": "tuberculose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tuberkulose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tuberculosis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tubercolosi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tuberculose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "туберкулёз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तपेदिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

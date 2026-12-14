@@ -1,0 +1,58 @@
+{
+  "en": "proposition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A statement or assertion that expresses a judgment or opinion",
+      "example_en": "The business proposition was a statement expressing judgment offering profitable investment opportunity today.",
+      "tr": {
+        "fr": {
+          "word": "proposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorschlag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "proposición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "proposizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "proposição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предложение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اقتراح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रस्ताव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a suggested scheme or plan of action"
+  ],
+  "retired": []
+}

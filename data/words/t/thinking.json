@@ -1,0 +1,58 @@
+{
+  "en": "thinking",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of using one's mind to consider or reason about something",
+      "example_en": "Critical thinking skills are essential for analyzing complex problems and making informed decisions effectively.",
+      "tr": {
+        "fr": {
+          "word": "pensée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Denken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pensamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pensiero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pensamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мышление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تفكير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सोच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person's ideas or opinions"
+  ],
+  "retired": []
+}

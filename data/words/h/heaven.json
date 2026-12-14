@@ -1,0 +1,56 @@
+{
+  "en": "heaven",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place regarded in various religions as the abode of God (or the gods) and the angels, and of the good after death, often traditionally depicted as being above the sky",
+      "example_en": "Religious believers envision heaven as a place of eternal peace and joy.",
+      "tr": {
+        "fr": {
+          "word": "paradis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Himmel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cielo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "paradiso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "céu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वर्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "millionth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ordinal number matching the number one million in a sequence",
+      "example_en": "He was the millionth customer to enter the store and won a special prize for it.",
+      "tr": {
+        "fr": {
+          "word": "millionième",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Millionstel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "millonésimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "milionesimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "milionésimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "миллионная доля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مليوني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दस लाखवां",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "each of a million equal parts"
+  ],
+  "retired": []
+}

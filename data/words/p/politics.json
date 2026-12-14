@@ -1,0 +1,58 @@
+{
+  "en": "politics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The activities associated with governance of a country or area",
+      "example_en": "The local politics involved activities associated with governance of the country and area.",
+      "tr": {
+        "fr": {
+          "word": "politique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Politik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "política",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "politica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "política",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "политика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سياسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजनीति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the debate or conflict among groups having power"
+  ],
+  "retired": []
+}

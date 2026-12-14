@@ -1,0 +1,56 @@
+{
+  "en": "hour",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A period of time equal to a twenty-fourth part of a day and night and divided into 60 minutes",
+      "example_en": "Each hour of the workday was filled with meetings and important tasks.",
+      "tr": {
+        "fr": {
+          "word": "heure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stunde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "час",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ساعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घंटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

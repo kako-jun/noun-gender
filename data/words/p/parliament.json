@@ -1,0 +1,56 @@
+{
+  "en": "parliament",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The highest legislative body in some countries, consisting of elected representatives who make laws",
+      "example_en": "British Parliament debates legislation through structured procedures and democratic processes.",
+      "tr": {
+        "fr": {
+          "word": "parlement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Parlament",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parlamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parlamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parlamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "парламент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برلمان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संसद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

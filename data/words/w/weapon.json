@@ -1,0 +1,55 @@
+{
+  "en": "weapon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Arm",
+      "tr": {
+        "fr": {
+          "word": "arme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Waffe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оружие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلاح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हथियार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

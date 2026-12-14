@@ -1,0 +1,58 @@
+{
+  "en": "tech",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Technology",
+      "example_en": "The booming tech industry has created thousands of high-paying jobs in the metropolitan area.",
+      "tr": {
+        "fr": {
+          "word": "technologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Technik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tecnología",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tecnologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tecnologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "технологии",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقنية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तकनीक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the sector of the economy or business concerned with the latest computer and communications technology"
+  ],
+  "retired": []
+}

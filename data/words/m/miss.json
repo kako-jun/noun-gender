@@ -1,0 +1,58 @@
+{
+  "en": "miss",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A failure to hit, catch, or reach something",
+      "example_en": "The near miss on the highway fortunately avoided a serious accident by mere inches.",
+      "tr": {
+        "fr": {
+          "word": "échec",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fehlschuss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mancanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "falta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "промах",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إخفاق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चूक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a title prefixed to an unmarried woman's name"
+  ],
+  "retired": []
+}

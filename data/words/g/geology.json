@@ -1,0 +1,56 @@
+{
+  "en": "geology",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The science that deals with the earth's physical structure and substance, its history, and processes",
+      "example_en": "The university geology department conducts extensive research on volcanic activity, earthquakes, and plate tectonics across various regions.",
+      "tr": {
+        "fr": {
+          "word": "géologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "geología",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "geologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "geologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "геология",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جيولوجيا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूविज्ञान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

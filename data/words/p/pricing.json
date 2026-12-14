@@ -1,0 +1,58 @@
+{
+  "en": "pricing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The determination or establishment of prices for goods or services",
+      "example_en": "The competitive pricing was the determination of prices for goods attracting budget-conscious customers effectively.",
+      "tr": {
+        "fr": {
+          "word": "tarification",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Preisgestaltung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fijación de precios",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "determinazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "precificação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ценообразование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسعير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूल्य निर्धारण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of setting values"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "lead",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A position of advantage in a contest",
+      "example_en": "The runner's early lead in the marathon ultimately determined the final race outcome hours later.",
+      "tr": {
+        "fr": {
+          "word": "avance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Führung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ventaja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vantaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "liderança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лидерство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقدم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बढ़त",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "guidance or leadership"
+  ],
+  "retired": []
+}

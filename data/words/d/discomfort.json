@@ -1,0 +1,58 @@
+{
+  "en": "discomfort",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Slight pain or physical unease",
+      "example_en": "Physical discomfort signaled underlying health issues requiring attention from doctors immediately today.",
+      "tr": {
+        "fr": {
+          "word": "inconfort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unbehagen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "malestar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disagio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desconforto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дискомфорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إزعاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "असुविधा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "slight anxiety or embarrassment"
+  ],
+  "retired": []
+}

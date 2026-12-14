@@ -1,0 +1,56 @@
+{
+  "en": "proposal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A plan or suggestion put forward for consideration or discussion by others",
+      "example_en": "The marriage proposal was a plan put forward for consideration that surprised romantic partner.",
+      "tr": {
+        "fr": {
+          "word": "proposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorschlag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "propuesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "proposta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "proposta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предложение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اقتراح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रस्ताव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

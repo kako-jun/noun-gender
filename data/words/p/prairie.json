@@ -1,0 +1,56 @@
+{
+  "en": "prairie",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large open area of grassland, especially in North America, with few trees",
+      "example_en": "The endless prairie was a large open area of grassland with very few trees.",
+      "tr": {
+        "fr": {
+          "word": "prairie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prärie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pradera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prateria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pradaria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прерия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سهل عشبي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घास का मैदान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

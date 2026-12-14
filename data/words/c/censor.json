@@ -1,0 +1,55 @@
+{
+  "en": "censor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person examining content for approval",
+      "tr": {
+        "fr": {
+          "word": "censeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zensor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "censor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "censore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "censor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цензор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رقيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सेंसर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

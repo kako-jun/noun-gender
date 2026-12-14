@@ -1,0 +1,58 @@
+{
+  "en": "misery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state or feeling of great distress, discomfort, or unhappiness",
+      "example_en": "Economic depression caused widespread misery among working families struggling to survive difficult times.",
+      "tr": {
+        "fr": {
+          "word": "misère",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elend",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "miseria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "miseria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "miséria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нищета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بؤس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुख",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "wretchedness of condition or circumstances"
+  ],
+  "retired": []
+}

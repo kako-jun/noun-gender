@@ -1,0 +1,56 @@
+{
+  "en": "mop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An implement consisting of a sponge or bundle of thick strings attached to a handle for cleaning floors",
+      "example_en": "The wet string mop cleaned the dirty kitchen floor thoroughly after preparing the evening meal.",
+      "tr": {
+        "fr": {
+          "word": "serpillière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mopp",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trapeador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mocio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esfregão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "швабра",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممسحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पोंछा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

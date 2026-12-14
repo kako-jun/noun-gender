@@ -1,0 +1,58 @@
+{
+  "en": "nine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the sum of four and five",
+      "example_en": "The poker hand included a valuable nine of spades among other cards.",
+      "tr": {
+        "fr": {
+          "word": "neuf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Neun",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nueve",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nove",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nove",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "девятка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسعة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नौ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than eight"
+  ],
+  "retired": []
+}

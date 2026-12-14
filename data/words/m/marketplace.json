@@ -1,0 +1,58 @@
+{
+  "en": "marketplace",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An open space where a market is held in a town",
+      "example_en": "The global marketplace connects producers and consumers worldwide through international trade networks.",
+      "tr": {
+        "fr": {
+          "word": "marché",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Marktplatz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mercado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mercato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mercado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рынок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाजार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the competitive arena in which commercial dealings are conducted"
+  ],
+  "retired": []
+}

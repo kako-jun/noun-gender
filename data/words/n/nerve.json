@@ -1,0 +1,58 @@
+{
+  "en": "nerve",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A bundle of fibers transmitting impulses between the brain or spinal cord and other body parts",
+      "example_en": "The damaged nerve required surgical repair to restore sensation and motor function properly.",
+      "tr": {
+        "fr": {
+          "word": "nerf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nerv",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nervio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nervo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nervo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нерв",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عصب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तंत्रिका",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "courage or boldness"
+  ],
+  "retired": []
+}

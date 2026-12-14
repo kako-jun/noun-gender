@@ -1,0 +1,58 @@
+{
+  "en": "memorandum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A written message in business or diplomacy",
+      "example_en": "The official company memorandum clearly outlined all new workplace procedures and updated policy guidelines.",
+      "tr": {
+        "fr": {
+          "word": "mémorandum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Memorandum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "memorándum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "memorandum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "memorando",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "меморандум",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مذكرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ज्ञापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a note recording something for future use"
+  ],
+  "retired": []
+}

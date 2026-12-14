@@ -1,0 +1,55 @@
+{
+  "en": "word",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Term",
+      "tr": {
+        "fr": {
+          "word": "mot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wort",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "palabra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "palavra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слово",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كلمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शब्द",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

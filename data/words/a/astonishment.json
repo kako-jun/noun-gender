@@ -1,0 +1,58 @@
+{
+  "en": "astonishment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Great surprise or amazement",
+      "example_en": "The magician's incredible illusion filled the audience with complete astonishment and wonder.",
+      "tr": {
+        "fr": {
+          "word": "stupéfaction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erstaunen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asombro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stupore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espanto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изумление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دهشة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विस्मय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state of being astonished"
+  ],
+  "retired": []
+}

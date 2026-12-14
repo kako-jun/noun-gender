@@ -1,0 +1,55 @@
+{
+  "en": "chair",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Seat",
+      "tr": {
+        "fr": {
+          "word": "chaise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stuhl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "silla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sedia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cadeira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стул",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرسي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुर्सी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

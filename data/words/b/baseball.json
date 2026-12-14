@@ -1,0 +1,56 @@
+{
+  "en": "baseball",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A ball game played between two teams of nine on a field with a diamond-shaped circuit of four bases",
+      "example_en": "Professional baseball games attract thousands of enthusiastic fans to the stadium every summer evening.",
+      "tr": {
+        "fr": {
+          "word": "baseball",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Baseball",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "béisbol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "baseball",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "beisebol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бейсбол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيسبول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेसबॉल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

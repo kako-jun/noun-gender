@@ -1,0 +1,58 @@
+{
+  "en": "pastel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A crayon made of powdered pigments",
+      "example_en": "The soft pastel colors created an ethereal landscape painting with tones.",
+      "tr": {
+        "fr": {
+          "word": "pastel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pastell",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pastel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pastello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pastel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пастель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "باستيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेस्टल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a work of art created using such crayons"
+  ],
+  "retired": []
+}

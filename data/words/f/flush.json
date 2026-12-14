@@ -1,0 +1,56 @@
+{
+  "en": "flush",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A reddening of the face or skin that is caused by illness, strong emotion, heat, or embarrassment",
+      "example_en": "An embarrassed flush colored her cheeks bright red during the awkward social situation.",
+      "tr": {
+        "fr": {
+          "word": "rougeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Röte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rubor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rossore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rubor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "покраснение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احمرار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लालिमा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

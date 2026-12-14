@@ -1,0 +1,58 @@
+{
+  "en": "statement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A definite or clear expression of something in speech or writing",
+      "example_en": "The official financial statement showed the company's assets, liabilities, and equity for the fiscal year.",
+      "tr": {
+        "fr": {
+          "word": "déclaration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aussage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "declaración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dichiarazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "declaração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заявление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कथन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal account of events given by a witness or accused person"
+  ],
+  "retired": []
+}

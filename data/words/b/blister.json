@@ -1,0 +1,56 @@
+{
+  "en": "blister",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small bubble on the skin filled with serum, caused by friction, burning, or other damage",
+      "example_en": "The painful blister on her heel made walking extremely uncomfortable during the hiking trip.",
+      "tr": {
+        "fr": {
+          "word": "ampoule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blase",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ampolla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vescica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bolha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "волдырь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بثرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

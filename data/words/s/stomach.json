@@ -1,0 +1,58 @@
+{
+  "en": "stomach",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The internal organ in which the first part of digestion occurs",
+      "example_en": "The upset stomach kept him home from work and caused considerable discomfort throughout the day.",
+      "tr": {
+        "fr": {
+          "word": "estomac",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Magen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estómago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stomaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estômago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "желудок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the front part of the body between the chest and the pelvis"
+  ],
+  "retired": []
+}

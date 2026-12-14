@@ -1,0 +1,58 @@
+{
+  "en": "donation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something given to a charity or cause",
+      "example_en": "The generous donation funded the scholarship program completely today for deserving students.",
+      "tr": {
+        "fr": {
+          "word": "don",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spende",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "donación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "donazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "doação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пожертвование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تبرع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of donating something"
+  ],
+  "retired": []
+}

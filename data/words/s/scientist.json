@@ -1,0 +1,56 @@
+{
+  "en": "scientist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person engaged in systematic study who has expert knowledge of one or more sciences",
+      "example_en": "The brilliant scientist was a person engaged in systematic study discovering revolutionary treatment.",
+      "tr": {
+        "fr": {
+          "word": "scientifique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wissenschaftler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "científico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scienziato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cientista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "учёный",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عالم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वैज्ञानिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

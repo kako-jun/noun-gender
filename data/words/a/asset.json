@@ -1,0 +1,58 @@
+{
+  "en": "asset",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A useful or valuable thing, person, or quality",
+      "example_en": "Her fluency in five languages is an invaluable asset in international business negotiations.",
+      "tr": {
+        "fr": {
+          "word": "atout",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vermögenswert",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "activo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bene",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "актив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أصل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संपत्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "property owned by a person or company"
+  ],
+  "retired": []
+}

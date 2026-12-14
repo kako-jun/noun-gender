@@ -1,0 +1,56 @@
+{
+  "en": "litigation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of taking legal action through the courts",
+      "example_en": "Complex corporate litigation resolved the contentious patent dispute after two years of expensive legal proceedings in court.",
+      "tr": {
+        "fr": {
+          "word": "litige",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rechtsstreit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "litigio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contenzioso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "litígio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "судебное разбирательство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقاضي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुकदमेबाजी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "electric",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something relating to or operated by electricity",
+      "example_en": "The electric component inside the device converts chemical energy into usable power for electronic circuits.",
+      "tr": {
+        "fr": {
+          "word": "électrique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elektrogerät",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "electricidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corrente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eletricidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "электричество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كهرباء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विद्युत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an electric train or other vehicle"
+  ],
+  "retired": []
+}

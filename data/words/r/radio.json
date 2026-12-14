@@ -1,0 +1,58 @@
+{
+  "en": "radio",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The transmission and reception of electromagnetic waves",
+      "example_en": "The vintage radio enabled transmission and reception of electromagnetic waves playing music softly.",
+      "tr": {
+        "fr": {
+          "word": "radio",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Radio",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "radio",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "radio",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rádio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "радио",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راديو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेडियो",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a device for receiving broadcast programs"
+  ],
+  "retired": []
+}

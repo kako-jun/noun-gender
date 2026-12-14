@@ -1,0 +1,56 @@
+{
+  "en": "fatality",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An occurrence of death by accident, in war, or from disease",
+      "example_en": "The tragic traffic fatality shocked the small community and devastated multiple families.",
+      "tr": {
+        "fr": {
+          "word": "décès",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Todesfall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fatalidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fatalità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fatalidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "смертельный случай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وفاة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मृत्यु",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

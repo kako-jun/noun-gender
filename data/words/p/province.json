@@ -1,0 +1,58 @@
+{
+  "en": "province",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A principal administrative division of certain countries",
+      "example_en": "The Canadian province was a principal administrative division implementing new taxation policies today.",
+      "tr": {
+        "fr": {
+          "word": "province",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Provinz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "provincia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "provincia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "província",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "провинция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقاطعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रांत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a territory outside the capital or main cultural center"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "spice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An aromatic or pungent vegetable substance used to flavor food",
+      "example_en": "The exotic spice added a distinctive flavor and aroma to the traditional dish from that region.",
+      "tr": {
+        "fr": {
+          "word": "épice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewürz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "especia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spezia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "especiaria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "специя",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بهار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मसाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

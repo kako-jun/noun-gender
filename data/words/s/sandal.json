@@ -1,0 +1,56 @@
+{
+  "en": "sandal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A light shoe with an openwork upper or straps attaching the sole to the foot",
+      "example_en": "The leather sandal was a light shoe with openwork upper providing comfortable summer footwear.",
+      "tr": {
+        "fr": {
+          "word": "sandale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sandale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sandalia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sandalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sandália",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сандалия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صندل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चप्पल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

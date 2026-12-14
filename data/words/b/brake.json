@@ -1,0 +1,55 @@
+{
+  "en": "brake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Device for slowing or stopping",
+      "tr": {
+        "fr": {
+          "word": "frein",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bremse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "freno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "freno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "freio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тормоз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرامل",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्रेक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

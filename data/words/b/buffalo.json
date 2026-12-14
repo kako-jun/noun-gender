@@ -1,0 +1,55 @@
+{
+  "en": "buffalo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Large bovine animal",
+      "tr": {
+        "fr": {
+          "word": "buffle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Büffel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "búfalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bufalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "búfalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "буйвол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جاموس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भैंस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

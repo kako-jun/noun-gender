@@ -1,0 +1,55 @@
+{
+  "en": "change",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Alteration",
+      "tr": {
+        "fr": {
+          "word": "changement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Veränderung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cambio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cambiamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mudança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изменение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تغيير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिवर्तन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

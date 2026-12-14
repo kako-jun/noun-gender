@@ -1,0 +1,55 @@
+{
+  "en": "virtue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Moral goodness",
+      "tr": {
+        "fr": {
+          "word": "vertu",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tugend",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "virtud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "virtù",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "virtude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "добродетель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فضيلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सद्गुण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "up",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Upward direction",
+      "tr": {
+        "fr": {
+          "word": "haut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufwärtsrichtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dirección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "su",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cima",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подъём",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أعلى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊपर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

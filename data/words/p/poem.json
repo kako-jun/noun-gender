@@ -1,0 +1,56 @@
+{
+  "en": "poem",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of writing in verse form, typically with emotional or aesthetic qualities emphasizing rhythm and imagery",
+      "example_en": "The beautiful poem was a piece of writing in verse form with emotional qualities.",
+      "tr": {
+        "fr": {
+          "word": "poème",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gedicht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "poema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "poesia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "poema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стихотворение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قصيدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कविता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "widow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Woman whose husband died",
+      "tr": {
+        "fr": {
+          "word": "veuve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Witwe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "viuda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vedova",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "viúva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вдова",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرملة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विधवा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

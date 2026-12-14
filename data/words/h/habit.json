@@ -1,0 +1,56 @@
+{
+  "en": "habit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A settled or regular tendency or practice, especially one that is hard to give up",
+      "example_en": "Her daily habit of morning exercise improved overall health and energy levels.",
+      "tr": {
+        "fr": {
+          "word": "habitude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewohnheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hábito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abitudine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hábito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "привычка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आदत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}
