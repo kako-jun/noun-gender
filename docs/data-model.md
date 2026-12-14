@@ -43,7 +43,7 @@ CSV の規則は [docs/data-pipeline.md](data-pipeline.md) にある。
 - slug は、語ファイルの `en`（英語の見出し語。小文字の ASCII）の半角空白を `_` に置き換えた文字列。例 `en` が `ice cream` なら slug は `ice_cream`。今のデータに空白を含む見出し語は無い。
 - slug に使える文字は `a-z`・`0-9`・`_`・`-` だけ。正規表現 `^[a-z0-9]+(?:[-_][a-z0-9]+)*$` に合うこと（先頭と末尾に `-`・`_` を置かない。`-`・`_` を2つ続けない）。
 - slug は Windows の予約名（`con`・`prn`・`aux`・`nul`・`com0`〜`com9`・`lpt0`〜`lpt9`）にしない。Windows では `con.json` のように拡張子を付けても作れないため。
-- slug は全部小文字なので、大文字小文字を区別しないファイルシステム（Windows・macOS の標準）でも2つのファイルがぶつからない。大文字・アクセント付きの文字・アポストロフィを含む本当の綴り（Turkey、China、café、jack-o'-lantern など）は意味ごとの `form` に持つ（3.2）。
+- slug は全部小文字なので、大文字小文字を区別しないファイルシステム（Windows・macOS の標準）でも2つのファイルがぶつからない。大文字・アクセント付きの文字・アポストロフィを含む本当の綴り（Turkey、China、façade、jack-o'-lantern など）は意味ごとの `form` に持つ（3.2）。
 - ディレクトリ名は slug の先頭1文字（`a`〜`z` または `0`〜`9`）。一番多いのは `s` の 529語で、GitHub の画面が1ディレクトリに一覧を出せる 1,000件に収まる。
 
 ## 3. 語ファイルの形
@@ -58,7 +58,7 @@ TS の型は PR 4 で、この schema から機械的に作る（型を手で書
 
 | キー | 型 | 必須 | 意味 |
 |---|---|---|---|
-| `en` | 文字列 | 必須 | 英語の見出し語。小文字の ASCII だけ。正規表現 `^[a-z0-9]+(?:[ -][a-z0-9]+)*$`（単語の間は半角空白1つかハイフン1つ）。アクセントやアポストロフィを含む語は、それを外した綴りにする（café → `cafe`、o'clock → `oclock`、jack-o'-lantern → `jack-o-lantern`）。本当の綴りは `form` に持つ。slug はここから決まる（2章） |
+| `en` | 文字列 | 必須 | 英語の見出し語。小文字の ASCII だけ。正規表現 `^[a-z0-9]+(?:[ -][a-z0-9]+)*$`（単語の間は半角空白1つかハイフン1つ）。アクセントやアポストロフィを含む語は、それを外した綴りにする（façade → `facade`、o'clock → `oclock`、jack-o'-lantern → `jack-o-lantern`）。本当の綴りは `form` に持つ。slug はここから決まる（2章） |
 | `rep` | 整数（1以上） | 必須 | 代表の意味の id。`senses` のどれかの `id` と同じ値 |
 | `next_id` | 整数（2以上） | 必須 | 次に新しい意味へ振る id。`senses` と `retired` のどの id よりも大きい |
 | `senses` | 配列（1個以上） | 必須 | 認めた意味（3.2）。`id` の昇順に並べる |
@@ -72,16 +72,29 @@ TS の型は PR 4 で、この schema から機械的に作る（型を手で書
 | キー | 型 | 必須 | 意味 |
 |---|---|---|---|
 | `id` | 整数（1以上） | 必須 | 意味の番号。振り直さない・使い回さない（3.7） |
-| `form` | 文字列 | 任意 | この意味の英語の本当の綴りが `en` と違うときの表記。例 Turkey の国の意味に `"form": "Turkey"`、cafe に `"form": "café"`。大文字・アクセント付きの文字・アポストロフィのどれかを1つ以上含む（下の「`form` の規則」）。`en` と同じ文字列は書かない |
+| `form` | 文字列 | 任意 | この意味の英語の本当の綴りが `en` と違うときの表記。例 Turkey の国の意味に `"form": "Turkey"`、facade に `"form": "façade"`。大文字・アクセント付きの文字・アポストロフィのどれかを1つ以上含む（下の「`form` の規則」）。`en` と同じ文字列は書かない |
 | `gloss_en` | 文字列 | 必須 | 英語の説明文（定義）。1行 |
 | `example_en` | 文字列 | 任意 | 英語の例文。1行。見出し語（`en` か `form`）を含むことが望ましい（含まないと警告 W02） |
 | `tr` | オブジェクト | 必須 | 言語ごとの訳（3.3）。訳が1つも無い意味では空のオブジェクト `{}` |
 
 `form` の規則:
 
-- 使える文字は、ASCII の英数字、ラテン文字のアクセント付きの文字（U+00C0〜U+024F。ただし `×` U+00D7 と `÷` U+00F7 を除く）、アポストロフィ（`'` U+0027 と `’` U+2019）、単語の間の半角空白1つかハイフン1つ。アポストロフィは単語の中か末尾に置く（`o'clock`、`jack-o'-lantern`）。文字列は NFC なので、アクセントは合成済みの文字で書く。
-- 大文字・アクセント付きの文字・アポストロフィのどれかを1つ以上含む（含まなければ `en` と同じになるので書かない）。ここまでは schema の正規表現で検査する。
-- 8.2 の検索用の正規化をかけ、アポストロフィ `'` を除き、半角空白を `_` に置き換えた文字列が slug と同じ（E11）。例: `Turkey` → `turkey`、`café` → `cafe`、`Résumé` → `resume`、`o'clock` → `oclock`、`jack-o’-lantern` → `jack-o-lantern`。
+- 使える文字は、ASCII の英数字、ラテン文字のアクセント付きの文字（U+00C0〜U+024F。ただし `×` U+00D7 と `÷` U+00F7 を除く）、アポストロフィ（`'` U+0027 と `’` U+2019）、単語の間の半角空白1つかハイフン1つ。文字列は NFC なので、アクセントは合成済みの文字で書く。
+- アポストロフィは、単語の中（文字と文字の間）か単語の末尾に1つずつ置く（`o'clock`、`jack-o'-lantern`、`will-o'-the-wisp`、`rock'n'roll`）。2つ続けて置けない（`o''clock` は不可）。単語の先頭にも置けない。このため `rock 'n' roll` は書けない。単語の先頭のアポストロフィは引用符の始まり（`‘` や `'`）と見分けられず、それが要る英語の名詞はまれなので、許さない。こうした語は `form` を持たせず、`en`（例 `rock and roll`）だけで書く。
+- 大文字・アクセント付きの文字・アポストロフィのどれかを1つ以上含む（含まなければ `en` と同じになるので書かない）。ここまでは schema の正規表現で検査する。単語1つの形は `[L]+(?:['’][L]+)*['’]?`（L は上の使える文字）、`form` 全体は「単語」を半角空白かハイフンでつないだもの。
+- 次の手順で変えた文字列が slug と同じ（E11）。
+  1. NFD に分解する（互換分解 NFKD は使わない）。
+  2. 小文字にする（Python の `str.lower()`）。
+  3. `æ` → `ae`、`œ` → `oe`、`ß` → `ss`、`’`（U+2019）→ `'` に置き換える。
+  4. U+0300〜U+036F のアクセント記号を消す。
+  5. アポストロフィ `'` を消し、半角空白を `_` に置き換える。
+
+  例: `Turkey` → `turkey`、`façade` → `facade`、`Résumé` → `resume`、`Encyclopædia` → `encyclopaedia`、`o'clock` → `oclock`、`jack-o’-lantern` → `jack-o-lantern`。参照実装は `scripts/check_schema_examples.py` の `form_key()`。
+- このため E11 を通る文字は、ASCII の英数字、NFD で「ASCII の英字とアクセント記号」に分かれる文字（`é`・`ç`・`ñ`・`ü`・`å`・`ō` など）、`æ`・`œ`・`ß`（大文字の `Æ`・`Œ` を含む）だけ。
+  - `ø`・`ł`・`đ`・`ħ`・`þ`・`ð`・`ı`（点の無い i）は、NFD で分かれず ASCII にならないので、schema は通しても E11 で必ず落ちる。これらを ASCII でどう綴るかは言語ごとに違い（`ø` は `o` とも `oe` とも書く）、1つに決められないため。英語ではふつう ASCII の綴り（smorgasbord）で書くので、こうした語は `form` を持たない。
+  - `ſ`（長い s）・`ǅ`・`ĳ`・`ŉ` のような互換文字も落ちる。NFKD なら ASCII に分かれるが、NFD では分かれない。`ſoup` を soup の `form` にするような、見た目だけ違う書き方を止めるため。E11 に 8.2 の検索用の正規化（NFKD）を使わないのはこのため。
+  - E11 を通る `form` に 8.2 の正規化をかけると、アポストロフィを除いて `en` と同じになる（検索で `en` と同じに当たる）。`check_schema_examples.py` が U+00C0〜U+024F の全部の文字で確かめる。
+- 検査は `form` と `en` のつながりだけを見る。アポストロフィが本当の綴りの位置にあるか（`b'a'n'k` を bank の `form` にしても schema と E11 は通る）は機械では決められないので、#10 の確認で人が見る。
 
 画面で意味の見出しに出す文字列: UI 言語が ja なら `tr.ja.word`、zh なら `tr.zh.word`。見出し訳が無いときと、UI 言語がほかの言語のときは `gloss_en`（設計第2版 6章）。
 
@@ -206,7 +219,7 @@ ja・zh の訳に `gender` と `plural_only` は置けない。
 - E08: `rep` の値を `id` に持つ意味が `senses` に無い。
 - E09: `retired` の中で `id` が重複している。または `retired` の `id` が `senses` にもある。
 - E10: `retired` の `merged_into` が `senses` の `id` に無い（消えた意味や存在しない番号を指している）。`merged_into` が自分の `id` と同じ場合も含む。
-- E11: `form` に 8.2 の正規化をかけ、アポストロフィ `'` を除き、半角空白を `_` に置き換えた文字列が slug と違う。または `form` が `en` と同じ。
+- E11: `form` を 3.2 の手順（NFD に分解・小文字・`æ`・`œ`・`ß`・`’` の置き換え・アクセント記号とアポストロフィを消す・半角空白を `_` に）で変えた文字列が slug と違う。または `form` が `en` と同じ。
 - E12: 文字列（キーと値）が NFC でない。
 - E13: 整数の欄が小数点や指数付きで書かれている（JSON Schema の `integer` は `1.0` を通すため）。Python では読み込んだ値の型が `int`（`bool` ではない）であること。
 - E14: `senses` または `retired` が `id` の昇順でない（E03 と重なるが、メッセージを分かりやすくするため別に出す）。
@@ -215,8 +228,8 @@ ja・zh の訳に `gender` と `plural_only` は置けない。
 
 PR の検査（GitHub Actions、PR 2 で入れる）では、PR の基準のブランチと PR の先頭（head）の共通の祖先（merge-base）の語ファイルと、head の語ファイルを比べる。以下の「base」はこの merge-base のこと。
 
-- CI: checkout を `fetch-depth: 0` にし、`git merge-base origin/<基準のブランチ> HEAD` で base を求める（GitHub Actions では `<基準のブランチ>` は `github.base_ref`）。
-- 手元: `validate_words.py --base <git の参照>` は、`git merge-base <git の参照> HEAD` で base を求めて同じ検査をする。
+- CI: `actions/checkout` に `ref: ${{ github.event.pull_request.head.sha }}` と `fetch-depth: 0` を指定し、PR の先頭のコミットそのものを取り出す（既定のままだと、取り出されるのは GitHub が作る試しのマージコミット `refs/pull/N/merge` で、PR の先頭ではない）。head はこのコミットの `data/words/`。`git merge-base origin/<基準のブランチ> HEAD` で base を求める（GitHub Actions では `<基準のブランチ>` は `github.base_ref`）。
+- 手元: `validate_words.py --base <git の参照>` は、`git merge-base <git の参照> HEAD` で base を求め、作業ツリーの `data/words/`（コミットしていない変更を含む）を head として同じ検査をする。
 - 基準のブランチの先頭とそのまま比べないのは、ブランチを切ったあとに基準のブランチに足された語ファイルを「head で消えた」と間違えて D04 にしないため（merge-base には、そのファイルはまだ無い）。
 
 - D01: base の語ファイルにあった id（`senses` と `retired` の id）が、head の同じファイルの `senses` にも `retired` にも無い（id が黙って消えた）。
@@ -227,8 +240,8 @@ PR の検査（GitHub Actions、PR 2 で入れる）では、PR の基準のブ�
 ### 5.4 警告
 
 - W01: 同じ言語で、同じ訳語（`word` の完全一致）に違う性が付いている組（全ファイルの全意味を横断）。同形異性語（3.4）のように正しい組もあるので警告にとどめる。de・ru で `gender` が無く `plural_only: true` の訳は、性を `pl` とみなして比べる（de の Kosten は cost が複数形だけ、expense が `f` で、`f` はおそらく誤り。こうした組を一覧から落とさないため）。旧 CSV での実測と移行後の期待値（同じ）: fr 8組、es 6、it 5、pt 3、ar 4、hi 20、de 4（Band・Erlass・Kiefer・Kosten）、ru 0。
-- W02: `example_en` が見出し語を含まない。判定: `en` と、同じ意味の `form`（あれば）のそれぞれを `h` として、`re.search(rf"\b{re.escape(h)}(?:s|es|'s|s')?\b", example_en, re.IGNORECASE)`（Python）がどれにも当たらなければ警告。単語の境界で囲むので、複数形 boxes・所有格 bank's は通り、mice（mouse）や chemistry（chemist）は警告になる。
-- W03: `gloss_en` が見出し語を含む（循環定義の疑い）。判定: `en` と、同じ意味の `form`（あれば）のそれぞれを `h` として、`re.search(rf"\b{re.escape(h)}\b", gloss_en, re.IGNORECASE)`（Python）がどれかに当たれば警告。
+- W02: `example_en` が見出し語を含まない。判定: `en` と、同じ意味の `form`（あれば）のそれぞれの `’`（U+2019）を `'` に置き換えたものを `h`、`example_en` の `’` を `'` に置き換えたものを `t` として、`re.search(rf"\b{re.escape(h)}(?:s|es|'s|s')?\b", t, re.IGNORECASE)`（Python）がどれにも当たらなければ警告。`’` をそろえるのは、`form` が `o’clock` で例文が `o'clock` のとき（逆も）に要らない警告を出さないため。単語の境界で囲むので、複数形 boxes・所有格 bank's は通り、mice（mouse）や chemistry（chemist）は警告になる。
+- W03: `gloss_en` が見出し語を含む（循環定義の疑い）。判定: W02 と同じく `’` を `'` に置き換えた `h` と、`gloss_en` の `’` を `'` に置き換えた `t` で、`re.search(rf"\b{re.escape(h)}\b", t, re.IGNORECASE)`（Python）がどれかに当たれば警告。
 - W04: 訳語の文字の種類が言語に合わない。許す文字: fr・de・es・it・pt はラテン文字（アクセント付きを含む）、ru はキリル文字、ar はアラビア文字、hi はデーヴァナーガリー（ZWJ・ZWNJ を含む）、ja は漢字・ひらがな・カタカナ・長音符「ー」（U+30FC）・繰り返し記号「々」（U+3005）・「ヶ」（U+30F6）、zh は漢字。どの言語でも半角空白・ハイフン・アポストロフィ（`'` と `’`）は許す。中黒は ja・zh だけで許し、`・`（U+30FB）と `·`（U+00B7）の両方を許す。旧データの実情を PR 2 で測ってから、#10 の `apply.py` ではエラーにする。
 - W05: de・ru の訳で `plural_only: true` と `gender` の両方がある。
 - W06: `draft_senses` の文字列が、同じ語のどれかの意味の `gloss_en` と同じ。
@@ -239,13 +252,14 @@ PR の検査（GitHub Actions、PR 2 で入れる）では、PR の基準のブ�
 例のファイルは `data/schema/examples/` にある。全部 `word.schema.json` に合い、4章の正規形で書いてある。
 `uv run --with jsonschema python3 scripts/check_schema_examples.py` で次を確かめられる。
 
-- 正しい例が schema に合い、正規形で、E04（ファイル名と slug）・E06〜E13 も満たす。正しい例を書き換えた形（`en` に半角空白、de の `plural_only` と `gender` の両方、`form` のアポストロフィ、hi の ZWJ・ZWNJ など。スクリプトの `VALID_VARIANTS`）も同じ。
-- `data/schema/examples/invalid/` の正しくない例が schema に合わず、出るエラーの場所とキーワードが `invalid/expected.tsv` と完全に同じ（意図しない理由で落ちたら失敗）。
+- 正しい例が schema に合い、正規形で、E04（ファイル名と slug）・E06〜E13 も満たす。正しい例を書き換えた形（`en` に半角空白、de の `plural_only` と `gender` の両方、`form` のアポストロフィ（`rock'n'roll`・`will-o'-the-wisp`、検査では止めない `b'a'n'k` も）と `æ`、hi の ZWJ・ZWNJ など。スクリプトの `VALID_VARIANTS`）も同じ。
+- schema は通るが E11 などで落ちるはずの書き換え（`form` の `ſoup`・`ǅungla`・`smørgåsbord`・`Diyarbakır` など。スクリプトの `SEMANTIC_INVALID`）が、schema を通ったうえで期待のエラーになる。E11 を通る文字（U+00C0〜U+024F）が 8.2 の正規化でも同じ文字列になる。
+- `data/schema/examples/invalid/` の正しくない例が schema に合わず、出るエラーの場所・キーワード・schema の中の場所が `invalid/expected.tsv` と完全に同じ（意図しない理由で落ちたら失敗）。
 - NFD に崩した例が正規形と判定されない（`canonicalize()` が NFC に直す）。
 - この章の JSON が例のファイルと1文字も違わない。8.2 の参照実装がスクリプトの `normalize()` と同じで、8.2 の例の表がそのとおりに正規化される。
 
 正しい例のうち、bank・america・people の3つは移行（7章）が今の CSV から作るファイルとまったく同じ中身（PR 3 のテストの期待値に使える）。
-funeral・turkey・china・artist の4つは、移行のあとで #10 の作業や人の確認が進んだ状態の想像例（中身の一部は今の CSV と違う）。cafe は今の CSV に無い語を #10 で足した状態の想像例。
+funeral・turkey・china・artist の4つは、移行のあとで #10 の作業や人の確認が進んだ状態の想像例（中身の一部は今の CSV と違う）。facade は今の CSV に無い語で、移行のあとに #10 で足したときの形を示す想像例（移したデータではない）。
 
 ### 6.1 bank（移行の結果。意味の候補がある普通の語）
 
@@ -813,58 +827,70 @@ fr・es・it・pt の訳は指す人で性が変わるので、人が確認し�
 }
 ```
 
-### 6.8 cafe（足した語。アクセント付きの form）
+### 6.8 facade（#10 であとから足す語の想像例。アクセント付きの form）
 
-`en` と slug はアクセントを外した `cafe`、本当の綴り `café` は意味1の `form` に持つ。`form` に 8.2 の正規化をかけると `cafe` になり、slug と同じ（E11 を通る）。英語の例文は `café` を含むので、W02 も `form` で通る。
+facade は今の CSV（`data/words.csv`）に無い語で、移行（7章）では作られない。この例は、移行のあとで #10 の作業として新しい語を足したときの形を示すための想像例で、移したデータではない。訳は意味1を見て書いたので、性のある8言語と ja・zh の全部が `filled`。
+
+`en` と slug はアクセントを外した `facade`、本当の綴り `façade` は意味1の `form` に持つ。`form` を E11 の手順（3.2）にかけると `facade` になり、slug と同じ（E11 を通る）。英語の例文は `façade` を含むので、W02 も `form` で通る。
 
 ```json
 {
-  "en": "cafe",
+  "en": "facade",
   "rep": 1,
   "next_id": 2,
   "senses": [
     {
       "id": 1,
-      "form": "café",
-      "gloss_en": "A small restaurant selling coffee, drinks and light meals",
-      "example_en": "We met at a small café near the station for coffee and croissants.",
+      "form": "façade",
+      "gloss_en": "The front of a building, especially a large or decorative one facing the street",
+      "example_en": "The museum's stone façade was cleaned and restored last year.",
       "tr": {
         "fr": {
-          "word": "café",
-          "gender": "m",
+          "word": "façade",
+          "gender": "f",
           "status": "filled"
         },
         "de": {
-          "word": "Café",
-          "gender": "n",
+          "word": "Fassade",
+          "gender": "f",
           "status": "filled"
         },
         "es": {
-          "word": "cafetería",
+          "word": "fachada",
           "gender": "f",
           "status": "filled"
         },
         "it": {
-          "word": "caffè",
-          "gender": "m",
+          "word": "facciata",
+          "gender": "f",
           "status": "filled"
         },
         "pt": {
-          "word": "café",
-          "gender": "m",
+          "word": "fachada",
+          "gender": "f",
           "status": "filled"
         },
         "ru": {
-          "word": "кафе",
-          "gender": "n",
+          "word": "фасад",
+          "gender": "m",
+          "status": "filled"
+        },
+        "ar": {
+          "word": "واجهة",
+          "gender": "f",
+          "status": "filled"
+        },
+        "hi": {
+          "word": "अग्रभाग",
+          "gender": "m",
           "status": "filled"
         },
         "ja": {
-          "word": "カフェ",
+          "word": "ファサード",
           "status": "filled"
         },
         "zh": {
-          "word": "咖啡馆",
+          "word": "外立面",
           "status": "filled"
         }
       }
@@ -877,7 +903,7 @@ fr・es・it・pt の訳は指す人で性が変わるので、人が確認し�
 
 ### 6.9 正しくない例（`data/schema/examples/invalid/`）
 
-どれも schema に合わないことを `check_schema_examples.py` が確かめる。出るエラー（JSON の場所と schema のキーワード）は `invalid/expected.tsv` に全部書いてあり、それと完全に同じでなければ失敗にする。目に見えない文字は、ファイルの中では `\uXXXX` の形で書いてある。
+どれも schema に合わないことを `check_schema_examples.py` が確かめる。出るエラー（JSON の場所、schema のキーワード、schema の中の場所）は `invalid/expected.tsv` に全部書いてあり、それと完全に同じでなければ失敗にする。schema の中の場所は `$ref` をたどった先の場所（例 `#/$defs/noControl/not`）で、`not` のように schema のいくつもの所で使うキーワードでも、どの規則で落ちたかまで照らすために書く。目に見えない文字は、ファイルの中では `\uXXXX` の形で書いてある。
 
 | ファイル | schema に合わない理由 |
 |---|---|
@@ -892,6 +918,8 @@ fr・es・it・pt の訳は指す人で性が変わるので、人が確認し�
 | `en-underscore.json` | `en` に `_` がある（`_` は slug で半角空白の代わりに使う） |
 | `windows-reserved-name.json` | `en` が Windows の予約名 `con` |
 | `form-same-as-en.json` | `form` が `en` と同じ（大文字・アクセント・アポストロフィのどれも無い） |
+| `form-double-apostrophe.json` | `form` にアポストロフィが2つ続く（`o''clock`） |
+| `form-leading-apostrophe.json` | `form` の単語の先頭にアポストロフィ（`rock 'n' roll`） |
 | `text-trailing-space.json` | 訳語の末尾に空白がある |
 | `text-tab.json` | `gloss_en` にタブがある |
 | `text-u2028.json` | `example_en` に U+2028 がある |
@@ -941,7 +969,7 @@ PR 3 の1回だけのスクリプト `scripts/migrate_from_csv.py` が、旧 CSV
 5. `gloss_en` = `parts` の1つ目。空の文字列ならエラー（今のデータでは起きない）。
 6. `draft_senses`: 羅列型なら空の配列。羅列型でなければ、`parts` の2つ目以降を順に並べ、空の文字列・`gloss_en` と同じ文字列・前に出た文字列と同じ文字列を除いたもの。大文字小文字は変えない（今のデータでは除かれるものは無く、2,014語に合計 2,166個できる）。
 7. `form`: `en0` と `en` が違う（`en0` に大文字がある）ときだけ、意味1に `"form": en0` を置く（64語）。意味が混ざった語（Turkey、China、Polish など）もこのとおり機械的に作り、警告 W07 で拾って #10 で直す。
-8. `example_en`: `ex` = `example_en` の前後の空白を除いたもの。W02 と同じ単語の境界の判定 `re.search(rf"\b{re.escape(en)}(?:s|es|'s|s')?\b", ex, re.IGNORECASE)` が当たれば `"example_en": ex` を置く（3,709語）。当たらなければ欄を置かない（883語。ほとんどは見出し語が定義文に置き換わった壊れた例文。残りの25語は、見出し語が別の語の一部としてだけ出てくる例文で、見出し語の名詞の例文になっていない。例 chemist → chemistry、christ → christian、yes → yesterday、up → upward、chick → chicken、due → overdue、wild → wilderness、bee → honeybee）。
+8. `example_en`: `ex` = `example_en` の前後の空白を除いたもの。W02 と同じ単語の境界の判定 `re.search(rf"\b{re.escape(en)}(?:s|es|'s|s')?\b", ex, re.IGNORECASE)` が当たれば `"example_en": ex` を置く（3,709語。W02 は `’` を `'` にそろえてから比べるが、今の CSV に `’` は無く、`en` も ASCII なので、この式と結果は同じ）。当たらなければ欄を置かない（883語。ほとんどは見出し語が定義文に置き換わった壊れた例文。残りの25語は、見出し語が別の語の一部としてだけ出てくる例文で、見出し語の名詞の例文になっていない。例 chemist → chemistry、christ → christian、yes → yesterday、up → upward、chick → chicken、due → overdue、wild → wilderness、bee → honeybee）。
 9. `tr`: 性のある8言語それぞれについて、`translation` の前後の空白を除いた文字列 `w` が空ならキーを作らない（今のデータでは全部埋まっている）。`gender` が `m`・`f` のとき、または言語が de・ru で `gender` が `n` のとき（de 979件、ru 968件）は `{"word": w, "gender": gender, "status": "legacy"}`。言語が de・ru で `gender` が `pl`（de と ru の 7語ずつ、計14件）なら `{"word": w, "plural_only": true, "status": "legacy"}`。それ以外（de・ru 以外の `n`・`pl`、そのほかの値、空）なら移行を止めてエラーにする。ja・zh のキーは作らない。
 10. 語ファイル: `{"en": en, "rep": 1, "next_id": 2, "senses": [意味1], "draft_senses": 6. の配列, "retired": []}`。意味1は `{"id": 1, "form": 7., "gloss_en": 5., "example_en": 8., "tr": 9.}`（無い欄は置かない）。
 11. 4章の正規形で `data/words/{slug[0]}/{slug}.json` に書く。
@@ -1022,7 +1050,7 @@ PR 4 のビルドスクリプト `scripts/build-data.ts`（Node）が、語フ�
 
 言語ごとの決めごと:
 
-- ar: 手順3・4は、アラビア文字の検索でふつうに行う正規化（ハムザの付いたアリフ・`ى`・`ة` をそろえ、母音記号とタトウィールを消す）。検索キーにだけかけ、画面に出す訳語（`rows` と語ファイル）はハムザを付けたまま。今の ar の訳語 4,592件のうち、母音記号を含むもの14件、ハムザの付いた文字（`أ`・`إ`・`آ`・`ؤ`・`ئ`）を含むもの610件（`أ`・`إ`・`آ` 464、`ؤ` 24、`ئ` 126）、`ى` 45件、`ة` 1,397件で、検索キーが「小文字にしただけ」と違うのは合わせて 1,871件。単独のハムザ `ء`（151件が含む）は残す。
+- ar: 手順3・4は、アラビア文字の検索でふつうに行う正規化（ハムザの付いたアリフ・`ى`・`ة` をそろえ、母音記号とタトウィールを消す）に、`ؤ`・`ئ` をそろえることを足したもの。検索キーにだけかけ、画面に出す訳語（`rows` と語ファイル）はハムザを付けたまま。今の ar の訳語 4,592件のうち、母音記号を含むもの14件、ハムザの付いた文字（`أ`・`إ`・`آ`・`ؤ`・`ئ`）を含むもの610件（`أ`・`إ`・`آ` 464、`ؤ` 24、`ئ` 126）、`ى` 45件、`ة` 1,397件で、検索キーが「小文字にしただけ」と違うのは合わせて 1,871件。単独のハムザ `ء`（151件が含む）は残す。`ؤ` → `و`・`ئ` → `ي` までそろえるのは、ふつうの検索の正規化（Lucene の ArabicNormalizer など。ハムザの付いたアリフ・`ى`・`ة` だけをそろえる）より広い。今の訳語で測ると、ar の訳語 3,585種類のうち検索キーが重なるのは5組（ハムザで2組: `آلة` machine と `إله` god、`أذن` ear と `إذن` permission。`ى` で1組: `موسيقى` と `موسيقي`。母音記号で2組。`ؤ`・`ئ` で重なる組は0）、hi は 3,660種類のうち2組（どちらもヌクタの有り無しだけが違う同じ語: `सोफ़ा`/`सोफा`、`हज़ार`/`हजार`）。重なっても両方が検索に出るだけで、並べ方の (4)（8.3）で打ったとおりの綴りが先に出るので、害は無い。
 - hi: ヌクタを省いて打つ人が多いので、検索キーではヌクタを消す（今の hi の訳語のうち193件がヌクタを含む）。
 - de: `ä`・`ö`・`ü` は `a`・`o`・`u` になる（`Ärger` は `arger` でも `Arger` でも当たる）。ウムラウトを打てない人の慣習 `ae`・`oe`・`ue`（`aerger`）はそろえない。`ae`・`oe`・`ue` はふつうの綴りにも出てくる（Michael、Israel、Poet、Feuer）ので、`ae` → `a` のように索引と検索語の両方を書き換えると関係ない語が同じ検索キーになり、逆に `ä` → `ae` にすると `arger` で当たらなくなるため。`ß` → `ss` はこうした食い違いが起きないのでそろえる。
 - ja: ひらがなで `ぎんこう` と打っても `銀行` には当たらない。必要になったら ja の訳に任意の欄 `kana` を足す（今は作らない）。
@@ -1128,7 +1156,7 @@ def normalize(s: str) -> str:
 
 PR 1 で決めた細部。変えるときはこの文書と schema を同じ PR で直す。
 
-1. `en` は小文字の ASCII だけにした。大文字・アクセント付きの文字・アポストロフィを含む本当の綴り（Turkey、café、jack-o'-lantern）は意味ごとの `form` にだけ持ち、語の見出しの表記は「代表の意味の `form`、無ければ `en`」とした。`en` と `form` に同じ表記を二重に持たないため。`form` と `en` のつながりは「8.2 の正規化をかけてアポストロフィを除くと `en` になる」（E11）。slug とファイル名を ASCII に保ちつつ、café・résumé・o'clock のような英語の名詞を正しい綴りで出すため。
+1. `en` は小文字の ASCII だけにした。大文字・アクセント付きの文字・アポストロフィを含む本当の綴り（Turkey、façade、jack-o'-lantern）は意味ごとの `form` にだけ持ち、語の見出しの表記は「代表の意味の `form`、無ければ `en`」とした。`en` と `form` に同じ表記を二重に持たないため。`form` と `en` のつながりは「NFD に分解してアクセント記号とアポストロフィを除き、小文字にして `æ`・`œ`・`ß` を置き換えると `en` になる」（E11。3.2）。互換文字（`ſ`・`ǅ` など）と、NFD で ASCII に分かれない文字（`ø`・`ł` など）は `form` に使えない。アポストロフィは単語の中か末尾に1つずつ。slug とファイル名を ASCII に保ちつつ、façade・résumé・o'clock のような英語の名詞を正しい綴りで出すため。
 2. slug は `en` の半角空白を `_` に置き換えたもの。`en` に `_` は書けない。
 3. `draft_senses` と `retired` は空でも省かない。`tr` も訳が無ければ `{}` で省かない。
 4. `tr.{lang}` は `word` が決まったときに作る（どの言語でも `word` を必須にした）。ja・zh の `status` に `legacy` は使えない。
