@@ -3,7 +3,8 @@
 //   node scripts/gen-types.ts          src/types/word.ts を書く
 //   node scripts/gen-types.ts --check  書かずに比べ、違えば終了コード 1
 //
-// 終了コード: 0 書いた・同じ／1 --check で違う／2 引数の誤り・schema が読めない・知らないキーワードがある。
+// 終了コード: 0 書いた・同じ／1 --check で違う／2 引数の誤り・schema が読めない・知らないキーワードがある・
+// 型の名前が重なる（$defs の2つのキーが同じ名前になる、または $defs のキーがルートの Word になる）。
 // 型は schema より緩くてよいが、きつくしない（例 trMFN の if/else は型に出さず、gender は省ける欄のまま）。
 // 型に出すキーワード: type・properties・required・additionalProperties・items・$ref・$defs・enum・const・allOf・if/else。
 // 型に出さないキーワード: pattern・not・minLength・minItems・minimum・uniqueItems・title・description（JSDoc に書く）・$schema。
@@ -187,9 +188,14 @@ class Generator {
   generate(): string {
     this.checkKeywords(this.root, "#");
     const blocks: string[][] = [this.alias("Word", this.root, "#")];
+    // 型の名前ごとに、それを使った $defs のキー（同じ名前の型を2回 export しないため。例 text と Text）
+    const used = new Map<string, string>();
     for (const [key, sub] of Object.entries(this.defs)) {
       const name = typeName(key);
       if (name === "Word") fail(`#/$defs/${key}`, "型の名前 Word はルートの型に使う");
+      const other = used.get(name);
+      if (other !== undefined) fail(`#/$defs/${key}`, `型の名前 ${name} が $defs のキー ${other} と重なる`);
+      used.set(name, key);
       blocks.push(this.alias(name, sub as Schema, `#/$defs/${key}`));
     }
     const head = [

@@ -198,6 +198,9 @@ test("止まる schema（GenTypesError）", async (t) => {
     ["$ref の先が無い", { $ref: "#/$defs/nope", $defs: { a: { type: "string" } } }],
     ["識別子にできない $defs のキー", { type: "string", $defs: { "a-b": { type: "string" } } }],
     ["$defs のキー word が Word と重なる", { type: "string", $defs: { word: { type: "string" } } }],
+    ["$defs のキー Word がルートの型の名前 Word と重なる", { type: "string", $defs: { Word: { type: "string" } } }],
+    ["$defs のキー text と Text が同じ型の名前 Text になる", { type: "string", $defs: { text: { type: "string" }, Text: { type: "number" } } }],
+    ["$defs のキー Text と text が同じ型の名前 Text になる（順序が逆）", { type: "string", $defs: { Text: { type: "string" }, text: { type: "string" } } }],
     ["required が properties に無い", { type: "object", properties: {}, required: ["a"] }],
     ["if の無い else", { type: "object", else: {} }],
     ["知らない type", { type: "date" }],
@@ -210,6 +213,13 @@ test("止まる schema（GenTypesError）", async (t) => {
   for (const [name, schema] of cases) {
     await t.test(name, () => assert.throws(() => generateTypes(schema), GenTypesError));
   }
+});
+
+test("$defs のキーが同じ型の名前になるときのメッセージは、重なる2つのキーと型の名前を出す", () => {
+  assert.throws(
+    () => generateTypes({ type: "string", $defs: { text: { type: "string" }, Text: { type: "string" } } }),
+    (e) => e instanceof GenTypesError && e.message === "#/$defs/Text: 型の名前 Text が $defs のキー text と重なる",
+  );
 });
 
 // ---- 子プロセス（D8） ----
@@ -284,6 +294,14 @@ describe("gen-types.ts の終了コード（子プロセス）", { concurrency: 
     ["schema が JSON でない", (p) => writeFileSync(p, "{not json")],
     ["schema に知らないキーワード", (p) => writeFileSync(p, JSON.stringify({ ...realSchema(), format: "x" }))],
     ["schema の $ref が壊れている", (p) => writeFileSync(p, JSON.stringify(realSchema()).replace('"#/$defs/trMF"', '"#/$defs/nope"'))],
+    [
+      "schema の $defs のキーが型の名前で重なる（text と Text）",
+      (p) => {
+        const s = realSchema();
+        s.$defs.Text = { type: "string" };
+        writeFileSync(p, JSON.stringify(s));
+      },
+    ],
   ];
   for (const [name, breakIt] of broken) {
     for (const args of [[], ["--check"]]) {
