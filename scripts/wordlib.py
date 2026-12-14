@@ -8,6 +8,7 @@ schema で書けない規則のうち1つの語ファイルの中で決まるも
 """
 
 import json
+import math
 import unicodedata
 from itertools import pairwise
 from pathlib import Path
@@ -68,7 +69,9 @@ def canonicalize(word: dict) -> str:
         senses.append(s)
     w["senses"] = senses
     w["retired"] = [_ordered(r, RETIRED_KEYS) for r in sorted(w.get("retired", []), key=lambda r: r["id"])]
-    return json.dumps(w, ensure_ascii=False, indent=2) + "\n"
+    # allow_nan=False: 有限でない数（inf・nan）は JSON に書けないので ValueError にする（Infinity と書いて E01 のファイルを作らない）。
+    # parse() が先に止めるので、ここは念のため
+    return json.dumps(w, ensure_ascii=False, indent=2, allow_nan=False) + "\n"
 
 
 # --- normalize: begin（docs/data-model.md 8.2 の参照実装。ここを変えたら文書も同じに直す）
@@ -123,6 +126,8 @@ def word_problems(word: dict) -> list[tuple[str, str]]:
     """1つの語ファイルの中で決まる規則 E06〜E11・E14（docs/data-model.md 5.2）。
 
     schema（E02）に合う語を前提にする。(規則の番号, メッセージ) の一覧を返す。
+    E10 の「merged_into が自分の id」と E11 の「form が en と同じ」は、今はほかの規則（E09・E10 の「senses に無い」・
+    schema の form の正規表現）が先に止めるので単独では出ない。規則や schema を変えたときのための二重の守り（5.2）。
     """
     errs = []
     ids = [s["id"] for s in word["senses"]]
@@ -142,12 +147,13 @@ def word_problems(word: dict) -> list[tuple[str, str]]:
     if both:
         errs.append(("E09", f"retired の id が senses にもある: {both}"))
     for r in word["retired"]:
+        # r["merged_into"] == r["id"] は二重の守り（E09 か「senses に無い」が先に当たる）
         if "merged_into" in r and (r["merged_into"] not in ids or r["merged_into"] == r["id"]):
             errs.append(("E10", f"retired の id {r['id']} の merged_into（{r['merged_into']}）が今ある意味を指していない"))
     for s in word["senses"]:
         if "form" in s:
             form = s["form"]
-            if form == word["en"]:
+            if form == word["en"]:  # 二重の守り（schema の form の正規表現が en と同じ綴りを止める）
                 errs.append(("E11", f"意味 {s['id']} の form {form!r} が en と同じ"))
             elif form_key(form) != slug_of(word["en"]):
                 errs.append((
@@ -175,7 +181,7 @@ def value_problems(value) -> list[tuple[str, str]]:
                 walk(x, f"{where}/{i}")
         elif isinstance(v, dict):
             for k, x in v.items():
-                walk(k, f"{where}（キー）")
+                walk(k, f"{where}（キー）")  # キーは二重の守り（schema が決まった ASCII のキーしか通さない）
                 walk(x, f"{where}/{k}")
 
     walk(value, "(root)")
@@ -195,15 +201,25 @@ def _no_constant(name):
     raise ValueError(f"JSON に無い値 {name} がある")
 
 
+def _finite_float(text: str) -> float:
+    value = float(text)
+    if not math.isfinite(value):  # 1e400 のように大きすぎて inf になる数
+        raise ValueError(f"数 {text[:40]} が大きすぎる（有限の数として読めない）")
+    return value
+
+
 def parse(raw: bytes):
     """語ファイルのバイト列を読む。E01 にあたるときは ValueError（UnicodeDecodeError・JSONDecodeError を含む）。
 
-    BOM・UTF-8 でないバイト列・JSON でない文字列・同じオブジェクトの中の同じキー・NaN と Infinity を止める。
+    BOM・UTF-8 でないバイト列・JSON でない文字列・同じオブジェクトの中の同じキー・NaN と Infinity・
+    読むと inf になる大きすぎる数（1e400 など）を止める。
     """
     if raw.startswith(b"\xef\xbb\xbf"):
         raise ValueError("先頭に BOM がある")
     text = raw.decode("utf-8")
-    return json.loads(text, object_pairs_hook=_no_duplicate_keys, parse_constant=_no_constant)
+    return json.loads(
+        text, object_pairs_hook=_no_duplicate_keys, parse_constant=_no_constant, parse_float=_finite_float
+    )
 
 
 def load(path: Path) -> tuple[bytes, dict]:

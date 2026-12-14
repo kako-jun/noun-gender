@@ -50,3 +50,6 @@ data/noun_gender.db
 .mcp.json
 .wrangler/
 cloudflare-env.d.ts
+
+# python
+__pycache__/

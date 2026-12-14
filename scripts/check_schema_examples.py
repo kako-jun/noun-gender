@@ -1,7 +1,7 @@
 """data/schema/word.schema.json・data/schema/examples/・docs/data-model.md が互いに合っているかを確かめる。
 
 実行:
-    uv run --with jsonschema python3 scripts/check_schema_examples.py
+    uv run --with jsonschema==4.26.0 python3 scripts/check_schema_examples.py
 
 確かめること:
 - word.schema.json が JSON Schema（draft 2020-12）として正しい
@@ -28,10 +28,13 @@ import sys
 import unicodedata
 from pathlib import Path
 
-from jsonschema import Draft202012Validator
+# scripts/__pycache__/ を作らない（wordlib を読み込む前に設定する。.gitignore にもある）
+sys.dont_write_bytecode = True
 
-import wordlib
-from wordlib import (
+from jsonschema import Draft202012Validator  # noqa: E402
+
+import wordlib  # noqa: E402
+from wordlib import (  # noqa: E402
     ROOT,
     SCHEMA_PATH,
     SENSE_KEYS,

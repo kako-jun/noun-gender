@@ -4,9 +4,14 @@
 """
 
 import json
+import os
+import shutil
+import subprocess
+import sys
 import unicodedata
+from pathlib import Path
 
-from support import RepoCase, bank, example, run_cli, sense, vw, word, wl
+from support import SCRIPTS, RepoCase, bank, example, run_cli, sense, vw, word, wl
 
 
 class ValidTest(RepoCase):
@@ -43,6 +48,20 @@ class E01Test(RepoCase):
         raw = wl.canonicalize(bank()).replace('"next_id": 2,', '"next_id": NaN,')
         self.put(rel="data/words/b/bank.json", raw=raw.encode())
         self.assertEqual(self.codes(), {"E01"})
+
+    def test_number_too_large_for_a_float(self):
+        # 1e400 は Python の float では inf になる。読み込みで止める（正規形にすると Infinity になり、JSON でなくなる）
+        for num in ["1e400", "-1e400", "1.5e999"]:
+            raw = wl.canonicalize(bank()).replace('"next_id": 2,', f'"next_id": {num},')
+            self.put(rel="data/words/b/bank.json", raw=raw.encode())
+            self.assertEqual(self.codes(), {"E01"}, num)
+
+    def test_canonicalize_refuses_non_finite(self):
+        for v in [float("inf"), float("-inf"), float("nan")]:
+            w = bank()
+            w["next_id"] = v
+            with self.assertRaises(ValueError):
+                wl.canonicalize(w)
 
 
 class E02Test(RepoCase):
@@ -130,6 +149,102 @@ class E04Test(RepoCase):
     def test_subdirectory_argument_inside_words(self):
         self.put(bank())
         self.assertEqual(self.codes([self.words / "b"]), set())
+
+    def test_nested_single_letter_directory(self):
+        # 1文字のディレクトリ名が許されるのは data/words/ の直下だけ
+        self.put(bank())
+        self.put(word("cat"), rel="data/words/b/c/cat.json")
+        found = {(p.path, p.code) for p in self.problems()}
+        self.assertEqual(found, {("data/words/b/c", "E04")})
+
+
+class SymlinkTest(RepoCase):
+    """data/words/ の下のシンボリックリンクは E04 にして、たどらない・読まない。"""
+
+    SECRET = "outside-secret-value"
+
+    def setUp(self):
+        super().setUp()
+        self.outside = self.root / "outside"
+        self.outside.mkdir()
+        try:
+            os.symlink(self.outside, self.root / "probe")
+        except (OSError, NotImplementedError):
+            self.skipTest("シンボリックリンクを作れない")
+        (self.root / "probe").unlink()
+
+    def bad_outside(self) -> Path:
+        """リンクの先: 読めば E08 と E02 になる語（E02 のメッセージに SECRET が出る）。"""
+        w = bank()
+        w["rep"] = 99
+        (self.outside / "bank.json").write_bytes(wl.canonicalize(w).encode())
+        w = bank()
+        w["senses"][0]["tr"]["fr"]["gender"] = self.SECRET
+        (self.outside / "barn.json").write_bytes(wl.canonicalize(w).encode())
+        return self.outside
+
+    def assert_not_followed(self, problems):
+        self.assertFalse({p.code for p in problems} - {"E04"}, [p.line() for p in problems])
+        self.assertFalse([p for p in problems if self.SECRET in p.message])
+
+    def test_directory_symlink(self):
+        self.put(word("river"))
+        self.words.mkdir(parents=True, exist_ok=True)
+        os.symlink(self.bad_outside(), self.words / "b")
+        problems = self.problems()
+        self.assertEqual({(p.path, p.code) for p in problems}, {("data/words/b", "E04")})
+        self.assert_not_followed(problems)
+        r = self.cli("validate_words.py")
+        self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+        self.assertIn("検査した語ファイル: 1 件", r.stdout)
+
+    def test_file_symlink(self):
+        self.bad_outside()
+        (self.words / "b").mkdir(parents=True)
+        os.symlink(self.outside / "barn.json", self.words / "b/bank.json")
+        os.symlink(self.root / "nowhere.json", self.words / "b/barn.json")  # 先の無いリンクも
+        problems = self.problems()
+        self.assertEqual(
+            {(p.path, p.code) for p in problems},
+            {("data/words/b/bank.json", "E04"), ("data/words/b/barn.json", "E04")},
+        )
+        self.assert_not_followed(problems)
+
+    def test_words_directory_itself(self):
+        (self.root / "data").mkdir()
+        os.symlink(self.bad_outside(), self.words)
+        problems = self.problems()
+        self.assertEqual({(p.path, p.code) for p in problems}, {("data/words", "E04")})
+        self.assert_not_followed(problems)
+        # 先の無いリンクも「まだ無い」で通さない
+        self.words.unlink()
+        os.symlink(self.root / "nowhere", self.words)
+        self.assertEqual({(p.path, p.code) for p in self.problems()}, {("data/words", "E04")})
+
+    def test_arguments(self):
+        self.bad_outside()
+        (self.words / "b").mkdir(parents=True)
+        os.symlink(self.outside / "barn.json", self.words / "b/bank.json")
+        os.symlink(self.outside, self.words / "x")
+        link_out = self.root / "elsewhere.json"
+        os.symlink(self.outside / "barn.json", link_out)
+        for arg, shown in [
+            (self.words / "b/bank.json", "data/words/b/bank.json"),
+            (self.words / "x", "data/words/x"),
+            (link_out, "elsewhere.json"),
+        ]:
+            problems = self.problems([arg])
+            self.assertEqual({(p.path, p.code) for p in problems}, {(shown, "E04")}, arg)
+            self.assert_not_followed(problems)
+        # data/words/ の中のディレクトリを引数にしたとき、その下のリンク（ファイルとディレクトリ）も
+        self.put(word("bird"))
+        os.symlink(self.outside, self.words / "b/sub")
+        problems = self.problems([self.words / "b"])
+        self.assertEqual(
+            {(p.path, p.code) for p in problems},
+            {("data/words/b/bank.json", "E04"), ("data/words/b/sub", "E04")},
+        )
+        self.assert_not_followed(problems)
 
 
 class E05Test(RepoCase):
@@ -257,6 +372,34 @@ class WarningTest(RepoCase):
         (p,) = [p for p in self.problems() if p.code == "W01"]
         self.assertIn("pl（cost#1）", p.message)
 
+    def test_w01_reports_first_file_by_name(self):
+        # 名前が一番前の apple は m、ほかは f。性の順（f が先）の最初でも、名前の最後でもなく apple に出す
+        fr = lambda g: {"fr": {"word": "livre", "gender": g, "status": "filled"}}  # noqa: E731
+        self.put(word("pound", tr=fr("f")))
+        self.put(word("apple", tr=fr("m")))
+        self.put(word("zebra", tr=fr("f")))
+        (p,) = [p for p in self.problems() if p.code == "W01"]
+        self.assertEqual(p.path, "data/words/a/apple.json")
+        self.assertIn("f（pound#1・zebra#1）", p.message)
+        self.assertIn("m（apple#1）", p.message)
+
+    def test_w01_all_gender_languages(self):
+        words = {"es": "banco", "it": "banca", "pt": "banco", "ru": "ключ", "ar": "عين", "hi": "बाल"}
+        for lang, w in words.items():
+            with self.subTest(lang=lang):
+                self.tearDown()
+                self.setUp()
+                self.put(word("book", tr={lang: {"word": w, "gender": "m", "status": "filled"}}))
+                self.put(word("pound", tr={lang: {"word": w, "gender": "f", "status": "filled"}}))
+                found = [p for p in self.problems() if p.code == "W01"]
+                self.assertEqual(len(found), 1)
+                self.assertIn(f"{lang} の訳語", found[0].message)
+
+    def test_w01_not_for_ja_zh(self):
+        self.put(word("book", tr={"ja": {"word": "本", "status": "filled"}}))
+        self.put(word("pound", tr={"ja": {"word": "本", "status": "filled"}}))
+        self.assertNotIn("W01", self.codes())
+
     def test_w01_not_across_languages(self):
         self.put(word("book", tr={"fr": {"word": "livre", "gender": "m", "status": "filled"}}))
         self.put(word("pound", tr={"es": {"word": "livre", "gender": "f", "status": "filled"}}))
@@ -274,16 +417,23 @@ class WarningTest(RepoCase):
         self.assertNotIn("W02", self.check(word("facade", form="façade", example_en="The façade was white.")))
 
     def test_w02_form_ending_with_apostrophe(self):
-        # PR #11 の3回目のレビューの nit: 後ろの境界を (?!\w) にしたので、goin' でも当たる
-        self.assertNotIn("W02", self.check(word("goin", form="goin'", example_en="We were goin' home.")))
-        self.assertIn("W02", self.check(word("goin", form="goin'", example_en="We were going home.")))
+        # 後ろの境界を \b でなく (?!\w) にした理由の例。form が単語の中にもアポストロフィを持つので en（rocknrollin）は
+        # 例文に当たらず、form だけが頼り。form の最後の ' の後ろは空白で、\b ならここで当たらない
+        w = word("rocknrollin", form="rock'n'rollin'", example_en="They were rock'n'rollin' all night.")
+        self.assertNotIn("W02", self.check(w))
+        w = word("rocknrollin", form="rock'n'rollin'", example_en="They were rock'n'rolling all night.")
+        self.assertIn("W02", self.check(w))
 
     def test_w03(self):
         self.assertNotIn("W03", self.check(word("bank", gloss="A financial institution")))
         self.assertNotIn("W03", self.check(word("bank", gloss="An institution for banking")))
         self.assertIn("W03", self.check(word("bank", gloss="A bank for money")))
-        self.assertIn("W03", self.check(word("goin", form="goin'", gloss="The act of goin' somewhere")))
         self.assertIn("W03", self.check(word("oclock", form="o'clock", gloss="Of the o’clock kind")))
+
+    def test_w03_form_ending_with_apostrophe(self):
+        # (?!\w) でないと当たらない形（test_w02_form_ending_with_apostrophe と同じ理由）
+        self.assertNotIn("W03", self.check(word("rocknrollin", form="rock'n'rollin'", gloss="Dancing to rock music")))
+        self.assertIn("W03", self.check(word("rocknrollin", form="rock'n'rollin'", gloss="Dancing rock'n'rollin' all night")))
 
     def test_w04(self):
         ok = {
@@ -303,8 +453,25 @@ class WarningTest(RepoCase):
             ("ja", {"word": "bank", "status": "filled"}),
             ("zh", {"word": "ぎんこう", "status": "filled"}),
             ("hi", {"word": "बैंक।", "gender": "m", "status": "filled"}),
+            # 中黒は ja・zh だけ
+            ("fr", {"word": "porte・fenêtre", "gender": "f", "status": "filled"}),
+            ("fr", {"word": "porte·fenêtre", "gender": "f", "status": "filled"}),
+            ("de", {"word": "Bank・Haus", "gender": "f", "status": "filled"}),
+            ("de", {"word": "Bank·Haus", "gender": "f", "status": "filled"}),
         ]:
             self.assertIn("W04", self.check(word("bank", tr={lang: entry})), (lang, entry))
+
+    def test_w04_allowed_marks(self):
+        for lang, w in [
+            ("fr", "aujourd’hui"),  # ’（U+2019）
+            ("it", "x\u0300"),  # 合成済みの形が無いアクセント記号（U+0300。NFC でもそのまま）
+            ("ar", "كِتَاب"),  # 母音記号（ハラカート）
+            ("ar", "كـتاب"),  # タトウィール
+        ]:
+            with self.subTest(lang=lang, word=w):
+                self.assertEqual(unicodedata.normalize("NFC", w), w)
+                entry = {"word": w, "gender": "m", "status": "filled"}
+                self.assertNotIn("W04", self.check(word("bank", tr={lang: entry})))
 
     def test_w05(self):
         self.assertNotIn("W05", self.check(word("people", tr={"de": {"word": "Leute", "plural_only": True, "status": "legacy"}})))
@@ -327,6 +494,28 @@ class WarningTest(RepoCase):
         self.assertNotIn("W07", self.check(word("turkey", tr=legacy)))
         self.assertNotIn("W07", self.check(word("turkey", form="Turkey", tr=filled)))
         self.assertEqual(self.check(word("turkey", form="Turkey", tr=legacy)), {"W07"})
+
+
+class OutputOrderTest(RepoCase):
+    def test_sorted_by_path_then_code(self):
+        # 検査の順（ファイルごとの検査 → W01 の横断）のままだと apple の W01 が最後に来る。パス → 番号の順に並べる
+        fr = lambda g: {"fr": {"word": "livre", "gender": g, "status": "filled"}}  # noqa: E731
+        apple = word("apple", tr=fr("m"))
+        apple["rep"] = 9  # E08
+        self.put(apple)
+        self.put(word("pound", gloss="A pound of things", tr=fr("f")))  # W03
+        nfd = word("cat", gloss=unicodedata.normalize("NFD", "A façade of a house"))
+        self.put(rel="data/words/c/cat.json", raw=(json.dumps(nfd, ensure_ascii=False, indent=2) + "\n").encode())  # E12・E03
+        got = [(p.path, p.code) for p in self.problems()]
+        self.assertEqual(got, [
+            ("data/words/a/apple.json", "E08"),
+            ("data/words/a/apple.json", "W01"),
+            ("data/words/c/cat.json", "E03"),
+            ("data/words/c/cat.json", "E12"),
+            ("data/words/p/pound.json", "W03"),
+        ])
+        lines = [line for line in self.cli("validate_words.py").stdout.splitlines() if ": E" in line or ": W" in line]
+        self.assertEqual([tuple(line.split(": ")[:2]) for line in lines], got)
 
 
 class BaseCompareTest(RepoCase):
@@ -396,6 +585,55 @@ class BaseCompareTest(RepoCase):
         found = {(p.path, p.code) for p in self.problems(base="main")}
         self.assertEqual(found, {("data/words/r/river.json", "D04")})
 
+    def test_d04_all_word_files_deleted(self):
+        # data/words/ ごと消した PR。CI はこの形でも --base の検査を動かす
+        shutil.rmtree(self.words)
+        self.assertEqual(
+            {(p.path, p.code) for p in self.problems(base="main")},
+            {("data/words/b/bank.json", "D04"), ("data/words/r/river.json", "D04")},
+        )
+        r = self.cli("validate_words.py", "--base", "main")
+        self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+        self.assertIn("data/words/b/bank.json: D04:", r.stdout)
+        self.assertIn("base にはあった語ファイル 2 件が消えている", r.stdout)
+        self.assertNotIn("PR 3 の移行で作る", r.stdout)
+        self.commit_data("delete all")
+        r = self.cli("validate_words.py", "--base", "main")
+        self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+
+    def test_no_words_on_either_side_passes(self):
+        self.git("checkout", "--quiet", "--orphan", "empty")
+        self.git("rm", "-r", "--quiet", "--cached", ".")
+        shutil.rmtree(self.words)
+        self.git("commit", "--quiet", "--allow-empty", "-m", "empty")
+        self.git("checkout", "--quiet", "-b", "pr")
+        r = self.cli("validate_words.py", "--base", "empty")
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertIn("data/words/ がまだ無い（PR 3 の移行で作る）", r.stdout)
+
+    def test_explicit_paths_still_report_unreadable_head_file(self):
+        # 引数でファイルを絞っても、読めず比べられない head のファイルを黙って飛ばさない
+        (self.words / "b/bank.json").write_bytes(b'{"en": "bank",}\n')
+        river = self.words / "r/river.json"
+        problems = self.problems([river], base="main")
+        self.assertEqual({(p.path, p.code) for p in problems}, {("data/words/b/bank.json", "E01")})
+        self.assertIn("D01〜D03 を確かめていない", problems[0].message)
+        # 通常の検査が同じファイルに E01 を出すときは、二重に出さない
+        found = [p for p in self.problems(base="main") if p.code == "E01"]
+        self.assertEqual(len(found), 1)
+
+    def test_symlink_in_head_is_not_compared(self):
+        w = json.loads(json.dumps(self.base_word))
+        w["senses"].pop()  # 読めば D01
+        outside = self.root / "outside.json"
+        outside.write_bytes(wl.canonicalize(w).encode())
+        (self.words / "b/bank.json").unlink()
+        os.symlink(outside, self.words / "b/bank.json")
+        found = {(p.path, p.code) for p in self.problems(base="main")}
+        self.assertEqual(found, {("data/words/b/bank.json", "E04")})
+        found = {(p.path, p.code) for p in self.problems([self.words / "r/river.json"], base="main")}
+        self.assertEqual(found, {("data/words/b/bank.json", "E04")})
+
     def test_d04_ignores_files_added_on_base_after_branching(self):
         self.git("checkout", "--quiet", "main")
         self.put(word("lake"))
@@ -411,14 +649,50 @@ class BaseCompareTest(RepoCase):
         self.assertEqual(r.returncode, 2, r.stdout + r.stderr)
         self.assertIn("見つからない", r.stdout)
 
-    def test_shallow_clone_cannot_run(self):
+    def shallow_clone(self, depth: int) -> Path:
+        """main と feature が分かれた履歴の、浅い clone（両方のブランチ）を作る。"""
         self.put(word("lake"))
-        self.commit_data("second")
+        self.commit_data("feature")
+        self.git("checkout", "--quiet", "main")
+        self.put(word("pond"))
+        self.commit_data("main")
+        self.git("checkout", "--quiet", "feature")
         clone = self.root / "clone"
-        self.git("clone", "--quiet", "--depth", "1", f"file://{self.root}", str(clone))
-        r = run_cli(clone, "validate_words.py", "--base", "HEAD~1")
+        self.git("clone", "--quiet", "--no-single-branch", "--branch", "feature", "--depth", str(depth),
+                 f"file://{self.root}", str(clone))
+        self.assertEqual(self.git("rev-parse", "--is-shallow-repository", cwd=clone).strip(), "true")
+        return clone
+
+    def assert_shallow_refused(self, clone: Path, ref: str):
+        r = run_cli(clone, "validate_words.py", "--base", ref)
         self.assertEqual(r.returncode, 2, r.stdout + r.stderr)
+        self.assertIn("浅い clone", r.stdout)
         self.assertIn("fetch-depth: 0", r.stdout)
+
+    def test_shallow_clone_ref_not_found(self):
+        clone = self.shallow_clone(1)
+        self.assert_shallow_refused(clone, "HEAD~1")
+
+    def test_shallow_clone_merge_base_not_found(self):
+        clone = self.shallow_clone(1)
+        r = subprocess.run(["git", "-C", str(clone), "merge-base", "origin/main", "HEAD"], capture_output=True)
+        self.assertNotEqual(r.returncode, 0)  # 参照はあるが、共通の祖先は切られている
+        self.assert_shallow_refused(clone, "origin/main")
+
+    def test_shallow_clone_refused_even_if_merge_base_found(self):
+        # 浅い clone では、見つかった merge-base も切られた履歴の上のものなので信用しない
+        clone = self.shallow_clone(2)
+        r = subprocess.run(["git", "-C", str(clone), "merge-base", "origin/main", "HEAD"], capture_output=True)
+        self.assertEqual(r.returncode, 0)
+        self.assert_shallow_refused(clone, "origin/main")
+
+    def test_unrelated_histories_cannot_run(self):
+        self.git("checkout", "--quiet", "--orphan", "other")
+        self.git("commit", "--quiet", "--allow-empty", "-m", "other")
+        self.git("checkout", "--quiet", "feature")
+        r = self.cli("validate_words.py", "--base", "other")
+        self.assertEqual(r.returncode, 2, r.stdout + r.stderr)
+        self.assertIn("merge-base", r.stdout)
 
     def test_cli_reports_d_errors(self):
         (self.words / "r/river.json").unlink()
@@ -454,3 +728,19 @@ class CliTest(RepoCase):
     def test_missing_path_cannot_run(self):
         r = self.cli("validate_words.py", str(self.root / "nope"))
         self.assertEqual(r.returncode, 2)
+
+    def test_scripts_write_no_bytecode(self):
+        # PYTHONDONTWRITEBYTECODE なしで動かしても scripts/ の .pyc を作らない（書くなら PYTHONPYCACHEPREFIX の下に出る。
+        # 標準ライブラリの .pyc は設定より前に読むのでそこに出ることがあり、見ない）
+        self.put(bank())
+        prefix = self.root / "pyc"
+        env = {k: v for k, v in os.environ.items() if k != "PYTHONDONTWRITEBYTECODE"}
+        env["PYTHONPYCACHEPREFIX"] = str(prefix)
+        for script in ["validate_words.py", "fmt.py"]:
+            r = subprocess.run([sys.executable, str(SCRIPTS / script), "--root", str(self.root)],
+                               capture_output=True, text=True, env=env)
+            self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        r = subprocess.run([sys.executable, str(SCRIPTS / "check_schema_examples.py")],
+                           capture_output=True, text=True, env=env)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        self.assertEqual(sorted(prefix.rglob("wordlib*.pyc")), [])

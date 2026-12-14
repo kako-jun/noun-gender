@@ -2,9 +2,9 @@
 """語ファイル（data/words/{slug の先頭1文字}/{slug}.json）の検査。規則は docs/data-model.md 5章。
 
 実行:
-    uv run --with jsonschema python3 scripts/validate_words.py                 # data/words/ の全部
-    uv run --with jsonschema python3 scripts/validate_words.py PATH ...        # ファイルやディレクトリを指定
-    uv run --with jsonschema python3 scripts/validate_words.py --base origin/main   # D01〜D04 も
+    uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py                 # data/words/ の全部
+    uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py PATH ...        # ファイルやディレクトリを指定
+    uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py --base origin/main   # D01〜D04 も
 
 検査すること:
     E01〜E14（エラー）: 読み込み・schema・正規形・ファイルの場所・id と rep と retired の関係・form・NFC・整数
@@ -15,11 +15,12 @@
 引数のディレクトリは「語ファイルの根」（data/words/ と同じ並び）として、下を全部読む。
 引数のファイルは、data/words/ の中にあればその並び（E04）も確かめ、外にあればファイル名と slug だけを確かめる
 （例: data/schema/examples/*.json）。
+シンボリックリンク（ファイルもディレクトリも）は E04 にして、たどらない・読まない。
 
 終了コード:
     0 = エラーなし（警告は一覧を出すだけ。--strict のときは警告があれば 1）
     1 = エラー（E・D）がある
-    2 = 検査できなかった（引数のパスが無い、--base の参照や共通の祖先が見つからないなど）
+    2 = 検査できなかった（引数のパスが無い、--base の参照や共通の祖先が見つからない、--base で浅い clone など）
 """
 
 import argparse
@@ -33,9 +34,12 @@ from collections import Counter, defaultdict
 from dataclasses import dataclass
 from pathlib import Path
 
-from jsonschema import Draft202012Validator
+# scripts/__pycache__/ を作らない（wordlib を読み込む前に設定する。.gitignore にもある）
+sys.dont_write_bytecode = True
 
-import wordlib as wl
+from jsonschema import Draft202012Validator  # noqa: E402
+
+import wordlib as wl  # noqa: E402
 
 WORDS_REL = "data/words"
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:[-_][a-z0-9]+)*$")
@@ -217,11 +221,20 @@ class Target:
     shown: str  # 出力に使うパス（リポジトリの根からの相対パス。根の外なら引数のまま）
 
 
+def _real(path: Path) -> Path:
+    """親のディレクトリだけを実際のパスにする（最後の部分がシンボリックリンクでも、たどらない）。"""
+    path = Path(os.path.abspath(path))
+    return path.parent.resolve() / path.name
+
+
 def _shown(path: Path, root: Path) -> str:
     try:
-        return path.resolve().relative_to(root).as_posix()
+        return _real(path).relative_to(root).as_posix()
     except ValueError:
         return path.as_posix()
+
+
+SYMLINK_MSG = "シンボリックリンクを置かない（検査はリンクの先をたどらない・読まない）"
 
 
 def _walk_tree(top: Path, root: Path, problems: list[Problem]) -> list[Target]:
@@ -232,6 +245,10 @@ def _walk_tree(top: Path, root: Path, problems: list[Problem]) -> list[Target]:
         dirnames.sort()
         for name in list(dirnames):
             sub = d / name
+            if sub.is_symlink():  # os.walk は下に入らないので、ここで止めないと中身が黙って検査から漏れる
+                problems.append(Problem(_shown(sub, root), "E04", SYMLINK_MSG))
+                dirnames.remove(name)
+                continue
             if depth == 0 and DIR_RE.match(name):
                 continue
             if depth == 0:
@@ -242,6 +259,9 @@ def _walk_tree(top: Path, root: Path, problems: list[Problem]) -> list[Target]:
         for name in sorted(filenames):
             f = d / name
             shown = _shown(f, root)
+            if f.is_symlink():
+                problems.append(Problem(shown, "E04", SYMLINK_MSG))
+                continue
             if depth == 0:
                 problems.append(Problem(shown, "E04", "語ファイルの根の直下にファイルを置かない（{slug の先頭1文字}/{slug}.json に置く）"))
                 if name.endswith(".json"):
@@ -259,23 +279,35 @@ def _walk_tree(top: Path, root: Path, problems: list[Problem]) -> list[Target]:
     return targets
 
 
+def _entries(top: Path) -> list[Path]:
+    """top の下のファイルとシンボリックリンク（ディレクトリへのリンクも）。リンクの先には入らない。"""
+    out = []
+    for dirpath, dirnames, filenames in os.walk(top):
+        d = Path(dirpath)
+        out += [d / n for n in dirnames if (d / n).is_symlink()]
+        out += [d / n for n in filenames]
+    return sorted(out)
+
+
 def collect(paths: list[Path], root: Path) -> tuple[list[Target], list[Problem]]:
     problems: list[Problem] = []
     targets: list[Target] = []
     words_dir = (root / WORDS_REL).resolve()
     expanded: list[Path] = []
     for p in paths:
-        rp = p.resolve()
-        if p.is_dir() and rp != words_dir and rp.is_relative_to(words_dir):
+        rp = _real(p)
+        if not p.is_symlink() and p.is_dir() and rp != words_dir and rp.is_relative_to(words_dir):
             # data/words/ の中のディレクトリ（data/words/b など）は、下のファイルを1つずつ data/words/ の並びで確かめる
-            expanded += sorted(f for f in p.rglob("*") if f.is_file())
+            expanded += _entries(p)
         else:
             expanded.append(p)
     for p in expanded:
-        if p.is_dir():
+        if p.is_symlink():
+            problems.append(Problem(_shown(p, root), "E04", SYMLINK_MSG))
+        elif p.is_dir():
             targets += _walk_tree(p, root, problems)
         elif p.is_file():
-            rp = p.resolve()
+            rp = _real(p)
             shown = _shown(p, root)
             if rp.is_relative_to(words_dir):
                 rel = rp.relative_to(words_dir).parts
@@ -364,13 +396,18 @@ def _git(root: Path, *args: str, stdin: bytes | None = None) -> subprocess.Compl
 
 
 def merge_base(root: Path, ref: str) -> str:
-    shallow = _git(root, "rev-parse", "--is-shallow-repository").stdout.strip() == b"true"
-    hint = "（浅い clone では履歴が足りない。CI では actions/checkout に fetch-depth: 0 を指定する）" if shallow else ""
+    # 浅い clone では、merge-base が見つかっても、切られた履歴の上で違うコミットになることがある。
+    # 見つかったかどうかにかかわらず、信用せずに止める
+    if _git(root, "rev-parse", "--is-shallow-repository").stdout.strip() == b"true":
+        raise CannotRun(
+            "浅い clone では merge-base を信用できない（履歴が切られている）。"
+            "CI では actions/checkout に fetch-depth: 0 を指定する。手元では git fetch --unshallow"
+        )
     if _git(root, "rev-parse", "--verify", "--quiet", f"{ref}^{{commit}}").returncode != 0:
-        raise CannotRun(f"--base の参照 {ref!r} が見つからない{hint}")
+        raise CannotRun(f"--base の参照 {ref!r} が見つからない")
     r = _git(root, "merge-base", ref, "HEAD")
     if r.returncode != 0:
-        raise CannotRun(f"{ref!r} と HEAD の共通の祖先（merge-base）が見つからない{hint}")
+        raise CannotRun(f"{ref!r} と HEAD の共通の祖先（merge-base）が見つからない")
     return r.stdout.decode().strip()
 
 
@@ -384,9 +421,9 @@ def _base_files(root: Path, commit: str) -> dict[str, bytes]:
         if not item:
             continue
         meta, path = item.split(b"\t", 1)
-        _mode, kind, sha = meta.split()
+        mode, kind, sha = meta.split()
         name = path.decode("utf-8", errors="surrogateescape")
-        if kind == b"blob" and name.endswith(".json"):
+        if kind == b"blob" and mode != b"120000" and name.endswith(".json"):  # 120000 はシンボリックリンク
             entries.append((name, sha.decode()))
     if not entries:
         return {}
@@ -422,24 +459,46 @@ def _ids(word, key: str) -> set[int]:
     return out
 
 
-def compare_with_base(root: Path, ref: str) -> tuple[str, list[Problem]]:
-    mb = merge_base(root, ref)
-    base = _base_files(root, mb)
+def _first_symlink(root: Path, rel: str) -> str | None:
+    """rel（リポジトリの根からのパス）の途中か最後で、最初にシンボリックリンクになっている部分。無ければ None。"""
+    parts = rel.split("/")
+    for i in range(1, len(parts) + 1):
+        prefix = "/".join(parts[:i])
+        if (root / prefix).is_symlink():
+            return prefix
+    return None
+
+
+def compare_with_base(root: Path, mb: str, base: dict[str, bytes], reported: set[tuple[str, str]]) -> list[Problem]:
+    """D01〜D04。reported は通常の検査で出た (パス, 規則の番号)。
+
+    head のファイルが読めず比べられないときは、通常の検査がそのファイルに E01・E04 を出していなければ
+    （引数でファイルを絞ったとき）、ここで出す（D01〜D03 を黙って飛ばさない）。
+    """
     out = []
     short = mb[:12]
+    links = set()
     for rel, raw in sorted(base.items()):
         try:
             old = wl.parse(raw)
         except ValueError:
             continue  # base で読めないファイルは比べられない
         head_path = root / rel
+        link = _first_symlink(root, rel)
+        if link is not None:  # data/words/ やその下のディレクトリ、ファイルそのものがリンク。たどらない
+            if (link, "E04") not in reported and link not in links:
+                links.add(link)
+                out.append(Problem(link, "E04", f"{SYMLINK_MSG}。base（{short}）と比べられない（D01〜D03 を確かめていない）"))
+            continue
         if not head_path.is_file():
             out.append(Problem(rel, "D04", f"base（{short}）にあった語ファイルが消えた、または名前が変わった（語の削除・改名の手順はまだ決めていない）"))
             continue
         try:
             new = wl.parse(head_path.read_bytes())
-        except (OSError, ValueError):
-            continue  # E01 は通常の検査が出す
+        except (OSError, ValueError) as e:
+            if (rel, "E01") not in reported:
+                out.append(Problem(rel, "E01", f"読めないので base（{short}）と比べられない（D01〜D03 を確かめていない）: {e}"))
+            continue
         old_all = _ids(old, "senses") | _ids(old, "retired")
         new_all = _ids(new, "senses") | _ids(new, "retired")
         lost = sorted(old_all - new_all)
@@ -452,7 +511,7 @@ def compare_with_base(root: Path, ref: str) -> tuple[str, list[Problem]]:
         new_next = _as_int(new.get("next_id")) if isinstance(new, dict) else None
         if old_next is not None and new_next is not None and new_next < old_next:
             out.append(Problem(rel, "D03", f"next_id が base（{short}）の {old_next} から {new_next} に減った（next_id は減らさない）"))
-    return mb, out
+    return out
 
 
 # ---------------------------------------------------------------- 本体
@@ -461,10 +520,22 @@ def run(paths: list[Path] | None, root: Path, base: str | None = None) -> tuple[
     """検査して (問題の一覧, 検査したファイルの数, 前置きの文) を返す。検査できないときは CannotRun。"""
     root = root.resolve()
     notes = []
+    problems: list[Problem] = []
+    base_files: dict[str, bytes] = {}
+    mb = None
+    if base is not None:  # 検査できないなら先に止める
+        mb = merge_base(root, base)
+        base_files = _base_files(root, mb)
+        notes.append(f"変更前との比較の基準: {mb[:12]}（{base} と HEAD の merge-base）")
     if paths is None:
         words = root / WORDS_REL
-        if words.is_dir():
-            paths = [words]
+        if words.is_symlink() or words.is_dir():
+            paths = [words]  # リンクなら collect() が E04 にして、たどらない
+        elif base_files:
+            notes.append(
+                f"{WORDS_REL}/ が無い（base にはあった語ファイル {len(base_files)} 件が消えている。D04 に出す）。検査する語ファイルは 0 件。"
+            )
+            paths = []
         else:
             notes.append(f"{WORDS_REL}/ がまだ無い（PR 3 の移行で作る）。検査する語ファイルは 0 件。")
             paths = []
@@ -472,7 +543,8 @@ def run(paths: list[Path] | None, root: Path, base: str | None = None) -> tuple[
     Draft202012Validator.check_schema(schema)
     validator = Draft202012Validator(schema)
 
-    targets, problems = collect(paths, root)
+    targets, found = collect(paths, root)
+    problems += found
     good: list[tuple[str, dict]] = []
     for t in sorted(targets, key=lambda t: t.shown):
         found, word = check_file(t, validator)
@@ -480,10 +552,8 @@ def run(paths: list[Path] | None, root: Path, base: str | None = None) -> tuple[
         if word is not None:
             good.append((t.shown, word))
     problems += gender_conflicts(good)
-    if base is not None:
-        mb, d = compare_with_base(root, base)
-        notes.append(f"変更前との比較の基準: {mb[:12]}（{base} と HEAD の merge-base）")
-        problems += d
+    if mb is not None:
+        problems += compare_with_base(root, mb, base_files, {(p.path, p.code) for p in problems})
     problems.sort(key=lambda p: (p.path, p.code))
     return problems, len(targets), notes
 

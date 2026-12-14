@@ -1,6 +1,7 @@
 """scripts/fmt.py のテスト（docs/data-model.md 4章の正規形）。"""
 
 import json
+import os
 import unicodedata
 
 from support import RepoCase, bank, sense, word, wl
@@ -65,6 +66,54 @@ class FmtTest(RepoCase):
             self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
             self.assertIn("書き直せない", r.stdout)
             self.assertEqual(p.read_bytes(), raw)
+
+    def test_refuses_number_too_large_for_a_float(self):
+        # 1e400 は読むと inf。書き直すと Infinity になり JSON でなくなるので、書き直さない
+        raw = wl.canonicalize(bank()).replace('"next_id": 2,', '"next_id": 1e400,').encode()
+        p = self.put(rel="data/words/b/bank.json", raw=raw)
+        for args in [(), ("--check",)]:
+            r = self.cli("fmt.py", *args)
+            self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+            self.assertIn("書き直せない", r.stdout)
+            self.assertEqual(p.read_bytes(), raw)
+        self.assertEqual(self.codes(), {"E01"})
+
+    def test_skips_symlinks(self):
+        outside = self.root / "outside"
+        outside.mkdir()
+        target = outside / "bank.json"
+        target.write_bytes(self.messy(bom=False))
+        try:
+            (self.words / "b").mkdir(parents=True)
+            os.symlink(target, self.words / "b/bank.json")
+        except (OSError, NotImplementedError):
+            self.skipTest("シンボリックリンクを作れない")
+        os.symlink(outside, self.words / "x")
+        good = self.put(word("bird"))
+        for args in [(), ("--check",), (str(self.words / "b"),), (str(self.words / "b/bank.json"),)]:
+            r = self.cli("fmt.py", *args)
+            self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+            self.assertIn("bank.json: シンボリックリンクなので", r.stdout)
+            self.assertEqual(target.read_bytes(), self.messy(bom=False))  # リンクの先は書き直さない
+            self.assertTrue((self.words / "b/bank.json").is_symlink())
+        r = self.cli("fmt.py")
+        self.assertIn("words/x: シンボリックリンクなので", r.stdout)
+        self.assertEqual(good.read_bytes(), wl.canonicalize(word("bird")).encode())
+
+    def test_skips_symlinked_words_directory(self):
+        outside = self.root / "outside"
+        (outside / "b").mkdir(parents=True)
+        target = outside / "b/bank.json"
+        target.write_bytes(self.messy(bom=False))
+        (self.root / "data").mkdir()
+        try:
+            os.symlink(outside, self.words)
+        except (OSError, NotImplementedError):
+            self.skipTest("シンボリックリンクを作れない")
+        r = self.cli("fmt.py")
+        self.assertEqual(r.returncode, 1, r.stdout + r.stderr)
+        self.assertIn("シンボリックリンクなので", r.stdout)
+        self.assertEqual(target.read_bytes(), self.messy(bom=False))
 
     def test_paths_and_missing_directory(self):
         r = self.cli("fmt.py", "--check")

@@ -8,34 +8,53 @@
 
 正規形: UTF-8（BOM なし）・LF・インデント2・キーの順序・senses と retired は id の昇順・文字列は NFC・
 整数は小数点なし。判定は scripts/validate_words.py の E03 と同じ（どちらも scripts/wordlib.py の canonicalize()）。
-先頭の BOM は外して書き直す。UTF-8 や JSON として読めないファイル・同じキーが2回あるファイルは書き直さない
+先頭の BOM は外して書き直す。UTF-8 や JSON として読めないファイル・同じキーが2回あるファイル・
+大きすぎて有限の数として読めない数（1e400 など）があるファイルは書き直さない
 （直し方が1つに決まらないため。scripts/validate_words.py の E01 で場所を確かめて手で直す）。
+シンボリックリンク（ファイルもディレクトリも）は、たどらず・読まず・書き直さず、そう出す（validate_words.py の E04）。
 
 終了コード:
     0 = 全部正規形（--check）・書き直し終わった
-    1 = 正規形でないファイルがある（--check）・書き直せないファイルがある
+    1 = 正規形でないファイルがある（--check）・書き直せないファイルやシンボリックリンクがある
     2 = 引数のパスが無い
 """
 
 import argparse
+import os
 import sys
 from pathlib import Path
 
-import wordlib as wl
+# scripts/__pycache__/ を作らない（wordlib を読み込む前に設定する。.gitignore にもある）
+sys.dont_write_bytecode = True
+
+import wordlib as wl  # noqa: E402
 
 BOM = b"\xef\xbb\xbf"
 
 
-def collect(paths: list[Path]) -> list[Path]:
-    files = []
+def collect(paths: list[Path]) -> tuple[list[Path], list[Path]]:
+    """(書き直す .json ファイル, 読まないシンボリックリンク) を返す。リンクの先のディレクトリには入らない。"""
+    files, links = [], []
     for p in paths:
-        if p.is_dir():
-            files += sorted(f for f in p.rglob("*.json") if f.is_file())
+        if p.is_symlink():
+            links.append(p)
+        elif p.is_dir():
+            found = []
+            for dirpath, dirnames, filenames in os.walk(p):  # os.walk はリンクのディレクトリに入らない
+                d = Path(dirpath)
+                links += [d / n for n in dirnames if (d / n).is_symlink()]
+                for n in filenames:
+                    f = d / n
+                    if f.is_symlink():
+                        links.append(f)
+                    elif n.endswith(".json"):
+                        found.append(f)
+            files += sorted(found)
         elif p.is_file():
             files.append(p)
         else:
             raise FileNotFoundError(p)
-    return list(dict.fromkeys(files))
+    return list(dict.fromkeys(files)), sorted(dict.fromkeys(links))
 
 
 def formatted(raw: bytes) -> bytes:
@@ -67,17 +86,20 @@ def main(argv: list[str] | None = None) -> int:
     paths = args.paths
     if not paths:
         words = args.root / "data" / "words"
-        if not words.is_dir():
+        if not words.is_symlink() and not words.is_dir():
             print("data/words/ がまだ無い（PR 3 の移行で作る）。整形する語ファイルは 0 件。")
             return 0
         paths = [words]
     try:
-        files = collect(paths)
+        files, links = collect(paths)
     except FileNotFoundError as e:
         print(f"整形できない: {e} が無い")
         return 2
 
     changed, broken = [], []
+    for f in links:
+        broken.append(f)
+        print(f"{f.as_posix()}: シンボリックリンクなので、たどらず書き直さない（validate_words.py の E04）")
     for f in files:
         raw = f.read_bytes()
         try:
@@ -97,7 +119,7 @@ def main(argv: list[str] | None = None) -> int:
 
     print()
     verb = "正規形でない" if args.check else "書き直した"
-    print(f"語ファイル {len(files)} 件のうち、{verb}もの {len(changed)} 件、書き直せないもの {len(broken)} 件")
+    print(f"語ファイル {len(files) + len(links)} 件のうち、{verb}もの {len(changed)} 件、書き直せないもの {len(broken)} 件")
     if broken or (args.check and changed):
         if args.check and changed:
             print("直し方: uv run python3 scripts/fmt.py")
