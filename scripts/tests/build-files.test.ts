@@ -1,5 +1,6 @@
-// scripts/lib/build-files.ts（build-data.ts が古い索引を消す部品。docs/data-model.md 8.1、10章 53・61）のテスト。
-// 同時に動いた別の実行が「一覧を取ってから消すまでの間にファイルを消す」「manifest を書き換える」場面は、
+// scripts/lib/build-files.ts（build-data.ts が索引と manifest を書き、古い索引を消す部品。docs/data-model.md 8.1、10章 53・61・66）のテスト。
+// 同時に動いた別の実行が「一覧を取ってから消すまでの間にファイルを消す」「manifest を書き換える」
+// 「中身を比べる間に索引を消す」場面は、
 // 子プロセスを並べても確実には起きないので、部品を直接呼んで作る。
 
 import { describe, it, test } from "node:test";
@@ -7,8 +8,8 @@ import type { TestContext } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, symlinkSync, unlinkSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { ignoreENOENT, isSystemError, removeOldIndexes } from "../lib/build-files.ts";
-import { manifestSource } from "../lib/build-index.ts";
+import { ignoreENOENT, isSystemError, removeOldIndexes, writeAtomic } from "../lib/build-files.ts";
+import { TEMP_FILE_PATTERN, manifestSource } from "../lib/build-index.ts";
 import { tmpDir } from "./helpers.ts";
 
 const NEW = "index.aaaaaaaaaa.json";
@@ -120,5 +121,65 @@ describe("removeOldIndexes", () => {
     assert.deepEqual(seen.sort(), [join(s.out, OLD1), join(s.out, OLD2)].sort(), "古い索引ごとに1回呼ぶ");
     assert.deepEqual(r, { removed: 1, skipped: false }, "先に消されたものは数えない");
     assert.deepEqual(readdirSync(s.out), [NEW]);
+  });
+});
+
+describe("writeAtomic", () => {
+  it("無ければ書いて true、中身が同じならもう書かずに false、違えば書き直して true。一時ファイルを残さない", (t) => {
+    const d = tmpDir(t, "ng-bf-");
+    const p = join(d, NEW);
+    assert.equal(writeAtomic(p, Buffer.from("a")), true);
+    assert.equal(readFileSync(p, "utf8"), "a");
+    assert.equal(writeAtomic(p, Buffer.from("a")), false);
+    assert.equal(writeAtomic(p, Buffer.from("b")), true);
+    assert.equal(readFileSync(p, "utf8"), "b");
+    assert.deepEqual(readdirSync(d), [NEW]);
+  });
+
+  it("中身を比べる間に別の実行がファイルを消したら（ENOENT）、無いものとして書いて true（落ちない）", (t) => {
+    const d = tmpDir(t, "ng-bf-");
+    const p = join(d, NEW);
+    writeFileSync(p, "a"); // 前の実行が書いた、同じ中身の索引
+    const seen: string[] = [];
+    const r = writeAtomic(p, Buffer.from("a"), {
+      beforeRead: (q) => {
+        seen.push(q);
+        unlinkSync(q); // 違うデータで同時に動いた別の実行が、古い索引として消した
+      },
+    });
+    assert.deepEqual(seen, [p], "普通のファイルがあると分かったあとに1回呼ぶ");
+    assert.equal(r, true);
+    assert.equal(readFileSync(p, "utf8"), "a", "消えた索引を書き直す");
+    assert.ok(readdirSync(d).every((n) => !TEMP_FILE_PATTERN.test(n)), "一時ファイルを残さない");
+  });
+
+  it("ENOENT でないエラーはそのまま投げる（build-data.ts は終了コード 2）", (t) => {
+    const d = tmpDir(t, "ng-bf-");
+    const p = join(d, NEW);
+    writeFileSync(p, "a");
+    const denied = Object.assign(new Error("denied"), { code: "EACCES" });
+    assert.throws(
+      () =>
+        writeAtomic(p, Buffer.from("a"), {
+          beforeRead: () => {
+            throw denied;
+          },
+        }),
+      (e) => e === denied,
+    );
+    assert.equal(readFileSync(p, "utf8"), "a");
+  });
+
+  it("書く先がシンボリックリンクなら比べずに、リンクをファイルで置き換える（リンク先に触らない）", (t) => {
+    const d = tmpDir(t, "ng-bf-");
+    const target = join(d, "target.json");
+    writeFileSync(target, "a");
+    const p = join(d, NEW);
+    symlinkSync(target, p);
+    let called = false;
+    assert.equal(writeAtomic(p, Buffer.from("a"), { beforeRead: () => (called = true) }), true);
+    assert.equal(called, false);
+    assert.ok(lstatSync(p).isFile());
+    assert.equal(readFileSync(target, "utf8"), "a");
   });
 });

@@ -8,14 +8,14 @@
 // スタックトレースを出さずに1行で止める）。
 // 書く順序: 新しい索引 → manifest → 古い索引を消す（manifest が無い索引を指す時間を作らない。docs/data-model.md 8.1）。
 // 消す前に manifest を読み直し、違うデータで同時に動いた別の実行が書き換えていたら古い索引を消さない。
+// 書く前に中身が同じかを比べる間に、別の実行が索引を消していても（ENOENT）落ちずに書く。
 // 既定のパスはリポジトリの根から: --words data/words、--out public/data、--manifest src/generated/data-manifest.ts。
 // --measure を付けると brotli（品質11）の大きさ、検索キーが「小文字にしただけ」と違う欄の数、
 // node --expose-gc で動かしたときはヒープの差も出す。
 
-import { appendFileSync, existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, renameSync, statSync, unlinkSync, writeFileSync } from "node:fs";
-import { randomBytes } from "node:crypto";
+import { appendFileSync, lstatSync, mkdirSync, readdirSync, statSync, unlinkSync } from "node:fs";
 import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
-import { ignoreENOENT, isSystemError, removeOldIndexes } from "./lib/build-files.ts";
+import { ignoreENOENT, isSystemError, removeOldIndexes, writeAtomic } from "./lib/build-files.ts";
 import {
   TEMP_FILE_PATTERN,
   brotliSize,
@@ -87,11 +87,6 @@ function isDir(p: string): boolean {
 /** これより古い一時ファイルだけを消し残しとみなす（同時に動いている別の実行の一時ファイルを消さないため） */
 const TEMP_MAX_AGE_MS = 10 * 60 * 1000;
 
-/** 一時ファイルの名前。TEMP_FILE_PATTERN に合う（.build-data-{pid}-{16進8桁}.tmp） */
-function tempFileName(): string {
-  return `.build-data-${process.pid}-${randomBytes(4).toString("hex")}.tmp`;
-}
-
 /**
  * dir の中の、名前が TEMP_FILE_PATTERN に合う普通のファイルで、最後に書かれてから10分より古いものを消す
  * （前の実行が落ちて残した一時ファイル。一時ファイルは1回書くだけなので、最後に書かれた時刻は作られた時刻と同じ）。
@@ -110,27 +105,6 @@ function removeStaleTemps(dir: string, now: number): number {
     });
   }
   return removed;
-}
-
-/** 中身が同じなら書かない（書いたら true）。一時的な名前で書いてから rename する */
-function writeAtomic(path: string, bytes: Uint8Array): boolean {
-  if (existsSync(path)) {
-    const st = lstatSync(path);
-    if (st.isFile() && readFileSync(path).equals(bytes)) return false;
-  }
-  const tmp = join(dirname(path), tempFileName());
-  try {
-    writeFileSync(tmp, bytes);
-    renameSync(tmp, path);
-  } catch (e) {
-    try {
-      unlinkSync(tmp);
-    } catch {
-      // 一時ファイルが無ければよい
-    }
-    throw e;
-  }
-  return true;
 }
 
 function main(): void {
