@@ -1,5 +1,7 @@
 # データパイプライン仕様（正本）
 
+> **データの形を作り直している途中（[Issue #8](https://github.com/kako-jun/noun-gender/issues/8)）**: CSV は新しい形（1語1ファイルの JSON。仕様は [docs/data-model.md](data-model.md)）に置き換わる予定。移行の PR が入るまでは、生きたデータは今までどおり `data/*.csv` で、この文書の規則と手順がそのまま有効。
+
 noun-gender の全データは `data/` のCSVが唯一の真実の源（Single Source of Truth）。
 本書がスキーマ・言語モデル・作成規律・D1同期手順の正本である。
 

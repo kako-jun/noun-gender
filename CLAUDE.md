@@ -1,5 +1,7 @@
 # Noun Gender Learning App - Project Navigation
 
+> **データの形を作り直している途中（[Issue #8](https://github.com/kako-jun/noun-gender/issues/8)）**: 新しい正本データ（1語1ファイルの JSON）の仕様は [docs/data-model.md](docs/data-model.md) と `data/schema/word.schema.json` にある。移行の PR が入るまでは、アプリと D1 が読む生きたデータは今までどおり `data/*.csv` で、下の手順もそのまま使う。
+
 ## プロジェクト概要
 名詞に性別のある言語（ドイツ語、フランス語、スペイン語など）の学習・検索用Webアプリケーション。
 Next.js 15 (SSR + @opennextjs/cloudflare) + D1 + KV で実装された、4,592語の多言語翻訳・学習ツール。
