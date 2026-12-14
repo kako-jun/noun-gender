@@ -170,7 +170,6 @@ describe("buildTable", () => {
 
   it(
     "IT-02 langs が INDEX_LANGS と違う（順序・9個）と投げる",
-    { todo: "F11: buildTable() が langs を確かめない（8.3「version と形を確かめ」。列の言語がずれた索引を黙って読む）" },
     () => {
       const base = fixtureIndex();
       const swapped = [...INDEX_LANGS];
@@ -183,7 +182,6 @@ describe("buildTable", () => {
 
   it(
     "IT-02 norm の欄が 0 でも文字列でもない（null・false・1）と投げる",
-    { todo: "F11: buildTable() が norm の欄の型を確かめず、null が検索キーに入る（検索で TypeError）" },
     () => {
       const base = handIndex();
       for (const bad of [null, false, 1]) {

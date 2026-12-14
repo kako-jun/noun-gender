@@ -52,13 +52,18 @@ function normPos(lang: IndexLang): number {
 /**
  * 索引の JSON（JSON.parse の結果）から検索キーの表を作る。
  * norm の 0 の欄（行ごと 0 も）は元の文字列の toLowerCase() で埋める。"" は「検索キーが空」で 0 とは別（=== 0 で見分ける）。
- * 版（version）が INDEX_VERSION と違う、または形が合わなければ投げる。
+ * 版（version）が INDEX_VERSION と違う、langs が INDEX_LANGS と違う、または形が合わなければ投げる（10章の 86.）。
  */
 export function buildTable(json: unknown): IndexTable {
   if (typeof json !== "object" || json === null) throw new Error("索引がオブジェクトでない");
-  const file = json as { version?: unknown; rows?: unknown; norm?: unknown };
+  const file = json as { version?: unknown; langs?: unknown; rows?: unknown; norm?: unknown };
   if (file.version !== INDEX_VERSION) {
     throw new Error(`索引の版 ${String(file.version)} がアプリの版 ${INDEX_VERSION} と違う`);
+  }
+  // 列の言語の並びは INDEX_LANGS と同じ順・同じ数（ずれた索引を黙って読むと、訳と性が別の言語の列になる）
+  const langs = file.langs;
+  if (!Array.isArray(langs) || langs.length !== INDEX_LANGS.length || langs.some((l, i) => l !== INDEX_LANGS[i])) {
+    throw new Error(`索引の langs ${JSON.stringify(langs)} がアプリの言語の並び ${JSON.stringify(INDEX_LANGS)} と違う`);
   }
   if (!Array.isArray(file.rows) || !Array.isArray(file.norm) || file.rows.length !== file.norm.length) {
     throw new Error("索引の rows と norm が同じ長さの配列でない");
@@ -76,6 +81,7 @@ export function buildTable(json: unknown): IndexTable {
     const k: string[] = [];
     for (let j = 0; j < NORM_LENGTH; j++) {
       const f = n === 0 ? 0 : (n as unknown[])[j];
+      if (f !== 0 && typeof f !== "string") throw new Error(`索引の norm ${i} の欄 ${j} が 0 でも文字列でもない: ${JSON.stringify(f)}`);
       k.push(f === 0 ? (row[NORM_COLS[j]] as string).toLowerCase() : (f as string));
     }
     keys.push(k);
