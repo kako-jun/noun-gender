@@ -91,6 +91,33 @@ export function buildTable(json: unknown): IndexTable {
   return { rows, keys, repRows, repOf };
 }
 
+/**
+ * 索引を1回だけ読んで表にする関数を作る（docs/data-model.md 8.3、10章の 89.）。src/lib/search.ts が manifest の値とネットワークの
+ * 読み込みを渡して使う。ネットワークを使わないので Node のテストが偽の fetchIndex で試せる。
+ * - 返す関数は、最初の呼び出しで fetchIndex() を呼び、その Promise を覚えて同時の呼び出しにも後の呼び出しにも同じ表を返す。
+ * - 読み込みか buildTable() が失敗したら覚えを捨て、次の呼び出しで fetchIndex() をもう一度呼ぶ。
+ * - manifestVersion（manifest の MANIFEST_INDEX_VERSION）が INDEX_VERSION と違えば、fetchIndex() を呼ばずに失敗する
+ *   （build-data.ts と search-index.ts の食い違い）。
+ * @param fetchIndex 索引の JSON（JSON.parse の結果）を返す
+ */
+export function createIndexLoader(fetchIndex: () => Promise<unknown>, manifestVersion: number): () => Promise<IndexTable> {
+  let tablePromise: Promise<IndexTable> | null = null;
+  return () => {
+    if (tablePromise) return tablePromise;
+    const p = (async () => {
+      if (manifestVersion !== INDEX_VERSION) {
+        throw new Error(`manifest の索引の版 ${manifestVersion} がアプリの版 ${INDEX_VERSION} と違う`);
+      }
+      return buildTable(await fetchIndex());
+    })();
+    tablePromise = p;
+    p.catch(() => {
+      if (tablePromise === p) tablePromise = null;
+    });
+    return p;
+  };
+}
+
 /** 行の訳のうち性の符号が m・f・n のものを、langs の順に（性のある8言語だけ。重なりは1回） */
 export function rowTranslations(row: IndexRow, langs: readonly string[]): CardTranslation[] {
   const out: CardTranslation[] = [];

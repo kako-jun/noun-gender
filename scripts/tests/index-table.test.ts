@@ -1,5 +1,5 @@
-// src/lib/index-table.ts（索引の表と、検索・一覧・文字ごとの数・クイズ・統計の部品。docs/data-model.md 8.1・8.3、10章 70〜75・85）と、
-// src/lib/search.ts の読み込みの部分のテスト。
+// src/lib/index-table.ts（索引の表と、検索・一覧・文字ごとの数・クイズ・統計の部品。docs/data-model.md 8.1・8.3、10章 70〜75・85・86・89）と、
+// 索引の読み込み（createIndexLoader）と src/lib/search.ts の配線のテスト。
 // 期待値は fixture（例の8語と helpers.ts の fixtureExtraWords() の12語。24行・20 slug）から手で書いた。
 // 本物の data/words での検索は、このファイルの中に 8.3 をそのまま書いた参照の実装（検索キーを norm から作らず、元の文字列に
 // normalize() をかけて作る）と比べる（数は決め打ちしない）。
@@ -15,6 +15,7 @@ import {
   CARD_LANGS,
   browseTable,
   buildTable,
+  createIndexLoader,
   letterCountsTable,
   queryLower,
   quizTable,
@@ -838,10 +839,90 @@ describe("statsTable", () => {
   });
 });
 
-// ---- search.ts の読み込みの部分（F19） ----
-// search.ts は生成物の manifest と '@/' の import を持つので Node では直接 import できない。
-// テストは search.ts の写しの import を一時ディレクトリの manifest と src/lib の本物のファイルに書き換えて読み、fetch を偽物にする。
-// F19（読み込みを index-table.ts の関数に出す）を取ったら、その関数を直接試す形に書き直す。
+// ---- 索引の読み込み（F19。10章の 89.） ----
+// 決めごと（Promise を覚える・失敗したら捨てる・版を比べる）は index-table.ts の createIndexLoader() にあり、偽の fetchIndex で直接試す。
+// search.ts はそれに manifest の値と fetch を渡すだけ。その配線（INDEX_URL を読む・HTTP のエラーで落ちる・MANIFEST_INDEX_VERSION を渡す）は、
+// search.ts の写し（生成物の manifest と '@/' の import を一時ディレクトリの manifest と src/lib の本物のファイルに書き換えたもの）で試す。
+
+/** fetchIndex の偽物。呼ばれた数を数え、responses を順に返す（最後のものを繰り返す） */
+function fakeFetchIndex(responses: (() => Promise<unknown>)[]): { fetchIndex: () => Promise<unknown>; calls: () => number } {
+  let n = 0;
+  return {
+    fetchIndex: () => {
+      const next = responses[Math.min(n, responses.length - 1)];
+      n++;
+      return next();
+    },
+    calls: () => n,
+  };
+}
+
+const okJson = (index: unknown = fixtureIndex()) => () => Promise.resolve(JSON.parse(JSON.stringify(index)) as unknown);
+
+describe("createIndexLoader", () => {
+  it("IT-L1 索引は1回だけ読み、同時の呼び出しも後の呼び出しも同じ表を使う", async () => {
+    const f = fakeFetchIndex([okJson()]);
+    const load = createIndexLoader(f.fetchIndex, INDEX_VERSION);
+    assert.equal(f.calls(), 0, "作っただけでは読まない");
+    const [a, b] = await Promise.all([load(), load()]);
+    assert.equal(a, b);
+    assert.equal(await load(), a);
+    assert.equal(f.calls(), 1);
+    assert.deepEqual(ids(searchTable(a, "bank", ALL, 50).cards), ["bank#1", "bench#1", "banker#1"]);
+    assert.equal(statsTable(a).totalWords, 20);
+  });
+
+  it("IT-L1 ローダーごとに覚えは別", async () => {
+    const f = fakeFetchIndex([okJson()]);
+    const a = await createIndexLoader(f.fetchIndex, INDEX_VERSION)();
+    const b = await createIndexLoader(f.fetchIndex, INDEX_VERSION)();
+    assert.notEqual(a, b);
+    assert.equal(f.calls(), 2);
+  });
+
+  it("IT-L2 読み込みが落ちたら覚えを捨て、次の呼び出しでもう一度読む。成功した後はもう読まない", async () => {
+    const f = fakeFetchIndex([() => Promise.reject(new TypeError("network")), okJson()]);
+    const load = createIndexLoader(f.fetchIndex, INDEX_VERSION);
+    const [x, y] = [load(), load()];
+    assert.equal(x, y, "落ちる前の同時の呼び出しは同じ Promise");
+    await assert.rejects(x, TypeError);
+    assert.equal(f.calls(), 1);
+    const t = await load();
+    assert.equal(statsTable(t).totalWords, 20);
+    assert.equal(await load(), t);
+    assert.equal(f.calls(), 2);
+  });
+
+  it("IT-L2 fetchIndex が同期で投げても落ち、次で読み直す", async () => {
+    let n = 0;
+    const load = createIndexLoader(() => {
+      n++;
+      if (n === 1) throw new Error("sync");
+      return okJson()();
+    }, INDEX_VERSION);
+    await assert.rejects(load(), /sync/);
+    assert.equal(statsTable(await load()).totalWords, 20);
+    assert.equal(n, 2);
+  });
+
+  it("IT-L3 manifest の版がアプリの版と違えば fetchIndex を呼ばずに落ち、何度呼んでも読まない", async () => {
+    for (const v of [INDEX_VERSION + 1, INDEX_VERSION - 1]) {
+      const f = fakeFetchIndex([okJson()]);
+      const load = createIndexLoader(f.fetchIndex, v);
+      await assert.rejects(load(), (e: Error) => e.message.includes(String(v)) && e.message.includes(String(INDEX_VERSION)));
+      await assert.rejects(load());
+      assert.equal(f.calls(), 0);
+    }
+  });
+
+  it("IT-L3 読んだ索引の版が違えば落ち（buildTable が投げる）、次の呼び出しでまた読む", async () => {
+    const f = fakeFetchIndex([okJson({ ...fixtureIndex(), version: INDEX_VERSION + 1 }), okJson()]);
+    const load = createIndexLoader(f.fetchIndex, INDEX_VERSION);
+    await assert.rejects(load(), (e: Error) => e.message.includes(String(INDEX_VERSION + 1)));
+    assert.equal(statsTable(await load()).totalWords, 20);
+    assert.equal(f.calls(), 2);
+  });
+});
 
 type SearchModule = typeof import("../../src/lib/search.ts");
 
@@ -883,8 +964,15 @@ function fakeFetch(t: TestContext, responses: (() => Promise<Response>)[]): stri
 
 const okIndex = (index: unknown = fixtureIndex()) => () => Promise.resolve(new Response(JSON.stringify(index), { status: 200 }));
 
-describe("search.ts の読み込み（写しで試す）", () => {
-  it("IT-L1 索引は1回だけ読み、同時の呼び出しも後の呼び出しも同じ表を使う", async (t) => {
+describe("search.ts の配線（写しで試す）", () => {
+  it("IT-W1 search.ts は createIndexLoader を使い、自分で Promise を覚えない", () => {
+    const code = readFileSync(join(ROOT, "src", "lib", "search.ts"), "utf8");
+    assert.match(code, /createIndexLoader\(/);
+    assert.match(code, /,\s*MANIFEST_INDEX_VERSION\s*\)/, "manifest の版を渡す");
+    assert.ok(!/\blet\s+\w+\s*:\s*Promise/.test(code), "覚えは createIndexLoader の中だけ");
+  });
+
+  it("IT-W2 7つの関数が manifest の INDEX_URL を1回だけ読み、同じ表を使う", async (t) => {
     const calls = fakeFetch(t, [okIndex()]);
     const m = await loadSearchCopy(t);
     const [a, b] = await Promise.all([m.search("bank", ALL, 50), m.stats()]);
@@ -898,17 +986,7 @@ describe("search.ts の読み込み（写しで試す）", () => {
     assert.deepEqual(calls, ["/data/index.0123456789.json"], "fetch は manifest の INDEX_URL を1回だけ");
   });
 
-  it("IT-L2 読み込みが落ちたら覚えを捨て、次の呼び出しでもう一度読む", async (t) => {
-    const calls = fakeFetch(t, [() => Promise.reject(new TypeError("network")), okIndex()]);
-    const m = await loadSearchCopy(t);
-    await assert.rejects(m.stats(), TypeError);
-    const s = await m.stats();
-    assert.equal(s.totalWords, 20);
-    await m.stats();
-    assert.equal(calls.length, 2);
-  });
-
-  it("IT-L2 HTTP のエラー（404）でも落ち、次で読み直す", async (t) => {
+  it("IT-W3 HTTP のエラー（404）で落ち、次で読み直す", async (t) => {
     const calls = fakeFetch(t, [() => Promise.resolve(new Response("no", { status: 404, statusText: "Not Found" })), okIndex()]);
     const m = await loadSearchCopy(t);
     await assert.rejects(m.search("bank", ALL, 50), /404/);
@@ -916,20 +994,11 @@ describe("search.ts の読み込み（写しで試す）", () => {
     assert.equal(calls.length, 2);
   });
 
-  it("IT-L3 manifest の版がアプリの版と違えば fetch せずに止まる", async (t) => {
+  it("IT-W4 manifest の版を渡している（版が違えば fetch せずに止まる）", async (t) => {
     const calls = fakeFetch(t, [okIndex()]);
     const m = await loadSearchCopy(t, INDEX_VERSION + 1);
     await assert.rejects(m.stats(), (e: Error) => e.message.includes(String(INDEX_VERSION + 1)));
-    await assert.rejects(m.search("a", ALL, 1));
     assert.deepEqual(calls, []);
-  });
-
-  it("IT-L3 読んだ索引の版が違えば落ち、次の呼び出しでまた読む", async (t) => {
-    const calls = fakeFetch(t, [okIndex({ ...fixtureIndex(), version: INDEX_VERSION + 1 }), okIndex()]);
-    const m = await loadSearchCopy(t);
-    await assert.rejects(m.stats());
-    assert.equal((await m.stats()).totalWords, 20);
-    assert.equal(calls.length, 2);
   });
 });
 

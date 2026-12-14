@@ -1,14 +1,14 @@
 // ブラウザで検索索引を読み、検索・一覧・文字ごとの数・クイズ・統計を返す（docs/data-model.md 8.1・8.3）。
 // 画面はこのファイルの関数だけを呼ぶ（あとで中身を Worker 側の検索に差し替えても画面を変えないため）。
-// 索引は最初に呼ばれたときに1回だけ読み、同じタブでは使い回す。読み込みに失敗したら覚えた Promise を捨て、次に呼ばれたときに読み直す。
-// 中身の計算はネットワークを使わない src/lib/index-table.ts（Node のテストがある）。manifest は build-data.ts が作る生成物なので、
-// Node のテストはこのファイルを import しない（CI では Node のテストが build-data より先に動く）。
+// 索引は最初に呼ばれたときに1回だけ読み、同じタブでは使い回す。読み込みに失敗したら次に呼ばれたときに読み直す。
+// 読み込みの決めごと（Promise を覚える・失敗したら捨てる・manifest の版を比べる）は index-table.ts の createIndexLoader()
+// （Node のテストがある。10章の 89.）。このファイルは manifest の値と fetch を渡すだけ。manifest は build-data.ts が作る生成物なので、
+// Node のテストはこのファイルを写しでしか読まない（CI では Node のテストが build-data より先に動く）。
 
 import { INDEX_URL, MANIFEST_INDEX_VERSION } from '@/generated/data-manifest';
-import { INDEX_VERSION } from '@/lib/search-index';
 import {
   browseTable,
-  buildTable,
+  createIndexLoader,
   letterCountsTable,
   quizTable,
   searchTable,
@@ -16,7 +16,6 @@ import {
   wordAtOffsetTable,
   wordRangeTable,
   type BrowseResult,
-  type IndexTable,
   type QuizQuestion,
   type SearchTableResult,
   type Stats,
@@ -24,26 +23,12 @@ import {
 
 export type { BrowseResult, Card, CardTranslation, QuizQuestion, SearchTableResult, Stats } from '@/lib/index-table';
 
-let tablePromise: Promise<IndexTable> | null = null;
-
 /** 索引を読んで検索キーの表を作る（1回だけ。失敗したら次に読み直す） */
-function loadTable(): Promise<IndexTable> {
-  if (tablePromise) return tablePromise;
-  const p = (async () => {
-    // manifest の版と、このアプリが読める索引の版が違えば読まない（build-data.ts と search-index.ts の食い違い）
-    if ((MANIFEST_INDEX_VERSION as number) !== INDEX_VERSION) {
-      throw new Error(`索引の版 ${MANIFEST_INDEX_VERSION} がアプリの版 ${INDEX_VERSION} と違う`);
-    }
-    const res = await fetch(INDEX_URL);
-    if (!res.ok) throw new Error(`索引を読めない: ${res.status} ${res.statusText}`);
-    return buildTable(await res.json());
-  })();
-  tablePromise = p;
-  p.catch(() => {
-    if (tablePromise === p) tablePromise = null;
-  });
-  return p;
-}
+const loadTable = createIndexLoader(async () => {
+  const res = await fetch(INDEX_URL);
+  if (!res.ok) throw new Error(`索引を読めない: ${res.status} ${res.statusText}`);
+  return res.json();
+}, MANIFEST_INDEX_VERSION);
 
 /** docs/data-model.md 8.3 の検索。上位 limit 件と、当たった語の全体の数 */
 export async function search(query: string, langs: readonly string[], limit: number): Promise<SearchTableResult> {
