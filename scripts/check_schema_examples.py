@@ -8,7 +8,9 @@
 - data/schema/examples/*.json が全部 schema に合い、書式が正規形（docs/data-model.md 4章）どおりで、
   schema で書けない規則のうち E04（ファイル名）・E06〜E13 も満たす
 - 例のファイルを書き換えた形（このファイルの VALID_VARIANTS）も同じように正しい
-- data/schema/examples/invalid/*.json が全部 schema に合わず、出るエラーの場所とキーワードが
+- E11 で落ちるはずの書き換え（SEMANTIC_INVALID）が、schema は通り、E11 などで落ちる
+- E11 を通る文字（U+00C0〜U+024F）は、8.2 の正規化でも同じ文字列になる
+- data/schema/examples/invalid/*.json が全部 schema に合わず、出るエラーの場所・キーワード・schema の中の場所が
   invalid/expected.tsv と完全に同じ（意図しない理由で落ちていたら失敗）
 - canonicalize() が文字列を NFC にする（NFD に崩したファイルは正規形と判定されない）
 - docs/data-model.md 6章の JSON が、例のファイルと1文字も違わない
@@ -108,6 +110,20 @@ def slug_of(en: str) -> str:
     return en.replace(" ", "_")
 
 
+FORM_FOLD = str.maketrans({"æ": "ae", "œ": "oe", "ß": "ss", "\u2019": "'"})
+
+
+def form_key(form: str) -> str:
+    """E11 の手順（docs/data-model.md 3.2）。結果が slug と同じなら E11 を通る。
+
+    NFKD でなく NFD を使うので、互換文字（ſ・ǅ・ĳ など）は ASCII にならず落ちる。
+    ø・ł・đ・þ・ð・ı など NFD で分かれない文字も落ちる。
+    """
+    s = unicodedata.normalize("NFD", form).lower().translate(FORM_FOLD)
+    s = "".join(ch for ch in s if not 0x0300 <= ord(ch) <= 0x036F)
+    return slug_of(s.replace("'", ""))
+
+
 def semantic_errors(word: dict, slug: str) -> list[str]:
     """E04（slug とファイル名）・E06〜E13 のうち、例のファイルを確かめるのに要るもの。"""
     errs = []
@@ -129,7 +145,7 @@ def semantic_errors(word: dict, slug: str) -> list[str]:
     for s in word["senses"]:
         if "form" in s:
             form = s["form"]
-            if form == word["en"] or slug_of(normalize(form).replace("'", "")) != slug_of(word["en"]):
+            if form == word["en"] or form_key(form) != slug_of(word["en"]):
                 errs.append(f"E11: form {form!r} が en {word['en']!r} に合わない")
 
     def walk(v):
@@ -167,9 +183,32 @@ def load(path: Path) -> tuple[bytes, dict]:
     return raw, json.loads(text, object_pairs_hook=_no_duplicate_keys)
 
 
-def _errors(validator, data) -> list[tuple[str, str]]:
+def _schema_location(schema: dict, path) -> str:
+    """エラーの absolute_schema_path を、$ref をたどった先の schema の中の場所（例 #/$defs/noControl/not）にする。
+
+    jsonschema の absolute_schema_path は $ref を飛ばして参照先のキーワードを続けるので、
+    次のキーが今の場所に無く $ref があるときは、$ref の先に移ってから進む。
+    """
+    node, loc = schema, "#"
+    for key in path:
+        while isinstance(node, dict) and key not in node and "$ref" in node:
+            loc = node["$ref"]
+            node = schema
+            for part in loc.removeprefix("#/").split("/"):
+                node = node[part]
+        node = node[key]
+        loc += f"/{key}"
+    return loc
+
+
+def _errors(validator, data) -> list[tuple[str, str, str]]:
     return sorted(
-        ("/".join(str(p) for p in e.absolute_path) or "(root)", e.validator) for e in validator.iter_errors(data)
+        (
+            "/".join(str(p) for p in e.absolute_path) or "(root)",
+            e.validator,
+            _schema_location(validator.schema, e.absolute_schema_path),
+        )
+        for e in validator.iter_errors(data)
     )
 
 
@@ -205,14 +244,23 @@ VALID_VARIANTS = [
     ("form に右シングル引用符（jack-o’-lantern）", _set_word("jack-o-lantern", "jack-o\u2019-lantern"), "jack-o-lantern"),
     ("form にアクセントと大文字（Résumé）", _set_word("resume", "Résumé"), "resume"),
     ("form に o'clock（slug は oclock）", _set_word("oclock", "o'clock"), "oclock"),
+    ("form の単語の末尾にアポストロフィ（will-o'-the-wisp）", _set_word("will-o-the-wisp", "will-o'-the-wisp"), "will-o-the-wisp"),
+    ("form の1つの単語にアポストロフィ2つ（rock'n'roll）", _set_word("rocknroll", "rock'n'roll"), "rocknroll"),
+    ("form に æ（Encyclopædia）", _set_word("encyclopaedia", "Encyclopædia"), "encyclopaedia"),
+    ("form のアポストロフィの位置は検査しない（b'a'n'k。#10 の確認で人が見る）", _set_word("bank", "b'a'n'k"), "bank"),
     ("hi の訳に ZWJ・ZWNJ", _set_tr("hi", {"word": "क्\u200dष\u200cक", "gender": "m", "status": "legacy"}), "bank"),
     ("BMP の外の文字（サロゲートの組）", _set_sense("example_en", "The bank \U0001F3E6 opens at nine."), "bank"),
 ]
 
-# semantic_errors() が落とすべきもの。(名前, 書き換え, slug, 期待するエラー番号)
+# schema は通り、semantic_errors() が落とすべきもの。(名前, 書き換え, slug, 期待するエラー番号)
 SEMANTIC_INVALID = [
-    ("form の綴りが en と違う", _set_word("cafe", "Kaffee"), "cafe", "E11"),
-    ("form が NFD", _set_word("cafe", unicodedata.normalize("NFD", "café")), "cafe", "E12"),
+    ("form の綴りが en と違う", _set_word("facade", "Fassade"), "facade", "E11"),
+    ("form に互換文字 ſ（ſoup。NFKD なら soup）", _set_word("soup", "ſoup"), "soup", "E11"),
+    ("form に互換文字 ǅ（ǅungla。NFKD なら Dž）", _set_word("dzungla", "ǅungla"), "dzungla", "E11"),
+    ("form に NFD で分かれない ø（smørgåsbord）", _set_word("smorgasbord", "smørgåsbord"), "smorgasbord", "E11"),
+    ("form に NFD で分かれない ı（Diyarbakır）", _set_word("diyarbakir", "Diyarbakır"), "diyarbakir", "E11"),
+    ("gloss_en が NFD（form は NFD の結合文字を schema で通さないので gloss_en で試す）",
+     _set_sense("gloss_en", unicodedata.normalize("NFD", "A bank's façade")), "bank", "E12"),
     ("rep が無い意味を指す", lambda d: d.__setitem__("rep", 5), "bank", "E08"),
     ("ファイル名と slug が違う", lambda d: None, "banks", "E04"),
 ]
@@ -276,14 +324,27 @@ def check_docs_normalize() -> list[str]:
     return problems
 
 
-def read_expected() -> dict[str, list[tuple[str, str]]]:
-    expected: dict[str, list[tuple[str, str]]] = {}
+def read_expected() -> dict[str, list[tuple[str, str, str]]]:
+    expected: dict[str, list[tuple[str, str, str]]] = {}
     for line in EXPECTED_PATH.read_text(encoding="utf-8").splitlines():
         if not line or line.startswith("#"):
             continue
-        name, path, keyword = line.split("\t")
-        expected.setdefault(name, []).append((path, keyword))
+        name, path, keyword, location = line.split("\t")
+        expected.setdefault(name, []).append((path, keyword, location))
     return {k: sorted(v) for k, v in expected.items()}
+
+
+def check_form_key_matches_normalize() -> list[str]:
+    """E11 を通る文字は、8.2 の normalize() でも form_key() と同じ文字列になる（検索で en と同じに当たる）。"""
+    problems = []
+    for cp in range(0x00C0, 0x0250):
+        if cp in (0x00D7, 0x00F7):
+            continue
+        c = chr(cp)
+        k = form_key(c)
+        if k.isascii() and k.isalnum() and normalize(c) != k:
+            problems.append(f"{c!r}（U+{cp:04X}）: form_key は {k!r}、normalize は {normalize(c)!r}")
+    return problems
 
 
 def main() -> int:
@@ -313,8 +374,8 @@ def main() -> int:
             continue
         errors = _errors(validator, data)
         if errors:
-            for loc, kw in errors:
-                fail(f"{rel}: schema に合わない: {loc}: {kw}")
+            for loc, kw, sloc in errors:
+                fail(f"{rel}: schema に合わない: {loc}: {kw}（{sloc}）")
             continue
         if raw != canonicalize(data).encode("utf-8"):
             fail(f"{rel}: 書式が正規形でない")
@@ -331,7 +392,7 @@ def main() -> int:
     for name, mutate, slug in VALID_VARIANTS:
         d = copy.deepcopy(bank)
         mutate(d)
-        problems = [f"{loc}: {kw}" for loc, kw in _errors(validator, d)] + semantic_errors(d, slug)
+        problems = [f"{loc}: {kw}" for loc, kw, _ in _errors(validator, d)] + semantic_errors(d, slug)
         if problems:
             fail(f"書き換えた形「{name}」が通らない: {problems}")
         else:
@@ -339,8 +400,11 @@ def main() -> int:
     for name, mutate, slug, code in SEMANTIC_INVALID:
         d = copy.deepcopy(bank)
         mutate(d)
+        schema_errs = _errors(validator, d)
         sem = semantic_errors(d, slug)
-        if not any(m.startswith(code) for m in sem):
+        if schema_errs:
+            fail(f"「{name}」が schema で落ちた（{code} の例にならない）: {schema_errs}")
+        elif not any(m.startswith(code) for m in sem):
             fail(f"「{name}」で {code} が出ない（出たもの: {sem}）")
         else:
             print(f"ok   「{name}」は {code}（期待どおり）")
@@ -365,7 +429,7 @@ def main() -> int:
         elif got != want:
             fail(f"{rel}: エラーが期待と違う: 出たもの {got} / 期待 {want}")
         else:
-            print(f"ok   {rel}: 期待どおり合わない: " + "、".join(f"{loc} {kw}" for loc, kw in got))
+            print(f"ok   {rel}: 期待どおり合わない: " + "、".join(f"{loc} {kw}（{sloc}）" for loc, kw, sloc in got))
 
     # NFC: NFD に崩した america.json は schema に合っても正規形にならない
     raw = (EXAMPLES_DIR / "america.json").read_text(encoding="utf-8")
@@ -379,6 +443,13 @@ def main() -> int:
         fail("NFD の america.json で E12 が出ない")
     else:
         print("ok   NFD にした america.json は正規形でなく（canonicalize が NFC に直す）、E12 になる")
+
+    # E11 と 8.2 の正規化
+    fk_problems = check_form_key_matches_normalize()
+    for m in fk_problems:
+        fail(f"E11 を通る文字の 8.2 の正規化が違う: {m}")
+    if not fk_problems:
+        print("ok   E11 を通る文字（U+00C0〜U+024F）は 8.2 の正規化でも同じ文字列になる")
 
     # 文書
     doc_problems = check_docs_examples(valid_files) + check_docs_normalize()
