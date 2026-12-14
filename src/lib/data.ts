@@ -14,29 +14,48 @@ export function wordsDir(): string {
   return join(process.cwd(), "data", "words");
 }
 
-/** 全部の語の slug（ASCII のバイト順） */
+/**
+ * 全部の語の slug（ASCII のバイト順。ファイル名でなく slug で並べる）。
+ * words の中に語ファイルでない物（{slug の先頭1文字}/{slug}.json の形でない物・slug が 2章の形に合わない物・.json でない物・
+ * words の直下のファイル・シンボリックリンク）があれば投げる（docs/data-model.md 10章の 87.）。黙って飛ばすと語ページが欠けても気づかない。
+ */
 export function listSlugs(dir: string = wordsDir()): string[] {
   const slugs: string[] = [];
+  const bad = (rel: string, why: string): never => {
+    throw new Error(`語ファイルでない物が ${join(dir, rel)} にある: ${why}`);
+  };
   for (const sub of readdirSync(dir, { withFileTypes: true })) {
-    if (!sub.isDirectory()) continue;
+    if (sub.isSymbolicLink()) bad(sub.name, "シンボリックリンクは置けない");
+    if (!sub.isDirectory()) bad(sub.name, "words の直下にはディレクトリだけを置く");
     for (const f of readdirSync(join(dir, sub.name), { withFileTypes: true })) {
-      if (f.isFile() && f.name.endsWith(".json")) slugs.push(f.name.slice(0, -".json".length));
+      const rel = join(sub.name, f.name);
+      if (f.isSymbolicLink()) bad(rel, "シンボリックリンクは置けない");
+      if (!f.isFile() || !f.name.endsWith(".json")) bad(rel, "ディレクトリの中には .json のファイルだけを置く");
+      const slug = f.name.slice(0, -".json".length);
+      if (!SLUG_PATTERN.test(slug)) bad(rel, `slug ${JSON.stringify(slug)} が ${SLUG_PATTERN.source} に合わない`);
+      if (slug[0] !== sub.name) bad(rel, `slug ${slug} の語ファイルは ${slug[0]}/${slug}.json に置く`);
+      slugs.push(slug);
     }
   }
   return slugs.sort((a, b) => (a < b ? -1 : a > b ? 1 : 0));
 }
 
-/** 語ファイルを丸ごと読む。slug が 2章の形に合わない、またはファイルが無ければ null */
+/** 語ファイルを丸ごと読む。slug が 2章の形に合わない、またはファイルが無ければ null。JSON として読めなければパスを書いて投げる */
 export function readWord(slug: string, dir: string = wordsDir()): Word | null {
   if (!SLUG_PATTERN.test(slug)) return null;
+  const path = join(dir, slug[0], `${slug}.json`);
   let text: string;
   try {
-    text = readFileSync(join(dir, slug[0], `${slug}.json`), "utf8");
+    text = readFileSync(path, "utf8");
   } catch (e) {
     if ((e as NodeJS.ErrnoException).code === "ENOENT") return null;
     throw e;
   }
-  return JSON.parse(text) as Word;
+  try {
+    return JSON.parse(text) as Word;
+  } catch (e) {
+    throw new Error(`語ファイル ${path} を JSON として読めない: ${(e as Error).message}`, { cause: e });
+  }
 }
 
 /** 代表の意味 */

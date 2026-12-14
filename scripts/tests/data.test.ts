@@ -1,4 +1,4 @@
-// src/lib/data.ts（語ファイルをビルドのときに読む部品。docs/data-model.md 2章・10章の 1.・76.）と src/app/sitemap.ts（78.）のテスト。
+// src/lib/data.ts（語ファイルをビルドのときに読む部品。docs/data-model.md 2章・10章の 1.・76.・87.）と src/app/sitemap.ts（78.）のテスト。
 // 本物の data/words は数を決め打ちしない（語を足すたびにテストを直さないため）。別の方法で数えた数と比べる。
 // { todo } のテストは、実装が仕様と違うところ。実装を直したら todo を外す。
 
@@ -78,41 +78,28 @@ describe("listSlugs", () => {
     );
   });
 
-  it("DA-03 .json でないファイル・words の直下のファイル・シンボリックリンクは slug にしない（投げてもよい）", (t) => {
-    const d = exampleWords(t);
-    put(d, "b/notes.txt", "x");
-    put(d, "README.json", VALID);
-    symlinkSync(join(d, "b", "bank.json"), join(d, "b", "banana.json"));
-    let got: string[];
-    try {
-      got = listSlugs(d);
-    } catch {
-      return; // ビルドを止める実装も正しい
+  it("DA-03 .json でないファイル・words の直下のファイル・シンボリックリンク・ディレクトリは投げる（文にその物のパス。10章の 87.）", (t) => {
+    const cases: [string, (d: string) => void][] = [
+      ["b/notes.txt", (d) => put(d, "b/notes.txt", "x")],
+      ["README.json", (d) => put(d, "README.json", VALID)],
+      ["b/banana.json", (d) => symlinkSync(join(d, "b", "bank.json"), join(d, "b", "banana.json"))],
+      ["b/bark.json", (d) => mkdirSync(join(d, "b", "bark.json"))],
+      ["z", (d) => symlinkSync(join(d, "b"), join(d, "z"))],
+    ];
+    for (const [rel, make] of cases) {
+      const d = exampleWords(t);
+      make(d);
+      assert.throws(() => listSlugs(d), (e: Error) => e.message.includes(join(d, rel)), rel);
     }
-    assert.deepEqual(got, EXAMPLE_NAMES);
   });
 
-  it(
-    "DA-03 違う場所（x/bank.json）・大文字の名前（b/Bank.json）は slug にしないか、投げる（返す slug は全部 readWord で読め、重ならない）",
-    { todo: "F12: listSlugs() が場所と slug の形を確かめず、読めない slug や重なった slug を generateStaticParams() に渡す" },
-    (t) => {
-      for (const rel of ["x/bank.json", "b/Bank.json", "y/xenon.json"]) {
-        const d = exampleWords(t);
-        put(d, rel, VALID);
-        let got: string[];
-        try {
-          got = listSlugs(d);
-        } catch {
-          continue;
-        }
-        assert.equal(new Set(got).size, got.length, `${rel}: 重ならない`);
-        for (const s of got) {
-          assert.ok(SLUG_PATTERN.test(s), `${rel}: ${s} は slug の形`);
-          assert.notEqual(readWord(s, d), null, `${rel}: ${s} を readWord で読める`);
-        }
-      }
-    },
-  );
+  it("DA-03 違う場所（x/bank.json）・大文字の名前（b/Bark.json）・slug の形でない名前は投げる（重なった slug や読めない slug を返さない）", (t) => {
+    for (const rel of ["x/bank.json", "b/Bark.json", "y/xenon.json", "b/bank-.json", "i/ice cream.json", "b/.json"]) {
+      const d = exampleWords(t);
+      put(d, rel, VALID);
+      assert.throws(() => listSlugs(d), (e: Error) => e.message.includes(join(d, rel)), rel);
+    }
+  });
 });
 
 describe("readWord", () => {
@@ -185,7 +172,6 @@ describe("readWord", () => {
 
   it(
     "DA-06 JSON として読めないときの文に語ファイルのパスが入る",
-    { todo: "F12: readWord() は JSON.parse の SyntaxError をそのまま投げ、ビルドのエラーにどの語ファイルかが出ない" },
     (t) => {
       const d = exampleWords(t);
       put(d, "b/broken.json", "{");
