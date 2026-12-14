@@ -510,7 +510,7 @@ describe("build-data.ts", { concurrency: 6 }, () => {
     assert.ok(readFileSync(a.manifest).equals(readFileSync(b.manifest)));
   });
 
-  it("manifest のパスがディレクトリなら終了コード 2 で1行だけ出し、古い索引は消さない", async (t) => {
+  it("manifest のパスがディレクトリなら終了コード 2 で1行だけ出し、新しい索引は書き終えていて、古い索引は消さない", async (t) => {
     const s = setup(t);
     mkdirSync(s.manifest);
     writeFileSync(join(s.out, "index.0123456789.json"), "old");
@@ -521,16 +521,21 @@ describe("build-data.ts", { concurrency: 6 }, () => {
     assert.equal(lines.length, 1, msg(r));
     assert.match(lines[0], /^build-data: ファイルを読み書きできない（.+）。止める。$/);
     assert.ok(existsSync(join(s.out, "index.0123456789.json")), "古い索引は残る");
+    // 書く順序（索引 → manifest）の確かめ: manifest で落ちたとき、新しい索引はもう書いてある
+    assert.equal(indexFiles(s.out).filter((n) => n !== "index.0123456789.json").length, 1, "新しい索引はもう書いてある");
     assert.ok(lstatSync(s.manifest).isDirectory());
     assert.deepEqual(readdirSync(s.gen).filter((n) => n.endsWith(".tmp")), [], "一時ファイルを残さない");
   });
 
-  it("書き出し先に書けない（EACCES）と終了コード 2 で1行", async (t) => {
+  it("書き出し先に書けない（EACCES）と終了コード 2 で1行で、manifest は前のまま", async (t) => {
     if (process.getuid?.() === 0) {
       t.skip("root では権限の検査が効かないので飛ばす");
       return;
     }
     const s = setup(t);
+    assert.equal((await run(s)).code, 0);
+    const manifestBefore = readFileSync(s.manifest);
+    putWord(s.words, word("apple")); // 索引の中身を変える（書けなければ新しい索引を指す manifest になってしまう）
     chmodSync(s.out, 0o555);
     let r: RunResult;
     try {
@@ -541,6 +546,9 @@ describe("build-data.ts", { concurrency: 6 }, () => {
     assert.equal(r.code, 2, msg(r));
     assert.equal(r.stderr.trimEnd().split("\n").length, 1, msg(r));
     assert.match(r.stderr, /^build-data: ファイルを読み書きできない（.*EACCES/);
+    // 書く順序（索引 → manifest）の確かめ: 索引で落ちたとき、manifest はまだ書き換えていない
+    assert.ok(readFileSync(s.manifest).equals(manifestBefore), "manifest は前のまま");
+    assert.deepEqual(readdirSync(s.gen), ["data-manifest.ts"], "manifest のディレクトリに一時ファイルを残さない");
   });
 
   it("同じ書き出し先に4つ同時に数回動かしても全部 0 で、索引は1つ、manifest はそれを指す", async (t) => {
