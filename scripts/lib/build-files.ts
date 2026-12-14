@@ -74,6 +74,11 @@ export type RemoveOldIndexesHooks = {
 /** removed: 消した古い索引の数。skipped: manifest がこの実行の索引を指していなかったので、1つも消さなかった */
 export type RemoveOldIndexesResult = { removed: number; skipped: boolean };
 
+/** build-data.ts の出力の「消した古い索引 N」。skipped なら後ろに消さなかったわけを書く（docs/data-model.md 8.1） */
+export function formatRemoved(r: RemoveOldIndexesResult): string {
+  return `消した古い索引 ${r.removed}${r.skipped ? "（manifest が別の実行の書いた中身に変わっていたので消さなかった）" : ""}`;
+}
+
 /**
  * outDir の中の、名前が INDEX_FILE_PATTERN に合う普通のファイルのうち keepName でないもの（古い索引）を消す。
  * シンボリックリンクとほかのファイルには触らない。もう無くなっていたファイル（ENOENT）は無視する。

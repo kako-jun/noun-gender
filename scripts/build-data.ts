@@ -15,7 +15,7 @@
 
 import { appendFileSync, lstatSync, mkdirSync, readdirSync, statSync, unlinkSync } from "node:fs";
 import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
-import { ignoreENOENT, isSystemError, removeOldIndexes, writeAtomic } from "./lib/build-files.ts";
+import { formatRemoved, ignoreENOENT, isSystemError, removeOldIndexes, writeAtomic } from "./lib/build-files.ts";
 import {
   TEMP_FILE_PATTERN,
   brotliSize,
@@ -147,7 +147,7 @@ function main(): void {
   // 名前が index.{10桁の16進}.json の古いファイルだけを消す（シンボリックリンクとほかのファイルには触らない）。
   // 同時に動いている別の実行が先に消したもの（ENOENT）は無視する。消す前に manifest を読み直し、
   // 別の実行が書き換えていたら（違うデータで同時に動いたとき）その実行の索引を消さないよう1つも消さない
-  const { removed, skipped } = removeOldIndexes(args.out, fileName, args.manifest, manifestBytes);
+  const removal = removeOldIndexes(args.out, fileName, args.manifest, manifestBytes);
   const elapsed = performance.now() - started;
 
   const rows = index.rows.length;
@@ -157,7 +157,7 @@ function main(): void {
     `索引 ${show(join(args.out, fileName))}`,
     `  行数 ${rows}（語 ${checked.words.length}）`,
     `  大きさ ${bytes.length} バイト（${kib(bytes.length)} KiB）、gzip ${gzip} バイト（${kib(gzip)} KiB）`,
-    `  build-data の時間 ${(elapsed / 1000).toFixed(2)} 秒、書いたファイル ${written}（索引と manifest のうち中身が変わったもの）、消した古い索引 ${removed}${skipped ? "（manifest が別の実行の書いた中身に変わっていたので消さなかった）" : ""}`,
+    `  build-data の時間 ${(elapsed / 1000).toFixed(2)} 秒、書いたファイル ${written}（索引と manifest のうち中身が変わったもの）、${formatRemoved(removal)}`,
     `manifest ${show(args.manifest)}`,
   ];
   process.stdout.write(lines.join("\n") + "\n");

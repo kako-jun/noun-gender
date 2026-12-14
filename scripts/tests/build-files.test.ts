@@ -8,7 +8,7 @@ import type { TestContext } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, symlinkSync, unlinkSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
-import { ignoreENOENT, isSystemError, removeOldIndexes, writeAtomic } from "../lib/build-files.ts";
+import { formatRemoved, ignoreENOENT, isSystemError, removeOldIndexes, writeAtomic } from "../lib/build-files.ts";
 import { TEMP_FILE_PATTERN, manifestSource } from "../lib/build-index.ts";
 import { tmpDir } from "./helpers.ts";
 
@@ -55,6 +55,15 @@ test("isSystemError は code が文字列の Error だけ", () => {
   assert.equal(isSystemError(Object.assign(new Error("x"), { code: "ENOENT" })), true);
   assert.equal(isSystemError(new Error("x")), false);
   assert.equal(isSystemError({ code: "ENOENT" }), false);
+});
+
+test("formatRemoved は消した数を書き、消さなかったとき（skipped）だけ後ろにわけを書く", () => {
+  assert.equal(formatRemoved({ removed: 2, skipped: false }), "消した古い索引 2");
+  assert.equal(formatRemoved({ removed: 0, skipped: false }), "消した古い索引 0");
+  assert.equal(
+    formatRemoved({ removed: 0, skipped: true }),
+    "消した古い索引 0（manifest が別の実行の書いた中身に変わっていたので消さなかった）",
+  );
 });
 
 describe("removeOldIndexes", () => {
