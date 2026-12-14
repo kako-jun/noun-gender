@@ -163,6 +163,12 @@ describe("removeOldIndexes", () => {
 
   it("普通のファイルだと確かめてから消すまでの間に別の実行が消したファイルは、消した数に入れない", (t) => {
     const s = setup(t);
+    // 索引の名前の形をしたシンボリックリンクとディレクトリ。beforeUnlink は普通のファイルの確認のあとにだけ呼ぶので、この2つでは呼ばない
+    // （フックを確認の前に動かす変更は、フックの中の isFile() の確認だけでは見つからない。PR 5 のテスト設計の F16）
+    const link = join(s.out, "index.dddddddddd.json");
+    const dir = join(s.out, "index.eeeeeeeeee.json");
+    symlinkSync(join(s.d, "data-manifest.ts"), link);
+    mkdirSync(dir);
     const seen: string[] = [];
     const r = removeOldIndexes(s.out, NEW, s.manifest, s.bytes, {
       beforeUnlink: (p) => {
@@ -171,9 +177,11 @@ describe("removeOldIndexes", () => {
         if (p === join(s.out, OLD1)) unlinkSync(p); // 別の実行が先に消した（この実行の unlink は ENOENT）
       },
     });
-    assert.deepEqual(seen.sort(), [join(s.out, OLD1), join(s.out, OLD2)].sort(), "古い索引ごとに1回呼ぶ");
+    assert.deepEqual(seen.sort(), [join(s.out, OLD1), join(s.out, OLD2)].sort(), "古い索引（普通のファイル）ごとに1回だけ呼ぶ");
     assert.deepEqual(r, { removed: 1, skipped: false }, "この実行が消した OLD2 だけを数える");
-    assert.deepEqual(readdirSync(s.out), [NEW]);
+    assert.deepEqual(readdirSync(s.out).sort(), [NEW, "index.dddddddddd.json", "index.eeeeeeeeee.json"].sort());
+    assert.ok(lstatSync(link).isSymbolicLink());
+    assert.ok(lstatSync(dir).isDirectory());
   });
 });
 
