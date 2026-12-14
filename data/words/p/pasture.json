@@ -1,0 +1,56 @@
+{
+  "en": "pasture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Land covered with grass suitable for grazing animals",
+      "example_en": "The green pasture land supported healthy cattle grazing throughout summer.",
+      "tr": {
+        "fr": {
+          "word": "pâturage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weide",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pasto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pascolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pastagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пастбище",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرعى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चारागाह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

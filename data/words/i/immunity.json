@@ -1,0 +1,56 @@
+{
+  "en": "immunity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ability of an organism to resist a particular infection or toxin by the action of specific antibodies",
+      "example_en": "Natural immunity develops gradually after recovering from certain infectious diseases, providing long-term protection against future illness.",
+      "tr": {
+        "fr": {
+          "word": "immunité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Immunität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inmunidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "immunità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "imunidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "иммунитет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مناعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिरक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

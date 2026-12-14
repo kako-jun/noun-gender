@@ -1,0 +1,56 @@
+{
+  "en": "district",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of a country or city having specific characteristics or administrative boundaries",
+      "example_en": "The historic district preserved architectural heritage buildings carefully forever for future generations.",
+      "tr": {
+        "fr": {
+          "word": "quartier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bezirk",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "distrito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "distretto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "distrito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "район",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقاطعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जिला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

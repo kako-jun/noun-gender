@@ -1,0 +1,58 @@
+{
+  "en": "scholar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A specialist in a particular branch of study, especially the humanities",
+      "example_en": "The renowned scholar was a specialist in particular branch of study publishing research.",
+      "tr": {
+        "fr": {
+          "word": "érudit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gelehrter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "erudito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "studioso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "erudito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "учёный",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عالم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विद्वान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a learned or erudite person"
+  ],
+  "retired": []
+}

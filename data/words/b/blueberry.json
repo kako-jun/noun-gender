@@ -1,0 +1,56 @@
+{
+  "en": "blueberry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small sweet blue-black edible berry growing in clusters on North American shrubs",
+      "example_en": "The fresh organic blueberry tastes sweet and provides excellent antioxidants for health.",
+      "tr": {
+        "fr": {
+          "word": "myrtille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heidelbeere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arándano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mirtillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mirtilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "черника",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توت أزرق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्लूबेरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

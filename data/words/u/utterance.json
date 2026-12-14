@@ -1,0 +1,55 @@
+{
+  "en": "utterance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Spoken word",
+      "tr": {
+        "fr": {
+          "word": "énoncé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Äußerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "expresión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "espressione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "declaração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "высказывание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कथन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

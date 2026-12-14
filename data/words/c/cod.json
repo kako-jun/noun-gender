@@ -1,0 +1,55 @@
+{
+  "en": "cod",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Type of fish",
+      "tr": {
+        "fr": {
+          "word": "morue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kabeljau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bacalao",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "merluzzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bacalhau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "треска",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سمك القد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कॉड मछली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

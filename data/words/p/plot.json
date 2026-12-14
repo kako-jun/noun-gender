@@ -1,0 +1,58 @@
+{
+  "en": "plot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small piece of ground marked out for a purpose",
+      "example_en": "The vegetable plot was a small piece of ground marked out for growing fresh produce.",
+      "tr": {
+        "fr": {
+          "word": "parcelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grundstück",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parcela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "appezzamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "участок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطعة أرض",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूखंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the main events of a story forming a narrative"
+  ],
+  "retired": []
+}

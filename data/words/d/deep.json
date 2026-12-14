@@ -1,0 +1,58 @@
+{
+  "en": "deep",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sea or ocean",
+      "example_en": "The ocean deep contains many mysterious underwater creatures still unknown to science.",
+      "tr": {
+        "fr": {
+          "word": "profondeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tiefe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "profundidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "profondità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "profundeza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "глубина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गहराई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a vast extent or profound part of something"
+  ],
+  "retired": []
+}

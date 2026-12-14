@@ -1,0 +1,55 @@
+{
+  "en": "tomb",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Burial place",
+      "tr": {
+        "fr": {
+          "word": "tombe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grab",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tumba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tomba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "túmulo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гробница",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कब्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

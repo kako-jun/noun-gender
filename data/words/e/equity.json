@@ -1,0 +1,58 @@
+{
+  "en": "equity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being fair and impartial",
+      "example_en": "Home equity increased substantially over the past decade in metropolitan areas nationwide.",
+      "tr": {
+        "fr": {
+          "word": "équité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gerechtigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "equidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "equità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "patrimônio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "справедливость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عدالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इक्विटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the value of the shares issued by a company"
+  ],
+  "retired": []
+}

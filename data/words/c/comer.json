@@ -1,0 +1,57 @@
+{
+  "en": "comer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who arrives somewhere",
+      "tr": {
+        "fr": {
+          "word": "arrivant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ankömmling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recién llegado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nuovo arrivato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chegante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прибывший",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قادم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आने वाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing likely to be a success"
+  ],
+  "retired": []
+}

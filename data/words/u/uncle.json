@@ -1,0 +1,56 @@
+{
+  "en": "uncle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Brother of parent",
+      "example_en": "Her uncle, her father's brother of parent, taught her how to fish.",
+      "tr": {
+        "fr": {
+          "word": "oncle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Onkel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tío",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дядя",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चाचा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

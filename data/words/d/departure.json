@@ -1,0 +1,58 @@
+{
+  "en": "departure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of leaving a place",
+      "example_en": "The flight departure was significantly delayed by bad weather conditions at airport.",
+      "tr": {
+        "fr": {
+          "word": "départ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abfahrt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "partida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "partenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "partida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отъезд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مغادرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रस्थान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a deviation from an accepted or usual course of action"
+  ],
+  "retired": []
+}

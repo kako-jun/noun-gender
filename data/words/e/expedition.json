@@ -1,0 +1,56 @@
+{
+  "en": "expedition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A journey or voyage undertaken by a group of people with a particular purpose, especially that of exploration, scientific research, or war",
+      "example_en": "The Arctic expedition discovered ancient ice formations and previously unknown geological features.",
+      "tr": {
+        "fr": {
+          "word": "expédition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Expedition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "expedición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spedizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "expedição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экспедиция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بعثة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभियान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

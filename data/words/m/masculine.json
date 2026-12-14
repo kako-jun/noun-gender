@@ -1,0 +1,58 @@
+{
+  "en": "masculine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality or characteristic regarded as typical of or appropriate to men",
+      "example_en": "Traditional masculine roles evolved significantly with changing social expectations and gender equality movements.",
+      "tr": {
+        "fr": {
+          "word": "masculin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Maskulinum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "masculino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maschile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "masculino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мужской род",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مذكر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुल्लिंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "male attributes"
+  ],
+  "retired": []
+}

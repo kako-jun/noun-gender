@@ -1,0 +1,58 @@
+{
+  "en": "squeeze",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of pressing something with one's fingers or arms, typically to extract liquid or compress it",
+      "example_en": "The firm handshake squeeze conveyed confidence and sincerity during the important business meeting introduction.",
+      "tr": {
+        "fr": {
+          "word": "pression",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Druck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apretón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stretta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aperto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сжатие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عصرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निचोड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a strong financial demand or pressure"
+  ],
+  "retired": []
+}

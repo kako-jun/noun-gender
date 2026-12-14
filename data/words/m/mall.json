@@ -1,0 +1,56 @@
+{
+  "en": "mall",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large building or series of buildings containing stores and restaurants",
+      "example_en": "The enormous busy shopping mall attracted thousands of eager shoppers during the hectic holiday shopping season.",
+      "tr": {
+        "fr": {
+          "word": "centre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einkaufszentrum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "centro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "centro commerciale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "shopping",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "торговый центр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مركز تجاري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मॉल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

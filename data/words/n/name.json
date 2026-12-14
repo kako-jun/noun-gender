@@ -1,0 +1,56 @@
+{
+  "en": "name",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A word or set of words by which a person or thing is known or designated",
+      "example_en": "His famous name in the industry opened many doors throughout his entire career.",
+      "tr": {
+        "fr": {
+          "word": "nom",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Name",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nombre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nome",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nome",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "имя",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اسم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

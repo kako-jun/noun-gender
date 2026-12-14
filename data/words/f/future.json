@@ -1,0 +1,58 @@
+{
+  "en": "future",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time or a period of time following the moment of speaking or writing",
+      "example_en": "A bright future awaited the graduating students with endless opportunities and possibilities ahead.",
+      "tr": {
+        "fr": {
+          "word": "avenir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zukunft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "futuro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "futuro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "futuro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "будущее",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستقبل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भविष्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "events that will or are likely to happen in time to come"
+  ],
+  "retired": []
+}

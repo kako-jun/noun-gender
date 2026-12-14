@@ -1,0 +1,56 @@
+{
+  "en": "sofa",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long upholstered seat with a back and arms, for two or more people",
+      "example_en": "The leather sofa in the living room seats six people comfortably for movie nights.",
+      "tr": {
+        "fr": {
+          "word": "canapé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sofa",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sofá",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "divano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sofá",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "диван",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أريكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सोफ़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

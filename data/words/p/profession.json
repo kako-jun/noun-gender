@@ -1,0 +1,56 @@
+{
+  "en": "profession",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A paid occupation requiring specialized training and formal qualifications in a particular field",
+      "example_en": "The medical profession was a paid occupation requiring specialized training and formal qualifications extensively.",
+      "tr": {
+        "fr": {
+          "word": "profession",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beruf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "profesión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "professione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "profissão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "профессия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेशा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

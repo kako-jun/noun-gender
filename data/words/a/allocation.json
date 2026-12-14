@@ -1,0 +1,58 @@
+{
+  "en": "allocation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of distributing or apportioning something",
+      "example_en": "The budget allocation for public education increased by fifteen percent in the new fiscal year.",
+      "tr": {
+        "fr": {
+          "word": "allocation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zuteilung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asignación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "allocazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alocação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "распределение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تخصيص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवंटन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an amount or share allocated"
+  ],
+  "retired": []
+}

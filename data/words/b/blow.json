@@ -1,0 +1,58 @@
+{
+  "en": "blow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A powerful stroke with a hand, weapon, or hard object",
+      "example_en": "The devastating blow to his confidence made him question his abilities and goals.",
+      "tr": {
+        "fr": {
+          "word": "coup",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "golpe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colpo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "golpe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "удар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضربة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रहार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden shock or disappointment"
+  ],
+  "retired": []
+}

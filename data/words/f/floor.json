@@ -1,0 +1,56 @@
+{
+  "en": "floor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The lower surface of a room, on which one may walk",
+      "example_en": "The polished wooden floor creaked softly under footsteps in the historic old house.",
+      "tr": {
+        "fr": {
+          "word": "sol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Boden",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "piso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pavimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرضية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फर्श",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

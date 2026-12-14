@@ -1,0 +1,58 @@
+{
+  "en": "country",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A nation with its own government occupying a particular territory",
+      "example_en": "The mountainous country attracted adventurous tourists seeking exciting outdoor activities year round.",
+      "tr": {
+        "fr": {
+          "word": "pays",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Land",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "país",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "paese",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "país",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "страна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بلد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "देश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "rural areas outside towns"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "biochemistry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of science concerned with the chemical processes within and relating to living organisms",
+      "example_en": "Advanced biochemistry courses explore complex molecular processes occurring within living cells.",
+      "tr": {
+        "fr": {
+          "word": "biochimie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Biochemie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bioquímica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "biochimica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bioquímica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "биохимия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كيمياء حيوية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जैव रसायन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

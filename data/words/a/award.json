@@ -1,0 +1,58 @@
+{
+  "en": "award",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A prize or other mark of recognition given in honor of an achievement",
+      "example_en": "The prestigious award recognizes outstanding contributions to medical research and patient care excellence.",
+      "tr": {
+        "fr": {
+          "word": "prix",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auszeichnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "premio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "premio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prêmio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "награда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جائزة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुरस्कार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of giving or granting"
+  ],
+  "retired": []
+}

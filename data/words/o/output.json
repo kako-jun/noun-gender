@@ -1,0 +1,58 @@
+{
+  "en": "output",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The amount of something produced by a person or machine",
+      "example_en": "The factory output increased dramatically with modern automation technology implementation successfully.",
+      "tr": {
+        "fr": {
+          "word": "production",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausstoß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "producción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "produzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "produção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выпуск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنتاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्पादन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the power delivered by a device"
+  ],
+  "retired": []
+}

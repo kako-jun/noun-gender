@@ -1,0 +1,55 @@
+{
+  "en": "wheel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Circular object",
+      "tr": {
+        "fr": {
+          "word": "roue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rad",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rueda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ruota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "roda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "колесо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عجلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहिया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "possession",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of having, owning, or controlling something",
+      "example_en": "Material possession cannot guarantee happiness or fulfillment in life according to research.",
+      "tr": {
+        "fr": {
+          "word": "possession",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Besitz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "posesión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "possesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "posse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "владение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملكية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संपत्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "visible power or control over something",
+    "an item owned"
+  ],
+  "retired": []
+}

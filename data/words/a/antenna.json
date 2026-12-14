@@ -1,0 +1,56 @@
+{
+  "en": "antenna",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rod, wire, or other device used to transmit or receive radio or television signals",
+      "example_en": "Engineers positioned the satellite antenna precisely to improve signal reception and ensure reliable communication with ground stations.",
+      "tr": {
+        "fr": {
+          "word": "antenne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Antenne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "antena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "antenna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "antena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "антенна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هوائي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एंटीना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

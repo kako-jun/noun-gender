@@ -1,0 +1,55 @@
+{
+  "en": "tulip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Spring flower",
+      "tr": {
+        "fr": {
+          "word": "tulipe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tulpe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tulipán",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tulipano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tulipa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тюльпан",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زنبق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ट्यूलिप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

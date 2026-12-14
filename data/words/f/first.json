@@ -1,0 +1,58 @@
+{
+  "en": "first",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Coming before all others in time or order",
+      "example_en": "The crucial first impression during the job interview determined the hiring outcome completely.",
+      "tr": {
+        "fr": {
+          "word": "premier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erste",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "primero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "primo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "primeiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "первый",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the beginning"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "prawn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A marine crustacean resembling a large shrimp, valued as food in many cuisines",
+      "example_en": "The grilled prawn was a marine crustacean resembling a large shrimp and valued greatly.",
+      "tr": {
+        "fr": {
+          "word": "crevette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Garnele",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "langostino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gambero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "camarão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "креветка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جمبري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झींगा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "alien",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A being from another world",
+      "example_en": "The science fiction novel featured an intelligent alien from a distant galaxy visiting Earth.",
+      "tr": {
+        "fr": {
+          "word": "extraterrestre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Außerirdischer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alienígena",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alieno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alienígena",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инопланетянин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كائن فضائي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विदेशी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a foreigner, especially one who is not a naturalized citizen of the country"
+  ],
+  "retired": []
+}

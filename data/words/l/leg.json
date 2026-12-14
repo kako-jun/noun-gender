@@ -1,0 +1,56 @@
+{
+  "en": "leg",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Each of the limbs on which a person or animal walks and stands",
+      "example_en": "The severely broken leg from the skiing accident required a heavy cast and crutches for mobility.",
+      "tr": {
+        "fr": {
+          "word": "jambe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bein",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pierna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gamba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нога",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ساق",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

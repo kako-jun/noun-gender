@@ -1,0 +1,56 @@
+{
+  "en": "quarrel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An angry argument or disagreement, typically between people who are usually on good terms",
+      "example_en": "The neighbors resolved their property quarrel through mediation rather than expensive litigation.",
+      "tr": {
+        "fr": {
+          "word": "querelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Streit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pelea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "briga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ссора",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شجار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झगड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "soviet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An elected local, district, or national council in the former USSR",
+      "example_en": "The local soviet governed community affairs during the revolutionary period with varying degrees of success.",
+      "tr": {
+        "fr": {
+          "word": "soviet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sowjet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "soviet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soviet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "soviete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "совет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سوفييت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सोवियत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a revolutionary council of workers or peasants"
+  ],
+  "retired": []
+}

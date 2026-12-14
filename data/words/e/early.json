@@ -1,0 +1,58 @@
+{
+  "en": "early",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A period or stage of development near the beginning",
+      "example_en": "Early morning provided peaceful productive hours for focused work before distractions.",
+      "tr": {
+        "fr": {
+          "word": "début",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frühe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comienzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "início",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "раннее утро",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بداية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रारंभ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the first part of a period of time"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "athlete",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is proficient in sports and other forms of physical exercise",
+      "example_en": "The professional athlete trains rigorously for several hours every single day throughout the year.",
+      "tr": {
+        "fr": {
+          "word": "athlète",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Athlet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "atleta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "atleta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atleta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спортсмен",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رياضي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खिलाड़ी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

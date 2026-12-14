@@ -1,0 +1,56 @@
+{
+  "en": "promise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A declaration or assurance that one will do something or that something will happen",
+      "example_en": "The wedding promise was a declaration that one will do something binding couple forever.",
+      "tr": {
+        "fr": {
+          "word": "promesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Versprechen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "promesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "promessa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "promessa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обещание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وعد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वादा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

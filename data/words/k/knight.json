@@ -1,0 +1,58 @@
+{
+  "en": "knight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A man who served his sovereign or lord as a mounted soldier in armor in medieval times",
+      "example_en": "The chivalrous knight protected villagers from dangerous bandits and invaders throughout the countryside.",
+      "tr": {
+        "fr": {
+          "word": "chevalier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ritter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caballero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cavaliere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cavaleiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рыцарь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فارس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाइट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a man awarded a non-hereditary title"
+  ],
+  "retired": []
+}

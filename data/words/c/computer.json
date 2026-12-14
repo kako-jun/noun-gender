@@ -1,0 +1,55 @@
+{
+  "en": "computer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Machine",
+      "tr": {
+        "fr": {
+          "word": "ordinateur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Computer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "computadora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "computer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "computador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "компьютер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حاسوب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंप्यूटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

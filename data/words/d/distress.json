@@ -1,0 +1,58 @@
+{
+  "en": "distress",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Extreme anxiety, sorrow, or pain",
+      "example_en": "Emotional distress required professional therapeutic support for healing after the trauma.",
+      "tr": {
+        "fr": {
+          "word": "détresse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Not",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "angustia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "angoscia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "angústia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "беда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضيق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संकट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "suffering caused by lack of money or necessities"
+  ],
+  "retired": []
+}

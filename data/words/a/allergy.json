@@ -1,0 +1,56 @@
+{
+  "en": "allergy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A damaging immune response by the body to a substance to which it has become hypersensitive",
+      "example_en": "Her severe allergy to shellfish requires her to carry emergency medication at all times.",
+      "tr": {
+        "fr": {
+          "word": "allergie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Allergie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alergia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "allergia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alergia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аллергия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حساسية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एलर्जी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

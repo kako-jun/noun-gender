@@ -1,0 +1,58 @@
+{
+  "en": "severity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fact or condition of being severe",
+      "example_en": "The medical staff assessed the severity of each patient's injuries before prioritizing emergency treatment procedures.",
+      "tr": {
+        "fr": {
+          "word": "sévérité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "severidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "severità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "severidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "суровость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तीव्रता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "harshness or seriousness"
+  ],
+  "retired": []
+}

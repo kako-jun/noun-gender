@@ -1,0 +1,58 @@
+{
+  "en": "goods",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Merchandise or possessions",
+      "example_en": "The stolen goods were recovered by police detectives and returned to their rightful owners after extensive investigation work.",
+      "tr": {
+        "fr": {
+          "word": "marchandises",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Waren",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bienes",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "merce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mercadorias",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "товары",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بضائع",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "movable property or wares"
+  ],
+  "retired": []
+}

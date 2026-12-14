@@ -1,0 +1,58 @@
+{
+  "en": "strain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A force tending to pull or stretch something to an extreme or damaging degree",
+      "example_en": "The excessive mental strain from work deadlines affected his health and personal relationships negatively.",
+      "tr": {
+        "fr": {
+          "word": "tension",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Belastung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tensión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tensione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tensão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "напряжение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إجهاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तनाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a severe or excessive demand on the strength, resources, or abilities"
+  ],
+  "retired": []
+}

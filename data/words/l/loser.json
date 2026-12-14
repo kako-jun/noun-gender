@@ -1,0 +1,58 @@
+{
+  "en": "loser",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or thing that loses or has lost",
+      "example_en": "The gracious loser sincerely congratulated the tournament winner immediately after the intensely competitive final match.",
+      "tr": {
+        "fr": {
+          "word": "perdant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verlierer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "perdedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "perdente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perdedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проигравший",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خاسر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हारने वाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who accepts defeat with good or bad grace"
+  ],
+  "retired": []
+}

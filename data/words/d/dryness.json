@@ -1,0 +1,58 @@
+{
+  "en": "dryness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or quality of being dry",
+      "example_en": "Extreme desert dryness cracked the parched earth into distinctive geometric patterns visible from aerial views above.",
+      "tr": {
+        "fr": {
+          "word": "sécheresse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Trockenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sequedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "secchezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "secura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сухость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جفاف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूखापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "lack of moisture"
+  ],
+  "retired": []
+}

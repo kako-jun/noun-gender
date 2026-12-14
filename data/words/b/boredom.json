@@ -1,0 +1,57 @@
+{
+  "en": "boredom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of feeling bored",
+      "tr": {
+        "fr": {
+          "word": "ennui",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Langeweile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aburrimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "noia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tédio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скука",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊब",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "tedium"
+  ],
+  "retired": []
+}

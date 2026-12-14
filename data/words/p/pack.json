@@ -1,0 +1,58 @@
+{
+  "en": "pack",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A container made of paper or cardboard",
+      "example_en": "The hiking pack contained essential camping supplies for the trip.",
+      "tr": {
+        "fr": {
+          "word": "paquet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Packung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paquete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pacco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pacote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рюкзак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حزمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैकेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a group of wild animals living together"
+  ],
+  "retired": []
+}

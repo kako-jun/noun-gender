@@ -1,0 +1,56 @@
+{
+  "en": "percent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A proportion or rate per hundred, expressed with the symbol percentage sign",
+      "example_en": "The percent represented a proportion per hundred and was expressed with the symbol.",
+      "tr": {
+        "fr": {
+          "word": "pourcent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prozent",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "porcentaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "percento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "porcentagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "процент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نسبة مئوية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिशत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

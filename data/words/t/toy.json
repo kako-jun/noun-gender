@@ -1,0 +1,55 @@
+{
+  "en": "toy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Plaything",
+      "tr": {
+        "fr": {
+          "word": "jouet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spielzeug",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "juguete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giocattolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "brinquedo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "игрушка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لعبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खिलौना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

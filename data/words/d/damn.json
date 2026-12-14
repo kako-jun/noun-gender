@@ -1,0 +1,56 @@
+{
+  "en": "damn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An utterance of the word used to express anger, surprise, or frustration",
+      "example_en": "A loud damn echoed through the empty hallway dramatically in the night.",
+      "tr": {
+        "fr": {
+          "word": "juron",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verdammt",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "maldición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "imprecazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "maldição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проклятие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لعنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गाली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

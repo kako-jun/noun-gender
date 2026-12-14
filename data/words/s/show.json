@@ -1,0 +1,58 @@
+{
+  "en": "show",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A spectacle or display of something, typically an impressive one",
+      "example_en": "The Broadway show received critical acclaim and sold out performances for months in advance.",
+      "tr": {
+        "fr": {
+          "word": "spectacle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Show",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espectáculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spettacolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espetáculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шоу",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रदर्शन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a play or other stage performance"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "point",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular spot, place, or position",
+      "example_en": "The compass point was a particular spot that indicated the true north direction clearly.",
+      "tr": {
+        "fr": {
+          "word": "point",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Punkt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "punto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "punto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ponto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "точка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिंदु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the tapered sharp end of something",
+    "a single item or detail"
+  ],
+  "retired": []
+}

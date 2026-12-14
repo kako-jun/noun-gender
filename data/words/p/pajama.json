@@ -1,0 +1,58 @@
+{
+  "en": "pajama",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A suit of loose pants and jacket or shirt for sleeping in",
+      "example_en": "The comfortable cotton pajama kept him warm and cozy throughout the long winter nights at home.",
+      "tr": {
+        "fr": {
+          "word": "pyjama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pyjama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pijama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pigiama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pijama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пижама",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيجاما",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पजामा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "lightweight trousers worn in the Far East"
+  ],
+  "retired": []
+}

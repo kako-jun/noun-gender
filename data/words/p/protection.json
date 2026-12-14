@@ -1,0 +1,58 @@
+{
+  "en": "protection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of protecting someone or something from harm",
+      "example_en": "The environmental protection was the action of protecting something from harm preserving wildlife habitat.",
+      "tr": {
+        "fr": {
+          "word": "protection",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schutz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "protección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "protezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "proteção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "защита",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حماية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुरक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thing that protects or provides safety"
+  ],
+  "retired": []
+}

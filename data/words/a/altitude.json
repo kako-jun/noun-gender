@@ -1,0 +1,56 @@
+{
+  "en": "altitude",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The height of an object or point in relation to sea level or ground level",
+      "example_en": "The commercial aircraft reached its cruising altitude of thirty-five thousand feet above sea level.",
+      "tr": {
+        "fr": {
+          "word": "altitude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Höhe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "altitud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "altitudine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "altitude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "высота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ارتفاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊंचाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

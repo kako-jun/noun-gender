@@ -1,0 +1,57 @@
+{
+  "en": "buyout",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Purchase of controlling interest in company",
+      "tr": {
+        "fr": {
+          "word": "rachat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufkauf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adquisición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "acquisizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aquisição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выкуп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استحواذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिग्रहण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "acquisition of business"
+  ],
+  "retired": []
+}

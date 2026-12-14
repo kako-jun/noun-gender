@@ -1,0 +1,56 @@
+{
+  "en": "fish",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A limbless cold-blooded vertebrate animal with gills and fins living wholly in water",
+      "example_en": "The fresh fish was caught early morning and delivered to restaurants within hours.",
+      "tr": {
+        "fr": {
+          "word": "poisson",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fisch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pez",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pesce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peixe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рыба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سمك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मछली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

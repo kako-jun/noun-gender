@@ -1,0 +1,58 @@
+{
+  "en": "makeup",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Cosmetics applied to the face to enhance or alter appearance",
+      "example_en": "Theatrical makeup transformed actors into believable historical characters for the period drama production.",
+      "tr": {
+        "fr": {
+          "word": "maquillage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Make-up",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "maquillaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trucco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "maquiagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "макияж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكياج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "श्रृंगार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the composition or constitution of something"
+  ],
+  "retired": []
+}

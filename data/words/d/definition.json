@@ -1,0 +1,58 @@
+{
+  "en": "definition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A statement of the exact meaning of a word or phrase",
+      "example_en": "The precise definition clarified the complex scientific concept perfectly for all students.",
+      "tr": {
+        "fr": {
+          "word": "définition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Definition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "definición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "definizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "definição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "определение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعريف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिभाषा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the degree of clarity in an image"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "swan",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large waterbird with a long flexible neck, short legs, webbed feet, and a broad bill",
+      "example_en": "The graceful white swan glided across the still pond with elegant beauty and poise.",
+      "tr": {
+        "fr": {
+          "word": "cygne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cisne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cigno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cisne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лебедь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بجعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हंस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

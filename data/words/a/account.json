@@ -1,0 +1,58 @@
+{
+  "en": "account",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A report or description of an event or experience",
+      "example_en": "The witness provided a detailed account of everything she observed during the incident.",
+      "tr": {
+        "fr": {
+          "word": "compte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bericht",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "relato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "resoconto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "relato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отчёт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حساب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विवरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an arrangement with a bank for financial transactions"
+  ],
+  "retired": []
+}

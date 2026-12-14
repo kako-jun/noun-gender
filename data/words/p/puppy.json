@@ -1,0 +1,56 @@
+{
+  "en": "puppy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A young dog, especially one less than a year old",
+      "example_en": "The energetic puppy chewed furniture and shoes during its difficult teething phase, frustrating the patient owners repeatedly.",
+      "tr": {
+        "fr": {
+          "word": "chiot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Welpe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cachorro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cucciolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cachorrinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "щенок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جرو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पिल्ला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

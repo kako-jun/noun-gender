@@ -1,0 +1,59 @@
+{
+  "en": "pool",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small body of still water",
+      "example_en": "The natural pool was a small body of still water found deep in forest.",
+      "tr": {
+        "fr": {
+          "word": "bassin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Becken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "piscina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stagno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "piscina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бассейн",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بركة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तालाब",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an artificial basin filled with water for swimming",
+    "a shared supply of resources"
+  ],
+  "retired": []
+}

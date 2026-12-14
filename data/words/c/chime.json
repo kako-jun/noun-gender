@@ -1,0 +1,55 @@
+{
+  "en": "chime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Melodious ringing sound",
+      "tr": {
+        "fr": {
+          "word": "carillon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glockenspiel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "campanada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rintocco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "toque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "звон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رنين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घंटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

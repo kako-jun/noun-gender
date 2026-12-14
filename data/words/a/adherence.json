@@ -1,0 +1,58 @@
+{
+  "en": "adherence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Attachment or commitment to a person, cause, or belief",
+      "example_en": "Strict adherence to safety protocols prevented accidents during the dangerous construction project.",
+      "tr": {
+        "fr": {
+          "word": "adhésion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einhaltung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adhesión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "adesione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "adesão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приверженность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "التزام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पालन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of sticking to a surface"
+  ],
+  "retired": []
+}

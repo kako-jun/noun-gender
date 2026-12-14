@@ -1,0 +1,56 @@
+{
+  "en": "corn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The chief cereal crop of a region, especially wheat in England or maize in America",
+      "example_en": "Fresh corn provides nutritious and delicious summer harvest vegetables for healthy meals.",
+      "tr": {
+        "fr": {
+          "word": "maïs",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "maíz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "milho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кукуруза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मकई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

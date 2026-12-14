@@ -1,0 +1,56 @@
+{
+  "en": "either",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "One or the other of two things or people",
+      "example_en": "The committee had to choose either of the two qualified candidates for promotion.",
+      "tr": {
+        "fr": {
+          "word": "alternative",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cualquiera",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "uno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alternativa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "один",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أحد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोई एक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

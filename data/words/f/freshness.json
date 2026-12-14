@@ -1,0 +1,58 @@
+{
+  "en": "freshness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being new or recently made or obtained",
+      "example_en": "Morning freshness filled the garden after overnight rain, bringing renewed life to wilting plants and flowers.",
+      "tr": {
+        "fr": {
+          "word": "fraîcheur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frische",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "frescura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "freschezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "frescor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свежесть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نضارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ताज़गी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the quality of being full of energy and vigor"
+  ],
+  "retired": []
+}

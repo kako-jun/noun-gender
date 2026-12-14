@@ -1,0 +1,58 @@
+{
+  "en": "adult",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is fully grown or developed",
+      "example_en": "Every adult citizen over eighteen has the legal right to vote in national elections.",
+      "tr": {
+        "fr": {
+          "word": "adulte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erwachsene",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adulto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "adulto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "adulto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "взрослый",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بالغ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वयस्क",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a mature individual"
+  ],
+  "retired": []
+}

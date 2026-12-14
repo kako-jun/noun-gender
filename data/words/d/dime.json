@@ -1,0 +1,58 @@
+{
+  "en": "dime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A coin of the United States worth ten cents",
+      "example_en": "The rare dime was worth a small fortune to collectors today.",
+      "tr": {
+        "fr": {
+          "word": "pièce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zehncentstück",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "moneda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "monetina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "moeda de dez centavos",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "десятицентовик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عشرة سنتات",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डाइम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small amount of money"
+  ],
+  "retired": []
+}

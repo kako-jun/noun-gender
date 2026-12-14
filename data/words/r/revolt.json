@@ -1,0 +1,58 @@
+{
+  "en": "revolt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A violent uprising against an established government or authority",
+      "example_en": "The violent revolt against the military dictatorship resulted in thousands of casualties and widespread destruction.",
+      "tr": {
+        "fr": {
+          "word": "révolte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufstand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "revuelta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rivolta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "revolta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "восстание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विद्रोह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a rebellion"
+  ],
+  "retired": []
+}

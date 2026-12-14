@@ -1,0 +1,56 @@
+{
+  "en": "raven",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large heavily built crow with mainly black plumage, known for intelligence",
+      "example_en": "The intelligent raven solved complex puzzles in laboratory experiments, demonstrating remarkable cognitive abilities.",
+      "tr": {
+        "fr": {
+          "word": "corbeau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rabe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuervo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corvo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corvo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ворон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غراب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कौआ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

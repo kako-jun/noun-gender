@@ -1,0 +1,58 @@
+{
+  "en": "submission",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or fact of accepting or yielding to a superior force or to the will or authority of another person",
+      "example_en": "The manuscript submission to the publisher included a cover letter and detailed synopsis of the novel.",
+      "tr": {
+        "fr": {
+          "word": "soumission",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einreichung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sumisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sottomissione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "submissão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подчинение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خضوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समर्पण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a proposal or application submitted for consideration"
+  ],
+  "retired": []
+}

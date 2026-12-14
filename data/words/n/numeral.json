@@ -1,0 +1,56 @@
+{
+  "en": "numeral",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A figure, symbol, or group of figures denoting a number",
+      "example_en": "The Roman numeral marked the ancient inscription carefully on stone.",
+      "tr": {
+        "fr": {
+          "word": "chiffre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ziffer",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "numeral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "numerale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "numeral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "числительное",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رقم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

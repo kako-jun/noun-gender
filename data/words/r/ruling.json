@@ -1,0 +1,58 @@
+{
+  "en": "ruling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An authoritative decision or pronouncement made by a judge or court",
+      "example_en": "The court ruling was an authoritative decision made by judge establishing important precedent.",
+      "tr": {
+        "fr": {
+          "word": "décision",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Urteil",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sentenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "decisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "постановление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حكم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्णय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "currently in power or having authority"
+  ],
+  "retired": []
+}

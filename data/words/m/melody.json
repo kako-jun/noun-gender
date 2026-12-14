@@ -1,0 +1,58 @@
+{
+  "en": "melody",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sequence of single notes that is musically satisfying",
+      "example_en": "The hauntingly beautiful melody from the piano piece stayed in her memory long afterward.",
+      "tr": {
+        "fr": {
+          "word": "mélodie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Melodie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "melodía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "melodia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "melodia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мелодия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لحن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धुन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a tune"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "flute",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A wind instrument made from a tube with holes along it that are stopped by the fingers or keys, held vertically or horizontally so that the player's breath strikes a narrow edge",
+      "example_en": "The silver flute produced hauntingly beautiful melodic sounds throughout the orchestra performance.",
+      "tr": {
+        "fr": {
+          "word": "flûte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flöte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "flauta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "flauto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "flauta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "флейта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ناي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बांसुरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

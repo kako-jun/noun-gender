@@ -1,0 +1,56 @@
+{
+  "en": "rubber",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tough elastic polymeric substance made from the latex of a tropical plant or synthetically",
+      "example_en": "Natural rubber harvested from tropical trees remains essential for manufacturing tires and industrial products globally each year.",
+      "tr": {
+        "fr": {
+          "word": "caoutchouc",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gummi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "goma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gomma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "borracha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "резина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مطاط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रबर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

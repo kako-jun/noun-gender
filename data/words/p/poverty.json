@@ -1,0 +1,56 @@
+{
+  "en": "poverty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being extremely poor, lacking sufficient money for basic needs and comforts",
+      "example_en": "The child poverty was the state of being extremely poor and lacking sufficient money.",
+      "tr": {
+        "fr": {
+          "word": "pauvreté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Armut",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pobreza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "povertà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pobreza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бедность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فقر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गरीबी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "builder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Construction worker",
+      "tr": {
+        "fr": {
+          "word": "constructeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bauarbeiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "constructor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "costruttore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "construtor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "строитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بناء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्माता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

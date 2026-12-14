@@ -1,0 +1,58 @@
+{
+  "en": "daughter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A female child in relation to her parents",
+      "example_en": "The proud daughter successfully graduated from medical school today with highest honors.",
+      "tr": {
+        "fr": {
+          "word": "fille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tochter",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hija",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "figlia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "filha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дочь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ابنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a female descendant"
+  ],
+  "retired": []
+}

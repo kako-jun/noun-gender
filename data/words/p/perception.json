@@ -1,0 +1,58 @@
+{
+  "en": "perception",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ability to see, hear, or become aware of something through the senses",
+      "example_en": "The perception allowed people to see and hear things through their physical senses naturally.",
+      "tr": {
+        "fr": {
+          "word": "perception",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wahrnehmung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "percepción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "percezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "percepção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "восприятие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إدراك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धारणा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "understanding or interpretation"
+  ],
+  "retired": []
+}

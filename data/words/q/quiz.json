@@ -1,0 +1,58 @@
+{
+  "en": "quiz",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A test of knowledge, especially brief informal one given to students",
+      "example_en": "The surprise quiz evaluated students' understanding of recent lessons in biology class.",
+      "tr": {
+        "fr": {
+          "word": "quiz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Quiz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuestionario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quiz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "questionário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "викторина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اختبار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रश्नोत्तरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an interrogation"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "gloom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state of partial or total darkness",
+      "example_en": "The persistent winter gloom affected many people's mood and energy levels quite negatively.",
+      "tr": {
+        "fr": {
+          "word": "obscurité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Düsterkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oscuridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "oscurità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escuridão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мрак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كآبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उदासी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a feeling of melancholy, sadness, or depression"
+  ],
+  "retired": []
+}

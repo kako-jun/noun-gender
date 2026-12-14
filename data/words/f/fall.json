@@ -1,0 +1,58 @@
+{
+  "en": "fall",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The season after summer and before winter, when crops and fruits are gathered and leaves drop",
+      "example_en": "The beautiful autumn fall brought colorful leaves and cooler temperatures to the region.",
+      "tr": {
+        "fr": {
+          "word": "automne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herbst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "otoño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "autunno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "outono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осень",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خريف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पतझड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of falling or collapsing"
+  ],
+  "retired": []
+}

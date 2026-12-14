@@ -1,0 +1,58 @@
+{
+  "en": "premise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A previous statement or proposition from which another is inferred",
+      "example_en": "The basic premise was a previous statement from which the logical conclusion was inferred.",
+      "tr": {
+        "fr": {
+          "word": "prémisse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prämisse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "premisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "premessa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "premissa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предпосылка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقدمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आधार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a building and the land belonging to it"
+  ],
+  "retired": []
+}

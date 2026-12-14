@@ -1,0 +1,56 @@
+{
+  "en": "thank",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An expression of gratitude",
+      "example_en": "A simple thank you can mean a great deal to someone who has helped.",
+      "tr": {
+        "fr": {
+          "word": "remerciement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dank",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agradecimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ringraziamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "agradecimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "благодарность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شكر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धन्यवाद की अभिव्यक्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

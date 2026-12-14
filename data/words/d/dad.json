@@ -1,0 +1,58 @@
+{
+  "en": "dad",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "One's father",
+      "example_en": "My devoted dad coached my youth baseball team every single season faithfully.",
+      "tr": {
+        "fr": {
+          "word": "papa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Papa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "papá",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "papà",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pai",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "папа",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पिताजी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an informal term of address or reference for a male parent"
+  ],
+  "retired": []
+}

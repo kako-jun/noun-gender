@@ -1,0 +1,56 @@
+{
+  "en": "hormone",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A regulatory substance produced in an organism and transported to stimulate cells or tissues into action",
+      "example_en": "Growth hormone naturally regulates physical development during childhood and adolescence in all humans.",
+      "tr": {
+        "fr": {
+          "word": "hormone",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hormon",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hormona",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ormone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hormônio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гормон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هرمون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हार्मोन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "premier",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The head of government in some countries",
+      "example_en": "The premier was the head of government in the country who addressed nation yesterday.",
+      "tr": {
+        "fr": {
+          "word": "premier ministre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Premierminister",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "primer ministro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "premier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "primeiro-ministro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "премьер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رئيس وزراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रधानमंत्री",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "first in importance, order, or position"
+  ],
+  "retired": []
+}

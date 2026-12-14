@@ -1,0 +1,58 @@
+{
+  "en": "reading",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or skill of interpreting written or printed matter",
+      "example_en": "The evening reading was the action of interpreting printed matter providing relaxing bedtime routine.",
+      "tr": {
+        "fr": {
+          "word": "lecture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lesen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lectura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lettura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "leitura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чтение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قراءة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पठन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an interpretation or understanding of something"
+  ],
+  "retired": []
+}

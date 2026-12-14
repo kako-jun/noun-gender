@@ -1,0 +1,59 @@
+{
+  "en": "intimacy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Close familiarity or friendship",
+      "example_en": "The intimacy they shared as childhood friends allowed them to communicate honestly without fear of judgment or criticism.",
+      "tr": {
+        "fr": {
+          "word": "intimité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Intimität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intimidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intimità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "intimidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "близость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حميمية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घनिष्ठता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "closeness",
+    "a private cozy atmosphere"
+  ],
+  "retired": []
+}

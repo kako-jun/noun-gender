@@ -1,4 +1,7 @@
 -- Noun Gender D1 Schema
+-- 使えない（Issue #8 の PR 3 で旧 CSV を消した）: このスキーマに入れるデータは旧 CSV から作っていた
+-- （scripts/sync_to_d1.py）。正本は data/words/ の語ファイルに移った。D1 を外すかどうかは PR 7 で
+-- kako-jun が決めるまで、このファイルは消さずに残す。
 -- 外部キー制約なし（D1インポート用）
 
 -- Drop existing tables (reverse order of dependencies)

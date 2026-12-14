@@ -1,0 +1,58 @@
+{
+  "en": "skate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A boot with a blade or wheels attached for gliding on ice or other surfaces",
+      "example_en": "The ice skate blade needed sharpening before the championship figure skating competition next week.",
+      "tr": {
+        "fr": {
+          "word": "patin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlittschuh",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "patín",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pattino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "patim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "конёк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زلاجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्केट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large marine fish with a flattened diamond-shaped body"
+  ],
+  "retired": []
+}

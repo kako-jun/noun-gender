@@ -1,0 +1,58 @@
+{
+  "en": "development",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of developing or being developed",
+      "example_en": "Child development requires a nurturing and supportive environment always from parents and teachers.",
+      "tr": {
+        "fr": {
+          "word": "développement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entwicklung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desarrollo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sviluppo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desenvolvimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "развитие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تطوير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विकास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a specified state of growth or advancement"
+  ],
+  "retired": []
+}

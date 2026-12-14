@@ -1,0 +1,56 @@
+{
+  "en": "turkey",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Turkey",
+      "gloss_en": "Large bird",
+      "tr": {
+        "fr": {
+          "word": "dinde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Truthuhn",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pavo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tacchino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peru",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "индейка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ديك رومي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टर्की",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

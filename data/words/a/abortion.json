@@ -1,0 +1,56 @@
+{
+  "en": "abortion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The deliberate termination of a human pregnancy",
+      "example_en": "The clinic provides counseling services for women considering abortion as an option.",
+      "tr": {
+        "fr": {
+          "word": "avortement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abtreibung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aborto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aborto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aborto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аборт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إجهاض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गर्भपात",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

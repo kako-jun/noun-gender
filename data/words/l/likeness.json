@@ -1,0 +1,59 @@
+{
+  "en": "likeness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fact or quality of being alike",
+      "example_en": "The remarkable likeness between the twin sisters made it nearly impossible for strangers to tell them apart.",
+      "tr": {
+        "fr": {
+          "word": "ressemblance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ähnlichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "semejanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "somiglianza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "semelhança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сходство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشابه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समानता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "resemblance",
+    "a portrait or representation"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "dissolution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The closing down or dismissal of an assembly or partnership",
+      "example_en": "The marriage dissolution required legal mediation assistance and time throughout the process.",
+      "tr": {
+        "fr": {
+          "word": "dissolution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auflösung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disolución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scioglimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dissolução",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "роспуск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विघटन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of dissolving something"
+  ],
+  "retired": []
+}

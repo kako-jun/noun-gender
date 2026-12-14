@@ -1,0 +1,57 @@
+{
+  "en": "shipwreck",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The destruction of a ship at sea by sinking or breaking up",
+      "tr": {
+        "fr": {
+          "word": "naufrage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schiffbruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "naufragio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "naufragio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "naufrágio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кораблекрушение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حطام سفينة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जहाज़ की तबाही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a ship that has suffered such a fate"
+  ],
+  "retired": []
+}

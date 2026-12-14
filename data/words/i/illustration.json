@@ -1,0 +1,58 @@
+{
+  "en": "illustration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A picture or diagram that helps make something clear or attractive",
+      "example_en": "The colorful children's book illustration brought magical story characters to vivid life on pages.",
+      "tr": {
+        "fr": {
+          "word": "illustration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Illustration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ilustración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "illustrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ilustração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "иллюстрация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توضيح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चित्रण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an example serving to clarify something"
+  ],
+  "retired": []
+}

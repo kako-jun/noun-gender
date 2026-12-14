@@ -1,0 +1,58 @@
+{
+  "en": "disgrace",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Loss of reputation or respect as the result of a dishonorable action",
+      "example_en": "Public disgrace forced immediate resignation decision from office after the scandal broke.",
+      "tr": {
+        "fr": {
+          "word": "honte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deshonra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disonore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desgraça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "позор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a shameful state"
+  ],
+  "retired": []
+}

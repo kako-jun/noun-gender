@@ -1,0 +1,58 @@
+{
+  "en": "discredit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Loss or lack of reputation or respect",
+      "example_en": "Public discredit ended the political career permanently and sadly after the scandal.",
+      "tr": {
+        "fr": {
+          "word": "discrédit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Misskredit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "descrédito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "discredito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "descrédito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дискредитация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سمعة سيئة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बदनामी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "harm to the good reputation of someone"
+  ],
+  "retired": []
+}

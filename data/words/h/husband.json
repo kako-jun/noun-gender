@@ -1,0 +1,56 @@
+{
+  "en": "husband",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A married man considered in relation to his spouse",
+      "example_en": "The devoted husband supported his wife through her challenging career transition period.",
+      "tr": {
+        "fr": {
+          "word": "mari",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ehemann",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esposo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "marido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "муж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زوج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पति",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

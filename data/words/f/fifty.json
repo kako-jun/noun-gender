@@ -1,0 +1,58 @@
+{
+  "en": "fifty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of five and ten",
+      "example_en": "The speed limit sign clearly displayed fifty miles per hour for that section of highway.",
+      "tr": {
+        "fr": {
+          "word": "cinquante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fünfzig",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cincuenta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cinquanta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cinquenta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пятьдесят",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خمسون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पचास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "ten less than sixty"
+  ],
+  "retired": []
+}

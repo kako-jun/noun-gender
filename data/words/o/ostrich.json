@@ -1,0 +1,56 @@
+{
+  "en": "ostrich",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large flightless swift-running African bird with a long neck and long legs, the largest living bird",
+      "example_en": "The African ostrich runs faster than most predators across the savanna using powerful legs.",
+      "tr": {
+        "fr": {
+          "word": "autruche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strauß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "avestruz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "struzzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avestruz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "страус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نعامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुतुरमुर्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

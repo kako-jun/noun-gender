@@ -1,0 +1,55 @@
+{
+  "en": "bus",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Vehicle",
+      "tr": {
+        "fr": {
+          "word": "bus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "autobús",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "autobus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ônibus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "автобус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حافلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

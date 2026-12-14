@@ -1,0 +1,55 @@
+{
+  "en": "ware",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Manufactured goods",
+      "tr": {
+        "fr": {
+          "word": "marchandise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ware",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mercancía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "merce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mercadoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изделие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بضائع",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

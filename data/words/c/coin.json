@@ -1,0 +1,55 @@
+{
+  "en": "coin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Money",
+      "tr": {
+        "fr": {
+          "word": "pièce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Münze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "moneda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "moneta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "moeda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "монета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عملة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिक्का",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

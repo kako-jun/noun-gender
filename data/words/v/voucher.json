@@ -1,0 +1,55 @@
+{
+  "en": "voucher",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Certificate for goods",
+      "tr": {
+        "fr": {
+          "word": "bon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gutschein",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "buono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ваучер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قسيمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वाउचर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

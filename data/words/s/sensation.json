@@ -1,0 +1,56 @@
+{
+  "en": "sensation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A physical feeling or perception resulting from something that happens to or comes into contact with the body",
+      "example_en": "The burning sensation in her hand warned her to immediately remove it from the dangerously hot surface.",
+      "tr": {
+        "fr": {
+          "word": "sensation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sensation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sensación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sensazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sensação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ощущение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إحساس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संवेदना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

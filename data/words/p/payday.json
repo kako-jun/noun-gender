@@ -1,0 +1,56 @@
+{
+  "en": "payday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A day on which someone is paid their wages",
+      "example_en": "The anticipated payday on Friday resolved temporary financial stress effectively.",
+      "tr": {
+        "fr": {
+          "word": "jour de paie",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zahltag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "día de pago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giorno di paga",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dia de pagamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "день зарплаты",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يوم الدفع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वेतन दिवस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

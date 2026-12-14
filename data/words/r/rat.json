@@ -1,0 +1,56 @@
+{
+  "en": "rat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rodent resembling large mouse, typically with pointed snout and long tail, some species transmitting diseases",
+      "example_en": "The laboratory rat contributed significantly to medical research advances in pharmacology and genetics.",
+      "tr": {
+        "fr": {
+          "word": "rat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ratte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ratto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крыса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جرذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चूहा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

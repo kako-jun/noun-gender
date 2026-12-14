@@ -1,0 +1,55 @@
+{
+  "en": "bulk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Large size",
+      "tr": {
+        "fr": {
+          "word": "volume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Masse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "volumen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "massa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "volume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "объем",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حجم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बड़ा आकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

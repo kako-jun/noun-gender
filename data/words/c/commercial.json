@@ -1,0 +1,55 @@
+{
+  "en": "commercial",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Business",
+      "tr": {
+        "fr": {
+          "word": "publicité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Werbung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anuncio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pubblicità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anúncio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "реклама",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعلان تجاري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विज्ञापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

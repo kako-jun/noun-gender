@@ -1,0 +1,58 @@
+{
+  "en": "lane",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A narrow road or path, especially in a rural area",
+      "example_en": "The narrow country lane meandered gently through the picturesque rolling hills of the peaceful countryside.",
+      "tr": {
+        "fr": {
+          "word": "allée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gasse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carril",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corsia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "переулок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a division of a road for a line of traffic"
+  ],
+  "retired": []
+}

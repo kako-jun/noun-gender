@@ -1,0 +1,56 @@
+{
+  "en": "exterior",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The outer surface or structure of something",
+      "example_en": "The building's elegant exterior featured classical architecture with modern design elements.",
+      "tr": {
+        "fr": {
+          "word": "extérieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Äußeres",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "exterior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esterno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exterior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "внешность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خارج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाहरी भाग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

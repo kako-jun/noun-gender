@@ -1,0 +1,58 @@
+{
+  "en": "progress",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Forward or onward movement",
+      "example_en": "The remarkable progress in cancer treatment has dramatically improved patient survival rates over recent years.",
+      "tr": {
+        "fr": {
+          "word": "progrès",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fortschritt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "progreso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "progresso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "progresso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прогресс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقدم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रगति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "development toward an improved condition"
+  ],
+  "retired": []
+}

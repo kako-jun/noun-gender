@@ -1,0 +1,55 @@
+{
+  "en": "woolen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Made of wool",
+      "tr": {
+        "fr": {
+          "word": "lainage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wollstoff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tessuto di lana",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lã",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шерстяной материал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صوفي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊनी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

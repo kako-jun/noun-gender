@@ -1,0 +1,58 @@
+{
+  "en": "note",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A brief record of something written down to assist memory",
+      "example_en": "The handwritten note expressed heartfelt gratitude sincerely to the helpful stranger.",
+      "tr": {
+        "fr": {
+          "word": "note",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Notiz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "записка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملاحظة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नोट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a single tone of definite pitch"
+  ],
+  "retired": []
+}

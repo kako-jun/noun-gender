@@ -1,0 +1,58 @@
+{
+  "en": "sporting",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Connected with or interested in sport",
+      "example_en": "The major sporting event attracted international media coverage and millions of television viewers worldwide.",
+      "tr": {
+        "fr": {
+          "word": "sport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sportgeschehen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deportivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "evento sportivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "evento esportivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спортивное",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رياضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेल-कूद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "fair and generous in one's behavior toward others"
+  ],
+  "retired": []
+}

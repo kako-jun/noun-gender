@@ -1,0 +1,56 @@
+{
+  "en": "plastic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A synthetic material made from polymers that can be molded into various shapes when soft",
+      "example_en": "The recycled plastic was a synthetic material made from polymers that could be molded.",
+      "tr": {
+        "fr": {
+          "word": "plastique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Plastik",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plástico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "plastica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "plástico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пластик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بلاستيك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्लास्टिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "cult",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A system of religious veneration directed toward a particular figure or object",
+      "example_en": "The dangerous cult isolated members from their families completely for many years.",
+      "tr": {
+        "fr": {
+          "word": "culte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kult",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "culto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "setta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "culto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "культ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طائفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पंथ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small religious group"
+  ],
+  "retired": []
+}

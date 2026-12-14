@@ -1,0 +1,58 @@
+{
+  "en": "kick",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A blow or forceful thrust with the foot",
+      "example_en": "The soccer player's powerful kick sent the ball flying directly into the goal from midfield.",
+      "tr": {
+        "fr": {
+          "word": "coup",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tritt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "patada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calcio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chute",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "удар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ركلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of striking something with the foot"
+  ],
+  "retired": []
+}

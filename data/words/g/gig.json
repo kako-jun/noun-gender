@@ -1,0 +1,58 @@
+{
+  "en": "gig",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A live performance by a musician or group playing popular music",
+      "example_en": "The evening jazz gig at the downtown club attracted music lovers from throughout the city.",
+      "tr": {
+        "fr": {
+          "word": "concert",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auftritt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "actuación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "concerto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "show",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "концерт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حفلة موسيقية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संगीत प्रदर्शन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a light two-wheeled carriage pulled by one horse"
+  ],
+  "retired": []
+}

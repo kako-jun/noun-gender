@@ -1,0 +1,58 @@
+{
+  "en": "suit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of outer clothes made of the same fabric and designed to be worn together",
+      "example_en": "The custom-tailored business suit projected professionalism and confidence during important client meetings and presentations.",
+      "tr": {
+        "fr": {
+          "word": "costume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anzug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "traje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "completo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "terno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "костюм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بدلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a set of clothes to be worn on a particular occasion or for a particular activity"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "dirt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance such as mud or dust that soils someone or something",
+      "example_en": "Rich garden dirt supported healthy plant growth beautifully throughout the growing season.",
+      "tr": {
+        "fr": {
+          "word": "saleté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schmutz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suciedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sporco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sujeira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "грязь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تراب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिट्टी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "earth or soil"
+  ],
+  "retired": []
+}

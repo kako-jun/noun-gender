@@ -1,0 +1,56 @@
+{
+  "en": "retreat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of withdrawing from a difficult situation or moving back from danger",
+      "example_en": "The mountain retreat provided a peaceful sanctuary for meditation and reflection away from city life.",
+      "tr": {
+        "fr": {
+          "word": "retraite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rückzug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "retirada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ritirata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "retiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отступление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انسحاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पीछे हटना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

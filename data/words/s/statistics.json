@@ -1,0 +1,58 @@
+{
+  "en": "statistics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The practice or science of collecting and analyzing numerical data in large quantities",
+      "example_en": "The government statistics revealed troubling trends in unemployment and inflation rates over recent quarters.",
+      "tr": {
+        "fr": {
+          "word": "statistiques",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Statistik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estadística",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "statistiche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estatística",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "статистика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إحصاءات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सांख्यिकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "numerical data collected and analyzed"
+  ],
+  "retired": []
+}

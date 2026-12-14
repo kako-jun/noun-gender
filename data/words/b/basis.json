@@ -1,0 +1,58 @@
+{
+  "en": "basis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The underlying support or foundation for an idea, argument, or process",
+      "example_en": "Scientific research provides the factual basis for understanding climate change and its effects.",
+      "tr": {
+        "fr": {
+          "word": "base",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grundlage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "base",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "base",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "base",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "основа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أساس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आधार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the system according to which something is done"
+  ],
+  "retired": []
+}

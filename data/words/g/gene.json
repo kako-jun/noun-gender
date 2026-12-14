@@ -1,0 +1,56 @@
+{
+  "en": "gene",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A unit of heredity that is transferred from a parent to offspring and determines some characteristic",
+      "example_en": "The mutated gene responsible for the hereditary disorder was identified through advanced genetic sequencing technology and research.",
+      "tr": {
+        "fr": {
+          "word": "gène",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gene",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gene",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ген",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जीन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "woodland",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Area covered with trees",
+      "tr": {
+        "fr": {
+          "word": "boisé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Waldland",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bosque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bosco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "floresta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лесистая местность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرض حرجية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वनभूमि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

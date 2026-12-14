@@ -1,0 +1,56 @@
+{
+  "en": "entrance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An opening, such as a door, passage, or gate, that allows access to a place",
+      "example_en": "The grand entrance to the mansion featured ornate columns and marble steps.",
+      "tr": {
+        "fr": {
+          "word": "entrée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eingang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "entrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "entrata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "entrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدخل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रवेश द्वार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "pianist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who plays the piano, especially professionally or with great skill",
+      "example_en": "The concert pianist was a person who plays piano professionally with great skill tonight.",
+      "tr": {
+        "fr": {
+          "word": "pianiste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pianist",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pianista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pianista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pianista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пианист",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عازف بيانو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पियानोवादक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

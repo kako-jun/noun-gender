@@ -1,0 +1,55 @@
+{
+  "en": "eastward",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A direction or region lying to the east",
+      "tr": {
+        "fr": {
+          "word": "direction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ostwärtsbewegung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rumbo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "oriente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "leste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "направление на восток",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شرقا",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पूर्व दिशा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

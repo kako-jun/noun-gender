@@ -1,0 +1,55 @@
+{
+  "en": "waiter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Male restaurant server",
+      "tr": {
+        "fr": {
+          "word": "serveur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kellner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mesero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cameriere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "garçom",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "официант",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نادل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वेटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

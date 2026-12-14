@@ -1,0 +1,56 @@
+{
+  "en": "patience",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The capacity to accept or tolerate delay or suffering without becoming annoyed",
+      "example_en": "The endless patience of the teacher helped the child learn difficult concepts.",
+      "tr": {
+        "fr": {
+          "word": "patience",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geduld",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paciencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pazienza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "paciência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "терпение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صبر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धैर्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

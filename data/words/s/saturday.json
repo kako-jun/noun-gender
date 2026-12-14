@@ -1,0 +1,57 @@
+{
+  "en": "saturday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Saturday",
+      "gloss_en": "The day of the week following Friday and preceding Sunday, the seventh day of the week",
+      "example_en": "The lazy Saturday was the day following Friday providing much-needed relaxation time weekly.",
+      "tr": {
+        "fr": {
+          "word": "samedi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Samstag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sábado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sabato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sábado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "суббота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سبت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शनिवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

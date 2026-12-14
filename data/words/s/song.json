@@ -1,0 +1,56 @@
+{
+  "en": "song",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A short poem or other set of words set to music or meant to be sung",
+      "example_en": "The popular song topped the music charts for twelve consecutive weeks breaking previous records.",
+      "tr": {
+        "fr": {
+          "word": "chanson",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lied",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "canción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "canzone",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "canção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "песня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أغنية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गीत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

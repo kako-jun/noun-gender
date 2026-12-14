@@ -1,0 +1,57 @@
+{
+  "en": "seventh",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Constituting number seven in a sequence",
+      "tr": {
+        "fr": {
+          "word": "septième",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Siebte",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "séptimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "settimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sétimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "седьмая часть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سابع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सातवां",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "each of seven equal parts"
+  ],
+  "retired": []
+}

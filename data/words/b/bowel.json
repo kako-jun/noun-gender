@@ -1,0 +1,57 @@
+{
+  "en": "bowel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of the alimentary canal below the stomach",
+      "tr": {
+        "fr": {
+          "word": "intestin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Darm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intestino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intestino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "intestino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кишечник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمعاء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the intestine"
+  ],
+  "retired": []
+}

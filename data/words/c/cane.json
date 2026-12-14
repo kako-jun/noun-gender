@@ -1,0 +1,55 @@
+{
+  "en": "cane",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Walking stick",
+      "tr": {
+        "fr": {
+          "word": "canne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gehstock",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bastón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bastone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bengala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "трость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عصا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

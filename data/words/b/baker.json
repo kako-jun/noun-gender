@@ -1,0 +1,58 @@
+{
+  "en": "baker",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person whose trade is making bread and cakes",
+      "example_en": "The talented baker rises at four every morning to prepare fresh bread and pastries.",
+      "tr": {
+        "fr": {
+          "word": "boulanger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bäcker",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "panadero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fornaio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "padeiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пекарь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خباز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नानबाई",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "someone who operates a bakery"
+  ],
+  "retired": []
+}

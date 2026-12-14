@@ -1,0 +1,58 @@
+{
+  "en": "question",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sentence worded or expressed to elicit information",
+      "example_en": "The difficult question was a sentence worded to elicit information challenging student's understanding.",
+      "tr": {
+        "fr": {
+          "word": "question",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pregunta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "domanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pergunta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вопрос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سؤال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रश्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a matter requiring resolution or discussion"
+  ],
+  "retired": []
+}

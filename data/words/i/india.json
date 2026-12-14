@@ -1,0 +1,57 @@
+{
+  "en": "india",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "India",
+      "gloss_en": "A country in southern Asia occupying the greater part of the Indian subcontinent",
+      "example_en": "Ancient India made significant contributions to mathematics, astronomy, philosophy, and medicine that influenced civilizations worldwide historically.",
+      "tr": {
+        "fr": {
+          "word": "Inde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Indien",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "India",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "India",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Índia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Индия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هند",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भारत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

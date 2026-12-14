@@ -1,0 +1,58 @@
+{
+  "en": "dispatch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sending of someone or something to a destination",
+      "example_en": "The urgent dispatch delivered critical military orders quickly today to the troops.",
+      "tr": {
+        "fr": {
+          "word": "envoi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Versand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "despacho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dispaccio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "despacho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отправка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إرسال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रेषण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a message or report sent quickly"
+  ],
+  "retired": []
+}

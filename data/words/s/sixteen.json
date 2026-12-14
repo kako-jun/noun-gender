@@ -1,0 +1,58 @@
+{
+  "en": "sixteen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of four and four",
+      "example_en": "At the age of sixteen, teenagers in many states can obtain a driver's license.",
+      "tr": {
+        "fr": {
+          "word": "seize",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sechzehn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dieciséis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sedici",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dezesseis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шестнадцать",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ستة عشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सोलह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than fifteen, or six more than ten"
+  ],
+  "retired": []
+}

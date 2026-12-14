@@ -1,0 +1,56 @@
+{
+  "en": "apricot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A juicy stone fruit with yellowish-orange flesh and downy skin",
+      "example_en": "The sweet ripe apricot made a delicious and healthy addition to the summer fruit salad.",
+      "tr": {
+        "fr": {
+          "word": "abricot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aprikose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "albaricoque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "albicocca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "damasco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "абрикос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشمش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खुबानी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "shampoo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A liquid preparation containing soap or detergent for washing the hair",
+      "example_en": "The organic shampoo contained natural ingredients that gently cleansed hair without harsh chemicals or synthetic fragrances ever.",
+      "tr": {
+        "fr": {
+          "word": "shampooing",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Shampoo",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "champú",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "shampoo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "xampu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шампунь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شامبو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शैम्पू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

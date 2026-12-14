@@ -1,0 +1,56 @@
+{
+  "en": "poultry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Domestic fowl such as chickens, turkeys, ducks, and geese, raised for meat or eggs",
+      "example_en": "The free-range poultry were domestic fowl such as chickens raised for meat and eggs.",
+      "tr": {
+        "fr": {
+          "word": "volaille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geflügel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aves de corral",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pollame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aves",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "птица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دواجن",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुर्गी पालन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

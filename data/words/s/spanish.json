@@ -1,0 +1,57 @@
+{
+  "en": "spanish",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Spanish",
+      "gloss_en": "The Romance language of most of Spain and of much of Central and South America and several other countries",
+      "example_en": "Learning Spanish opens doors to communication with millions of speakers across multiple continents and countries.",
+      "tr": {
+        "fr": {
+          "word": "espagnol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spanisch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "español",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spagnolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espanhol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "испанский",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إسبانية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्पेनिश",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

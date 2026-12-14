@@ -1,0 +1,56 @@
+{
+  "en": "egypt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Egypt",
+      "gloss_en": "Country in northeastern Africa",
+      "tr": {
+        "fr": {
+          "word": "Égypte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ägypten",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Egipto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Egitto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Egito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Египет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصر",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिस्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

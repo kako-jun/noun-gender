@@ -1,0 +1,55 @@
+{
+  "en": "breakfast",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "First meal of the day",
+      "tr": {
+        "fr": {
+          "word": "petit-déjeuner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frühstück",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desayuno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "café da manhã",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "завтрак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فطور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाश्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

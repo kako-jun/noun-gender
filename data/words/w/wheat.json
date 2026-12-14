@@ -1,0 +1,55 @@
+{
+  "en": "wheat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Cereal grain",
+      "tr": {
+        "fr": {
+          "word": "blé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weizen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пшеница",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قمح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गेहूं",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

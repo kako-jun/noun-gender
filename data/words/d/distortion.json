@@ -1,0 +1,58 @@
+{
+  "en": "distortion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of giving a misleading account or impression",
+      "example_en": "Sound distortion damaged the audio equipment quality significantly today during the recording.",
+      "tr": {
+        "fr": {
+          "word": "distorsion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verzerrung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "distorsión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "distorsione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "distorção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "искажение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشويه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विरूपण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "change in the form of a signal"
+  ],
+  "retired": []
+}

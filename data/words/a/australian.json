@@ -1,0 +1,59 @@
+{
+  "en": "australian",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Australian",
+      "gloss_en": "A native or inhabitant of the country and continent in Southern Hemisphere",
+      "example_en": "The friendly Australian backpacker shared fascinating stories about growing up in the Outback.",
+      "tr": {
+        "fr": {
+          "word": "Australien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Australier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "australiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "australiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "australiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "австралиец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسترالي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऑस्ट्रेलियाई",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person of such descent"
+  ],
+  "retired": []
+}

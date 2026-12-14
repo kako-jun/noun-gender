@@ -1,0 +1,58 @@
+{
+  "en": "anthem",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rousing or uplifting song identified with a particular group, body, or cause",
+      "example_en": "The stirring national anthem played before every international soccer match at the stadium.",
+      "tr": {
+        "fr": {
+          "word": "hymne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hymne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "himno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гимн",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نشيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a solemn patriotic song"
+  ],
+  "retired": []
+}

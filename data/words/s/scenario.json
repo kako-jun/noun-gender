@@ -1,0 +1,56 @@
+{
+  "en": "scenario",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A written outline of a film, novel, or stage work giving details of plot and individual scenes",
+      "example_en": "The worst-case scenario was a written outline giving details requiring emergency planning preparation.",
+      "tr": {
+        "fr": {
+          "word": "scénario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Szenario",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escenario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scenario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cenário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сценарий",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيناريو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिदृश्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "row",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A number of people or things in a more or less straight line",
+      "example_en": "The front row was a number of people in straight line providing excellent visibility.",
+      "tr": {
+        "fr": {
+          "word": "rangée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reihe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fila",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fila",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fila",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ряд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पंक्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a spell of rowing",
+    "a noisy argument"
+  ],
+  "retired": []
+}

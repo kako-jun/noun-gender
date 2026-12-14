@@ -1,0 +1,55 @@
+{
+  "en": "charity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Kindness",
+      "tr": {
+        "fr": {
+          "word": "charité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wohltätigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caridade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "благотворительность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

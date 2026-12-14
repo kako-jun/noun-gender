@@ -1,0 +1,58 @@
+{
+  "en": "spell",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A form of words used as a magical charm or incantation",
+      "example_en": "The ancient magic spell required rare ingredients and precise pronunciation to work properly according to legend.",
+      "tr": {
+        "fr": {
+          "word": "sort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zauber",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hechizo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incantesimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "feitiço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заклинание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعويذة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a short period of time"
+  ],
+  "retired": []
+}

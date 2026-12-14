@@ -1,0 +1,56 @@
+{
+  "en": "aspirin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A synthetic compound used medicinally to relieve mild or chronic pain and reduce fever and inflammation",
+      "example_en": "The doctor recommended taking aspirin daily to reduce the risk of heart attack and stroke.",
+      "tr": {
+        "fr": {
+          "word": "aspirine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aspirin",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aspirina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aspirina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aspirina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аспирин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسبرين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एस्पिरिन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

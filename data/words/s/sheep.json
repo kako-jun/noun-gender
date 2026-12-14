@@ -1,0 +1,56 @@
+{
+  "en": "sheep",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A domesticated ruminant mammal with a thick woolly coat, kept in flocks for its wool or meat",
+      "example_en": "The flock of sheep grazed peacefully on the hillside meadow under the watchful eye of their shepherd.",
+      "tr": {
+        "fr": {
+          "word": "mouton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schaf",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oveja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pecora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ovelha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "овца",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خروف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भेड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

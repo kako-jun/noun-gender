@@ -1,0 +1,56 @@
+{
+  "en": "shave",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of shaving hair from the face or another part of the body",
+      "example_en": "The morning shave became an important part of his daily grooming routine before leaving for work.",
+      "tr": {
+        "fr": {
+          "word": "rasage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rasur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "afeitado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rasatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "barbear",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бритьё",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حلاقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुंडन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "adviser",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who gives advice, typically someone who is expert in a particular field",
+      "example_en": "The president's chief economic adviser recommended significant changes to fiscal policy during the meeting.",
+      "tr": {
+        "fr": {
+          "word": "conseiller",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Berater",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asesor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consulente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conselheiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "советник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستشار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सलाहकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

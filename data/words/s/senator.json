@@ -1,0 +1,58 @@
+{
+  "en": "senator",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A member of a senate",
+      "example_en": "The newly elected senator took the oath of office in the capitol building before thousands of supporters.",
+      "tr": {
+        "fr": {
+          "word": "sénateur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Senator",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "senador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "senatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "senador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сенатор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عضو مجلس شيوخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीनेटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a member of the upper house of some national, state, or provincial legislatures"
+  ],
+  "retired": []
+}

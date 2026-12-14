@@ -1,0 +1,58 @@
+{
+  "en": "momentum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quantity of motion of a moving body",
+      "example_en": "The winning team's momentum built steadily throughout the entire successful championship season.",
+      "tr": {
+        "fr": {
+          "word": "élan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwung",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "impulso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "slancio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "impulso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "импульс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زخم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the impetus gained by a moving object"
+  ],
+  "retired": []
+}

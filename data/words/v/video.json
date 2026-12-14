@@ -1,0 +1,55 @@
+{
+  "en": "video",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Recording",
+      "tr": {
+        "fr": {
+          "word": "vidéo",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Video",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "video",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "video",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vídeo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "видео",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسجيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वीडियो",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

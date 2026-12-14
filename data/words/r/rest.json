@@ -1,0 +1,59 @@
+{
+  "en": "rest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The cessation of work or activity to relax or recover strength",
+      "example_en": "The weekend rest was the cessation of work restoring energy after complete exhaustion.",
+      "tr": {
+        "fr": {
+          "word": "repos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruhe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "descanso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riposo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "descanso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отдых",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आराम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an interval of silence in music",
+    "support or base"
+  ],
+  "retired": []
+}

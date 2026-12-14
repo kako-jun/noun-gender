@@ -1,0 +1,58 @@
+{
+  "en": "marrow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A soft fatty substance in the cavities of bones, where blood cells are produced",
+      "example_en": "Bone marrow transplant treats certain blood cancers effectively by replacing diseased cells with healthy ones.",
+      "tr": {
+        "fr": {
+          "word": "moelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mark",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "médula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "midollo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "medula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "костный мозг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نخاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मज्जा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the essence or best part"
+  ],
+  "retired": []
+}

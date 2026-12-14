@@ -1,0 +1,56 @@
+{
+  "en": "road",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A wide way leading from one place to another, especially one with a prepared surface for vehicles",
+      "example_en": "The winding road was a wide way leading from one place to another.",
+      "tr": {
+        "fr": {
+          "word": "route",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Straße",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carretera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "strada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дорога",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طريق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सड़क",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

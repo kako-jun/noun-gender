@@ -1,0 +1,58 @@
+{
+  "en": "disarmament",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The reduction or withdrawal of military forces and weapons",
+      "example_en": "Nuclear disarmament promoted global peace efforts effectively today through international cooperation agreements.",
+      "tr": {
+        "fr": {
+          "word": "désarmement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abrüstung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desarme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disarmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desarmamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разоружение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نزع سلاح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निरस्त्रीकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the laying down of arms"
+  ],
+  "retired": []
+}

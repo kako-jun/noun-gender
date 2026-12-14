@@ -1,0 +1,58 @@
+{
+  "en": "therapy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Treatment intended to relieve or heal a disorder",
+      "example_en": "The physical therapy sessions helped restore mobility and strength after the serious knee injury.",
+      "tr": {
+        "fr": {
+          "word": "thérapie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Therapie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "terapia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "terapia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "terapia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "терапия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिकित्सा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the treatment of mental or psychological disorders by psychological means"
+  ],
+  "retired": []
+}

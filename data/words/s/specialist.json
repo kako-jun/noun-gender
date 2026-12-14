@@ -1,0 +1,58 @@
+{
+  "en": "specialist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who concentrates primarily on a particular subject or activity",
+      "example_en": "The medical specialist diagnosed the rare condition after other doctors were unable to identify it.",
+      "tr": {
+        "fr": {
+          "word": "spécialiste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spezialist",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "especialista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "specialista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "especialista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "специалист",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اختصاصي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विशेषज्ञ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person highly skilled in a specific field"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "amazement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of great surprise or wonder",
+      "example_en": "Children watched the magic show with pure amazement and delight, gasping at every impossible trick performed.",
+      "tr": {
+        "fr": {
+          "word": "stupéfaction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erstaunen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asombro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stupore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espanto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изумление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دهشة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आश्चर्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "astonishment"
+  ],
+  "retired": []
+}

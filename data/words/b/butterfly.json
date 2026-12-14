@@ -1,0 +1,55 @@
+{
+  "en": "butterfly",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Winged insect",
+      "tr": {
+        "fr": {
+          "word": "papillon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schmetterling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mariposa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "farfalla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "borboleta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бабочка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فراشة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तितली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

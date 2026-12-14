@@ -1,0 +1,58 @@
+{
+  "en": "mandate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An official order or commission to do something",
+      "example_en": "The presidential mandate to improve national infrastructure received widespread support from legislators and the general public.",
+      "tr": {
+        "fr": {
+          "word": "mandat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mandat",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mandato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mandato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mandato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мандат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تفويض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आदेश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "authority to carry out a policy regarded as given by electors"
+  ],
+  "retired": []
+}

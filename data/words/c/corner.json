@@ -1,0 +1,58 @@
+{
+  "en": "corner",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place or angle where two sides or edges meet",
+      "example_en": "The busy street corner bustled with pedestrians throughout the entire working day.",
+      "tr": {
+        "fr": {
+          "word": "coin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ecke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esquina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "angolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esquina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "угол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زاوية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a position of difficulty"
+  ],
+  "retired": []
+}

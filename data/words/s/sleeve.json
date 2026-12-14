@@ -1,0 +1,56 @@
+{
+  "en": "sleeve",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of a garment that wholly or partly covers a person's arm",
+      "example_en": "The torn shirt sleeve needed to be repaired before the garment could be worn again.",
+      "tr": {
+        "fr": {
+          "word": "manche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ärmel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "manga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "manica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "manga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рукав",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كُم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आस्तीन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

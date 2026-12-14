@@ -1,0 +1,58 @@
+{
+  "en": "supplement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something that completes or enhances something else when added to it",
+      "example_en": "The daily vitamin supplement provided essential nutrients that were lacking in his regular diet.",
+      "tr": {
+        "fr": {
+          "word": "supplément",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ergänzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suplemento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "supplemento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suplemento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "добавка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पूरक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a substance taken to remedy the deficiencies in a diet"
+  ],
+  "retired": []
+}

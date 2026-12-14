@@ -1,0 +1,58 @@
+{
+  "en": "punishment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The infliction or imposition of a penalty as retribution for an offense",
+      "example_en": "Corporal punishment debates continue in educational policy circles regarding effectiveness and ethics.",
+      "tr": {
+        "fr": {
+          "word": "punition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strafe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "castigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "punizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "punição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наказание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सजा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "rough treatment or handling"
+  ],
+  "retired": []
+}

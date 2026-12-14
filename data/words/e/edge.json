@@ -1,0 +1,58 @@
+{
+  "en": "edge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The outside limit of an object, area, or surface",
+      "example_en": "The sharp knife edge required careful handling always to prevent accidents.",
+      "tr": {
+        "fr": {
+          "word": "bord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kante",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "borde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "borda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "край",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حافة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किनारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sharp side of a blade"
+  ],
+  "retired": []
+}

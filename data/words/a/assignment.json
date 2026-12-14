@@ -1,0 +1,56 @@
+{
+  "en": "assignment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A task or piece of work allocated to someone as part of a job or course of study",
+      "example_en": "The challenging homework assignment required extensive research and critical analytical thinking.",
+      "tr": {
+        "fr": {
+          "word": "devoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufgabe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tarea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "compito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tarefa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "задание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

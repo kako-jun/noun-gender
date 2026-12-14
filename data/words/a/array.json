@@ -1,0 +1,58 @@
+{
+  "en": "array",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An impressive display or range of a particular type of thing",
+      "example_en": "The buffet table featured an impressive array of delicious international dishes from various cuisines.",
+      "tr": {
+        "fr": {
+          "word": "éventail",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anordnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "matriz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "serie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conjunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "массив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجموعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "श्रृंखला",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an ordered arrangement"
+  ],
+  "retired": []
+}

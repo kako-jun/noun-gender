@@ -1,0 +1,56 @@
+{
+  "en": "laboratory",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A room or building equipped for scientific experiments, research, or teaching, or for manufacturing drugs or chemicals",
+      "example_en": "The research laboratory developed breakthrough medical treatments for rare genetic disorders affecting children.",
+      "tr": {
+        "fr": {
+          "word": "laboratoire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Labor",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "laboratorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "laboratorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "laboratório",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лаборатория",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مختبر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रयोगशाला",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

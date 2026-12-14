@@ -1,0 +1,58 @@
+{
+  "en": "foster",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who provides temporary care for a child not their biological offspring",
+      "example_en": "The dedicated foster provided a safe and loving home for three children awaiting permanent adoption.",
+      "tr": {
+        "fr": {
+          "word": "parent d'accueil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pflegeelternteil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "padre de acogida",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "affidatario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tutor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приёмный родитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "والد حاضن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पालक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a caregiver in a temporary care system"
+  ],
+  "retired": []
+}

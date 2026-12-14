@@ -1,0 +1,58 @@
+{
+  "en": "occurrence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An instance or event of something happening",
+      "example_en": "The rare occurrence surprised experienced researchers completely with unexpected results.",
+      "tr": {
+        "fr": {
+          "word": "occurrence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ereignis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ocurrencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "occorrenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ocorrência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "происшествие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حدوث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घटना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the fact of something existing"
+  ],
+  "retired": []
+}

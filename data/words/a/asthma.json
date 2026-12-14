@@ -1,0 +1,56 @@
+{
+  "en": "asthma",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A respiratory condition marked by spasms in the bronchi causing difficulty in breathing",
+      "example_en": "Her chronic asthma requires daily medication and regular monitoring by a pulmonary specialist.",
+      "tr": {
+        "fr": {
+          "word": "asthme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Asthma",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "asma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "asma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "астма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ربو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दमा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

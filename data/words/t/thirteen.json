@@ -1,0 +1,58 @@
+{
+  "en": "thirteen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the sum of six and seven",
+      "example_en": "The number thirteen is considered unlucky in many Western cultures and avoided in building floor numbers.",
+      "tr": {
+        "fr": {
+          "word": "treize",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dreizehn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trece",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tredici",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "treze",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тринадцать",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثلاثة عشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तेरह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than twelve, or seven less than twenty"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "turf",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Grass surface",
+      "tr": {
+        "fr": {
+          "word": "gazon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rasen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "césped",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "manto erboso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дёрн",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عشب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "ink",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A colored fluid or paste used for writing, drawing, printing, or duplicating",
+      "example_en": "The black calligraphy ink stained her fingers during the practice session creating beautiful artistic letterforms on paper.",
+      "tr": {
+        "fr": {
+          "word": "encre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tinte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tinta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inchiostro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tinta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чернила",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حبر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्याही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

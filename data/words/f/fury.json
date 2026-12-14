@@ -1,0 +1,58 @@
+{
+  "en": "fury",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Wild, intense, or violent anger",
+      "example_en": "His fury erupted when he discovered the betrayal, causing him to say hurtful things.",
+      "tr": {
+        "fr": {
+          "word": "fureur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wut",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "furia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "furia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fúria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ярость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غضب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "extreme force or intensity of natural phenomena"
+  ],
+  "retired": []
+}

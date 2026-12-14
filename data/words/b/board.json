@@ -1,0 +1,58 @@
+{
+  "en": "board",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long, thin, flat piece of wood used for floors, building, or other purposes",
+      "example_en": "The corporate board meets quarterly to review financial performance and strategic planning initiatives.",
+      "tr": {
+        "fr": {
+          "word": "planche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brett",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "junta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tavola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tábua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доска",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لوح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बोर्ड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a group of people constituting a governing body"
+  ],
+  "retired": []
+}

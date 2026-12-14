@@ -1,0 +1,56 @@
+{
+  "en": "hamburger",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sandwich consisting of a cooked patty of ground beef served in a split round bun",
+      "example_en": "The juicy hamburger with fresh toppings satisfied her hunger after a long day at work.",
+      "tr": {
+        "fr": {
+          "word": "hamburger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hamburger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hamburguesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "hamburger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hambúrguer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гамбургер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برجر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हैमबर्गर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

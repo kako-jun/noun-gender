@@ -1,0 +1,59 @@
+{
+  "en": "sucker",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or thing that sucks",
+      "example_en": "The sweet lollipop sucker delighted the child after the doctor's appointment and examination.",
+      "tr": {
+        "fr": {
+          "word": "sucette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lutscher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "chupador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ventosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pirulito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "леденец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ماصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चूसने वाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a gullible or easily deceived person",
+    "a lollipop"
+  ],
+  "retired": []
+}

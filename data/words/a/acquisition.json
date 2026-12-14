@@ -1,0 +1,58 @@
+{
+  "en": "acquisition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An asset or object bought or obtained",
+      "example_en": "The company's strategic acquisition of the startup significantly expanded its market presence.",
+      "tr": {
+        "fr": {
+          "word": "acquisition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erwerb",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adquisición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "acquisizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aquisição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приобретение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استحواذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिग्रहण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the learning or developing of a skill or quality"
+  ],
+  "retired": []
+}

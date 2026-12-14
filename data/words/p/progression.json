@@ -1,0 +1,58 @@
+{
+  "en": "progression",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A gradual movement or development from one stage or state to another",
+      "example_en": "The disease progression was a gradual movement from one stage to another requiring intervention.",
+      "tr": {
+        "fr": {
+          "word": "progression",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fortschreiten",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "progresión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "progressione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "progressão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прогрессия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تطور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्तरोत्तर वृद्धि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sequence of numbers or events"
+  ],
+  "retired": []
+}

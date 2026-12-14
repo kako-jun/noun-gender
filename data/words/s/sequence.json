@@ -1,0 +1,56 @@
+{
+  "en": "sequence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular order in which related events, movements, or things follow each other",
+      "example_en": "DNA sequence analysis revealed specific genetic markers associated with the rare hereditary disease affecting multiple families.",
+      "tr": {
+        "fr": {
+          "word": "séquence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sequenz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "secuencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sequenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sequência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "последовательность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسلسل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्रम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

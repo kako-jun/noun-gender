@@ -1,0 +1,58 @@
+{
+  "en": "downstairs",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ground floor or lower floor of a building",
+      "example_en": "The laundry room and storage area are located downstairs on the lower floor of the house.",
+      "tr": {
+        "fr": {
+          "word": "rez-de-chaussée",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erdgeschoss",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "planta baja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pianterreno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "andar de baixo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нижний этаж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طابق سفلي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नीचे",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "down a flight of stairs"
+  ],
+  "retired": []
+}

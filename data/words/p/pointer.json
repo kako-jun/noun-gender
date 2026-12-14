@@ -1,0 +1,59 @@
+{
+  "en": "pointer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rod used for pointing at features on a map or chart",
+      "example_en": "The laser pointer highlighted important presentation information on the screen during the meeting.",
+      "tr": {
+        "fr": {
+          "word": "pointeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeiger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "puntero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "puntatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ponteiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "указатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مؤشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूचक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a hint or tip about something",
+    "a breed of hunting dog"
+  ],
+  "retired": []
+}

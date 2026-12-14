@@ -1,0 +1,58 @@
+{
+  "en": "register",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An official list or record of names, items, or actions",
+      "example_en": "The voter register was an official list documenting eligible citizen names for election today.",
+      "tr": {
+        "fr": {
+          "word": "registre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Register",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "registro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "registro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "registro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "реестр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سجل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रजिस्टर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a particular part of the range of voice or instrument"
+  ],
+  "retired": []
+}

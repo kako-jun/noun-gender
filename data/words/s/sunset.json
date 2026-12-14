@@ -1,0 +1,58 @@
+{
+  "en": "sunset",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time in the evening when the sun disappears or daylight fades",
+      "example_en": "The beautiful sunset painted the western sky in brilliant shades of red, orange, and purple.",
+      "tr": {
+        "fr": {
+          "word": "coucher du soleil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sonnenuntergang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "atardecer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tramonto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pôr",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "закат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غروب الشمس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूर्यास्त",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the colors and light visible in the sky at sunset"
+  ],
+  "retired": []
+}

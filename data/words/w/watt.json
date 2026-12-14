@@ -1,0 +1,55 @@
+{
+  "en": "watt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Unit of electrical power",
+      "tr": {
+        "fr": {
+          "word": "watt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Watt",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vatio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "watt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "watt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ватт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "واط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वाट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "nature",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The phenomena of the physical world collectively",
+      "example_en": "The unspoiled nature preserve provided peace and quiet reflection away from urban life.",
+      "tr": {
+        "fr": {
+          "word": "nature",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Natur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "naturaleza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "natura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "natureza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "природа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبيعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रकृति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the basic qualities of a person or thing"
+  ],
+  "retired": []
+}

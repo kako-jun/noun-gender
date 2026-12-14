@@ -1,0 +1,55 @@
+{
+  "en": "bride",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A woman on her wedding day",
+      "tr": {
+        "fr": {
+          "word": "mariée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Braut",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "novia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sposa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "noiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "невеста",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عروس",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुल्हन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

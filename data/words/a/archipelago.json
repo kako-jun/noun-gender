@@ -1,0 +1,58 @@
+{
+  "en": "archipelago",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An extensive group of islands",
+      "example_en": "The tropical archipelago consists of thousands of small islands scattered across the turquoise ocean.",
+      "tr": {
+        "fr": {
+          "word": "archipel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Archipel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "archipiélago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arcipelago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arquipélago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "архипелаг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرخبيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "द्वीपसमूह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an expanse of water with many scattered islands"
+  ],
+  "retired": []
+}

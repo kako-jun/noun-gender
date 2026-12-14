@@ -1,0 +1,56 @@
+{
+  "en": "ax",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tool typically used for chopping wood, usually with a heavy blade and long handle",
+      "example_en": "The lumberjack's sharp ax easily split the thick logs into manageable pieces for firewood.",
+      "tr": {
+        "fr": {
+          "word": "hache",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Axt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hacha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ascia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "machado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "топор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فأس",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुल्हाड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

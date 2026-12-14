@@ -1,0 +1,55 @@
+{
+  "en": "collar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Neck part of garment",
+      "tr": {
+        "fr": {
+          "word": "col",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kragen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colletto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colarinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воротник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ياقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कॉलर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

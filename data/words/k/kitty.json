@@ -1,0 +1,58 @@
+{
+  "en": "kitty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A kitten or young cat",
+      "example_en": "The adorable gray kitty played enthusiastically with colorful toys scattered across the living room floor all afternoon.",
+      "tr": {
+        "fr": {
+          "word": "minou",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kätzchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gatito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "micino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gatinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "киска",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطة صغيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिल्ली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a fund of money for communal use"
+  ],
+  "retired": []
+}

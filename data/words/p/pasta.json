@@ -1,0 +1,56 @@
+{
+  "en": "pasta",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dish originally from Italy consisting of dough made from durum wheat shaped into various forms",
+      "example_en": "The fresh homemade pasta complemented the rich tomato sauce perfectly.",
+      "tr": {
+        "fr": {
+          "word": "pâtes",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pasta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pasta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pasta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "massa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "паста",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معكرونة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पास्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

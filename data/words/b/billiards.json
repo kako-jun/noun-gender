@@ -1,0 +1,56 @@
+{
+  "en": "billiards",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A game played on a rectangular cloth-covered table with balls and a cue",
+      "example_en": "Professional billiards players must calculate complex angles and apply precise spin to balls.",
+      "tr": {
+        "fr": {
+          "word": "billard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Billard",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "billar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "biliardo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bilhar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бильярд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بلياردو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिलियर्ड्स",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

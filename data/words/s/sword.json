@@ -1,0 +1,56 @@
+{
+  "en": "sword",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A weapon with a long metal blade and a hilt with a hand guard, used for thrusting or striking",
+      "example_en": "The medieval sword displayed in the museum had been used in actual historical battles centuries ago.",
+      "tr": {
+        "fr": {
+          "word": "épée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwert",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "меч",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तलवार",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

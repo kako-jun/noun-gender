@@ -1,0 +1,56 @@
+{
+  "en": "echo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sound or series of sounds caused by reflection of sound waves from a surface",
+      "example_en": "The mountain echo repeated shouted words clearly across valley for everyone to hear.",
+      "tr": {
+        "fr": {
+          "word": "écho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Echo",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "eco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "eco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "эхо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صدى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिध्वनि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

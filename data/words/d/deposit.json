@@ -1,0 +1,58 @@
+{
+  "en": "deposit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sum of money placed or kept in a bank account",
+      "example_en": "The bank deposit earned modest interest annually over time in the account.",
+      "tr": {
+        "fr": {
+          "word": "dépôt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einzahlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "depósito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deposito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "depósito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "депозит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيداع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जमा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a layer or body of accumulated matter"
+  ],
+  "retired": []
+}

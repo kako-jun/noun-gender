@@ -1,0 +1,58 @@
+{
+  "en": "overtime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Time worked in addition to regular working hours",
+      "example_en": "Mandatory overtime compensated employees at higher pay rates for additional hours worked.",
+      "tr": {
+        "fr": {
+          "word": "heures supplémentaires",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überstunden",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "horas extras",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "straordinario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "horas extras",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сверхурочные",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمل إضافي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अतिरिक्त समय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "extra time played at the end of a tied game"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "concert",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Musical performance",
+      "tr": {
+        "fr": {
+          "word": "concert",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Konzert",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "concierto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "concerto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "concerto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "концерт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حفلة موسيقية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संगीत कार्यक्रम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

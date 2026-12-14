@@ -1,0 +1,55 @@
+{
+  "en": "cash",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Money",
+      "tr": {
+        "fr": {
+          "word": "argent liquide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bargeld",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "efectivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contanti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dinheiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наличные",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नकद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

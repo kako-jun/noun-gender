@@ -1,0 +1,55 @@
+{
+  "en": "chemist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Scientist studying chemistry",
+      "tr": {
+        "fr": {
+          "word": "chimiste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chemiker",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "químico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chimico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "químico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "химик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كيميائي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रसायनज्ञ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

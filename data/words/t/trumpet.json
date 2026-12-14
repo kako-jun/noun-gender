@@ -1,0 +1,55 @@
+{
+  "en": "trumpet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Musical brass instrument",
+      "tr": {
+        "fr": {
+          "word": "trompette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Trompete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trompeta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tromba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trompete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "труба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तुरही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

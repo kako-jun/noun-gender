@@ -1,0 +1,58 @@
+{
+  "en": "redundancy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being no longer needed or useful",
+      "example_en": "The mass redundancy was the state of being no longer needed affecting hundreds employees.",
+      "tr": {
+        "fr": {
+          "word": "licenciement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überflüssigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "redundancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ridondanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "redundância",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "избыточность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تكرار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनावश्यकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the use of words or data that could be omitted without loss of meaning"
+  ],
+  "retired": []
+}

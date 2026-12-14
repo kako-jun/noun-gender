@@ -1,0 +1,58 @@
+{
+  "en": "hail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Pellets of frozen rain falling in showers from cumulonimbus clouds",
+      "example_en": "Large hail stones damaged parked cars and broke windows throughout the neighborhood during the storm.",
+      "tr": {
+        "fr": {
+          "word": "grêle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hagel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "granizo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grandine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "granizo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "град",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ओले",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large quantity of things hurled forcefully"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "program",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A planned series of future events or performances",
+      "example_en": "The fitness program was a planned series of activities designed to improve health outcomes.",
+      "tr": {
+        "fr": {
+          "word": "programme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Programm",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "programa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "programma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "programa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "программа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برنامج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यक्रम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a set of related activities designed to achieve aims"
+  ],
+  "retired": []
+}

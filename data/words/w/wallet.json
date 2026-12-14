@@ -1,0 +1,55 @@
+{
+  "en": "wallet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Small case for money",
+      "tr": {
+        "fr": {
+          "word": "portefeuille",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geldbörse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cartera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "portafoglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carteira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бумажник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محفظة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बटुआ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

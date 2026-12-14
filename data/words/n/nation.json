@@ -1,0 +1,56 @@
+{
+  "en": "nation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large body of people united by common descent, history, or culture inhabiting a particular territory",
+      "example_en": "The proud nation celebrated its hard-won independence with great enthusiasm and patriotic ceremonies.",
+      "tr": {
+        "fr": {
+          "word": "nation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राष्ट्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

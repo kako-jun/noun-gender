@@ -1,0 +1,58 @@
+{
+  "en": "interruption",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of interrupting or being interrupted",
+      "example_en": "The phone interruption disrupted the important business meeting discussion at a critical moment.",
+      "tr": {
+        "fr": {
+          "word": "interruption",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unterbrechung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "interrupción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "interruzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "interrupção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перерыв",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انقطاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यवधान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a temporary stop or break in continuity"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "superior",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or thing of higher rank, status, or quality than another",
+      "example_en": "The military superior gave clear orders to the troops before the important mission began.",
+      "tr": {
+        "fr": {
+          "word": "supérieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorgesetzter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "superior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "superiore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "superior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "начальник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رئيس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "श्रेष्ठ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the head of a monastery or religious institution"
+  ],
+  "retired": []
+}

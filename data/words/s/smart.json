@@ -1,0 +1,58 @@
+{
+  "en": "smart",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sharp stinging pain",
+      "example_en": "The sharp smart from the antiseptic on the wound made him wince noticeably.",
+      "tr": {
+        "fr": {
+          "word": "douleur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schmerz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dolor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dolore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dor",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "боль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألم لاذع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दर्द",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "intelligence or quick wit"
+  ],
+  "retired": []
+}

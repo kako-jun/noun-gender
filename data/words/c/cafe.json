@@ -1,0 +1,55 @@
+{
+  "en": "cafe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Coffee shop",
+      "tr": {
+        "fr": {
+          "word": "café",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Café",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "café",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "caffè",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "café",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кафе",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقهى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कैफे",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

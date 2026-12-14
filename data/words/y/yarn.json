@@ -1,0 +1,55 @@
+{
+  "en": "yarn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Spun thread",
+      "tr": {
+        "fr": {
+          "word": "fil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Garn",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "filo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пряжа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خيط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

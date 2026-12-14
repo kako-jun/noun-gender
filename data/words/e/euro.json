@@ -1,0 +1,56 @@
+{
+  "en": "euro",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The single European currency, which replaced the national currencies of France, Germany, Spain, Italy, Greece, Portugal, Luxembourg, Austria, Finland, the Republic of Ireland, Belgium, and the Netherlands in 2002",
+      "example_en": "The euro facilitated trade and travel throughout member nations of the European Union.",
+      "tr": {
+        "fr": {
+          "word": "euro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Euro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "euro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "euro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "euro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "евро",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يورو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "यूरो",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

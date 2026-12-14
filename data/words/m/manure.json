@@ -1,0 +1,58 @@
+{
+  "en": "manure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Animal dung used for fertilizing land",
+      "example_en": "The farmer spread fresh animal manure across the fields to fertilize the land naturally.",
+      "tr": {
+        "fr": {
+          "word": "fumier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dünger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estiércol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "letame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estrume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "навоз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سماد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खाद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "any compost or artificial fertilizer"
+  ],
+  "retired": []
+}

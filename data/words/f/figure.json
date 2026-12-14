@@ -1,0 +1,56 @@
+{
+  "en": "figure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A number, especially one which forms part of official statistics or relates to the financial performance of a company",
+      "example_en": "The mysterious figure appeared suddenly in the doorway during the dark stormy night.",
+      "tr": {
+        "fr": {
+          "word": "chiffre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zahl",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "figura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cifra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "figura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фигура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رقم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंकड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

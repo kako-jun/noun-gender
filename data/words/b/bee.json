@@ -1,0 +1,55 @@
+{
+  "en": "bee",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flying insect with a hairy body that collects nectar and pollen, produces wax and honey, and lives in colonies",
+      "tr": {
+        "fr": {
+          "word": "abeille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Biene",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abeja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ape",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abelha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пчела",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نحلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मधुमक्खी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

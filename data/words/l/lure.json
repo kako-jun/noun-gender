@@ -1,0 +1,56 @@
+{
+  "en": "lure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something that tempts or attracts with the promise of pleasure or reward",
+      "example_en": "The brightly colored fishing lure successfully attracted large fish to the fishing line throughout the morning.",
+      "tr": {
+        "fr": {
+          "word": "leurre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Köder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "señuelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "isca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приманка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إغراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रलोभन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

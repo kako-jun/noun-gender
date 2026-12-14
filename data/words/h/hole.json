@@ -1,0 +1,56 @@
+{
+  "en": "hole",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hollow place in a solid body or surface",
+      "example_en": "The deep hole in the ground required careful attention to prevent accidents.",
+      "tr": {
+        "fr": {
+          "word": "trou",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Loch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agujero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "buco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "buraco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "яма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حفرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छेद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

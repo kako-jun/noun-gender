@@ -1,0 +1,58 @@
+{
+  "en": "thesis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A statement or theory that is put forward as a premise to be maintained or proved",
+      "example_en": "The doctoral thesis required years of original research and analysis before final defense before committee.",
+      "tr": {
+        "fr": {
+          "word": "thèse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "These",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tesis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tesi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tese",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тезис",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أطروحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शोध प्रबंध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a long essay or dissertation involving personal research"
+  ],
+  "retired": []
+}

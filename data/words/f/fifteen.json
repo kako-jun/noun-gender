@@ -1,0 +1,58 @@
+{
+  "en": "fifteen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of three and five",
+      "example_en": "The number fifteen appeared on the winning raffle ticket drawn at the charity event.",
+      "tr": {
+        "fr": {
+          "word": "quinze",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fünfzehn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "quince",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quindici",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quinze",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пятнадцать",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خمسة عشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पंद्रह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than fourteen"
+  ],
+  "retired": []
+}

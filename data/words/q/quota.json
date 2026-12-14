@@ -1,0 +1,56 @@
+{
+  "en": "quota",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A limited or fixed number or amount of people or things, especially share allocated",
+      "example_en": "The sales quota challenged representatives to exceed performance expectations and earn bonuses.",
+      "tr": {
+        "fr": {
+          "word": "quota",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Quote",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "квота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

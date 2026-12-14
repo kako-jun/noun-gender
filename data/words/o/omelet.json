@@ -1,0 +1,56 @@
+{
+  "en": "omelet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dish made from beaten eggs cooked in a frying pan and served plain or with a filling",
+      "example_en": "The fluffy cheese omelet provided delicious protein-rich breakfast nutrition every morning.",
+      "tr": {
+        "fr": {
+          "word": "omelette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Omelett",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tortilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frittata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "omelete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "омлет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आमलेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

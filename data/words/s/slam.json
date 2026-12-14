@@ -1,0 +1,56 @@
+{
+  "en": "slam",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A loud bang caused by the forceful shutting of something such as a door",
+      "example_en": "The loud door slam startled everyone in the quiet library reading room this afternoon.",
+      "tr": {
+        "fr": {
+          "word": "claquement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "golpe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sbattimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "batida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хлопок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صفقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धड़ाम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

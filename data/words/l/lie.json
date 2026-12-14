@@ -1,0 +1,58 @@
+{
+  "en": "lie",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An intentionally false statement",
+      "example_en": "She told a small white lie to spare her friend's feelings during an emotionally difficult situation.",
+      "tr": {
+        "fr": {
+          "word": "mensonge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lüge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mentira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bugia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mentira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ложь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كذبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झूठ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the position or manner in which something is situated"
+  ],
+  "retired": []
+}

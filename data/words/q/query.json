@@ -1,0 +1,58 @@
+{
+  "en": "query",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A question, especially one expressing doubt or requesting information",
+      "example_en": "The database query retrieved specific information from customer records in milliseconds.",
+      "tr": {
+        "fr": {
+          "word": "requête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anfrage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consulta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "domanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "consulta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запрос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استفسار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रश्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an inquiry or investigation"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "alpaca",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A domesticated South American mammal related to the llama, valued for its soft wool",
+      "example_en": "The domesticated alpaca produces incredibly soft wool that is highly valued by textile manufacturers.",
+      "tr": {
+        "fr": {
+          "word": "alpaga",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Alpaka",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alpaca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alpaca",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alpaca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "альпака",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألبكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अल्पाका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "overdraft",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A deficit in a bank account caused by drawing more money than the account holds",
+      "example_en": "The bank overdraft resulted in hefty penalty fees and temporary account suspension until the negative balance was resolved.",
+      "tr": {
+        "fr": {
+          "word": "découvert",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überziehung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sobregiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scoperto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "saque-a-descoberto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "овердрафт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سحب زائد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिविकर्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

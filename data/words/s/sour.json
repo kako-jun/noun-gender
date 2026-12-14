@@ -1,0 +1,58 @@
+{
+  "en": "sour",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A drink made with spirits, lemon juice, and sugar",
+      "example_en": "The whiskey sour is a classic cocktail made with bourbon, lemon juice, and sugar syrup.",
+      "tr": {
+        "fr": {
+          "word": "cocktail aigre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cóctel agrio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coquetel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "коктейль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كوكتيل حامض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साउर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a taste or flavor that is acid or tart"
+  ],
+  "retired": []
+}

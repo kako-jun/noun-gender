@@ -1,0 +1,56 @@
+{
+  "en": "herbicide",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance that is toxic to plants and is used to destroy unwanted vegetation",
+      "example_en": "The selective herbicide effectively controlled invasive weeds without harming desired crop plants or beneficial garden vegetation nearby.",
+      "tr": {
+        "fr": {
+          "word": "herbicide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herbizid",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "herbicida",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "erbicida",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "herbicida",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гербицид",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبيد أعشاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शाकनाशी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

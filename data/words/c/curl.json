@@ -1,0 +1,58 @@
+{
+  "en": "curl",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A coiled or spiral shape",
+      "example_en": "Natural hair curl added beautiful texture and volume effortlessly to the hairstyle.",
+      "tr": {
+        "fr": {
+          "word": "boucle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Locke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rizo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riccio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cacho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "завиток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تجعيدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a lock of hair that coils or spirals naturally"
+  ],
+  "retired": []
+}

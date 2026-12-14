@@ -1,0 +1,58 @@
+{
+  "en": "payment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of paying or the process of being paid",
+      "example_en": "The monthly mortgage payment covered all housing expenses on time.",
+      "tr": {
+        "fr": {
+          "word": "paiement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zahlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pagamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pagamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "платёж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دفع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भुगतान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an amount paid"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "locality",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area or neighborhood",
+      "example_en": "The rural locality experienced significant population decline over the past several decades.",
+      "tr": {
+        "fr": {
+          "word": "localité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ortschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "localidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "località",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "localidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "местность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محلية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इलाका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the position or site of something",
+    "a particular place or district"
+  ],
+  "retired": []
+}

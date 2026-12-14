@@ -1,0 +1,58 @@
+{
+  "en": "dormitory",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large bedroom for a number of people in a school or institution",
+      "example_en": "The college dormitory housed freshman students comfortably and safely on the campus.",
+      "tr": {
+        "fr": {
+          "word": "dortoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlafsaal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dormitorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dormitorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dormitório",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "общежитие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهجع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छात्रावास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a residence hall"
+  ],
+  "retired": []
+}

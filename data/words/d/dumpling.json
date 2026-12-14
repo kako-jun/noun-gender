@@ -1,0 +1,58 @@
+{
+  "en": "dumpling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small savory ball of dough boiled in water or stock or steamed",
+      "example_en": "The pork dumpling was grandmother's specialty recipe for family gatherings always.",
+      "tr": {
+        "fr": {
+          "word": "boulette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knödel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raviolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bolinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пельмень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زلابية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पकौड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a dessert of fruit wrapped in dough"
+  ],
+  "retired": []
+}

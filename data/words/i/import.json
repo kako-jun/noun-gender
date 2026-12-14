@@ -1,0 +1,56 @@
+{
+  "en": "import",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The bringing of goods or services into a country from abroad for sale",
+      "example_en": "The import of foreign goods increased dramatically following the trade agreement.",
+      "tr": {
+        "fr": {
+          "word": "importation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Import",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "importación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "importazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "importação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "импорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استيراد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आयात",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

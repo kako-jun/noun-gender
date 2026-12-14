@@ -1,0 +1,58 @@
+{
+  "en": "resolve",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Firm determination to do something",
+      "example_en": "Unwavering resolve enabled athletes to overcome training obstacles and achieve championship goals.",
+      "tr": {
+        "fr": {
+          "word": "résolution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entschlossenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resolución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risoluzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resolução",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "решимость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عزم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संकल्प",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal expression of opinion or intention agreed upon by a legislative body"
+  ],
+  "retired": []
+}

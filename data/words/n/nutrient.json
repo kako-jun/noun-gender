@@ -1,0 +1,56 @@
+{
+  "en": "nutrient",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance that provides nourishment essential for growth and the maintenance of life",
+      "example_en": "The essential nutrient supported healthy body function and proper growth.",
+      "tr": {
+        "fr": {
+          "word": "nutriment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nährstoff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nutriente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nutriente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nutriente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "питательное вещество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مغذي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पोषक तत्व",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

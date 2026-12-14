@@ -1,0 +1,58 @@
+{
+  "en": "cradle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small bed for an infant, often on rockers",
+      "example_en": "The wooden cradle rocked the sleeping infant gently and soothingly throughout the night.",
+      "tr": {
+        "fr": {
+          "word": "berceau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wiege",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "culla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "berço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "колыбель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पालना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the place where something originates"
+  ],
+  "retired": []
+}

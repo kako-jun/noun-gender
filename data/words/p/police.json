@@ -1,0 +1,56 @@
+{
+  "en": "police",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The civil force responsible for maintaining public order, preventing and detecting crime",
+      "example_en": "The local police were the civil force responsible for maintaining public order and safety.",
+      "tr": {
+        "fr": {
+          "word": "police",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Polizei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "policía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "polizia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "polícia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полиция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شرطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुलिस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

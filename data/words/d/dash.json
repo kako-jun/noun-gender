@@ -1,0 +1,58 @@
+{
+  "en": "dash",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden run or quick movement in a particular direction",
+      "example_en": "A final dash won the close race for the sprinter at finish.",
+      "tr": {
+        "fr": {
+          "word": "sprint",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sprint",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arranque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arrancada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рывок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اندفاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दौड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small amount of something added"
+  ],
+  "retired": []
+}

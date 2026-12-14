@@ -1,0 +1,58 @@
+{
+  "en": "mother",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A woman in relation to her child or children",
+      "example_en": "The loving devoted mother sacrificed everything for her children's happiness and future success.",
+      "tr": {
+        "fr": {
+          "word": "mère",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mutter",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "madre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "madre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mãe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мать",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that is the origin or source"
+  ],
+  "retired": []
+}

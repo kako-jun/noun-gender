@@ -1,0 +1,55 @@
+{
+  "en": "congratulation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Expression of joy for achievement",
+      "tr": {
+        "fr": {
+          "word": "félicitation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glückwunsch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "felicitación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "congratulazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parabéns",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поздравление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تهنئة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बधाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

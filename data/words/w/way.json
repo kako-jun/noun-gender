@@ -1,0 +1,55 @@
+{
+  "en": "way",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Method",
+      "tr": {
+        "fr": {
+          "word": "méthode",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "método",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "modo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "método",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "способ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طريقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तरीका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "arrest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of seizing someone to take into custody",
+      "example_en": "The arrest occurred peacefully without any violence or complications at the suspect's residence.",
+      "tr": {
+        "fr": {
+          "word": "arrestation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verhaftung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arresto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arresto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "арест",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اعتقال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गिरफ्तारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden stop"
+  ],
+  "retired": []
+}

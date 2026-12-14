@@ -1,0 +1,56 @@
+{
+  "en": "egg",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An oval or round object laid by a female bird, reptile, fish, or invertebrate, usually containing a developing embryo",
+      "example_en": "The chef cracked a fresh egg into the bowl for the morning omelet.",
+      "tr": {
+        "fr": {
+          "word": "œuf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ei",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "huevo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "uovo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ovo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "яйцо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंडा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

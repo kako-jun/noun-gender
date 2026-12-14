@@ -1,0 +1,58 @@
+{
+  "en": "hurdle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "One of a series of upright frames over which athletes in a race must jump",
+      "example_en": "The track athletes practiced jumping over each hurdle in perfect rhythm and form during training.",
+      "tr": {
+        "fr": {
+          "word": "haie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hürde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "obstáculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ostacolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "obstáculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "препятствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाधा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an obstacle or difficulty"
+  ],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "bout",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Short period",
+      "tr": {
+        "fr": {
+          "word": "match",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kampf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "combate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incontro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "período",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "период",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نوبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवधि",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "fighting match"
+  ],
+  "retired": []
+}

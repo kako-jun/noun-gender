@@ -1,0 +1,58 @@
+{
+  "en": "expense",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The cost required for something",
+      "example_en": "The unexpected medical expense exceeded the family's emergency savings fund completely.",
+      "tr": {
+        "fr": {
+          "word": "dépense",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kosten",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gasto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "despesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصروف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खर्च",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the costs incurred in or required for something"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "majority",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The greater number or part",
+      "example_en": "The silent majority of moderate voters quietly supported traditional conservative political policies without vocal activism.",
+      "tr": {
+        "fr": {
+          "word": "majorité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mehrheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mayoría",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maggioranza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "maioria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "большинство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أغلبية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बहुमत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the number by which votes for one candidate exceed those for others"
+  ],
+  "retired": []
+}

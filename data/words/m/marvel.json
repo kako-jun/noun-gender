@@ -1,0 +1,58 @@
+{
+  "en": "marvel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A wonderful or astonishing person or thing",
+      "example_en": "The engineering marvel spanned the canyon with a single suspension bridge built decades ago.",
+      "tr": {
+        "fr": {
+          "word": "merveille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wunder",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "maravilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "meraviglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "maravilha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чудо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أعجوبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चमत्कार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that causes wonder or admiration"
+  ],
+  "retired": []
+}

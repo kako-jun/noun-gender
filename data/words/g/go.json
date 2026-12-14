@@ -1,0 +1,58 @@
+{
+  "en": "go",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An attempt or turn at doing something",
+      "example_en": "The quick go around the block helped clear her mind after hours of work.",
+      "tr": {
+        "fr": {
+          "word": "tour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Versuch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "turno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tentativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tentativa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "попытка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محاولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रयास",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "permission or approval to proceed with an action"
+  ],
+  "retired": []
+}

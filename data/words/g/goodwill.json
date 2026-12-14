@@ -1,0 +1,58 @@
+{
+  "en": "goodwill",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Friendly, helpful, or cooperative feelings or attitude toward others",
+      "example_en": "The community goodwill and cooperation helped rebuild neighborhoods after the devastating natural disaster.",
+      "tr": {
+        "fr": {
+          "word": "bonne volonté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wohlwollen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "buena voluntad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "benevolenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "boa vontade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доброжелательность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حسن نية",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सद्भावना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the established reputation of a business regarded as a quantifiable asset"
+  ],
+  "retired": []
+}

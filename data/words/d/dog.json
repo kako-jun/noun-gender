@@ -1,0 +1,56 @@
+{
+  "en": "dog",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A domesticated carnivorous mammal kept as a pet or for work such as hunting or guarding",
+      "example_en": "The loyal dog protected the family from intruders bravely every night.",
+      "tr": {
+        "fr": {
+          "word": "chien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "perro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cane",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "собака",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كلب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुत्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

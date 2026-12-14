@@ -1,0 +1,58 @@
+{
+  "en": "insolvency",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The inability to pay debts owed",
+      "example_en": "Corporate insolvency forced the liquidation of company assets to pay creditors and outstanding debts.",
+      "tr": {
+        "fr": {
+          "word": "insolvabilité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Insolvenz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "insolvencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "insolvenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "insolvência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "неплатежеспособность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعسار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दिवालियापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state of being bankrupt or financially ruined"
+  ],
+  "retired": []
+}

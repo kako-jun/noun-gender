@@ -1,0 +1,58 @@
+{
+  "en": "limb",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An arm or leg of a person or four-legged animal",
+      "example_en": "The prosthetic limb restored mobility for the accident victim through advanced medical technology.",
+      "tr": {
+        "fr": {
+          "word": "membre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glied",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "extremidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "membro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "конечность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طرف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large branch of a tree"
+  ],
+  "retired": []
+}

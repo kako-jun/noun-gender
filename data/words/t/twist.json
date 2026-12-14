@@ -1,0 +1,58 @@
+{
+  "en": "twist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A spiral turn or curve",
+      "example_en": "The surprising plot twist in the final chapter completely changed the reader's understanding of the story.",
+      "tr": {
+        "fr": {
+          "word": "torsion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drehung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "giro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "torsione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "torção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поворот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मोड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an unexpected change or development"
+  ],
+  "retired": []
+}

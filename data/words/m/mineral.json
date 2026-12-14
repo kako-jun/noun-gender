@@ -1,0 +1,58 @@
+{
+  "en": "mineral",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A solid inorganic substance of natural occurrence",
+      "example_en": "Quartz is a common solid inorganic mineral found naturally in rocks throughout the entire world.",
+      "tr": {
+        "fr": {
+          "word": "minéral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mineral",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mineral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "minerale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mineral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "минерал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معدن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खनिज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an ore or other substance obtained by mining"
+  ],
+  "retired": []
+}

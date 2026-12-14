@@ -1,0 +1,55 @@
+{
+  "en": "cherry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Red fruit",
+      "tr": {
+        "fr": {
+          "word": "cerise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kirsche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cereza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ciliegia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cereja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вишня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चेरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

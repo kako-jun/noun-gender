@@ -1,0 +1,58 @@
+{
+  "en": "belt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strip of leather or other material worn around the waist to support clothes or carry weapons",
+      "example_en": "The leather belt with brass buckle completed his professional business attire perfectly.",
+      "tr": {
+        "fr": {
+          "word": "ceinture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gürtel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cinturón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cintura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cinto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ремень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حزام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेल्ट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a continuous band in machinery"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "beauty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A combination of qualities that pleases the aesthetic senses, especially sight",
+      "example_en": "The natural beauty of the landscape inspired the artist to create stunning paintings.",
+      "tr": {
+        "fr": {
+          "word": "beauté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schönheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "belleza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bellezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "beleza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "красота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جمال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुंदरता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a beautiful person or thing"
+  ],
+  "retired": []
+}

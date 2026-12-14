@@ -1,0 +1,58 @@
+{
+  "en": "shear",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or an instance of shearing",
+      "example_en": "The annual shear of the flock provided hundreds of pounds of high-quality wool for the textile mill.",
+      "tr": {
+        "fr": {
+          "word": "cisaillement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Scherung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cizalla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cesoia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tosquiar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стрижка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कतरनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a strain produced by pressure in the structure of a substance"
+  ],
+  "retired": []
+}

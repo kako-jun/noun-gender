@@ -1,0 +1,58 @@
+{
+  "en": "ravage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The severely damaging or destructive effects of something",
+      "example_en": "War ravage left cities requiring decades of reconstruction and economic recovery efforts.",
+      "tr": {
+        "fr": {
+          "word": "ravage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verwüstung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estrago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "devastazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "devastação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разорение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دمار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तबाही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "devastation caused by violence or natural disaster"
+  ],
+  "retired": []
+}

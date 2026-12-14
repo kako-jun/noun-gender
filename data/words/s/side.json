@@ -1,0 +1,58 @@
+{
+  "en": "side",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A position to the left or right of an object, place, or central point",
+      "example_en": "The east side of the mountain receives more sunlight throughout the day than the west.",
+      "tr": {
+        "fr": {
+          "word": "côté",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Seite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сторона",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جانب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तरफ",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an upright or sloping surface of a structure"
+  ],
+  "retired": []
+}

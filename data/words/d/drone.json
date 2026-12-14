@@ -1,0 +1,55 @@
+{
+  "en": "drone",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An unmanned aircraft",
+      "tr": {
+        "fr": {
+          "word": "drone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drohne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dron",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "drone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "drone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дрон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طائرة بدون طيار",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ड्रोन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

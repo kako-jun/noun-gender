@@ -1,0 +1,56 @@
+{
+  "en": "antique",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A collectible object such as a piece of furniture or work of art that has high value because of its age",
+      "example_en": "The valuable antique desk had belonged to the family for over five generations.",
+      "tr": {
+        "fr": {
+          "word": "objet ancien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Antiquität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "antigüedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "antiquariato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "antiguidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "антиквариат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्राचीन वस्तु",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

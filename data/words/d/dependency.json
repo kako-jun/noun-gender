@@ -1,0 +1,56 @@
+{
+  "en": "dependency",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of relying on or being controlled by someone or something else",
+      "example_en": "Drug dependency required professional treatment intervention and support immediately for recovery success.",
+      "tr": {
+        "fr": {
+          "word": "dépendance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abhängigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dependencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dipendenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dependência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зависимость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اعتماد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्भरता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

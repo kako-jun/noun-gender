@@ -1,0 +1,58 @@
+{
+  "en": "memory",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The faculty by which the mind stores and remembers information",
+      "example_en": "The vivid childhood memory of summer vacations remained crystal clear even after many passing years.",
+      "tr": {
+        "fr": {
+          "word": "mémoire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erinnerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "memoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "memoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "memória",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "память",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذاكرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्मृति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something remembered"
+  ],
+  "retired": []
+}

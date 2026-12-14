@@ -1,0 +1,58 @@
+{
+  "en": "surprise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An unexpected or astonishing event, fact, or thing",
+      "example_en": "The wonderful birthday surprise party brought tears of joy to the unsuspecting guest of honor.",
+      "tr": {
+        "fr": {
+          "word": "surprise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überraschung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sorpresa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sorpresa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "surpresa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сюрприз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مفاجأة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आश्चर्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a feeling of mild astonishment or shock"
+  ],
+  "retired": []
+}

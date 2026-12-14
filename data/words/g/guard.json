@@ -1,0 +1,56 @@
+{
+  "en": "guard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who keeps watch, especially a soldier or other person formally assigned to protect a person or to control access to a place",
+      "example_en": "The security guard monitored the building entrance throughout the entire night shift.",
+      "tr": {
+        "fr": {
+          "word": "garde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wächter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "guardia",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guardia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "guarda",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "охранник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حارس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहरेदार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

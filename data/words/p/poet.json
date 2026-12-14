@@ -1,0 +1,56 @@
+{
+  "en": "poet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who writes poems, especially one regarded as possessing special imaginative or creative power",
+      "example_en": "The renowned poet was a person who wrote poems with special imaginative creative power.",
+      "tr": {
+        "fr": {
+          "word": "poète",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dichter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "poeta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "poeta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "poeta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поэт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شاعر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कवि",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

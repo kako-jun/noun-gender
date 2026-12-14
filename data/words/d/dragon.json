@@ -1,0 +1,56 @@
+{
+  "en": "dragon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mythical monster typically represented as a large reptile with wings and breathing fire",
+      "example_en": "The ancient dragon guarded the treasure hoard jealously always in the cave.",
+      "tr": {
+        "fr": {
+          "word": "dragon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drache",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dragón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "drago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dragão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дракон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अजगर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

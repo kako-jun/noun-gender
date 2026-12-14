@@ -1,0 +1,56 @@
+{
+  "en": "actor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person whose profession is performing in plays, movies, or television shows",
+      "example_en": "The award-winning actor has appeared in over fifty major motion pictures throughout his career.",
+      "tr": {
+        "fr": {
+          "word": "acteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schauspieler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "actor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ator",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "актёр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممثل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभिनेता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

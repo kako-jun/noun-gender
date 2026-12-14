@@ -1,0 +1,55 @@
+{
+  "en": "unemployment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "State of being without work",
+      "tr": {
+        "fr": {
+          "word": "chômage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeitslosigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desempleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disoccupazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desemprego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "безработица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेरोजगारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "beginning",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The point in time or space at which something starts",
+      "tr": {
+        "fr": {
+          "word": "commencement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anfang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comienzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "começo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "начало",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بداية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुरुआत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the first part or earliest stage of something"
+  ],
+  "retired": []
+}

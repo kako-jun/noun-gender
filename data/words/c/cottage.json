@@ -1,0 +1,56 @@
+{
+  "en": "cottage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small simple house, typically in a rural or semi-rural location",
+      "example_en": "The cozy countryside cottage offered a peaceful weekend retreat from city life.",
+      "tr": {
+        "fr": {
+          "word": "chaumière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Häuschen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cabaña",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "casetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chalé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "коттедж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كوخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुटिया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

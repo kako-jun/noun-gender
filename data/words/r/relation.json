@@ -1,0 +1,56 @@
+{
+  "en": "relation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The way in which two or more concepts, objects, or people are connected or associated",
+      "example_en": "The family relation was the way in which people are connected tracing ancestry centuries.",
+      "tr": {
+        "fr": {
+          "word": "relation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beziehung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "relación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "relazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "relação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отношение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علاقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संबंध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

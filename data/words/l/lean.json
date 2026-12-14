@@ -1,0 +1,58 @@
+{
+  "en": "lean",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A deviation from the vertical or horizontal",
+      "example_en": "The professional athlete's exceptionally lean muscular physique directly resulted from years of rigorous daily training.",
+      "tr": {
+        "fr": {
+          "word": "inclinaison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Neigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inclinación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inclinazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inclinação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наклон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ميل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झुकाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an inclination"
+  ],
+  "retired": []
+}

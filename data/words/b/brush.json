@@ -1,0 +1,55 @@
+{
+  "en": "brush",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Tool",
+      "tr": {
+        "fr": {
+          "word": "brosse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bürste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cepillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pennello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escova",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "щетка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرشاة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्रश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

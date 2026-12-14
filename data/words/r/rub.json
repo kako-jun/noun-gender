@@ -1,0 +1,56 @@
+{
+  "en": "rub",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of applying firm pressure to the surface of something using a repeated back and forth motion",
+      "example_en": "A gentle rub with furniture polish restored the antique table's original shine and protected the wood surface.",
+      "tr": {
+        "fr": {
+          "word": "frottement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reiben",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "frotamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sfregamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fricção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "втирание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रगड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

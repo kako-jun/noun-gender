@@ -1,0 +1,56 @@
+{
+  "en": "path",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A way or track laid down for walking or made by continual treading",
+      "example_en": "The forest path wound through dense trees along the hillside.",
+      "tr": {
+        "fr": {
+          "word": "chemin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pfad",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sendero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sentiero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caminho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тропа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पथ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

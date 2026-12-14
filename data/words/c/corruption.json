@@ -1,0 +1,58 @@
+{
+  "en": "corruption",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Dishonest or fraudulent conduct by those in power",
+      "example_en": "Political corruption undermined public trust in government institutions completely and dangerously.",
+      "tr": {
+        "fr": {
+          "word": "corruption",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Korruption",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corrupción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corruzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corrupção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "коррупция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فساد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भ्रष्टाचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of decay or deterioration"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "stool",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A seat without a back or arms, typically resting on three or four legs or on a single pedestal",
+      "example_en": "The tall bar stool provided seating at the kitchen counter for casual meals.",
+      "tr": {
+        "fr": {
+          "word": "tabouret",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hocker",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "taburete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sgabello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "banqueta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "табурет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرسي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a piece of feces"
+  ],
+  "retired": []
+}

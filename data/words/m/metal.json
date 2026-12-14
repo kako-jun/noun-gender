@@ -1,0 +1,56 @@
+{
+  "en": "metal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A solid material that is typically hard, shiny, malleable, and good conductor of heat",
+      "example_en": "The precious metal jewelry sparkled brilliantly under the bright lights in the upscale jewelry store.",
+      "tr": {
+        "fr": {
+          "word": "métal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Metall",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "metal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "metallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "metal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "металл",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معدن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धातु",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

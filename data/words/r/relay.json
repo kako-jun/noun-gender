@@ -1,0 +1,56 @@
+{
+  "en": "relay",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of people or animals engaged in a task for a period of time and then replaced by others",
+      "example_en": "The Olympic relay was a group of people engaged in task breaking previous record.",
+      "tr": {
+        "fr": {
+          "word": "relais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Staffel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "relevo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "staffetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "revezamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "эстафета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تتابع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिले",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

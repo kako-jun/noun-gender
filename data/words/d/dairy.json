@@ -1,0 +1,56 @@
+{
+  "en": "dairy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building or room for the processing, storage, and distribution of milk and milk products",
+      "example_en": "The organic dairy produced fresh artisanal cheese and milk for local markets.",
+      "tr": {
+        "fr": {
+          "word": "laiterie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Molkerei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lechería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "latteria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "leiteria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "молочная ферма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصنع ألبان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डेयरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

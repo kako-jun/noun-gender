@@ -1,0 +1,55 @@
+{
+  "en": "truth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fact",
+      "tr": {
+        "fr": {
+          "word": "vérité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wahrheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "verdad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "verità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "verdade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "правда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حقيقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सत्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

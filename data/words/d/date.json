@@ -1,0 +1,58 @@
+{
+  "en": "date",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular day of the month or year identified by a number",
+      "example_en": "The first date sparked a lifelong romantic relationship together for the couple.",
+      "tr": {
+        "fr": {
+          "word": "date",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Datum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fecha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "data",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "data",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تاريخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तारीख",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a social or romantic appointment"
+  ],
+  "retired": []
+}

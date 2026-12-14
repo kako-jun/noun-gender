@@ -1,0 +1,56 @@
+{
+  "en": "galaxy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A massive system of stars, stellar remnants, gas, and dust bound together by gravitational force",
+      "example_en": "The Milky Way galaxy contains billions of stars, planets, and other celestial bodies.",
+      "tr": {
+        "fr": {
+          "word": "galaxie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Galaxie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "galaxia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "galassia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "galáxia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "галактика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आकाशगंगा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

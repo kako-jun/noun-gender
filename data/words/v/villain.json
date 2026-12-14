@@ -1,0 +1,55 @@
+{
+  "en": "villain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Bad person",
+      "tr": {
+        "fr": {
+          "word": "méchant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schurke",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "villano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "malfattore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vilão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "злодей",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شرير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खलनायक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

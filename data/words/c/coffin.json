@@ -1,0 +1,55 @@
+{
+  "en": "coffin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Burial box",
+      "tr": {
+        "fr": {
+          "word": "cercueil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sarg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ataúd",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caixão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гроб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نعش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ताबूत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

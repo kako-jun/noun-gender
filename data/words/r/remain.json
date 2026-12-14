@@ -1,0 +1,58 @@
+{
+  "en": "remain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A part left over after other parts have been removed or used",
+      "example_en": "The archaeological remain was a part left over revealing ancient settlement patterns clearly today.",
+      "tr": {
+        "fr": {
+          "word": "reste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überrest",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "resto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "остаток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بقايا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवशेष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a historical or archaeological relic"
+  ],
+  "retired": []
+}

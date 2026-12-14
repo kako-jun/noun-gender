@@ -1,0 +1,56 @@
+{
+  "en": "luggage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Suitcases or other bags in which to pack personal belongings for traveling",
+      "example_en": "Their heavy vacation luggage unfortunately exceeded the airline's strict weight restrictions by several pounds significantly.",
+      "tr": {
+        "fr": {
+          "word": "bagages",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gepäck",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "equipaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bagaglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bagagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "багаж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمتعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सामान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

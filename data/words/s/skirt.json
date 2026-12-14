@@ -1,0 +1,56 @@
+{
+  "en": "skirt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A woman's outer garment fastened around the waist and hanging down around the legs",
+      "example_en": "The knee-length skirt was appropriate for the business meeting and professional office environment.",
+      "tr": {
+        "fr": {
+          "word": "jupe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rock",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "falda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gonna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "saia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "юбка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنورة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्कर्ट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

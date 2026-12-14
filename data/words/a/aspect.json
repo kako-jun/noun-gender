@@ -1,0 +1,58 @@
+{
+  "en": "aspect",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular part or feature of something",
+      "example_en": "Every single aspect of the project was meticulously planned and executed with great attention.",
+      "tr": {
+        "fr": {
+          "word": "aspect",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aspekt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aspecto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aspetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aspecto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аспект",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جانب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहलू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the appearance to the eye or mind"
+  ],
+  "retired": []
+}

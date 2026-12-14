@@ -1,0 +1,58 @@
+{
+  "en": "slope",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A surface of which one end or side is at a higher level than another",
+      "example_en": "The steep mountain slope presented a significant challenge for even experienced hikers and climbers.",
+      "tr": {
+        "fr": {
+          "word": "pente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pendiente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pendenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "encosta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "склон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منحدر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ढलान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a rising or falling surface"
+  ],
+  "retired": []
+}

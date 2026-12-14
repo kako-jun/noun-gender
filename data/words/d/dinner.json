@@ -1,0 +1,56 @@
+{
+  "en": "dinner",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The main meal of the day, taken either around midday or in the evening",
+      "example_en": "Family dinner brought everyone together happily every evening to share the day.",
+      "tr": {
+        "fr": {
+          "word": "dîner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abendessen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jantar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ужин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عشاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रात्रिभोज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "hat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A shaped covering for the head worn for warmth, as a fashion item, or as part of a uniform",
+      "example_en": "The elegant wide-brimmed hat protected her face from intense summer sunlight.",
+      "tr": {
+        "fr": {
+          "word": "chapeau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sombrero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cappello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chapéu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шляпа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टोपी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

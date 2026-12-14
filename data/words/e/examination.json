@@ -1,0 +1,58 @@
+{
+  "en": "examination",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A detailed inspection or investigation",
+      "example_en": "The thorough medical examination revealed underlying health conditions requiring immediate treatment.",
+      "tr": {
+        "fr": {
+          "word": "examen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Untersuchung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "examen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экзамен",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فحص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परीक्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal test of knowledge or proficiency in a subject or skill"
+  ],
+  "retired": []
+}

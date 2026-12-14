@@ -1,0 +1,55 @@
+{
+  "en": "whip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Flexible striking tool",
+      "tr": {
+        "fr": {
+          "word": "fouet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Peitsche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "látigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frusta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chicote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кнут",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سوط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

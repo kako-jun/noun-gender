@@ -1,0 +1,56 @@
+{
+  "en": "income",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Money received, especially on a regular basis, for work or through investments",
+      "example_en": "Steady monthly income from employment provided financial security for the entire family.",
+      "tr": {
+        "fr": {
+          "word": "revenu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einkommen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ingreso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "reddito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "renda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دخل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

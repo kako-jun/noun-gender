@@ -1,0 +1,55 @@
+{
+  "en": "drip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small drop of liquid",
+      "tr": {
+        "fr": {
+          "word": "goutte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tropfen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "goccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "капля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बूंद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

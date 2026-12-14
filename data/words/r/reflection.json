@@ -1,0 +1,58 @@
+{
+  "en": "reflection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The throwing back of light, heat, or sound from a surface",
+      "example_en": "The mirror reflection was the throwing back of light from surface showing morning appearance.",
+      "tr": {
+        "fr": {
+          "word": "reflet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reflexion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reflejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riflessione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reflexo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отражение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انعكاس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिबिंब",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "serious thought or consideration"
+  ],
+  "retired": []
+}

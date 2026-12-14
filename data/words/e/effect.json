@@ -1,0 +1,58 @@
+{
+  "en": "effect",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A change that is a result or consequence of an action or other cause",
+      "example_en": "The positive effect of exercise improved overall health significantly for participants.",
+      "tr": {
+        "fr": {
+          "word": "effet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wirkung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "efecto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "effetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "efeito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "эффект",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تأثير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रभाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state of being operative"
+  ],
+  "retired": []
+}

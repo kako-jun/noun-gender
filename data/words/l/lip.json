@@ -1,0 +1,56 @@
+{
+  "en": "lip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Either of the two fleshy parts forming the upper and lower edges of the opening of the mouth",
+      "example_en": "Chapped lip required moisturizing balm during harsh winter weather to prevent painful cracking.",
+      "tr": {
+        "fr": {
+          "word": "lèvre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lippe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "labio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "labbro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lábio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "губа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "होंठ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

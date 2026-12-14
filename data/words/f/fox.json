@@ -1,0 +1,56 @@
+{
+  "en": "fox",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A carnivorous mammal of the dog family with a pointed muzzle and bushy tail, proverbial for its cunning",
+      "example_en": "The cunning red fox escaped pursuing hunters by hiding in the dense forest.",
+      "tr": {
+        "fr": {
+          "word": "renard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fuchs",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "zorro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "volpe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "raposa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лиса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثعلب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लोमड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

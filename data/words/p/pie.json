@@ -1,0 +1,58 @@
+{
+  "en": "pie",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A baked dish of fruit, meat, or vegetables covered with pastry",
+      "example_en": "Apple pie represented traditional American comfort food served warm with vanilla ice cream.",
+      "tr": {
+        "fr": {
+          "word": "tarte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kuchen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pastel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "torta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "torta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пирог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فطيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a whole considered as divided into shares"
+  ],
+  "retired": []
+}

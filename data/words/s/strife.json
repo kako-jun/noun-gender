@@ -1,0 +1,58 @@
+{
+  "en": "strife",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Angry or bitter disagreement over fundamental issues",
+      "example_en": "The political strife between opposing factions threatened to tear the nation apart during the crisis.",
+      "tr": {
+        "fr": {
+          "word": "conflit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Streit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conflicto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conflitto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conflito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "раздор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صراع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कलह",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "conflict"
+  ],
+  "retired": []
+}

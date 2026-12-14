@@ -1,0 +1,58 @@
+{
+  "en": "project",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An individual or collaborative enterprise carefully planned to achieve a particular aim",
+      "example_en": "The science project was an individual enterprise carefully planned to achieve particular aim successfully.",
+      "tr": {
+        "fr": {
+          "word": "projet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Projekt",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "proyecto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "progetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "projeto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проект",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشروع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परियोजना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a proposed undertaking"
+  ],
+  "retired": []
+}

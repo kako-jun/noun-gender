@@ -1,0 +1,58 @@
+{
+  "en": "think",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of thinking",
+      "example_en": "A quick think helped him solve the puzzle before time ran out on the competition.",
+      "tr": {
+        "fr": {
+          "word": "réflexion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nachdenken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reflexión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pensiero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reflexão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "размышление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تفكير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सोच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a period of time spent thinking"
+  ],
+  "retired": []
+}

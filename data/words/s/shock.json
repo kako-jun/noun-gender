@@ -1,0 +1,58 @@
+{
+  "en": "shock",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden upsetting or surprising event or experience",
+      "example_en": "The electrical shock from the faulty appliance sent him straight to the emergency room.",
+      "tr": {
+        "fr": {
+          "word": "choc",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schock",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "choque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "shock",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "choque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صدمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झटका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden discharge of electricity through a part of the body"
+  ],
+  "retired": []
+}

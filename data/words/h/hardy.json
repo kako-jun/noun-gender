@@ -1,0 +1,58 @@
+{
+  "en": "hardy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person capable of enduring difficult conditions",
+      "example_en": "The experienced mountain climber proved to be a true hardy capable of enduring extreme cold and harsh conditions.",
+      "tr": {
+        "fr": {
+          "word": "robustesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Robustheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resistencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "robusto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "robustez",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выносливость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صلابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दृढ़ता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "robust and resilient"
+  ],
+  "retired": []
+}

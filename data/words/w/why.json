@@ -1,0 +1,55 @@
+{
+  "en": "why",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "For what reason",
+      "tr": {
+        "fr": {
+          "word": "raison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "razón",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "motivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "razão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "причина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سبب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कारण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

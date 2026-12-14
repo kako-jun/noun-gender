@@ -1,0 +1,56 @@
+{
+  "en": "interview",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A meeting of people face to face, especially for consultation",
+      "example_en": "The job interview lasted two hours and included questions about experience and skills.",
+      "tr": {
+        "fr": {
+          "word": "entretien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Interview",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "entrevista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intervista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "entrevista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "интервью",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقابلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साक्षात्कार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

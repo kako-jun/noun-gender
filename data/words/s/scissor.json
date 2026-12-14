@@ -1,0 +1,58 @@
+{
+  "en": "scissor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cutting instrument with two crossed pivoting blades",
+      "example_en": "The sharp scissor was a cutting instrument with two crossed blades cutting fabric precisely.",
+      "tr": {
+        "fr": {
+          "word": "ciseau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tijera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "forbice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tesoura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ножницы",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कैंची",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of cutting with scissors"
+  ],
+  "retired": []
+}

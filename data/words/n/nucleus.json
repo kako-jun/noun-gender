@@ -1,0 +1,58 @@
+{
+  "en": "nucleus",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The central and most important part of an object or group",
+      "example_en": "The atomic nucleus contained protons and neutrons in the center.",
+      "tr": {
+        "fr": {
+          "word": "noyau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kern",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "núcleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nucleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "núcleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ядро",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نواة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाभिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the positively charged core of an atom"
+  ],
+  "retired": []
+}

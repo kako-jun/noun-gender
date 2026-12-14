@@ -1,0 +1,55 @@
+{
+  "en": "threat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Danger",
+      "tr": {
+        "fr": {
+          "word": "menace",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bedrohung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amenaza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "minaccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "угроза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تهديد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खतरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

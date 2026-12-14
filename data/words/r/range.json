@@ -1,0 +1,58 @@
+{
+  "en": "range",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The area of variation between upper and lower limits",
+      "example_en": "The temperature range was the area of variation between upper and lower measurement limits.",
+      "tr": {
+        "fr": {
+          "word": "gamme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bereich",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rango",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gamma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "intervalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "диапазон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نطاق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीमा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a set of different things of the same general type"
+  ],
+  "retired": []
+}

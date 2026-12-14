@@ -1,0 +1,55 @@
+{
+  "en": "chance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Opportunity",
+      "tr": {
+        "fr": {
+          "word": "chance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oportunidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "opportunità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oportunidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шанс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवसर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

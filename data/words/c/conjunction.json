@@ -1,0 +1,57 @@
+{
+  "en": "conjunction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Combination",
+      "tr": {
+        "fr": {
+          "word": "conjonction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbindung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conjunción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "congiunzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conjunção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сочетание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اقتران",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संयोजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "connecting word in grammar"
+  ],
+  "retired": []
+}

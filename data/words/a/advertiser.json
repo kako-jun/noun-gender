@@ -1,0 +1,56 @@
+{
+  "en": "advertiser",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or company that advertises products, services, or events",
+      "example_en": "The major advertiser decided to shift marketing budget from traditional media to social platforms.",
+      "tr": {
+        "fr": {
+          "word": "annonceur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Werbetreibender",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anunciante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inserzionista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anunciante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рекламодатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معلن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विज्ञापनदाता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

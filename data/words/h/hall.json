@@ -1,0 +1,56 @@
+{
+  "en": "hall",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The room or space just inside the front entrance of a house or apartment",
+      "example_en": "The entrance hall featured beautiful artwork and an elegant crystal chandelier overhead.",
+      "tr": {
+        "fr": {
+          "word": "vestibule",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vestíbulo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corredor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ردهة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हॉल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

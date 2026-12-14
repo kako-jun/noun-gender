@@ -1,0 +1,56 @@
+{
+  "en": "museum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building in which objects of historical, scientific, artistic, or cultural interest are stored and exhibited",
+      "example_en": "The natural history museum featured dinosaur fossils and mineral collections from around the world.",
+      "tr": {
+        "fr": {
+          "word": "musée",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Museum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "museo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "museo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "museu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "музей",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متحف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संग्रहालय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

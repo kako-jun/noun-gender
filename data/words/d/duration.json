@@ -1,0 +1,58 @@
+{
+  "en": "duration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time during which something continues or exists",
+      "example_en": "The project duration exceeded original timeline estimates by months due to delays.",
+      "tr": {
+        "fr": {
+          "word": "durée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dauer",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "duración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "durata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "duração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "продолжительность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवधि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the length of time something lasts"
+  ],
+  "retired": []
+}

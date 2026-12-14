@@ -1,0 +1,58 @@
+{
+  "en": "thrust",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A forceful push or drive",
+      "example_en": "The main thrust of her argument emphasized the urgent need for comprehensive environmental protection legislation.",
+      "tr": {
+        "fr": {
+          "word": "poussée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stoß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empuje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spinta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "impulso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "толчок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دفعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धक्का",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the main point or central idea"
+  ],
+  "retired": []
+}

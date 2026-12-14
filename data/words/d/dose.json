@@ -1,0 +1,56 @@
+{
+  "en": "dose",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A quantity of medicine or drug taken or recommended to be taken at a particular time",
+      "example_en": "The prescribed dose relieved the patient's chronic pain effectively every single day.",
+      "tr": {
+        "fr": {
+          "word": "dose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dosis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dosis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جرعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खुराक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

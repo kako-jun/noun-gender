@@ -1,0 +1,56 @@
+{
+  "en": "jealousy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or feeling of being resentful of someone due to their success, advantages, or possessions",
+      "example_en": "The bitter jealousy between former friends ultimately destroyed their once strong relationship completely.",
+      "tr": {
+        "fr": {
+          "word": "jalousie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eifersucht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "celos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gelosia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ciúme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ревность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ईर्ष्या",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

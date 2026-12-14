@@ -1,0 +1,56 @@
+{
+  "en": "signal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A gesture, action, or sound that is used to convey information or instructions",
+      "example_en": "The radio signal from the distant spacecraft took hours to reach Earth's receiving stations.",
+      "tr": {
+        "fr": {
+          "word": "signal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Signal",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "señal",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "segnale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sinal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сигнал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إشارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संकेत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

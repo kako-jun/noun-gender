@@ -1,0 +1,56 @@
+{
+  "en": "lumber",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Timber sawn into rough planks or otherwise partly prepared for use as building material",
+      "example_en": "The high-quality construction lumber purchased provided an excellent solid foundation for building the sturdy new house.",
+      "tr": {
+        "fr": {
+          "word": "bois",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bauholz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "madera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "legname",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "madeira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пиломатериал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أخشاب",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लकड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "reach",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The extent or range of application, effect, or influence",
+      "example_en": "The internet reach was the extent of application connecting global audiences instantly worldwide.",
+      "tr": {
+        "fr": {
+          "word": "portée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reichweite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alcance",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "portata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alcance",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "досягаемость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहुंच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the distance to which something extends"
+  ],
+  "retired": []
+}

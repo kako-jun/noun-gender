@@ -1,0 +1,58 @@
+{
+  "en": "forth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Forward movement",
+      "example_en": "The forth of the expedition into uncharted territory required months of careful preparation and planning.",
+      "tr": {
+        "fr": {
+          "word": "avancée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fortschritt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "avance",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "avanzamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "progressão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "продвижение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حركة للأمام",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आगे की गति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "onward progress from a starting point"
+  ],
+  "retired": []
+}

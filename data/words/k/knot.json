@@ -1,0 +1,58 @@
+{
+  "en": "knot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fastening made by looping a piece of string, rope, or fabric and tightening it",
+      "example_en": "The sailor's knot securely fastened the boat to the dock during the storm.",
+      "tr": {
+        "fr": {
+          "word": "nœud",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knoten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nodo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nó",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "узел",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गांठ",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a unit of speed equal to one nautical mile per hour"
+  ],
+  "retired": []
+}

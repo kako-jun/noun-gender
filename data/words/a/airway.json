@@ -1,0 +1,58 @@
+{
+  "en": "airway",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A route regularly followed by aircraft",
+      "example_en": "The commercial airway between major cities accommodates hundreds of daily flights carrying business travelers.",
+      "tr": {
+        "fr": {
+          "word": "voie aérienne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Luftweg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vía aérea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rotta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "via aérea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "трасса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممر جوي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वायुमार्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a passage by which air reaches the lungs"
+  ],
+  "retired": []
+}

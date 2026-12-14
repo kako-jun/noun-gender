@@ -1,0 +1,56 @@
+{
+  "en": "ratio",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quantitative relation between two amounts showing the number of times one value contains another",
+      "example_en": "The golden ratio was the quantitative relation between two amounts showing proportional relationship.",
+      "tr": {
+        "fr": {
+          "word": "rapport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verhältnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "proporción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rapporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "razão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "соотношение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نسبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुपात",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

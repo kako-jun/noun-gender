@@ -1,0 +1,55 @@
+{
+  "en": "boy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Male child",
+      "tr": {
+        "fr": {
+          "word": "garçon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Junge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "niño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ragazzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "menino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мальчик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صبي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लड़का",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

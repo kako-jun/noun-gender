@@ -1,0 +1,56 @@
+{
+  "en": "jump",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of jumping from a surface by pushing upward with the legs and feet",
+      "example_en": "The athlete's impressive high jump successfully broke the previous school record by several inches.",
+      "tr": {
+        "fr": {
+          "word": "saut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sprung",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "salto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прыжок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قفزة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छलांग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

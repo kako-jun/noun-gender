@@ -1,0 +1,56 @@
+{
+  "en": "gentry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "People of good social position, specifically the class of people next below the nobility",
+      "example_en": "The English gentry historically owned vast rural estates and wielded considerable social and political influence in local affairs.",
+      "tr": {
+        "fr": {
+          "word": "petite noblesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Adel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nobleza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nobiltà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pequena nobreza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дворянство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نبلاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुलीन वर्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

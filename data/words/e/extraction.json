@@ -1,0 +1,58 @@
+{
+  "en": "extraction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of taking out something, especially using effort or force",
+      "example_en": "The tooth extraction required local anesthesia and careful technique by the dentist.",
+      "tr": {
+        "fr": {
+          "word": "extraction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Extraktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "extracción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "estrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "extração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "извлечение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استخراج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निष्कर्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the ethnic origin of someone's family"
+  ],
+  "retired": []
+}

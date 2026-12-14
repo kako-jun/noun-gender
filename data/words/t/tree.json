@@ -1,0 +1,55 @@
+{
+  "en": "tree",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Plant",
+      "tr": {
+        "fr": {
+          "word": "arbre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Baum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "árbol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "albero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "árvore",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дерево",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شجرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वृक्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

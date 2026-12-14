@@ -1,0 +1,58 @@
+{
+  "en": "slash",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cut made with a wide, sweeping stroke",
+      "example_en": "The budget slash eliminated several important programs that served the local community for decades.",
+      "tr": {
+        "fr": {
+          "word": "entaille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnitt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "taglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разрез",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कटौती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an oblique stroke used in writing or printing"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "suicide",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of killing oneself intentionally",
+      "example_en": "Teen suicide prevention programs in schools provide support and resources to students facing mental health challenges.",
+      "tr": {
+        "fr": {
+          "word": "suicide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Selbstmord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suicidio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "suicidio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suicídio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "самоубийство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انتحار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आत्महत्या",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

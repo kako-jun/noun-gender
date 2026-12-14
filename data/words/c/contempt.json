@@ -1,0 +1,58 @@
+{
+  "en": "contempt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The feeling that a person or thing is beneath consideration or worthless",
+      "example_en": "His open contempt for authority caused serious workplace relationship problems with management.",
+      "tr": {
+        "fr": {
+          "word": "mépris",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verachtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desprecio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disprezzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desprezo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "презрение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احتقار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तिरस्कार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "disrespect"
+  ],
+  "retired": []
+}

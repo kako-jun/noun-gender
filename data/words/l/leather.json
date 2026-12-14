@@ -1,0 +1,56 @@
+{
+  "en": "leather",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Material made from the skin of an animal by tanning or similar process",
+      "example_en": "The high-quality leather jacket she purchased lasted through many years of regular wear without problems.",
+      "tr": {
+        "fr": {
+          "word": "cuir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leder",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "couro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кожа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جلد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चमड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

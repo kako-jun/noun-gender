@@ -1,0 +1,58 @@
+{
+  "en": "serviceman",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person serving in the armed forces",
+      "example_en": "The dedicated serviceman completed three tours of duty overseas defending national security interests abroad.",
+      "tr": {
+        "fr": {
+          "word": "militaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Soldat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "militar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "militare",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "militar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "военнослужащий",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عسكري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सैनिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a male member of the military"
+  ],
+  "retired": []
+}

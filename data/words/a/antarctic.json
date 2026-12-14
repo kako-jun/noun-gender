@@ -1,0 +1,58 @@
+{
+  "en": "antarctic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The region around the South Pole",
+      "example_en": "The Antarctic continent contains approximately ninety percent of the world's ice in frozen form.",
+      "tr": {
+        "fr": {
+          "word": "Antarctique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Antarktis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Antártida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "antartico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Antártida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Антарктика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قارة قطبية جنوبية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंटार्कटिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the southernmost continent surrounding the South Pole"
+  ],
+  "retired": []
+}

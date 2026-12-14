@@ -1,0 +1,58 @@
+{
+  "en": "contribution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something given to a common fund or collection",
+      "example_en": "Her generous financial contribution funded the entire scholarship program successfully this year.",
+      "tr": {
+        "fr": {
+          "word": "contribution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beitrag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contribución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contributo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contribuição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вклад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مساهمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "योगदान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "participation in bringing about a result"
+  ],
+  "retired": []
+}

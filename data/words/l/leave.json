@@ -1,0 +1,58 @@
+{
+  "en": "leave",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Permission to be absent from work or duty",
+      "example_en": "The generous maternity leave policy allowed new mothers important bonding time with their newborn babies.",
+      "tr": {
+        "fr": {
+          "word": "congé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Urlaub",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "permiso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "permesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "licença",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отпуск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إجازة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छुट्टी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "formal permission to do something"
+  ],
+  "retired": []
+}

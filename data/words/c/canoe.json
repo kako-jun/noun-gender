@@ -1,0 +1,55 @@
+{
+  "en": "canoe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Small boat",
+      "tr": {
+        "fr": {
+          "word": "canoë",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kanu",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "canoa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "canoa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "canoa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "каноэ",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زورق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डोंगी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

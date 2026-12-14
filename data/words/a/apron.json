@@ -1,0 +1,56 @@
+{
+  "en": "apron",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A protective garment worn over the front of one's clothes and tied at the back",
+      "example_en": "She tied her grandmother's vintage cotton apron around her waist before starting to bake cookies.",
+      "tr": {
+        "fr": {
+          "word": "tablier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schürze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "delantal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grembiule",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avental",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фартук",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مئزر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एप्रन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

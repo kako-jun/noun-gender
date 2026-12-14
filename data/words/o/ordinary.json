@@ -1,0 +1,58 @@
+{
+  "en": "ordinary",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "With no special or distinctive features",
+      "example_en": "The extraordinary emergency situation required measures beyond ordinary standard procedures immediately.",
+      "tr": {
+        "fr": {
+          "word": "ordinaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewöhnliche",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ordinario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ordinario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ordinário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обычное",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عادي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सामान्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that is usual or normal"
+  ],
+  "retired": []
+}

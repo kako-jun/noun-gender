@@ -1,0 +1,56 @@
+{
+  "en": "inventory",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A complete list of items such as property, goods in stock, or the contents of a building",
+      "example_en": "Comprehensive warehouse inventory management tracks products from initial delivery through final shipment to customers or retail stores.",
+      "tr": {
+        "fr": {
+          "word": "inventaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Inventar",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inventario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inventario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inventário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инвентарь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूची",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

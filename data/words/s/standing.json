@@ -1,0 +1,58 @@
+{
+  "en": "standing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Position, status, or reputation",
+      "example_en": "His professional standing in the community was damaged by the scandal and subsequent investigation.",
+      "tr": {
+        "fr": {
+          "word": "statut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ansehen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "posición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "posizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "posição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "положение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिष्ठा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the period of time for which something has existed or lasted"
+  ],
+  "retired": []
+}

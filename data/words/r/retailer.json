@@ -1,0 +1,56 @@
+{
+  "en": "retailer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A business or person that sells goods to the public in relatively small quantities for use or consumption",
+      "example_en": "The local retailer adapted business strategies creatively to compete with large online shopping platforms and maintain profitability.",
+      "tr": {
+        "fr": {
+          "word": "détaillant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einzelhändler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "minorista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rivenditore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "varejista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "розничный торговец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بائع تجزئة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खुदरा विक्रेता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

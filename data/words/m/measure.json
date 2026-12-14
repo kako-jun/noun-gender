@@ -1,0 +1,58 @@
+{
+  "en": "measure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A plan or course of action taken to achieve a result",
+      "example_en": "The new comprehensive safety measure effectively prevented workplace accidents and injuries throughout the entire facility.",
+      "tr": {
+        "fr": {
+          "word": "mesure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Maßnahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "medida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "misura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "medida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мера",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إجراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपाय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a unit used for expressing size or amount"
+  ],
+  "retired": []
+}

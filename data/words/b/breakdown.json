@@ -1,0 +1,57 @@
+{
+  "en": "breakdown",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Failure",
+      "tr": {
+        "fr": {
+          "word": "panne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zusammenbruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "avería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guasto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colapso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поломка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عطل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विफलता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "detailed analysis"
+  ],
+  "retired": []
+}

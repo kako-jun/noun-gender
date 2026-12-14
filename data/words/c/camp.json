@@ -1,0 +1,55 @@
+{
+  "en": "camp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Site",
+      "tr": {
+        "fr": {
+          "word": "camp",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lager",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "campamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "campo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acampamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лагерь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معسكر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिविर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

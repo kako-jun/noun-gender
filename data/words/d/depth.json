@@ -1,0 +1,58 @@
+{
+  "en": "depth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The distance from the top or surface down",
+      "example_en": "The ocean depth remains largely unexplored territory for scientists studying marine life.",
+      "tr": {
+        "fr": {
+          "word": "profondeur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tiefe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "profundidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "profondità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "profundidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "глубина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गहराई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "complexity or profundity of thought"
+  ],
+  "retired": []
+}

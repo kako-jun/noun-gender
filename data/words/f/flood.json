@@ -1,0 +1,56 @@
+{
+  "en": "flood",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An overflowing of a large amount of water beyond its normal confines, especially over what is normally dry land",
+      "example_en": "The spring flood caused extensive property damage to riverside homes and businesses downstream.",
+      "tr": {
+        "fr": {
+          "word": "inondation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überschwemmung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inundación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inondazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inundação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наводнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فيضان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाढ़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

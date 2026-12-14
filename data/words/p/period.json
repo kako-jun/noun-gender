@@ -1,0 +1,59 @@
+{
+  "en": "period",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A length or portion of time",
+      "example_en": "The Victorian period was a length of time that influenced architectural design and culture.",
+      "tr": {
+        "fr": {
+          "word": "période",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeitraum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "período",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "periodo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "período",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "период",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فترة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवधि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the interval of time between recurrences",
+    "a punctuation mark"
+  ],
+  "retired": []
+}

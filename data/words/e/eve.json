@@ -1,0 +1,56 @@
+{
+  "en": "eve",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The day or period of time immediately before an event or occasion",
+      "example_en": "Christmas Eve brought families together for traditional celebrations and festive meals.",
+      "tr": {
+        "fr": {
+          "word": "veille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorabend",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "víspera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vigilia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "véspera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "канун",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عشية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पूर्व संध्या",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

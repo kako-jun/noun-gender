@@ -1,0 +1,56 @@
+{
+  "en": "flea",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small wingless jumping insect that feeds on the blood of mammals and birds",
+      "example_en": "The tiny flea infestation caused the dog to scratch constantly and uncomfortably throughout the day.",
+      "tr": {
+        "fr": {
+          "word": "puce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Floh",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pulga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pulce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pulga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "блоха",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برغوث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पिस्सू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

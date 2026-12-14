@@ -1,0 +1,58 @@
+{
+  "en": "extension",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A part that is added to something to enlarge or prolong it",
+      "example_en": "The deadline extension provided students additional time to complete their research papers.",
+      "tr": {
+        "fr": {
+          "word": "extension",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erweiterung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "extensión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "estensione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "extensão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расширение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمديد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विस्तार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of becoming larger or longer"
+  ],
+  "retired": []
+}

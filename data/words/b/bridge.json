@@ -1,0 +1,55 @@
+{
+  "en": "bridge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Connection",
+      "tr": {
+        "fr": {
+          "word": "pont",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brücke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "puente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ponte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ponte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мост",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جسر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

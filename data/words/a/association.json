@@ -1,0 +1,58 @@
+{
+  "en": "association",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of people organized for a joint purpose",
+      "example_en": "The homeowners association organizes regular community events and maintains common areas throughout the neighborhood.",
+      "tr": {
+        "fr": {
+          "word": "association",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vereinigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asociación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "associazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "associação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ассоциация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جمعية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संघ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a connection or cooperative link between people or organizations"
+  ],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "clue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Hint or indication",
+      "tr": {
+        "fr": {
+          "word": "indice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hinweis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "indizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "улика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دليل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुराग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "evidence helping solve mystery"
+  ],
+  "retired": []
+}

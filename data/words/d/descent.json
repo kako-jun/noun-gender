@@ -1,0 +1,58 @@
+{
+  "en": "descent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An action of moving downward",
+      "example_en": "The steep mountain descent challenged even experienced hikers today on the trail.",
+      "tr": {
+        "fr": {
+          "word": "descente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abstieg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "descenso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "discesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "descida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спуск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نزول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वंश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "lineage or ancestry traced from an ancestor"
+  ],
+  "retired": []
+}

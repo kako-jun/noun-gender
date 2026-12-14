@@ -1,0 +1,56 @@
+{
+  "en": "express",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A train or other vehicle that travels at high speed with few intermediate stops",
+      "example_en": "The overnight express train delivered passengers to their destination by early morning.",
+      "tr": {
+        "fr": {
+          "word": "express",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Expresszug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "expreso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "espresso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "expresso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экспресс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطار سريع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एक्सप्रेस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

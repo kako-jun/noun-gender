@@ -1,0 +1,56 @@
+{
+  "en": "muscle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A band of fibrous tissue with the ability to contract, producing movement in the body",
+      "example_en": "The severely strained muscle required complete rest and intensive physical therapy for recovery.",
+      "tr": {
+        "fr": {
+          "word": "muscle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Muskel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "músculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "muscolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "músculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мышца",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عضلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मांसपेशी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "whiskey",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Alcoholic drink",
+      "tr": {
+        "fr": {
+          "word": "whisky",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Whisky",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "whisky",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "whisky",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "uísque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "виски",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ويسكي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्हिस्की",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

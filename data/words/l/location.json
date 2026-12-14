@@ -1,0 +1,58 @@
+{
+  "en": "location",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular place or position",
+      "example_en": "The restaurant's prime downtown location naturally attracted many interested potential business buyers during the sale.",
+      "tr": {
+        "fr": {
+          "word": "emplacement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Standort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ubicación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "posizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "localização",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "местоположение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موقع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्थान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of locating or placing something"
+  ],
+  "retired": []
+}

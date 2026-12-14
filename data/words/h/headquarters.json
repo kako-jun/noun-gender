@@ -1,0 +1,58 @@
+{
+  "en": "headquarters",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The premises occupied by a military commander and their staff",
+      "example_en": "The general established military headquarters in a strategic location protected by multiple defensive perimeters and surveillance systems.",
+      "tr": {
+        "fr": {
+          "word": "quartier général",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hauptquartier",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sede",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quartier generale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quartel-general",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "штаб-квартира",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुख्यालय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the center of operations"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "obstruction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing that impedes or prevents passage or progress",
+      "example_en": "The road obstruction delayed traffic for hours during rush hour.",
+      "tr": {
+        "fr": {
+          "word": "obstruction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hindernis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "obstrucción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ostruzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "obstrução",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "препятствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عائق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रुकावट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of obstructing"
+  ],
+  "retired": []
+}

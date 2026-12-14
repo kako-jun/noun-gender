@@ -1,0 +1,56 @@
+{
+  "en": "apparatus",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The technical equipment or machinery needed for a particular activity or purpose",
+      "example_en": "The complex scientific apparatus required careful calibration before conducting any experimental measurements.",
+      "tr": {
+        "fr": {
+          "word": "appareil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Apparat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aparato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "apparato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aparelho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аппарат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جهاز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

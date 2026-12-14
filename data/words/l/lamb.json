@@ -1,0 +1,59 @@
+{
+  "en": "lamb",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A young sheep less than one year old",
+      "example_en": "The spring lamb grazed peacefully in the green meadow with its protective mother nearby.",
+      "tr": {
+        "fr": {
+          "word": "agneau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lamm",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cordero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "agnello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cordeiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ягненок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मेमना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the flesh of a young sheep used as food",
+    "a gentle or innocent person"
+  ],
+  "retired": []
+}

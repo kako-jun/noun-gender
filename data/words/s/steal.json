@@ -1,0 +1,58 @@
+{
+  "en": "steal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A bargain",
+      "example_en": "The incredible bargain at the garage sale was truly a steal worth celebrating.",
+      "tr": {
+        "fr": {
+          "word": "affaire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnäppchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ganga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "affare",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pechincha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кража",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صفقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सौदा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of stealing"
+  ],
+  "retired": []
+}

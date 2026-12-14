@@ -1,0 +1,58 @@
+{
+  "en": "abstract",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A summary of the contents of a book, article, or formal speech",
+      "example_en": "The conference requires all speakers to submit an abstract of their presentation.",
+      "tr": {
+        "fr": {
+          "word": "résumé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zusammenfassung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resumen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riassunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resumo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "реферат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملخص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a concept or idea not associated with a specific instance"
+  ],
+  "retired": []
+}

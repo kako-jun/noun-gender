@@ -1,0 +1,58 @@
+{
+  "en": "pat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A light touch or stroke with the hand",
+      "example_en": "The encouraging pat on the shoulder boosted student confidence immediately.",
+      "tr": {
+        "fr": {
+          "word": "tapotement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klaps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "palmadita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pacca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tapinha",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "похлопывание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ربتة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "थपथपाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small mass of a soft substance"
+  ],
+  "retired": []
+}

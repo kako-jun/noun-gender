@@ -1,0 +1,55 @@
+{
+  "en": "cancer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Disease",
+      "tr": {
+        "fr": {
+          "word": "cancer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krebs",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cáncer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cancro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "câncer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرطان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कैंसर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

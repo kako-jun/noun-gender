@@ -1,0 +1,55 @@
+{
+  "en": "toilet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Bathroom fixture",
+      "tr": {
+        "fr": {
+          "word": "toilette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Toilette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inodoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gabinetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vaso sanitário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "туалет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرحاض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शौचालय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

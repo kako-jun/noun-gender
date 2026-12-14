@@ -1,0 +1,56 @@
+{
+  "en": "health",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being free from illness or injury",
+      "example_en": "Good physical health requires balanced nutrition, regular exercise, and adequate sleep daily.",
+      "tr": {
+        "fr": {
+          "word": "santé",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gesundheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salute",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "saúde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "здоровье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वास्थ्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

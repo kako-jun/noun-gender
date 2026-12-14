@@ -1,0 +1,56 @@
+{
+  "en": "headline",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The heading or title at the top of a newspaper article, typically in large letters",
+      "example_en": "The shocking newspaper headline captured widespread public attention about the government corruption scandal.",
+      "tr": {
+        "fr": {
+          "word": "titre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlagzeile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "titular",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "titolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "manchete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заголовок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عنوان رئيسي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुर्खी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

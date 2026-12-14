@@ -1,0 +1,55 @@
+{
+  "en": "umbrella",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Rain protection device",
+      "tr": {
+        "fr": {
+          "word": "parapluie",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Regenschirm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paraguas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ombrello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "guarda-chuva",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зонт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مظلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छाता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

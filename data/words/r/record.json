@@ -1,0 +1,59 @@
+{
+  "en": "record",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing constituting evidence about the past",
+      "example_en": "The medical record was a thing constituting evidence about past documenting patient's treatment history.",
+      "tr": {
+        "fr": {
+          "word": "dossier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufzeichnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "registro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "registro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "registro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запись",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سجل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिकॉर्ड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an account kept in permanent form",
+    "the best performance ever achieved"
+  ],
+  "retired": []
+}

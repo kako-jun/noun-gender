@@ -1,0 +1,56 @@
+{
+  "en": "population",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "All the inhabitants of a particular town, area, or country considered as a collective group",
+      "example_en": "The city population consisted of all inhabitants of the particular area considered as group.",
+      "tr": {
+        "fr": {
+          "word": "population",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bevölkerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "población",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "popolazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "população",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "население",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سكان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जनसंख्या",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

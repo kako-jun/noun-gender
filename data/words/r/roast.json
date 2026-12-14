@@ -1,0 +1,56 @@
+{
+  "en": "roast",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large piece of meat that has been roasted or is intended for roasting",
+      "example_en": "The Sunday roast brought the entire family together around the dinner table for their weekly traditional meal.",
+      "tr": {
+        "fr": {
+          "word": "rôti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Braten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arrosto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жаркое",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شواء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भुना हुआ मांस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "thanksgiving",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The expression of gratitude, especially to God",
+      "example_en": "The traditional Thanksgiving dinner brought the entire extended family together for celebration and gratitude.",
+      "tr": {
+        "fr": {
+          "word": "action de grâces",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Danksagung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acción de gracias",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ringraziamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ação de graças",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "благодарение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عيد الشكر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धन्यवाद देना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an annual national holiday in the US and Canada celebrating the harvest"
+  ],
+  "retired": []
+}

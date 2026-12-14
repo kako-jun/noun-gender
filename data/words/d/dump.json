@@ -1,0 +1,58 @@
+{
+  "en": "dump",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A site for depositing rubbish",
+      "example_en": "The city dump processed tons of waste daily from the community.",
+      "tr": {
+        "fr": {
+          "word": "décharge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Müllhalde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "basurero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "discarica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lixão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свалка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कूड़ाघर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place where waste or unwanted material is left"
+  ],
+  "retired": []
+}

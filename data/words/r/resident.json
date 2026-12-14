@@ -1,0 +1,58 @@
+{
+  "en": "resident",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who lives somewhere permanently or on a long-term basis",
+      "example_en": "The longtime resident was a person who lived somewhere permanently remembering neighborhood history fondly.",
+      "tr": {
+        "fr": {
+          "word": "résident",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewohner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "residente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "residente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "residente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "житель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقيم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निवासी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a medical graduate engaged in specialized practice"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "congress",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Assembly",
+      "tr": {
+        "fr": {
+          "word": "congrès",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kongress",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "congreso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "congresso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "congresso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "конгресс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كونغرس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कांग्रेस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

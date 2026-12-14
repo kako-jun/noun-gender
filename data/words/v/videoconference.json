@@ -1,0 +1,55 @@
+{
+  "en": "videoconference",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Remote meeting via video",
+      "tr": {
+        "fr": {
+          "word": "vidéoconférence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Videokonferenz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "videoconferencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "videoconferenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "videoconferência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "видеоконференция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مؤتمر مرئي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वीडियो सम्मेलन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

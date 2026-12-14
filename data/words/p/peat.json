@@ -1,0 +1,56 @@
+{
+  "en": "peat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Partially decomposed organic matter found in wetlands, used as fuel or gardening material",
+      "example_en": "The partially decomposed peat was found in wetlands and used as sustainable fuel.",
+      "tr": {
+        "fr": {
+          "word": "tourbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Torf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "turba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "torba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "turfa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "торф",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पीट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

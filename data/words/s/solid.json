@@ -1,0 +1,58 @@
+{
+  "en": "solid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance or object that is firm and stable in shape, not liquid or fluid",
+      "example_en": "The heavy solid weighs considerably more than a liquid or gas of equivalent volume.",
+      "tr": {
+        "fr": {
+          "word": "solide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Festkörper",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sólido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "solido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sólido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "твёрдое",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جسم صلب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ठोस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a body or geometric figure having three dimensions"
+  ],
+  "retired": []
+}

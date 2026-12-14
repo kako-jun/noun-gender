@@ -1,0 +1,56 @@
+{
+  "en": "takeover",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of assuming control of something, especially the buying out of one company by another",
+      "example_en": "The hostile corporate takeover attempt was resisted by the company's board of directors and management.",
+      "tr": {
+        "fr": {
+          "word": "rachat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Übernahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adquisición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "acquisizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aquisição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поглощение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استحواذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिग्रहण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

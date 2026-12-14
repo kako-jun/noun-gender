@@ -1,0 +1,58 @@
+{
+  "en": "prune",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dried plum",
+      "example_en": "The sweet prune provided natural sweetness and fiber as a healthy snack alternative to processed candy.",
+      "tr": {
+        "fr": {
+          "word": "pruneau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Backpflaume",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ciruela pasa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prugna secca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ameixa-seca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чернослив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برقوق مجفف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूखा आलूबुखारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the tree that bears plums"
+  ],
+  "retired": []
+}

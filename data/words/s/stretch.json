@@ -1,0 +1,58 @@
+{
+  "en": "stretch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of stretching one's limbs or body",
+      "example_en": "The morning stretch routine helped prevent injury and improved flexibility for athletic activities throughout the day.",
+      "tr": {
+        "fr": {
+          "word": "étirement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dehnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estiramiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "allungamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alongamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "растяжка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمدد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खिंचाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a continuous area or expanse of land or water"
+  ],
+  "retired": []
+}

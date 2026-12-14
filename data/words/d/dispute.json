@@ -1,0 +1,58 @@
+{
+  "en": "dispute",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A disagreement or argument, especially an official one between parties",
+      "example_en": "The border dispute lasted several tense diplomatic decades between the two nations.",
+      "tr": {
+        "fr": {
+          "word": "différend",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Streit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disputa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "controversia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "disputa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نزاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विवाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a debate or controversy"
+  ],
+  "retired": []
+}

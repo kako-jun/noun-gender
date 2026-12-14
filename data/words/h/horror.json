@@ -1,0 +1,56 @@
+{
+  "en": "horror",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An intense feeling of fear, shock, or disgust",
+      "example_en": "The intense horror of the disaster left survivors traumatized for years afterward.",
+      "tr": {
+        "fr": {
+          "word": "horreur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entsetzen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "horror",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orrore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "horror",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ужас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رعب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

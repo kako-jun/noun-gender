@@ -1,0 +1,58 @@
+{
+  "en": "blade",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The flat cutting edge of a knife, saw, or other tool or weapon",
+      "example_en": "The knife's sharp blade easily sliced through the tough material without any effort.",
+      "tr": {
+        "fr": {
+          "word": "lame",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klinge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hoja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lâmina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лезвие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نصل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्लेड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a long narrow leaf of grass or similar plant"
+  ],
+  "retired": []
+}

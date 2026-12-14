@@ -1,0 +1,55 @@
+{
+  "en": "clamp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Gripping tool",
+      "tr": {
+        "fr": {
+          "word": "pince",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klemme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abrazadera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "morsetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grampo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зажим",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشبك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्लैंप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

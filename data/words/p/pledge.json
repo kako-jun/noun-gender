@@ -1,0 +1,58 @@
+{
+  "en": "pledge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A solemn promise or undertaking to do or refrain from doing something",
+      "example_en": "The charity pledge raised funds for homeless shelter operations and community outreach programs.",
+      "tr": {
+        "fr": {
+          "word": "promesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Versprechen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "promesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "promessa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "promessa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обещание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعهد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिज्ञा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something given as security for fulfillment"
+  ],
+  "retired": []
+}

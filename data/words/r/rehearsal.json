@@ -1,0 +1,56 @@
+{
+  "en": "rehearsal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A practice or trial performance of a play or other work for later public presentation",
+      "example_en": "The dress rehearsal was a practice performance of play preparing cast for opening night.",
+      "tr": {
+        "fr": {
+          "word": "répétition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Probe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ensayo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prova",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ensaio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "репетиция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدريب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पूर्वाभ्यास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "shepherd",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who tends and rears sheep, guiding them to pasture and protecting them",
+      "example_en": "The experienced shepherd guided his flock to higher mountain pastures during the warm summer months for grazing.",
+      "tr": {
+        "fr": {
+          "word": "berger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hirte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pastor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pastore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pastor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пастух",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चरवाहा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

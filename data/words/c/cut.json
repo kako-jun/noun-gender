@@ -1,0 +1,58 @@
+{
+  "en": "cut",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An opening or wound made by cutting",
+      "example_en": "The budget cut affected many essential public services significantly across entire region.",
+      "tr": {
+        "fr": {
+          "word": "coupure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnitt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "taglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "порез",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कटौती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a reduction in amount, size, or length"
+  ],
+  "retired": []
+}

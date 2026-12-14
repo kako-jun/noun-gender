@@ -1,0 +1,58 @@
+{
+  "en": "article",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular item or object",
+      "example_en": "The investigative journalist wrote a detailed article exposing corruption in local government offices.",
+      "tr": {
+        "fr": {
+          "word": "article",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Artikel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "artículo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "articolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "artigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "статья",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लेख",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a piece of writing in a newspaper, magazine, or online publication"
+  ],
+  "retired": []
+}

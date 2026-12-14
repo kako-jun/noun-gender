@@ -1,0 +1,56 @@
+{
+  "en": "lock",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mechanism for keeping a door or container fastened, typically operated by a key",
+      "example_en": "The broken rusty lock on the warehouse door unfortunately allowed easy unauthorized building access to intruders.",
+      "tr": {
+        "fr": {
+          "word": "serrure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schloss",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cerradura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "serratura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fechadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "замок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قفل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ताला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

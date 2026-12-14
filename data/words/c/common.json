@@ -1,0 +1,55 @@
+{
+  "en": "common",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Shared area",
+      "tr": {
+        "fr": {
+          "word": "terrain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Allmende",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bien común",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "comune",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "área comum",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "общее",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشترك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साझा क्षेत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

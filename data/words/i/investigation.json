@@ -1,0 +1,58 @@
+{
+  "en": "investigation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of investigating something or someone",
+      "example_en": "The police investigation revealed crucial evidence linking the suspect directly to the crime scene.",
+      "tr": {
+        "fr": {
+          "word": "enquête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Untersuchung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "investigación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "indagine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "investigação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расследование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحقيق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जांच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal systematic inquiry or examination"
+  ],
+  "retired": []
+}

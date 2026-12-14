@@ -1,0 +1,58 @@
+{
+  "en": "impossibility",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or fact of being impossible",
+      "example_en": "The impossibility of completing the project in one week became clear after reviewing all requirements carefully.",
+      "tr": {
+        "fr": {
+          "word": "impossibilité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unmöglichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "imposibilidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "impossibilità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "impossibilidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "невозможность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استحالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "असंभवता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that is impossible"
+  ],
+  "retired": []
+}

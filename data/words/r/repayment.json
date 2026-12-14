@@ -1,0 +1,58 @@
+{
+  "en": "repayment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of paying back a loan or debt",
+      "example_en": "The loan repayment was the action of paying back debt requiring monthly budget planning.",
+      "tr": {
+        "fr": {
+          "word": "remboursement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rückzahlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reembolso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rimborso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reembolso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "погашение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سداد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चुकौती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sum of money paid back"
+  ],
+  "retired": []
+}

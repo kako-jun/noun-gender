@@ -1,0 +1,56 @@
+{
+  "en": "physician",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person qualified to practice medicine, especially one specializing in diagnosis and treatment rather than surgery",
+      "example_en": "The family physician was a person qualified to practice medicine and diagnose various diseases.",
+      "tr": {
+        "fr": {
+          "word": "médecin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arzt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "médico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "medico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "médico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "врач",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिकित्सक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

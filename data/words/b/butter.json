@@ -1,0 +1,55 @@
+{
+  "en": "butter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Dairy spread",
+      "tr": {
+        "fr": {
+          "word": "beurre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Butter",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mantequilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "burro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "manteiga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "масло",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زبدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मक्खन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

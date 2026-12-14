@@ -1,0 +1,58 @@
+{
+  "en": "site",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of ground on which a town, building, or monument is constructed",
+      "example_en": "The archaeological site revealed artifacts from an ancient civilization that thrived thousands of years ago.",
+      "tr": {
+        "fr": {
+          "word": "site",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gelände",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sitio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "local",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "участок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موقع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्थल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a website"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "deficit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The amount by which something, especially a sum of money, is too small",
+      "example_en": "The budget deficit required immediate spending cuts across all departments this year.",
+      "tr": {
+        "fr": {
+          "word": "déficit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Defizit",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "déficit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deficit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "déficit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дефицит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عجز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घाटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a shortfall"
+  ],
+  "retired": []
+}

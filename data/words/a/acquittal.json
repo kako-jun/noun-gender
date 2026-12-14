@@ -1,0 +1,56 @@
+{
+  "en": "acquittal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A judgment that a person is not guilty of the crime with which they have been charged",
+      "example_en": "The jury's acquittal came after deliberations lasting more than three full days.",
+      "tr": {
+        "fr": {
+          "word": "acquittement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Freispruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "absolución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assoluzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "absolvição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оправдание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تبرئة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बरी होना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

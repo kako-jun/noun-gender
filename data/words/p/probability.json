@@ -1,0 +1,58 @@
+{
+  "en": "probability",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The extent to which something is likely to happen or be the case",
+      "example_en": "The high probability was the extent to which something was likely to happen today.",
+      "tr": {
+        "fr": {
+          "word": "probabilité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wahrscheinlichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "probabilidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "probabilità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "probabilidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вероятность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احتمالية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रायिकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a mathematical measure of likelihood"
+  ],
+  "retired": []
+}

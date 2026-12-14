@@ -1,0 +1,58 @@
+{
+  "en": "thirst",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of needing or wanting to drink something",
+      "example_en": "The intense thirst after hours of hiking indicated mild dehydration requiring immediate water intake.",
+      "tr": {
+        "fr": {
+          "word": "soif",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Durst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sed",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sede",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жажда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عطش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्यास",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a strong desire for something"
+  ],
+  "retired": []
+}

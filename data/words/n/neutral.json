@@ -1,0 +1,58 @@
+{
+  "en": "neutral",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or state that does not support either side in a conflict",
+      "example_en": "Switzerland remained officially neutral during both devastating world war conflicts in Europe.",
+      "tr": {
+        "fr": {
+          "word": "neutre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Neutraler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "neutral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "neutrale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "neutro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нейтральный",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محايد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तटस्थ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "not supporting either side"
+  ],
+  "retired": []
+}

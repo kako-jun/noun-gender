@@ -1,0 +1,55 @@
+{
+  "en": "clergyman",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Religious minister",
+      "tr": {
+        "fr": {
+          "word": "ecclésiastique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geistlicher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "clérigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ecclesiastico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "clérigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "священник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رجل دين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पादरी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

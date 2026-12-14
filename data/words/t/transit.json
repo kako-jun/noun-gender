@@ -1,0 +1,55 @@
+{
+  "en": "transit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Process of traveling",
+      "tr": {
+        "fr": {
+          "word": "transit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Durchreise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tránsito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "transito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trânsito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "транзит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عبور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पारगमन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "achievement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing done successfully, typically by effort, courage, or skill",
+      "example_en": "Winning the Nobel Prize represented the pinnacle achievement of her distinguished scientific career.",
+      "tr": {
+        "fr": {
+          "word": "réussite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leistung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "logro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risultato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conquista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "достижение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنجاز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सफलता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

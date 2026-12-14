@@ -1,0 +1,58 @@
+{
+  "en": "registration",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of registering or being registered",
+      "example_en": "The course registration was the action of registering requiring early online submission for classes.",
+      "tr": {
+        "fr": {
+          "word": "inscription",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Registrierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "registro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "registrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "registro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "регистрация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسجيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पंजीकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an entry in a register"
+  ],
+  "retired": []
+}

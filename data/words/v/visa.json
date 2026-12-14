@@ -1,0 +1,55 @@
+{
+  "en": "visa",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Travel permit",
+      "tr": {
+        "fr": {
+          "word": "visa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Visum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "visa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "visto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "visto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "виза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تأشيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वीज़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

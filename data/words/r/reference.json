@@ -1,0 +1,58 @@
+{
+  "en": "reference",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of mentioning or alluding to something",
+      "example_en": "The job reference was the action of mentioning qualifications confirming candidate's excellent previous performance.",
+      "tr": {
+        "fr": {
+          "word": "référence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verweis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "referencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riferimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "referência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ссылка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرجع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संदर्भ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a letter from a previous employer describing qualifications"
+  ],
+  "retired": []
+}

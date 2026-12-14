@@ -1,0 +1,58 @@
+{
+  "en": "correspondence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Letters or emails sent or received",
+      "example_en": "Business correspondence maintained professional relationships with important clients effectively over many years.",
+      "tr": {
+        "fr": {
+          "word": "correspondance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Korrespondenz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "correspondencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corrispondenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "correspondência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "переписка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مراسلات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पत्राचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "communication by exchanging written messages"
+  ],
+  "retired": []
+}

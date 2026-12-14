@@ -1,0 +1,56 @@
+{
+  "en": "girl",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Female child",
+      "example_en": "The bright young girl excelled in mathematics and science classes throughout elementary school.",
+      "tr": {
+        "fr": {
+          "word": "fille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mädchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "niña",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ragazza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "menina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "девочка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فتاة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लड़की",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "screw",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A metal fastener with a spiral thread running around it, twisted into materials to join them together",
+      "example_en": "The loose screw was a metal fastener with spiral thread rattling inside machine.",
+      "tr": {
+        "fr": {
+          "word": "vis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schraube",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tornillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parafuso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "винт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برغي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेंच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

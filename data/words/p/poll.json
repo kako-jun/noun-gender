@@ -1,0 +1,58 @@
+{
+  "en": "poll",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of voting in an election",
+      "example_en": "The exit poll predicted election results before official counting concluded at polling stations.",
+      "tr": {
+        "fr": {
+          "word": "sondage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Umfrage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "encuesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sondaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pesquisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "опрос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استطلاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मतदान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a survey of public opinion by questioning a representative sample"
+  ],
+  "retired": []
+}

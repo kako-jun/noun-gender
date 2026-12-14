@@ -1,0 +1,58 @@
+{
+  "en": "highland",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of high or mountainous land",
+      "example_en": "The rugged Scottish highland scenery inspired poets, painters, and nature lovers for many centuries.",
+      "tr": {
+        "fr": {
+          "word": "terres",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hochland",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tierra alta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "altopiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "planalto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нагорье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرتفعات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्वतीय क्षेत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "elevated regions of a country"
+  ],
+  "retired": []
+}

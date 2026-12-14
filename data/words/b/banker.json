@@ -1,0 +1,58 @@
+{
+  "en": "banker",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who works in banking at a senior level",
+      "example_en": "The investment banker provided expert financial advice to wealthy clients seeking portfolio diversification.",
+      "tr": {
+        "fr": {
+          "word": "banquier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bankier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "banquero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "banchiere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "banqueiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "банкир",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مصرفي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बैंकर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the person running a game at a casino"
+  ],
+  "retired": []
+}

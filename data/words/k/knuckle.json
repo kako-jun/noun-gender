@@ -1,0 +1,56 @@
+{
+  "en": "knuckle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A joint of a finger, especially one of the articulations of a metacarpal with a phalanx",
+      "example_en": "The bruised knuckle resulted from an accidental collision with the heavy door frame.",
+      "tr": {
+        "fr": {
+          "word": "articulation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knöchel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nudillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nocca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nó dos dedos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "костяшка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برجمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उंगली का जोड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

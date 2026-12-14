@@ -1,0 +1,58 @@
+{
+  "en": "scene",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The place where an incident in real life or fiction occurs",
+      "example_en": "The crime scene was the place where incident occurred revealing important forensic evidence.",
+      "tr": {
+        "fr": {
+          "word": "scène",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Szene",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сцена",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشهد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दृश्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a subdivision of an act in a play"
+  ],
+  "retired": []
+}

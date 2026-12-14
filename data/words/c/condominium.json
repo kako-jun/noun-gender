@@ -1,0 +1,55 @@
+{
+  "en": "condominium",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Individually owned apartment in building",
+      "tr": {
+        "fr": {
+          "word": "copropriété",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eigentumswohnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "condominio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "condominio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "condomínio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кондоминиум",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कॉन्डोमिनियम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

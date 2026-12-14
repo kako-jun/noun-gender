@@ -1,0 +1,55 @@
+{
+  "en": "breeze",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A gentle wind",
+      "tr": {
+        "fr": {
+          "word": "brise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "brisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "brezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "brisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бриз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نسيم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हवा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

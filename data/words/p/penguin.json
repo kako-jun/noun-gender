@@ -1,0 +1,56 @@
+{
+  "en": "penguin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flightless seabird with black and white plumage, found primarily in cold southern regions",
+      "example_en": "The flightless penguin had black and white plumage and was found in cold regions.",
+      "tr": {
+        "fr": {
+          "word": "manchot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pinguin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pingüino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pinguino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pinguim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пингвин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطريق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेंगुइन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

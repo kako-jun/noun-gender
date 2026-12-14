@@ -1,0 +1,56 @@
+{
+  "en": "astrophysics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of astronomy concerned with the physical nature of stars and other celestial bodies",
+      "example_en": "Advanced astrophysics research helps scientists understand how stars and galaxies formed in the early universe.",
+      "tr": {
+        "fr": {
+          "word": "astrophysique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Astrophysik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "astrofísica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "astrofisica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "astrofísica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "астрофизика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فيزياء فلكية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खगोल भौतिकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

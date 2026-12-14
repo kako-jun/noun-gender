@@ -1,0 +1,56 @@
+{
+  "en": "supermarket",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large self-service shop selling foods and household goods",
+      "example_en": "The large supermarket chain offers competitive prices and a wide selection of products for shoppers.",
+      "tr": {
+        "fr": {
+          "word": "supermarché",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Supermarkt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "supermercado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "supermercato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "supermercado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "супермаркет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سوبر ماركت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुपरमार्केट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "operation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of functioning or the fact of being active",
+      "example_en": "The complex emergency heart operation successfully saved the patient's life completely.",
+      "tr": {
+        "fr": {
+          "word": "opération",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Operation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "operación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "operazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "operação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "операция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عملية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऑपरेशन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a surgical procedure"
+  ],
+  "retired": []
+}

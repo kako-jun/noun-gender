@@ -1,0 +1,58 @@
+{
+  "en": "airhead",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A silly or foolish person",
+      "example_en": "Despite people calling her an airhead, she graduated with highest honors from the university.",
+      "tr": {
+        "fr": {
+          "word": "écervelé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hohlkopf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cabeza hueca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sciocco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cabeça-de-vento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "глупец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أحمق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूर्ख व्यक्ति",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "someone regarded as lacking intelligence or substance"
+  ],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "businessperson",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person engaged in commercial or industrial business",
+      "tr": {
+        "fr": {
+          "word": "entrepreneur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschäftsmann",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empresario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "imprenditore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empresário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предприниматель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تاجر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यवसायी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "entrepreneur"
+  ],
+  "retired": []
+}

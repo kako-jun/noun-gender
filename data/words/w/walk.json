@@ -1,0 +1,55 @@
+{
+  "en": "walk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Stroll",
+      "tr": {
+        "fr": {
+          "word": "promenade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spaziergang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paseo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passeggiata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caminhada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прогулка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सैर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

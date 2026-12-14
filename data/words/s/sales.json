@@ -1,0 +1,58 @@
+{
+  "en": "sales",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The activity or business of selling products",
+      "example_en": "The monthly sales were the activity of selling products exceeding quarterly targets successfully.",
+      "tr": {
+        "fr": {
+          "word": "ventes",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verkäufe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ventas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vendite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vendas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "продажи",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبيعات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विक्रय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the total amount sold or the amount received from customers"
+  ],
+  "retired": []
+}

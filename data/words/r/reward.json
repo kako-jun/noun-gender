@@ -1,0 +1,58 @@
+{
+  "en": "reward",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing given in recognition of service, effort, or achievement",
+      "example_en": "The cash reward was a thing given in recognition of service motivating employee performance.",
+      "tr": {
+        "fr": {
+          "word": "récompense",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Belohnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recompensa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricompensa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recompensa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "награда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكافأة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुरस्कार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "fair return for good or bad behavior"
+  ],
+  "retired": []
+}

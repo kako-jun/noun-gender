@@ -1,0 +1,56 @@
+{
+  "en": "tag",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A label attached to someone or something for identification or to give other information",
+      "example_en": "The price tag showed the item was marked down significantly during the clearance sale.",
+      "tr": {
+        "fr": {
+          "word": "étiquette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Etikett",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "etiqueta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "etichetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "etiqueta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бирка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطاقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टैग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

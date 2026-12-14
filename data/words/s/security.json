@@ -1,0 +1,59 @@
+{
+  "en": "security",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being free from danger or threat",
+      "example_en": "The airport security was the state of being free from danger detecting suspicious packages.",
+      "tr": {
+        "fr": {
+          "word": "sécurité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sicherheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "seguridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sicurezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "segurança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "безопасность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुरक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "protection against espionage or theft",
+    "a certificate attesting credit"
+  ],
+  "retired": []
+}

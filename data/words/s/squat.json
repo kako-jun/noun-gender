@@ -1,0 +1,58 @@
+{
+  "en": "squat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A squatting position or posture",
+      "example_en": "The heavy weightlifting squat strengthens leg muscles and improves overall athletic performance and stability.",
+      "tr": {
+        "fr": {
+          "word": "accroupissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hocke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sentadilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accovacciamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "agachamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "присед",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وضعية القرفصاء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उकड़ूं",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a building occupied by squatters"
+  ],
+  "retired": []
+}

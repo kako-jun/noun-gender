@@ -1,0 +1,58 @@
+{
+  "en": "resort",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place frequented for holidays or recreation, typically for its pleasant environment",
+      "example_en": "The mountain resort offered skiing and spa amenities year-round for tourists and visitors.",
+      "tr": {
+        "fr": {
+          "word": "station balnéaire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kurort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "complejo turístico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "località turistica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "курорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منتجع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिसॉर्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of turning to something as a strategy"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "exhibition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A public display of works of art or items of interest, held in an art gallery or museum or at a trade fair",
+      "example_en": "The art exhibition showcased contemporary works by talented local and international artists.",
+      "tr": {
+        "fr": {
+          "word": "exposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausstellung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "exposición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mostra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exposição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выставка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रदर्शनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

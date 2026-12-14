@@ -1,0 +1,56 @@
+{
+  "en": "rule",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "One of a set of explicit or understood regulations or principles governing conduct or procedure",
+      "example_en": "The safety rule was one of explicit regulations governing conduct preventing workplace injuries.",
+      "tr": {
+        "fr": {
+          "word": "règle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Regel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "regla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "regola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "regra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "правило",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاعدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नियम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

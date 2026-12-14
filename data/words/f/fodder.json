@@ -1,0 +1,56 @@
+{
+  "en": "fodder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Food, especially dried hay or feed, for cattle and other livestock",
+      "example_en": "The fresh hay fodder kept cattle healthy and well-nourished throughout the long winter.",
+      "tr": {
+        "fr": {
+          "word": "fourrage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Futter",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "forraje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "foraggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "forragem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "корм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

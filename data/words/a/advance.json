@@ -1,0 +1,58 @@
+{
+  "en": "advance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Forward movement or progress",
+      "example_en": "The scientific advance in medical imaging technology has saved countless lives over recent decades.",
+      "tr": {
+        "fr": {
+          "word": "avance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fortschritt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "avance",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "progresso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avanço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прогресс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقدم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रगति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "development toward an improved state"
+  ],
+  "retired": []
+}

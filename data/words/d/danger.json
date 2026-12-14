@@ -1,0 +1,58 @@
+{
+  "en": "danger",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The possibility of suffering harm or injury",
+      "example_en": "The immediate danger required swift evacuation procedures for everyone's safety right now.",
+      "tr": {
+        "fr": {
+          "word": "danger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gefahr",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "peligro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pericolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "опасность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खतरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing likely to cause harm"
+  ],
+  "retired": []
+}

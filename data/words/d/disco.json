@@ -1,0 +1,58 @@
+{
+  "en": "disco",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A club or party where recorded popular music is played for dancing",
+      "example_en": "The Saturday night disco attracted dancing crowds every week in the city.",
+      "tr": {
+        "fr": {
+          "word": "discothèque",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diskothek",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "discoteca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "discoteca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "discoteca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дискотека",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ديسكو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डिस्को",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a style of dance music"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "estate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An extensive area of land in the country, usually with a large house, owned by one person, family, or organization",
+      "example_en": "The countryside estate featured expansive gardens and a magnificent eighteenth-century manor house.",
+      "tr": {
+        "fr": {
+          "word": "domaine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anwesen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "finca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "proprietà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "propriedade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поместье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संपदा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

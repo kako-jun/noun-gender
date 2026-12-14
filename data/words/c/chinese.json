@@ -1,0 +1,56 @@
+{
+  "en": "chinese",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Chinese",
+      "gloss_en": "From China",
+      "tr": {
+        "fr": {
+          "word": "chinois",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chinesisch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "chino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cinese",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chinês",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "китайский язык",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चीनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "meat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The flesh of an animal as food",
+      "example_en": "The fresh high-quality meat from the butcher provided essential protein for preparing the evening dinner.",
+      "tr": {
+        "fr": {
+          "word": "viande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fleisch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мясо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لحم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मांस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the edible part of something"
+  ],
+  "retired": []
+}

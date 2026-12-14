@@ -1,0 +1,58 @@
+{
+  "en": "actuality",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of existing in reality",
+      "example_en": "In actuality, the project costs far exceeded the initial budget estimates provided earlier.",
+      "tr": {
+        "fr": {
+          "word": "réalité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wirklichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "realidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "realtà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "realidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "действительность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "واقعية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वास्तविकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "actual existence"
+  ],
+  "retired": []
+}

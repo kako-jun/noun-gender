@@ -1,0 +1,58 @@
+{
+  "en": "aid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Help, typically of a practical nature",
+      "example_en": "International humanitarian aid arrived just in time to help thousands of displaced families fleeing violence.",
+      "tr": {
+        "fr": {
+          "word": "aide",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hilfe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ayuda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aiuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ajuda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "помощь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مساعدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहायता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "financial or material help given to a country or area in need"
+  ],
+  "retired": []
+}

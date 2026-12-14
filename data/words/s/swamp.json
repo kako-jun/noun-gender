@@ -1,0 +1,58 @@
+{
+  "en": "swamp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of low-lying, uncultivated ground where water collects",
+      "example_en": "The vast wetland swamp provided critical habitat for alligators, birds, and numerous other species.",
+      "tr": {
+        "fr": {
+          "word": "marais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sumpf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pantano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "palude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pântano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "болото",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستنقع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दलदल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a bog or marsh"
+  ],
+  "retired": []
+}

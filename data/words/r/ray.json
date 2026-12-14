@@ -1,0 +1,58 @@
+{
+  "en": "ray",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A beam of light, heat, or other energy",
+      "example_en": "The sun ray pierced through storm clouds creating dramatic lighting effects across landscape.",
+      "tr": {
+        "fr": {
+          "word": "rayon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strahl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rayo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "raio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "луч",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شعاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किरण",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "each of lines in which light seems to stream from luminous body"
+  ],
+  "retired": []
+}

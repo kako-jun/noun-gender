@@ -1,0 +1,58 @@
+{
+  "en": "mercury",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A heavy silvery-white liquid metal",
+      "example_en": "The traditional liquid mercury thermometer showed extremely accurate temperature readings for medical diagnostics.",
+      "tr": {
+        "fr": {
+          "word": "mercure",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Quecksilber",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mercurio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mercurio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mercúrio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ртуть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زئبق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the planet nearest the sun"
+  ],
+  "retired": []
+}

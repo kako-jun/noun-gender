@@ -1,0 +1,59 @@
+{
+  "en": "sprout",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A shoot of a plant",
+      "example_en": "The tiny bean sprout emerged from the soil just days after planting the seeds.",
+      "tr": {
+        "fr": {
+          "word": "pousse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spross",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "brote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "germoglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "broto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "росток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برعم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंकुर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a young person",
+    "a Brussels sprout"
+  ],
+  "retired": []
+}

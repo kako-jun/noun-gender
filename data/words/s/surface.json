@@ -1,0 +1,58 @@
+{
+  "en": "surface",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The outside part or uppermost layer of something",
+      "example_en": "The smooth polished surface of the marble reflected light beautifully in the elegant lobby.",
+      "tr": {
+        "fr": {
+          "word": "surface",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Oberfläche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "superficie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "superficie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "superfície",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поверхность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سطح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सतह",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the upper limit of a body of liquid"
+  ],
+  "retired": []
+}

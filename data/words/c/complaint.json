@@ -1,0 +1,55 @@
+{
+  "en": "complaint",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Grievance",
+      "tr": {
+        "fr": {
+          "word": "plainte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beschwerde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "queja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "reclamo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reclamação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жалоба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شكوى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिकायत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "soccer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A form of football played by two teams of eleven players with a round ball that may not be handled during play except by the goalkeepers",
+      "example_en": "International soccer tournaments attract billions of viewers from countries around the entire world.",
+      "tr": {
+        "fr": {
+          "word": "football",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fußball",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fútbol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calcio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "futebol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "футбол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرة القدم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फुटबॉल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

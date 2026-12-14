@@ -1,0 +1,56 @@
+{
+  "en": "antibiotic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A medicine that inhibits the growth of or destroys microorganisms, especially bacteria",
+      "example_en": "The doctor prescribed a powerful antibiotic to treat the serious bacterial infection effectively.",
+      "tr": {
+        "fr": {
+          "word": "antibiotique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Antibiotikum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "antibiótico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "antibiotico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "antibiótico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "антибиотик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مضاد حيوي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिजैविक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

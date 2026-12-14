@@ -1,0 +1,56 @@
+{
+  "en": "bandage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strip of material used to bind a wound or protect an injured part of the body",
+      "example_en": "The nurse applied a clean sterile bandage to protect the surgical wound from infection.",
+      "tr": {
+        "fr": {
+          "word": "pansement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verband",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vendaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "benda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bandagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бинт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضمادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पट्टी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

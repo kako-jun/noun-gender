@@ -1,0 +1,56 @@
+{
+  "en": "hearing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The faculty of perceiving sounds",
+      "example_en": "The musician's exceptional hearing allowed precise detection of subtle pitch variations.",
+      "tr": {
+        "fr": {
+          "word": "ouïe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gehör",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "audición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "udito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "audição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слух",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سمع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुनवाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

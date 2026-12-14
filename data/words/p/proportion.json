@@ -1,0 +1,58 @@
+{
+  "en": "proportion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A part, share, or number considered in comparative relation to a whole",
+      "example_en": "The architectural proportion was a part considered in relation to whole creating harmonious design.",
+      "tr": {
+        "fr": {
+          "word": "proportion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Proportion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "proporción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "proporzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "proporção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пропорция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نسبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुपात",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "balanced relationship between parts"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "share",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A part or portion of a larger amount that is divided among people",
+      "example_en": "Each investor received an equal share of the company's quarterly profits and dividends.",
+      "tr": {
+        "fr": {
+          "word": "part",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anteil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हिस्सा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "any of the equal parts into which a company's capital is divided"
+  ],
+  "retired": []
+}

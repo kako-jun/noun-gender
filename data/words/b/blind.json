@@ -1,0 +1,58 @@
+{
+  "en": "blind",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A screen for a window made of slats or cloth",
+      "example_en": "The venetian blind controls the amount of natural sunlight entering the room effectively.",
+      "tr": {
+        "fr": {
+          "word": "store",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jalousie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "persiana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "persiana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жалюзи",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ستارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्दा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something intended to conceal one's real intentions"
+  ],
+  "retired": []
+}

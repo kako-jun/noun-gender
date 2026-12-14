@@ -1,0 +1,56 @@
+{
+  "en": "swap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of exchanging one thing for another",
+      "example_en": "The baseball card swap between collectors allowed both parties to obtain cards they needed for sets.",
+      "tr": {
+        "fr": {
+          "word": "échange",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tausch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intercambio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scambio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "troca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обмен",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبادلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अदला-बदली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

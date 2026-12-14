@@ -1,0 +1,56 @@
+{
+  "en": "anatomy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of science concerned with the bodily structure of humans, animals, and other organisms",
+      "example_en": "Medical students spend countless hours in laboratories studying detailed human anatomy before treating patients.",
+      "tr": {
+        "fr": {
+          "word": "anatomie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anatomie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anatomía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anatomia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anatomia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "анатомия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشريح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शरीर रचना विज्ञान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

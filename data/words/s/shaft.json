@@ -1,0 +1,56 @@
+{
+  "en": "shaft",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long, narrow part or section forming the handle of a tool or club, the body of a spear or arrow",
+      "example_en": "The elevator shaft extended vertically through all forty floors of the skyscraper from ground to top level.",
+      "tr": {
+        "fr": {
+          "word": "arbre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schacht",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "eje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "albero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eixo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шахта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمود",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शाफ्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "region",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of a country or the world having definable characteristics but not always fixed boundaries",
+      "example_en": "The mountainous region was an area having definable characteristics attracting adventurous hiking enthusiasts.",
+      "tr": {
+        "fr": {
+          "word": "région",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Region",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "región",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "regione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "região",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "регион",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منطقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्षेत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

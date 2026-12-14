@@ -1,0 +1,55 @@
+{
+  "en": "whale",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Large marine mammal",
+      "tr": {
+        "fr": {
+          "word": "baleine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ballena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "balena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "baleia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حوت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्हेल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

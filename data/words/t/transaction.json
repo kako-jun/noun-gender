@@ -1,0 +1,55 @@
+{
+  "en": "transaction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Business deal",
+      "tr": {
+        "fr": {
+          "word": "transaction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Transaktion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "transacción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "transazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "transação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сделка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معاملة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लेनदेन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

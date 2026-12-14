@@ -1,0 +1,56 @@
+{
+  "en": "answer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing said, written, or done to deal with or as a reaction to a question, statement, or situation",
+      "example_en": "She confidently wrote the correct answer to every single question on the challenging examination.",
+      "tr": {
+        "fr": {
+          "word": "réponse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Antwort",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "respuesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risposta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resposta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ответ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إجابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्तर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

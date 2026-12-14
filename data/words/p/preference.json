@@ -1,0 +1,58 @@
+{
+  "en": "preference",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A greater liking for one alternative over another or others",
+      "example_en": "The color preference was a greater liking for one alternative over another in design.",
+      "tr": {
+        "fr": {
+          "word": "préférence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Präferenz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "preferencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "preferenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "preferência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предпочтение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تفضيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पसंद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thing preferred"
+  ],
+  "retired": []
+}

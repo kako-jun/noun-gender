@@ -1,0 +1,58 @@
+{
+  "en": "doubt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of uncertainty or lack of conviction",
+      "example_en": "Nagging doubt prevented confident decision making throughout the process every single time.",
+      "tr": {
+        "fr": {
+          "word": "doute",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zweifel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "duda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dubbio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dúvida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сомнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संदेह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an uncertain state of mind"
+  ],
+  "retired": []
+}

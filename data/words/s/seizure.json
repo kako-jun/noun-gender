@@ -1,0 +1,58 @@
+{
+  "en": "seizure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of capturing someone or something using force",
+      "example_en": "The military seizure of enemy territory happened swiftly during the early morning hours before dawn.",
+      "tr": {
+        "fr": {
+          "word": "saisie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beschlagnahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "incautación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sequestro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "apreensão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "захват",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نوبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जब्ती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden attack of illness"
+  ],
+  "retired": []
+}

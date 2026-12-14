@@ -1,0 +1,58 @@
+{
+  "en": "doom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Death, destruction, or terrible fate regarded as unavoidable",
+      "example_en": "Impending doom motivated urgent evacuation plans for everyone immediately in the region.",
+      "tr": {
+        "fr": {
+          "word": "destin funeste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unheil",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "perdición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rovina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perdição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гибель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هلاك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विनाश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the Last Judgment"
+  ],
+  "retired": []
+}

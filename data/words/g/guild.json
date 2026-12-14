@@ -1,0 +1,56 @@
+{
+  "en": "guild",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A medieval association of craftsmen or merchants, often having considerable power",
+      "example_en": "The medieval guild strictly controlled trade standards, apprentice training programs, and quality assurance for craftsmen's products.",
+      "tr": {
+        "fr": {
+          "word": "guilde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gilde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gremio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gilda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "guilda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гильдия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गिल्ड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

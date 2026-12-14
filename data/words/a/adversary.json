@@ -1,0 +1,58 @@
+{
+  "en": "adversary",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "One's opponent in a contest, conflict, or dispute",
+      "example_en": "In professional sports, respecting your adversary demonstrates true sportsmanship and character on the field.",
+      "tr": {
+        "fr": {
+          "word": "adversaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gegner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adversario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "avversario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "adversário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "противник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خصم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विरोधी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an enemy"
+  ],
+  "retired": []
+}

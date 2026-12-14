@@ -1,0 +1,55 @@
+{
+  "en": "calculation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Computation",
+      "tr": {
+        "fr": {
+          "word": "calcul",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Berechnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cálculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calcolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cálculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вычисление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حساب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गणना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

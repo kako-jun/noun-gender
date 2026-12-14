@@ -1,0 +1,56 @@
+{
+  "en": "magistrate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A civil officer who administers the law, especially one who conducts a court dealing with minor offenses",
+      "example_en": "The fair local magistrate handled minor legal disputes and small claims cases efficiently and impartially.",
+      "tr": {
+        "fr": {
+          "word": "magistrat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Magistrat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "magistrado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "magistrato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "magistrado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "магистрат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاضي صلح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मजिस्ट्रेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

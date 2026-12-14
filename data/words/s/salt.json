@@ -1,0 +1,56 @@
+{
+  "en": "salt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A white crystalline substance that gives seawater its characteristic taste, used for seasoning or preserving food",
+      "example_en": "The sea salt was a white crystalline substance used for seasoning preserving food.",
+      "tr": {
+        "fr": {
+          "word": "sel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Salz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sal",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "соль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नमक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

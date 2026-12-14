@@ -1,0 +1,58 @@
+{
+  "en": "criminal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who has committed an offense punishable by law",
+      "example_en": "The reformed criminal became a successful advocate for positive social change later.",
+      "tr": {
+        "fr": {
+          "word": "criminel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbrecher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "criminal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "criminale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "criminoso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "преступник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجرم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपराधी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one guilty of wrongdoing"
+  ],
+  "retired": []
+}

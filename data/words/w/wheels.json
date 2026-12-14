@@ -1,0 +1,59 @@
+{
+  "en": "wheels",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Multiple circular rolling objects",
+      "tr": {
+        "fr": {
+          "word": "roues",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Räder",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ruedas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ruote",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rodas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "колёса",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عجلات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहिये",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "vehicle",
+    "car",
+    "transportation"
+  ],
+  "retired": []
+}

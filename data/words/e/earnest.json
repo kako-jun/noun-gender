@@ -1,0 +1,58 @@
+{
+  "en": "earnest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing intended or regarded as a sign or promise of what is to come",
+      "example_en": "The deposit served as an earnest of their genuine commitment to purchasing the expensive property.",
+      "tr": {
+        "fr": {
+          "word": "gage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ernst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "seriedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "serietà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sinal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "серьёзность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جدية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बयाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "seriousness"
+  ],
+  "retired": []
+}

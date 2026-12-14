@@ -1,0 +1,56 @@
+{
+  "en": "nutrition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of providing or obtaining the food necessary for health and growth",
+      "example_en": "Proper nutrition improved athletic performance significantly over several months of training.",
+      "tr": {
+        "fr": {
+          "word": "nutrition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ernährung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nutrición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nutrizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nutrição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "питание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تغذية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पोषण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "increase",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rise in the size, amount, or degree of something",
+      "example_en": "The dramatic increase in housing prices made homeownership difficult for young families.",
+      "tr": {
+        "fr": {
+          "word": "augmentation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zunahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aumento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aumento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aumento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "увеличение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زيادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वृद्धि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

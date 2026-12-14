@@ -1,0 +1,56 @@
+{
+  "en": "greyhound",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dog of a tall, slender breed having keen sight and capable of high speed",
+      "example_en": "The retired racing greyhound adapted remarkably well to quiet domestic life as a gentle family pet afterward.",
+      "tr": {
+        "fr": {
+          "word": "lévrier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Windhund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "galgo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "levriero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "galgo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "борзая",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلوقي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ग्रेहाउंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

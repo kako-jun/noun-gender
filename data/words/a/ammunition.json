@@ -1,0 +1,58 @@
+{
+  "en": "ammunition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A supply of bullets and shells",
+      "example_en": "The soldiers carefully inventoried their ammunition supplies before beginning the extended training exercise.",
+      "tr": {
+        "fr": {
+          "word": "munitions",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Munition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "munición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "munizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "munição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "боеприпасы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذخيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गोला-बारूद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "material that can be used in an argument or discussion"
+  ],
+  "retired": []
+}

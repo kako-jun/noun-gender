@@ -1,0 +1,55 @@
+{
+  "en": "writer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person who writes",
+      "tr": {
+        "fr": {
+          "word": "écrivain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schriftsteller",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escritor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scrittore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escritor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "писатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كاتب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लेखक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

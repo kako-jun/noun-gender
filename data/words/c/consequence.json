@@ -1,0 +1,58 @@
+{
+  "en": "consequence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A result or effect of an action or condition",
+      "example_en": "Every action inevitably has a consequence that affects future outcomes significantly.",
+      "tr": {
+        "fr": {
+          "word": "conséquence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Konsequenz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consecuencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conseguenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "consequência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "последствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نتيجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिणाम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an outcome that follows from an event"
+  ],
+  "retired": []
+}

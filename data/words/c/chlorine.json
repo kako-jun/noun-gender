@@ -1,0 +1,57 @@
+{
+  "en": "chlorine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Chemical element used in water treatment and bleaching",
+      "tr": {
+        "fr": {
+          "word": "chlore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chlor",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cloro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cloro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cloro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хлор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كلور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्लोरीन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "green gas"
+  ],
+  "retired": []
+}

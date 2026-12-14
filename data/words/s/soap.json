@@ -1,0 +1,56 @@
+{
+  "en": "soap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance used with water for washing and cleaning, made of a compound of natural oils or fats with sodium hydroxide or another strong alkali",
+      "example_en": "The antibacterial soap effectively removes dirt and kills germs when used properly with water.",
+      "tr": {
+        "fr": {
+          "word": "savon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Seife",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jabón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sapone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sabão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мыло",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صابون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साबुन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

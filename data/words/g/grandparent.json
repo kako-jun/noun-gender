@@ -1,0 +1,58 @@
+{
+  "en": "grandparent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A parent of one's father or mother",
+      "example_en": "Every loving grandparent shared valuable wisdom and family stories with younger generations during visits.",
+      "tr": {
+        "fr": {
+          "word": "grand-parent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Großelternteil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abuelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nonno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avô",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дедушка или бабушка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दादा-दादी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "either a grandmother or grandfather"
+  ],
+  "retired": []
+}

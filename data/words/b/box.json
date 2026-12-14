@@ -1,0 +1,55 @@
+{
+  "en": "box",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Container",
+      "tr": {
+        "fr": {
+          "word": "boîte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kiste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scatola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caixa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "коробка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صندوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डिब्बा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "expenditure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of spending funds",
+      "example_en": "Government expenditure on infrastructure projects stimulated economic growth and created employment opportunities.",
+      "tr": {
+        "fr": {
+          "word": "dépense",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausgabe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gasto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "despesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расходы",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نفقات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an amount of money spent"
+  ],
+  "retired": []
+}

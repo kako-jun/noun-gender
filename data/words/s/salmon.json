@@ -1,0 +1,56 @@
+{
+  "en": "salmon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large fish that lives in the ocean and swims up rivers to spawn, valued as food",
+      "example_en": "The grilled salmon was a large fish living in ocean valued as healthy food.",
+      "tr": {
+        "fr": {
+          "word": "saumon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lachs",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salmón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salmone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "salmão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лосось",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلمون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सालमन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "retirement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or fact of leaving one's job and ceasing to work, typically upon reaching normal age for leaving",
+      "example_en": "The early retirement was the action of leaving job allowing travel dream pursuit finally.",
+      "tr": {
+        "fr": {
+          "word": "retraite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruhestand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jubilación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pensionamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aposentadoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пенсия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقاعد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सेवानिवृत्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

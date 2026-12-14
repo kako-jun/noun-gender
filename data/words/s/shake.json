@@ -1,0 +1,59 @@
+{
+  "en": "shake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of shaking",
+      "example_en": "The protein shake contained essential vitamins and minerals for post-workout recovery and nutrition.",
+      "tr": {
+        "fr": {
+          "word": "secousse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schütteln",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "batido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frullato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "batida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "коктейль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رجّة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शेक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a fit of trembling or shivering",
+    "a milkshake"
+  ],
+  "retired": []
+}

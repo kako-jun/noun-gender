@@ -1,0 +1,55 @@
+{
+  "en": "buckle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Belt fastener",
+      "tr": {
+        "fr": {
+          "word": "boucle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnalle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hebilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fibbia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fivela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пряжка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشبك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बकसुआ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

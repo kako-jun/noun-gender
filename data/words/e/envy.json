@@ -1,0 +1,56 @@
+{
+  "en": "envy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of discontented or resentful longing aroused by someone else's possessions, qualities, or luck",
+      "example_en": "Workplace envy poisoned relationships between colleagues and reduced team productivity significantly.",
+      "tr": {
+        "fr": {
+          "word": "envie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Neid",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "envidia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "invidia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inveja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зависть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حسد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ईर्ष्या",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "appearance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The way that someone or something looks",
+      "example_en": "Her professional appearance and confident demeanor made an excellent first impression during the interview.",
+      "tr": {
+        "fr": {
+          "word": "apparence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erscheinung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apariencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aspetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aparência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "внешность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مظهر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपस्थिति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of arriving or becoming visible"
+  ],
+  "retired": []
+}

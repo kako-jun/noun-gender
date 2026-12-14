@@ -1,0 +1,58 @@
+{
+  "en": "hue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A color or shade",
+      "example_en": "The autumn hue painted forest leaves in brilliant shades of red, orange, and yellow.",
+      "tr": {
+        "fr": {
+          "word": "teinte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Farbton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tonalità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "matiz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оттенок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रंग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the attribute of a color by which it is distinguished from others"
+  ],
+  "retired": []
+}

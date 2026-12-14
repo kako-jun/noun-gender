@@ -1,0 +1,55 @@
+{
+  "en": "turnover",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Rate of change",
+      "tr": {
+        "fr": {
+          "word": "rotation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fluktuation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rotación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fatturato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rotatividade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оборот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معدل التغيير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिवर्तन दर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "chain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Links",
+      "tr": {
+        "fr": {
+          "word": "chaîne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cadena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "catena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corrente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цепь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلسلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "श्रृंखला",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "brick",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Building block",
+      "tr": {
+        "fr": {
+          "word": "brique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ziegel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ladrillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mattone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tijolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кирпич",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طوبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ईंट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

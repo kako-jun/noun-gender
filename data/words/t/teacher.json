@@ -1,0 +1,56 @@
+{
+  "en": "teacher",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who teaches, especially in a school",
+      "example_en": "The dedicated elementary school teacher inspired students to love learning and explore their curiosity.",
+      "tr": {
+        "fr": {
+          "word": "enseignant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lehrer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "maestro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "insegnante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "professor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "учитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معلم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिक्षक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

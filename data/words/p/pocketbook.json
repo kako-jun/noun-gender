@@ -1,0 +1,58 @@
+{
+  "en": "pocketbook",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small bag used especially by a woman for carrying everyday personal items",
+      "example_en": "She carried her pocketbook everywhere, filled with essential items like keys, wallet, and makeup necessities.",
+      "tr": {
+        "fr": {
+          "word": "porte-monnaie",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Taschenbuch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bolso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "borsellino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bolsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сумочка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محفظة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जेब की किताब",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a notebook small enough for a pocket"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "self",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person's essential being that distinguishes them from others",
+      "example_en": "The true self was person's essential being that distinguished them from all others.",
+      "tr": {
+        "fr": {
+          "word": "soi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Selbst",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "yo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "личность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वयं",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one's own person as object of reflection"
+  ],
+  "retired": []
+}

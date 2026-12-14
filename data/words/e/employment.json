@@ -1,0 +1,58 @@
+{
+  "en": "employment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The condition of having paid work",
+      "example_en": "Full-time employment provided financial stability and professional growth opportunities for graduates.",
+      "tr": {
+        "fr": {
+          "word": "emploi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beschäftigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "occupazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "emprego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "занятость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توظيف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रोजगार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of giving work to someone"
+  ],
+  "retired": []
+}

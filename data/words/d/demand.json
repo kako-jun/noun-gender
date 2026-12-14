@@ -1,0 +1,58 @@
+{
+  "en": "demand",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An insistent and peremptory request made as if by right",
+      "example_en": "Consumer demand consistently drove innovative product development forward successfully for the company.",
+      "tr": {
+        "fr": {
+          "word": "demande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nachfrage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "demanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "domanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "demanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спрос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طلب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मांग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the desire of consumers for goods"
+  ],
+  "retired": []
+}

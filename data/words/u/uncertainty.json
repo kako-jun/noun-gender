@@ -1,0 +1,55 @@
+{
+  "en": "uncertainty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "State of doubt",
+      "tr": {
+        "fr": {
+          "word": "incertitude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unsicherheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "incertidumbre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incertezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "incerteza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "неопределённость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عدم يقين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनिश्चितता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

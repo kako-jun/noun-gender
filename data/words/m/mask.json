@@ -1,0 +1,58 @@
+{
+  "en": "mask",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A covering for all or part of the face worn as a disguise, for protection, or in theater",
+      "example_en": "The surgical mask prevented transmission of airborne pathogens in healthcare settings during the pandemic.",
+      "tr": {
+        "fr": {
+          "word": "masque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Maske",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "máscara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maschera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "máscara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "маска",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قناع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मास्क",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that conceals"
+  ],
+  "retired": []
+}

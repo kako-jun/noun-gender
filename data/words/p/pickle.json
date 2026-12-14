@@ -1,0 +1,56 @@
+{
+  "en": "pickle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A vegetable, especially a cucumber, preserved in vinegar or brine with added flavorings",
+      "example_en": "The dill pickle was a cucumber preserved in vinegar with added flavorings and spices.",
+      "tr": {
+        "fr": {
+          "word": "cornichon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Essiggurke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pepinillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sottaceto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "picles",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "маринад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مخلل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

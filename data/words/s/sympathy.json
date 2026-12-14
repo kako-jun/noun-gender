@@ -1,0 +1,59 @@
+{
+  "en": "sympathy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Feelings of pity and sorrow for someone else's misfortune",
+      "example_en": "The outpouring of sympathy from friends and neighbors provided comfort during the difficult time of loss.",
+      "tr": {
+        "fr": {
+          "word": "sympathie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mitgefühl",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "simpatía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "simpatia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "simpatia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сочувствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعاطف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहानुभूति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "understanding between people",
+    "common feeling"
+  ],
+  "retired": []
+}

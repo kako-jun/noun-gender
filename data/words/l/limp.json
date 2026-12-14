@@ -1,0 +1,58 @@
+{
+  "en": "limp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tendency to walk unevenly",
+      "example_en": "The elderly gentleman walked with a pronounced limp caused by an old war injury from his youth.",
+      "tr": {
+        "fr": {
+          "word": "boiterie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hinken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cojera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zoppicamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mancar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хромота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عرج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लंगड़ाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an irregular or uneven way of walking due to injury or disability"
+  ],
+  "retired": []
+}

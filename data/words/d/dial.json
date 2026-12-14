@@ -1,0 +1,58 @@
+{
+  "en": "dial",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A face of a clock or watch bearing graduated markings",
+      "example_en": "The rotary phone dial required patience to use correctly in past decades.",
+      "tr": {
+        "fr": {
+          "word": "cadran",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zifferblatt",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esfera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quadrante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mostrador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "циферблат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डायल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a disk with numbered finger holes on a telephone"
+  ],
+  "retired": []
+}

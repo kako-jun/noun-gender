@@ -1,0 +1,56 @@
+{
+  "en": "spinach",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A widely cultivated edible Asian plant of the goosefoot family, with large dark green leaves that are eaten as a vegetable",
+      "example_en": "The fresh organic spinach from the farmer's market was full of nutrients and vitamins.",
+      "tr": {
+        "fr": {
+          "word": "épinard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spinat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espinaca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spinaci",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espinafre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шпинат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سبانخ",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पालक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

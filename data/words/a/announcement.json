@@ -1,0 +1,56 @@
+{
+  "en": "announcement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A public and typically formal statement about a fact, occurrence, or intention",
+      "example_en": "The principal's announcement about the unexpected school closure surprised students and parents alike.",
+      "tr": {
+        "fr": {
+          "word": "annonce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ankündigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anuncio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "annuncio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anúncio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "объявление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعلان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घोषणा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

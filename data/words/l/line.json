@@ -1,0 +1,58 @@
+{
+  "en": "line",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long narrow mark or band",
+      "example_en": "An extremely long line of eager customers formed outside the popular new restaurant entrance before opening.",
+      "tr": {
+        "fr": {
+          "word": "ligne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Linie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "línea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "linea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "linha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "линия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पंक्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a length of cord, rope, or wire"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "gunshot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A shot fired from a gun",
+      "example_en": "The single gunshot startled nearby residents who immediately called emergency services to report the disturbing nighttime incident.",
+      "tr": {
+        "fr": {
+          "word": "coup de feu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schuss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disparo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sparo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выстрел",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طلقة نارية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बंदूक की गोली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the loud sharp noise made by this"
+  ],
+  "retired": []
+}

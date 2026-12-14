@@ -1,0 +1,56 @@
+{
+  "en": "barn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large farm building used for storing grain, hay, or housing livestock",
+      "example_en": "The old red barn stored farm equipment, hay bales, and tractors safely through winter.",
+      "tr": {
+        "fr": {
+          "word": "grange",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Scheune",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "granero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fienile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "celeiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "амбар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حظيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खलिहान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

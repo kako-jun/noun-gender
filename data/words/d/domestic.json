@@ -1,0 +1,58 @@
+{
+  "en": "domestic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is paid to help with housework",
+      "example_en": "The trusted domestic maintained household efficiently and reliably daily for the family.",
+      "tr": {
+        "fr": {
+          "word": "domestique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hausangestellter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empleado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "domestico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empregado doméstico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "домашний работник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خادم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नौकर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "relating to the home or family affairs"
+  ],
+  "retired": []
+}

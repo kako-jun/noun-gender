@@ -1,0 +1,58 @@
+{
+  "en": "blaze",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very large or fiercely burning fire",
+      "example_en": "Firefighters battled the intense blaze for hours before finally bringing it under control.",
+      "tr": {
+        "fr": {
+          "word": "incendie",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Feuer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "incendio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incendio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пламя",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حريق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लपट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a very bright display of light or color"
+  ],
+  "retired": []
+}

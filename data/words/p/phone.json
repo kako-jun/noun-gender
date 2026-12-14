@@ -1,0 +1,56 @@
+{
+  "en": "phone",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A telecommunications device that transmits and receives voice communications over distances",
+      "example_en": "The vintage phone was a telecommunications device that transmitted voice communications over long distances.",
+      "tr": {
+        "fr": {
+          "word": "téléphone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Telefon",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "teléfono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "telefono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "telefone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "телефон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هاتف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फोन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

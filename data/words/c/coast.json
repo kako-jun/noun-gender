@@ -1,0 +1,55 @@
+{
+  "en": "coast",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Shore",
+      "tr": {
+        "fr": {
+          "word": "côte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Küste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "costa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "costa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "costa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "побережье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ساحل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

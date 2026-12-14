@@ -1,0 +1,58 @@
+{
+  "en": "copy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing made to look or be like something else",
+      "example_en": "The original copy of the historical document was worth thousands of dollars.",
+      "tr": {
+        "fr": {
+          "word": "copie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kopie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "copia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "copia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cópia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "копия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نسخة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a single specimen of a publication"
+  ],
+  "retired": []
+}

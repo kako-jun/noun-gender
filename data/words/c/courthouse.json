@@ -1,0 +1,58 @@
+{
+  "en": "courthouse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A building in which a judicial court is held",
+      "example_en": "The historic courthouse served the community faithfully for many decades of history.",
+      "tr": {
+        "fr": {
+          "word": "palais de justice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gerichtsgebäude",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "palacio de justicia",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "palazzo di giustizia",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fórum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "здание суда",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محكمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "न्यायालय भवन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the administrative center of a county"
+  ],
+  "retired": []
+}

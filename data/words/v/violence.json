@@ -1,0 +1,55 @@
+{
+  "en": "violence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Physical force",
+      "tr": {
+        "fr": {
+          "word": "violence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewalt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "violencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "violenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "violência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "насилие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عنف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हिंसा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "preacher",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who delivers sermons or religious addresses, especially as a profession",
+      "example_en": "The charismatic preacher was a person who delivered sermons professionally to inspire congregation's faith.",
+      "tr": {
+        "fr": {
+          "word": "prédicateur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prediger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "predicador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "predicatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pregador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проповедник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "واعظ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपदेशक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

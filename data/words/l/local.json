@@ -1,0 +1,59 @@
+{
+  "en": "local",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who lives in a particular place or district",
+      "example_en": "The friendly local recommended an excellent family-owned restaurant that tourists rarely discover on their own visits.",
+      "tr": {
+        "fr": {
+          "word": "local",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einheimischer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "local",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "locale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "local",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "местный житель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكان محلي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्थानीय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a local anesthetic",
+    "a local branch"
+  ],
+  "retired": []
+}

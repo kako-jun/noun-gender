@@ -1,0 +1,58 @@
+{
+  "en": "description",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A spoken or written account of a person, object, or event",
+      "example_en": "The detailed description helped police identify the suspect accurately from witness accounts.",
+      "tr": {
+        "fr": {
+          "word": "description",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beschreibung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "descripción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "descrizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "descrição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "описание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وصف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विवरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a type or class of people or things"
+  ],
+  "retired": []
+}

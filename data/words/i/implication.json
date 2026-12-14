@@ -1,0 +1,56 @@
+{
+  "en": "implication",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The conclusion that can be drawn from something although it is not explicitly stated",
+      "example_en": "The legal implication of the contract clause became clear only after consultation.",
+      "tr": {
+        "fr": {
+          "word": "implication",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Implikation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "implicación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "implicazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "implicação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "последствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تضمين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निहितार्थ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

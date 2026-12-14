@@ -1,0 +1,56 @@
+{
+  "en": "crossing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place where roads, railway lines, or other routes intersect or where one may cross",
+      "example_en": "The busy pedestrian crossing required traffic lights for safety of many people.",
+      "tr": {
+        "fr": {
+          "word": "passage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Übergang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cruce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attraversamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "travessia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "переход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معبر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्रॉसिंग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

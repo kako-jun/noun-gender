@@ -1,0 +1,58 @@
+{
+  "en": "invention",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of creating or designing something new",
+      "example_en": "The telephone invention revolutionized long-distance communication permanently, changing society fundamentally.",
+      "tr": {
+        "fr": {
+          "word": "invention",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erfindung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "invención",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "invenzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "invenção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изобретение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اختراع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आविष्कार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a new device, method, or process developed from study"
+  ],
+  "retired": []
+}

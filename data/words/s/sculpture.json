@@ -1,0 +1,58 @@
+{
+  "en": "sculpture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The art of making two- or three-dimensional representative or abstract forms",
+      "example_en": "The bronze sculpture was the art of making three-dimensional forms commemorating civil rights.",
+      "tr": {
+        "fr": {
+          "word": "sculpture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Skulptur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escultura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scultura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escultura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скульптура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منحوتة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मूर्तिकला",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a work of such art"
+  ],
+  "retired": []
+}

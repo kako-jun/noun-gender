@@ -1,0 +1,58 @@
+{
+  "en": "headache",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A continuous pain in the head",
+      "example_en": "The persistent stress headache required rest, pain medication, and relaxation for effective relief.",
+      "tr": {
+        "fr": {
+          "word": "mal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kopfschmerz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dolor de cabeza",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mal di testa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dor de cabeça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "головная боль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صداع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिरदर्द",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a source of worry or trouble"
+  ],
+  "retired": []
+}

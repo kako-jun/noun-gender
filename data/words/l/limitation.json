@@ -1,0 +1,59 @@
+{
+  "en": "limitation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A limiting rule or circumstance",
+      "example_en": "The contract included a limitation on the number of revisions allowed before additional fees would be charged.",
+      "tr": {
+        "fr": {
+          "word": "limitation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Begrenzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "limitación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "limitazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "limitação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ограничение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीमा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a restriction",
+    "a legally specified period beyond which an action may be defeated"
+  ],
+  "retired": []
+}

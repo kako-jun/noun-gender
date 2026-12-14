@@ -1,0 +1,58 @@
+{
+  "en": "amendment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A minor change or addition designed to improve a text or piece of legislation",
+      "example_en": "The constitutional amendment protecting freedom of speech has been challenged numerous times in court.",
+      "tr": {
+        "fr": {
+          "word": "amendement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Änderung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enmienda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "emendamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "emenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поправка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعديل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संशोधन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an article added to the US Constitution"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "violin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "String musical instrument",
+      "tr": {
+        "fr": {
+          "word": "violon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geige",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "violín",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "violino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "violino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скрипка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كمان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वायलिन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

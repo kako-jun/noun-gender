@@ -1,0 +1,56 @@
+{
+  "en": "expert",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who has a comprehensive and authoritative knowledge of or skill in a particular area",
+      "example_en": "The medical expert provided specialized consultation regarding the patient's rare condition.",
+      "tr": {
+        "fr": {
+          "word": "expert",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Experte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "experto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esperto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "especialista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "эксперт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خبير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विशेषज्ञ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

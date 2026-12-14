@@ -1,0 +1,59 @@
+{
+  "en": "resistance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The refusal to accept or comply with something",
+      "example_en": "Antibiotic resistance threatens modern medical treatment effectiveness and public health worldwide.",
+      "tr": {
+        "fr": {
+          "word": "résistance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Widerstand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resistencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "resistenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resistência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сопротивление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقاومة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिरोध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of opposing",
+    "the ability to withstand something"
+  ],
+  "retired": []
+}

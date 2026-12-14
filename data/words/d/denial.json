@@ -1,0 +1,58 @@
+{
+  "en": "denial",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of declaring something to be untrue",
+      "example_en": "Psychological denial prevented the necessary healing process from progressing after the trauma.",
+      "tr": {
+        "fr": {
+          "word": "déni",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leugnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "negación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "negazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "negação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отрицание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنكار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इनकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "refusal to acknowledge an unpleasant truth"
+  ],
+  "retired": []
+}

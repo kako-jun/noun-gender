@@ -1,0 +1,56 @@
+{
+  "en": "housewife",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A married woman whose main occupation is caring for her family and managing household affairs",
+      "example_en": "The traditional housewife role evolved significantly as women increasingly entered the professional workforce.",
+      "tr": {
+        "fr": {
+          "word": "femme au foyer",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hausfrau",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ama de casa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "casalinga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dona de casa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "домохозяйка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ربة منزل",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गृहिणी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

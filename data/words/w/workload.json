@@ -1,0 +1,55 @@
+{
+  "en": "workload",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Amount of work",
+      "tr": {
+        "fr": {
+          "word": "charge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeitslast",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carico di lavoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "объём работы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عبء عمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यभार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

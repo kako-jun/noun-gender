@@ -1,0 +1,55 @@
+{
+  "en": "tooth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Dental structure",
+      "tr": {
+        "fr": {
+          "word": "dent",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zahn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зуб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दांत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

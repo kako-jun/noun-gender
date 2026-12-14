@@ -1,0 +1,58 @@
+{
+  "en": "darkness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The partial or total absence of light",
+      "example_en": "Complete darkness made navigation extremely difficult and dangerous tonight without any light.",
+      "tr": {
+        "fr": {
+          "word": "ténèbres",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dunkelheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oscuridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "oscurità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escuridão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тьма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عتمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंधकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a state or period of ignorance or evil"
+  ],
+  "retired": []
+}

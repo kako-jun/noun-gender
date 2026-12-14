@@ -1,0 +1,55 @@
+{
+  "en": "cast",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Throw",
+      "tr": {
+        "fr": {
+          "word": "distribution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Besetzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reparto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cast",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "elenco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бросок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طاقم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फेंक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

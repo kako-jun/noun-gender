@@ -1,0 +1,58 @@
+{
+  "en": "temptation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A desire to do something, especially something wrong or unwise",
+      "example_en": "The temptation to quit was strong but she persevered through the difficult training program.",
+      "tr": {
+        "fr": {
+          "word": "tentation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Versuchung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tentación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tentazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tentação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "искушение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إغراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रलोभन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thing that tempts or attracts"
+  ],
+  "retired": []
+}

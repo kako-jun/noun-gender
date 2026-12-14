@@ -1,0 +1,58 @@
+{
+  "en": "insurrection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A violent uprising against an authority or established government",
+      "example_en": "The failed insurrection resulted in severe government crackdown and prosecution of rebel leaders.",
+      "tr": {
+        "fr": {
+          "word": "insurrection",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufstand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "insurrección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "insurrezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "insurreição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "восстание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विद्रोह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of revolting against civil or political authority"
+  ],
+  "retired": []
+}

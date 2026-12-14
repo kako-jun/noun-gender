@@ -1,0 +1,56 @@
+{
+  "en": "prosecutor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A legal official who conducts criminal proceedings on behalf of the state or public",
+      "example_en": "The experienced prosecutor was a legal official conducting criminal proceedings on behalf of state.",
+      "tr": {
+        "fr": {
+          "word": "procureur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Staatsanwalt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fiscal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pubblico ministero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "promotor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прокурор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدعي عام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभियोजक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

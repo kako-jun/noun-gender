@@ -1,0 +1,58 @@
+{
+  "en": "age",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The length of time that a person has lived or a thing has existed",
+      "example_en": "The age of the ancient artifact was estimated to be over three thousand years old.",
+      "tr": {
+        "fr": {
+          "word": "âge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Alter",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "edad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "età",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "idade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "возраст",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आयु",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a distinct period of history"
+  ],
+  "retired": []
+}

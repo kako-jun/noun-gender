@@ -1,0 +1,58 @@
+{
+  "en": "merit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being particularly good or worthy",
+      "example_en": "The innovative proposal's obvious merit clearly justified additional generous funding allocation from the committee.",
+      "tr": {
+        "fr": {
+          "word": "mérite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verdienst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mérito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "merito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mérito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заслуга",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جدارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "योग्यता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a feature or fact deserving praise"
+  ],
+  "retired": []
+}

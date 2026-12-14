@@ -1,0 +1,58 @@
+{
+  "en": "media",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The main means of mass communication regarded collectively",
+      "example_en": "Modern social media platforms have dramatically transformed communication patterns and social interaction worldwide.",
+      "tr": {
+        "fr": {
+          "word": "médias",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Medien",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "es": {
+          "word": "medios",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "media",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mídia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "СМИ",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعلام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मीडिया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "plural of medium"
+  ],
+  "retired": []
+}

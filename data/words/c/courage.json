@@ -1,0 +1,58 @@
+{
+  "en": "courage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ability to do something that frightens one",
+      "example_en": "Moral courage inspired others to speak truth despite significant personal risks.",
+      "tr": {
+        "fr": {
+          "word": "courage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "coraje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coraggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coragem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "смелость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شجاعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साहस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "strength in the face of pain or grief"
+  ],
+  "retired": []
+}

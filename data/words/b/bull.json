@@ -1,0 +1,55 @@
+{
+  "en": "bull",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Male cattle",
+      "tr": {
+        "fr": {
+          "word": "taureau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bulle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "toro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "toro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "touro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бык",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सांड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

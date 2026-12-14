@@ -1,0 +1,59 @@
+{
+  "en": "princess",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The daughter of a monarch",
+      "example_en": "The fairy tale princess was the daughter of a monarch who lived happily forever.",
+      "tr": {
+        "fr": {
+          "word": "princesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prinzessin",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "princesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "principessa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "princesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "принцесса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أميرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजकुमारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the wife of a prince",
+    "a female royal ruler of a small state"
+  ],
+  "retired": []
+}

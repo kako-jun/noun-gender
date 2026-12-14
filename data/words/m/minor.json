@@ -1,0 +1,58 @@
+{
+  "en": "minor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person under the age of full legal responsibility",
+      "example_en": "The seemingly minor technical issue quickly became a major operational problem without prompt attention.",
+      "tr": {
+        "fr": {
+          "word": "mineur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Minderjähriger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "menor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "minore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "menor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "несовершеннолетний",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاصر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाबालिग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a subject of study subsidiary to a main subject"
+  ],
+  "retired": []
+}

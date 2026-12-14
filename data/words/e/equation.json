@@ -1,0 +1,56 @@
+{
+  "en": "equation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A statement that the values of two mathematical expressions are equal, indicated by the sign =",
+      "example_en": "The mathematical equation challenged even the most advanced students in the class.",
+      "tr": {
+        "fr": {
+          "word": "équation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gleichung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ecuación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "equazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "equação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "уравнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معادلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समीकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "nothing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Not anything",
+      "example_en": "Absolute nothing existed in the vacuum of deep outer space.",
+      "tr": {
+        "fr": {
+          "word": "rien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nichts",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nulla",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nada",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ничто",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لا شيء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुछ नहीं",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "no single thing",
+    "something of no importance or concern"
+  ],
+  "retired": []
+}

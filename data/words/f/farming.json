@@ -1,0 +1,56 @@
+{
+  "en": "farming",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The activity or business of growing crops and raising livestock",
+      "example_en": "Sustainable farming practices protect the environment while maintaining productive agricultural operations successfully.",
+      "tr": {
+        "fr": {
+          "word": "agriculture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Landwirtschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agricultura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "agricoltura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "agricultura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "земледелие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زراعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

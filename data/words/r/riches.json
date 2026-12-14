@@ -1,0 +1,58 @@
+{
+  "en": "riches",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Material wealth",
+      "example_en": "The merchant accumulated vast riches through decades of successful trading across international markets and borders.",
+      "tr": {
+        "fr": {
+          "word": "richesses",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reichtum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "riquezas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricchezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "riquezas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "богатство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثروة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धन-दौलत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "valuable possessions such as money, property, or valuable objects"
+  ],
+  "retired": []
+}

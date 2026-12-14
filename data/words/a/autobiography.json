@@ -1,0 +1,58 @@
+{
+  "en": "autobiography",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An account of a person's life written by that person",
+      "example_en": "His candid autobiography revealed previously unknown details about his fascinating childhood experiences.",
+      "tr": {
+        "fr": {
+          "word": "autobiographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Autobiographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "autobiografía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "autobiografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "autobiografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "автобиография",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيرة ذاتية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आत्मकथा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the genre of biographical writing"
+  ],
+  "retired": []
+}

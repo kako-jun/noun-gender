@@ -1,0 +1,58 @@
+{
+  "en": "court",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tribunal presided over by a judge for the administration of justice",
+      "example_en": "The supreme court deliberated on important constitutional law matters for weeks.",
+      "tr": {
+        "fr": {
+          "word": "tribunal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gericht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tribunal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tribunale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tribunal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "суд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محكمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "न्यायालय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an area for playing sports"
+  ],
+  "retired": []
+}

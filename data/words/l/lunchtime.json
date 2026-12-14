@@ -1,0 +1,56 @@
+{
+  "en": "lunchtime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time when lunch is eaten, typically around midday",
+      "example_en": "The daily lunchtime break provided a necessary mental rest period from demanding office work and responsibilities.",
+      "tr": {
+        "fr": {
+          "word": "midi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mittagszeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "almuerzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ora di pranzo",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "horário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "время обеда",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وقت الغداء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोपहर का समय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "appropriation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of taking something for one's own use, typically without permission",
+      "example_en": "The congressional appropriation for infrastructure improvements totaled fifty billion dollars this year.",
+      "tr": {
+        "fr": {
+          "word": "appropriation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aneignung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apropiación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stanziamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "apropriação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ассигнование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اعتماد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विनियोग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sum of money allocated"
+  ],
+  "retired": []
+}

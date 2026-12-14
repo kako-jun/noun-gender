@@ -1,0 +1,56 @@
+{
+  "en": "flextime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A system of working a set number of hours with the starting and finishing times chosen within agreed limits by the employee",
+      "example_en": "The company's flextime policy improved employee work-life balance and job satisfaction significantly.",
+      "tr": {
+        "fr": {
+          "word": "horaire flexible",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gleitzeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "horario flexible",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orario flessibile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "horário flexível",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гибкий график",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وقت مرن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लचीला समय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

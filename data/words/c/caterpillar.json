@@ -1,0 +1,55 @@
+{
+  "en": "caterpillar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Butterfly larva",
+      "tr": {
+        "fr": {
+          "word": "chenille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Raupe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oruga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bruco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lagarta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гусеница",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يرقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कैटरपिलर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

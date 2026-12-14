@@ -1,0 +1,55 @@
+{
+  "en": "wait",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Delay",
+      "tr": {
+        "fr": {
+          "word": "attente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wartezeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ожидание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انتظار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतीक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

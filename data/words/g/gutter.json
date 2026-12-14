@@ -1,0 +1,58 @@
+{
+  "en": "gutter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A shallow trough beneath the edge of a roof for carrying off rainwater",
+      "example_en": "The clogged gutter overflowed with rainwater during the heavy autumn rainfall, damaging the foundation.",
+      "tr": {
+        "fr": {
+          "word": "gouttière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gosse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "canalón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grondaia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "calha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "желоб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مزراب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a channel at the side of a street for drainage"
+  ],
+  "retired": []
+}

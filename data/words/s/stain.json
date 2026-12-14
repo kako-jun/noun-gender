@@ -1,0 +1,58 @@
+{
+  "en": "stain",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A colored patch or dirty mark that is difficult to remove",
+      "example_en": "The stubborn red wine stain on the carpet refused to come out despite repeated cleaning.",
+      "tr": {
+        "fr": {
+          "word": "tache",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fleck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mancha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "macchia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mancha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пятно",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بقعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दाग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thing that damages or brings disgrace to someone's reputation"
+  ],
+  "retired": []
+}

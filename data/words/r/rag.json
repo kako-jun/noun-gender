@@ -1,0 +1,56 @@
+{
+  "en": "rag",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of old cloth, especially one torn from a larger piece, used typically for cleaning things",
+      "example_en": "The cleaning rag absorbed oil spills effectively in the automotive workshop, protecting workers from slippery floor hazards.",
+      "tr": {
+        "fr": {
+          "word": "chiffon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lappen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trapo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "straccio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trapo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тряпка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خرقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिथड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "sale",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The exchange of a commodity for money",
+      "example_en": "The garage sale was the exchange of commodity for money clearing unwanted household items.",
+      "tr": {
+        "fr": {
+          "word": "vente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verkauf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "venta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vendita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "venda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "продажа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिक्री",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of selling something",
+    "a period when goods are sold at reduced prices"
+  ],
+  "retired": []
+}

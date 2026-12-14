@@ -1,0 +1,55 @@
+{
+  "en": "witness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person who sees event",
+      "tr": {
+        "fr": {
+          "word": "témoin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeuge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "testigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "testimone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "testemunha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свидетель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شاهد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गवाह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

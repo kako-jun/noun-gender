@@ -1,0 +1,59 @@
+{
+  "en": "no",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Not any",
+      "example_en": "The definitive no from the committee ended all discussion immediately without appeal.",
+      "tr": {
+        "fr": {
+          "word": "non",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nein",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "no",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "no",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "não",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нет",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لا",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अस्वीकृति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "used to give a negative response",
+    "a negative answer or decision"
+  ],
+  "retired": []
+}

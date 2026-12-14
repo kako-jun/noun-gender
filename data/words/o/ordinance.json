@@ -1,0 +1,58 @@
+{
+  "en": "ordinance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An authoritative order or decree",
+      "example_en": "The noise ordinance restricted construction during residential quiet hours to protect neighborhood peace.",
+      "tr": {
+        "fr": {
+          "word": "ordonnance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verordnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ordenanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ordinanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "decreto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "постановление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرسوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अध्यादेश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a municipal regulation or law enacted by a city government"
+  ],
+  "retired": []
+}

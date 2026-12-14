@@ -1,0 +1,56 @@
+{
+  "en": "glove",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A covering for the hand with separate sections for each finger and the thumb",
+      "example_en": "The sturdy leather glove effectively protected her hand from thorns during intensive gardening work.",
+      "tr": {
+        "fr": {
+          "word": "gant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Handschuh",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "guante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guanto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "luva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перчатка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قفاز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दस्ताना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

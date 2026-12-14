@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "title": "noun-gender word file",
-  "description": "1語1ファイル data/words/{slug の先頭1文字}/{slug}.json の形。仕様は docs/data-model.md。ここで書けない検査（rep・id・retired の相互関係、ファイル名との一致など）は docs/data-model.md の「検査の規則」にあり、scripts/validate_words.py（PR 2 で追加。PR 3 で scripts/validate.py に名前を変える）が行う。",
+  "description": "1語1ファイル data/words/{slug の先頭1文字}/{slug}.json の形。仕様は docs/data-model.md。ここで書けない検査（rep・id・retired の相互関係、ファイル名との一致など）は docs/data-model.md の「検査の規則」にあり、scripts/validate.py が行う。",
   "type": "object",
   "additionalProperties": false,
   "required": ["en", "rep", "next_id", "senses", "draft_senses", "retired"],

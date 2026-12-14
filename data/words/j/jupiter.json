@@ -1,0 +1,56 @@
+{
+  "en": "jupiter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The largest planet in the solar system, fifth from the sun",
+      "example_en": "The giant planet Jupiter dominates our entire solar system with its massive size and powerful gravity.",
+      "tr": {
+        "fr": {
+          "word": "Jupiter",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jupiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Júpiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Giove",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Júpiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Юпитер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "المشتري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बृहस्पति",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

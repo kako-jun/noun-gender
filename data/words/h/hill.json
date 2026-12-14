@@ -1,0 +1,56 @@
+{
+  "en": "hill",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A naturally raised area of land, not as high or craggy as a mountain",
+      "example_en": "The steep hill challenged cyclists attempting to reach the mountain summit.",
+      "tr": {
+        "fr": {
+          "word": "colline",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hügel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "colina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "collina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "холм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहाड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

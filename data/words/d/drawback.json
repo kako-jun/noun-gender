@@ -1,0 +1,58 @@
+{
+  "en": "drawback",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feature that renders something less acceptable",
+      "example_en": "The only significant drawback of this apartment is its considerable distance from public transportation options.",
+      "tr": {
+        "fr": {
+          "word": "inconvénient",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nachteil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inconveniente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "svantaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desvantagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "недостаток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a disadvantage or problem"
+  ],
+  "retired": []
+}

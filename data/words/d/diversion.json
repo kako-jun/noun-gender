@@ -1,0 +1,58 @@
+{
+  "en": "diversion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An instance of turning something aside from its course",
+      "example_en": "The traffic diversion redirected vehicles around construction sites safely during repair work.",
+      "tr": {
+        "fr": {
+          "word": "diversion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Umleitung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desviación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diversivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desvio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отвлечение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحويل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मनोरंजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an activity providing entertainment"
+  ],
+  "retired": []
+}

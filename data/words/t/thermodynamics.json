@@ -1,0 +1,56 @@
+{
+  "en": "thermodynamics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of physical science that deals with the relations between heat and other forms of energy",
+      "example_en": "The laws of thermodynamics govern energy transfer and conversion in all physical and chemical processes.",
+      "tr": {
+        "fr": {
+          "word": "thermodynamique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Thermodynamik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "termodinámica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "termodinamica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "termodinâmica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "термодинамика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ديناميكا حرارية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊष्मागतिकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "curve",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A line or outline that gradually deviates from being straight",
+      "example_en": "The dangerous mountain road curve challenged even experienced drivers during bad weather.",
+      "tr": {
+        "fr": {
+          "word": "courbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kurve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "curva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "curva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "curva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кривая",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منحنى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वक्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a curved section of road"
+  ],
+  "retired": []
+}

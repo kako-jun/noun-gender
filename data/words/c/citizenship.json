@@ -1,0 +1,55 @@
+{
+  "en": "citizenship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "National membership",
+      "tr": {
+        "fr": {
+          "word": "citoyenneté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Staatsbürgerschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ciudadanía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cittadinanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cidadania",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гражданство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مواطنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नागरिकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

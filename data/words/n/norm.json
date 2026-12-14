@@ -1,0 +1,58 @@
+{
+  "en": "norm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something that is usual, typical, or standard",
+      "example_en": "The social norm in the office dictated appropriate professional workplace behavior.",
+      "tr": {
+        "fr": {
+          "word": "norme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Norm",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "norma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "norma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "norma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "норма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معيار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मानदंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a standard or pattern regarded as typical"
+  ],
+  "retired": []
+}

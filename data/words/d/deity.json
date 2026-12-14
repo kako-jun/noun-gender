@@ -1,0 +1,58 @@
+{
+  "en": "deity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A god or goddess in a polytheistic religion",
+      "example_en": "The ancient deity protected the village from harm faithfully according to legends.",
+      "tr": {
+        "fr": {
+          "word": "divinité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gottheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "divinità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "divindade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "божество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إله",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "देवता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "divine status, quality, or nature"
+  ],
+  "retired": []
+}

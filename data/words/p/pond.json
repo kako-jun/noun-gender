@@ -1,0 +1,56 @@
+{
+  "en": "pond",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A body of water smaller than a lake, sometimes artificially formed, as by damming a stream",
+      "example_en": "The duck pond provided habitat for waterfowl and aquatic plants in the park.",
+      "tr": {
+        "fr": {
+          "word": "étang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Teich",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estanque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stagno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lagoa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пруд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بركة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तालाब",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

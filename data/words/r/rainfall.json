@@ -1,0 +1,58 @@
+{
+  "en": "rainfall",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fall of rain",
+      "example_en": "The heavy rainfall continued throughout the entire night, flooding streets and causing widespread drainage problems in the city.",
+      "tr": {
+        "fr": {
+          "word": "précipitations",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Niederschlag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "precipitación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "precipitazioni",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "precipitação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "осадки",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هطول مطر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वर्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the quantity of rain falling within a given area in a given time"
+  ],
+  "retired": []
+}

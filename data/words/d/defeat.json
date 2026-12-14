@@ -1,0 +1,58 @@
+{
+  "en": "defeat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An instance of being defeated",
+      "example_en": "The crushing defeat motivated strong team improvement efforts immediately after the game.",
+      "tr": {
+        "fr": {
+          "word": "défaite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Niederlage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "derrota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sconfitta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "derrota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поражение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هزيمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पराजय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the act of winning a victory over someone in a battle or contest"
+  ],
+  "retired": []
+}

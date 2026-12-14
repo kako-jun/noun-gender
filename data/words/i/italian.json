@@ -1,0 +1,60 @@
+{
+  "en": "italian",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Italian",
+      "gloss_en": "A native or national of Italy",
+      "example_en": "Italian cuisine emphasizes fresh, seasonal ingredients and distinctive regional cooking specialties and traditions.",
+      "tr": {
+        "fr": {
+          "word": "Italien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Italiener",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "italiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "italiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "italiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "итальянец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيطالي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इतालवी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person of Italian descent",
+    "the Romance language of Italy"
+  ],
+  "retired": []
+}

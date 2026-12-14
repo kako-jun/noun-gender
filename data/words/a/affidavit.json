@@ -1,0 +1,56 @@
+{
+  "en": "affidavit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A written statement confirmed by oath or affirmation for use as evidence in court",
+      "example_en": "The lawyer prepared a sworn affidavit documenting all the relevant facts for the court case.",
+      "tr": {
+        "fr": {
+          "word": "affidavit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eidesstattliche Erklärung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "declaración jurada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "affidavit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "declaração juramentada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аффидевит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إفادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शपथपत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

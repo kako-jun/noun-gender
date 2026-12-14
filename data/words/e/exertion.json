@@ -1,0 +1,58 @@
+{
+  "en": "exertion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Physical or mental effort",
+      "example_en": "The intense physical exertion during the marathon left the athlete completely exhausted.",
+      "tr": {
+        "fr": {
+          "word": "effort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anstrengung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esfuerzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sforzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esforço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "напряжение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجهود",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिश्रम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the application of a force, influence, or quality"
+  ],
+  "retired": []
+}

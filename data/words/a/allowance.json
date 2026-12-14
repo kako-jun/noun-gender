@@ -1,0 +1,58 @@
+{
+  "en": "allowance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The amount of something that is permitted or allocated",
+      "example_en": "The children receive a modest weekly allowance in exchange for completing their household chores.",
+      "tr": {
+        "fr": {
+          "word": "allocation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zuwendung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asignación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "indennità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mesada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пособие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مخصص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भत्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sum of money paid regularly to a person"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "orbit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The curved path of a celestial object or spacecraft around a star, planet, or moon",
+      "example_en": "The elliptical orbit brings the comet close to the sun periodically every seventy years.",
+      "tr": {
+        "fr": {
+          "word": "orbite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Umlaufbahn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "órbita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orbita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "órbita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "орбита",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sphere of activity or influence"
+  ],
+  "retired": []
+}

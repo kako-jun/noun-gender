@@ -1,0 +1,58 @@
+{
+  "en": "renewal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The replacing or repair of something that is worn out, run-down, or broken",
+      "example_en": "The spring renewal was the replacing of something worn out bringing hope after winter.",
+      "tr": {
+        "fr": {
+          "word": "renouvellement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erneuerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "renovación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rinnovo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "renovação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обновление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تجديد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नवीनीकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "resumption after an interruption"
+  ],
+  "retired": []
+}

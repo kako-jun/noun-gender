@@ -1,0 +1,56 @@
+{
+  "en": "half",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Either of two equal or corresponding parts into which something is or can be divided",
+      "example_en": "She ate half of the sandwich and saved the remaining portion.",
+      "tr": {
+        "fr": {
+          "word": "moitié",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hälfte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mitad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "metà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "metade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "половина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نصف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आधा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

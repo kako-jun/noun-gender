@@ -1,0 +1,56 @@
+{
+  "en": "presence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or fact of existing, occurring, or being present in a place or thing",
+      "example_en": "The parental presence was the state of being present in a place that comforted child.",
+      "tr": {
+        "fr": {
+          "word": "présence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anwesenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "presencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "presenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "presença",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "присутствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حضور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपस्थिति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

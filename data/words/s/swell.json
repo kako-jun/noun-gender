@@ -1,0 +1,58 @@
+{
+  "en": "swell",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A full or gently rounded form or contour",
+      "example_en": "The large ocean swell made sailing conditions challenging for inexperienced boaters and sailors.",
+      "tr": {
+        "fr": {
+          "word": "houle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dünung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oleaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "onda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ondulação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "волнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انتفاخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उभार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a slow, regular movement of the sea in rolling waves"
+  ],
+  "retired": []
+}

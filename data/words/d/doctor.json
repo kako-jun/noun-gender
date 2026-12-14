@@ -1,0 +1,58 @@
+{
+  "en": "doctor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is qualified to treat people who are ill",
+      "example_en": "The family doctor provided comprehensive healthcare services to patients in the community.",
+      "tr": {
+        "fr": {
+          "word": "médecin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arzt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "médico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "medico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "médico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "врач",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डॉक्टर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person with the highest university degree"
+  ],
+  "retired": []
+}

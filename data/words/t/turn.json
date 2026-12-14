@@ -1,0 +1,56 @@
+{
+  "en": "turn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Rotation",
+      "example_en": "It's your turn rotation to roll the dice in this board game.",
+      "tr": {
+        "fr": {
+          "word": "tour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drehung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "turno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "turno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vez",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поворот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دوران",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मोड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

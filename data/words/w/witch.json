@@ -1,0 +1,55 @@
+{
+  "en": "witch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person practicing magic",
+      "tr": {
+        "fr": {
+          "word": "sorcière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hexe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bruja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "strega",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bruxa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ведьма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ساحرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चुड़ैल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

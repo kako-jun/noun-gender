@@ -1,0 +1,56 @@
+{
+  "en": "insult",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A disrespectful or scornfully abusive remark or action intended to wound someone's dignity or feelings",
+      "example_en": "The public insult seriously damaged the politician's reputation before the crucial election campaign.",
+      "tr": {
+        "fr": {
+          "word": "insulte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beleidigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "insulto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "insulto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "insulto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оскорбление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إهانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

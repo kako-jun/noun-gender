@@ -1,0 +1,58 @@
+{
+  "en": "planning",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of making plans for something",
+      "example_en": "The planning for the wedding took months of careful preparation and coordination with multiple vendors.",
+      "tr": {
+        "fr": {
+          "word": "planification",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Planung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "planificación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pianificazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "planejamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "планирование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تخطيط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "योजना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "control of urban development by a local government authority"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "latitude",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The angular distance of a place north or south of the earth's equator",
+      "example_en": "The exact latitude coordinates that the explorer provided pinpointed the hidden treasure location very precisely.",
+      "tr": {
+        "fr": {
+          "word": "latitude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Breitengrad",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "latitud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "latitudine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "latitude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "широта",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خط عرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अक्षांश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

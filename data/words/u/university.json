@@ -1,0 +1,55 @@
+{
+  "en": "university",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Higher education",
+      "tr": {
+        "fr": {
+          "word": "université",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Universität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "universidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "università",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "universidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "университет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جامعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विश्वविद्यालय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

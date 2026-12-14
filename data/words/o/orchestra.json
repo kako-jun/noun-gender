@@ -1,0 +1,56 @@
+{
+  "en": "orchestra",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of instrumentalists, especially one combining string, woodwind, brass, and percussion sections",
+      "example_en": "The symphony orchestra performed Beethoven's ninth symphony magnificently to a sold-out audience at the concert hall.",
+      "tr": {
+        "fr": {
+          "word": "orchestre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Orchester",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "orquesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orchestra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "orquestra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оркестр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أوركسترا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वाद्यवृंद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

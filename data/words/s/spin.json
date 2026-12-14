@@ -1,0 +1,58 @@
+{
+  "en": "spin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rapid turning or whirling motion",
+      "example_en": "The political spin on the news story attempted to influence public opinion in favor of one side.",
+      "tr": {
+        "fr": {
+          "word": "rotation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drehung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "giro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rotazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "giro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вращение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دوران",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घूर्णन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a brief trip in a vehicle for pleasure"
+  ],
+  "retired": []
+}

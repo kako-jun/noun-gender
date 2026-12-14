@@ -1,0 +1,59 @@
+{
+  "en": "normal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Conforming to a standard",
+      "example_en": "The family normal routine included weekend soccer games and Sunday dinners.",
+      "tr": {
+        "fr": {
+          "word": "normale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Normale",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "normalidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "normalità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "normal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "норма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبيعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सामान्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "usual, typical, or expected",
+    "the usual or typical state"
+  ],
+  "retired": []
+}

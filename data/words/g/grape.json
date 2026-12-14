@@ -1,0 +1,56 @@
+{
+  "en": "grape",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small round smooth-skinned berry that grows in clusters on a vine, used for making wine or eaten as fruit",
+      "example_en": "Sweet grape varieties thrive in warm Mediterranean climates with plenty of sunshine and drainage.",
+      "tr": {
+        "fr": {
+          "word": "raisin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Traube",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "uva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "uva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "uva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "виноград",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عنب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंगूर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

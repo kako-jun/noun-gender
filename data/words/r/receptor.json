@@ -1,0 +1,56 @@
+{
+  "en": "receptor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An organ or cell able to respond to light, heat, or other external stimulus and transmit a signal",
+      "example_en": "The pain receptor was an organ able to respond to external stimulus transmitting signals.",
+      "tr": {
+        "fr": {
+          "word": "récepteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rezeptor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "receptor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "recettore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "receptor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рецептор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستقبل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ग्राहक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

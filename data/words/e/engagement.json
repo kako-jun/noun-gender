@@ -1,0 +1,59 @@
+{
+  "en": "engagement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A formal agreement to get married",
+      "example_en": "The couple announced their engagement at a family gathering last weekend.",
+      "tr": {
+        "fr": {
+          "word": "engagement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verlobung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "compromiso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fidanzamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "noivado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "помолвка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطوبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सगाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an arrangement to do something or go somewhere at a fixed time",
+    "the action of engaging or being engaged"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "hardness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality or condition of being hard",
+      "example_en": "The mineral's exceptional hardness prevented scratches and damage even when subjected to rigorous testing and extreme pressure conditions.",
+      "tr": {
+        "fr": {
+          "word": "dureté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Härte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dureza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "durezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dureza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "твёрдость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صلابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कठोरता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "firmness of texture or structure"
+  ],
+  "retired": []
+}

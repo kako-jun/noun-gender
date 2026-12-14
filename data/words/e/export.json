@@ -1,0 +1,58 @@
+{
+  "en": "export",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The selling and sending of goods or services to another country",
+      "example_en": "Agricultural export earnings contributed significantly to the nation's economic growth this year.",
+      "tr": {
+        "fr": {
+          "word": "exportation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Export",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "exportación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esportazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exportação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экспорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تصدير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्यात",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a product or service sold abroad"
+  ],
+  "retired": []
+}

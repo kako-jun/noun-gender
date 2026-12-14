@@ -1,0 +1,58 @@
+{
+  "en": "creek",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A stream or minor tributary of a river",
+      "example_en": "The babbling creek flowed peacefully through the meadow all day and night.",
+      "tr": {
+        "fr": {
+          "word": "ruisseau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bach",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arroyo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ruscello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "riacho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ручей",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جدول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a narrow inlet in a coastline"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "thorn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A stiff, sharp-pointed woody projection on the stem or other part of a plant",
+      "example_en": "The sharp rose thorn punctured her finger drawing blood while she was gardening yesterday.",
+      "tr": {
+        "fr": {
+          "word": "épine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dorn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шип",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شوكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कांटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a source of continual annoyance or trouble"
+  ],
+  "retired": []
+}

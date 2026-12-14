@@ -1,0 +1,58 @@
+{
+  "en": "day",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A period of twenty-four hours as a unit of time",
+      "example_en": "The perfect spring day invited everyone to enjoyable outdoor activities and fun.",
+      "tr": {
+        "fr": {
+          "word": "jour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "día",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dia",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "день",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दिन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the time between sunrise and sunset"
+  ],
+  "retired": []
+}

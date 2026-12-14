@@ -1,0 +1,56 @@
+{
+  "en": "hydrangea",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A shrub or climbing plant with rounded or flattened flowering heads of small white, pink, or blue flowers",
+      "example_en": "The beautiful blue hydrangea bloomed magnificently in the shaded corner of the garden throughout the summer months.",
+      "tr": {
+        "fr": {
+          "word": "hortensia",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hortensie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hortensia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ortensia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hortênsia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гортензия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كوبية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हाइड्रेंजिया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

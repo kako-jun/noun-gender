@@ -1,0 +1,58 @@
+{
+  "en": "alpha",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The first letter of the Greek alphabet",
+      "example_en": "The alpha wolf leads the pack and makes critical decisions about hunting territory.",
+      "tr": {
+        "fr": {
+          "word": "alpha",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Alpha",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alfa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alfa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alfa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "альфа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألفا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अल्फा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the dominant individual in a group of animals"
+  ],
+  "retired": []
+}

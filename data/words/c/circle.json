@@ -1,0 +1,55 @@
+{
+  "en": "circle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Round shape",
+      "tr": {
+        "fr": {
+          "word": "cercle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kreis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "círculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cerchio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "círculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "круг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دائرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वृत्त",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

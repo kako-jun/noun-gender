@@ -1,0 +1,56 @@
+{
+  "en": "farm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of land and its buildings used for growing crops and rearing animals",
+      "example_en": "The organic farm produced fresh vegetables and healthy produce for local markets weekly.",
+      "tr": {
+        "fr": {
+          "word": "ferme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bauernhof",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "granja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fattoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fazenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ферма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مزرعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

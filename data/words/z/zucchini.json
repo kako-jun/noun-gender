@@ -1,0 +1,55 @@
+{
+  "en": "zucchini",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Green squash vegetable",
+      "tr": {
+        "fr": {
+          "word": "courgette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zucchini",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calabacín",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zucchina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abobrinha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кабачок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كوسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तोरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

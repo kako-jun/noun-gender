@@ -1,0 +1,58 @@
+{
+  "en": "screen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fixed or movable upright partition used to divide a room or conceal something",
+      "example_en": "The decorative screen was a fixed upright partition used to divide room and conceal area.",
+      "tr": {
+        "fr": {
+          "word": "écran",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bildschirm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pantalla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "schermo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ширма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شاشة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्दा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a flat panel for displaying images"
+  ],
+  "retired": []
+}

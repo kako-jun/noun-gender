@@ -1,0 +1,56 @@
+{
+  "en": "lottery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A means of raising money by selling numbered tickets and giving prizes to holders of numbers drawn at random",
+      "example_en": "The weekly state lottery jackpot grew to a record-breaking fifty million dollars after no winner emerged.",
+      "tr": {
+        "fr": {
+          "word": "loterie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lotterie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lotería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lotteria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "loteria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лотерея",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يانصيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लॉटरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

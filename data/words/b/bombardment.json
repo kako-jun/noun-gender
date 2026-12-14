@@ -1,0 +1,55 @@
+{
+  "en": "bombardment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Continuous attack with bombs",
+      "tr": {
+        "fr": {
+          "word": "bombardement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bombardierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bombardeo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bombardamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bombardeio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бомбардировка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قصف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बमबारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

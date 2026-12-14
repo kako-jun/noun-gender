@@ -1,0 +1,58 @@
+{
+  "en": "tank",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large receptacle or storage chamber, especially for liquid or gas",
+      "example_en": "The large storage tank holds thousands of gallons of water for the building's needs.",
+      "tr": {
+        "fr": {
+          "word": "réservoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tank",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tanque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "serbatoio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tanque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خزان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टंकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a heavy armored fighting vehicle"
+  ],
+  "retired": []
+}

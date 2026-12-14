@@ -1,0 +1,58 @@
+{
+  "en": "tear",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A drop of clear salty liquid secreted by glands in a person's eye",
+      "example_en": "A single tear rolled down her cheek as she listened to the emotional speech.",
+      "tr": {
+        "fr": {
+          "word": "larme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Träne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lágrima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lacrima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lágrima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слеза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دمعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंसू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a hole or split in something caused by it having been pulled apart forcefully"
+  ],
+  "retired": []
+}

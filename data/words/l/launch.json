@@ -1,0 +1,58 @@
+{
+  "en": "launch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of launching something",
+      "example_en": "The spectacular rocket launch at dawn attracted many thousands of excited spectators from surrounding areas.",
+      "tr": {
+        "fr": {
+          "word": "lancement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Start",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lanzamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lancio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lançamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запуск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إطلاق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रक्षेपण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of introducing a new product or service"
+  ],
+  "retired": []
+}

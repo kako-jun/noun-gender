@@ -1,0 +1,58 @@
+{
+  "en": "match",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A contest in which people or teams compete against each other",
+      "example_en": "The highly anticipated professional boxing match drew many thousands of excited spectators from across the country.",
+      "tr": {
+        "fr": {
+          "word": "match",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wettkampf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "partido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "partita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "partida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "матч",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مباراة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मैच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing equal to another"
+  ],
+  "retired": []
+}

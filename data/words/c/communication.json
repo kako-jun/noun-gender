@@ -1,0 +1,55 @@
+{
+  "en": "communication",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Contact",
+      "tr": {
+        "fr": {
+          "word": "communication",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kommunikation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comunicación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "comunicazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comunicação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "общение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اتصال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

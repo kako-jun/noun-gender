@@ -1,0 +1,58 @@
+{
+  "en": "example",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing characteristic of its kind or illustrating a general rule",
+      "example_en": "The professor provided a clear example to illustrate the complex mathematical concept.",
+      "tr": {
+        "fr": {
+          "word": "exemple",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beispiel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ejemplo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esempio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exemplo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пример",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مثال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उदाहरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing regarded in terms of their fitness to be imitated or the likelihood of their being imitated"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "violinist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person who plays violin",
+      "tr": {
+        "fr": {
+          "word": "violoniste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geiger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "violinista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "violinista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "violinista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скрипач",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عازف كمان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वायलिन वादक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

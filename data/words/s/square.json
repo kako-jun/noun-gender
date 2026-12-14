@@ -1,0 +1,58 @@
+{
+  "en": "square",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A plane figure with four equal straight sides and four right angles",
+      "example_en": "The historic town square serves as a gathering place for community events and celebrations throughout the year.",
+      "tr": {
+        "fr": {
+          "word": "place",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Platz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plaza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piazza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "praça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "площадь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ساحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वर्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an open area typically in the center of a town"
+  ],
+  "retired": []
+}

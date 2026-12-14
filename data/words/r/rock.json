@@ -1,0 +1,59 @@
+{
+  "en": "rock",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The solid mineral material forming part of the surface of the earth",
+      "example_en": "The granite rock was the solid mineral material forming mountain peak foundation solidly.",
+      "tr": {
+        "fr": {
+          "word": "roche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fels",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "roca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "roccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rocha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "камень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صخرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चट्टान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large piece of stone",
+    "a genre of music"
+  ],
+  "retired": []
+}

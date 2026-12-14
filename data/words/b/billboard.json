@@ -1,0 +1,58 @@
+{
+  "en": "billboard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large outdoor board for displaying advertisements",
+      "example_en": "The giant highway billboard advertises fast food restaurants at the next highway exit.",
+      "tr": {
+        "fr": {
+          "word": "panneau publicitaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Werbetafel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "valla publicitaria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cartellone pubblicitario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "outdoor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рекламный щит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لوحة إعلانية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिलबोर्ड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large signboard"
+  ],
+  "retired": []
+}

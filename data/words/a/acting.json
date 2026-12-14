@@ -1,0 +1,56 @@
+{
+  "en": "acting",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The art or occupation of performing fictional roles in plays, films, or television",
+      "example_en": "She studied acting at the Royal Academy of Dramatic Art in London for three years.",
+      "tr": {
+        "fr": {
+          "word": "jeu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schauspielerei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "actuación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "recitazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atuação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "актёрство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمثيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभिनय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

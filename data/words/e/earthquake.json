@@ -1,0 +1,56 @@
+{
+  "en": "earthquake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden and violent shaking of the ground caused by movement within the earth's crust",
+      "example_en": "The major earthquake damaged city infrastructure extensively and widely across the region.",
+      "tr": {
+        "fr": {
+          "word": "tremblement de terre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erdbeben",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "terremoto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "terremoto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "terremoto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "землетрясение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زلزال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूकंप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

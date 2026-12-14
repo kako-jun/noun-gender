@@ -1,0 +1,55 @@
+{
+  "en": "wolf",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Wild canine",
+      "tr": {
+        "fr": {
+          "word": "loup",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wolf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lobo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lupo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lobo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "волк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذئب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भेड़िया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

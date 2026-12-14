@@ -1,0 +1,55 @@
+{
+  "en": "waste",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Garbage",
+      "tr": {
+        "fr": {
+          "word": "déchet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abfall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "basura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rifiuti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lixo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отходы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نفايات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कचरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "reporter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who reports news for a newspaper, magazine, or broadcasting company",
+      "example_en": "The investigative reporter was a person who reported news exposing government corruption scandal.",
+      "tr": {
+        "fr": {
+          "word": "journaliste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reporter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reportero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giornalista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "repórter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "репортёр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مراسل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पत्रकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a journalist"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "homework",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Schoolwork assigned to students to be completed outside the classroom",
+      "example_en": "Daily homework assignments reinforced classroom learning through practice exercises and independent study time.",
+      "tr": {
+        "fr": {
+          "word": "devoirs",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hausaufgaben",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tarea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "compito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lição de casa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "домашнее задание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "واجب منزلي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गृहकार्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "preparatory reading or research"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "plea",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A request made in an urgent and emotional manner",
+      "example_en": "The defendant entered a guilty plea to avoid lengthy trial and reduce sentencing.",
+      "tr": {
+        "fr": {
+          "word": "plaidoyer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Plädoyer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "súplica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "appello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "súplica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "просьба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "التماس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विनती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal statement by or on behalf of defendant in legal case"
+  ],
+  "retired": []
+}

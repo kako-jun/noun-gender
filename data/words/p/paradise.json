@@ -1,0 +1,58 @@
+{
+  "en": "paradise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An ideal or idyllic place or state",
+      "example_en": "The tropical island seemed like earthly paradise to weary travelers seeking relaxation.",
+      "tr": {
+        "fr": {
+          "word": "paradis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Paradies",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paraíso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "paradiso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "paraíso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वर्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "heaven as the ultimate abode of the righteous"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "quantity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The amount or number of something, especially that can be measured or counted",
+      "example_en": "The food quantity was the amount of something that could be measured satisfying gathering.",
+      "tr": {
+        "fr": {
+          "word": "quantité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Menge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cantidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quantità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quantidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "количество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كمية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मात्रा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

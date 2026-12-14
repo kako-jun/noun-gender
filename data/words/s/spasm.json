@@ -1,0 +1,56 @@
+{
+  "en": "spasm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden involuntary muscular contraction or convulsive movement",
+      "example_en": "The painful muscle spasm in his leg lasted for several minutes before gradually subsiding.",
+      "tr": {
+        "fr": {
+          "word": "spasme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krampf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espasmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spasmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espasmo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спазм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشنج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऐंठन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

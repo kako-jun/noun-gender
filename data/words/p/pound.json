@@ -1,0 +1,59 @@
+{
+  "en": "pound",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A unit of weight equal to 16 ounces",
+      "example_en": "The pound was a unit of weight equal to sixteen ounces used for measuring.",
+      "tr": {
+        "fr": {
+          "word": "livre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pfund",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "libra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "libbra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "libra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фунт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رطل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाउंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the basic monetary unit of the United Kingdom",
+    "an enclosure for stray animals"
+  ],
+  "retired": []
+}

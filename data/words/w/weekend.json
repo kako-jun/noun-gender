@@ -1,0 +1,55 @@
+{
+  "en": "weekend",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Saturday and Sunday",
+      "tr": {
+        "fr": {
+          "word": "week-end",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wochenende",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fine settimana",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выходные",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عطلة نهاية أسبوع",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सप्ताहांत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

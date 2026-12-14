@@ -1,0 +1,58 @@
+{
+  "en": "shuttle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A form of transport that travels regularly between two places",
+      "example_en": "The airport shuttle runs every thirty minutes between the terminal and the parking lot.",
+      "tr": {
+        "fr": {
+          "word": "navette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pendelverkehr",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "transporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "navetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "transporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "челнок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكوك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शटल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a bobbin with two pointed ends used for carrying the weft thread"
+  ],
+  "retired": []
+}

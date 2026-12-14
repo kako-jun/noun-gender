@@ -1,0 +1,59 @@
+{
+  "en": "minister",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A head of a government department",
+      "example_en": "The prime minister addressed parliament regarding controversial economic policies and budget proposals.",
+      "tr": {
+        "fr": {
+          "word": "ministre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Minister",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ministro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ministro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ministro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "министр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وزير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंत्री",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a member of the clergy",
+    "a diplomatic agent ranking below an ambassador"
+  ],
+  "retired": []
+}

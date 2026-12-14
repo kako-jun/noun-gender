@@ -1,0 +1,56 @@
+{
+  "en": "courier",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or company employed to deliver messages, packages, or mail speedily",
+      "example_en": "The bicycle courier delivered urgent documents quickly across the busy city.",
+      "tr": {
+        "fr": {
+          "word": "coursier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kurier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mensajero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corriere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mensageiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "курьер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ساعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कूरियर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

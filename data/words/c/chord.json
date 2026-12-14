@@ -1,0 +1,57 @@
+{
+  "en": "chord",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Musical combination of notes",
+      "tr": {
+        "fr": {
+          "word": "accord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Akkord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acorde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acorde",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аккорд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وتر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "straight line joining two points on curve"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "pence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The plural form of penny, referring to British currency units worth one hundredth of a pound",
+      "example_en": "The few pence bought a newspaper from the vendor at the street corner today.",
+      "tr": {
+        "fr": {
+          "word": "pence",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pence",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "es": {
+          "word": "peniques",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "penny",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pence",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пенсы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بنسات",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेंस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "crowd",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large number of people gathered together in a disorganized or unruly way",
+      "example_en": "The enthusiastic crowd cheered wildly for the hometown team throughout the game.",
+      "tr": {
+        "fr": {
+          "word": "foule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Menge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "multitud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "folla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "multidão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "толпа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حشد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भीड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

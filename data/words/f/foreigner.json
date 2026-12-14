@@ -1,0 +1,56 @@
+{
+  "en": "foreigner",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person born in or coming from a country other than one's own",
+      "example_en": "The friendly foreigner shared fascinating stories about different customs and cultural traditions.",
+      "tr": {
+        "fr": {
+          "word": "étranger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausländer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "extranjero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "straniero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estrangeiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "иностранец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أجنبي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विदेशी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

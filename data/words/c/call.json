@@ -1,0 +1,55 @@
+{
+  "en": "call",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Shout",
+      "tr": {
+        "fr": {
+          "word": "appel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "llamada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chiamata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chamado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिल्लाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

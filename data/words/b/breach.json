@@ -1,0 +1,57 @@
+{
+  "en": "breach",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Gap or break",
+      "tr": {
+        "fr": {
+          "word": "brèche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "brecha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "violazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "violação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "брешь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خرق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उल्लंघन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "violation"
+  ],
+  "retired": []
+}

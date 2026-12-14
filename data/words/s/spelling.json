@@ -1,0 +1,58 @@
+{
+  "en": "spelling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process or activity of writing or naming the letters of a word",
+      "example_en": "Correct spelling is important for clear written communication in professional and academic contexts.",
+      "tr": {
+        "fr": {
+          "word": "orthographe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rechtschreibung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ortografía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ortografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ortografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "орфография",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إملاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वर्तनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the way a word is spelled"
+  ],
+  "retired": []
+}

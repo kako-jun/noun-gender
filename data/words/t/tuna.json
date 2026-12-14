@@ -1,0 +1,55 @@
+{
+  "en": "tuna",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Large ocean fish",
+      "tr": {
+        "fr": {
+          "word": "thon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Thunfisch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "atún",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tonno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тунец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تونة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टूना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

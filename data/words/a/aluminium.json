@@ -1,0 +1,56 @@
+{
+  "en": "aluminium",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The chemical element of atomic number 13, a light silvery-gray metal used in various alloys",
+      "example_en": "Aerospace engineers chose aluminium for its excellent strength-to-weight ratio in modern aircraft construction and design applications.",
+      "tr": {
+        "fr": {
+          "word": "aluminium",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aluminium",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aluminio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alluminio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alumínio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "алюминий",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألومنيوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एल्युमीनियम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

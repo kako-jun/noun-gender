@@ -1,0 +1,58 @@
+{
+  "en": "bend",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A curved or angular deviation from a straight line or surface",
+      "example_en": "The sharp bend in the mountain road requires drivers to slow down significantly for safety.",
+      "tr": {
+        "fr": {
+          "word": "virage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Biegung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "curva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "curva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "curva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изгиб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منحنى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मोड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a turn in a road or path"
+  ],
+  "retired": []
+}

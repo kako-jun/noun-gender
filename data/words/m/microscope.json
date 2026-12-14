@@ -1,0 +1,56 @@
+{
+  "en": "microscope",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An optical instrument used for viewing very small objects by producing a magnified image",
+      "example_en": "The electron microscope revealed cellular structures invisible to the naked eye at molecular levels.",
+      "tr": {
+        "fr": {
+          "word": "microscope",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mikroskop",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "microscopio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "microscopio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "microscópio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "микроскоп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجهر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूक्ष्मदर्शी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

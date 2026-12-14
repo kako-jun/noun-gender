@@ -1,0 +1,56 @@
+{
+  "en": "face",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The front part of a person's head from the forehead to the chin, or the corresponding part in an animal",
+      "example_en": "A genuine smile transformed her face and brightened the mood of everyone nearby.",
+      "tr": {
+        "fr": {
+          "word": "visage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gesicht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "viso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rosto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лицо",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وجه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चेहरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

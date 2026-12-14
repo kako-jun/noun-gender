@@ -1,0 +1,55 @@
+{
+  "en": "vogue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fashion",
+      "tr": {
+        "fr": {
+          "word": "mode",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mode",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "moda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "moda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "moda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мода",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موضة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फैशन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

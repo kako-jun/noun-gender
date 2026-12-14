@@ -1,0 +1,58 @@
+{
+  "en": "drug",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A medicine or substance used in treating disease or relieving pain",
+      "example_en": "The prescription drug controlled chronic pain effectively for patients over many years.",
+      "tr": {
+        "fr": {
+          "word": "médicament",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Medikament",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "medicamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "farmaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "medicamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лекарство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دواء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दवा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an addictive narcotic substance"
+  ],
+  "retired": []
+}

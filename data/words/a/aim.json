@@ -1,0 +1,58 @@
+{
+  "en": "aim",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A purpose or intention",
+      "example_en": "Her primary aim in life is to become a pediatric surgeon helping children worldwide.",
+      "tr": {
+        "fr": {
+          "word": "but",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ziel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "objetivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scopo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "objetivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هدف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लक्ष्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a target or objective to be attained"
+  ],
+  "retired": []
+}

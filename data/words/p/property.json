@@ -1,0 +1,58 @@
+{
+  "en": "property",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing or things belonging to someone",
+      "example_en": "The rental property was a thing belonging to someone that generated steady monthly income.",
+      "tr": {
+        "fr": {
+          "word": "propriété",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eigentum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "propiedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "proprietà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "propriedade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "собственность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملكية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संपत्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a building or buildings and the land belonging to them"
+  ],
+  "retired": []
+}

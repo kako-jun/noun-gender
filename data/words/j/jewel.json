@@ -1,0 +1,58 @@
+{
+  "en": "jewel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A precious stone used for ornamentation or decoration",
+      "example_en": "The rare jewel in the museum collection sparkled brilliantly under the carefully positioned spotlights.",
+      "tr": {
+        "fr": {
+          "word": "joyau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Juwel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "joya",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gioiello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "joia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "драгоценность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جوهرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रत्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a gem"
+  ],
+  "retired": []
+}

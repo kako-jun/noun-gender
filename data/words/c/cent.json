@@ -1,0 +1,55 @@
+{
+  "en": "cent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Penny",
+      "tr": {
+        "fr": {
+          "word": "centime",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Cent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "centavo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "centesimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "centavo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سنت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैसा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

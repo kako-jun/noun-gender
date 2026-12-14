@@ -1,0 +1,56 @@
+{
+  "en": "consulting",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The business of providing professional or expert advice to others for payment",
+      "example_en": "Strategy consulting helps organizations solve complex business problems effectively and efficiently every day.",
+      "tr": {
+        "fr": {
+          "word": "conseil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beratungstätigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consultoría",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consulenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "consultoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "консультирование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استشارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परामर्श",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

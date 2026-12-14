@@ -1,0 +1,55 @@
+{
+  "en": "cauliflower",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "White vegetable with compact head",
+      "tr": {
+        "fr": {
+          "word": "chou-fleur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blumenkohl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "coliflor",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cavolfiore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "couve-flor",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цветная капуста",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرنبيط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फूलगोभी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

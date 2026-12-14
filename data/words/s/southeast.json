@@ -1,0 +1,58 @@
+{
+  "en": "southeast",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The direction toward the point of the horizon midway between south and east",
+      "example_en": "The storm system moved toward the southeast at a steady pace throughout the night.",
+      "tr": {
+        "fr": {
+          "word": "sud-est",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Südosten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sureste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sudest",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sudeste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "юго-восток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنوب شرق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दक्षिण-पूर्व",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the southeastern part of a country or region"
+  ],
+  "retired": []
+}

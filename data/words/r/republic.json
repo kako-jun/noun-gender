@@ -1,0 +1,58 @@
+{
+  "en": "republic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state in which supreme power is held by the people and their elected representatives",
+      "example_en": "The democratic republic was a state in which power was held by people protecting rights.",
+      "tr": {
+        "fr": {
+          "word": "république",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Republik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "república",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "repubblica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "república",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "республика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جمهورية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गणराज्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a group with equality between members"
+  ],
+  "retired": []
+}

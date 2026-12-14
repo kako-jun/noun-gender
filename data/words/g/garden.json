@@ -1,0 +1,56 @@
+{
+  "en": "garden",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of ground adjoining a house, typically one used for growing flowers, fruit, or vegetables",
+      "example_en": "The beautiful flower garden bloomed with vibrant colors throughout the entire spring season.",
+      "tr": {
+        "fr": {
+          "word": "jardin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Garten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jardín",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giardino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jardim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حديقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बगीचा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

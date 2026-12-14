@@ -1,0 +1,56 @@
+{
+  "en": "correlation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mutual relationship or connection between two or more things that tend to vary together",
+      "example_en": "Strong statistical correlation convincingly confirmed the research hypothesis today after analysis.",
+      "tr": {
+        "fr": {
+          "word": "corrélation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Korrelation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "correlación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "correlazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "correlação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "корреляция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ارتباط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहसंबंध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

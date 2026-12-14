@@ -1,0 +1,56 @@
+{
+  "en": "dictionary",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A book or electronic resource that lists words alphabetically with their meanings",
+      "example_en": "The comprehensive dictionary explained complex word meanings clearly for all language learners.",
+      "tr": {
+        "fr": {
+          "word": "dictionnaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wörterbuch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diccionario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dizionario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dicionário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "словарь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاموس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शब्दकोश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

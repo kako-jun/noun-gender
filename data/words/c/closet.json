@@ -1,0 +1,55 @@
+{
+  "en": "closet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Wardrobe",
+      "tr": {
+        "fr": {
+          "word": "placard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schrank",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "armario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "armadio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "armário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шкаф",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خزانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अलमारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

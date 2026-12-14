@@ -1,0 +1,56 @@
+{
+  "en": "exchange",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of giving one thing and receiving another (especially of the same type or value) in return",
+      "example_en": "The currency exchange rate fluctuated dramatically throughout the volatile trading session.",
+      "tr": {
+        "fr": {
+          "word": "échange",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Austausch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intercambio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scambio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "troca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обмен",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تبادل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विनिमय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

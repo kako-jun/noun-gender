@@ -1,0 +1,56 @@
+{
+  "en": "conscription",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Compulsory enrollment of people for state service, typically in the armed forces",
+      "example_en": "Mandatory conscription required all young men to serve in the military.",
+      "tr": {
+        "fr": {
+          "word": "conscription",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wehrpflicht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conscripción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coscrizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conscrição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "призыв",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تجنيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनिवार्य भर्ती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

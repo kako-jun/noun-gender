@@ -1,0 +1,55 @@
+{
+  "en": "toe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Foot digit",
+      "tr": {
+        "fr": {
+          "word": "orteil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zehe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dedo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dito del piede",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dedo do pé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "палец ноги",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إصبع القدم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैर की अंगुली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

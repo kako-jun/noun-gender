@@ -1,0 +1,56 @@
+{
+  "en": "assumption",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing that is accepted as true or certain to happen without proof",
+      "example_en": "Their fundamental assumption about customer behavior proved completely incorrect after conducting market research.",
+      "tr": {
+        "fr": {
+          "word": "supposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Annahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suposición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "supposizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suposição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предположение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "افتراض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धारणा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

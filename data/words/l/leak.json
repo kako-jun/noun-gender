@@ -1,0 +1,58 @@
+{
+  "en": "leak",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hole or crack through which contents escape or enter",
+      "example_en": "The small water leak in the basement pipe gradually caused significant structural damage over many months.",
+      "tr": {
+        "fr": {
+          "word": "fuite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leck",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fuga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "perdita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vazamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "утечка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسرب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिसाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an intentional disclosure of secret information"
+  ],
+  "retired": []
+}

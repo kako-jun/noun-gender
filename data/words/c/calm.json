@@ -1,0 +1,55 @@
+{
+  "en": "calm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Peace",
+      "tr": {
+        "fr": {
+          "word": "calme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruhe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "calma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спокойствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هدوء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शांति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

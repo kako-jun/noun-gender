@@ -1,0 +1,55 @@
+{
+  "en": "yogurt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fermented milk product",
+      "tr": {
+        "fr": {
+          "word": "yaourt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Joghurt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "yogur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "yogurt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "iogurte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "йогурт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لبن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दही",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

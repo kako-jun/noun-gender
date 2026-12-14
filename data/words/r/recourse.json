@@ -1,0 +1,58 @@
+{
+  "en": "recourse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A source of help in a difficult situation",
+      "example_en": "The legal recourse was a source of help in difficult situation protecting tenant rights.",
+      "tr": {
+        "fr": {
+          "word": "recours",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zuflucht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recurso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricorso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recurso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "средство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملجأ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the use of someone or something as a source of assistance"
+  ],
+  "retired": []
+}

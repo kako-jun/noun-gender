@@ -1,0 +1,58 @@
+{
+  "en": "start-up",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A newly established business",
+      "example_en": "The technology start-up attracted millions in venture capital funding for its innovative product idea.",
+      "tr": {
+        "fr": {
+          "word": "start-up",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Start-up",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "empresa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "start-up",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "startup",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стартап",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شركة ناشئة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्टार्ट-अप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action or process of starting something"
+  ],
+  "retired": []
+}

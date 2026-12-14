@@ -1,0 +1,58 @@
+{
+  "en": "pay",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The money paid to someone for regular work",
+      "example_en": "The regular pay from the job supported family expenses comfortably.",
+      "tr": {
+        "fr": {
+          "word": "salaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lohn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "paga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pagamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оплата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أجر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वेतन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "to give money owed for work or goods"
+  ],
+  "retired": []
+}

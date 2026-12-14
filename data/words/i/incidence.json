@@ -1,0 +1,56 @@
+{
+  "en": "incidence",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The occurrence, rate, or frequency of a disease, crime, or something else undesirable",
+      "example_en": "Disease incidence dropped significantly after successful vaccination programs were implemented across the entire population systematically and thoroughly.",
+      "tr": {
+        "fr": {
+          "word": "incidence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorkommen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "incidencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incidenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "incidência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "частота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حدوث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घटना दर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

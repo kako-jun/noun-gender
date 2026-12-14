@@ -1,0 +1,58 @@
+{
+  "en": "error",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A mistake",
+      "example_en": "A critical computer error caused the entire database system to crash unexpectedly.",
+      "tr": {
+        "fr": {
+          "word": "erreur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fehler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "error",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "errore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "erro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ошибка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطأ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "त्रुटि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state or condition of being wrong in conduct or judgment"
+  ],
+  "retired": []
+}

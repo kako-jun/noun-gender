@@ -1,0 +1,55 @@
+{
+  "en": "clerical",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Office work",
+      "tr": {
+        "fr": {
+          "word": "secrétariat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Büroarbeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trabajo administrativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lavoro d'ufficio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trabalho administrativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "делопроизводство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمل كتابي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यालय कार्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

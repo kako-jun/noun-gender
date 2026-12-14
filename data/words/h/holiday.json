@@ -1,0 +1,56 @@
+{
+  "en": "holiday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An extended period of leisure and recreation, especially one spent away from home or in traveling",
+      "example_en": "The family enjoyed a relaxing holiday on a tropical island paradise.",
+      "tr": {
+        "fr": {
+          "word": "vacances",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Urlaub",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vacaciones",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vacanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "feriado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отпуск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عطلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छुट्टी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

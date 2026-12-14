@@ -1,0 +1,56 @@
+{
+  "en": "fever",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An abnormally high body temperature, usually accompanied by shivering, headache, and in severe instances, delirium",
+      "example_en": "High fever accompanied by severe chills required immediate medical attention and treatment.",
+      "tr": {
+        "fr": {
+          "word": "fièvre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fieber",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fiebre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "febbre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "febre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лихорадка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حمى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बुखार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

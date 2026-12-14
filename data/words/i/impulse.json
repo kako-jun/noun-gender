@@ -1,0 +1,58 @@
+{
+  "en": "impulse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden strong urge or desire to act without thinking",
+      "example_en": "The shopping impulse led to unnecessary purchases and subsequent financial stress for the family.",
+      "tr": {
+        "fr": {
+          "word": "impulsion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Impuls",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "impulso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "impulso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "impulso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "импульс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دافع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवेग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a pulse of electrical energy or nerve signal"
+  ],
+  "retired": []
+}

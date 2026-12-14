@@ -1,0 +1,55 @@
+{
+  "en": "warrior",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fighter",
+      "tr": {
+        "fr": {
+          "word": "guerrier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krieger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "guerrero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guerriero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "guerreiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محارب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "योद्धा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

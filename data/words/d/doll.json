@@ -1,0 +1,58 @@
+{
+  "en": "doll",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small model of a human figure used as a child's toy",
+      "example_en": "The antique doll became a valuable collector's treasure item worth thousands today.",
+      "tr": {
+        "fr": {
+          "word": "poupée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Puppe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "muñeca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bambola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "boneca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кукла",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دمية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुड़िया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an attractive but unintelligent woman"
+  ],
+  "retired": []
+}

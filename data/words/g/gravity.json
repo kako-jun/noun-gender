@@ -1,0 +1,58 @@
+{
+  "en": "gravity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The force that attracts a body toward the center of the earth or any other physical body having mass",
+      "example_en": "Newton's fundamental law of gravity explains how gravitational force affects falling objects on Earth.",
+      "tr": {
+        "fr": {
+          "word": "gravité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwerkraft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gravedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gravità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gravidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гравитация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جاذبية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुरुत्वाकर्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "seriousness or importance"
+  ],
+  "retired": []
+}

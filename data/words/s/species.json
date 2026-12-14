@@ -1,0 +1,56 @@
+{
+  "en": "species",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of living organisms consisting of similar individuals capable of exchanging genes or interbreeding",
+      "example_en": "The endangered species faces extinction unless immediate conservation efforts are implemented to protect habitat.",
+      "tr": {
+        "fr": {
+          "word": "espèce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Art",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "especie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "specie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espécie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вид",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रजाति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

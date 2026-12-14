@@ -1,0 +1,56 @@
+{
+  "en": "nonsense",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Spoken or written words that have no meaning or make no sense",
+      "example_en": "The complete nonsense in the report confused all meeting participants thoroughly.",
+      "tr": {
+        "fr": {
+          "word": "absurdité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unsinn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disparate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sciocchezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "absurdo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бессмыслица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बकवास",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

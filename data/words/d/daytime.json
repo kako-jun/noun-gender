@@ -1,0 +1,56 @@
+{
+  "en": "daytime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time between sunrise and sunset when there is natural light from the sun",
+      "example_en": "The busy daytime schedule required very careful planning and organization every single day.",
+      "tr": {
+        "fr": {
+          "word": "journée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tageszeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "día",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "horário diurno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дневное время",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نهار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दिन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

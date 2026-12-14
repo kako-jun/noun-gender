@@ -1,0 +1,56 @@
+{
+  "en": "person",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An individual human being with thoughts, feelings, and social identity",
+      "example_en": "The respected person was an individual human being with thoughts and feelings and identity.",
+      "tr": {
+        "fr": {
+          "word": "personne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Person",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "persona",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "persona",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pessoa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "человек",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شخص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यक्ति",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "pair",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of two things used together or regarded as a unit",
+      "example_en": "The matching pair of elegant shoes completed the evening ensemble beautifully.",
+      "tr": {
+        "fr": {
+          "word": "paire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Paar",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "par",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "paio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "par",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пара",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زوج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जोड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

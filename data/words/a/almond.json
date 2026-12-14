@@ -1,0 +1,58 @@
+{
+  "en": "almond",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The oval edible seed of a tree related to the peach and plum",
+      "example_en": "She sprinkled crushed almond over the salad to add extra protein and delicious crunch.",
+      "tr": {
+        "fr": {
+          "word": "amande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mandel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "almendra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mandorla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amêndoa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "миндаль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لوز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बादाम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a tree producing such seeds"
+  ],
+  "retired": []
+}

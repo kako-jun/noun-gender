@@ -1,0 +1,56 @@
+{
+  "en": "edible",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something that is fit or suitable to be eaten as food",
+      "example_en": "Proper mushroom identification is crucial to determine which species are edible and which are dangerously poisonous to humans.",
+      "tr": {
+        "fr": {
+          "word": "comestible",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Essbares",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comestible",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "commestibile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comestível",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "съедобное",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طعام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खाद्य पदार्थ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

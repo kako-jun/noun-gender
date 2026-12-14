@@ -1,0 +1,58 @@
+{
+  "en": "experience",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Practical contact with and observation of facts or events",
+      "example_en": "Work experience in the field provided invaluable practical skills and professional connections.",
+      "tr": {
+        "fr": {
+          "word": "expérience",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erfahrung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "experiencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esperienza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "experiência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "опыт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تجربة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुभव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an event or occurrence that leaves an impression on someone"
+  ],
+  "retired": []
+}

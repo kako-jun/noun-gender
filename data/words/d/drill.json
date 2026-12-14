@@ -1,0 +1,58 @@
+{
+  "en": "drill",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tool or machine with a rotating cutting tip for making holes",
+      "example_en": "The fire drill prepared students for emergencies effectively today at the school.",
+      "tr": {
+        "fr": {
+          "word": "perceuse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bohrer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "taladro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trapano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "furadeira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дрель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مثقاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ड्रिल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "instruction by repetitive practice"
+  ],
+  "retired": []
+}

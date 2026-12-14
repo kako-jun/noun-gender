@@ -1,0 +1,56 @@
+{
+  "en": "shield",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A broad piece of metal or another suitable material, held by straps or a handle for protection",
+      "example_en": "The medieval knight's shield bore his family coat of arms and protected him from arrows during battle.",
+      "tr": {
+        "fr": {
+          "word": "bouclier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schild",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "щит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "درع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ढाल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

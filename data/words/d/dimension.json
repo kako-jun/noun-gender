@@ -1,0 +1,56 @@
+{
+  "en": "dimension",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A measurable extent of a particular kind, such as length, breadth, depth, or height",
+      "example_en": "The fourth dimension remains a theoretical physics concept today despite research efforts.",
+      "tr": {
+        "fr": {
+          "word": "dimension",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dimension",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dimensión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dimensione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dimensão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "измерение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بعد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आयाम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

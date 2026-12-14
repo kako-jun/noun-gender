@@ -1,0 +1,58 @@
+{
+  "en": "sight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The faculty or power of seeing",
+      "example_en": "The magnificent sight of the northern lights left tourists speechless with wonder and amazement.",
+      "tr": {
+        "fr": {
+          "word": "vue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anblick",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "visão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зрение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منظر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दृष्टि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thing that one sees or that can be seen"
+  ],
+  "retired": []
+}

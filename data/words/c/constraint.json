@@ -1,0 +1,58 @@
+{
+  "en": "constraint",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A limitation or restriction imposed on something",
+      "example_en": "The severe budget constraint forced the project team to significantly reduce scope.",
+      "tr": {
+        "fr": {
+          "word": "contrainte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einschränkung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "restricción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vincolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "restrição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ограничение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाधा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a factor that limits freedom of action"
+  ],
+  "retired": []
+}

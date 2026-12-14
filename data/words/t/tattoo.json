@@ -1,0 +1,58 @@
+{
+  "en": "tattoo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An evening drum or bugle signal recalling soldiers to their quarters",
+      "example_en": "The colorful tattoo on her arm represented an important personal memory and meaningful experience.",
+      "tr": {
+        "fr": {
+          "word": "tatouage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tätowierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tatuaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tatuaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tatuagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "татуировка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وشم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टैटू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an indelible mark or design made on the skin by pricking and staining"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "five",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the sum of two and three",
+      "example_en": "The bright red number five appeared on the winning lottery ticket displayed prominently.",
+      "tr": {
+        "fr": {
+          "word": "cinq",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fünf",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cinco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cinque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cinco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пятёрка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خمسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाँच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than four"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "car",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A road vehicle with four wheels powered by an engine, designed to carry passengers",
+      "tr": {
+        "fr": {
+          "word": "voiture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auto",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "coche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "automobile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "автомобиль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

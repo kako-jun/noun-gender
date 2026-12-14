@@ -1,0 +1,58 @@
+{
+  "en": "container",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An object used for holding or transporting something",
+      "example_en": "The airtight container kept the perishable food fresh for several weeks safely.",
+      "tr": {
+        "fr": {
+          "word": "conteneur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Behälter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contenedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contenitore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recipiente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "контейнер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حاوية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंटेनर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a receptacle or vessel"
+  ],
+  "retired": []
+}

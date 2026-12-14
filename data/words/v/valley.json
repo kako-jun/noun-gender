@@ -1,0 +1,55 @@
+{
+  "en": "valley",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Low land",
+      "tr": {
+        "fr": {
+          "word": "vallée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tal",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "valle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "valle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "долина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وادي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घाटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

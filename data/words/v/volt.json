@@ -1,0 +1,55 @@
+{
+  "en": "volt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Unit of electrical potential",
+      "tr": {
+        "fr": {
+          "word": "volt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Volt",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "voltio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "volt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "volt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вольт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فولت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वोल्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

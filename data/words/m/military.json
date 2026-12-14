@@ -1,0 +1,59 @@
+{
+  "en": "military",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The armed forces of a country",
+      "example_en": "Volunteer military service attracts citizens seeking career opportunities and educational benefits through service.",
+      "tr": {
+        "fr": {
+          "word": "militaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Militär",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "militar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "militare",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "militar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "военные",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جيش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सेना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "soldiers and military equipment",
+    "relating to armed forces or warfare"
+  ],
+  "retired": []
+}

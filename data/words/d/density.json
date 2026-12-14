@@ -1,0 +1,58 @@
+{
+  "en": "density",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The degree of compactness of a substance",
+      "example_en": "Population density increased dramatically in urban areas over years due to migration.",
+      "tr": {
+        "fr": {
+          "word": "densité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dichte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "densidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "densità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "densidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "плотность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كثافة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घनत्व",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the quantity of mass per unit volume"
+  ],
+  "retired": []
+}

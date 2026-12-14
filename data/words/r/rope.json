@@ -1,0 +1,56 @@
+{
+  "en": "rope",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A length of strong cord made by twisting together strands of natural fibers or synthetic material",
+      "example_en": "The mountain climber secured the safety rope carefully before attempting the dangerous ascent up the cliff face.",
+      "tr": {
+        "fr": {
+          "word": "corde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Seil",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuerda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "верёвка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حبل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रस्सी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

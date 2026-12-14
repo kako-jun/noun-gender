@@ -1,0 +1,58 @@
+{
+  "en": "speech",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The expression of or the ability to express thoughts and feelings by articulate sounds",
+      "example_en": "The memorable graduation speech inspired students to pursue their dreams with courage and determination.",
+      "tr": {
+        "fr": {
+          "word": "discours",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rede",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "discurso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "discorso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "discurso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "речь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भाषण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal address or discourse delivered to an audience"
+  ],
+  "retired": []
+}

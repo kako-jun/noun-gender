@@ -1,0 +1,56 @@
+{
+  "en": "snow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Atmospheric water vapor frozen into ice crystals and falling in light white flakes or lying on the ground as a white layer",
+      "example_en": "The heavy snow accumulation forced schools and businesses to close for safety reasons yesterday.",
+      "tr": {
+        "fr": {
+          "word": "neige",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnee",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nieve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "neve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "neve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "снег",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثلج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बर्फ",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

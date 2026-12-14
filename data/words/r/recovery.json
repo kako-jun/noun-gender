@@ -1,0 +1,58 @@
+{
+  "en": "recovery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A return to a normal state of health, mind, or strength",
+      "example_en": "The full recovery was a return to normal state of health requiring rehabilitation months.",
+      "tr": {
+        "fr": {
+          "word": "rétablissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Genesung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recuperación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "recupero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recuperação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выздоровление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعافي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वास्थ्य लाभ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of regaining something lost"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "automation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The use of largely automatic equipment in a system of manufacturing or other production process",
+      "example_en": "Factory automation dramatically increased production efficiency while reducing labor costs by forty percent.",
+      "tr": {
+        "fr": {
+          "word": "automatisation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Automatisierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "automatización",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "automazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "automação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "автоматизация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أتمتة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वचालन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

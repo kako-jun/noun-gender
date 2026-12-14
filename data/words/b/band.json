@@ -1,0 +1,59 @@
+{
+  "en": "band",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flat, thin strip of material",
+      "example_en": "The elastic band held the bundle of papers together tightly without tearing or breaking.",
+      "tr": {
+        "fr": {
+          "word": "bande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Band",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "banda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "banda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "banda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лента",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شريط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पट्टी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a group of people with a common interest or purpose",
+    "a musical ensemble"
+  ],
+  "retired": []
+}

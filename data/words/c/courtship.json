@@ -1,0 +1,58 @@
+{
+  "en": "courtship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The period during which a romantic relationship develops before marriage",
+      "example_en": "Traditional courtship customs lasted several romantic months before marriage in that culture.",
+      "tr": {
+        "fr": {
+          "word": "cour",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brautwerbung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cortejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corteggiamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cortejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ухаживание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطوبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रणय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "mating behavior in animals"
+  ],
+  "retired": []
+}

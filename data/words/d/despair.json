@@ -1,0 +1,58 @@
+{
+  "en": "despair",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The complete loss or absence of hope",
+      "example_en": "Deep despair overwhelmed the grieving family members after the sudden tragic loss.",
+      "tr": {
+        "fr": {
+          "word": "désespoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verzweiflung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desesperación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disperazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desespero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отчаяние",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يأس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निराशा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a state of anguish or hopelessness"
+  ],
+  "retired": []
+}

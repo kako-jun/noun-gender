@@ -1,0 +1,58 @@
+{
+  "en": "switch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A device for making and breaking the connection in an electric circuit",
+      "example_en": "The electrical switch on the wall controlled the overhead lights in the conference room.",
+      "tr": {
+        "fr": {
+          "word": "interrupteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schalter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "interruptor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "interruttore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "interruptor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выключатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مفتاح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्विच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of adopting one policy or way of life, or choosing one type of item, in place of another"
+  ],
+  "retired": []
+}

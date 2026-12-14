@@ -1,0 +1,56 @@
+{
+  "en": "snuff",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Powdered tobacco that is sniffed up the nostril rather than smoked",
+      "example_en": "The powdered tobacco snuff was once a popular form of tobacco consumption before cigarettes.",
+      "tr": {
+        "fr": {
+          "word": "tabac à priser",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schnupftabak",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rapé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tabacco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rapé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "табак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سَعوط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नसवार",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

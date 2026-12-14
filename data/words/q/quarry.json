@@ -1,0 +1,56 @@
+{
+  "en": "quarry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place, typically a large, deep pit, from which stone or other materials are or have been extracted",
+      "example_en": "The massive limestone quarry provided essential building materials for local construction projects throughout the entire region.",
+      "tr": {
+        "fr": {
+          "word": "carrière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Steinbruch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cantera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cava",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pedreira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "каменоломня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محجر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खदान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

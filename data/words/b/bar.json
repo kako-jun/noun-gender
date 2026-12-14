@@ -1,0 +1,58 @@
+{
+  "en": "bar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long rigid piece of wood, metal, or similar material",
+      "example_en": "The rusty iron bar blocked the entrance to the abandoned warehouse building.",
+      "tr": {
+        "fr": {
+          "word": "barre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stange",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sbarra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "barra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "брусок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قضيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an establishment where alcoholic drinks are served"
+  ],
+  "retired": []
+}

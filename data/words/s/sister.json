@@ -1,0 +1,58 @@
+{
+  "en": "sister",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A woman or girl in relation to other daughters and sons of her parents",
+      "example_en": "Her older sister provided guidance and support throughout all the difficult years of adolescence.",
+      "tr": {
+        "fr": {
+          "word": "sœur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwester",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hermana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sorella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "irmã",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сестра",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أخت",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बहन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a female fellow member of a Christian church or community"
+  ],
+  "retired": []
+}

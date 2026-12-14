@@ -1,0 +1,55 @@
+{
+  "en": "chocolate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sweet brown treat",
+      "tr": {
+        "fr": {
+          "word": "chocolat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schokolade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "chocolate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cioccolato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chocolate",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шоколад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شوكولاتة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चॉकलेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

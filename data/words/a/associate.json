@@ -1,0 +1,58 @@
+{
+  "en": "associate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A partner or colleague in business or at work",
+      "example_en": "His business associate provided crucial financial advice during the difficult merger negotiations.",
+      "tr": {
+        "fr": {
+          "word": "associé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mitarbeiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asociado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "socio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "associado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "партнёр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شريك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहयोगी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person with limited membership in an organization"
+  ],
+  "retired": []
+}

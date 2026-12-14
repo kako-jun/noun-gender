@@ -1,0 +1,56 @@
+{
+  "en": "goat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hardy domesticated ruminant mammal with backward-curving horns and a beard, kept for milk and meat",
+      "example_en": "The agile mountain goat climbed steep rocky cliffs with remarkable balance and sure-footed agility.",
+      "tr": {
+        "fr": {
+          "word": "chèvre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ziege",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cabra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "capra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cabra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "коза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ماعز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बकरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

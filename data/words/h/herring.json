@@ -1,0 +1,56 @@
+{
+  "en": "herring",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A silvery fish that is most abundant in coastal waters and is of great commercial importance as a food fish",
+      "example_en": "Pickled herring remains a popular traditional food in Scandinavian cuisine, often served during festive holiday celebrations yearly.",
+      "tr": {
+        "fr": {
+          "word": "hareng",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hering",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arenque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aringa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arenque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сельдь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رنجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हेरिंग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

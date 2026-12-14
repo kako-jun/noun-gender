@@ -1,0 +1,58 @@
+{
+  "en": "display",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A performance, show, or event staged for public entertainment",
+      "example_en": "The museum display showcased ancient Egyptian artifacts beautifully today for all visitors.",
+      "tr": {
+        "fr": {
+          "word": "exposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anzeige",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "exhibición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esposizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exposição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "демонстрация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रदर्शन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an electronic device showing visual information"
+  ],
+  "retired": []
+}

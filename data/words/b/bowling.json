@@ -1,0 +1,55 @@
+{
+  "en": "bowling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sport of rolling ball at pins",
+      "tr": {
+        "fr": {
+          "word": "bowling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bowling",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "boliche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bowling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "boliche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "боулинг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بولينغ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बॉलिंग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

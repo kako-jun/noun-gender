@@ -1,0 +1,58 @@
+{
+  "en": "dishonor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state of shame or disgrace",
+      "example_en": "Family dishonor required generations of effort to repair fully over many years.",
+      "tr": {
+        "fr": {
+          "word": "déshonneur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unehre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deshonor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disonore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desonra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бесчестие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of bringing shame or disgrace on someone"
+  ],
+  "retired": []
+}

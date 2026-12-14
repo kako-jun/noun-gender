@@ -1,0 +1,58 @@
+{
+  "en": "damage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Physical harm that impairs value, usefulness, or normal function",
+      "example_en": "The storm damage required extensive and expensive roof repairs immediately after inspection.",
+      "tr": {
+        "fr": {
+          "word": "dommage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schaden",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "daño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "danno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ущерб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضرر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्षति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "adverse effect on something"
+  ],
+  "retired": []
+}

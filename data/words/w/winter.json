@@ -1,0 +1,55 @@
+{
+  "en": "winter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Cold season",
+      "tr": {
+        "fr": {
+          "word": "hiver",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Winter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "invierno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inverno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inverno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зима",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شتاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सर्दी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

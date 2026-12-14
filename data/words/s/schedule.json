@@ -1,0 +1,56 @@
+{
+  "en": "schedule",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A plan for carrying out a process or procedure, giving lists of intended events and times",
+      "example_en": "The busy schedule was a plan for carrying out process including multiple meetings.",
+      "tr": {
+        "fr": {
+          "word": "emploi du temps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeitplan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "horario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "programma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cronograma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расписание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جدول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुसूची",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

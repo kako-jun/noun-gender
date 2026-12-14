@@ -1,0 +1,58 @@
+{
+  "en": "particle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A minute portion of matter",
+      "example_en": "Subatomic particle research revealed fundamental physics principles about matter and energy.",
+      "tr": {
+        "fr": {
+          "word": "particule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Partikel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "partícula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "particella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "partícula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "частица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جسيم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a very small piece or amount of something"
+  ],
+  "retired": []
+}

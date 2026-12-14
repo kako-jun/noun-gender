@@ -1,0 +1,56 @@
+{
+  "en": "thursday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Thursday",
+      "gloss_en": "Fourth day of week",
+      "tr": {
+        "fr": {
+          "word": "jeudi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Donnerstag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jueves",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giovedì",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quinta-feira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "четверг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خميس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुरुवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

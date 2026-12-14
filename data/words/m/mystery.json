@@ -1,0 +1,58 @@
+{
+  "en": "mystery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something that is difficult or impossible to understand or explain",
+      "example_en": "The detective solved the complex mystery through careful evidence analysis and logical reasoning.",
+      "tr": {
+        "fr": {
+          "word": "mystère",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geheimnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "misterio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mistero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mistério",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тайна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لغز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रहस्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a novel, play, or film dealing with puzzling crime"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "rupture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An instance of breaking or bursting suddenly and completely",
+      "example_en": "The muscle rupture was an instance of breaking suddenly requiring immediate surgical repair today.",
+      "tr": {
+        "fr": {
+          "word": "rupture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Riss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ruptura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rottura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ruptura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разрыв",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمزق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टूटन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a breach of harmonious relations"
+  ],
+  "retired": []
+}

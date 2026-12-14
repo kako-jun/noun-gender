@@ -1,0 +1,56 @@
+{
+  "en": "root",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of a plant that attaches it to the ground, conveying water and nourishment to the rest",
+      "example_en": "The tree root was the part of plant that attached it conveying water.",
+      "tr": {
+        "fr": {
+          "word": "racine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wurzel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "raíz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "radice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "raiz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "корень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جذر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

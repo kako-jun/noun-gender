@@ -1,0 +1,58 @@
+{
+  "en": "necessity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or fact of being required or indispensable",
+      "example_en": "Water represents a basic necessity for human survival in all climates and environments.",
+      "tr": {
+        "fr": {
+          "word": "nécessité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Notwendigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "necesidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "necessità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "necessidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "необходимость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضرورة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवश्यकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something essential or unavoidable"
+  ],
+  "retired": []
+}

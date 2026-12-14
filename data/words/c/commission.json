@@ -1,0 +1,55 @@
+{
+  "en": "commission",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fee",
+      "tr": {
+        "fr": {
+          "word": "commission",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Provision",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "commissione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comissão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "комиссия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमीशन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

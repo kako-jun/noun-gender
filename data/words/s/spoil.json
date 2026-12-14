@@ -1,0 +1,58 @@
+{
+  "en": "spoil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Goods stolen or taken forcibly from a person or place",
+      "example_en": "The wartime spoil was divided among the victorious soldiers according to ancient custom and tradition.",
+      "tr": {
+        "fr": {
+          "word": "butin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beute",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "botín",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bottino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espólio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "добыча",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غنيمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लूट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "waste material brought up during excavation or dredging"
+  ],
+  "retired": []
+}

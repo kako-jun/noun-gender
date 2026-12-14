@@ -1,0 +1,56 @@
+{
+  "en": "inch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A unit of linear measure equal to one twelfth of a foot",
+      "example_en": "The carpenter measured each inch carefully to ensure perfect fit and alignment.",
+      "tr": {
+        "fr": {
+          "word": "pouce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zoll",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pulgada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pollice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "polegada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дюйм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بوصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इंच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

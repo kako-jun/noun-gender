@@ -1,0 +1,56 @@
+{
+  "en": "exhaust",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Waste gases or air expelled from an engine, turbine, or other machine in the course of its operation",
+      "example_en": "The automobile exhaust contributed to poor air quality in densely populated urban areas.",
+      "tr": {
+        "fr": {
+          "word": "échappement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abgas",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escape",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scarico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escapamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выхлоп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عادم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निकास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

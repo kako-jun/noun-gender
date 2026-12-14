@@ -1,0 +1,56 @@
+{
+  "en": "rocket",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cylindrical projectile that can be propelled to a great height or distance by the combustion of its contents",
+      "example_en": "The space rocket launched successfully from Cape Canaveral, carrying scientific instruments and satellites into Earth's orbit.",
+      "tr": {
+        "fr": {
+          "word": "fusée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rakete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cohete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "razzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "foguete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ракета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صاروخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रॉकेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

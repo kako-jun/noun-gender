@@ -1,0 +1,56 @@
+{
+  "en": "excess",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An amount of something that is more than necessary, permitted, or desirable",
+      "example_en": "The excess inventory resulted in significant storage costs and reduced profit margins.",
+      "tr": {
+        "fr": {
+          "word": "excès",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Überschuss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "exceso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "eccesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "excesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "избыток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فائض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

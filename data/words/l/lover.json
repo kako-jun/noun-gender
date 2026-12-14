@@ -1,0 +1,58 @@
+{
+  "en": "lover",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person having a sexual or romantic relationship with someone",
+      "example_en": "The secret lover arranged to meet regularly in the hidden private garden behind the old estate.",
+      "tr": {
+        "fr": {
+          "word": "amant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Liebhaber",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "amante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "любовник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاشق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रेमी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who likes or enjoys something specified"
+  ],
+  "retired": []
+}

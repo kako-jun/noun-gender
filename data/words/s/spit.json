@@ -1,0 +1,58 @@
+{
+  "en": "spit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Saliva, especially as ejected from the mouth",
+      "example_en": "The rotisserie spit slowly turned the meat over the open fire for even cooking.",
+      "tr": {
+        "fr": {
+          "word": "broche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bratspieß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spiedo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espeto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вертел",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "थूक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a long, thin metal rod pushed through meat in order to hold and turn it while it is roasted over an open fire"
+  ],
+  "retired": []
+}

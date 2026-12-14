@@ -1,0 +1,57 @@
+{
+  "en": "england",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "England",
+      "gloss_en": "A country that is part of the United Kingdom, occupying most of the southern two-thirds of the island of Great Britain",
+      "example_en": "Medieval England was transformed by the Norman Conquest in the eleventh century.",
+      "tr": {
+        "fr": {
+          "word": "Angleterre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "England",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Inglaterra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Inghilterra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Inglaterra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Англия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنجلترا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इंग्लैंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

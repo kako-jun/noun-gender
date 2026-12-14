@@ -1,0 +1,56 @@
+{
+  "en": "hobby",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An activity done regularly in one's leisure time for pleasure",
+      "example_en": "Photography became his favorite hobby after receiving a camera for his birthday.",
+      "tr": {
+        "fr": {
+          "word": "passe-temps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hobby",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pasatiempo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "hobby",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hobby",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хобби",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هواية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शौक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

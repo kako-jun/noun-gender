@@ -1,0 +1,56 @@
+{
+  "en": "river",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large natural stream of water flowing in a channel to the sea, lake, or another such body",
+      "example_en": "The mighty river was a large natural stream of water carving canyon through rock.",
+      "tr": {
+        "fr": {
+          "word": "rivière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fluss",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "río",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fiume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "река",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نهر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नदी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

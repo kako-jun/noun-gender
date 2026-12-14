@@ -1,0 +1,58 @@
+{
+  "en": "rye",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cereal grain used for making bread and whiskey",
+      "example_en": "The rye was a cereal grain used for making bread and whiskey products.",
+      "tr": {
+        "fr": {
+          "word": "seigle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Roggen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "centeno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "segale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "centeio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рожь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شيلم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "whiskey distilled from this grain"
+  ],
+  "retired": []
+}

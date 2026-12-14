@@ -1,0 +1,58 @@
+{
+  "en": "approach",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A way of dealing with something",
+      "example_en": "Their innovative approach to solving the engineering problem yielded surprisingly effective results.",
+      "tr": {
+        "fr": {
+          "word": "approche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ansatz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enfoque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "approccio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abordagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منهج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दृष्टिकोण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of coming near or nearer to someone or something"
+  ],
+  "retired": []
+}

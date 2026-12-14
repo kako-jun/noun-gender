@@ -1,0 +1,58 @@
+{
+  "en": "position",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular place where someone or something is located or has been put",
+      "example_en": "The strategic position was a particular place where the building was located for advantage.",
+      "tr": {
+        "fr": {
+          "word": "position",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Position",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "posición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "posizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "posição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "позиция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موقع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्थिति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a job or role in an organization"
+  ],
+  "retired": []
+}

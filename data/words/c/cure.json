@@ -1,0 +1,58 @@
+{
+  "en": "cure",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance or treatment that relieves or eliminates a disease or condition",
+      "example_en": "The medical cure offered renewed hope to suffering patients around the world.",
+      "tr": {
+        "fr": {
+          "word": "remède",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heilmittel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лекарство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इलाज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a solution to a problem"
+  ],
+  "retired": []
+}

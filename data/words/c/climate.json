@@ -1,0 +1,55 @@
+{
+  "en": "climate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Weather",
+      "tr": {
+        "fr": {
+          "word": "climat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klima",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "clima",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "clima",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "clima",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "климат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مناخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जलवायु",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

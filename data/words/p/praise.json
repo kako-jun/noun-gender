@@ -1,0 +1,58 @@
+{
+  "en": "praise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The expression of approval or admiration for someone or something",
+      "example_en": "The teacher praise was the expression of approval and admiration for student's excellent work.",
+      "tr": {
+        "fr": {
+          "word": "éloge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lob",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "elogio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elogio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "elogio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "похвала",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثناء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रशंसा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "words of commendation"
+  ],
+  "retired": []
+}

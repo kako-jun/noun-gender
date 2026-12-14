@@ -1,0 +1,56 @@
+{
+  "en": "oak",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large tree that bears acorns and typically has lobed leaves",
+      "example_en": "The majestic oak tree provided shade for centuries in the village square.",
+      "tr": {
+        "fr": {
+          "word": "chêne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eiche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "roble",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quercia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carvalho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дуб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بلوط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बलूत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

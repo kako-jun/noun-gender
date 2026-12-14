@@ -1,0 +1,59 @@
+{
+  "en": "script",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The written text of a play, film, or broadcast",
+      "example_en": "The movie script was the written text of film requiring extensive character development work.",
+      "tr": {
+        "fr": {
+          "word": "script",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drehbuch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "guion",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "copione",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "roteiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сценарий",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पटकथा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "handwriting as distinct from print",
+    "a system of writing"
+  ],
+  "retired": []
+}

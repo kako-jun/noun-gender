@@ -1,0 +1,55 @@
+{
+  "en": "vertebra",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Spine bone",
+      "tr": {
+        "fr": {
+          "word": "vertèbre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wirbel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vértebra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vertebra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vértebra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "позвонок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فقرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कशेरुका",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

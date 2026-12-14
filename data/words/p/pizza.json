@@ -1,0 +1,56 @@
+{
+  "en": "pizza",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dish of Italian origin consisting of flat round base of dough topped with tomato sauce, cheese, and various toppings",
+      "example_en": "Wood-fired pizza cooked quickly at extremely high temperatures, creating perfect crispy crust.",
+      "tr": {
+        "fr": {
+          "word": "pizza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pizza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pizza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pizza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pizza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пицца",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيتزا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पिज्जा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

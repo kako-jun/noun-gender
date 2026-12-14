@@ -1,0 +1,58 @@
+{
+  "en": "comparative",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A comparison between things",
+      "example_en": "The linguistic comparative demonstrates how adjectives change to show degrees of comparison in English grammar.",
+      "tr": {
+        "fr": {
+          "word": "comparatif",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vergleich",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comparativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "comparativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comparativo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сравнительная степень",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقارنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तुलना की डिग्री",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the comparative form of an adjective or adverb"
+  ],
+  "retired": []
+}

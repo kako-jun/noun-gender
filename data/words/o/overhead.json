@@ -1,0 +1,59 @@
+{
+  "en": "overhead",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Above one's head",
+      "example_en": "The helicopter flew directly overhead, creating loud noise and strong wind that rattled windows below.",
+      "tr": {
+        "fr": {
+          "word": "frais généraux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gemeinkosten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gastos generales",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spese generali",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sobrecarga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "накладные расходы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شيء علوي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊपरी खर्च",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "in the sky or in the floor above",
+    "the ongoing administrative expenses of running a business"
+  ],
+  "retired": []
+}

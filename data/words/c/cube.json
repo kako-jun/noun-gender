@@ -1,0 +1,56 @@
+{
+  "en": "cube",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A three-dimensional geometric shape with six equal square faces meeting at right angles",
+      "example_en": "The ice cube cooled the refreshing summer drink perfectly on hot day.",
+      "tr": {
+        "fr": {
+          "word": "cube",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Würfel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cubo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cubo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cubo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "куб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكعب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

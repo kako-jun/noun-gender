@@ -1,0 +1,58 @@
+{
+  "en": "scent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A distinctive smell, especially one that is pleasant",
+      "example_en": "The floral scent was a distinctive smell that was pleasant drifting through garden.",
+      "tr": {
+        "fr": {
+          "word": "parfum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Duft",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aroma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "profumo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perfume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аромат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رائحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुगंध",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a trail indicated by characteristic smell left by animal"
+  ],
+  "retired": []
+}

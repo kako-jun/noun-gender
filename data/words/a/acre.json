@@ -1,0 +1,56 @@
+{
+  "en": "acre",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A unit of land area equal to 4,840 square yards or approximately 4,047 square meters",
+      "example_en": "The family farm consists of two hundred acres of fertile agricultural land.",
+      "tr": {
+        "fr": {
+          "word": "acre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Morgen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "acro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "акр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فدان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एकड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

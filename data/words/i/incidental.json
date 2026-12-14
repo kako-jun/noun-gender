@@ -1,0 +1,58 @@
+{
+  "en": "incidental",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something occurring as a minor accompaniment to something else",
+      "example_en": "The discovery of the old letters was merely incidental to cleaning out the dusty attic space.",
+      "tr": {
+        "fr": {
+          "word": "accessoire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nebensächlichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "incidental",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accessorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "incidental",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "случайность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عرضي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आकस्मिक वस्तु",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an incidental expense or other item"
+  ],
+  "retired": []
+}

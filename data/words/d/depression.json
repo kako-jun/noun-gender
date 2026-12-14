@@ -1,0 +1,59 @@
+{
+  "en": "depression",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Severe despondency and dejection",
+      "example_en": "The Great Depression changed the entire economic landscape permanently in American history.",
+      "tr": {
+        "fr": {
+          "word": "dépression",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Depression",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "depresión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "depressione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "depressão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "депрессия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كآبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवसाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sunken place or hollow",
+    "a period of economic decline"
+  ],
+  "retired": []
+}

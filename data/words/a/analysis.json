@@ -1,0 +1,58 @@
+{
+  "en": "analysis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Detailed examination of the elements or structure of something",
+      "example_en": "The comprehensive financial analysis revealed serious underlying problems with the company's cash flow management.",
+      "tr": {
+        "fr": {
+          "word": "analyse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Analyse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "análisis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "analisi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "análise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "анализ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحليل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विश्लेषण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of separating into constituent parts"
+  ],
+  "retired": []
+}

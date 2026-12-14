@@ -1,0 +1,58 @@
+{
+  "en": "waist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Part of body between ribs and hips",
+      "tr": {
+        "fr": {
+          "word": "taille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Taille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cintura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cintura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "талия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خصر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "narrow part",
+    "middle section"
+  ],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "bother",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Effort, trouble, or difficulty",
+      "tr": {
+        "fr": {
+          "word": "effort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mühe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "molestia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sforzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "incômodo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "беспокойство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परेशानी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that causes worry or annoyance"
+  ],
+  "retired": []
+}

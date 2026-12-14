@@ -1,0 +1,56 @@
+{
+  "en": "peace",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state of tranquility and freedom from war or conflict between nations or groups",
+      "example_en": "The peace agreement finally ended decades of bitter conflict between the neighboring nations.",
+      "tr": {
+        "fr": {
+          "word": "paix",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frieden",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pace",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "paz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мир",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शांति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "parent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A father or mother",
+      "example_en": "The worried parent attended the school meeting tonight about grades.",
+      "tr": {
+        "fr": {
+          "word": "parent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elternteil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "padre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "genitore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pai",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "родитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "والد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माता-पिता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an organism that produces offspring"
+  ],
+  "retired": []
+}

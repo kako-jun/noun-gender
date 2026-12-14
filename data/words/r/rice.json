@@ -1,0 +1,56 @@
+{
+  "en": "rice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cereal grain that is a staple food in many parts of the world, especially Asia",
+      "example_en": "The brown rice was a cereal grain that was staple food in Asia.",
+      "tr": {
+        "fr": {
+          "word": "riz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arroz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arroz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рис",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चावल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "denomination",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A recognized autonomous branch of a religion",
+      "example_en": "The Christian denomination welcomed diverse congregation members warmly always at every service.",
+      "tr": {
+        "fr": {
+          "word": "confession",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Konfession",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "denominación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "denominazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "denominação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "деноминация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طائفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संप्रदाय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the face value of a banknote or coin"
+  ],
+  "retired": []
+}

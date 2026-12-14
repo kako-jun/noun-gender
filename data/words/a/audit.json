@@ -1,0 +1,58 @@
+{
+  "en": "audit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An official inspection of an individual's or organization's accounts",
+      "example_en": "The annual financial audit confirmed that all company accounts were accurate and properly maintained.",
+      "tr": {
+        "fr": {
+          "word": "audit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prüfung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "auditoría",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "revisione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "auditoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аудит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدقيق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लेखा परीक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a systematic review or assessment"
+  ],
+  "retired": []
+}

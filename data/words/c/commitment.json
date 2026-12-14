@@ -1,0 +1,55 @@
+{
+  "en": "commitment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Promise",
+      "tr": {
+        "fr": {
+          "word": "engagement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verpflichtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "compromiso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "impegno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "compromisso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обязательство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "التزام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिबद्धता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

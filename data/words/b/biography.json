@@ -1,0 +1,58 @@
+{
+  "en": "biography",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An account of someone's life written by someone else",
+      "example_en": "The comprehensive biography revealed fascinating previously unknown details about the president's early life.",
+      "tr": {
+        "fr": {
+          "word": "biographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Biographie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "biografía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "biografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "biografia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "биография",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जीवनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the genre of literature comprising such accounts"
+  ],
+  "retired": []
+}

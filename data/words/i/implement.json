@@ -1,0 +1,56 @@
+{
+  "en": "implement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tool, utensil, or piece of equipment used for a particular purpose, especially in work or farming",
+      "example_en": "The new farming implement significantly improved agricultural efficiency and increased seasonal crop yields.",
+      "tr": {
+        "fr": {
+          "word": "outil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Werkzeug",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "implemento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attrezzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "implemento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инструмент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أداة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "औजार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

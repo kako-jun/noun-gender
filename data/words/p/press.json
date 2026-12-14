@@ -1,0 +1,59 @@
+{
+  "en": "press",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The media collectively, especially newspapers and journalists",
+      "example_en": "The free press was the media collectively that protected democratic institutions and freedom effectively.",
+      "tr": {
+        "fr": {
+          "word": "presse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Presse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prensa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stampa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "imprensa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пресса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صحافة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रेस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a device for applying pressure",
+    "a printing machine"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "equipment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The necessary items for a particular purpose",
+      "example_en": "The laboratory purchased expensive new equipment for conducting advanced scientific research.",
+      "tr": {
+        "fr": {
+          "word": "équipement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausrüstung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "equipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attrezzatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "equipamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оборудование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معدات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of supplying someone or something with such items"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "rail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A bar or series of bars fixed on upright supports as fence or barrier",
+      "example_en": "The steel rail supported heavy freight trains across continental distances for decades.",
+      "tr": {
+        "fr": {
+          "word": "rail",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schiene",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "riel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rotaia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trilho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рельс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قضيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a steel bar forming part of railway track"
+  ],
+  "retired": []
+}

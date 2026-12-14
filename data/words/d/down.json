@@ -1,0 +1,56 @@
+{
+  "en": "down",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Soft fine fluffy feathers forming the first covering of a young bird or as an insulating layer",
+      "example_en": "Goose down provided excellent insulation and warmth in bedding during cold nights.",
+      "tr": {
+        "fr": {
+          "word": "duvet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Daune",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plumón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piuma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "penugem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пух",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زغب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रोम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

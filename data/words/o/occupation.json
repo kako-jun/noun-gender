@@ -1,0 +1,58 @@
+{
+  "en": "occupation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A job or profession",
+      "example_en": "The military occupation controlled strategic territory effectively during the conflict.",
+      "tr": {
+        "fr": {
+          "word": "occupation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beruf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ocupación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "occupazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ocupação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "занятие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यवसाय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of occupying a place"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "dig",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act or spell of digging",
+      "example_en": "The archaeological dig uncovered ancient Roman artifacts successfully after weeks of work.",
+      "tr": {
+        "fr": {
+          "word": "fouille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausgrabung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "excavación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scavo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escavação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "раскопки",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حفر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खुदाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an archaeological excavation"
+  ],
+  "retired": []
+}

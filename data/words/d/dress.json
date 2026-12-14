@@ -1,0 +1,56 @@
+{
+  "en": "dress",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A one-piece garment for a woman or girl covering the body and extending down over the legs",
+      "example_en": "The wedding dress was a precious family heirloom treasure passed down generations.",
+      "tr": {
+        "fr": {
+          "word": "robe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kleid",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vestido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vestito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vestido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "платье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فستان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पोशाक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "sydney",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Sydney",
+      "gloss_en": "The capital of New South Wales in southeastern Australia and the country's largest city",
+      "example_en": "The beautiful harbor city of Sydney hosted the summer Olympic Games drawing visitors from worldwide.",
+      "tr": {
+        "fr": {
+          "word": "Sydney",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sydney",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Sídney",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Sydney",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Sydney",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Сидней",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيدني",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिडनी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

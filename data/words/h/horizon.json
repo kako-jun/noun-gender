@@ -1,0 +1,58 @@
+{
+  "en": "horizon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The line at which the earth's surface and the sky appear to meet",
+      "example_en": "The sun slowly disappeared below the distant ocean horizon, creating a spectacular colorful sunset.",
+      "tr": {
+        "fr": {
+          "word": "horizon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Horizont",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "horizonte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orizzonte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "horizonte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "горизонт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أفق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्षितिज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the limit of understanding, experience, or interest"
+  ],
+  "retired": []
+}

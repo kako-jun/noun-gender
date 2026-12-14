@@ -1,0 +1,58 @@
+{
+  "en": "conspiracy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A secret plan by a group to do something unlawful or harmful",
+      "example_en": "The conspiracy to overthrow the government was discovered and stopped by authorities.",
+      "tr": {
+        "fr": {
+          "word": "conspiration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verschwörung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conspiración",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cospirazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conspiração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заговор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مؤامرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "षड्यंत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a plot or scheme"
+  ],
+  "retired": []
+}

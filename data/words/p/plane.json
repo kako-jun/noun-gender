@@ -1,0 +1,59 @@
+{
+  "en": "plane",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A powered flying vehicle with fixed wings",
+      "example_en": "The commercial plane was a powered flying vehicle with fixed wings transporting passengers overseas.",
+      "tr": {
+        "fr": {
+          "word": "avion",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flugzeug",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "avión",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aereo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avião",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "самолёт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طائرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a flat surface",
+    "a tool for smoothing wood"
+  ],
+  "retired": []
+}

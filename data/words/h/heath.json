@@ -1,0 +1,56 @@
+{
+  "en": "heath",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of open uncultivated land, especially in Britain, typically covered with heather, gorse, and coarse grasses",
+      "example_en": "The protected wildlife heath habitat supported diverse ecosystems and provided nesting sites for many rare bird species.",
+      "tr": {
+        "fr": {
+          "word": "lande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heide",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "brezal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "brughiera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "charneca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вереск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خلنج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हीथ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

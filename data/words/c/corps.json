@@ -1,0 +1,58 @@
+{
+  "en": "corps",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A main subdivision of an armed force in the field",
+      "example_en": "The marine corps deployed overseas on an important and dangerous mission.",
+      "tr": {
+        "fr": {
+          "word": "corps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Korps",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuerpo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corpo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corpo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "корпус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فيلق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a body of people engaged in an activity"
+  ],
+  "retired": []
+}

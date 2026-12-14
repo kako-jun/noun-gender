@@ -1,0 +1,58 @@
+{
+  "en": "dealing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or business of buying and selling a particular commodity",
+      "example_en": "Honest dealing built strong long-term customer trust and loyalty over many years.",
+      "tr": {
+        "fr": {
+          "word": "transaction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Handel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "negociación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "commercio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "negociação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "торговля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعامل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यवहार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "treatment of someone"
+  ],
+  "retired": []
+}

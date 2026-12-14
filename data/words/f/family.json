@@ -1,0 +1,56 @@
+{
+  "en": "family",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group consisting of parents and children living together in a household",
+      "example_en": "The close-knit family provided emotional support and encouragement during difficult personal challenges.",
+      "tr": {
+        "fr": {
+          "word": "famille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Familie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "familia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "famiglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "família",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "семья",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عائلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "atom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The basic unit of a chemical element",
+      "example_en": "Every atom consists of a dense nucleus surrounded by orbiting electrons in distinct energy levels.",
+      "tr": {
+        "fr": {
+          "word": "atome",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Atom",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "átomo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "atomo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "átomo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "атом",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परमाणु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the smallest particle that retains the properties of an element"
+  ],
+  "retired": []
+}

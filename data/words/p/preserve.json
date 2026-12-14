@@ -1,0 +1,58 @@
+{
+  "en": "preserve",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A foodstuff made with fruit preserved in sugar",
+      "example_en": "The strawberry preserve was foodstuff made with fruit preserved in sugar for spreading.",
+      "tr": {
+        "fr": {
+          "word": "confiture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Konfitüre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conserva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conserva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conserva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "консервы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مربى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुरब्बा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an activity or domain regarded as restricted to a particular group"
+  ],
+  "retired": []
+}

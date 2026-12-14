@@ -1,0 +1,56 @@
+{
+  "en": "environment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The surroundings or conditions in which a person, animal, or plant lives or operates",
+      "example_en": "A healthy natural environment is essential for children's physical and psychological development.",
+      "tr": {
+        "fr": {
+          "word": "environnement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Umwelt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ambiente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ambiente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ambiente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "окружающая среда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيئة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्यावरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

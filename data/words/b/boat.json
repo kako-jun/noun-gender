@@ -1,0 +1,56 @@
+{
+  "en": "boat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small vessel propelled on water by oars, sails, or an engine",
+      "example_en": "The fishing boat returned to harbor with a large catch after twelve hours at sea.",
+      "tr": {
+        "fr": {
+          "word": "bateau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Boot",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "barca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "barco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лодка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قارب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाव",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

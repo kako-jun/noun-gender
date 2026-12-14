@@ -1,0 +1,55 @@
+{
+  "en": "town",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Small city",
+      "tr": {
+        "fr": {
+          "word": "ville",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stadt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pueblo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "città",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "город",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بلدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कस्बा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "nap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A short sleep, especially during the day",
+      "example_en": "Taking a short nap during the day can help restore energy and improve concentration afterward.",
+      "tr": {
+        "fr": {
+          "word": "sieste",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nickerchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "siesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pisolino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cochilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дремота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قيلولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झपकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a soft or downy surface of cloth created by raising fibers"
+  ],
+  "retired": []
+}

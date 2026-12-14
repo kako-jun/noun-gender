@@ -1,0 +1,58 @@
+{
+  "en": "inheritance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Property, money, or possessions received from someone who has died",
+      "example_en": "The family inheritance included the ancestral home and valuable artwork collected over several centuries.",
+      "tr": {
+        "fr": {
+          "word": "héritage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erbe",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "herencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "eredità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "herança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наследство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إرث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विरासत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something passed down from predecessors"
+  ],
+  "retired": []
+}

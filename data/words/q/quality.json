@@ -1,0 +1,58 @@
+{
+  "en": "quality",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The standard of something as measured against other things",
+      "example_en": "The product quality was the standard of something measured against other things exceeding expectations.",
+      "tr": {
+        "fr": {
+          "word": "qualité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Qualität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "qualità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "qualidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "качество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جودة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुणवत्ता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a distinctive attribute or characteristic"
+  ],
+  "retired": []
+}

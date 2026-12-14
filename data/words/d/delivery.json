@@ -1,0 +1,58 @@
+{
+  "en": "delivery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of delivering letters, parcels, or goods",
+      "example_en": "The fast delivery service consistently exceeded customer expectations every time with packages.",
+      "tr": {
+        "fr": {
+          "word": "livraison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lieferung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "entrega",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consegna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "entrega",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доставка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توصيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रसव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of giving birth"
+  ],
+  "retired": []
+}

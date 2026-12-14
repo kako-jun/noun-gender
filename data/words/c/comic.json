@@ -1,0 +1,55 @@
+{
+  "en": "comic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Funny",
+      "tr": {
+        "fr": {
+          "word": "bande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Comic",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cómic",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fumetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quadrinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "комикс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كوميدي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कॉमिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

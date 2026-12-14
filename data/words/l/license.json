@@ -1,0 +1,56 @@
+{
+  "en": "license",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A permit from an authority to own or use something, do a particular thing, or carry on a trade",
+      "example_en": "Obtaining a valid driver license required passing both comprehensive written tests and challenging practical driving examinations.",
+      "tr": {
+        "fr": {
+          "word": "permis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lizenz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "licencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "licenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "licença",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лицензия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رخصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लाइसेंस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

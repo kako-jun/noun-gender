@@ -1,0 +1,56 @@
+{
+  "en": "kettle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A metal or plastic container with a lid, spout, and handle, used for boiling water",
+      "example_en": "The whistling kettle signaled that water reached boiling temperature for making afternoon tea.",
+      "tr": {
+        "fr": {
+          "word": "bouilloire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kessel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tetera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bollitore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chaleira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чайник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غلاية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "केतली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

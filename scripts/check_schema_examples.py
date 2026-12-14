@@ -18,7 +18,7 @@
 
 正規形・E11・8.2 の参照実装（canonicalize()・form_key()・normalize()）と、schema で書けない規則のうち
 1つの語ファイルの中で決まるもの（word_problems()・value_problems()）は scripts/wordlib.py にあり、
-scripts/validate_words.py と同じものを使う。全部の規則の検査は scripts/validate_words.py が行う。
+scripts/validate.py と同じものを使う。全部の規則の検査は scripts/validate.py が行う。
 """
 
 import copy
@@ -58,7 +58,7 @@ DOC_PATH = ROOT / "docs" / "data-model.md"
 def semantic_errors(word: dict, slug: str) -> list[str]:
     """E04（slug とファイル名）・E06〜E13 のうち、例のファイルを確かめるのに要るもの。
 
-    規則の本体は scripts/wordlib.py（scripts/validate_words.py と同じもの）。
+    規則の本体は scripts/wordlib.py（scripts/validate.py と同じもの）。
     """
     errs = []
     if slug_of(word["en"]) != slug:

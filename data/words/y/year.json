@@ -1,0 +1,57 @@
+{
+  "en": "year",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The time taken by the earth to make one revolution around the sun",
+      "tr": {
+        "fr": {
+          "word": "année",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jahr",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "año",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "год",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वर्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a period of twelve months"
+  ],
+  "retired": []
+}

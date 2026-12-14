@@ -1,0 +1,58 @@
+{
+  "en": "split",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tear, crack, or fissure in something, especially down the middle or along the grain",
+      "example_en": "The ice cream split came with three scoops, whipped cream, and a cherry on top.",
+      "tr": {
+        "fr": {
+          "word": "fente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spaltung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "división",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spaccatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "divisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "раскол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انقسام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विभाजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an instance of splitting or being split"
+  ],
+  "retired": []
+}

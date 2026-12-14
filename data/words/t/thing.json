@@ -1,0 +1,58 @@
+{
+  "en": "thing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An object that one need not, cannot, or does not wish to give a specific name to",
+      "example_en": "A strange thing happened last night that nobody can explain or understand even now.",
+      "tr": {
+        "fr": {
+          "word": "chose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ding",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coisa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вещь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شيء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चीज़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an action, activity, event, thought, or utterance"
+  ],
+  "retired": []
+}

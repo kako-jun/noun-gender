@@ -1,0 +1,58 @@
+{
+  "en": "station",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A regular stopping place on a public transportation route",
+      "example_en": "The bustling train station serves thousands of commuters traveling to and from the city daily.",
+      "tr": {
+        "fr": {
+          "word": "gare",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bahnhof",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "станция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्टेशन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place or building where a specified activity or service is based"
+  ],
+  "retired": []
+}

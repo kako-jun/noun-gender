@@ -1,0 +1,55 @@
+{
+  "en": "celebrity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Famous person",
+      "tr": {
+        "fr": {
+          "word": "célébrité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Berühmtheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "celebridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "celebrità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "celebridade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "знаменитость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشهور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सेलिब्रिटी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

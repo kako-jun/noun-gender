@@ -1,0 +1,55 @@
+{
+  "en": "cock",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Male rooster",
+      "tr": {
+        "fr": {
+          "word": "coq",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hahn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "galo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "петух",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ديك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुर्गा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

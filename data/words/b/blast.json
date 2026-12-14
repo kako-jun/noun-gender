@@ -1,0 +1,58 @@
+{
+  "en": "blast",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A destructive wave of highly compressed air spreading outward from an explosion",
+      "example_en": "The powerful blast from the explosion shattered windows in buildings several blocks away.",
+      "tr": {
+        "fr": {
+          "word": "explosion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Explosion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "explosión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esplosione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "explosão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "взрыв",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انفجار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विस्फोट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a strong gust of wind or air"
+  ],
+  "retired": []
+}

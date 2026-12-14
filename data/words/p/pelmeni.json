@@ -1,0 +1,56 @@
+{
+  "en": "pelmeni",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Russian dumplings consisting of small pockets of dough filled with minced meat",
+      "example_en": "The Russian pelmeni consisted of small dough pockets filled with minced meat and spices.",
+      "tr": {
+        "fr": {
+          "word": "pelmeni",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pelmeni",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pelmeni",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pelmeni",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pelmeni",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пельмени",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بلميني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेल्मेनी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

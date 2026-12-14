@@ -1,0 +1,58 @@
+{
+  "en": "grand",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sum of one thousand dollars or pounds",
+      "example_en": "The magnificent grand piano dominated the elegant concert hall stage with its imposing presence.",
+      "tr": {
+        "fr": {
+          "word": "grand piano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Riese",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "piano de cola",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pianoforte a coda",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тысяча",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيانو كبير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हजार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a grand piano"
+  ],
+  "retired": []
+}

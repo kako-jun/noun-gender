@@ -1,0 +1,58 @@
+{
+  "en": "supposition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An uncertain belief",
+      "example_en": "The detective's supposition about the crime proved correct after the investigation uncovered supporting evidence.",
+      "tr": {
+        "fr": {
+          "word": "supposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vermutung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suposición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "supposizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suposição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предположение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "افتراض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a hypothesis"
+  ],
+  "retired": []
+}

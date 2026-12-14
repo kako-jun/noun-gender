@@ -346,4 +346,4 @@ D1はUNION ALL句に制限があるため、ビューを使用せず以下の戦
 2. 結果をJavaScript側でSet/Mapで統合
 3. ソート・フィルタリングをアプリケーション層で実行
 
-詳細なデータベーススキーマは [scripts/d1_schema.sql](../scripts/d1_schema.sql) と [データパイプライン仕様](data-pipeline.md) を参照してください。
+詳細なデータベーススキーマは [scripts/d1_schema.sql](../scripts/d1_schema.sql) を参照してください。D1 の中身は PR 3 の前に旧 CSV から入れたもので、今は入れ直せません。正本データは `data/words/` の語ファイルに移りました（[データモデル仕様](data-model.md)・[データの流れ](data-pipeline.md)）。

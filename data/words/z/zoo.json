@@ -1,0 +1,55 @@
+{
+  "en": "zoo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Animal park",
+      "tr": {
+        "fr": {
+          "word": "zoo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zoo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "zoológico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zoo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "zoológico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зоопарк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حديقة حيوان",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिड़ियाघर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

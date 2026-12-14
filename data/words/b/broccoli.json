@@ -1,0 +1,55 @@
+{
+  "en": "broccoli",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Green vegetable",
+      "tr": {
+        "fr": {
+          "word": "brocoli",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brokkoli",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "brócoli",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "broccoli",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "brócolis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "брокколи",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بروكلي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्रोकोली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

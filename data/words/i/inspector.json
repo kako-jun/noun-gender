@@ -1,0 +1,56 @@
+{
+  "en": "inspector",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An official employed to ensure compliance with regulations or to examine and assess quality or safety",
+      "example_en": "The building inspector carefully verified structural safety before issuing the official occupancy permit.",
+      "tr": {
+        "fr": {
+          "word": "inspecteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Inspektor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inspector",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ispettore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inspetor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инспектор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مفتش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निरीक्षक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

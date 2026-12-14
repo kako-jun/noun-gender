@@ -1,0 +1,57 @@
+{
+  "en": "but",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Exception or objection",
+      "tr": {
+        "fr": {
+          "word": "exception",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einwand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "objeción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "eccezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exceção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "возражение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استثناء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आपत्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the end or thick part of something"
+  ],
+  "retired": []
+}

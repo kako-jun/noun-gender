@@ -1,0 +1,56 @@
+{
+  "en": "amplifier",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An electronic device for increasing the amplitude of electrical signals, used chiefly in sound reproduction",
+      "example_en": "Musicians connected their electric guitars to a powerful amplifier for the outdoor rock concert performance tonight.",
+      "tr": {
+        "fr": {
+          "word": "amplificateur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verstärker",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amplificador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "amplificatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amplificador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "усилитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مضخم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एम्पलीफायर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

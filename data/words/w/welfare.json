@@ -1,0 +1,55 @@
+{
+  "en": "welfare",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Well-being",
+      "tr": {
+        "fr": {
+          "word": "bien-être",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wohlergehen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bienestar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "benessere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bem-estar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "благосостояние",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رفاهية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कल्याण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

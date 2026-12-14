@@ -1,0 +1,56 @@
+{
+  "en": "privilege",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A special right, advantage, or immunity granted or available only to a particular person or group",
+      "example_en": "The executive privilege was a special right granted only to particular person or group.",
+      "tr": {
+        "fr": {
+          "word": "privilège",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Privileg",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "privilegio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "privilegio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "privilégio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "привилегия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "امتياز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विशेषाधिकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

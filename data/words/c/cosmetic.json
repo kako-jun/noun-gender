@@ -1,0 +1,58 @@
+{
+  "en": "cosmetic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A product applied to the body to enhance or alter appearance",
+      "example_en": "The luxury cosmetic enhanced natural beauty with elegant and subtle effects.",
+      "tr": {
+        "fr": {
+          "word": "cosmétique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kosmetikum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cosmético",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cosmetico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cosmético",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "косметика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستحضر تجميل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सौंदर्य प्रसाधन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a beauty preparation"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "wince",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A grimace or flinch",
+      "example_en": "The visible wince on her face revealed that the medical injection had caused momentary discomfort.",
+      "tr": {
+        "fr": {
+          "word": "grimace",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zucken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mueca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sussulto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "careta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гримаса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انقباض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिकुड़न",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an involuntary reaction to pain"
+  ],
+  "retired": []
+}

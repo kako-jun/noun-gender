@@ -1,0 +1,58 @@
+{
+  "en": "meditation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or practice of meditating",
+      "example_en": "The daily meditation practice significantly reduced stress levels and improved overall focus and mental clarity.",
+      "tr": {
+        "fr": {
+          "word": "méditation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meditation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "meditación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "meditazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "meditação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "медитация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تأمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ध्यान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "contemplation or reflection"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "verse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Poetry line",
+      "tr": {
+        "fr": {
+          "word": "vers",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vers",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "verso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "verso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "verso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стих",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

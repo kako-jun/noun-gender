@@ -1,0 +1,56 @@
+{
+  "en": "thermal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rising current of warm air used by gliders, balloons, and birds to gain height",
+      "example_en": "The rising thermal current allowed the glider to gain altitude without using any engine power.",
+      "tr": {
+        "fr": {
+          "word": "thermique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Thermik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "térmica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "termica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "térmica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "термик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تيار حراري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तापीय धारा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "starvation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Suffering or death caused by lack of food",
+      "example_en": "The widespread starvation in the famine-stricken region required immediate international humanitarian aid and assistance.",
+      "tr": {
+        "fr": {
+          "word": "famine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verhungerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inanición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fame",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inanição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "голод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भुखमरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

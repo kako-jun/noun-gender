@@ -1,0 +1,56 @@
+{
+  "en": "questionnaire",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of printed or written questions with a choice of answers, devised for the purposes of a survey",
+      "example_en": "The market research questionnaire collected detailed consumer preferences for product development and marketing strategy planning purposes.",
+      "tr": {
+        "fr": {
+          "word": "questionnaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fragebogen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuestionario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "questionario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "questionário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "анкета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استبيان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रश्नावली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

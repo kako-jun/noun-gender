@@ -1,0 +1,56 @@
+{
+  "en": "happiness",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being happy",
+      "example_en": "True happiness comes from meaningful relationships and personal fulfillment in life.",
+      "tr": {
+        "fr": {
+          "word": "bonheur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glück",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "felicidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "felicità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "felicidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "счастье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سعادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खुशी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

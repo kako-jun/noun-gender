@@ -1,0 +1,56 @@
+{
+  "en": "seed",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The unit of reproduction of a flowering plant, capable of developing into another such plant",
+      "example_en": "Each tiny seed contains all the genetic information necessary to grow into a complete mature plant eventually.",
+      "tr": {
+        "fr": {
+          "word": "graine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Samen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "semilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "seme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "semente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "семя",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بذرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बीज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

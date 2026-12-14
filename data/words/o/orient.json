@@ -1,0 +1,59 @@
+{
+  "en": "orient",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The countries of eastern Asia collectively",
+      "example_en": "Ancient trade routes connected Europe with the distant Orient, facilitating commerce and cultural exchange.",
+      "tr": {
+        "fr": {
+          "word": "orient",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Orient",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oriente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "oriente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oriente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "восток",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شرق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पूरब",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the direction of the rising sun",
+    "the east"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "cuckoo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A medium-sized bird known for laying eggs in other birds' nests and its distinctive call",
+      "example_en": "The wild cuckoo announced spring morning's arrival with its distinctive melodic song.",
+      "tr": {
+        "fr": {
+          "word": "coucou",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kuckuck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cuculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cuco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кукушка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وقواق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोयल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

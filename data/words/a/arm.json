@@ -1,0 +1,58 @@
+{
+  "en": "arm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Each of the two upper limbs of the human body from shoulder to hand",
+      "example_en": "The baseball pitcher's powerful right arm could throw fastballs exceeding ninety-five miles per hour.",
+      "tr": {
+        "fr": {
+          "word": "bras",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "brazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "braccio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "braço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рука",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذراع",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बांह",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a weapon or weapons collectively"
+  ],
+  "retired": []
+}

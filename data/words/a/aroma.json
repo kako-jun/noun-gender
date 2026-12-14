@@ -1,0 +1,58 @@
+{
+  "en": "aroma",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A distinctive, typically pleasant smell",
+      "example_en": "The wonderful aroma of freshly brewed coffee filled the entire kitchen early every morning.",
+      "tr": {
+        "fr": {
+          "word": "arôme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aroma",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aroma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aroma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aroma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аромат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رائحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुगंध",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a subtle quality or atmosphere"
+  ],
+  "retired": []
+}

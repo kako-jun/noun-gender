@@ -1,0 +1,58 @@
+{
+  "en": "junior",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who is lower in rank or status",
+      "example_en": "The enthusiastic junior employee demonstrated remarkable potential and dedication from her very first day.",
+      "tr": {
+        "fr": {
+          "word": "cadet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Junior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "júnior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "junior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "júnior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "юниор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مبتدئ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कनिष्ठ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a student in the third year of high school or college"
+  ],
+  "retired": []
+}

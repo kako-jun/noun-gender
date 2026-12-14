@@ -1,0 +1,56 @@
+{
+  "en": "religion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The belief in and worship of a superhuman power, especially a personal God or gods",
+      "example_en": "The organized religion was the belief in and worship of superhuman power providing guidance.",
+      "tr": {
+        "fr": {
+          "word": "religion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Religion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "religión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "religione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "religião",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "религия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धर्म",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

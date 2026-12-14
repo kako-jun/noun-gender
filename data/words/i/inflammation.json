@@ -1,0 +1,56 @@
+{
+  "en": "inflammation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A localized physical condition in which part of the body becomes reddened, swollen, hot, and often painful",
+      "example_en": "Chronic inflammation contributes significantly to arthritis, cardiovascular disease, and other serious health conditions requiring medical treatment.",
+      "tr": {
+        "fr": {
+          "word": "inflammation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entzündung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inflamación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "infiammazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inflamação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воспаление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "التهاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूजन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

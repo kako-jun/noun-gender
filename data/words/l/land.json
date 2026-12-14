@@ -1,0 +1,58 @@
+{
+  "en": "land",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of the earth's surface that is not covered by water",
+      "example_en": "The extremely fertile agricultural land reliably produced abundant crops every single growing season without fail.",
+      "tr": {
+        "fr": {
+          "word": "terre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Land",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tierra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "terra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "terra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "земля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرض",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूमि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "ground or soil"
+  ],
+  "retired": []
+}

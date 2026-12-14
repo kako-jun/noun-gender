@@ -1,0 +1,58 @@
+{
+  "en": "inconvenience",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Trouble or difficulty caused to one's personal requirements or comfort",
+      "example_en": "The inconvenience of having no running water for three days tested everyone's patience and daily routines.",
+      "tr": {
+        "fr": {
+          "word": "inconvénient",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unannehmlichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inconveniente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inconveniente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inconveniência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "неудобство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إزعاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "असुविधा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a cause of trouble or difficulty"
+  ],
+  "retired": []
+}

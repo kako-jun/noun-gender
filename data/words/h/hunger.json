@@ -1,0 +1,56 @@
+{
+  "en": "hunger",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of discomfort or weakness caused by lack of food, coupled with the desire to eat",
+      "example_en": "Chronic hunger affects millions of children in developing countries around the world.",
+      "tr": {
+        "fr": {
+          "word": "faim",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hunger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hambre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fame",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fome",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "голод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूख",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

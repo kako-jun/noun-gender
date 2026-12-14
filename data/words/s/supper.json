@@ -1,0 +1,56 @@
+{
+  "en": "supper",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An evening meal, typically a light or informal one",
+      "example_en": "The light evening supper consisted of soup, salad, and fresh bread from the bakery.",
+      "tr": {
+        "fr": {
+          "word": "souper",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abendessen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ceia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ужин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عشاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रात का भोजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

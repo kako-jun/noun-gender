@@ -1,0 +1,56 @@
+{
+  "en": "mushroom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fungal growth with a stem and a rounded cap, often edible but some species poisonous",
+      "example_en": "Wild mushroom foraging requires expert knowledge to avoid poisonous varieties and ensure safety.",
+      "tr": {
+        "fr": {
+          "word": "champignon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pilz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hongo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fungo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cogumelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гриб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فطر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मशरूम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

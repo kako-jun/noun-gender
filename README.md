@@ -71,6 +71,17 @@ Returns:
 }
 ```
 
+## Data
+
+The dictionary data lives in `data/words/`: one JSON file per English headword (4,592 files, e.g. `data/words/b/bank.json`). Each word has one or more senses, and translations and genders belong to a sense. The format, the rules and the checks are specified in [docs/data-model.md](docs/data-model.md) (Japanese).
+
+```bash
+uv run python3 scripts/fmt.py                                        # rewrite word files into canonical form
+uv run --with jsonschema==4.26.0 python3 scripts/validate.py         # check word files (exit 1 on errors)
+```
+
+The word files replaced the old CSV files in `data/` (still in git history at commit `bd080d1`). The app does not read the word files yet: it still reads the Cloudflare D1 database loaded from the old CSV files, and that database can no longer be reloaded. A build step and the app wiring that read the word files come next ([Issue #8](https://github.com/kako-jun/noun-gender/issues/8)).
+
 ## License
 
 MIT License — feel free to use, modify, and distribute.

@@ -1,0 +1,56 @@
+{
+  "en": "judge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A public official appointed to decide cases in a court of law",
+      "example_en": "The wise judge carefully rendered a fair verdict after hours of thorough deliberation and consideration.",
+      "tr": {
+        "fr": {
+          "word": "juge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Richter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "juez",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giudice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "juiz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "судья",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاضي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "न्यायाधीश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

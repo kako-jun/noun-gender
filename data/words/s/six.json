@@ -1,0 +1,58 @@
+{
+  "en": "six",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of two and three",
+      "example_en": "The recipe calls for exactly six large eggs and two cups of flour.",
+      "tr": {
+        "fr": {
+          "word": "six",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sechs",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "seis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sei",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "seis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шесть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ستة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than five, or four less than ten"
+  ],
+  "retired": []
+}

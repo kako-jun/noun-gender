@@ -1,0 +1,55 @@
+{
+  "en": "tour",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Trip",
+      "tr": {
+        "fr": {
+          "word": "tournée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rundreise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recorrido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "passeio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тур",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جولة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "यात्रा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

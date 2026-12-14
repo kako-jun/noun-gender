@@ -1,0 +1,55 @@
+{
+  "en": "choir",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Singing group",
+      "tr": {
+        "fr": {
+          "word": "chœur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "coro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جوقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गायक मंडली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

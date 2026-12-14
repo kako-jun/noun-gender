@@ -1,0 +1,58 @@
+{
+  "en": "pin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thin pointed piece of metal with round head for fastening things",
+      "example_en": "The safety pin held torn fabric temporarily until proper repair could be completed.",
+      "tr": {
+        "fr": {
+          "word": "épingle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nadel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alfiler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alfinete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "булавка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دبوس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पिन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a peg or bolt holding things together"
+  ],
+  "retired": []
+}

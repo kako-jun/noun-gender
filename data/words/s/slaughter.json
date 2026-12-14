@@ -1,0 +1,58 @@
+{
+  "en": "slaughter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The killing of animals for food",
+      "example_en": "The senseless slaughter of innocent civilians during wartime remains one of humanity's greatest tragedies.",
+      "tr": {
+        "fr": {
+          "word": "massacre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlachtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "matanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "macellazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "matança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бойня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذبح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the killing of a large number of people in a cruel or violent way"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "household",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A house and its occupants regarded as a unit",
+      "example_en": "The traditional household consisted of parents, three children, two grandparents, and several beloved family pets living together.",
+      "tr": {
+        "fr": {
+          "word": "ménage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haushalt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hogar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nucleo familiare",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "família",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "домохозяйство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "relating to a house and its affairs"
+  ],
+  "retired": []
+}

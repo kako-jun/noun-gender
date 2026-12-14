@@ -1,0 +1,56 @@
+{
+  "en": "correspondent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who writes letters or reports on events for a newspaper or broadcaster",
+      "example_en": "The foreign correspondent reported breaking international news from dangerous conflict zones daily.",
+      "tr": {
+        "fr": {
+          "word": "correspondant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Korrespondent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corresponsal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corrispondente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "correspondente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "корреспондент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مراسل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संवाददाता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

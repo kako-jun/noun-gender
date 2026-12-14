@@ -1,0 +1,56 @@
+{
+  "en": "inquiry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of asking for information",
+      "example_en": "The formal inquiry into the accident revealed multiple safety violations at the facility.",
+      "tr": {
+        "fr": {
+          "word": "enquête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anfrage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "investigación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inchiesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "investigação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запрос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استفسار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जांच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

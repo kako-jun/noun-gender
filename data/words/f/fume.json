@@ -1,0 +1,56 @@
+{
+  "en": "fume",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A gas, smoke, or vapor that smells strongly and is often unpleasant or dangerous when inhaled",
+      "example_en": "Toxic fume from the burning plastic material forced immediate evacuation of nearby residential buildings.",
+      "tr": {
+        "fr": {
+          "word": "fumée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dampf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "humo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fumo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fumaça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "испарение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دخان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धुआं",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

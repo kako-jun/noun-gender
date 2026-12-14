@@ -1,0 +1,55 @@
+{
+  "en": "champion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Winner",
+      "tr": {
+        "fr": {
+          "word": "champion",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Champion",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "campeón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "campione",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "campeão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чемпион",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विजेता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

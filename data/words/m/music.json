@@ -1,0 +1,56 @@
+{
+  "en": "music",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Vocal or instrumental sounds combined to produce beauty of form and emotional expression",
+      "example_en": "The beautiful classical music filled the concert hall with wonderful harmonious sounds.",
+      "tr": {
+        "fr": {
+          "word": "musique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Musik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "música",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "musica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "música",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "музыка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موسيقى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संगीत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

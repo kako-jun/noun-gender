@@ -1,0 +1,57 @@
+{
+  "en": "buddy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A close friend",
+      "tr": {
+        "fr": {
+          "word": "copain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kumpel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "amico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приятель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صديق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोस्त",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "informal term of address for a man or boy"
+  ],
+  "retired": []
+}

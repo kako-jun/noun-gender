@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """CSV → Cloudflare D1 同期スクリプト（現行スキーマ対応）
 
+使えない（Issue #8 の PR 3 で旧 CSV を消した）: このスクリプトは data/*.csv を読むが、正本は data/words/ の
+語ファイルに移り、CSV はもう無い。アプリは PR 5・PR 7 まで D1 を読み続けるが、D1 の中身を CSV から入れ直すことは
+もうできない。D1 を外すかどうかは PR 7 で kako-jun が決めるまで、このファイルは消さずに残す
+（docs/data-model.md の 9章）。
+
 data/ の正本CSV（タブ区切り）から D1 の各テーブルに INSERT する。
 削除は行わない（全削除→全挿入の運用は scripts/d1_sync_all.sh が担当）。
 
@@ -188,6 +193,13 @@ def main() -> int:
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--table")
     args = parser.parse_args()
+
+    needed = ["words"] + [f"translations_{lang}" for lang in ALL_LANGS] + ["example_translations", "memory_tricks_creation"]
+    missing = [f"data/{name}.csv" for name in needed if not (DATA_DIR / f"{name}.csv").is_file()]
+    if missing:
+        print(f"止めた: {', '.join(missing)} が無い。旧 CSV は Issue #8 の PR 3 で消した（正本は data/words/）。"
+              "このスクリプトは CSV から D1 に入れるもので、今は使えない。", file=sys.stderr)
+        return 1
 
     if args.dry_run:
         print("[DRY-RUN] D1 には実行しません\n")

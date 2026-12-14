@@ -1,0 +1,58 @@
+{
+  "en": "pill",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small round mass of solid medicine to be swallowed whole",
+      "example_en": "The daily vitamin pill supplemented nutritional intake from regular meals for better health.",
+      "tr": {
+        "fr": {
+          "word": "pilule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "píldora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pillola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pílula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "таблетка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गोली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an unpleasant or tiresome person"
+  ],
+  "retired": []
+}

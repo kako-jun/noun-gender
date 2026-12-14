@@ -1,0 +1,56 @@
+{
+  "en": "airport",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A complex of runways and buildings for the takeoff, landing, and maintenance of civil aircraft",
+      "example_en": "The international airport handles millions of passengers and thousands of flights every single year.",
+      "tr": {
+        "fr": {
+          "word": "aéroport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Flughafen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aeropuerto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aeroporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aeroporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аэропорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مطار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हवाई अड्डा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

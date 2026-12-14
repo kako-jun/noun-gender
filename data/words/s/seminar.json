@@ -1,0 +1,58 @@
+{
+  "en": "seminar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A conference or other meeting for discussion or training",
+      "example_en": "The graduate seminar brought together experts from around the world to discuss recent advances in neuroscience.",
+      "tr": {
+        "fr": {
+          "word": "séminaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Seminar",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "seminario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "seminario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "seminário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "семинар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ندوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संगोष्ठी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a class at a college or university"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "contractor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or company that undertakes a contract to provide materials or labor for a project",
+      "example_en": "The licensed contractor completed the entire renovation project ahead of original schedule.",
+      "tr": {
+        "fr": {
+          "word": "entrepreneur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auftragnehmer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contratista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "appaltatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empreiteiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подрядчик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقاول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ठेकेदार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

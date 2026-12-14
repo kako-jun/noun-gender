@@ -1,0 +1,58 @@
+{
+  "en": "institute",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An organization established for educational, professional, or social purposes",
+      "example_en": "The medical research institute developed breakthrough treatments for rare genetic disorders affecting children.",
+      "tr": {
+        "fr": {
+          "word": "institut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Institut",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "instituto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "istituto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "instituto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "институт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معهد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संस्थान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a society promoting a particular cause"
+  ],
+  "retired": []
+}

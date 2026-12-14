@@ -1,0 +1,55 @@
+{
+  "en": "zodiac",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Astrological system",
+      "tr": {
+        "fr": {
+          "word": "zodiaque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tierkreis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "zodíaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zodiaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "zodíaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зодиак",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أبراج",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राशिचक्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

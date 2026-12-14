@@ -1,0 +1,56 @@
+{
+  "en": "lizard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A reptile with a long body, four legs, movable eyelids, and a tapering tail, typically basking in sunshine",
+      "example_en": "The desert lizard regulates body temperature through behavioral adaptations like basking in sunshine.",
+      "tr": {
+        "fr": {
+          "word": "lézard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eidechse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lagarto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lucertola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lagarto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ящерица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سحلية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छिपकली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

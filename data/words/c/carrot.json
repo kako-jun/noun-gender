@@ -1,0 +1,55 @@
+{
+  "en": "carrot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Orange root vegetable",
+      "tr": {
+        "fr": {
+          "word": "carotte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Karotte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "zanahoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "carota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cenoura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "морковь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جزر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गाजर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

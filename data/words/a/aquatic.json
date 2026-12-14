@@ -1,0 +1,58 @@
+{
+  "en": "aquatic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An organism living in or near water",
+      "example_en": "The lotus flower is a beautiful aquatic that thrives in shallow ponds and wetland areas.",
+      "tr": {
+        "fr": {
+          "word": "aquatique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wasserpflanze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acuático",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "acquatico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aquático",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гидробионт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كائن مائي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जलीय जीव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "relating to or involving water"
+  ],
+  "retired": []
+}

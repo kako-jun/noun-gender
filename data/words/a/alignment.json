@@ -1,0 +1,58 @@
+{
+  "en": "alignment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Arrangement in a straight line or in correct relative positions",
+      "example_en": "Proper wheel alignment ensures better fuel efficiency and extends the lifespan of vehicle tires.",
+      "tr": {
+        "fr": {
+          "word": "alignement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausrichtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alineación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "allineamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alinhamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выравнивание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محاذاة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संरेखण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a position of agreement or alliance"
+  ],
+  "retired": []
+}

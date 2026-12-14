@@ -1,0 +1,58 @@
+{
+  "en": "daily",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A newspaper published every day except Sunday",
+      "example_en": "The local daily newspaper reported important community news events every single morning.",
+      "tr": {
+        "fr": {
+          "word": "quotidien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tageszeitung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quotidiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jornal diário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ежедневная газета",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يومية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दैनिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something done or occurring every day"
+  ],
+  "retired": []
+}

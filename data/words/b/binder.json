@@ -1,0 +1,58 @@
+{
+  "en": "binder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cover for holding loose sheets of paper together",
+      "example_en": "The three-ring binder keeps all important school papers organized and easily accessible.",
+      "tr": {
+        "fr": {
+          "word": "classeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ordner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carpeta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raccoglitore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fichário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "папка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाइंडर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a substance that makes things stick together"
+  ],
+  "retired": []
+}

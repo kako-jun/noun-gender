@@ -1,0 +1,58 @@
+{
+  "en": "specific",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A medicine or remedy effective in treating a particular disease or part of the body",
+      "example_en": "The contract included a specific regarding liability that both parties needed to understand completely.",
+      "tr": {
+        "fr": {
+          "word": "spécifique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spezifikum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "específico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "specifico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "específico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "специфика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علاج محدد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विशिष्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a precise detail"
+  ],
+  "retired": []
+}

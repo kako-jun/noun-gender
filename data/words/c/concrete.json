@@ -1,0 +1,55 @@
+{
+  "en": "concrete",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Building material",
+      "tr": {
+        "fr": {
+          "word": "béton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hormigón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calcestruzzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "concreto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бетон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خرسانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंक्रीट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

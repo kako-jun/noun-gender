@@ -1,0 +1,55 @@
+{
+  "en": "wash",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Washing",
+      "tr": {
+        "fr": {
+          "word": "lavage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wäsche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lavado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lavaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lavagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мытьё",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غسل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धुलाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

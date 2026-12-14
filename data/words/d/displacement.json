@@ -1,0 +1,58 @@
+{
+  "en": "displacement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of moving something from its place or position",
+      "example_en": "Population displacement followed natural disaster events in the region after the earthquake.",
+      "tr": {
+        "fr": {
+          "word": "déplacement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verdrängung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desplazamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spostamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deslocamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перемещение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نزوح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विस्थापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the amount by which something is moved"
+  ],
+  "retired": []
+}

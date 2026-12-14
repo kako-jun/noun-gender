@@ -1,0 +1,56 @@
+{
+  "en": "shrine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place regarded as holy because of its associations with a divinity or sacred person or relic",
+      "example_en": "The sacred shrine attracted thousands of pilgrims who traveled from distant countries every year.",
+      "tr": {
+        "fr": {
+          "word": "sanctuaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schrein",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "santuario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "santuario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "santuário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "святилище",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضريح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंदिर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

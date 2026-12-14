@@ -1,0 +1,55 @@
+{
+  "en": "clap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Hand strike",
+      "tr": {
+        "fr": {
+          "word": "claquement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klatschen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aplauso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "battimano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "palma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хлопок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تصفيق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ताली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

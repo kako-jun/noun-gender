@@ -1,0 +1,58 @@
+{
+  "en": "thoroughfare",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A road or path forming a route between two places",
+      "example_en": "The main thoroughfare through town carries thousands of vehicles daily connecting residential and commercial areas.",
+      "tr": {
+        "fr": {
+          "word": "artère",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verkehrsstraße",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arteria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "via",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "магистраль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شارع رئيسي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुख्यमार्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a main road in a town"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "genesis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The origin or beginning of something",
+      "example_en": "The project genesis began with a simple brainstorming session among creative team members.",
+      "tr": {
+        "fr": {
+          "word": "genèse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Genesis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "génesis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "genesi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gênese",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "генезис",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نشأة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्पत्ति",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the coming into being or existence"
+  ],
+  "retired": []
+}

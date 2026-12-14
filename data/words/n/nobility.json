@@ -1,0 +1,58 @@
+{
+  "en": "nobility",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being noble in character",
+      "example_en": "The moral nobility of his character inspired widespread community service dedication.",
+      "tr": {
+        "fr": {
+          "word": "noblesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Adel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nobleza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nobiltà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nobreza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "благородство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نبل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुलीनता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the group of people forming the noble class"
+  ],
+  "retired": []
+}

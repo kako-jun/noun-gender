@@ -1,0 +1,58 @@
+{
+  "en": "context",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The circumstances or setting in which an event occurs",
+      "example_en": "Understanding historical context helps explain complex political decisions accurately and thoroughly every time.",
+      "tr": {
+        "fr": {
+          "word": "contexte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kontext",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contexto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contexto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "контекст",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سياق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संदर्भ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the background against which something exists"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "clam",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Shellfish",
+      "tr": {
+        "fr": {
+          "word": "palourde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Muschel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "almeja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vongola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "marisco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "моллюск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीप",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "sunburn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Reddening, inflammation, and, in severe cases, blistering and peeling of the skin caused by overexposure to ultraviolet rays",
+      "example_en": "The painful sunburn from spending too much time at the beach required aloe vera treatment.",
+      "tr": {
+        "fr": {
+          "word": "coup de soleil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sonnenbrand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "quemadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scottatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "queimadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "солнечный ожог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حروق شمس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धूप की जलन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

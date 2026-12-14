@@ -1,0 +1,56 @@
+{
+  "en": "enzyme",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance produced by a living organism that acts as a catalyst to bring about a specific biochemical reaction",
+      "example_en": "The digestive enzyme breaks down proteins into smaller amino acids during digestion.",
+      "tr": {
+        "fr": {
+          "word": "enzyme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Enzym",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enzima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "enzima",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "enzima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фермент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنزيم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एंजाइम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

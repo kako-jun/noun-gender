@@ -1,0 +1,56 @@
+{
+  "en": "passport",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An official document issued by a government certifying identity and citizenship for international travel",
+      "example_en": "The valid passport with visa permitted international business travel without restrictions.",
+      "tr": {
+        "fr": {
+          "word": "passeport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reisepass",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pasaporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passaporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "passaporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "паспорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جواز سفر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पासपोर्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

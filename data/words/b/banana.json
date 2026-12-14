@@ -1,0 +1,56 @@
+{
+  "en": "banana",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long curved fruit with thick yellow skin and soft sweet flesh",
+      "example_en": "The ripe yellow banana provides essential potassium and makes a convenient healthy snack.",
+      "tr": {
+        "fr": {
+          "word": "banane",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Banane",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plátano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "banana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "banana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "банан",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "केला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

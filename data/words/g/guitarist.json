@@ -1,0 +1,56 @@
+{
+  "en": "guitarist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who plays the guitar, especially professionally",
+      "example_en": "The renowned classical guitarist performed Johann Sebastian Bach's compositions with exceptional technical precision and emotional depth.",
+      "tr": {
+        "fr": {
+          "word": "guitariste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gitarrist",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "guitarrista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chitarrista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "guitarrista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гитарист",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عازف جيتار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गिटारवादक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

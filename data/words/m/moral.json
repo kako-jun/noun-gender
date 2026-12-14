@@ -1,0 +1,58 @@
+{
+  "en": "moral",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A lesson that can be derived from a story",
+      "example_en": "The important story moral effectively taught young children valuable lessons about honesty and integrity.",
+      "tr": {
+        "fr": {
+          "word": "morale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Moral",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "moraleja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "morale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "moral",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мораль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عبرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नैतिकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "concerned with the principles of right and wrong behavior"
+  ],
+  "retired": []
+}

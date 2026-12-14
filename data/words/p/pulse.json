@@ -1,0 +1,58 @@
+{
+  "en": "pulse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The rhythmic throbbing of arteries as blood is propelled through them",
+      "example_en": "The nurse checked patient's pulse to monitor cardiovascular health and heart rate.",
+      "tr": {
+        "fr": {
+          "word": "pouls",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Puls",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pulso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "polso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pulso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пульс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نبض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नब्ज",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the edible seeds of leguminous plants"
+  ],
+  "retired": []
+}

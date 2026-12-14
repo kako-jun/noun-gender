@@ -1,0 +1,56 @@
+{
+  "en": "government",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The governing body of a nation, state, or community",
+      "example_en": "The federal government implemented new policies to address economic challenges effectively.",
+      "tr": {
+        "fr": {
+          "word": "gouvernement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Regierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gobierno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "governo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "governo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "правительство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حكومة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सरकार",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

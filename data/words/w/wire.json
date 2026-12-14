@@ -1,0 +1,55 @@
+{
+  "en": "wire",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Metal thread",
+      "tr": {
+        "fr": {
+          "word": "fil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Draht",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alambre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "filo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "провод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

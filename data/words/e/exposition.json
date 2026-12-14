@@ -1,0 +1,58 @@
+{
+  "en": "exposition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A comprehensive description and explanation of an idea or theory",
+      "example_en": "The comprehensive exposition explained the historical context of the ancient civilization thoroughly.",
+      "tr": {
+        "fr": {
+          "word": "exposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Darstellung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "exposición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esposizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exposição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "изложение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रदर्शन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large public exhibition of art or trade goods"
+  ],
+  "retired": []
+}

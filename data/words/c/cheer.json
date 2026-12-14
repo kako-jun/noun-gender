@@ -1,0 +1,57 @@
+{
+  "en": "cheer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Shout of encouragement",
+      "tr": {
+        "fr": {
+          "word": "acclamation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jubel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vítores",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "viva",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "возглас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هتاف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खुशी का नारा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "happiness"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "span",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The full extent of something from end to end",
+      "example_en": "The massive bridge span crosses the wide river connecting two major cities and transportation networks.",
+      "tr": {
+        "fr": {
+          "word": "portée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spanne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "extensión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "campata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "extensão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пролёт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विस्तार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the amount of space that something covers",
+    "a wingspan"
+  ],
+  "retired": []
+}

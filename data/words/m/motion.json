@@ -1,0 +1,58 @@
+{
+  "en": "motion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of moving or being moved",
+      "example_en": "The dancer's fluid graceful motion characterized the beautiful performance throughout the entire ballet.",
+      "tr": {
+        "fr": {
+          "word": "mouvement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewegung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "movimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "movimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "movimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "движение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حركة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal proposal put to a legislature"
+  ],
+  "retired": []
+}

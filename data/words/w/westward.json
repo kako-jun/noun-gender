@@ -1,0 +1,58 @@
+{
+  "en": "westward",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A direction or movement toward the west",
+      "example_en": "The pioneers' westward across the continent opened new territories for settlement and economic development.",
+      "tr": {
+        "fr": {
+          "word": "direction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Westwärtsbewegung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rumbo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "occidente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oeste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "направление на запад",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غربا",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पश्चिम दिशा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the western region"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "textbook",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A book used as a standard work for the study of a particular subject",
+      "example_en": "The comprehensive biology textbook covered all topics required for the college introductory course thoroughly.",
+      "tr": {
+        "fr": {
+          "word": "manuel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lehrbuch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "libro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "libro di testo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "livro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "учебник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كتاب مدرسي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाठ्यपुस्तक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

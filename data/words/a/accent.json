@@ -1,0 +1,56 @@
+{
+  "en": "accent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A distinctive mode of pronunciation of a language associated with a particular region or group",
+      "example_en": "Her distinctive Southern accent revealed that she had grown up in rural Georgia.",
+      "tr": {
+        "fr": {
+          "word": "accent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Akzent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sotaque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "акцент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لكنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उच्चारण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

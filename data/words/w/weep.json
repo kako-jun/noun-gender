@@ -1,0 +1,58 @@
+{
+  "en": "weep",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of crying",
+      "example_en": "The quiet weep expressed years of accumulated grief and emotional pain following the tragic loss.",
+      "tr": {
+        "fr": {
+          "word": "pleur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weinen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "llanto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pianto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "choro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "плач",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بكاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रुदन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a spell of shedding tears"
+  ],
+  "retired": []
+}

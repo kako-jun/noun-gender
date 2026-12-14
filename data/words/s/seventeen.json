@@ -1,0 +1,58 @@
+{
+  "en": "seventeen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of four and four plus one",
+      "tr": {
+        "fr": {
+          "word": "dix-sept",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Siebzehn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diecisiete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diciassette",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dezessete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "семнадцатка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سبعة عشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सत्रह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than sixteen",
+    "17"
+  ],
+  "retired": []
+}

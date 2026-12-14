@@ -1,0 +1,55 @@
+{
+  "en": "vote",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Ballot",
+      "tr": {
+        "fr": {
+          "word": "vote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abstimmung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "voto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "voto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "voto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "голосование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تصويت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मतदान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "pancake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thin flat cake of batter fried on both sides in a pan or on a griddle",
+      "example_en": "The fluffy pancake stack drizzled with maple syrup delighted children at Sunday breakfast.",
+      "tr": {
+        "fr": {
+          "word": "crêpe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pfannkuchen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "panqueque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pancake",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "panqueca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "блин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فطيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैनकेक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

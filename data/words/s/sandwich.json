@@ -1,0 +1,56 @@
+{
+  "en": "sandwich",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An item of food consisting of two pieces of bread with a filling between them",
+      "example_en": "The turkey sandwich was an item of food consisting of bread with filling.",
+      "tr": {
+        "fr": {
+          "word": "sandwich",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sandwich",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sándwich",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "panino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sanduíche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бутерброд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شطيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सैंडविच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

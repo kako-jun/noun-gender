@@ -1,0 +1,56 @@
+{
+  "en": "frog",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tailless amphibian with smooth moist skin, bulging eyes, and strong hind legs for jumping and swimming",
+      "example_en": "The small green frog jumped gracefully between lily pads in the peaceful garden pond.",
+      "tr": {
+        "fr": {
+          "word": "grenouille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frosch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rã",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лягушка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضفدع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मेंढक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "countryside",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The land and scenery of a rural area",
+      "example_en": "The English countryside features rolling green hills and charming villages throughout the region.",
+      "tr": {
+        "fr": {
+          "word": "campagne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Landschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "campo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "campagna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "campo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сельская местность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ريف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ग्रामीण इलाका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "regions away from urban centers"
+  ],
+  "retired": []
+}

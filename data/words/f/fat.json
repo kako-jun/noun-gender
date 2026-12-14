@@ -1,0 +1,56 @@
+{
+  "en": "fat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A natural oily or greasy substance occurring in animal bodies, especially when deposited as a layer under the skin or around certain organs",
+      "example_en": "Cooking fat enhances flavor and texture in many traditional culinary recipes globally.",
+      "tr": {
+        "fr": {
+          "word": "graisse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fett",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "grasa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grasso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gordura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жир",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دهن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चर्बी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

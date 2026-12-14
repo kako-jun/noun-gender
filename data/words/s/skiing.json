@@ -1,0 +1,56 @@
+{
+  "en": "skiing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of traveling over snow on skis, especially as a sport or recreation",
+      "example_en": "Cross-country skiing provides excellent cardiovascular exercise while enjoying winter scenery and fresh mountain air.",
+      "tr": {
+        "fr": {
+          "word": "ski",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Skifahren",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esquí",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sci",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esqui",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "катание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تزلج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्कीइंग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

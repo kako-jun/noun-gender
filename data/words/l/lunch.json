@@ -1,0 +1,56 @@
+{
+  "en": "lunch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A meal eaten in the middle of the day",
+      "example_en": "The important business lunch meeting at the upscale restaurant successfully facilitated crucial contract negotiations between companies.",
+      "tr": {
+        "fr": {
+          "word": "déjeuner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mittagessen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "almuerzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pranzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "almoço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обед",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غداء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोपहर का भोजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

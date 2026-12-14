@@ -1,0 +1,58 @@
+{
+  "en": "soldier",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who serves in an army",
+      "example_en": "The brave soldier served multiple tours of duty in combat zones overseas defending national security.",
+      "tr": {
+        "fr": {
+          "word": "soldat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Soldat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "soldado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soldato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "soldado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "солдат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جندي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सैनिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a member of an army"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "jury",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A body of people sworn to give a verdict in a legal case based on evidence presented",
+      "example_en": "The impartial jury deliberated for many hours before finally reaching their unanimous verdict together.",
+      "tr": {
+        "fr": {
+          "word": "jury",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jury",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jurado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giuria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "júri",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жюри",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هيئة محلفين",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जूरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

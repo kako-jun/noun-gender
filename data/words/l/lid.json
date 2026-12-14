@@ -1,0 +1,56 @@
+{
+  "en": "lid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A removable or hinged cover for the top of a container",
+      "example_en": "The tight-fitting lid preserved freshness of stored food items and prevented contamination from insects or moisture damage.",
+      "tr": {
+        "fr": {
+          "word": "couvercle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Deckel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tapa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coperchio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tampa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крышка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غطاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ढक्कन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

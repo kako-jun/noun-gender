@@ -1,0 +1,58 @@
+{
+  "en": "lick",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of passing the tongue over something",
+      "example_en": "The dog's affectionate lick showed loyalty and attachment to its owner after long separation.",
+      "tr": {
+        "fr": {
+          "word": "coup",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lecken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lametón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "leccata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lambida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лизание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لعقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चाट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small amount or quick application of something"
+  ],
+  "retired": []
+}

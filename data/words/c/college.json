@@ -1,0 +1,55 @@
+{
+  "en": "college",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "School",
+      "tr": {
+        "fr": {
+          "word": "université",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hochschule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "universidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "college",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "faculdade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "колледж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كلية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कॉलेज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

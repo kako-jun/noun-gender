@@ -1,0 +1,58 @@
+{
+  "en": "staff",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "All the people employed by a particular organization",
+      "example_en": "The experienced medical staff worked tirelessly during the emergency to save lives and provide care.",
+      "tr": {
+        "fr": {
+          "word": "personnel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Personal",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "personal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "personale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pessoal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "персонал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موظفون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कर्मचारी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a long stick used as a support when walking or as a weapon"
+  ],
+  "retired": []
+}

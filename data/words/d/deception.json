@@ -1,0 +1,58 @@
+{
+  "en": "deception",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The act of causing someone to believe something that is not true",
+      "example_en": "The elaborate deception fooled even experienced security personnel completely for many months.",
+      "tr": {
+        "fr": {
+          "word": "tromperie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Täuschung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "engaño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inganno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "engano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обман",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خداع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धोखा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a misleading falsehood"
+  ],
+  "retired": []
+}

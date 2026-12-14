@@ -1,0 +1,58 @@
+{
+  "en": "dozen",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group or set of twelve items or units",
+      "example_en": "A fresh dozen eggs came from the local farm this morning.",
+      "tr": {
+        "fr": {
+          "word": "douzaine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dutzend",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "docena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dozzina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dúzia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дюжина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دزينة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दर्जन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "approximately twelve of something"
+  ],
+  "retired": []
+}

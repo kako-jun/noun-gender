@@ -1,0 +1,56 @@
+{
+  "en": "jeans",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Trousers made of denim fabric, typically blue in color",
+      "example_en": "The comfortable blue jeans quickly became her favorite wardrobe staple for casual weekend outings.",
+      "tr": {
+        "fr": {
+          "word": "jean",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jeans",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vaqueros",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "jeans",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jeans",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "джинсы",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جينز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जींस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

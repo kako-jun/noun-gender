@@ -1,0 +1,56 @@
+{
+  "en": "mouth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The opening in the lower part of the human face for eating and speaking",
+      "example_en": "The extremely dry mouth indicated significant dehydration during the hot summer weather.",
+      "tr": {
+        "fr": {
+          "word": "bouche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "boca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bocca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "boca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुंह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

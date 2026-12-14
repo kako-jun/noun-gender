@@ -1,0 +1,58 @@
+{
+  "en": "passive",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Accepting what happens without active response",
+      "example_en": "The grammatical passive voice emphasized the action recipient in sentences.",
+      "tr": {
+        "fr": {
+          "word": "passif",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Passiv",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pasivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "passivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пассив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلبي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निष्क्रिय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a voice in grammar indicating subject receives action"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "high",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A notable level or figure",
+      "example_en": "The stock market high encouraged investor confidence and optimism about future economic growth.",
+      "tr": {
+        "fr": {
+          "word": "sommet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hoch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "máximo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "massimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "максимум",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ارتفاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊंचाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a notably happy or successful moment",
+    "an area of elevated atmospheric pressure"
+  ],
+  "retired": []
+}

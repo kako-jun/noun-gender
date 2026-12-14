@@ -1,0 +1,56 @@
+{
+  "en": "fairy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small imaginary being of human form that has magical powers, especially a female one",
+      "example_en": "The children's storybook featured a magical fairy who granted wishes to deserving people.",
+      "tr": {
+        "fr": {
+          "word": "fée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fee",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фея",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

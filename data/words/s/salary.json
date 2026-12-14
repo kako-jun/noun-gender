@@ -1,0 +1,56 @@
+{
+  "en": "salary",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fixed regular payment made by an employer to an employee, especially professional or white-collar worker",
+      "example_en": "The competitive salary was a fixed regular payment attracting qualified job candidates successfully.",
+      "tr": {
+        "fr": {
+          "word": "salaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gehalt",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stipendio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "salário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зарплата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راتب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वेतन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

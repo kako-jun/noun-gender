@@ -1,0 +1,58 @@
+{
+  "en": "space",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A continuous area or expanse that is free, available, or unoccupied",
+      "example_en": "The vast emptiness of outer space contains billions of galaxies stretching across unimaginable distances.",
+      "tr": {
+        "fr": {
+          "word": "espace",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Raum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espacio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spazio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espaço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пространство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فضاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंतरिक्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the dimensions of height, depth, and width within which all things exist"
+  ],
+  "retired": []
+}

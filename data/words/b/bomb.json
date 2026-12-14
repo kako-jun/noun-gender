@@ -1,0 +1,58 @@
+{
+  "en": "bomb",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An explosive device designed to explode on impact or when detonated",
+      "example_en": "The sophisticated bomb disposal team carefully defused the explosive device found in the building.",
+      "tr": {
+        "fr": {
+          "word": "bombe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bombe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bomba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bomba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bomba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бомба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قنبلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a complete failure"
+  ],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "christ",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Title of Jesus as Messiah",
+      "tr": {
+        "fr": {
+          "word": "Christ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Christus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cristo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Cristo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Cristo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Христос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "المسيح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मसीह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "anointed one in Christianity"
+  ],
+  "retired": []
+}

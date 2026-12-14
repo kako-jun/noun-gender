@@ -1,0 +1,58 @@
+{
+  "en": "liaison",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Communication or cooperation between people or organizations",
+      "example_en": "The skilled diplomatic liaison between the two countries successfully facilitated important international trade negotiations.",
+      "tr": {
+        "fr": {
+          "word": "liaison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbindung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enlace",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "collegamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ligação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "связь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اتصال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संपर्क",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a close relationship or connection"
+  ],
+  "retired": []
+}

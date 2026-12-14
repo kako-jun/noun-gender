@@ -1,0 +1,58 @@
+{
+  "en": "takeoff",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of becoming airborne",
+      "example_en": "The airplane's smooth takeoff from the runway marked the beginning of the long international flight.",
+      "tr": {
+        "fr": {
+          "word": "décollage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Start",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "despegue",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "decollo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "decolagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "взлёт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إقلاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उड़ान भरना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an instance of mimicking or parodying someone or something"
+  ],
+  "retired": []
+}

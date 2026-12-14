@@ -1,0 +1,56 @@
+{
+  "en": "defect",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A shortcoming, imperfection, or lack in something or someone",
+      "example_en": "The manufacturing defect caused an expensive product recall campaign for the company.",
+      "tr": {
+        "fr": {
+          "word": "défaut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Defekt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "defecto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "difetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "defeito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дефект",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عيب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

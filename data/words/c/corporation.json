@@ -1,0 +1,56 @@
+{
+  "en": "corporation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large company or group of companies authorized to act as a single legal entity",
+      "example_en": "The multinational corporation employed thousands of workers across continents in many countries.",
+      "tr": {
+        "fr": {
+          "word": "société",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Konzern",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corporación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "società",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corporação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "корпорация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شركة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निगम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

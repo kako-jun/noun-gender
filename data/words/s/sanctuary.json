@@ -1,0 +1,59 @@
+{
+  "en": "sanctuary",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A place of refuge or safety",
+      "example_en": "The wildlife sanctuary was a place of refuge protecting endangered species from extinction successfully.",
+      "tr": {
+        "fr": {
+          "word": "sanctuaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schutzgebiet",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "santuario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "santuario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "santuário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заповедник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محمية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभयारण्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a nature reserve",
+    "a holy place such as a church or temple"
+  ],
+  "retired": []
+}

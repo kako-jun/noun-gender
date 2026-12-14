@@ -1,0 +1,58 @@
+{
+  "en": "novelist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who writes novels",
+      "example_en": "The famous novelist published an acclaimed bestselling trilogy over five years.",
+      "tr": {
+        "fr": {
+          "word": "romancier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Romanautor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "novelista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "romanziere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "romancista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "романист",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "روائي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपन्यासकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an author of fictional prose narratives"
+  ],
+  "retired": []
+}

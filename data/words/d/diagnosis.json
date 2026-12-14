@@ -1,0 +1,56 @@
+{
+  "en": "diagnosis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The identification of the nature of an illness by examination of symptoms",
+      "example_en": "The medical diagnosis accurately confirmed the suspected illness today after many tests.",
+      "tr": {
+        "fr": {
+          "word": "diagnostic",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diagnose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diagnóstico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diagnosi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "diagnóstico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "диагноз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشخيص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निदान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

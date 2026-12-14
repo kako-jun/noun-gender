@@ -1,0 +1,55 @@
+{
+  "en": "economics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of knowledge concerned with the production and consumption of goods and services",
+      "tr": {
+        "fr": {
+          "word": "économie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wirtschaftswissenschaften",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "economía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "economia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "economia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экономика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اقتصاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अर्थशास्त्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

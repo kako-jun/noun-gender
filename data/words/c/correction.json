@@ -1,0 +1,58 @@
+{
+  "en": "correction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A change that rectifies an error or inaccuracy",
+      "example_en": "The quick correction prevented a costly manufacturing mistake from reaching customers immediately.",
+      "tr": {
+        "fr": {
+          "word": "correction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Korrektur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "corrección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "correzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "correção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "исправление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تصحيح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सुधार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of correcting something"
+  ],
+  "retired": []
+}

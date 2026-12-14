@@ -1,0 +1,56 @@
+{
+  "en": "hotel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An establishment providing accommodations, meals, and other services for travelers and tourists",
+      "example_en": "The luxury hotel offered comfortable accommodations and exceptional service to international travelers.",
+      "tr": {
+        "fr": {
+          "word": "hôtel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hotel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hotel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "hotel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hotel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فندق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "होटल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

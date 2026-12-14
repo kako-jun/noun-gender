@@ -1,0 +1,56 @@
+{
+  "en": "pneumonia",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Lung inflammation caused by bacterial or viral infection, in which the air sacs fill with pus",
+      "example_en": "Bacterial pneumonia requires prompt antibiotic treatment and complete rest to prevent serious complications and ensure full recovery.",
+      "tr": {
+        "fr": {
+          "word": "pneumonie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lungenentzündung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "neumonía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "polmonite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pneumonia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пневмония",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "التهاب رئوي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निमोनिया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

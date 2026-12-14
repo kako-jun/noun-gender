@@ -1,0 +1,58 @@
+{
+  "en": "resignation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of retiring or giving up a position",
+      "example_en": "The sudden resignation of the company president left the board of directors scrambling to find a replacement.",
+      "tr": {
+        "fr": {
+          "word": "démission",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rücktritt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "renuncia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dimissioni",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "renúncia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отставка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استقالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इस्तीफा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the acceptance of something undesirable but inevitable"
+  ],
+  "retired": []
+}

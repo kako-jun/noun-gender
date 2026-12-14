@@ -1,0 +1,58 @@
+{
+  "en": "hog",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A domesticated pig, especially one over 120 pounds raised for meat",
+      "example_en": "The large farm hog wallowed contentedly in the muddy pen during hot summer weather.",
+      "tr": {
+        "fr": {
+          "word": "porc",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwein",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cerdo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maiale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "porco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свинья",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خنزير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूअर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a greedy or selfish person"
+  ],
+  "retired": []
+}

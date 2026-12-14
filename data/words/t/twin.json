@@ -1,0 +1,56 @@
+{
+  "en": "twin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "One of two born together",
+      "example_en": "Her identical twin one of two born together sister lives in California.",
+      "tr": {
+        "fr": {
+          "word": "jumeau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zwilling",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gemelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gemello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gêmeo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "близнец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توأم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जुड़वा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "reader",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who reads or who is fond of reading",
+      "example_en": "The avid reader consumed multiple novels during summer vacation, enjoying diverse literary genres.",
+      "tr": {
+        "fr": {
+          "word": "lecteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leser",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lector",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lettore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "leitor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "читатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قارئ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाठक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a book containing selections of text for learning"
+  ],
+  "retired": []
+}

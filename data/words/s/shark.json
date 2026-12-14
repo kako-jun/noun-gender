@@ -1,0 +1,56 @@
+{
+  "en": "shark",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long-bodied chiefly marine fish with a cartilaginous skeleton, a prominent dorsal fin, and tooth-like scales",
+      "example_en": "The great white shark plays a crucial role in maintaining healthy ocean ecosystems through its position as apex predator.",
+      "tr": {
+        "fr": {
+          "word": "requin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hai",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tiburón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "squalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tubarão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "акула",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शार्क",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "chapter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A main division of a book, typically with a number or title",
+      "tr": {
+        "fr": {
+          "word": "chapitre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kapitel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "capítulo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "capitolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "capítulo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "глава",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فصل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अध्याय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a period of time in history or a person's life"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "additive",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A substance added to something in small quantities to improve or preserve it",
+      "example_en": "Food manufacturers must clearly label every additive used in their products on packaging.",
+      "tr": {
+        "fr": {
+          "word": "additif",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zusatzstoff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aditivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "additivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aditivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "добавка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مضاف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "योजक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

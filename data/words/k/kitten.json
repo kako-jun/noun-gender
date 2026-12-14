@@ -1,0 +1,56 @@
+{
+  "en": "kitten",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A young cat, especially one that has not yet reached adulthood",
+      "example_en": "The playful kitten chased moving shadows and pounced enthusiastically on shoelaces, providing entertainment for the entire family.",
+      "tr": {
+        "fr": {
+          "word": "chaton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kätzchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gatito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gattino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "gatinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "котёнок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطة صغيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिल्ली का बच्चा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

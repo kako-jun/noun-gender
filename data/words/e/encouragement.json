@@ -1,0 +1,58 @@
+{
+  "en": "encouragement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of giving someone support, confidence, or hope",
+      "example_en": "The coach's constant encouragement helped the team maintain confidence during the challenging and difficult competitive season.",
+      "tr": {
+        "fr": {
+          "word": "encouragement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ermutigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aliento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incoraggiamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "encorajamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поощрение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشجيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रोत्साहन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "persuasion to do or continue something"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "ion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An atom or molecule with a net electric charge due to the loss or gain of electrons",
+      "example_en": "Sodium ion transport regulates cellular fluid balance in living organisms through specialized membrane channels.",
+      "tr": {
+        "fr": {
+          "word": "ion",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ion",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ion",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ione",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "íon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ион",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أيون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आयन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "recess",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A temporary cessation of normal activities",
+      "example_en": "The school recess was a temporary cessation of normal activities allowing children outdoor play.",
+      "tr": {
+        "fr": {
+          "word": "récréation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pause",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "receso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricreazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перемена",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استراحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवकाश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small space created by building part of a wall back from the rest"
+  ],
+  "retired": []
+}

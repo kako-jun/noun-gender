@@ -1,0 +1,58 @@
+{
+  "en": "proxy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The authority to represent someone else, especially in voting",
+      "example_en": "Legal proxy enabled decisions during medical emergency situations when patient was incapacitated.",
+      "tr": {
+        "fr": {
+          "word": "procuration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vollmacht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apoderado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "procura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "procuração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доверенность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وكيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिनिधि",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person authorized to act on behalf of another"
+  ],
+  "retired": []
+}

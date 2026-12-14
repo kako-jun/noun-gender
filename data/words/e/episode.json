@@ -1,0 +1,58 @@
+{
+  "en": "episode",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An event or a group of events occurring as part of a larger sequence",
+      "example_en": "The final episode of the television series concluded the storyline after years.",
+      "tr": {
+        "fr": {
+          "word": "épisode",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Episode",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "episodio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "episodio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "episódio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "эпизод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حلقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an incident or period considered in isolation"
+  ],
+  "retired": []
+}

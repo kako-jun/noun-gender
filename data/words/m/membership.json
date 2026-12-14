@@ -1,0 +1,58 @@
+{
+  "en": "membership",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fact of being a member of a group",
+      "example_en": "The comprehensive gym membership included unlimited access to all facilities and group fitness classes.",
+      "tr": {
+        "fr": {
+          "word": "adhésion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mitgliedschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "membresía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "adesione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "associação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "членство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عضوية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सदस्यता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the members of an organization regarded collectively"
+  ],
+  "retired": []
+}

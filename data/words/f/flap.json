@@ -1,0 +1,56 @@
+{
+  "en": "flap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of something thin, such as cloth, paper, or metal, hinged or attached only on one side",
+      "example_en": "The envelope flap sealed the important confidential documents securely inside for mailing.",
+      "tr": {
+        "fr": {
+          "word": "rabat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klappe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "solapa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lembo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "клапан",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رفرفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पल्ला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

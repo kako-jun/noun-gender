@@ -1,0 +1,58 @@
+{
+  "en": "regime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A government, especially an authoritarian one",
+      "example_en": "The military regime was a government especially authoritarian controlling country for many decades.",
+      "tr": {
+        "fr": {
+          "word": "régime",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Regime",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "régimen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "regime",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "regime",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "режим",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نظام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शासन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a system or ordered way of managing something"
+  ],
+  "retired": []
+}

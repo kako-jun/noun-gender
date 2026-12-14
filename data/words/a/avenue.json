@@ -1,0 +1,58 @@
+{
+  "en": "avenue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A broad road in a town or city, typically having trees at regular intervals",
+      "example_en": "The tree-lined avenue leads directly from the university campus to the downtown shopping district.",
+      "tr": {
+        "fr": {
+          "word": "avenue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Allee",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "avenida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "viale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "avenida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проспект",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شارع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मार्ग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a way of approaching a problem"
+  ],
+  "retired": []
+}

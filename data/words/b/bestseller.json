@@ -1,0 +1,58 @@
+{
+  "en": "bestseller",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A book or other product that sells in very large numbers",
+      "example_en": "The unexpected bestseller launched the unknown author into international literary fame overnight.",
+      "tr": {
+        "fr": {
+          "word": "best-seller",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bestseller",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "superventas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bestseller",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bestseller",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бестселлер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أكثر مبيعاً",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेस्टसेलर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an item or work currently in highest demand"
+  ],
+  "retired": []
+}

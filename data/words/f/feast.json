@@ -1,0 +1,56 @@
+{
+  "en": "feast",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large meal, typically one in celebration of something",
+      "example_en": "The Thanksgiving feast brought together extended family members from across the entire country.",
+      "tr": {
+        "fr": {
+          "word": "festin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Festmahl",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "festín",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "banchetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "banquete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пир",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وليمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दावत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

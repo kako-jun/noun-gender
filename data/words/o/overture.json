@@ -1,0 +1,59 @@
+{
+  "en": "overture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An orchestral piece forming the prelude to an opera or ballet",
+      "example_en": "Mozart's overture established the dramatic mood for the entire opera before curtain rose.",
+      "tr": {
+        "fr": {
+          "word": "ouverture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ouvertüre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "obertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ouverture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "увертюра",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "افتتاحية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रस्तावना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an introduction to something more substantial",
+    "an approach"
+  ],
+  "retired": []
+}

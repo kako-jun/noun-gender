@@ -1,0 +1,58 @@
+{
+  "en": "pad",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thick piece of soft material used for protection, comfort, or to fill out shape",
+      "example_en": "The knee pad protected joints during intensive volleyball practice on hard court surfaces.",
+      "tr": {
+        "fr": {
+          "word": "coussin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Polster",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "almohadilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cuscinetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "almofada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подушечка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وسادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गद्दी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a set of sheets of paper glued together"
+  ],
+  "retired": []
+}

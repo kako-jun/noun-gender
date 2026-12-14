@@ -1,0 +1,56 @@
+{
+  "en": "pitcher",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large container, typically earthenware, glass, or plastic, with a handle and a lip, for holding and pouring liquids",
+      "example_en": "The experienced baseball pitcher struck out three consecutive batters in the crucial final inning of the game.",
+      "tr": {
+        "fr": {
+          "word": "cruche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jarra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "brocca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jarro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кувшин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إبريق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

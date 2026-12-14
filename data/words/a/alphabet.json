@@ -1,0 +1,56 @@
+{
+  "en": "alphabet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of letters or symbols in a fixed order used to represent the basic speech sounds of a language",
+      "example_en": "Young children typically learn the alphabet as their first step toward reading independently.",
+      "tr": {
+        "fr": {
+          "word": "alphabet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Alphabet",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alfabeto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alfabeto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alfabeto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "алфавит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أبجدية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वर्णमाला",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

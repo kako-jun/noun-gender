@@ -1,0 +1,56 @@
+{
+  "en": "conveyance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of transporting someone or something from one place to another",
+      "example_en": "Public conveyance systems help reduce urban traffic congestion effectively in major cities.",
+      "tr": {
+        "fr": {
+          "word": "transport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beförderung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "transporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trasporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "transporte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перевозка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिवहन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

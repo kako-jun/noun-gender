@@ -1,0 +1,56 @@
+{
+  "en": "consultancy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A professional practice that provides expert advice within a particular field",
+      "example_en": "The management consultancy helped improve business operational efficiency dramatically across multiple departments.",
+      "tr": {
+        "fr": {
+          "word": "conseil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beratung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consultoría",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "consulenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "consultoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "консалтинг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استشارات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परामर्श फर्म",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "one",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The lowest cardinal number",
+      "example_en": "The lucky one won the grand prize in the lottery drawing.",
+      "tr": {
+        "fr": {
+          "word": "un",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Eins",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "uno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "uno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "um",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "единица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "واحد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a single person or thing",
+    "unity"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "bracelet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Jewelry worn around wrist",
+      "tr": {
+        "fr": {
+          "word": "bracelet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Armband",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pulsera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "braccialetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pulseira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "браслет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سوار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंगन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

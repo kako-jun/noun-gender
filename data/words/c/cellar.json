@@ -1,0 +1,55 @@
+{
+  "en": "cellar",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Basement",
+      "tr": {
+        "fr": {
+          "word": "cave",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Keller",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sótano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cantina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "porão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подвал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तहखाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

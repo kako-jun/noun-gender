@@ -1,0 +1,56 @@
+{
+  "en": "creditor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or institution to whom money is owed by another party",
+      "example_en": "The patient creditor accepted the delayed payment schedule graciously without complaint.",
+      "tr": {
+        "fr": {
+          "word": "créancier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gläubiger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acreedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "creditore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "credor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кредитор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دائن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लेनदार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

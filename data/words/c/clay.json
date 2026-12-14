@@ -1,0 +1,55 @@
+{
+  "en": "clay",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fine-grained earth used for making pottery",
+      "tr": {
+        "fr": {
+          "word": "argile",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arcilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "argilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "argila",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "глина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिट्टी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "birth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The emergence of a baby or other young from the body of its mother",
+      "example_en": "The difficult birth required emergency medical intervention to ensure mother and baby survived safely.",
+      "tr": {
+        "fr": {
+          "word": "naissance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geburt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nacimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nascita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nascimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рождение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ولادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जन्म",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the beginning of something"
+  ],
+  "retired": []
+}

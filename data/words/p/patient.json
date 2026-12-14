@@ -1,0 +1,56 @@
+{
+  "en": "patient",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person receiving or registered to receive medical treatment",
+      "example_en": "The elderly patient recovered from major surgery successfully after weeks.",
+      "tr": {
+        "fr": {
+          "word": "patient",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Patient",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paciente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "paziente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "paciente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пациент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مريض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रोगी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

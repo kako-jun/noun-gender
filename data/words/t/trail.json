@@ -1,0 +1,55 @@
+{
+  "en": "trail",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Path through wilderness",
+      "tr": {
+        "fr": {
+          "word": "sentier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pfad",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sendero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sentiero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trilha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тропа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "درب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पगडंडी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

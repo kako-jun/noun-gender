@@ -1,0 +1,58 @@
+{
+  "en": "time",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The indefinite continued progress of existence and events",
+      "example_en": "The concept of time has puzzled philosophers, scientists, and theologians for thousands of years across all civilizations.",
+      "tr": {
+        "fr": {
+          "word": "temps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tiempo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tempo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tempo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "время",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وقت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a specific point measured in hours and minutes"
+  ],
+  "retired": []
+}

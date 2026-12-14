@@ -1,0 +1,56 @@
+{
+  "en": "grazing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of animals feeding on grass or other vegetation in a field or pasture",
+      "example_en": "Rotational cattle grazing maintains healthy grassland ecosystems through natural fertilization and prevents overuse of pasture areas effectively.",
+      "tr": {
+        "fr": {
+          "word": "pâturage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beweidung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pastoreo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pascolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pastagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пастьба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चराई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

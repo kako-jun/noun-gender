@@ -1,0 +1,56 @@
+{
+  "en": "milk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An opaque white fluid rich in fat and protein secreted by female mammals",
+      "example_en": "The fresh cold milk from local farms provided essential nutrients and calcium for growing children.",
+      "tr": {
+        "fr": {
+          "word": "lait",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Milch",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "leche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "latte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "leite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "молоко",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حليب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दूध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

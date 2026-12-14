@@ -1,0 +1,55 @@
+{
+  "en": "booth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Small enclosed compartment",
+      "tr": {
+        "fr": {
+          "word": "cabine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kabine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cabina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cabina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cabine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кабина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كشك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कक्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

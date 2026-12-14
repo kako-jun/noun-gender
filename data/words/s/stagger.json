@@ -1,0 +1,58 @@
+{
+  "en": "stagger",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An unsteady walk or movement",
+      "example_en": "The drunken stagger made it obvious that he should not be driving a vehicle tonight.",
+      "tr": {
+        "fr": {
+          "word": "titubement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Taumeln",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tambaleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "barcollamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cambaleio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шатание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترنح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लड़खड़ाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an arrangement of things in a zigzag order or so that they are not in line"
+  ],
+  "retired": []
+}

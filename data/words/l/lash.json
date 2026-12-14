@@ -1,0 +1,58 @@
+{
+  "en": "lash",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sharp blow or stroke with a whip or similar implement",
+      "example_en": "Her naturally long dark lash enhanced her natural beauty without requiring any makeup whatsoever.",
+      "tr": {
+        "fr": {
+          "word": "coup",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Peitschenhieb",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "latigazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frustata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chicotada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "удар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جلدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an eyelash"
+  ],
+  "retired": []
+}

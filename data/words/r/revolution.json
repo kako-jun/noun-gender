@@ -1,0 +1,58 @@
+{
+  "en": "revolution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A forcible overthrow of a government or social order in favor of a new system",
+      "example_en": "The French revolution was a forcible overthrow of government changing European political landscape completely.",
+      "tr": {
+        "fr": {
+          "word": "révolution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Revolution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "revolución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rivoluzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "revolução",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "революция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثورة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्रांति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "dramatic change in ideas or practice"
+  ],
+  "retired": []
+}

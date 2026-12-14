@@ -1,0 +1,56 @@
+{
+  "en": "executive",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person with senior managerial responsibility in a business organization",
+      "example_en": "The senior executive made critical decisions affecting thousands of company employees nationwide.",
+      "tr": {
+        "fr": {
+          "word": "dirigeant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Führungskraft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ejecutivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dirigente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "executivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "руководитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدير تنفيذي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यकारी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "father",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A man in relation to his child or children",
+      "example_en": "The devoted father supported his children's dreams with encouragement and practical assistance.",
+      "tr": {
+        "fr": {
+          "word": "père",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vater",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "padre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "padre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pai",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पिता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "anarchy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state of disorder due to absence or nonrecognition of authority",
+      "example_en": "The country descended rapidly into anarchy following the complete collapse of the central government.",
+      "tr": {
+        "fr": {
+          "word": "anarchie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anarchie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anarquía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anarchia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anarquia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "анархия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فوضى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अराजकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "absence of government and absolute freedom"
+  ],
+  "retired": []
+}

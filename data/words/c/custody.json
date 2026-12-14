@@ -1,0 +1,58 @@
+{
+  "en": "custody",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The protective care or guardianship of someone or something",
+      "example_en": "The child custody arrangement protected everyone's best interests fairly after the divorce.",
+      "tr": {
+        "fr": {
+          "word": "garde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sorgerecht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "custodia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "custodia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "custódia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "опека",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حضانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हिरासत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "imprisonment or confinement"
+  ],
+  "retired": []
+}

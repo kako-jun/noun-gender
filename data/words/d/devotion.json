@@ -1,0 +1,58 @@
+{
+  "en": "devotion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Love, loyalty, or enthusiasm for a person, activity, or cause",
+      "example_en": "Parental devotion shaped children's character development throughout their childhood years at home.",
+      "tr": {
+        "fr": {
+          "word": "dévotion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hingabe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "devoción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "devozione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "devoção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "преданность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تفان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भक्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "religious worship"
+  ],
+  "retired": []
+}

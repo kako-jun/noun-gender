@@ -1,0 +1,58 @@
+{
+  "en": "pope",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The bishop of Rome as head of the Roman Catholic Church",
+      "example_en": "The currently reigning pope advocates for environmental protection and social justice worldwide.",
+      "tr": {
+        "fr": {
+          "word": "pape",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Papst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "papa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "papa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "papa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "папа римский",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بابا",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पोप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person regarded as having unquestioned authority"
+  ],
+  "retired": []
+}

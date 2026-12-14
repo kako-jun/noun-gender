@@ -1,0 +1,55 @@
+{
+  "en": "cavalry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Soldiers fighting on horseback",
+      "tr": {
+        "fr": {
+          "word": "cavalerie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kavallerie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "caballería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cavalleria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cavalaria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кавалерия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلاح فرسان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घुड़सवार सेना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

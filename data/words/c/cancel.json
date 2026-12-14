@@ -1,0 +1,57 @@
+{
+  "en": "cancel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Postal mark showing postage paid",
+      "tr": {
+        "fr": {
+          "word": "oblitération",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stempel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cancelación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "annullamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "carimbo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "почтовый штемпель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ختم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डाक चिह्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "to call off or annul"
+  ],
+  "retired": []
+}

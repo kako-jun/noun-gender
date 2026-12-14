@@ -1,0 +1,58 @@
+{
+  "en": "television",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A system for transmitting visual images and sound that are reproduced on screens",
+      "example_en": "The invention of television transformed entertainment and news delivery in the twentieth century dramatically.",
+      "tr": {
+        "fr": {
+          "word": "télévision",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fernsehen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "televisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "televisione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "televisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "телевидение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تلفاز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टेलीविजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the activity, profession, or medium of broadcasting on television"
+  ],
+  "retired": []
+}

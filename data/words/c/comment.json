@@ -1,0 +1,55 @@
+{
+  "en": "comment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Remark",
+      "tr": {
+        "fr": {
+          "word": "commentaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kommentar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comentario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "commento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comentário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "комментарий",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعليق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टिप्पणी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

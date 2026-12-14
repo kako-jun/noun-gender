@@ -1,0 +1,57 @@
+{
+  "en": "friday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Friday",
+      "gloss_en": "The day of the week before Saturday and following Thursday",
+      "example_en": "Every Friday marked the end of the workweek and beginning of weekend relaxation.",
+      "tr": {
+        "fr": {
+          "word": "vendredi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Freitag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "viernes",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "venerdì",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sexta-feira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пятница",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جمعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुक्रवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

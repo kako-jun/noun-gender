@@ -1,0 +1,58 @@
+{
+  "en": "rack",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A framework, typically with rails or pegs, for holding or storing things",
+      "example_en": "The wine rack displayed vintage bottles in temperature-controlled cellar for proper aging.",
+      "tr": {
+        "fr": {
+          "word": "étagère",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Regal",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scaffale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prateleira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стеллаж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रैक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an instrument of torture"
+  ],
+  "retired": []
+}

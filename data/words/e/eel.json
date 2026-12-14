@@ -1,0 +1,56 @@
+{
+  "en": "eel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A snake-like fish with a slender elongated body and poorly developed fins",
+      "example_en": "The electric eel generated powerful defensive shocks when threatened in the water.",
+      "tr": {
+        "fr": {
+          "word": "anguille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anguila",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anguilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "enguia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "угорь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثعبان البحر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बाम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

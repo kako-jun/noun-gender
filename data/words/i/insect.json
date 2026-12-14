@@ -1,0 +1,56 @@
+{
+  "en": "insect",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small arthropod animal that has six legs and generally one or two pairs of wings",
+      "example_en": "The tiny insect crawled across the leaf searching for food in the garden.",
+      "tr": {
+        "fr": {
+          "word": "insecte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Insekt",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "insecto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "insetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inseto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "насекомое",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حشرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कीट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

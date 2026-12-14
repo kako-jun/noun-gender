@@ -1,0 +1,59 @@
+{
+  "en": "salon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An establishment where hairdressers and beauticians work",
+      "example_en": "The upscale salon was an establishment where hairdressers work offering luxury beauty treatments.",
+      "tr": {
+        "fr": {
+          "word": "salon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Salon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "salão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "салон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صالون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सैलून",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a reception room in a large house",
+    "a meeting of intellectuals"
+  ],
+  "retired": []
+}

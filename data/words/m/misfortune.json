@@ -1,0 +1,58 @@
+{
+  "en": "misfortune",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Bad luck or an unfortunate condition or event",
+      "example_en": "A series of misfortune events tested the family's resilience and determination throughout the year.",
+      "tr": {
+        "fr": {
+          "word": "malheur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unglück",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desgracia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sfortuna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "infortúnio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "несчастье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سوء حظ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुर्भाग्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "adversity or trouble"
+  ],
+  "retired": []
+}

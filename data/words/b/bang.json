@@ -1,0 +1,58 @@
+{
+  "en": "bang",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden loud sharp noise",
+      "example_en": "The sudden loud bang from the backfiring car startled pedestrians walking along the street.",
+      "tr": {
+        "fr": {
+          "word": "détonation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estruendo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "botto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estrondo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хлопок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دوي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धमाका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a fringe of hair cut straight across the forehead"
+  ],
+  "retired": []
+}

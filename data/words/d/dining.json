@@ -1,0 +1,58 @@
+{
+  "en": "dining",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of eating a meal, especially a formal meal",
+      "example_en": "The fine dining experience exceeded all expectations completely tonight at the restaurant.",
+      "tr": {
+        "fr": {
+          "word": "restauration",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Essen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pranzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "refeição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обед",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تناول الطعام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भोजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the practice of taking meals"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "camera",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Photo device",
+      "tr": {
+        "fr": {
+          "word": "appareil photo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kamera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cámara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fotocamera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "câmera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "камера",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كاميرا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कैमरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

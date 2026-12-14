@@ -1,0 +1,58 @@
+{
+  "en": "bin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A receptacle for storing a specified substance or objects",
+      "example_en": "The recycling bin encourages environmentally responsible waste separation and proper disposal habits.",
+      "tr": {
+        "fr": {
+          "word": "bac",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Behälter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contenedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contenitore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cesto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "контейнер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صندوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डिब्बा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a container for trash or recyclables"
+  ],
+  "retired": []
+}

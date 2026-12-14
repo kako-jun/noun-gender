@@ -1,0 +1,58 @@
+{
+  "en": "schooling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Education or training received, especially at school",
+      "example_en": "The private schooling was education received at school providing excellent academic foundation for success.",
+      "tr": {
+        "fr": {
+          "word": "scolarité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schulbildung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escolaridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "istruzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escolaridade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обучение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعليم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "training or discipline in a particular activity"
+  ],
+  "retired": []
+}

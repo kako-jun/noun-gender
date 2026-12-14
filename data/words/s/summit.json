@@ -1,0 +1,58 @@
+{
+  "en": "summit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The highest point of a hill or mountain",
+      "example_en": "The international climate summit brought together world leaders to discuss environmental policy and cooperation.",
+      "tr": {
+        "fr": {
+          "word": "sommet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gipfel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cumbre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vertice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cúpula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вершина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिखर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a meeting between heads of government"
+  ],
+  "retired": []
+}

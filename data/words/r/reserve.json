@@ -1,0 +1,58 @@
+{
+  "en": "reserve",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A supply of a commodity not needed for immediate use but available if required",
+      "example_en": "The emergency reserve was a supply not needed immediately providing financial security backup.",
+      "tr": {
+        "fr": {
+          "word": "réserve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reserve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reserva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riserva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reserva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "резерв",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احتياطي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भंडार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "self-restraint in expression"
+  ],
+  "retired": []
+}

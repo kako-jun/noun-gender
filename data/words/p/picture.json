@@ -1,0 +1,56 @@
+{
+  "en": "picture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A visual representation or image of something captured through painting, drawing, or photography",
+      "example_en": "The wedding picture was a visual representation or image captured through photography beautifully.",
+      "tr": {
+        "fr": {
+          "word": "image",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bild",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "imagen",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "immagine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "imagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "картина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صورة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तस्वीर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "flavor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The distinctive quality of a particular food or drink as perceived by the taste buds and the sense of smell",
+      "example_en": "The rich vanilla flavor enhanced the homemade ice cream and delighted dessert enthusiasts.",
+      "tr": {
+        "fr": {
+          "word": "saveur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschmack",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sabor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sapore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sabor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вкус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نكهة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

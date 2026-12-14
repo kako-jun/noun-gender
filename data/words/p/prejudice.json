@@ -1,0 +1,58 @@
+{
+  "en": "prejudice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Preconceived opinion not based on reason or actual experience",
+      "example_en": "The racial prejudice was preconceived opinion not based on reason that hindered social progress.",
+      "tr": {
+        "fr": {
+          "word": "préjugé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorurteil",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prejuicio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pregiudizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "preconceito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "предрассудок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحيز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पूर्वाग्रह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "unjust treatment of different categories of people"
+  ],
+  "retired": []
+}

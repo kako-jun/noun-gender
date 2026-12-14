@@ -1,0 +1,58 @@
+{
+  "en": "spectacle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A visually striking performance or display",
+      "example_en": "The fireworks spectacle on New Year's Eve attracted hundreds of thousands of spectators to the waterfront.",
+      "tr": {
+        "fr": {
+          "word": "spectacle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schauspiel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espectáculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spettacolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espetáculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зрелище",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشهد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तमाशा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an event or scene regarded in terms of its visual impact"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "acid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A chemical substance that neutralizes alkalis and typically has a sour taste or corrosive properties",
+      "example_en": "Sulfuric acid is widely used in industrial processes but requires extremely careful handling.",
+      "tr": {
+        "fr": {
+          "word": "acide",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Säure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ácido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "acido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ácido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кислота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حمض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अम्ल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

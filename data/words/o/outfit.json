@@ -1,0 +1,56 @@
+{
+  "en": "outfit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of clothes worn together, typically for a particular occasion or purpose",
+      "example_en": "Her professional outfit created confidence and made a positive impression during the important job interview with executives.",
+      "tr": {
+        "fr": {
+          "word": "tenue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Outfit",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "atuendo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "abbigliamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "roupa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наряд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पोशाक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

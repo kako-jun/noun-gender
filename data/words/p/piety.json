@@ -1,0 +1,58 @@
+{
+  "en": "piety",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of being religious or reverent",
+      "example_en": "Her deep piety motivated daily church attendance, regular prayer, and charitable works throughout her entire life.",
+      "tr": {
+        "fr": {
+          "word": "piété",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Frömmigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "piedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pietà",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "piedade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "благочестие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقوى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धर्मपरायणता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a belief or point of view that is accepted with unthinking devotion"
+  ],
+  "retired": []
+}

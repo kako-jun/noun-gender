@@ -1,0 +1,56 @@
+{
+  "en": "courtroom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The place or room in which a court of law meets to conduct legal proceedings",
+      "example_en": "The packed courtroom witnessed the dramatic conclusion of the sensational criminal trial.",
+      "tr": {
+        "fr": {
+          "word": "salle d'audience",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gerichtssaal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sala del tribunal",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sala de audiências",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зал суда",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاعة محكمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अदालत कक्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "warfare",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Armed fighting",
+      "tr": {
+        "fr": {
+          "word": "guerre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kriegsführung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "guerra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guerra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "guerra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "война",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قتال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "युद्ध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

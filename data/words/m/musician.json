@@ -1,0 +1,56 @@
+{
+  "en": "musician",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who plays a musical instrument professionally or someone skilled in music",
+      "example_en": "The classical musician practiced hours daily to perfect technique and master difficult musical pieces.",
+      "tr": {
+        "fr": {
+          "word": "musicien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Musiker",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "músico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "musicista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "músico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "музыкант",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موسيقي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संगीतकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

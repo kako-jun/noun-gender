@@ -1,0 +1,58 @@
+{
+  "en": "tally",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A current score or amount",
+      "example_en": "The vote tally showed a clear majority in favor of the proposed constitutional amendment.",
+      "tr": {
+        "fr": {
+          "word": "décompte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zählung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recuento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "conteggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подсчёт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إحصاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गणना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a record or count of a number of items"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "shopping",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or activity of buying goods from shops",
+      "example_en": "Holiday shopping for gifts and decorations typically begins weeks before Christmas and continues until December.",
+      "tr": {
+        "fr": {
+          "word": "courses",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einkaufen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "compras",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "shopping",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "compras",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "покупки",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खरीदारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "imprisonment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being confined in prison",
+      "example_en": "Life imprisonment replaced the death penalty in many progressive jurisdictions during recent decades.",
+      "tr": {
+        "fr": {
+          "word": "emprisonnement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "encarcelamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prigionia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aprisionamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заключение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سجن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कारावास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the act of putting someone in jail"
+  ],
+  "retired": []
+}

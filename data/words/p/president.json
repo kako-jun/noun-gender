@@ -1,0 +1,58 @@
+{
+  "en": "president",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The elected head of a republican state",
+      "example_en": "The elected president was the head of republican state who addressed nation during crisis.",
+      "tr": {
+        "fr": {
+          "word": "président",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Präsident",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "presidente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "presidente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "presidente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "президент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رئيس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राष्ट्रपति",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the head of an organization, company, or institution"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "monarchy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A form of government with a monarch at the head",
+      "example_en": "The constitutional monarchy successfully balanced ancient tradition with modern democratic principles and governance.",
+      "tr": {
+        "fr": {
+          "word": "monarchie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Monarchie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "monarquía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "monarchia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "monarquia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "монархия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملكية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजतंत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the monarch and royal family of a country"
+  ],
+  "retired": []
+}

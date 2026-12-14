@@ -1,0 +1,58 @@
+{
+  "en": "nick",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small cut or notch",
+      "example_en": "The small sharp nick marked the beautiful wooden table surface permanently.",
+      "tr": {
+        "fr": {
+          "word": "entaille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kerbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "muesca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tacca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "entalhe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зарубка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खरोंच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "to make a small cut or notch in something"
+  ],
+  "retired": []
+}

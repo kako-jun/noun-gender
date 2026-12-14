@@ -1,0 +1,59 @@
+{
+  "en": "pitch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality of sound governed by the rate of vibrations",
+      "example_en": "The perfect pitch was the quality of sound governed by vibration rate frequency.",
+      "tr": {
+        "fr": {
+          "word": "hauteur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tonhöhe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tonalità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tom",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "высота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نغمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the degree of slope",
+    "a playing field"
+  ],
+  "retired": []
+}

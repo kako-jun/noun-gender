@@ -1,0 +1,58 @@
+{
+  "en": "metropolis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The capital or chief city of a country or region",
+      "example_en": "The enormous bustling metropolis never sleeps with constant activity and energy day and night.",
+      "tr": {
+        "fr": {
+          "word": "métropole",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Metropole",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "metrópolis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "metropoli",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "metrópole",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "метрополия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدينة كبرى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "महानगर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a very large and busy city"
+  ],
+  "retired": []
+}

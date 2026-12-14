@@ -1,0 +1,55 @@
+{
+  "en": "bonus",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Extra payment or benefit",
+      "tr": {
+        "fr": {
+          "word": "prime",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bonus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bono",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bonus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bônus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бонус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علاوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बोनस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "lime",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A round citrus fruit with green acidic juice",
+      "example_en": "Fresh lime juice adds tartness to cocktails, marinades, and Mexican cuisine dishes.",
+      "tr": {
+        "fr": {
+          "word": "citron",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Limette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lime",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лайм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ليمون حامض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नींबू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "calcium oxide or calcium hydroxide used in building and agriculture"
+  ],
+  "retired": []
+}

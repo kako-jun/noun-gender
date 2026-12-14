@@ -1,0 +1,56 @@
+{
+  "en": "jungle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area of land with dense forest and tangled vegetation, typically in the tropics",
+      "example_en": "The dense tropical jungle concealed hundreds of exotic wildlife species within its tangled vegetation.",
+      "tr": {
+        "fr": {
+          "word": "jungle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dschungel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "selva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giungla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "selva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "джунгли",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जंगल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "contention",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Heated disagreement or assertion made in an argument",
+      "example_en": "The main contention in the debate divided board members into two opposing factions.",
+      "tr": {
+        "fr": {
+          "word": "dispute",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Streitpunkt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "controversia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نزاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विवाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a point maintained in debate"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "air",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The invisible gaseous substance surrounding the earth",
+      "example_en": "The crisp mountain air filled our lungs as we hiked higher up the trail.",
+      "tr": {
+        "fr": {
+          "word": "air",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Luft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воздух",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هواء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हवा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the earth's atmosphere"
+  ],
+  "retired": []
+}

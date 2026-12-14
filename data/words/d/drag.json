@@ -1,0 +1,58 @@
+{
+  "en": "drag",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of pulling something forcefully or with difficulty",
+      "example_en": "The heavy drag of the overloaded sled made it extremely difficult to move across the snow.",
+      "tr": {
+        "fr": {
+          "word": "traînée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ziehen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arrastre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trascinamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arrasto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сопротивление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खींच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "resistance to motion through air or water"
+  ],
+  "retired": []
+}

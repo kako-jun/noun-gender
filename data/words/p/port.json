@@ -1,0 +1,58 @@
+{
+  "en": "port",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A town or city with a harbor where ships load or unload cargo",
+      "example_en": "The busy port handled international cargo ships daily, facilitating global trade and commerce.",
+      "tr": {
+        "fr": {
+          "word": "port",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hafen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "puerto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "porto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "porto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "порт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ميناء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बंदरगाह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the left side of ship or aircraft facing forward"
+  ],
+  "retired": []
+}

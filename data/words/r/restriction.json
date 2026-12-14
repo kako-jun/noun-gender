@@ -1,0 +1,58 @@
+{
+  "en": "restriction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A limiting condition or measure, especially a legal one",
+      "example_en": "The legal restriction on parking during rush hour prevents traffic congestion on the busy downtown street.",
+      "tr": {
+        "fr": {
+          "word": "restriction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Einschränkung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "restricción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "restrizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "restrição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ограничение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقييد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिबंध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the limitation or control of someone or something"
+  ],
+  "retired": []
+}

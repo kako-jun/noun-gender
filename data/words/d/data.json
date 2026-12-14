@@ -1,0 +1,58 @@
+{
+  "en": "data",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Facts and statistics collected together for reference or analysis",
+      "example_en": "The research data strongly supported the scientific hypothesis today after careful analysis.",
+      "tr": {
+        "fr": {
+          "word": "données",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Daten",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "es": {
+          "word": "datos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dati",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dados",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "данные",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيانات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "डेटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "information in digital form"
+  ],
+  "retired": []
+}

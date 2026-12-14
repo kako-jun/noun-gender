@@ -1,0 +1,56 @@
+{
+  "en": "son",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A boy or man in relation to either or both of his parents",
+      "example_en": "The proud father watched his son graduate from medical school with honors and distinction.",
+      "tr": {
+        "fr": {
+          "word": "fils",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sohn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hijo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "figlio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "filho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сын",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ابن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

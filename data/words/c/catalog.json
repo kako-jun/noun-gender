@@ -1,0 +1,55 @@
+{
+  "en": "catalog",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A complete list of items",
+      "tr": {
+        "fr": {
+          "word": "catalogue",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Katalog",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "catálogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "catalogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "catálogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "каталог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فهرس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूची",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

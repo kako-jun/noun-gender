@@ -1,0 +1,55 @@
+{
+  "en": "workflow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sequence of work processes",
+      "tr": {
+        "fr": {
+          "word": "flux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeitsablauf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "flujo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "flusso di lavoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fluxo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рабочий процесс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سير عمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यप्रवाह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

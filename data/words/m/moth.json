@@ -1,0 +1,56 @@
+{
+  "en": "moth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A chiefly nocturnal insect related to butterflies, typically with feathery antennae",
+      "example_en": "The nocturnal moth was constantly attracted to the bright porch light throughout the night.",
+      "tr": {
+        "fr": {
+          "word": "papillon de nuit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Motte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "polilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "falena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mariposa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "моль",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عثة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पतंगा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

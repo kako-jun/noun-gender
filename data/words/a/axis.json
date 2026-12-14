@@ -1,0 +1,58 @@
+{
+  "en": "axis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An imaginary line about which a body rotates",
+      "example_en": "The Earth rotates on its axis once every twenty-four hours creating day and night cycles.",
+      "tr": {
+        "fr": {
+          "word": "axe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Achse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "eje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "asse",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eixo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ось",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अक्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a fixed reference line for measurement of coordinates"
+  ],
+  "retired": []
+}

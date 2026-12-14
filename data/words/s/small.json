@@ -1,0 +1,56 @@
+{
+  "en": "small",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The slender, narrow part of something, particularly the back between the shoulders and the waist",
+      "example_en": "The pain in the small of his back became worse after hours of sitting.",
+      "tr": {
+        "fr": {
+          "word": "creux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kreuz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "región lumbar",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "região lombar",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "узкая часть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جزء نحيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमर का निचला हिस्सा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

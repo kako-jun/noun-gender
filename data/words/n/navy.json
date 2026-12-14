@@ -1,0 +1,58 @@
+{
+  "en": "navy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of a nation's armed services that conducts military operations at sea",
+      "example_en": "The modern navy protects maritime trade routes globally and ensures national security interests.",
+      "tr": {
+        "fr": {
+          "word": "marine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Marine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "armada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "marinha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "военно-морской флот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بحرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नौसेना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a dark blue color"
+  ],
+  "retired": []
+}

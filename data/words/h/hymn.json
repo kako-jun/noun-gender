@@ -1,0 +1,58 @@
+{
+  "en": "hymn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A religious song or poem of praise to God or a god",
+      "example_en": "The beautiful hymn of praise to God filled the cathedral with solemn devotion and spiritual joy.",
+      "tr": {
+        "fr": {
+          "word": "hymne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hymne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "himno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "hino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гимн",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترنيمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a song of praise celebrating something"
+  ],
+  "retired": []
+}

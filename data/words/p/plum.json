@@ -1,0 +1,58 @@
+{
+  "en": "plum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An oval fleshy fruit with sweet flesh, smooth skin, and a flattish pointed stone",
+      "example_en": "The Japanese plum blossomed early, announcing spring's arrival with delicate fragrant flowers.",
+      "tr": {
+        "fr": {
+          "word": "prune",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pflaume",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ciruela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prugna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ameixa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "слива",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برقوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बेर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a reddish-purple color"
+  ],
+  "retired": []
+}

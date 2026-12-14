@@ -1,0 +1,55 @@
+{
+  "en": "commerce",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Trade",
+      "tr": {
+        "fr": {
+          "word": "commerce",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Handel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comercio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "commercio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comércio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "торговля",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تجارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वाणिज्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,57 @@
+{
+  "en": "due",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something that is owed or deserved",
+      "tr": {
+        "fr": {
+          "word": "dû",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schuld",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuota",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dovuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dívida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "долг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستحق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बकाया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an amount expected or scheduled"
+  ],
+  "retired": []
+}

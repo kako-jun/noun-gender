@@ -1,0 +1,56 @@
+{
+  "en": "battalion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large body of troops ready for battle, especially an infantry unit forming part of a brigade",
+      "example_en": "The infantry battalion defended the strategic position against repeated enemy attacks courageously.",
+      "tr": {
+        "fr": {
+          "word": "bataillon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bataillon",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "batallón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "battaglione",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "batalhão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "батальон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كتيبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बटालियन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

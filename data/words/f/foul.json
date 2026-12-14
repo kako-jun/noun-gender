@@ -1,0 +1,56 @@
+{
+  "en": "foul",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An unfair or invalid stroke or piece of play, especially one involving interference with an opponent",
+      "example_en": "The basketball referee called a foul when the defender made illegal contact.",
+      "tr": {
+        "fr": {
+          "word": "faute",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Foul",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "falta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "falta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нарушение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مخالفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फाउल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

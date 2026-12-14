@@ -1,0 +1,58 @@
+{
+  "en": "back",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The rear surface of the human body from shoulders to hips",
+      "example_en": "She injured her lower back while lifting heavy boxes and required several weeks of physical therapy.",
+      "tr": {
+        "fr": {
+          "word": "dos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rücken",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espalda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "schiena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "costas",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ظهر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पीठ",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the side or part of something opposite the front"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "black",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The very darkest color owing to absence or complete absorption of light",
+      "example_en": "The artist used pure black paint to create dramatic shadows in the portrait.",
+      "tr": {
+        "fr": {
+          "word": "noir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schwarz",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "negro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "preto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чёрный цвет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أسود",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "काला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "such color or pigment"
+  ],
+  "retired": []
+}

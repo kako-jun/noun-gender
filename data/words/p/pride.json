@@ -1,0 +1,58 @@
+{
+  "en": "pride",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Deep pleasure or satisfaction derived from achievements, qualities, or possessions",
+      "example_en": "The parental pride was deep pleasure derived from achievements and qualities of their children.",
+      "tr": {
+        "fr": {
+          "word": "fierté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stolz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "orgullo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "orgoglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "orgulho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гордость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فخر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गर्व",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "consciousness of one's own dignity"
+  ],
+  "retired": []
+}

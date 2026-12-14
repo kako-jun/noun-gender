@@ -1,0 +1,58 @@
+{
+  "en": "decision",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A conclusion or resolution reached after consideration",
+      "example_en": "The difficult decision required careful thoughtful consideration of all options before proceeding.",
+      "tr": {
+        "fr": {
+          "word": "décision",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entscheidung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "decisión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "decisione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "decisão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "решение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्णय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of deciding something"
+  ],
+  "retired": []
+}

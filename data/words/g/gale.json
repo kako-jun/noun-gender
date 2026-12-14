@@ -1,0 +1,56 @@
+{
+  "en": "gale",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very strong wind, typically between 32 and 63 miles per hour on the Beaufort scale",
+      "example_en": "The fierce gale damaged residential rooftops and uprooted mature trees throughout the suburban neighborhood.",
+      "tr": {
+        "fr": {
+          "word": "vent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sturm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vendaval",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "burrasca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vendaval",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шторм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاصفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंधी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

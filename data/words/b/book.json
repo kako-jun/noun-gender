@@ -1,0 +1,58 @@
+{
+  "en": "book",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A set of written or printed pages bound together",
+      "example_en": "The library acquired a rare book that chronicled the region's historical development.",
+      "tr": {
+        "fr": {
+          "word": "livre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Buch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "libro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "libro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "livro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "книга",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كتاب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुस्तक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a literary composition that is published"
+  ],
+  "retired": []
+}

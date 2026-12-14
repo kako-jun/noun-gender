@@ -1,0 +1,57 @@
+{
+  "en": "shareholder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An owner of shares in a company",
+      "tr": {
+        "fr": {
+          "word": "actionnaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aktionär",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "accionista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "azionista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acionista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "акционер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مساهم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शेयरधारक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a member of a company who owns shares in it"
+  ],
+  "retired": []
+}

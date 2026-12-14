@@ -1,0 +1,56 @@
+{
+  "en": "head",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The upper part of the human body, or the front or upper part of the body of an animal, typically separated from the rest of the body by a neck",
+      "example_en": "The human head contains the brain and most primary sensory organs.",
+      "tr": {
+        "fr": {
+          "word": "tête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kopf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cabeza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "testa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cabeça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "голова",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رأس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "colosseum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Colosseum",
+      "gloss_en": "Large ancient Roman amphitheater",
+      "tr": {
+        "fr": {
+          "word": "Colisée",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kolosseum",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Coliseo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Colosseo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Coliseu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Колизей",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "الكولوسيوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोलोसियम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

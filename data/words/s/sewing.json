@@ -1,0 +1,58 @@
+{
+  "en": "sewing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or activity of joining fabric or other materials using a needle and thread",
+      "example_en": "The action or activity of sewing creates beautiful handmade garments and decorative items using traditional needlework techniques and modern methods.",
+      "tr": {
+        "fr": {
+          "word": "couture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nähen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "costura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cucito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "costura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шитьё",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خياطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिलाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "needlework"
+  ],
+  "retired": []
+}

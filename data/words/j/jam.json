@@ -1,0 +1,56 @@
+{
+  "en": "jam",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thick sweet spread made from fruit and sugar boiled together until set",
+      "example_en": "The homemade strawberry jam tasted much better than any store-bought variety available.",
+      "tr": {
+        "fr": {
+          "word": "confiture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Marmelade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mermelada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marmellata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "geleia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "джем",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مربى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जैम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

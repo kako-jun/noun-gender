@@ -1,0 +1,56 @@
+{
+  "en": "pulpit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A raised platform or lectern in a church or chapel from which the preacher delivers a sermon",
+      "example_en": "The ornate wooden pulpit dominated the front of the historic cathedral where sermons were delivered for centuries.",
+      "tr": {
+        "fr": {
+          "word": "chaire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kanzel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "púlpito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pulpito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "púlpito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кафедра",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منبر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मंच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

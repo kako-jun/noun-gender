@@ -1,0 +1,58 @@
+{
+  "en": "treaty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Formal agreement between countries",
+      "tr": {
+        "fr": {
+          "word": "traité",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vertrag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tratado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trattato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tratado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "договор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معاهدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संधि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "pact",
+    "international contract"
+  ],
+  "retired": []
+}

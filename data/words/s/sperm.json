@@ -1,0 +1,58 @@
+{
+  "en": "sperm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Semen",
+      "example_en": "The fertilization process begins when a single sperm penetrates the outer membrane of the egg.",
+      "tr": {
+        "fr": {
+          "word": "sperme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sperma",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "esperma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sperma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "esperma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сперма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حيوان منوي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुक्राणु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a male reproductive cell"
+  ],
+  "retired": []
+}

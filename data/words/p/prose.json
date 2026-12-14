@@ -1,0 +1,56 @@
+{
+  "en": "prose",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Written or spoken language in its ordinary form, without metrical structure or rhyme",
+      "example_en": "The beautiful prose was written language in its ordinary form without metrical structure.",
+      "tr": {
+        "fr": {
+          "word": "prose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prosa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نثر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गद्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

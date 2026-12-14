@@ -1,0 +1,56 @@
+{
+  "en": "satellite",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An artificial body placed in orbit around the earth or moon to collect information or for communication",
+      "example_en": "The communication satellite was an artificial body placed in orbit collecting information transmitting signals.",
+      "tr": {
+        "fr": {
+          "word": "satellite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Satellit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "satélite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "satellite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "satélite",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спутник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قمر صناعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपग्रह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

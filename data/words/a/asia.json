@@ -1,0 +1,57 @@
+{
+  "en": "asia",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Asia",
+      "gloss_en": "The world's largest and most populous continent, located primarily in the Eastern and Northern Hemispheres",
+      "example_en": "Asia is home to more than half of the entire world's human population.",
+      "tr": {
+        "fr": {
+          "word": "Asie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Asien",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Asia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Asia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Ásia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Азия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "آسيا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एशिया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

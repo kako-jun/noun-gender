@@ -1,0 +1,56 @@
+{
+  "en": "fore",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Situated or placed in front",
+      "example_en": "The ship's fore cut cleanly through ocean waves during the transatlantic voyage.",
+      "tr": {
+        "fr": {
+          "word": "avant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "proa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "proa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقدمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अग्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

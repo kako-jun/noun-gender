@@ -1,0 +1,58 @@
+{
+  "en": "explanation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A statement or account that makes something clear",
+      "example_en": "The teacher's detailed explanation helped students understand the challenging physics concepts clearly.",
+      "tr": {
+        "fr": {
+          "word": "explication",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erklärung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "explicación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spiegazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "explicação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "объяснение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تفسير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्याख्या",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a reason or justification given for an action or belief"
+  ],
+  "retired": []
+}

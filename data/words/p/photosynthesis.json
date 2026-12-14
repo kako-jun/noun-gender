@@ -1,0 +1,56 @@
+{
+  "en": "photosynthesis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process by which green plants use sunlight to synthesize nutrients from carbon dioxide and water",
+      "example_en": "The plant photosynthesis was the process by which green plants use sunlight to create food.",
+      "tr": {
+        "fr": {
+          "word": "photosynthèse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Photosynthese",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fotosíntesis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fotosintesi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fotossíntese",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фотосинтез",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمثيل ضوئي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रकाश संश्लेषण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

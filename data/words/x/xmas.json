@@ -1,0 +1,55 @@
+{
+  "en": "xmas",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Christmas",
+      "tr": {
+        "fr": {
+          "word": "Noël",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weihnachten",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Navidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Natale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "Natal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Рождество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عيد ميلاد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्रिसमस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

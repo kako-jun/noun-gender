@@ -1,0 +1,58 @@
+{
+  "en": "territorial",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An area defended by an animal or group of animals against others of the same sex or species",
+      "example_en": "The territorial bird defended its nesting area aggressively against intruders of the same species.",
+      "tr": {
+        "fr": {
+          "word": "territorial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Territorium",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "territorial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "territoriale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "territorial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "территория",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منطقة إقليمية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्षेत्रीय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a member of a territorial army"
+  ],
+  "retired": []
+}

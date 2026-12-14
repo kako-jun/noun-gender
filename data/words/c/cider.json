@@ -1,0 +1,57 @@
+{
+  "en": "cider",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Alcoholic drink from fermented apples",
+      "tr": {
+        "fr": {
+          "word": "cidre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Apfelwein",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sidra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sidro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cidra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сидр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سايدر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साइडर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "apple juice"
+  ],
+  "retired": []
+}

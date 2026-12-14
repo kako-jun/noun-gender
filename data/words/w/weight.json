@@ -1,0 +1,55 @@
+{
+  "en": "weight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Heaviness",
+      "tr": {
+        "fr": {
+          "word": "poids",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewicht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "peso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "peso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вес",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وزن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वज़न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

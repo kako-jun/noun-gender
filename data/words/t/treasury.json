@@ -1,0 +1,55 @@
+{
+  "en": "treasury",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Government finance department",
+      "tr": {
+        "fr": {
+          "word": "trésorerie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schatzkammer",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tesoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tesoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tesouro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "казначейство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خزانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोषागार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

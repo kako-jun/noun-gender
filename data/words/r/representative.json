@@ -1,0 +1,58 @@
+{
+  "en": "representative",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person chosen or appointed to act or speak for others",
+      "example_en": "The union representative was a person chosen to act on behalf of others negotiating conditions.",
+      "tr": {
+        "fr": {
+          "word": "représentant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vertreter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "representante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rappresentante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "representante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "представитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممثل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिनिधि",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an example of a class or group"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "tape",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Light, flexible material in a narrow strip, typically used to hold or fasten something",
+      "example_en": "The strong adhesive tape sealed the cardboard box securely for shipping across the country.",
+      "tr": {
+        "fr": {
+          "word": "ruban",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Band",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cinta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nastro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лента",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شريط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टेप",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a cassette or reel containing magnetic tape"
+  ],
+  "retired": []
+}

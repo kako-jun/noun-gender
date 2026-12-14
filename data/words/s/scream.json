@@ -1,0 +1,58 @@
+{
+  "en": "scream",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long loud piercing cry expressing extreme emotion or pain",
+      "example_en": "The terror scream was a long loud piercing cry echoing through haunted house.",
+      "tr": {
+        "fr": {
+          "word": "cri",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schrei",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "grito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "urlo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صراخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चीख",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing that causes intense amusement"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "scorn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling and expression of contempt or disdain for someone or something",
+      "example_en": "The public scorn was a feeling of contempt for someone following politician's behavior.",
+      "tr": {
+        "fr": {
+          "word": "mépris",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verachtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desprecio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disprezzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desprezo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "презрение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احتقار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तिरस्कार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "open disrespect"
+  ],
+  "retired": []
+}

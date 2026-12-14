@@ -1,0 +1,56 @@
+{
+  "en": "crisis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A time of intense difficulty, trouble, or danger requiring immediate action",
+      "example_en": "The financial crisis required immediate government intervention and action to prevent collapse.",
+      "tr": {
+        "fr": {
+          "word": "crise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "crisis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "crisi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кризис",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أزمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संकट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

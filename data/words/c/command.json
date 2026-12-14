@@ -1,0 +1,55 @@
+{
+  "en": "command",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Order",
+      "tr": {
+        "fr": {
+          "word": "ordre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Befehl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "orden",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "comando",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comando",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приказ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आदेश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

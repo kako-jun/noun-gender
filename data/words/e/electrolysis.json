@@ -1,0 +1,56 @@
+{
+  "en": "electrolysis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Chemical decomposition produced by passing an electric current through a liquid or solution",
+      "example_en": "Water electrolysis separates hydrogen and oxygen gases through the application of electrical current in specialized equipment safely.",
+      "tr": {
+        "fr": {
+          "word": "électrolyse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elektrolyse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "electrólisis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elettrolisi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eletrólise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "электролиз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحليل كهربائي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विद्युत अपघटन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

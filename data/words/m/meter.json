@@ -1,0 +1,58 @@
+{
+  "en": "meter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A device that measures and records quantities",
+      "example_en": "The old-fashioned parking meter required exact change in coins for downtown parking spaces.",
+      "tr": {
+        "fr": {
+          "word": "compteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Messgerät",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "medidor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "metro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "medidor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "счётчик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عداد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मीटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the fundamental unit of length"
+  ],
+  "retired": []
+}

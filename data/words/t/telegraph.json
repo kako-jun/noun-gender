@@ -1,0 +1,56 @@
+{
+  "en": "telegraph",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A system for transmitting messages from a distance along a wire, especially one creating signals by making and breaking an electrical connection",
+      "example_en": "The telegraph system revolutionized long-distance communication in the nineteenth century before telephones existed.",
+      "tr": {
+        "fr": {
+          "word": "télégraphe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Telegraf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "telégrafo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "telegrafo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "telégrafo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "телеграф",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تلغراف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

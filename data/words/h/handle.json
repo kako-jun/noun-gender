@@ -1,0 +1,56 @@
+{
+  "en": "handle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part by which a thing is held, carried, or controlled",
+      "example_en": "The ornate brass handle on the antique door showed years of use.",
+      "tr": {
+        "fr": {
+          "word": "poignée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Griff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "manico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ручка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقبض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हैंडल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

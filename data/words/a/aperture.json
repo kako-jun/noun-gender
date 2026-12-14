@@ -1,0 +1,58 @@
+{
+  "en": "aperture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An opening, hole, or gap",
+      "example_en": "The photographer adjusted the camera's aperture setting to achieve perfect depth of field.",
+      "tr": {
+        "fr": {
+          "word": "ouverture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Öffnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "apertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "apertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abertura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "апертура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فتحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "द्वार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the opening in a camera lens through which light passes"
+  ],
+  "retired": []
+}

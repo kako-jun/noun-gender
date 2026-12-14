@@ -1,0 +1,56 @@
+{
+  "en": "blizzard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A severe snowstorm with high winds and low visibility",
+      "example_en": "The severe blizzard dumped three feet of snow and shut down the city completely.",
+      "tr": {
+        "fr": {
+          "word": "blizzard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schneesturm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ventisca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bufera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nevasca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "буран",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاصفة ثلجية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बर्फीला तूफान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

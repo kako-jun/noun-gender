@@ -1,0 +1,56 @@
+{
+  "en": "anagram",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A word or phrase formed by rearranging the letters of a different word or phrase",
+      "example_en": "The word 'silent' forms a perfect anagram of the word 'listen' using identical letters.",
+      "tr": {
+        "fr": {
+          "word": "anagramme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anagramm",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anagrama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anagramma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anagrama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "анаграмма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جناس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनाग्राम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

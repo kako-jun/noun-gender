@@ -1,0 +1,56 @@
+{
+  "en": "journalism",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The activity or profession of writing for newspapers, magazines, or news broadcasts",
+      "example_en": "Investigative journalism by dedicated reporters successfully exposed widespread corruption within city government.",
+      "tr": {
+        "fr": {
+          "word": "journalisme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Journalismus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "periodismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giornalismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jornalismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "журналистика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صحافة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पत्रकारिता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

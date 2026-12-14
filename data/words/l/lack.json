@@ -1,0 +1,58 @@
+{
+  "en": "lack",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being without or not having enough of something",
+      "example_en": "The severe lack of available water during the extended drought seriously threatened crops throughout the region.",
+      "tr": {
+        "fr": {
+          "word": "manque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mangel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "falta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mancanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "falta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отсутствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "absence or shortage"
+  ],
+  "retired": []
+}

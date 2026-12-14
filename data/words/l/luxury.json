@@ -1,0 +1,58 @@
+{
+  "en": "luxury",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state of great comfort and extravagant living",
+      "example_en": "Modern affordable luxury products and experiences became increasingly accessible to the growing middle class worldwide.",
+      "tr": {
+        "fr": {
+          "word": "luxe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Luxus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lujo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lusso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "luxo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "роскошь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رفاهية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विलास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an inessential but desirable item"
+  ],
+  "retired": []
+}

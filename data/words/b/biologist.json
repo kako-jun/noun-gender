@@ -1,0 +1,56 @@
+{
+  "en": "biologist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An expert in or student of the branch of science concerning living organisms",
+      "example_en": "The marine biologist discovered a completely new species of coral in deep ocean waters.",
+      "tr": {
+        "fr": {
+          "word": "biologiste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Biologe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "biólogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "biologo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "biólogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "биолог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عالم أحياء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जीवविज्ञानी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

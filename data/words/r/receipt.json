@@ -1,0 +1,56 @@
+{
+  "en": "receipt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A written acknowledgment that something has been received, especially payment for goods or services",
+      "example_en": "The store receipt was a written acknowledgment that payment had been received confirming warranty.",
+      "tr": {
+        "fr": {
+          "word": "reçu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Quittung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recibo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricevuta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "recibo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "квитанция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إيصال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रसीद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

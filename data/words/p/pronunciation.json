@@ -1,0 +1,58 @@
+{
+  "en": "pronunciation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The way in which a word is pronounced",
+      "example_en": "The correct pronunciation was the way in which a word was pronounced improving learning.",
+      "tr": {
+        "fr": {
+          "word": "prononciation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aussprache",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pronunciación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pronuncia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pronúncia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "произношение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نطق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उच्चारण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the manner or act of articulating words"
+  ],
+  "retired": []
+}

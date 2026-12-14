@@ -1,0 +1,55 @@
+{
+  "en": "vital",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Essential",
+      "tr": {
+        "fr": {
+          "word": "élément vital",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Notwendigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "elemento esencial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "essenziale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vital",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "необходимость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حيوي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवश्यकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

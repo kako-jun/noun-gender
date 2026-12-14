@@ -1,0 +1,58 @@
+{
+  "en": "racket",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A loud unpleasant noise",
+      "example_en": "The tennis racket required frequent string replacement for optimal performance in competitive matches.",
+      "tr": {
+        "fr": {
+          "word": "raquette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schläger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "raqueta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "racchetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "raquete",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ракетка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مضرب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रैकेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a bat with rounded or oval frame strung with catgut or nylon, used in tennis"
+  ],
+  "retired": []
+}

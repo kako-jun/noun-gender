@@ -1,0 +1,56 @@
+{
+  "en": "grenade",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small bomb designed to be thrown by hand or launched from a rifle",
+      "example_en": "Military training programs included comprehensive instruction on safe grenade handling techniques and proper deployment.",
+      "tr": {
+        "fr": {
+          "word": "grenade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Granate",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "granada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "granata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "granada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "граната",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قنبلة يدوية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हथगोला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

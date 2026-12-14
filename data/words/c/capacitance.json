@@ -1,0 +1,57 @@
+{
+  "en": "capacitance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Ability to store electrical charge",
+      "tr": {
+        "fr": {
+          "word": "capacité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kapazität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "capacitancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "capacità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "capacitância",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "емкость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धारिता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "measure of electrical capacity"
+  ],
+  "retired": []
+}

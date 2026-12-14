@@ -1,0 +1,56 @@
+{
+  "en": "rig",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large piece of equipment or machinery used for a particular purpose, especially in drilling",
+      "example_en": "The offshore drilling rig towered above the ocean waves, extracting petroleum from deep beneath the seabed.",
+      "tr": {
+        "fr": {
+          "word": "plateforme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bohrturm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plataforma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "impianto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "plataforma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "буровая установка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

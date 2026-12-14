@@ -1,0 +1,55 @@
+{
+  "en": "vendor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Seller",
+      "tr": {
+        "fr": {
+          "word": "vendeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verkäufer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vendedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "venditore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vendedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "продавец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بائع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विक्रेता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

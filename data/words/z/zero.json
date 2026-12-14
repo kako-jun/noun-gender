@@ -1,0 +1,55 @@
+{
+  "en": "zero",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Number 0",
+      "tr": {
+        "fr": {
+          "word": "zéro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Null",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "zero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ноль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صفر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शून्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

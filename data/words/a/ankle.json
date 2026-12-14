@@ -1,0 +1,58 @@
+{
+  "en": "ankle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The joint connecting the foot with the leg",
+      "example_en": "The basketball player badly twisted her ankle during the championship game but continued playing.",
+      "tr": {
+        "fr": {
+          "word": "cheville",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knöchel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tobillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "caviglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tornozelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лодыжка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كاحل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टखना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the slender part of the leg between the foot and calf"
+  ],
+  "retired": []
+}

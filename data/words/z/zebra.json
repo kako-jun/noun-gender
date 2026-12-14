@@ -1,0 +1,57 @@
+{
+  "en": "zebra",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Striped African animal",
+      "tr": {
+        "fr": {
+          "word": "zèbre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zebra",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cebra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zebra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "zebra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зебра",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حمار وحشي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ज़ेबरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "black and white horse-like animal"
+  ],
+  "retired": []
+}

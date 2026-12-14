@@ -1,0 +1,56 @@
+{
+  "en": "personnel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The people employed in an organization or engaged in a service or undertaking",
+      "example_en": "The experienced personnel were the people employed in the organization to handle crisis situations.",
+      "tr": {
+        "fr": {
+          "word": "personnel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Personal",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "personal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "personale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pessoal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "персонал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موظفون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कर्मचारी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

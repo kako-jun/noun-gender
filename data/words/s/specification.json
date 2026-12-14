@@ -1,0 +1,58 @@
+{
+  "en": "specification",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of describing or identifying something precisely or of stating a precise requirement",
+      "example_en": "The detailed technical specification outlined all requirements for the engineering project with precision and clarity.",
+      "tr": {
+        "fr": {
+          "word": "spécification",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spezifikation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "especificación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "specifica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "especificação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спецификация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مواصفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विनिर्देश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a detailed description of the design and materials used to make something"
+  ],
+  "retired": []
+}

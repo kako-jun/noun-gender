@@ -1,0 +1,58 @@
+{
+  "en": "indictment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A formal charge or accusation of a serious crime",
+      "example_en": "The grand jury issued an indictment charging the suspect with first-degree murder and conspiracy offenses.",
+      "tr": {
+        "fr": {
+          "word": "acte d'accusation",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anklage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acusación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "atto d'accusa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acusação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обвинительный акт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اتهام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभियोग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an indication that a system or situation is bad"
+  ],
+  "retired": []
+}

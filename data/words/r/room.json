@@ -1,0 +1,58 @@
+{
+  "en": "room",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A space that can be occupied or where something can be done",
+      "example_en": "The sunny room was a space that could be occupied overlooking beautiful garden.",
+      "tr": {
+        "fr": {
+          "word": "pièce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Raum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "habitación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "комната",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غرفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कमरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "opportunity or scope for something to happen"
+  ],
+  "retired": []
+}

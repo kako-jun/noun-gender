@@ -1,0 +1,58 @@
+{
+  "en": "mix",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A combination of different things",
+      "example_en": "The complex spice mix enhanced the traditional recipe flavors perfectly with balanced aromatic ingredients.",
+      "tr": {
+        "fr": {
+          "word": "mélange",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mischung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mezcla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "miscela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mistura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "смесь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مزيج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिश्रण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a version of a recording with specified instruments emphasized"
+  ],
+  "retired": []
+}

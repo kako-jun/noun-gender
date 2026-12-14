@@ -1,0 +1,58 @@
+{
+  "en": "ignition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of setting something on fire or starting to burn",
+      "example_en": "The ignition of the dry wood happened quickly when the match touched the kindling pile.",
+      "tr": {
+        "fr": {
+          "word": "allumage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zündung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ignición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accensione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ignição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зажигание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إشعال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रज्वलन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the mechanism for bringing this about"
+  ],
+  "retired": []
+}

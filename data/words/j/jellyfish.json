@@ -1,0 +1,56 @@
+{
+  "en": "jellyfish",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A free-swimming marine animal with a gelatinous bell-shaped body and trailing tentacles",
+      "example_en": "The colorful jellyfish floated gracefully through the clear ocean currents near the tropical reef.",
+      "tr": {
+        "fr": {
+          "word": "méduse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Qualle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "medusa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "medusa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "água-viva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "медуза",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قنديل بحر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जेलीफिश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

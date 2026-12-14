@@ -1,0 +1,58 @@
+{
+  "en": "hum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A low, steady continuous sound like that of a bee",
+      "example_en": "The persistent hum from the refrigerator motor disturbed light sleepers trying to rest in the adjacent bedroom.",
+      "tr": {
+        "fr": {
+          "word": "bourdonnement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Summen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "zumbido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ronzio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "zumbido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гудение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دندنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गुनगुनाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state of being active and busy"
+  ],
+  "retired": []
+}

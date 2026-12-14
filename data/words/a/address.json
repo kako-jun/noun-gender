@@ -1,0 +1,58 @@
+{
+  "en": "address",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The particulars of the place where someone lives or an organization is situated",
+      "example_en": "Please include your complete mailing address when filling out the registration form carefully.",
+      "tr": {
+        "fr": {
+          "word": "adresse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Adresse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dirección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "indirizzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "endereço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "адрес",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عنوان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal speech delivered to an audience"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "debtor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or institution that owes a sum of money to another party",
+      "example_en": "The reliable debtor maintained excellent payment history throughout years of business transactions.",
+      "tr": {
+        "fr": {
+          "word": "débiteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schuldner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deudor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "debitore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "devedor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "должник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "देनदार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

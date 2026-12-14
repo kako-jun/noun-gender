@@ -1,0 +1,58 @@
+{
+  "en": "gathering",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An assembly or meeting of people brought together for a common purpose",
+      "example_en": "The extended family gathering celebrated three generations of achievements during the annual reunion weekend.",
+      "tr": {
+        "fr": {
+          "word": "rassemblement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Versammlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reunión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "raduno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reunião",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "собрание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اجتماع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सभा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of collecting things"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "intellect",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The faculty of reasoning, knowing, and thinking, as distinct from feeling",
+      "example_en": "Superior intellect enabled breakthrough discoveries in theoretical physics and advanced mathematics research.",
+      "tr": {
+        "fr": {
+          "word": "intellect",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Intellekt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intelecto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intelletto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "intelecto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "интеллект",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बुद्धि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "mental capacity for understanding"
+  ],
+  "retired": []
+}

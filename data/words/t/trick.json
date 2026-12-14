@@ -1,0 +1,55 @@
+{
+  "en": "trick",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Clever act",
+      "tr": {
+        "fr": {
+          "word": "tour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Trick",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "truco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trucco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "truque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "трюк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خدعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चाल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

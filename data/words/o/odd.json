@@ -1,0 +1,59 @@
+{
+  "en": "odd",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Different from what is usual or expected",
+      "example_en": "The mathematical odd numbers follow predictable patterns in number theory.",
+      "tr": {
+        "fr": {
+          "word": "bizarrerie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ungerade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "impar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dispari",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "raridade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нечётное число",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فردي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विषम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "not divisible by two",
+    "an oddity"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "football",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A form of team game played in North America with an oval ball on a field marked out as a gridiron",
+      "example_en": "College football games attracted tens of thousands of enthusiastic fans every Saturday.",
+      "tr": {
+        "fr": {
+          "word": "football américain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Football",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fútbol americano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "football",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "futebol americano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "футбол",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرة القدم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फुटबॉल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "deduction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of subtracting something from a total",
+      "example_en": "The tax deduction reduced the annual financial burden significantly for the family.",
+      "tr": {
+        "fr": {
+          "word": "déduction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abzug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deducción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deduzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dedução",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вычет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خصم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कटौती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the inference of particular instances from a general law"
+  ],
+  "retired": []
+}

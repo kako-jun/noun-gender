@@ -1,0 +1,55 @@
+{
+  "en": "toil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Hard work",
+      "tr": {
+        "fr": {
+          "word": "labeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Plackerei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trabajo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fatica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trabalho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тяжёлый труд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كدح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिश्रम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

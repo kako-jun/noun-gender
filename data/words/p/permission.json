@@ -1,0 +1,56 @@
+{
+  "en": "permission",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Consent or authorization granted by someone in authority to do something",
+      "example_en": "The parental permission granted consent and authorization for the overnight camping trip tomorrow.",
+      "tr": {
+        "fr": {
+          "word": "permission",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erlaubnis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "permiso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "permesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "permissão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разрешение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إذن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुमति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

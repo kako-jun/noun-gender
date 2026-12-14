@@ -1,0 +1,59 @@
+{
+  "en": "spring",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The season after winter and before summer",
+      "example_en": "The natural spring provided clean drinking water to the village for hundreds of years reliably.",
+      "tr": {
+        "fr": {
+          "word": "printemps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Feder",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "manantial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "primavera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "primavera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "родник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ينبوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वसंत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an elastic device that can be pressed or pulled but returns to its former shape",
+    "a place where water wells up from an underground source"
+  ],
+  "retired": []
+}

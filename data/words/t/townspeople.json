@@ -1,0 +1,55 @@
+{
+  "en": "townspeople",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Residents of town",
+      "tr": {
+        "fr": {
+          "word": "habitants",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stadtbewohner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "habitantes",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cittadini",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "habitantes",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "горожане",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سكان البلدة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नगरवासी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

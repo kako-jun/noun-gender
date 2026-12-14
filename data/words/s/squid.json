@@ -1,0 +1,56 @@
+{
+  "en": "squid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An elongated, fast-swimming cephalopod mollusk with eight arms and two long tentacles, typically able to change color",
+      "example_en": "The giant squid remains one of the ocean's most mysterious and rarely observed creatures.",
+      "tr": {
+        "fr": {
+          "word": "calmar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tintenfisch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calamar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calamaro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кальмар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حبار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्क्विड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

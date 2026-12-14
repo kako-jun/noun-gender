@@ -1,0 +1,58 @@
+{
+  "en": "shade",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Comparative darkness and coolness caused by shelter from direct sunlight",
+      "example_en": "The shade from the large oak tree provided relief from the intense summer heat.",
+      "tr": {
+        "fr": {
+          "word": "ombre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schatten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sombra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ombra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sombra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тень",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ظل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छाया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a color variety"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "burn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fire",
+      "tr": {
+        "fr": {
+          "word": "brûlure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brandwunde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "quemadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "incendio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "queimadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ожог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حرق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जलन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

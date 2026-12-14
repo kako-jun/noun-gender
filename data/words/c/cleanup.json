@@ -1,0 +1,55 @@
+{
+  "en": "cleanup",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Act of cleaning up",
+      "tr": {
+        "fr": {
+          "word": "nettoyage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufräumung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "limpieza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pulizia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "faxina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "уборка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنظيف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सफाई अभियान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

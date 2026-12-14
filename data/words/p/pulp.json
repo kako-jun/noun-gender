@@ -1,0 +1,59 @@
+{
+  "en": "pulp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A soft, wet, shapeless mass of material",
+      "example_en": "The orange pulp separated from the juice during the mechanical pressing process at the factory.",
+      "tr": {
+        "fr": {
+          "word": "pulpe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fruchtfleisch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pulpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "polpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "polpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мякоть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गूदा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the soft fleshy part of a fruit",
+    "a soft mass of crushed matter"
+  ],
+  "retired": []
+}

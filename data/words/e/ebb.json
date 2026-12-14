@@ -1,0 +1,58 @@
+{
+  "en": "ebb",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The movement of the tide out to sea",
+      "example_en": "The ebb exposed vast stretches of mudflats and sandy beaches for coastal birds to feed.",
+      "tr": {
+        "fr": {
+          "word": "reflux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ebbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reflujo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riflusso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vazante",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отлив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جزر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भाटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a gradual decline or decrease"
+  ],
+  "retired": []
+}

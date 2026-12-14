@@ -1,0 +1,59 @@
+{
+  "en": "screening",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The showing of a movie or video",
+      "example_en": "The cancer screening was medical testing for disease detecting early stage conditions successfully.",
+      "tr": {
+        "fr": {
+          "word": "dépistage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorführung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "proyección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "proiezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "triagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "просмотр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فحص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जांच",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "testing for disease or other condition",
+    "the evaluation or investigation of something"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "landmine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An explosive device concealed under or on the ground and designed to destroy or disable enemy targets",
+      "example_en": "Expert demining teams carefully detected each buried landmine in the former battlefield using specialized equipment and training.",
+      "tr": {
+        "fr": {
+          "word": "mine terrestre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Landmine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mina terrestre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mina-terrestre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لغم أرضي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बारूदी सुरंग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "ride",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A journey made on horseback, on a bicycle, or in a vehicle",
+      "example_en": "The scenic ride was a journey made in vehicle revealing beautiful mountain landscapes.",
+      "tr": {
+        "fr": {
+          "word": "trajet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fahrt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paseo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "corsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "passeio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поездка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رحلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सवारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a path for riding on horseback"
+  ],
+  "retired": []
+}

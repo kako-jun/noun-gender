@@ -1,0 +1,56 @@
+{
+  "en": "ant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small insect typically having a sting and living in complex social colonies",
+      "example_en": "The tiny ant carried a bread crumb many times larger than its own body.",
+      "tr": {
+        "fr": {
+          "word": "fourmi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ameise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hormiga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "formica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "formiga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "муравей",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نملة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चींटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

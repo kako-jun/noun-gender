@@ -1,0 +1,55 @@
+{
+  "en": "brandy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Alcoholic spirit distilled from wine",
+      "tr": {
+        "fr": {
+          "word": "cognac",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weinbrand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "brandy",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "brandy",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conhaque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бренди",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "براندي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्रांडी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

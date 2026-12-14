@@ -1,0 +1,56 @@
+{
+  "en": "suburb",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An outlying district of a city, especially a residential one",
+      "example_en": "The quiet residential suburb offered good schools and parks for families with young children.",
+      "tr": {
+        "fr": {
+          "word": "banlieue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suburbio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sobborgo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "subúrbio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пригород",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضاحية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपनगर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

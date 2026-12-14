@@ -1,0 +1,58 @@
+{
+  "en": "consignment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A batch of goods sent or delivered to someone",
+      "example_en": "The art consignment arrived at the gallery for professional evaluation and sale.",
+      "tr": {
+        "fr": {
+          "word": "envoi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sendung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "consignación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spedizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "remessa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "партия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شحنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेप",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "items sent to an agent for sale"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "reproach",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The expression of disapproval or disappointment",
+      "example_en": "The gentle reproach was the expression of disapproval correcting child's misbehavior kindly today.",
+      "tr": {
+        "fr": {
+          "word": "reproche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorwurf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reproche",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rimprovero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reprovação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "упрёк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توبيخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निंदा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "criticism for a fault or offense"
+  ],
+  "retired": []
+}

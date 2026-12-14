@@ -1,0 +1,56 @@
+{
+  "en": "subsidy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sum of money granted by the government or a public body to assist an industry or business",
+      "example_en": "The government subsidy helped farmers survive periods of low crop prices and natural disasters.",
+      "tr": {
+        "fr": {
+          "word": "subvention",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Subvention",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "subsidio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sussidio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "subsídio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "субсидия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सब्सिडी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

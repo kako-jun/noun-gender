@@ -1,0 +1,58 @@
+{
+  "en": "badger",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A heavily built omnivorous nocturnal mammal with a gray and black coat",
+      "example_en": "The nocturnal badger dug an extensive network of underground tunnels beneath the meadow.",
+      "tr": {
+        "fr": {
+          "word": "blaireau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dachs",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tejón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tasso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "texugo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "барсук",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غرير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिज्जू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "repeated pestering or harassment"
+  ],
+  "retired": []
+}

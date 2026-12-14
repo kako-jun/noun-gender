@@ -1,0 +1,56 @@
+{
+  "en": "shrub",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A woody plant that is smaller than a tree and has several main stems arising at or near the ground",
+      "example_en": "The flowering shrub in the front yard bloomed beautifully each spring with vibrant colors.",
+      "tr": {
+        "fr": {
+          "word": "arbuste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strauch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arbusto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arbusto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arbusto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кустарник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شجيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झाड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

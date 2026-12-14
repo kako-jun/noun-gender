@@ -1,0 +1,56 @@
+{
+  "en": "baptism",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The Christian religious rite of sprinkling water onto a person's forehead or immersion in water",
+      "example_en": "The infant baptism ceremony welcomed the new baby into the church community.",
+      "tr": {
+        "fr": {
+          "word": "baptême",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Taufe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bautismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "battesimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "batismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крещение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معمودية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बपतिस्मा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "drugstore",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pharmacy or shop where medicinal drugs are sold and sometimes other goods",
+      "example_en": "The neighborhood drugstore provided essential healthcare supplies to community members every day.",
+      "tr": {
+        "fr": {
+          "word": "pharmacie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drogerie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "farmacia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "farmacia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "farmácia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аптека",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيدلية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दवा की दुकान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

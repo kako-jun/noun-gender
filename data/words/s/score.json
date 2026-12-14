@@ -1,0 +1,58 @@
+{
+  "en": "score",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number of points, goals, or runs achieved in a game or competition",
+      "example_en": "The final score was the number of points achieved determining championship victory tonight.",
+      "tr": {
+        "fr": {
+          "word": "score",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Punktzahl",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "puntuación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "punteggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pontuação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "счёт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نتيجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्कोर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a written musical composition"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "powder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fine dry particles produced by grinding, crushing, or disintegration of a solid substance",
+      "example_en": "The baking powder consisted of fine dry particles produced by grinding solid substances together.",
+      "tr": {
+        "fr": {
+          "word": "poudre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pulver",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "polvo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "polvere",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pó",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "порошок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسحوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाउडर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

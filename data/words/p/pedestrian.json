@@ -1,0 +1,56 @@
+{
+  "en": "pedestrian",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person walking along a road or in a developed area rather than traveling by vehicle",
+      "example_en": "The careful pedestrian looked both ways before crossing the busy intersection during rush hour.",
+      "tr": {
+        "fr": {
+          "word": "piéton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fußgänger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "peatón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pedone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pedestre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пешеход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشاة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैदल यात्री",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

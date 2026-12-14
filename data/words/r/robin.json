@@ -1,0 +1,56 @@
+{
+  "en": "robin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small Old World thrush related to the chats, typically having a brown back with red on the breast or other colorful plumage",
+      "example_en": "The North American robin built its sturdy nest in the oak tree branches near the house.",
+      "tr": {
+        "fr": {
+          "word": "rouge-gorge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rotkehlchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "petirrojo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pettirosso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pisco-de-peito-ruivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "малиновка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أبو الحناء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रॉबिन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

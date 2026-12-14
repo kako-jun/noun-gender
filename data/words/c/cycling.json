@@ -1,0 +1,56 @@
+{
+  "en": "cycling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sport or activity of riding a bicycle for recreation, exercise, or competition",
+      "example_en": "Mountain cycling offered challenging outdoor adventure and exercise opportunities for enthusiasts year round.",
+      "tr": {
+        "fr": {
+          "word": "cyclisme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Radfahren",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ciclismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ciclismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ciclismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "велоспорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ركوب دراجات",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साइकिल चलाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

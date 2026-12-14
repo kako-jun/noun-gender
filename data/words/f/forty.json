@@ -1,0 +1,58 @@
+{
+  "en": "forty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of four and ten",
+      "example_en": "The speed limit signs clearly displayed forty miles per hour throughout the residential zone.",
+      "tr": {
+        "fr": {
+          "word": "quarante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vierzig",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuarenta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "quaranta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quarenta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сорок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أربعون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चालीस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "ten more than thirty"
+  ],
+  "retired": []
+}

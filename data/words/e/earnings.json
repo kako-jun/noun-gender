@@ -1,0 +1,55 @@
+{
+  "en": "earnings",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Money obtained from work or investment",
+      "tr": {
+        "fr": {
+          "word": "gains",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verdienst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ganancias",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guadagni",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ganhos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заработок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أرباح",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

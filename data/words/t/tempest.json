@@ -1,0 +1,56 @@
+{
+  "en": "tempest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A violent windy storm",
+      "example_en": "The fierce tempest battered the coastline with hurricane-force winds and torrential rain overnight.",
+      "tr": {
+        "fr": {
+          "word": "tempête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unwetter",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tempestad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tempesta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tormenta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "буря",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاصفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंधी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "assembly",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of people gathered together in one place for a common purpose",
+      "example_en": "The morning school assembly featured an inspiring presentation about environmental conservation and sustainability.",
+      "tr": {
+        "fr": {
+          "word": "assemblée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Versammlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asamblea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assemblea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assembleia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "собрание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جمعية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सभा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of fitting together parts"
+  ],
+  "retired": []
+}

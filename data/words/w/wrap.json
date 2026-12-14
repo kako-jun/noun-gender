@@ -1,0 +1,58 @@
+{
+  "en": "wrap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A covering or packaging material",
+      "example_en": "The plastic wrap preserved the freshness of leftover food stored in the refrigerator overnight.",
+      "tr": {
+        "fr": {
+          "word": "emballage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hülle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "envoltorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "involucro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "embrulho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обёртка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غلاف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an outer garment"
+  ],
+  "retired": []
+}

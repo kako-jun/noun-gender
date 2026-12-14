@@ -1,0 +1,59 @@
+{
+  "en": "gut",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The stomach or belly",
+      "example_en": "Her strong gut instinct warned about the potential danger before any obvious signs appeared.",
+      "tr": {
+        "fr": {
+          "word": "intestin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bauch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intestino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intestino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "intestino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кишка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمعاء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the intestine",
+    "the inner parts or essence of something"
+  ],
+  "retired": []
+}

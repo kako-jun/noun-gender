@@ -1,0 +1,58 @@
+{
+  "en": "dot",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small round mark or spot",
+      "example_en": "A tiny dot marked the treasure location on map for explorers.",
+      "tr": {
+        "fr": {
+          "word": "point",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Punkt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "punto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "punto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ponto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "точка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बिंदु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a symbol used in writing and printing"
+  ],
+  "retired": []
+}

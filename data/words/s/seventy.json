@@ -1,0 +1,58 @@
+{
+  "en": "seventy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of seven and ten",
+      "tr": {
+        "fr": {
+          "word": "soixante-dix",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Siebzig",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "setenta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "settanta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "setenta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "семидесятка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سبعون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सत्तर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "ten more than sixty",
+    "70"
+  ],
+  "retired": []
+}

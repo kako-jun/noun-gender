@@ -1,0 +1,58 @@
+{
+  "en": "need",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Circumstances requiring some course of action",
+      "example_en": "The basic human need for adequate shelter motivated the family's urgent house hunting.",
+      "tr": {
+        "fr": {
+          "word": "besoin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bedürfnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "necesidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bisogno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "necessidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "потребность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حاجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवश्यकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something necessary"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "lily",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A bulbous plant with large trumpet-shaped, typically fragrant flowers on a tall slender stem",
+      "example_en": "The Easter lily symbolizes rebirth and new beginnings in Christian religious tradition and iconography.",
+      "tr": {
+        "fr": {
+          "word": "lys",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lilie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lirio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lírio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лилия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زنبق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुमुदिनी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

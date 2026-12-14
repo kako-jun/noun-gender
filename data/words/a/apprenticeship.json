@@ -1,0 +1,58 @@
+{
+  "en": "apprenticeship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The position of an apprentice",
+      "example_en": "The comprehensive apprenticeship program combines classroom instruction with valuable hands-on practical experience.",
+      "tr": {
+        "fr": {
+          "word": "apprentissage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lehre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aprendizaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "apprendistato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aprendizado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ученичество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدريب مهني",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रशिक्षुता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a period of time working as an apprentice"
+  ],
+  "retired": []
+}

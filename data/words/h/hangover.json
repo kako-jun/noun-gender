@@ -1,0 +1,56 @@
+{
+  "en": "hangover",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A severe headache or other after-effects caused by drinking an excess of alcohol",
+      "example_en": "The severe hangover the next morning taught him a valuable lesson about drinking limits.",
+      "tr": {
+        "fr": {
+          "word": "gueule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kater",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resaca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sbornia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ressaca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "похмелье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صداع خمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हैंगओवर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

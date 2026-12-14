@@ -1,0 +1,56 @@
+{
+  "en": "messenger",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who carries a message or performs an errand",
+      "example_en": "The reliable professional messenger delivered all urgent confidential documents safely to recipients on time.",
+      "tr": {
+        "fr": {
+          "word": "messager",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mensajero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "messaggero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mensageiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "курьер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رسول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संदेशवाहक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

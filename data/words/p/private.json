@@ -1,0 +1,59 @@
+{
+  "en": "private",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Belonging to or for the use of one particular person or group",
+      "example_en": "The private property was belonging to one particular person and not open to public.",
+      "tr": {
+        "fr": {
+          "word": "soldat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gefreiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "soldado raso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "privato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "soldado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рядовой",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جندي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सैनिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "not open to the public",
+    "a soldier of the lowest rank"
+  ],
+  "retired": []
+}

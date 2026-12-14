@@ -1,0 +1,58 @@
+{
+  "en": "resurrection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or fact of rising from the dead or returning to life",
+      "example_en": "The biblical resurrection of Jesus Christ after three days is central to Christian theological beliefs worldwide.",
+      "tr": {
+        "fr": {
+          "word": "résurrection",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Auferstehung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resurrección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risurrezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ressurreição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воскресение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بعث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुनरुत्थान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the revival of something that has been inactive or forgotten"
+  ],
+  "retired": []
+}

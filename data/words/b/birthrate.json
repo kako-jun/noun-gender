@@ -1,0 +1,56 @@
+{
+  "en": "birthrate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number of live births per thousand of population per year",
+      "example_en": "The declining birthrate worries government officials concerned about future economic growth and productivity.",
+      "tr": {
+        "fr": {
+          "word": "taux de natalité",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geburtenrate",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tasa de natalidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tasso di natalità",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "taxa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рождаемость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معدل المواليد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जन्म दर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

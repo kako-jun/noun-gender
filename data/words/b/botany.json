@@ -1,0 +1,55 @@
+{
+  "en": "botany",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Scientific study of plants",
+      "tr": {
+        "fr": {
+          "word": "botanique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Botanik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "botánica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "botanica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "botânica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ботаника",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علم نبات",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वनस्पति विज्ञान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

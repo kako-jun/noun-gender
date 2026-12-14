@@ -1,0 +1,55 @@
+{
+  "en": "cinema",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Movie theater",
+      "tr": {
+        "fr": {
+          "word": "cinéma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kino",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cinema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cinema",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кинотеатр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سينما",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिनेमा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

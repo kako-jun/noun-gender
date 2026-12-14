@@ -1,0 +1,56 @@
+{
+  "en": "strait",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A narrow passage of water connecting two seas or two large areas of water",
+      "example_en": "The narrow strait connecting the two bodies of water creates dangerous currents for navigation.",
+      "tr": {
+        "fr": {
+          "word": "détroit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meerenge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estrecho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "stretto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estreito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пролив",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مضيق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जलडमरूमध्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "slip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of sliding unintentionally for a short distance",
+      "example_en": "The minor slip of the tongue during the speech caused embarrassment but no lasting damage.",
+      "tr": {
+        "fr": {
+          "word": "glissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausrutscher",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desliz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scivolone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deslize",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оплошность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फिसलन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a minor or careless mistake",
+    "a woman's loose-fitting undergarment"
+  ],
+  "retired": []
+}

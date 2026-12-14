@@ -1,0 +1,56 @@
+{
+  "en": "moon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The natural satellite of the earth, visible chiefly at night by reflected light from the sun",
+      "example_en": "The bright full moon illuminated the dark forest path beautifully during the peaceful evening walk.",
+      "tr": {
+        "fr": {
+          "word": "lune",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mond",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "luna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "luna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "луна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चंद्रमा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

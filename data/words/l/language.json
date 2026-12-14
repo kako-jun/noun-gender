@@ -1,0 +1,56 @@
+{
+  "en": "language",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The method of human communication using spoken or written words in a structured way",
+      "example_en": "Learning a foreign language systematically opened wonderful doors to deeper cross-cultural understanding and appreciation.",
+      "tr": {
+        "fr": {
+          "word": "langue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sprache",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "idioma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lingua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "língua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "язык",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لغة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भाषा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

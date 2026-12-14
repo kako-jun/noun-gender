@@ -1,0 +1,59 @@
+{
+  "en": "stand",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An attitude toward a particular issue",
+      "example_en": "The fruit stand on the corner sells fresh local produce to neighborhood residents daily.",
+      "tr": {
+        "fr": {
+          "word": "stand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "postura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "posizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "barraca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стенд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موقف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्टैंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a small stall or booth for the sale of goods",
+    "a structure where people can sit or stand to watch sports or other events"
+  ],
+  "retired": []
+}

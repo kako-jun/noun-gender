@@ -1,0 +1,56 @@
+{
+  "en": "lake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large area of water surrounded by land",
+      "example_en": "The perfectly serene mountain lake reflected the surrounding snow-capped peaks like a giant natural mirror.",
+      "tr": {
+        "fr": {
+          "word": "lac",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "See",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "озеро",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بحيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झील",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

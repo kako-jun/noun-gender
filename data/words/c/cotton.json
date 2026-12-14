@@ -1,0 +1,56 @@
+{
+  "en": "cotton",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A soft white fibrous substance surrounding the seeds of a tropical and subtropical plant, used to make textiles",
+      "example_en": "Organic cotton creates soft and comfortable clothing that is perfect for sensitive skin.",
+      "tr": {
+        "fr": {
+          "word": "coton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Baumwolle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "algodón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cotone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "algodão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хлопок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कपास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

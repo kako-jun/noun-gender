@@ -1,0 +1,58 @@
+{
+  "en": "atmosphere",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The envelope of gases surrounding the earth or another planet",
+      "example_en": "The cozy restaurant's romantic atmosphere makes it perfect for celebrating special occasions and anniversaries.",
+      "tr": {
+        "fr": {
+          "word": "atmosphère",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Atmosphäre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "atmósfera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "atmosfera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atmosfera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "атмосфера",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वातावरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the pervading tone or mood of a place"
+  ],
+  "retired": []
+}

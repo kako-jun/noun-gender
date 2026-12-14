@@ -1,0 +1,56 @@
+{
+  "en": "cook",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who prepares and cooks food as a job or for pleasure",
+      "example_en": "The professional cook prepared delicious gourmet meals for all the wedding guests.",
+      "tr": {
+        "fr": {
+          "word": "cuisinier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Koch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cocinero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cuoco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cozinheiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "повар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طباخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रसोइया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

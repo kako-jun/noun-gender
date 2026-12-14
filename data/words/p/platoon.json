@@ -1,0 +1,56 @@
+{
+  "en": "platoon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A subdivision of a military company, typically commanded by a lieutenant and divided into three sections",
+      "example_en": "The infantry platoon completed advanced combat training exercises in preparation for overseas deployment.",
+      "tr": {
+        "fr": {
+          "word": "peloton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pelotón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "plotone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pelotão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "взвод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فصيلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पलटन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

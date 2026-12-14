@@ -1,0 +1,55 @@
+{
+  "en": "wig",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Artificial hair covering",
+      "tr": {
+        "fr": {
+          "word": "perruque",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Perücke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "peluca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parrucca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peruca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "парик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شعر مستعار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

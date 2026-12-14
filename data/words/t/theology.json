@@ -1,0 +1,58 @@
+{
+  "en": "theology",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The study of the nature of God and religious belief",
+      "example_en": "The study of theology examines religious beliefs, practices, and philosophical questions about divine nature.",
+      "tr": {
+        "fr": {
+          "word": "théologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Theologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "teología",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "teologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "teologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "богословие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لاهوت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धर्मशास्त्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "religious beliefs and theory when systematically developed"
+  ],
+  "retired": []
+}

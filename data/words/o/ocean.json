@@ -1,0 +1,56 @@
+{
+  "en": "ocean",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very large expanse of sea, particularly each of the main areas into which the sea is divided",
+      "example_en": "The vast Atlantic ocean separated two distant continents by thousands of miles.",
+      "tr": {
+        "fr": {
+          "word": "océan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ozean",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "océano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "oceano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oceano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "океан",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محيط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सागर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

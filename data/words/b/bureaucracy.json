@@ -1,0 +1,57 @@
+{
+  "en": "bureaucracy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "System of government by officials",
+      "tr": {
+        "fr": {
+          "word": "bureaucratie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bürokratie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "burocracia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "burocrazia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "burocracia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бюрократия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيروقراطية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नौकरशाही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "excessive red tape and inefficiency"
+  ],
+  "retired": []
+}

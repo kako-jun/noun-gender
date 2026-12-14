@@ -1,0 +1,58 @@
+{
+  "en": "disorder",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A state of confusion or disruption",
+      "example_en": "Anxiety disorder required professional therapeutic treatment and ongoing support from specialists.",
+      "tr": {
+        "fr": {
+          "word": "trouble",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Störung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trastorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disturbo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "distúrbio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расстройство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اضطراب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an illness that disrupts normal physical or mental functions"
+  ],
+  "retired": []
+}

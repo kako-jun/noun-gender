@@ -1,0 +1,55 @@
+{
+  "en": "wrong",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Mistake",
+      "tr": {
+        "fr": {
+          "word": "erreur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fehler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "error",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "errore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "erro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ошибка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خطأ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गलती",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

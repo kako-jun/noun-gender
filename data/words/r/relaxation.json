@@ -1,0 +1,59 @@
+{
+  "en": "relaxation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state of being free from tension and anxiety",
+      "example_en": "The deep relaxation was the state of being free from tension following stressful workweek.",
+      "tr": {
+        "fr": {
+          "word": "relaxation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entspannung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "relajación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rilassamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "relaxamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расслабление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استرخاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विश्राम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "recreation or rest after work",
+    "the loss of tension in part of the body"
+  ],
+  "retired": []
+}

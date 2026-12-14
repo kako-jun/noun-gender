@@ -1,0 +1,56 @@
+{
+  "en": "beaver",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large semiaquatic broad-tailed rodent native to North America and Europe, noted for building dams",
+      "example_en": "The industrious beaver built an impressive dam across the stream using logs and mud.",
+      "tr": {
+        "fr": {
+          "word": "castor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Biber",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "castor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "castoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "castor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бобр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قندس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊदबिलाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

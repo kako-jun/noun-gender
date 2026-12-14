@@ -1,0 +1,59 @@
+{
+  "en": "illumination",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Lighting or light",
+      "example_en": "Medieval manuscript illumination decorated religious texts with intricate gold leaf and colorful designs.",
+      "tr": {
+        "fr": {
+          "word": "illumination",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beleuchtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "iluminación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "illuminazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "iluminação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "освещение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إضاءة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रकाश",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of supplying or brightening with light",
+    "spiritual or intellectual enlightenment"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "race",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A competition between runners, horses, vehicles, or others to see which is fastest over a set course",
+      "example_en": "The marathon race was a competition between runners testing their endurance limits severely.",
+      "tr": {
+        "fr": {
+          "word": "course",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rennen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "carrera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "corrida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гонка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سباق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दौड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

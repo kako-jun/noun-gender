@@ -1,0 +1,58 @@
+{
+  "en": "discord",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Disagreement between people",
+      "example_en": "Family discord required professional mediation intervention and support to resolve conflicts peacefully.",
+      "tr": {
+        "fr": {
+          "word": "discorde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zwietracht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "discordia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "discordia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "discórdia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "разлад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خلاف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कलह",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "lack of harmony between musical notes sounded together"
+  ],
+  "retired": []
+}

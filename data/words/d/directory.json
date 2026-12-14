@@ -1,0 +1,56 @@
+{
+  "en": "directory",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A book listing individuals or organizations alphabetically with contact details",
+      "example_en": "The phone directory contained local business listings and contacts for the area.",
+      "tr": {
+        "fr": {
+          "word": "annuaire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verzeichnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "directorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elenco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "diretório",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "справочник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دليل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निर्देशिका",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

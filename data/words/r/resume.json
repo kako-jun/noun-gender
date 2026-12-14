@@ -1,0 +1,56 @@
+{
+  "en": "resume",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A brief account of one's education, qualifications, and previous work experience, typically sent with a job application",
+      "example_en": "The professional resume highlighted relevant experience and skills for potential employers to review.",
+      "tr": {
+        "fr": {
+          "word": "curriculum vitae",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lebenslauf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "currículum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "curriculum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "currículo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "резюме",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيرة ذاتية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बायोडाटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "clinic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Medical facility",
+      "tr": {
+        "fr": {
+          "word": "clinique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klinik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "clínica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "clinica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "clínica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "клиника",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عيادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्लिनिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

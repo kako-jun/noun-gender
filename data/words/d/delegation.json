@@ -1,0 +1,58 @@
+{
+  "en": "delegation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A body of delegates or representatives",
+      "example_en": "The diplomatic delegation successfully negotiated the important peace treaty between warring nations.",
+      "tr": {
+        "fr": {
+          "word": "délégation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Delegation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "delegación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "delegazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "delegação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "делегация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وفد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिनिधिमंडल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of delegating authority to another person"
+  ],
+  "retired": []
+}

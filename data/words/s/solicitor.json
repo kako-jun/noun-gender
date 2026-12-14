@@ -1,0 +1,56 @@
+{
+  "en": "solicitor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A member of the legal profession qualified to deal with conveyancing, drawing up wills, and other legal matters",
+      "example_en": "The experienced solicitor handled all legal matters related to the property transaction and conveyancing process.",
+      "tr": {
+        "fr": {
+          "word": "avocat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rechtsanwalt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abogado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "avvocato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "advogado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "адвокат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محامٍ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वकील",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

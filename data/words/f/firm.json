@@ -1,0 +1,56 @@
+{
+  "en": "firm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A business concern, especially one involving a partnership of two or more people",
+      "example_en": "The prestigious law firm specialized in complex corporate litigation and international business transactions.",
+      "tr": {
+        "fr": {
+          "word": "entreprise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Firma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "firma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "azienda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "firma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фирма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شركة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फर्म",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "midnight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Twelve o'clock at night",
+      "example_en": "Church bells chimed at midnight announcing the new year celebration throughout the town.",
+      "tr": {
+        "fr": {
+          "word": "minuit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mitternacht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "medianoche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mezzanotte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "meia-noite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "полночь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منتصف الليل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मध्यरात्रि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the middle point of the night",
+    "a very dark black color"
+  ],
+  "retired": []
+}

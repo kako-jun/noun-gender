@@ -1,0 +1,58 @@
+{
+  "en": "shine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A quality of brightness produced when light is reflected on something",
+      "example_en": "The morning shine on the dewdrops created a magical sparkling effect across the lawn.",
+      "tr": {
+        "fr": {
+          "word": "éclat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glanz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "brillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lucentezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "brilho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "блеск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بريق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चमक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of rubbing to make something bright"
+  ],
+  "retired": []
+}

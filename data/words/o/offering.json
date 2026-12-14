@@ -1,0 +1,58 @@
+{
+  "en": "offering",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing offered, especially as a gift or contribution",
+      "example_en": "The religious offering demonstrated deep community faith devotion and commitment to spiritual values.",
+      "tr": {
+        "fr": {
+          "word": "offrande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Opfergabe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ofrenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "offerta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "oferta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приношение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قربان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रसाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something presented for acceptance"
+  ],
+  "retired": []
+}

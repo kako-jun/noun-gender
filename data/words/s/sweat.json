@@ -1,0 +1,56 @@
+{
+  "en": "sweat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Moisture exuded through the pores of the skin, typically in response to heat or exertion",
+      "example_en": "The profuse sweat during the intense workout indicated the high level of physical exertion.",
+      "tr": {
+        "fr": {
+          "word": "sueur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schweiß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sudor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sudore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عرق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पसीना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

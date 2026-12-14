@@ -1,0 +1,58 @@
+{
+  "en": "service",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of helping or doing work for someone",
+      "example_en": "The postal service delivers millions of packages to homes and businesses every single day.",
+      "tr": {
+        "fr": {
+          "word": "service",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dienst",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "servicio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "servizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "serviço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "служба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خدمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सेवा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a system supplying a public need"
+  ],
+  "retired": []
+}

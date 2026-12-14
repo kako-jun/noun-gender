@@ -1,0 +1,58 @@
+{
+  "en": "deluge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A severe flood or overwhelming amount of something",
+      "example_en": "The sudden deluge caused widespread street flooding across town during the storm.",
+      "tr": {
+        "fr": {
+          "word": "déluge",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sintflut",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diluvio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diluvio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dilúvio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "потоп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طوفان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रलय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a heavy fall of rain"
+  ],
+  "retired": []
+}

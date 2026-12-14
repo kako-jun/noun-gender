@@ -1,0 +1,56 @@
+{
+  "en": "spaghetti",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Pasta made in solid strings, between macaroni and vermicelli in thickness",
+      "example_en": "The traditional Italian spaghetti was served with a rich tomato sauce and fresh basil leaves.",
+      "tr": {
+        "fr": {
+          "word": "spaghetti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spaghetti",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espagueti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spaghetti",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espaguete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "спагетти",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سباغيتي",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्पेगेटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

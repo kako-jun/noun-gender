@@ -1,0 +1,58 @@
+{
+  "en": "penalty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A punishment imposed for breaking a law, rule, or contract",
+      "example_en": "The harsh penalty was imposed for breaking the traffic law and speeding recklessly.",
+      "tr": {
+        "fr": {
+          "word": "pénalité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strafe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "penalización",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "penalità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "penalidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наказание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقوبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a disadvantage suffered"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "obedience",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Compliance with an order or law",
+      "example_en": "The child obedience required consistent parental guidance and clear expectations.",
+      "tr": {
+        "fr": {
+          "word": "obéissance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gehorsam",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "obediencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "obbedienza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "obediência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "послушание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طاعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आज्ञाकारिता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the quality of being obedient"
+  ],
+  "retired": []
+}

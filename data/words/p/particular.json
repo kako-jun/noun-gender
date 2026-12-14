@@ -1,0 +1,58 @@
+{
+  "en": "particular",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A detail or specific item of information",
+      "example_en": "Every particular of the contract required careful examination before signing the legal document.",
+      "tr": {
+        "fr": {
+          "word": "détail",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Detail",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "detalle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dettaglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "detalhe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "деталь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تفصيل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विवरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an individual item as distinct from a universal quality"
+  ],
+  "retired": []
+}

@@ -1,0 +1,59 @@
+{
+  "en": "pop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden sharp explosive sound",
+      "example_en": "The champagne cork made a satisfying pop during the celebration of anniversary.",
+      "tr": {
+        "fr": {
+          "word": "pop",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pop",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pop",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pop",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pop",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بوب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पॉप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "modern popular music appealing to young people",
+    "a carbonated soft drink"
+  ],
+  "retired": []
+}

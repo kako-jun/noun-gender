@@ -1,0 +1,58 @@
+{
+  "en": "moment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A very brief period of time",
+      "example_en": "The perfect moment at sunset captured a beautiful photograph that would last forever.",
+      "tr": {
+        "fr": {
+          "word": "moment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Moment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "momento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "momento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "momento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "момент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لحظة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an exact point in time"
+  ],
+  "retired": []
+}

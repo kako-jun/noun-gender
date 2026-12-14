@@ -1,0 +1,56 @@
+{
+  "en": "entertainment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of providing or being provided with amusement or enjoyment",
+      "example_en": "The theme park offered diverse entertainment options for families with young children.",
+      "tr": {
+        "fr": {
+          "word": "divertissement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unterhaltung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "entretenimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intrattenimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "entretenimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "развлечение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترفيه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मनोरंजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

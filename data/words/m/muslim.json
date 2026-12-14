@@ -1,0 +1,58 @@
+{
+  "en": "muslim",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A follower of the religion of Islam",
+      "example_en": "The devout Muslim observes five daily prayers throughout each day as religious obligation.",
+      "tr": {
+        "fr": {
+          "word": "musulman",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Muslim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "musulmán",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "musulmano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "muçulmano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мусульманин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسلم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुसलमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who submits to the will of Allah"
+  ],
+  "retired": []
+}

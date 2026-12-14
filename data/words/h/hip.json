@@ -1,0 +1,58 @@
+{
+  "en": "hip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The projection of the pelvis and upper thigh bone on each side of the body in humans",
+      "example_en": "The broken hip required immediate surgery and extensive physical rehabilitation over several months.",
+      "tr": {
+        "fr": {
+          "word": "hanche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hüfte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cadera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quadril",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бедро",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ورك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कूल्हा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the joint connecting leg to torso"
+  ],
+  "retired": []
+}

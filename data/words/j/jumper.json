@@ -1,0 +1,58 @@
+{
+  "en": "jumper",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A knitted garment typically worn on the upper body",
+      "example_en": "The warm woolen jumper kept her comfortable during the unexpectedly cold evening outdoor concert.",
+      "tr": {
+        "fr": {
+          "word": "pull",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pullover",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jersey",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "maglione",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suéter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свитер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سترة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वेटर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or animal that jumps"
+  ],
+  "retired": []
+}

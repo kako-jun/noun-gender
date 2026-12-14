@@ -1,0 +1,58 @@
+{
+  "en": "ban",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An official or legal prohibition on something",
+      "example_en": "The city council imposed a complete ban on smoking in all public parks and playgrounds.",
+      "tr": {
+        "fr": {
+          "word": "interdiction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbot",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prohibición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "divieto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "proibição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "запрет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حظر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिबंध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal or informal order forbidding something"
+  ],
+  "retired": []
+}

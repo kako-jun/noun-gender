@@ -1,0 +1,59 @@
+{
+  "en": "indian",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Indian",
+      "gloss_en": "A native or inhabitant of India or a person of descent from India",
+      "example_en": "Indian cuisine features diverse spices, herbs, and regional cooking techniques passed through generations.",
+      "tr": {
+        "fr": {
+          "word": "Indien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Inder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "indio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "indiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "indiano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "индиец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هندي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भारतीय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a member of the indigenous peoples of the Americas"
+  ],
+  "retired": []
+}

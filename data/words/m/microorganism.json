@@ -1,0 +1,56 @@
+{
+  "en": "microorganism",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A microscopic organism, especially a bacterium, virus, or fungus, visible only under a microscope",
+      "example_en": "Beneficial microorganism aids digestion in the human intestinal tract by breaking down food particles.",
+      "tr": {
+        "fr": {
+          "word": "micro-organisme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mikroorganismus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "microorganismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "microrganismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "microrganismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "микроорганизм",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كائن دقيق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सूक्ष्मजीव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

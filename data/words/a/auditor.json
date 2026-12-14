@@ -1,0 +1,58 @@
+{
+  "en": "auditor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who conducts an audit",
+      "example_en": "The independent auditor thoroughly examined the organization's financial statements and internal controls.",
+      "tr": {
+        "fr": {
+          "word": "auditeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wirtschaftsprüfer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "auditor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "revisore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "auditor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аудитор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدقق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लेखा परीक्षक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a listener or member of an audience"
+  ],
+  "retired": []
+}

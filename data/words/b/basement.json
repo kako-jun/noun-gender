@@ -1,0 +1,58 @@
+{
+  "en": "basement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The floor of a building partly or entirely below ground level",
+      "example_en": "The finished basement provides additional living space including a recreation room and guest bedroom.",
+      "tr": {
+        "fr": {
+          "word": "sous-sol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Keller",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sótano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "seminterrato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "porão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подвал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبو",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तहखाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the lowest or ground floor"
+  ],
+  "retired": []
+}

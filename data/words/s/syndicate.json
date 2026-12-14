@@ -1,0 +1,58 @@
+{
+  "en": "syndicate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of individuals or organizations combined to promote a common interest",
+      "example_en": "The international crime syndicate controlled illegal operations across multiple countries for decades before arrests.",
+      "tr": {
+        "fr": {
+          "word": "syndicat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Syndikat",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sindicato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sindacato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sindicato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "синдикат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نقابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिंडिकेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a committee of syndics"
+  ],
+  "retired": []
+}

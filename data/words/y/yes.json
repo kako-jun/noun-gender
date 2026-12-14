@@ -1,0 +1,55 @@
+{
+  "en": "yes",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Affirmative answer",
+      "tr": {
+        "fr": {
+          "word": "oui",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ja",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "afirmación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sì",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "утвердительный ответ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نعم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हां",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "plate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flat shallow dish from which food is eaten or served",
+      "example_en": "The china plate was a flat shallow dish from which the gourmet dinner was served.",
+      "tr": {
+        "fr": {
+          "word": "assiette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Teller",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piatto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тарелка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्लेट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thin flat sheet of metal or other material"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "helm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The steering apparatus of a ship",
+      "example_en": "The experienced captain confidently took the helm during the dangerous storm navigation through rough seas.",
+      "tr": {
+        "fr": {
+          "word": "barre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ruder",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "timón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "timone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "leme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "руль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पतवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a position of leadership or control"
+  ],
+  "retired": []
+}

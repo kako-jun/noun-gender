@@ -1,0 +1,57 @@
+{
+  "en": "cakewalk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Very easy task",
+      "tr": {
+        "fr": {
+          "word": "jeu d'enfant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kinderspiel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tarea fácil",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passeggiata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "moleza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пустяк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आसान काम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something accomplished with little effort"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "tuition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Teaching",
+      "tr": {
+        "fr": {
+          "word": "scolarité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Studiengebühr",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "matrícula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "retta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ensino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обучение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رسوم دراسية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिक्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

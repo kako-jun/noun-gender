@@ -1,0 +1,58 @@
+{
+  "en": "sir",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Used as a polite or respectful way of addressing a man, especially one in a position of authority",
+      "example_en": "The knight was addressed as sir by all who recognized his title and noble status.",
+      "tr": {
+        "fr": {
+          "word": "monsieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herr",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "señor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "signore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "senhor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сударь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "महोदय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a title prefixed to the name of a knight or baronet"
+  ],
+  "retired": []
+}

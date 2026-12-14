@@ -1,0 +1,56 @@
+{
+  "en": "insurance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An arrangement by which a company or the state undertakes to provide a guarantee of compensation for specified loss, damage, illness, or death in return for payment of a specified premium",
+      "example_en": "Health insurance protected the family from catastrophic medical expenses during the emergency.",
+      "tr": {
+        "fr": {
+          "word": "assurance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Versicherung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "seguro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assicurazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "seguro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "страхование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تأمين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बीमा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "philosophy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The study of fundamental nature of knowledge, reality, and existence",
+      "example_en": "The ancient philosophy studied the fundamental nature of knowledge and reality and human existence.",
+      "tr": {
+        "fr": {
+          "word": "philosophie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Philosophie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "filosofía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "filosofia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "filosofia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "философия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فلسفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दर्शन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a system of beliefs or values"
+  ],
+  "retired": []
+}

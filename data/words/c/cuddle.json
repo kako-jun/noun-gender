@@ -1,0 +1,58 @@
+{
+  "en": "cuddle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A prolonged hug or embrace expressing affection",
+      "example_en": "A warm cuddle comforted the crying child immediately and gently with love.",
+      "tr": {
+        "fr": {
+          "word": "câlin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Umarmung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abrazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coccola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "abraço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "объятие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عناق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आलिंगन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a close and affectionate hold"
+  ],
+  "retired": []
+}

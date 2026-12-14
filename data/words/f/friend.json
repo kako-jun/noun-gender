@@ -1,0 +1,56 @@
+{
+  "en": "friend",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person whom one knows and with whom one has a bond of mutual affection, typically exclusive of sexual or family relations",
+      "example_en": "A true friend offered unwavering support and encouragement during life's most difficult challenges.",
+      "tr": {
+        "fr": {
+          "word": "ami",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Freund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "amico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amigo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "друг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صديق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोस्त",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

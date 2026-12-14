@@ -1,0 +1,56 @@
+{
+  "en": "passenger",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A traveler on a public or private conveyance other than the driver or crew",
+      "example_en": "The nervous airplane passenger gripped the armrest tightly during severe turbulence.",
+      "tr": {
+        "fr": {
+          "word": "passager",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Passagier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pasajero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "passeggero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "passageiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пассажир",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راكب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "यात्री",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

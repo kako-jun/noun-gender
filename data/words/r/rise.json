@@ -1,0 +1,58 @@
+{
+  "en": "rise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An upward movement",
+      "example_en": "The rapid rise of the hot air balloon thrilled passengers watching the ground disappear below.",
+      "tr": {
+        "fr": {
+          "word": "montée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufstieg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "subida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ascesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "elevação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подъём",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صعود",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उदय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an increase in amount, extent, or degree"
+  ],
+  "retired": []
+}

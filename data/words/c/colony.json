@@ -1,0 +1,58 @@
+{
+  "en": "colony",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Settlement",
+      "tr": {
+        "fr": {
+          "word": "colonie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kolonie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "colonia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colonia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "colônia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "колония",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستعمرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपनिवेश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "territory under foreign control",
+    "group of organisms"
+  ],
+  "retired": []
+}

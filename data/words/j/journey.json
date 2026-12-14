@@ -1,0 +1,56 @@
+{
+  "en": "journey",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of traveling from one place to another, especially over a long distance",
+      "example_en": "The long cross-country journey by train created many unforgettable memories for the entire family.",
+      "tr": {
+        "fr": {
+          "word": "voyage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "viaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "viaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "viagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "путешествие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رحلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "यात्रा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

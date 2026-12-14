@@ -1,0 +1,58 @@
+{
+  "en": "gateway",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An opening that can be closed by a gate",
+      "example_en": "The ancient stone gateway marked the ceremonial entrance to the historic medieval monastery complex.",
+      "tr": {
+        "fr": {
+          "word": "porte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tor",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "puerta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "porta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "portal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ворота",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بوابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रवेश द्वार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an entrance or means of access to something"
+  ],
+  "retired": []
+}

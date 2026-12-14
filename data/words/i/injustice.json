@@ -1,0 +1,58 @@
+{
+  "en": "injustice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Lack of fairness or justice",
+      "example_en": "The injustice in the legal system became evident when innocent people received harsher sentences than guilty offenders.",
+      "tr": {
+        "fr": {
+          "word": "injustice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ungerechtigkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "injusticia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ingiustizia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "injustiça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "несправедливость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ظلم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अन्याय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an unjust act or occurrence"
+  ],
+  "retired": []
+}

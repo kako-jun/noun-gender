@@ -1,0 +1,55 @@
+{
+  "en": "cliff",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Steep rock face",
+      "tr": {
+        "fr": {
+          "word": "falaise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klippe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acantilado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scogliera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "penhasco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "утёс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جرف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चट्टान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

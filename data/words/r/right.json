@@ -1,0 +1,58 @@
+{
+  "en": "right",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A moral or legal entitlement to have or do something",
+      "example_en": "Every citizen has the fundamental right to vote freely in fair and democratic elections nationwide.",
+      "tr": {
+        "fr": {
+          "word": "droit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Recht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "derecho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diritto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "direito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "право",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the side opposite to left"
+  ],
+  "retired": []
+}

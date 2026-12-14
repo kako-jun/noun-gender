@@ -1,0 +1,58 @@
+{
+  "en": "masterpiece",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A work of outstanding artistry, skill, or workmanship",
+      "example_en": "Michelangelo's David represents a Renaissance sculptural masterpiece demonstrating perfect human anatomy and artistry.",
+      "tr": {
+        "fr": {
+          "word": "chef-d'œuvre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meisterwerk",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "obra maestra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "capolavoro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "obra-prima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шедевр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحفة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्कृष्ट कृति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the most excellent or impressive creation"
+  ],
+  "retired": []
+}

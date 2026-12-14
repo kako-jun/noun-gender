@@ -1,0 +1,55 @@
+{
+  "en": "turnip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Root vegetable",
+      "tr": {
+        "fr": {
+          "word": "navet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rübe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nabo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rapa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nabo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "репа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لفت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शलजम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "village",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Small town",
+      "tr": {
+        "fr": {
+          "word": "village",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dorf",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pueblo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "villaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aldeia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "деревня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गांव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

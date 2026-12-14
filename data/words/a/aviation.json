@@ -1,0 +1,58 @@
+{
+  "en": "aviation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The flying or operating of aircraft",
+      "example_en": "Commercial aviation has made international travel affordable and accessible to millions of people worldwide.",
+      "tr": {
+        "fr": {
+          "word": "aviation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Luftfahrt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aviación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aviazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aviação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "авиация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طيران",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विमानन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the aircraft industry"
+  ],
+  "retired": []
+}

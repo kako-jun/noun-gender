@@ -1,0 +1,55 @@
+{
+  "en": "boo",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Exclamation to frighten or disapprove",
+      "tr": {
+        "fr": {
+          "word": "huée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Buh-Ruf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abucheo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fischio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vaia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "возглас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिल्लाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

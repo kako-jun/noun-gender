@@ -1,0 +1,58 @@
+{
+  "en": "prospect",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The possibility or likelihood of some future event occurring",
+      "example_en": "The job prospect was the possibility of future event occurring improving after advanced degree.",
+      "tr": {
+        "fr": {
+          "word": "perspective",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aussicht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "perspectiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prospettiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perspectiva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перспектива",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احتمال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संभावना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a potential customer or client"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "education",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of receiving or giving systematic instruction at a school or university",
+      "example_en": "Quality education opened countless future opportunities for students widely across different fields.",
+      "tr": {
+        "fr": {
+          "word": "éducation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bildung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "educación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "educazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "educação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "образование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعليم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शिक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

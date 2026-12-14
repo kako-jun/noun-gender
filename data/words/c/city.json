@@ -1,0 +1,58 @@
+{
+  "en": "city",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large town",
+      "example_en": "The city with tall buildings housed millions of residents in dense neighborhoods.",
+      "tr": {
+        "fr": {
+          "word": "ville",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stadt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ciudad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "città",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "город",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدينة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शहर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a densely populated urban area with administrative boundaries"
+  ],
+  "retired": []
+}

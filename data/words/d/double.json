@@ -1,0 +1,58 @@
+{
+  "en": "double",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing which is twice as large as usual or composed of two parts",
+      "example_en": "The body double performed dangerous stunt sequences for actors in the film.",
+      "tr": {
+        "fr": {
+          "word": "double",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Doppelgänger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "doble",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "doppio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dobro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "двойник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مضاعف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दोहरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person resembling another"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "straw",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Dried stalks of grain, used especially as fodder or as material for thatching, packing, or weaving",
+      "example_en": "The reusable metal straw replaced disposable plastic ones as part of environmental conservation efforts.",
+      "tr": {
+        "fr": {
+          "word": "paille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stroh",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "paja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "paglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "palha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "солома",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पुआल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thin hollow tube of paper or plastic for sucking drink from a glass"
+  ],
+  "retired": []
+}

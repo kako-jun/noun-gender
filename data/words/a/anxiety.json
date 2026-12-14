@@ -1,0 +1,56 @@
+{
+  "en": "anxiety",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of worry, nervousness, or unease about something with an uncertain outcome",
+      "example_en": "Public speaking causes severe anxiety for many people who fear embarrassment and judgment.",
+      "tr": {
+        "fr": {
+          "word": "anxiété",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Angst",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ansiedad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ansia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ansiedade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тревога",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قلق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिंता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

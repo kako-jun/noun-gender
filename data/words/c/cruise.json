@@ -1,0 +1,56 @@
+{
+  "en": "cruise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A voyage on a ship or boat taken for pleasure, typically calling at several ports",
+      "example_en": "The Caribbean cruise offered a relaxing and enjoyable vacation for the family.",
+      "tr": {
+        "fr": {
+          "word": "croisière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kreuzfahrt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "crucero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "crociera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cruzeiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "круиз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رحلة بحرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "क्रूज़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

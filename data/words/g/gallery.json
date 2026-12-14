@@ -1,0 +1,58 @@
+{
+  "en": "gallery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A room or building for displaying works of art",
+      "example_en": "The modern art gallery showcased contemporary sculpture and paintings from emerging international artists.",
+      "tr": {
+        "fr": {
+          "word": "galerie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Galerie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "galería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "galleria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "galeria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "галерея",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दीर्घा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an upper floor with seating in a theater or church"
+  ],
+  "retired": []
+}

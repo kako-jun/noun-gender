@@ -1,0 +1,58 @@
+{
+  "en": "toss",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A light throw or flip",
+      "example_en": "The coin toss before the championship game determined which team would receive the opening kickoff.",
+      "tr": {
+        "fr": {
+          "word": "lancer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wurf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lanzamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lancio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arremesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бросок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رمية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उछाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of throwing gently"
+  ],
+  "retired": []
+}

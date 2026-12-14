@@ -1,0 +1,58 @@
+{
+  "en": "result",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing that is caused or produced by something else",
+      "example_en": "The test result was a thing caused by something else revealing unexpected medical condition.",
+      "tr": {
+        "fr": {
+          "word": "résultat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ergebnis",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resultado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "risultato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "resultado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "результат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نتيجة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परिणाम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a consequence or outcome of an action or situation"
+  ],
+  "retired": []
+}

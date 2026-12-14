@@ -1,0 +1,56 @@
+{
+  "en": "actress",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A female person whose profession is performing in plays, movies, or television shows",
+      "example_en": "The talented actress delivered a powerful performance that moved the entire audience to tears.",
+      "tr": {
+        "fr": {
+          "word": "actrice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schauspielerin",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "actriz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attrice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atriz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "актриса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممثلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभिनेत्री",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "anchor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A heavy object attached to a rope or chain and used to moor a vessel to the sea bottom",
+      "example_en": "Sailors dropped the heavy anchor into shallow waters near the reef to secure the boat position.",
+      "tr": {
+        "fr": {
+          "word": "ancre",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anker",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ancla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ancora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "âncora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "якорь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرساة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एंकर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

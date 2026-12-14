@@ -1,0 +1,58 @@
+{
+  "en": "store",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A quantity or supply of something kept for use as needed",
+      "example_en": "The general store in the small town sold groceries, hardware, and basic necessities to residents.",
+      "tr": {
+        "fr": {
+          "word": "magasin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geschäft",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tienda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "negozio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "loja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "магазин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متجر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुकान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a retail establishment selling items to the public"
+  ],
+  "retired": []
+}

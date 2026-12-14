@@ -1,0 +1,58 @@
+{
+  "en": "block",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large solid piece of hard material with flat surfaces on each side",
+      "example_en": "The heavy concrete block forms a solid foundation for the new building's structural walls.",
+      "tr": {
+        "fr": {
+          "word": "bloc",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Block",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bloque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "blocco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bloco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "блок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كتلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्लॉक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an obstacle to progress"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "classroom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Learning room",
+      "tr": {
+        "fr": {
+          "word": "salle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klassenzimmer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "класс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فصل دراسي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

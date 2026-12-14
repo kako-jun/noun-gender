@@ -1,0 +1,58 @@
+{
+  "en": "agency",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A business or organization established to provide a particular service",
+      "example_en": "The advertising agency created an innovative marketing campaign that boosted sales significantly nationwide.",
+      "tr": {
+        "fr": {
+          "word": "agence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Agentur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "agencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "agenzia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "agência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "агентство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وكالة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एजेंसी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the capacity of individuals to act independently"
+  ],
+  "retired": []
+}

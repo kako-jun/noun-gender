@@ -1,0 +1,58 @@
+{
+  "en": "pipe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A tube of metal, plastic, or other material used to convey water, gas, or oil",
+      "example_en": "The copper pipe delivered fresh water to residential buildings throughout the urban neighborhood.",
+      "tr": {
+        "fr": {
+          "word": "tuyau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rohr",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tubería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tubo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tubo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "труба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أنبوب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाइप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a wind instrument consisting of tube"
+  ],
+  "retired": []
+}

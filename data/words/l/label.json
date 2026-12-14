@@ -1,0 +1,56 @@
+{
+  "en": "label",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of paper, fabric, or other material attached to an object giving information about it",
+      "example_en": "The ingredient label revealed potential allergens present in the processed food product.",
+      "tr": {
+        "fr": {
+          "word": "étiquette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Etikett",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "etiqueta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "etichetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "etiqueta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "этикетка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملصق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लेबल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

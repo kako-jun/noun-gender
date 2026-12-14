@@ -1,0 +1,58 @@
+{
+  "en": "halt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A temporary or permanent stop in movement or progress",
+      "example_en": "The sudden halt of the vehicle prevented a serious collision at the busy intersection.",
+      "tr": {
+        "fr": {
+          "word": "arrêt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Halt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fermata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "остановка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توقف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विराम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a minor railroad station without permanent buildings"
+  ],
+  "retired": []
+}

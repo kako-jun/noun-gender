@@ -1,0 +1,55 @@
+{
+  "en": "woe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Great sorrow",
+      "tr": {
+        "fr": {
+          "word": "chagrin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kummer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aflicción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dolore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tristeza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "горе",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حزن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दुःख",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

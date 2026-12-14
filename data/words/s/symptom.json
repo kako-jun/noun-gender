@@ -1,0 +1,58 @@
+{
+  "en": "symptom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A physical or mental feature that is regarded as indicating a condition of disease",
+      "example_en": "The persistent cough was the first symptom indicating a possible respiratory infection requiring medical attention.",
+      "tr": {
+        "fr": {
+          "word": "symptôme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Symptom",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "síntoma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sintomo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sintoma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "симптом",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عرض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लक्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an indication of an undesirable situation"
+  ],
+  "retired": []
+}

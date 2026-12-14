@@ -1,0 +1,56 @@
+{
+  "en": "pony",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A horse of a small breed, especially one whose height at the withers is below a certain measurement",
+      "example_en": "The gentle Shetland pony entertained delighted children at the petting zoo during the county fair last summer.",
+      "tr": {
+        "fr": {
+          "word": "poney",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pony",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "poni",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pony",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pônei",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пони",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مهر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टट्टू",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

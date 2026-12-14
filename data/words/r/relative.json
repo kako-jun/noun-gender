@@ -1,0 +1,58 @@
+{
+  "en": "relative",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person connected by blood or marriage",
+      "example_en": "The distant relative was a person connected by blood attending family reunion celebration yesterday.",
+      "tr": {
+        "fr": {
+          "word": "parent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verwandter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pariente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "родственник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قريب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिश्तेदार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something considered in relation to something else"
+  ],
+  "retired": []
+}

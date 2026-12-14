@@ -1,0 +1,58 @@
+{
+  "en": "wade",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of walking through water",
+      "example_en": "The refreshing wade through the cool mountain stream provided welcome relief on the hot summer afternoon.",
+      "tr": {
+        "fr": {
+          "word": "gué",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Waten",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vadeo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "caminhada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "переход",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خوض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पानी में चलना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a passage through shallow water"
+  ],
+  "retired": []
+}

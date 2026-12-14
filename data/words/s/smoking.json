@@ -1,0 +1,56 @@
+{
+  "en": "smoking",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or habit of inhaling and exhaling the smoke of tobacco or a drug",
+      "example_en": "The dangers of cigarette smoking are well-documented through decades of medical research and studies.",
+      "tr": {
+        "fr": {
+          "word": "tabagisme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rauchen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tabaquismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fumo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tabagismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "курение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدخين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धूम्रपान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

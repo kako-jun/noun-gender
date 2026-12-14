@@ -1,0 +1,56 @@
+{
+  "en": "appliance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A device or piece of equipment designed to perform a specific task, especially a domestic one",
+      "example_en": "Every modern kitchen requires essential appliances including a refrigerator, stove, and dishwasher.",
+      "tr": {
+        "fr": {
+          "word": "appareil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gerät",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "electrodoméstico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elettrodomestico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eletrodoméstico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прибор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جهاز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उपकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "purchase",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of buying something",
+      "example_en": "The online purchase was the action of buying something arriving faster than expected delivery.",
+      "tr": {
+        "fr": {
+          "word": "achat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kauf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "compra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "acquisto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "compra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "покупка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شراء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खरीद",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an act of obtaining something in exchange for payment"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "priest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An ordained minister of the Catholic, Orthodox, or Anglican Church authorized to perform sacred rites",
+      "example_en": "The Catholic priest was an ordained minister authorized to perform sacred religious rites today.",
+      "tr": {
+        "fr": {
+          "word": "prêtre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Priester",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sacerdote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sacerdote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sacerdote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "священник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كاهن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पादरी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

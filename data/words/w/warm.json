@@ -1,0 +1,55 @@
+{
+  "en": "warm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Heat",
+      "tr": {
+        "fr": {
+          "word": "chaleur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wärme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "calor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "calore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "calor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тепло",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دفء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गर्मी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "rainbow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An arch of colors visible in sky caused by refraction and dispersion of sun's light by rain or spray",
+      "example_en": "The double rainbow appeared after thunderstorm passed over valley, creating spectacular sight.",
+      "tr": {
+        "fr": {
+          "word": "arc-en-ciel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Regenbogen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arcoíris",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arcobaleno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arco-íris",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "радуга",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قوس قزح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इंद्रधनुष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

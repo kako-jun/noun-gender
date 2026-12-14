@@ -1,0 +1,55 @@
+{
+  "en": "volume",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Amount",
+      "tr": {
+        "fr": {
+          "word": "volume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Band",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "volumen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "volume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "volume",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "объём",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حجم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मात्रा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

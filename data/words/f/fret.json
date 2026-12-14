@@ -1,0 +1,56 @@
+{
+  "en": "fret",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Be constantly worried",
+      "example_en": "The guitar's metal fret produced distinct musical notes when strings were pressed down.",
+      "tr": {
+        "fr": {
+          "word": "frette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "traste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tasto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "traste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "беспокойство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دستان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परेशानी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

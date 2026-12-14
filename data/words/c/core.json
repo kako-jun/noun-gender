@@ -1,0 +1,58 @@
+{
+  "en": "core",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The central or most important part of something",
+      "example_en": "The earth's core contains extremely hot molten iron material at incredible temperatures.",
+      "tr": {
+        "fr": {
+          "word": "noyau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kern",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "núcleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nucleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "núcleo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ядро",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "केंद्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the tough central part of a fruit"
+  ],
+  "retired": []
+}

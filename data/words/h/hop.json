@@ -1,0 +1,59 @@
+{
+  "en": "hop",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A jump on one foot",
+      "example_en": "The rabbit's quick hop carried it safely across the garden path to avoid danger.",
+      "tr": {
+        "fr": {
+          "word": "saut",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hüpfer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "salto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pulo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прыжок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قفزة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उछाल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a short journey, especially by air",
+    "the dried flower cone of the hop plant used in brewing"
+  ],
+  "retired": []
+}

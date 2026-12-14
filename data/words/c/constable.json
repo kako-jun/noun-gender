@@ -1,0 +1,56 @@
+{
+  "en": "constable",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A peace officer with limited policing authority, typically in a specific area",
+      "example_en": "The village constable maintained order and peace in the small rural community.",
+      "tr": {
+        "fr": {
+          "word": "agent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Polizist",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alguacil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "agente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "policial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "констебль",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شرطي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सिपाही",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

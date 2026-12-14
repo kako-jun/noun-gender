@@ -1,0 +1,56 @@
+{
+  "en": "front",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The side or part of an object that presents itself to view or that is normally seen or used first",
+      "example_en": "The building's impressive front featured classical architectural elements and modern design touches.",
+      "tr": {
+        "fr": {
+          "word": "façade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Front",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "frente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fronte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "frente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фасад",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "واجهة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सामने",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

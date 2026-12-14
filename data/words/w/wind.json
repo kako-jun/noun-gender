@@ -1,0 +1,55 @@
+{
+  "en": "wind",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Air movement",
+      "tr": {
+        "fr": {
+          "word": "vent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wind",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "viento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ветер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رياح",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हवा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "rhyme",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A correspondence of sound between words or the endings of words, especially in poetry",
+      "example_en": "Children learn language patterns more easily when teachers use rhyme and repetition in early educational activities.",
+      "tr": {
+        "fr": {
+          "word": "rime",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рифма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قافية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तुकबंदी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

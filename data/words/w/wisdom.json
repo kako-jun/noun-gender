@@ -1,0 +1,55 @@
+{
+  "en": "wisdom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Deep knowledge",
+      "tr": {
+        "fr": {
+          "word": "sagesse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Weisheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sabiduría",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "saggezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sabedoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мудрость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حكمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ज्ञान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

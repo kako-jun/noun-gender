@@ -1,0 +1,56 @@
+{
+  "en": "fund",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sum of money saved or made available for a particular purpose",
+      "example_en": "The scholarship fund helped deserving students afford college tuition and educational expenses annually.",
+      "tr": {
+        "fr": {
+          "word": "fonds",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fonds",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fondo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fondo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fundo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "фонд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صندوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

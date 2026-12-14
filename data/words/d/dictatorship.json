@@ -1,0 +1,58 @@
+{
+  "en": "dictatorship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Government by a dictator with absolute authority",
+      "example_en": "The military dictatorship suppressed freedom of speech completely throughout the entire nation.",
+      "tr": {
+        "fr": {
+          "word": "dictature",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diktatur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dictadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dittatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ditadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "диктатура",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دكتاتورية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तानाशाही",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a country governed by a dictator"
+  ],
+  "retired": []
+}

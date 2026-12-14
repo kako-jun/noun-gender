@@ -1,0 +1,55 @@
+{
+  "en": "tourist",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person traveling for pleasure",
+      "tr": {
+        "fr": {
+          "word": "touriste",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tourist",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "turista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "turista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "turista",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "турист",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سائح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्यटक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

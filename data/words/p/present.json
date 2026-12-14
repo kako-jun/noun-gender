@@ -1,0 +1,58 @@
+{
+  "en": "present",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The period of time now occurring",
+      "example_en": "The present was the period of time now occurring that we must focus on.",
+      "tr": {
+        "fr": {
+          "word": "présent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gegenwart",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "presente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "presente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "presente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "настоящее",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حاضر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वर्तमान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thing given to someone as a gift"
+  ],
+  "retired": []
+}

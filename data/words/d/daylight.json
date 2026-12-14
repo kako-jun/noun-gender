@@ -1,0 +1,58 @@
+{
+  "en": "daylight",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The natural light of day",
+      "example_en": "Natural daylight significantly improved office worker productivity and mood throughout the day.",
+      "tr": {
+        "fr": {
+          "word": "lumière du jour",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tageslicht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "luz del día",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "luce del giorno",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "luz do dia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дневной свет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضوء نهار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दिन का उजाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the period between sunrise and sunset"
+  ],
+  "retired": []
+}

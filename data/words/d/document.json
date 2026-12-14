@@ -1,0 +1,56 @@
+{
+  "en": "document",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of written, printed, or electronic matter providing information or evidence",
+      "example_en": "The legal document required notarized signature verification for validity under state law.",
+      "tr": {
+        "fr": {
+          "word": "document",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dokument",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "documento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "documento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "documento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "документ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وثيقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दस्तावेज़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

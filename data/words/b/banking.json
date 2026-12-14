@@ -1,0 +1,56 @@
+{
+  "en": "banking",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The business conducted or services offered by a bank",
+      "example_en": "Online banking has revolutionized how people manage their finances and pay bills electronically.",
+      "tr": {
+        "fr": {
+          "word": "banque",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bankwesen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "banca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attività bancaria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "setor bancário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "банковское дело",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خدمات مصرفية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बैंकिंग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

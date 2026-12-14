@@ -1,0 +1,58 @@
+{
+  "en": "armament",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Military weapons and equipment",
+      "example_en": "The nation significantly increased military armament spending in response to growing regional security threats.",
+      "tr": {
+        "fr": {
+          "word": "armement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewaffnung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "armamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "armamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "armamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вооружение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تسليح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शस्त्रीकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the process of equipping military forces for war"
+  ],
+  "retired": []
+}

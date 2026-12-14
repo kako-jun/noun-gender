@@ -1,0 +1,58 @@
+{
+  "en": "mischief",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Playful misbehavior or troublemaking, especially in children",
+      "example_en": "Childhood mischief included hiding toys and playing harmless pranks on family members and friends.",
+      "tr": {
+        "fr": {
+          "word": "malice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unfug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "travesura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "birichinata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "travessura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "проказа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شقاوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शरारत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "harm or trouble caused by someone"
+  ],
+  "retired": []
+}

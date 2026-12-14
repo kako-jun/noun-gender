@@ -1,0 +1,55 @@
+{
+  "en": "ceasefire",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Temporary stop in fighting",
+      "tr": {
+        "fr": {
+          "word": "cessez-le-feu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Waffenstillstand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alto el fuego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cessate il fuoco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cessar-fogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прекращение огня",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وقف نار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "युद्धविराम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

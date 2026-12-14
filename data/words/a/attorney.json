@@ -1,0 +1,58 @@
+{
+  "en": "attorney",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person appointed to act for another in business or legal matters",
+      "example_en": "The experienced defense attorney presented compelling evidence that convinced the jury of reasonable doubt.",
+      "tr": {
+        "fr": {
+          "word": "avocat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anwalt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "abogado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "avvocato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "advogado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "адвокат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محامي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वकील",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a lawyer"
+  ],
+  "retired": []
+}

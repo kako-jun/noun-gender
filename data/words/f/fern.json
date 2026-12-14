@@ -1,0 +1,56 @@
+{
+  "en": "fern",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flowerless plant that has feathery or leafy fronds and reproduces by spores released from the undersides of the fronds",
+      "example_en": "The delicate fern thrived in the shaded, moist forest environment with minimal care.",
+      "tr": {
+        "fr": {
+          "word": "fougère",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Farn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "helecho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "felce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "samambaia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "папоротник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرخس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फर्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

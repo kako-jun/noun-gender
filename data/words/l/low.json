@@ -1,0 +1,59 @@
+{
+  "en": "low",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A point or level at a minimum",
+      "example_en": "The emotional low point in her difficult year required strong support from several close friends and family.",
+      "tr": {
+        "fr": {
+          "word": "bas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tief",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mínimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "minimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "baixa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "минимум",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منخفض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निम्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an area of reduced atmospheric pressure",
+    "a period of minimal activity"
+  ],
+  "retired": []
+}

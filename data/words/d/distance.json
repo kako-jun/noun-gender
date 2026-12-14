@@ -1,0 +1,58 @@
+{
+  "en": "distance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The length of space between two points",
+      "example_en": "Physical distance couldn't weaken their strong emotional bonds together over many years.",
+      "tr": {
+        "fr": {
+          "word": "distance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entfernung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "distancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "distanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "distância",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "расстояние",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسافة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दूरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a far-off point or place"
+  ],
+  "retired": []
+}

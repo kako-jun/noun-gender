@@ -1,0 +1,58 @@
+{
+  "en": "nausea",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of sickness with an inclination to vomit",
+      "example_en": "Motion sickness caused severe nausea during the rough boat ride in choppy waters.",
+      "tr": {
+        "fr": {
+          "word": "nausée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Übelkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "náusea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nausea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "náusea",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тошнота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غثيان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मतली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "strong disgust or revulsion"
+  ],
+  "retired": []
+}

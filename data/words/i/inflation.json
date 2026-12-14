@@ -1,0 +1,58 @@
+{
+  "en": "inflation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of inflating something or the condition of being inflated",
+      "example_en": "High inflation rates eroded purchasing power and reduced living standards for consumers.",
+      "tr": {
+        "fr": {
+          "word": "inflation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Inflation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inflación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inflazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inflação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инфляция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تضخم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुद्रास्फीति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a general increase in prices and fall in the purchasing value of money"
+  ],
+  "retired": []
+}

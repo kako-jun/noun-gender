@@ -1,0 +1,58 @@
+{
+  "en": "pretense",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An attempt to make something that is not the case appear true",
+      "example_en": "The false pretense was an attempt to make something not true appear real today.",
+      "tr": {
+        "fr": {
+          "word": "faux-semblant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vortäuschung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pretensión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "finzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pretensão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "притворство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ادعاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बहाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a false display of feelings or intentions"
+  ],
+  "retired": []
+}

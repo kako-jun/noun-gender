@@ -1,0 +1,58 @@
+{
+  "en": "radiation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The emission of energy as electromagnetic waves or moving subatomic particles",
+      "example_en": "Solar radiation provides energy for photosynthesis in plants, supporting life on Earth.",
+      "tr": {
+        "fr": {
+          "word": "radiation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strahlung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "radiación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "radiazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "radiação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "радиация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إشعاع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विकिरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "energy transmitted in wave form"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "housing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Houses and apartments considered collectively",
+      "example_en": "Affordable housing remains a critical issue for many urban communities across the nation.",
+      "tr": {
+        "fr": {
+          "word": "logement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wohnraum",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vivienda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "alloggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "habitação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жильё",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إسكان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

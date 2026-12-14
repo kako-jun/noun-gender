@@ -1,0 +1,56 @@
+{
+  "en": "exception",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or thing that is excluded from a general statement or does not follow a rule",
+      "example_en": "Every grammar rule has at least one notable exception that confuses language learners.",
+      "tr": {
+        "fr": {
+          "word": "exception",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausnahme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "excepción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "eccezione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exceção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "исключение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استثناء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपवाद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

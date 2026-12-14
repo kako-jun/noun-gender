@@ -1,0 +1,56 @@
+{
+  "en": "park",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large public garden or area of land used for recreation",
+      "example_en": "The national park preserved wildlife habitat successfully for future generations.",
+      "tr": {
+        "fr": {
+          "word": "parc",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Park",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "парк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حديقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उद्यान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

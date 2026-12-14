@@ -1,0 +1,55 @@
+{
+  "en": "cheese",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Dairy product",
+      "tr": {
+        "fr": {
+          "word": "fromage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Käse",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "queso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "formaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "queijo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сыр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جبن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पनीर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

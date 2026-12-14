@@ -1,0 +1,55 @@
+{
+  "en": "coach",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Trainer",
+      "tr": {
+        "fr": {
+          "word": "entraîneur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Trainer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "entrenador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "allenatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "treinador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тренер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدرب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

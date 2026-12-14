@@ -1,0 +1,58 @@
+{
+  "en": "membrane",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thin sheet of tissue or layer of cells",
+      "example_en": "The delicate cell membrane carefully controlled substance passage selectively into and out of living cells.",
+      "tr": {
+        "fr": {
+          "word": "membrane",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Membran",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "membrana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "membrana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "membrana",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мембрана",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غشاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झिल्ली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a thin pliable sheet of material"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "athletics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Physical sports and games of any kind",
+      "example_en": "The university's athletics department offers scholarships to talented student athletes in multiple sports.",
+      "tr": {
+        "fr": {
+          "word": "athlétisme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leichtathletik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "atletismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "atletica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atletismo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лёгкая атлетика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ألعاب قوى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एथलेटिक्स",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the sport of competing in track and field events"
+  ],
+  "retired": []
+}

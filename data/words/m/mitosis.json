@@ -1,0 +1,56 @@
+{
+  "en": "mitosis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A type of cell division that results in two daughter cells each having the same number of chromosomes",
+      "example_en": "Cellular mitosis creates two identical daughter cells from one parent cell through chromosome duplication and division processes.",
+      "tr": {
+        "fr": {
+          "word": "mitose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mitose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mitosis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mitosi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mitose",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "митоз",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انقسام خلوي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समसूत्रण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

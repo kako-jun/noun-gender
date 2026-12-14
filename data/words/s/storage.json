@@ -1,0 +1,58 @@
+{
+  "en": "storage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or method of storing something for future use",
+      "example_en": "The climate-controlled storage facility kept valuable items safe from temperature fluctuations and humidity damage.",
+      "tr": {
+        "fr": {
+          "word": "stockage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lagerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "almacenamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deposito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "armazenamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хранение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تخزين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भंडारण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "space available for storing something"
+  ],
+  "retired": []
+}

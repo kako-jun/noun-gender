@@ -1,0 +1,56 @@
+{
+  "en": "subconscious",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of the mind of which one is not fully aware but which influences one's actions and feelings",
+      "example_en": "The human subconscious processes information and influences behavior in ways we don't fully understand consciously.",
+      "tr": {
+        "fr": {
+          "word": "subconscient",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unterbewusstsein",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "subconsciente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "subconscio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "subconsciente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подсознание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لاوعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवचेतन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

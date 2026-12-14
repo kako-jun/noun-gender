@@ -1,0 +1,58 @@
+{
+  "en": "bath",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of washing oneself in a large container of water",
+      "example_en": "A relaxing hot bath with aromatic oils helps relieve muscle tension after strenuous exercise.",
+      "tr": {
+        "fr": {
+          "word": "bain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bad",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "baño",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bagno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "banho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ванна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حمام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्नान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a large container for water in which to wash the body"
+  ],
+  "retired": []
+}

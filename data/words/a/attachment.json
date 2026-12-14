@@ -1,0 +1,58 @@
+{
+  "en": "attachment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An extra part or extension attached to something",
+      "example_en": "The important email attachment contains all the necessary documents for tomorrow's presentation.",
+      "tr": {
+        "fr": {
+          "word": "attachement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anhang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adjunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "allegato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anexo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вложение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرفق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लगाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "affection, fondness, or sympathy for someone"
+  ],
+  "retired": []
+}

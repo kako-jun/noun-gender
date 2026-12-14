@@ -1,0 +1,56 @@
+{
+  "en": "surcharge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An additional charge or payment",
+      "example_en": "The airline surcharge for checked baggage added unexpected costs to the total ticket price.",
+      "tr": {
+        "fr": {
+          "word": "supplément",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zuschlag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recargo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sovrattassa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sobretaxa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доплата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رسم إضافي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिभार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

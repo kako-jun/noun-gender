@@ -1,0 +1,55 @@
+{
+  "en": "vacancy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Empty position",
+      "tr": {
+        "fr": {
+          "word": "poste vacant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vacante",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "posto vacante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vaga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вакансия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شاغر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिक्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

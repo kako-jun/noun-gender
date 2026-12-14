@@ -1,0 +1,56 @@
+{
+  "en": "fraction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A numerical quantity that is not a whole number",
+      "example_en": "Only a small fraction of applicants received acceptance letters to the prestigious university.",
+      "tr": {
+        "fr": {
+          "word": "fraction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bruchteil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fracción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дробь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كسر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भिन्न",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

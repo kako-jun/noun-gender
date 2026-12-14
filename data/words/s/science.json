@@ -1,0 +1,56 @@
+{
+  "en": "science",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The systematic study of the structure and behavior of the physical and natural world through observation and experiment",
+      "example_en": "The modern science was the systematic study of physical world explaining natural phenomena.",
+      "tr": {
+        "fr": {
+          "word": "science",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wissenschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ciencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scienza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ciência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наука",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विज्ञान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

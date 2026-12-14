@@ -1,0 +1,55 @@
+{
+  "en": "cloud",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sky formation",
+      "tr": {
+        "fr": {
+          "word": "nuage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wolke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nube",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nuvola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nuvem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "облако",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سحابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बादल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

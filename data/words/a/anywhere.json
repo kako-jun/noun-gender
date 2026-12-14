@@ -1,0 +1,58 @@
+{
+  "en": "anywhere",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "In or to any place",
+      "example_en": "You can find excellent authentic Italian restaurants almost anywhere in this charming neighborhood.",
+      "tr": {
+        "fr": {
+          "word": "n'importe où",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ort",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cualquier lugar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "luogo qualsiasi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "qualquer lugar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "место",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أي مكان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कहीं भी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "used to indicate a lack of restriction on location"
+  ],
+  "retired": []
+}

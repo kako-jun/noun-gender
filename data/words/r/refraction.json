@@ -1,0 +1,56 @@
+{
+  "en": "refraction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fact or phenomenon of light, radio waves, etc., being deflected in passing obliquely through interface between media",
+      "example_en": "The light refraction was the phenomenon of light being deflected creating rainbow spectrum beautifully.",
+      "tr": {
+        "fr": {
+          "word": "réfraction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brechung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "refracción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rifrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "refração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "преломление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انكسار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपवर्तन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

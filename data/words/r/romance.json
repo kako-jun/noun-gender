@@ -1,0 +1,58 @@
+{
+  "en": "romance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling of excitement and mystery associated with love",
+      "example_en": "The couple experienced the thrilling romance of first love during their enchanting trip to Paris.",
+      "tr": {
+        "fr": {
+          "word": "romance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Romanze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "romance",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "romanzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "romance",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "романтика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رومانسية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रोमांस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a love affair"
+  ],
+  "retired": []
+}

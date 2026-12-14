@@ -1,0 +1,56 @@
+{
+  "en": "seafood",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Edible fish or shellfish from the sea used as food",
+      "example_en": "Fresh seafood from local fishermen was served daily at the coastal restaurant's popular lunchtime buffet menu.",
+      "tr": {
+        "fr": {
+          "word": "fruits de mer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Meeresfrüchte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mariscos",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frutti di mare",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "frutos do mar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "морепродукты",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مأكولات بحرية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समुद्री भोजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

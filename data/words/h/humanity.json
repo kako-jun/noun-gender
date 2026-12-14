@@ -1,0 +1,59 @@
+{
+  "en": "humanity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The human race collectively",
+      "example_en": "Global climate change threatens the survival of all humanity worldwide regardless of location.",
+      "tr": {
+        "fr": {
+          "word": "humanité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Menschheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "humanidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "umanità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "humanidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "человечество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنسانية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मानवता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the quality of being human",
+    "benevolence and compassion"
+  ],
+  "retired": []
+}

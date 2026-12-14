@@ -1,0 +1,55 @@
+{
+  "en": "ecology",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Study of organisms and environment",
+      "tr": {
+        "fr": {
+          "word": "écologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ökologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ecología",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ecologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ecologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экология",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علم بيئة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पारिस्थितिकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

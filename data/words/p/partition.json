@@ -1,0 +1,58 @@
+{
+  "en": "partition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A structure dividing a space into two parts",
+      "example_en": "The office partition created privacy while maintaining an open workspace atmosphere for collaboration.",
+      "tr": {
+        "fr": {
+          "word": "cloison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Trennwand",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tabique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "divisorio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "divisória",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перегородка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قسم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विभाजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of dividing something into parts"
+  ],
+  "retired": []
+}

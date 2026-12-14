@@ -1,0 +1,56 @@
+{
+  "en": "blouse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A woman's upper garment resembling a shirt, typically with a collar and buttons",
+      "example_en": "The silk blouse with pearl buttons looks elegant under a professional business suit jacket.",
+      "tr": {
+        "fr": {
+          "word": "chemisier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bluse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "blusa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "camicetta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "blusa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "блузка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بلوزة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्लाउज",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

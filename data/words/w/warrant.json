@@ -1,0 +1,55 @@
+{
+  "en": "warrant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Legal document",
+      "tr": {
+        "fr": {
+          "word": "mandat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Haftbefehl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "orden",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mandato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mandado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ордер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वारंट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

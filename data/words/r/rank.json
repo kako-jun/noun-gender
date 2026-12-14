@@ -1,0 +1,58 @@
+{
+  "en": "rank",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A position in the hierarchy of an organization, especially the armed forces",
+      "example_en": "The military rank was a position in hierarchy determining command responsibility level assignments.",
+      "tr": {
+        "fr": {
+          "word": "rang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rango",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "grado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "posto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ранг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رتبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रैंक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a line of people or things"
+  ],
+  "retired": []
+}

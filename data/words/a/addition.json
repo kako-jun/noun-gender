@@ -1,0 +1,58 @@
+{
+  "en": "addition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of adding something to something else",
+      "example_en": "The addition of salt to the recipe significantly enhanced the overall flavor of the dish.",
+      "tr": {
+        "fr": {
+          "word": "addition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Addition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aggiunta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "adição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "добавление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إضافة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जोड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing added or joined"
+  ],
+  "retired": []
+}

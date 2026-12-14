@@ -1,0 +1,58 @@
+{
+  "en": "disposition",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person's inherent qualities of mind and character",
+      "example_en": "Her cheerful disposition brightened the workplace atmosphere every day for all colleagues.",
+      "tr": {
+        "fr": {
+          "word": "disposition",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Veranlagung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disposición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "disposizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "disposição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нрав",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مزاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्वभाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an inclination or tendency"
+  ],
+  "retired": []
+}

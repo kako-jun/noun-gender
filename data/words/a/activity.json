@@ -1,0 +1,58 @@
+{
+  "en": "activity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A condition in which things are happening or being done",
+      "example_en": "Swimming is her favorite recreational activity during the hot summer months.",
+      "tr": {
+        "fr": {
+          "word": "activité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aktivität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "actividad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attività",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "atividade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "деятельность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نشاط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गतिविधि",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a specific pursuit in which a person engages"
+  ],
+  "retired": []
+}

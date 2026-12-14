@@ -1,0 +1,55 @@
+{
+  "en": "bond",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Connection",
+      "tr": {
+        "fr": {
+          "word": "lien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verbindung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vínculo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "legame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conexão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "связь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رابطة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बंधन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

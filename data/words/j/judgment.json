@@ -1,0 +1,58 @@
+{
+  "en": "judgment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The ability to make considered decisions or form sensible opinions",
+      "example_en": "The final judgment delivered by the court determined the case outcome once and for all.",
+      "tr": {
+        "fr": {
+          "word": "jugement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Urteil",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "juicio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giudizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "julgamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "решение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حكم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फैसला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a decision of a court"
+  ],
+  "retired": []
+}

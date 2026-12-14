@@ -1,0 +1,58 @@
+{
+  "en": "set",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A collection of distinct objects or things considered as a group",
+      "example_en": "The mathematics teacher introduced students to fundamental concepts of working with different number sets systematically.",
+      "tr": {
+        "fr": {
+          "word": "ensemble",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Satz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "conjunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "set",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conjunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "набор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجموعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a number of things of the same kind"
+  ],
+  "retired": []
+}

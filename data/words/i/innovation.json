@@ -1,0 +1,58 @@
+{
+  "en": "innovation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of innovating",
+      "example_en": "Technological innovation drives economic growth and improves quality of life globally.",
+      "tr": {
+        "fr": {
+          "word": "innovation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Innovation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "innovación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "innovazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inovação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инновация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ابتكار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नवाचार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a new method, idea, or product"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "cleaning",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Process of removing dirt",
+      "tr": {
+        "fr": {
+          "word": "nettoyage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reinigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "limpieza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pulizia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "limpeza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "уборка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنظيف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सफाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

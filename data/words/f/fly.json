@@ -1,0 +1,56 @@
+{
+  "en": "fly",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flying insect of a large order characterized by a single pair of transparent wings and sucking mouthparts",
+      "example_en": "The annoying fly buzzed persistently around the kitchen during the hot summer afternoon.",
+      "tr": {
+        "fr": {
+          "word": "mouche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fliege",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mosca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mosca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mosca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "муха",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذبابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मक्खी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "iris",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The colored circular membrane behind the cornea of the eye surrounding the pupil",
+      "example_en": "The brown iris contains melanin pigments that determine eye color through genetic inheritance patterns.",
+      "tr": {
+        "fr": {
+          "word": "iris",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Iris",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "iris",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "iride",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "íris",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "радужная оболочка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قزحية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आइरिस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a plant with sword-shaped leaves"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "carpet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Rug",
+      "tr": {
+        "fr": {
+          "word": "tapis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Teppich",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "alfombra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tappeto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tapete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ковер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سجادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कालीन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

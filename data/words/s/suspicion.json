@@ -1,0 +1,58 @@
+{
+  "en": "suspicion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feeling or thought that something is possible, likely, or true",
+      "example_en": "The growing suspicion that something was wrong prompted a thorough investigation of the financial records.",
+      "tr": {
+        "fr": {
+          "word": "soupçon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verdacht",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sospecha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sospetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "suspeita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подозрение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संदेह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a feeling or belief that someone is guilty of an illegal or dishonest action"
+  ],
+  "retired": []
+}

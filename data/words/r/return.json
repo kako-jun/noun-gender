@@ -1,0 +1,58 @@
+{
+  "en": "return",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of coming or going back to a place or person",
+      "example_en": "The safe return was an act of coming back relieving worried family members greatly.",
+      "tr": {
+        "fr": {
+          "word": "retour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rückkehr",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "regreso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ritorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "retorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "возвращение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عودة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वापसी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of giving or sending something back"
+  ],
+  "retired": []
+}

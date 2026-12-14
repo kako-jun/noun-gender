@@ -1,0 +1,58 @@
+{
+  "en": "marine",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A member of a body of troops trained to serve on land or sea",
+      "example_en": "The United States Marine completed three overseas deployments successfully during his military service career.",
+      "tr": {
+        "fr": {
+          "word": "marine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Marinesoldat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "marino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "marine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fuzileiro naval",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "морской пехотинец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مشاة البحرية",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाविक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "relating to the sea or shipping"
+  ],
+  "retired": []
+}

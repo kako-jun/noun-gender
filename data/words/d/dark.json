@@ -1,0 +1,57 @@
+{
+  "en": "dark",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The absence of light in a place",
+      "tr": {
+        "fr": {
+          "word": "obscurité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dunkelheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oscuridad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "buio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escuridão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "темнота",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ظلام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंधेरा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a time or period when it is dark outside"
+  ],
+  "retired": []
+}

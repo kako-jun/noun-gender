@@ -1,0 +1,58 @@
+{
+  "en": "team",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of players forming one side in a competitive game or sport",
+      "example_en": "The winning team celebrated their championship victory with an enthusiastic parade through downtown streets.",
+      "tr": {
+        "fr": {
+          "word": "équipe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Team",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "equipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "squadra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "equipe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "команда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فريق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टीम",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a group of people working together"
+  ],
+  "retired": []
+}

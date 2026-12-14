@@ -1,0 +1,55 @@
+{
+  "en": "collateral",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Security pledged for loan repayment",
+      "tr": {
+        "fr": {
+          "word": "garantie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sicherheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "garantía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "garanzia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "garantia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "залог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضمان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संपार्श्विक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

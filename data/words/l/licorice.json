@@ -1,0 +1,56 @@
+{
+  "en": "licorice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sweet black substance made from the root of a European plant, used as a candy and in medicine",
+      "example_en": "Black licorice candy divides people sharply into passionate lovers and strong dislikers with very few neutral opinions.",
+      "tr": {
+        "fr": {
+          "word": "réglisse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lakritze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "regaliz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "liquirizia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alcaçuz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лакрица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عرق السوس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुलेठी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

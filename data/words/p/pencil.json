@@ -1,0 +1,56 @@
+{
+  "en": "pencil",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A writing or drawing instrument consisting of a thin stick of graphite or similar material enclosed in wood or metal",
+      "example_en": "The sharp pencil consisted of graphite enclosed in wood for writing and drawing purposes.",
+      "tr": {
+        "fr": {
+          "word": "crayon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bleistift",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lápiz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "matita",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lápis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "карандаш",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قلم رصاص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेंसिल",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

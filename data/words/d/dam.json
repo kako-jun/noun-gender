@@ -1,0 +1,56 @@
+{
+  "en": "dam",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A barrier constructed across a river to hold back water and form a reservoir",
+      "example_en": "The hydroelectric dam generated renewable clean energy for cities across the region.",
+      "tr": {
+        "fr": {
+          "word": "barrage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Damm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "presa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "barragem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "плотина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बांध",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

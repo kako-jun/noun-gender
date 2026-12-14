@@ -1,0 +1,56 @@
+{
+  "en": "tale",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fictitious or true narrative or story, especially one that is imaginatively recounted",
+      "example_en": "The old folk tale had been passed down orally through generations before being written down.",
+      "tr": {
+        "fr": {
+          "word": "conte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erzählung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cuento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "racconto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сказка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حكاية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कथा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

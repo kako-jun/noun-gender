@@ -1,0 +1,58 @@
+{
+  "en": "cool",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fairly low temperature",
+      "example_en": "The refreshing morning cool provided welcome relief from yesterday's intense summer heat.",
+      "tr": {
+        "fr": {
+          "word": "fraîcheur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kühle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "frescura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fresco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "frescor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прохлада",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "برودة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ठंडक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "calm composure or self-control in difficult situations"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "china",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "China",
+      "gloss_en": "Asian country",
+      "tr": {
+        "fr": {
+          "word": "Chine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "China",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "China",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Cina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "China",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Китай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "الصين",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चीन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

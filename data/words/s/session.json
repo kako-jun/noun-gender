@@ -1,0 +1,58 @@
+{
+  "en": "session",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A meeting of a deliberative or judicial body to conduct its business",
+      "example_en": "The legislative session continued late into the night as lawmakers debated the controversial bill.",
+      "tr": {
+        "fr": {
+          "word": "session",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sitzung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sesión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sessione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sessão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сессия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جلسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a period devoted to a particular activity"
+  ],
+  "retired": []
+}

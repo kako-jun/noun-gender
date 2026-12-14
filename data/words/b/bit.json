@@ -1,0 +1,58 @@
+{
+  "en": "bit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small piece, part, or quantity of something",
+      "example_en": "Even the tiniest bit of encouragement can make an enormous difference in someone's life.",
+      "tr": {
+        "fr": {
+          "word": "morceau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stück",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pedazo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pezzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pedaço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кусочек",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قطعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टुकड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a unit of information in computing"
+  ],
+  "retired": []
+}

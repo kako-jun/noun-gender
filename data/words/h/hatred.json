@@ -1,0 +1,58 @@
+{
+  "en": "hatred",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Intense dislike or ill will toward someone or something",
+      "example_en": "Deep racial hatred poisoned community relations for several generations after the violent conflict.",
+      "tr": {
+        "fr": {
+          "word": "haine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hass",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "odio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "odio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ódio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ненависть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كراهية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घृणा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "extreme aversion or hostility"
+  ],
+  "retired": []
+}

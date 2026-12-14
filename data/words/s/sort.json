@@ -1,0 +1,58 @@
+{
+  "en": "sort",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A category of things or people having some common feature",
+      "example_en": "This rare sort of butterfly is found only in remote tropical rainforest regions.",
+      "tr": {
+        "fr": {
+          "word": "sorte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Art",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сорт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نوع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रकार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a type"
+  ],
+  "retired": []
+}

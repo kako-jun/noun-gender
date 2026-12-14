@@ -1,0 +1,58 @@
+{
+  "en": "evacuation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of evacuating a person or a place",
+      "example_en": "The emergency evacuation saved thousands of lives before the hurricane made landfall.",
+      "tr": {
+        "fr": {
+          "word": "évacuation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Evakuierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "evacuación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "evacuazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "evacuação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "эвакуация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إخلاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निकासी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the removal of persons or things from an endangered area"
+  ],
+  "retired": []
+}

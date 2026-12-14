@@ -1,0 +1,56 @@
+{
+  "en": "reverse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A complete change to an opposite direction, position, or course of action",
+      "example_en": "The sudden reverse in the company's fortunes caught investors completely off guard and surprised industry analysts.",
+      "tr": {
+        "fr": {
+          "word": "revers",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rückseite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reverso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rovescio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reverso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обратная сторона",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عكس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उलटफेर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

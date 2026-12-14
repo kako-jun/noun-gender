@@ -1,0 +1,56 @@
+{
+  "en": "poetry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Literary work in which expression of feelings and ideas is given intensity by attention to diction, rhythm, and imagery",
+      "example_en": "Romantic poetry expressed deep emotions through rhythmic language and vivid imagery.",
+      "tr": {
+        "fr": {
+          "word": "poésie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Poesie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "poesía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "poesia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "poesia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "поэзия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شعر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कविता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

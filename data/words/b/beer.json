@@ -1,0 +1,56 @@
+{
+  "en": "beer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An alcoholic drink made from yeast-fermented malt flavored with hops",
+      "example_en": "The cold craft beer with hoppy flavor was refreshing after working outside in hot weather.",
+      "tr": {
+        "fr": {
+          "word": "bière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bier",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cerveza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "birra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cerveja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пиво",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बीयर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

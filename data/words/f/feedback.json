@@ -1,0 +1,56 @@
+{
+  "en": "feedback",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Information about reactions to a product, a person's performance of a task, etc., used as a basis for improvement",
+      "example_en": "Constructive feedback from the supervisor helped improve work quality and professional skills.",
+      "tr": {
+        "fr": {
+          "word": "retour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rückmeldung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "retroalimentación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "feedback",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "feedback",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обратная связь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملاحظات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिक्रिया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

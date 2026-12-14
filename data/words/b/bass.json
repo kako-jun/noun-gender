@@ -1,0 +1,59 @@
+{
+  "en": "bass",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The lowest adult male singing voice",
+      "example_en": "The deep bass voice of the opera singer resonated powerfully throughout the concert hall.",
+      "tr": {
+        "fr": {
+          "word": "basse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bass",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bajo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "basso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "baixo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "باص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "low-frequency output of a radio or audio system",
+    "a type of fish"
+  ],
+  "retired": []
+}

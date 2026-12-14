@@ -1,0 +1,56 @@
+{
+  "en": "finance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The management of large amounts of money, especially by governments or large companies",
+      "example_en": "Personal finance management requires careful budgeting, saving, and investment planning for future security.",
+      "tr": {
+        "fr": {
+          "word": "finance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Finanzen",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "finanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "finanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "finanças",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "финансы",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مالية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वित्त",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

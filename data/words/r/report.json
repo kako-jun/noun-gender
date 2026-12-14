@@ -1,0 +1,58 @@
+{
+  "en": "report",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An account given of a particular matter after investigation or consideration",
+      "example_en": "The weather report was an account given after investigation predicting afternoon thunderstorms accurately.",
+      "tr": {
+        "fr": {
+          "word": "rapport",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bericht",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "informe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rapporto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "relatório",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отчёт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تقرير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिपोर्ट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a piece of information about an event"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "truce",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Temporary peace",
+      "tr": {
+        "fr": {
+          "word": "trêve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Waffenstillstand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tregua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tregua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trégua",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "перемирие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هدنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "युद्धविराम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

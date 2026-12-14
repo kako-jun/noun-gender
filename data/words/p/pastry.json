@@ -1,0 +1,56 @@
+{
+  "en": "pastry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dough of flour, fat, and water used as a base for baked products",
+      "example_en": "The delicate flaky pastry enclosed sweet fruit filling in layers.",
+      "tr": {
+        "fr": {
+          "word": "pâtisserie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gebäck",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pastelería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pasticceria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "massa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "выпечка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معجنات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेस्ट्री",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

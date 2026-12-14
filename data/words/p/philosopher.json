@@ -1,0 +1,56 @@
+{
+  "en": "philosopher",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person engaged in the study of fundamental questions about existence, knowledge, values, and reality",
+      "example_en": "The Greek philosopher was engaged in studying fundamental questions about existence and knowledge deeply.",
+      "tr": {
+        "fr": {
+          "word": "philosophe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Philosoph",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "filósofo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "filosofo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "filósofo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "философ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فيلسوف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दार्शनिक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

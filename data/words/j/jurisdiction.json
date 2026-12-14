@@ -1,0 +1,58 @@
+{
+  "en": "jurisdiction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The official power to make legal decisions and judgments",
+      "example_en": "The federal court's jurisdiction specifically covered all interstate commerce cases throughout the entire region.",
+      "tr": {
+        "fr": {
+          "word": "juridiction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gerichtsbarkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "jurisdicción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giurisdizione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "jurisdição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "юрисдикция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اختصاص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिकार-क्षेत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the extent of authority"
+  ],
+  "retired": []
+}

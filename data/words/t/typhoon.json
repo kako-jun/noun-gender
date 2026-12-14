@@ -1,0 +1,55 @@
+{
+  "en": "typhoon",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Tropical cyclone",
+      "tr": {
+        "fr": {
+          "word": "typhon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Taifun",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tifón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tifone",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tufão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тайфун",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إعصار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आंधी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

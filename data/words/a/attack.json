@@ -1,0 +1,58 @@
+{
+  "en": "attack",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An aggressive and violent act against a person or place",
+      "example_en": "The surprise military attack caught defending forces completely unprepared and resulted in heavy casualties.",
+      "tr": {
+        "fr": {
+          "word": "attaque",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Angriff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ataque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attacco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ataque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "атака",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هجوم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हमला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sudden occurrence of a disease"
+  ],
+  "retired": []
+}

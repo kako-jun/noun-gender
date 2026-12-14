@@ -1,0 +1,56 @@
+{
+  "en": "professor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A teacher of the highest academic rank in a college or university department",
+      "example_en": "The physics professor was a teacher of highest academic rank in university department.",
+      "tr": {
+        "fr": {
+          "word": "professeur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Professor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "profesor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "professore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "professor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "профессор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أستاذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रोफेसर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

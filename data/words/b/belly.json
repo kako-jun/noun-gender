@@ -1,0 +1,58 @@
+{
+  "en": "belly",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The front part of the human trunk below the ribs, containing the stomach and bowels",
+      "example_en": "His full belly after the enormous Thanksgiving feast made him feel sleepy and content.",
+      "tr": {
+        "fr": {
+          "word": "ventre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bauch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barriga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "barriga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "живот",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पेट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the stomach"
+  ],
+  "retired": []
+}

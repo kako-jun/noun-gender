@@ -1,0 +1,59 @@
+{
+  "en": "spirit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The nonphysical part of a person that is the seat of emotions and character",
+      "example_en": "The indomitable spirit of the team carried them through adversity to ultimate victory and success.",
+      "tr": {
+        "fr": {
+          "word": "esprit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Geist",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "espíritu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "spirito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "espírito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дух",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "روح",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आत्मा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a supernatural being",
+    "strong distilled liquor"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "weed",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Unwanted plant",
+      "tr": {
+        "fr": {
+          "word": "mauvaise herbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unkraut",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "maleza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "erbaccia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "erva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сорняк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عشب ضار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खरपतवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

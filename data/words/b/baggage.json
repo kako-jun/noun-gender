@@ -1,0 +1,58 @@
+{
+  "en": "baggage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Personal belongings packed in suitcases for traveling",
+      "example_en": "The airline lost their baggage during the international flight, causing significant travel inconvenience.",
+      "tr": {
+        "fr": {
+          "word": "bagages",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gepäck",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "equipaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bagaglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bagagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "багаж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمتعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सामान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "past experiences or long-held ideas regarded as burdens"
+  ],
+  "retired": []
+}

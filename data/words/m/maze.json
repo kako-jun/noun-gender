@@ -1,0 +1,56 @@
+{
+  "en": "maze",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A network of paths and hedges designed as a puzzle through which one has to find a way",
+      "example_en": "The elaborate corn maze in the autumn festival challenged visitors to find their way out quickly.",
+      "tr": {
+        "fr": {
+          "word": "labyrinthe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Labyrinth",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "laberinto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "labirinto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "labirinto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лабиринт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متاهة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूलभुलैया",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "victory",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Success in battle",
+      "tr": {
+        "fr": {
+          "word": "victoire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sieg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "victoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vittoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vitória",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "победа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نصر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विजय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

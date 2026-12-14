@@ -1,0 +1,56 @@
+{
+  "en": "sand",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A loose granular substance resulting from erosion of rocks, consisting of small grains of mineral particles",
+      "example_en": "The white sand was a loose granular substance resulting from rock erosion creating beach.",
+      "tr": {
+        "fr": {
+          "word": "sable",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sabbia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "areia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "песок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

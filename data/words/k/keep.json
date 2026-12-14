@@ -1,0 +1,56 @@
+{
+  "en": "keep",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The strongest or central tower of a medieval castle, used as a final refuge during siege",
+      "example_en": "The castle keep provided the final refuge during enemy siege warfare in medieval times.",
+      "tr": {
+        "fr": {
+          "word": "donjon",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bergfried",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "torreón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mastio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "torre de menagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "донжон",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حصن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "किला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

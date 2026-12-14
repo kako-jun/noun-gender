@@ -1,0 +1,56 @@
+{
+  "en": "beard",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A growth of hair on the chin and lower cheeks of a man's face",
+      "example_en": "His thick gray beard required regular trimming and daily grooming to look presentable.",
+      "tr": {
+        "fr": {
+          "word": "barbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bart",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "barba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "barba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "barba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "борода",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لحية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दाढ़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

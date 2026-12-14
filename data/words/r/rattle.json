@@ -1,0 +1,58 @@
+{
+  "en": "rattle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rapid succession of short, sharp, hard sounds",
+      "example_en": "The loud rattle of the engine indicated a serious mechanical problem that needed immediate professional repair attention.",
+      "tr": {
+        "fr": {
+          "word": "hochet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rassel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sonajero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sonaglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "chocalho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "погремушка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خشخشة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खड़खड़ाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a baby's toy consisting of a container with small objects inside"
+  ],
+  "retired": []
+}

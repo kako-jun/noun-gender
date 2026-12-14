@@ -1,0 +1,58 @@
+{
+  "en": "meaning",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "What is meant by a word or concept",
+      "example_en": "The deep philosophical meaning of the ancient text emerged gradually through extremely careful systematic analysis.",
+      "tr": {
+        "fr": {
+          "word": "signification",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bedeutung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "significado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "significato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "significado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "значение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معنى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अर्थ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "implied or explicit significance"
+  ],
+  "retired": []
+}

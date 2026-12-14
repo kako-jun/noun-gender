@@ -1,0 +1,56 @@
+{
+  "en": "armor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The metal coverings formerly worn by soldiers or warriors to protect the body in battle",
+      "example_en": "The knight's heavy medieval armor provided excellent protection during fierce battles but limited mobility.",
+      "tr": {
+        "fr": {
+          "word": "armure",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rüstung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "armadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "armatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "armadura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "броня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "درع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कवच",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

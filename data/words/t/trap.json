@@ -1,0 +1,55 @@
+{
+  "en": "trap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Device for catching",
+      "tr": {
+        "fr": {
+          "word": "piège",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Falle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trampa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trappola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "armadilha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ловушка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فخ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

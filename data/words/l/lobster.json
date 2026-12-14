@@ -1,0 +1,56 @@
+{
+  "en": "lobster",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large marine crustacean with stalked eyes, two large claws, and a segmented body, prized as seafood",
+      "example_en": "The Maine lobster fishing industry supports coastal communities economically through sustainable harvesting practices.",
+      "tr": {
+        "fr": {
+          "word": "homard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hummer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "langosta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aragosta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lagosta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "омар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سرطان البحر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झींगा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

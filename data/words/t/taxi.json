@@ -1,0 +1,56 @@
+{
+  "en": "taxi",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A car licensed to transport passengers in return for payment of a fare",
+      "example_en": "The yellow taxi weaved through heavy traffic delivering passengers to their destinations throughout the city.",
+      "tr": {
+        "fr": {
+          "word": "taxi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Taxi",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "taxi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "taxi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "táxi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "такси",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيارة أجرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टैक्सी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

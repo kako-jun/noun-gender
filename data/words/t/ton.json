@@ -1,0 +1,55 @@
+{
+  "en": "ton",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Unit of weight",
+      "tr": {
+        "fr": {
+          "word": "tonne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tonne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tonelada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tonnellata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tonelada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тонна",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "bloom",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flower, especially one cultivated for its beauty",
+      "example_en": "The beautiful spring bloom transforms the cherry trees into clouds of delicate pink flowers.",
+      "tr": {
+        "fr": {
+          "word": "floraison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Blüte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "flor",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fiore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "flor",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "цветок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "زهرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फूल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the state of flowering or being in flower"
+  ],
+  "retired": []
+}

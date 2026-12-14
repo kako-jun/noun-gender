@@ -1,0 +1,56 @@
+{
+  "en": "instance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An example or single occurrence of something",
+      "example_en": "This instance of misconduct resulted in immediate termination from employment at the company.",
+      "tr": {
+        "fr": {
+          "word": "instance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fall",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "instancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "istanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "instância",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "случай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مثال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उदाहरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

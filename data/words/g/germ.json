@@ -1,0 +1,58 @@
+{
+  "en": "germ",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A microorganism, especially one that causes disease",
+      "example_en": "Proper handwashing with soap effectively eliminates dangerous germ transmission in crowded public spaces.",
+      "tr": {
+        "fr": {
+          "word": "germe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Keim",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "germen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "germe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "germe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "микроб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جرثومة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कीटाणु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the earliest form or stage of something developing"
+  ],
+  "retired": []
+}

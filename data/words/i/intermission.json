@@ -1,0 +1,56 @@
+{
+  "en": "intermission",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pause or break, especially between acts of a theatrical performance or parts of a public event",
+      "example_en": "The theater intermission allowed audiences to stretch, socialize, and refresh themselves before act two.",
+      "tr": {
+        "fr": {
+          "word": "entracte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pause",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "intermedio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "intervallo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "intervalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "антракт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استراحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंतराल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "surf",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The mass or line of foam formed by waves breaking on a seashore or reef",
+      "example_en": "The large ocean surf created perfect conditions for experienced surfers to catch impressive waves.",
+      "tr": {
+        "fr": {
+          "word": "ressac",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brandung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oleaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "surf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ondulação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прибой",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمواج",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लहर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

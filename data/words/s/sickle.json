@@ -1,0 +1,56 @@
+{
+  "en": "sickle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A short-handled farming tool with a semicircular blade, used for cutting grain, lopping, or trimming",
+      "example_en": "The ancient farming sickle was used for harvesting grain crops by hand for centuries.",
+      "tr": {
+        "fr": {
+          "word": "faucille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sichel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hoz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "falce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "foice",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "серп",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منجل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हंसिया",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

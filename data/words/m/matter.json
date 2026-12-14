@@ -1,0 +1,58 @@
+{
+  "en": "matter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Physical substance in general",
+      "example_en": "The extremely serious legal matter required immediate attention and decisive action from senior management.",
+      "tr": {
+        "fr": {
+          "word": "affaire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Angelegenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "questione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "matéria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "материя",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मामला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a subject or situation under consideration"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "prior",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The head of a house or group of houses of certain religious orders",
+      "example_en": "The monastery prior was the head of the religious house who led morning prayers.",
+      "tr": {
+        "fr": {
+          "word": "prieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "priore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "настоятель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رئيس دير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मठाध्यक्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something that came before in time or importance"
+  ],
+  "retired": []
+}

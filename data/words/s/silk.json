@@ -1,0 +1,56 @@
+{
+  "en": "silk",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A fine, strong, soft lustrous fiber produced by silkworms in making cocoons and collected to make thread and fabric",
+      "example_en": "The luxurious silk fabric imported from China was used to create the elegant evening gown.",
+      "tr": {
+        "fr": {
+          "word": "soie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Seide",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "seda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "seta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "seda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шёлк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حرير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रेशम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

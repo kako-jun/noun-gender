@@ -1,0 +1,56 @@
+{
+  "en": "digestion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The process of breaking down food in the body into substances that can be absorbed",
+      "example_en": "Healthy digestion requires proper chewing habits and good food choices every day.",
+      "tr": {
+        "fr": {
+          "word": "digestion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verdauung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "digestión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "digestione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "digestão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пищеварение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هضم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पाचन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

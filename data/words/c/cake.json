@@ -1,0 +1,55 @@
+{
+  "en": "cake",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Dessert",
+      "tr": {
+        "fr": {
+          "word": "gâteau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kuchen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pastel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "torta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "торт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كعكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "केक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

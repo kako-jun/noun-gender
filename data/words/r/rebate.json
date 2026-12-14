@@ -1,0 +1,58 @@
+{
+  "en": "rebate",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A partial refund to someone who has paid too much for something",
+      "example_en": "The manufacturer rebate was a partial refund to someone reducing appliance purchase cost significantly.",
+      "tr": {
+        "fr": {
+          "word": "rabais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rabatt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reembolso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sconto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desconto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "скидка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حسم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "छूट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a deduction or discount on a payment"
+  ],
+  "retired": []
+}

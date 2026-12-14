@@ -1,0 +1,58 @@
+{
+  "en": "infinity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The state or quality of being infinite",
+      "example_en": "The infinity of the universe suggests endless space extending forever beyond all observable stars and galaxies.",
+      "tr": {
+        "fr": {
+          "word": "infinité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Unendlichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "infinito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "infinito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "infinito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бесконечность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لانهاية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनंतता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a number greater than any assignable quantity or countable number"
+  ],
+  "retired": []
+}

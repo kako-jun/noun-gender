@@ -1,113 +1,65 @@
-# データパイプライン仕様（正本）
+# データの流れ（正本の語ファイルと、アプリが読むデータ）
 
-> **データの形を作り直している途中（[Issue #8](https://github.com/kako-jun/noun-gender/issues/8)）**: CSV は新しい形（1語1ファイルの JSON。仕様は [docs/data-model.md](data-model.md)）に置き換わる予定。移行の PR が入るまでは、生きたデータは今までどおり `data/*.csv` で、この文書の規則と手順がそのまま有効。
+noun-gender の正本データは `data/words/` の語ファイル（1語1ファイルの JSON、4,592ファイル）。
+語ファイルの形・書式・検査の規則は [docs/data-model.md](data-model.md) に全部ある。この文書は、語ファイルを直す手順と、語ファイルからアプリまでの今の流れを書く。
 
-noun-gender の全データは `data/` のCSVが唯一の真実の源（Single Source of Truth）。
-本書がスキーマ・言語モデル・作成規律・D1同期手順の正本である。
+## 正本: `data/words/` の語ファイル
 
-**注意: 全CSVは拡張子 .csv だがタブ区切り（TSV）である。**
+- 場所: `data/words/{slug の先頭1文字}/{slug}.json`。例 `data/words/b/bank.json`（data-model.md 2章）。
+- 形の定義: `data/schema/word.schema.json`。JSON Schema で書けない規則は data-model.md 5章。
+- 1語の中に意味（sense）がいくつかあり、訳語と性は意味ごとに持つ。性のある8言語（fr, de, es, it, pt, ru, ar, hi）の訳は訳語と性、見出し訳の2言語（ja, zh）の訳は短い見出し訳だけ（data-model.md 3章）。
+- 訳の確からしさを `status`（`legacy`・`filled`・`reviewed`）で持つ。旧 CSV から移した訳は全部 `legacy`（data-model.md 3.5）。
 
-## ファイルスキーマ
+## 語ファイルを直す手順
 
-### data/words.csv — 英語マスター
+1. 語ファイルを直す（手で直してもよい）。
+2. 正規形に書き直す: `uv run python3 scripts/fmt.py`
+3. 検査する: `uv run --with jsonschema==4.26.0 python3 scripts/validate.py`
+   - エラー（E・D）が1つでもあれば終了コード 1。エラーが無いときだけコミットする。
+   - 警告（W）は一覧が出るだけ。PR 3 の時点の警告は W01 50件・W03 1件・W04 1件・W07 64件（data-model.md 5.4・7.3）。
+4. 語ファイルの削除と名前の変更（slug を変えること）は、手順を決めるまで CI のエラー（D04）になる。意味の id は消さずに `retired` に記録する（data-model.md 3.7）。
 
-| 列 | 内容 |
+データ作業の進め方（意味を分ける・訳を埋める・legacy の訳を確かめる。1回50語ずつ）は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10) で決める。
+
+## コマンド
+
+```bash
+# 語ファイルを正規形に書き直す（--check は書き直さずに一覧を出し、正規形でないファイルがあれば終了コード 1）
+uv run python3 scripts/fmt.py
+uv run python3 scripts/fmt.py --check
+
+# 語ファイルの検査（--strict を付けると警告でも終了コード 1）
+uv run --with jsonschema==4.26.0 python3 scripts/validate.py
+# 変更前と比べる検査 D01〜D04 も（基準のブランチとの merge-base と、作業ツリーを比べる）
+uv run --with jsonschema==4.26.0 python3 scripts/validate.py --base origin/main
+
+# schema・例・文書の突き合わせと、スクリプトのテスト
+uv run --with jsonschema==4.26.0 python3 scripts/check_schema_examples.py
+PYTHONDONTWRITEBYTECODE=1 uv run --with jsonschema==4.26.0 python3 -m unittest discover -s scripts/tests
+```
+
+PR では GitHub Actions（`.github/workflows/data.yml`）が、テスト・schema と例の突き合わせ・例の検査・`--base` 付きの語ファイルの検査・`fmt.py --check` を動かす（data-model.md 5章の冒頭）。
+
+## 語ファイルからアプリまで（今の流れ）
+
+| 段階 | 状態 |
 |---|---|
-| en | 英単語（ピボットキー。全ファイル共通） |
-| meaning_en | 英語の意味定義 |
-| example_en | 英語の例文 |
+| 正本 | `data/words/` の語ファイル（PR 3 から） |
+| アプリが読むデータ | Cloudflare D1。PR 3 の前に旧 CSV から入れた中身のまま |
+| 語ファイル → アプリ | まだつながっていない。PR 4 で語ファイルから検索・一覧・クイズ用の索引を作り（data-model.md 8章）、PR 5 でアプリが索引を読むようにする |
+| D1 と KV | PR 7 で外すかどうかを kako-jun が決める（data-model.md 9章） |
 
-- 4,592語 + ヘッダー1行
-- `en` のアルファベット順（大文字小文字無視、英数字以外の記号は無視して比較）
-- 英語がピボット＝すべての翻訳の原文
+### PR 3 から PR 5 までの間に使えないもの
 
-### data/translations_{lang}.csv — 言語別翻訳（10ファイル）
+- 語ファイルを直しても、アプリの画面には出ない。アプリは D1 を読んでいて、D1 の中身は PR 3 の前のまま。
+- D1 を入れ直すことはできない。D1 の同期のスクリプト `scripts/sync_to_d1.py`・`scripts/d1_sync_all.sh`・`scripts/d1_reset.sh`・`scripts/d1_schema.sql` は旧 CSV を読むもので、旧 CSV は PR 3 で消した。
+  - `d1_sync_all.sh` と `d1_reset.sh` は D1 の中身を消してから CSV を読むので、旧 CSV が1つでも無ければ D1 に触る前に止める。`sync_to_d1.py` も旧 CSV が無ければ止める。
+  - 4つのファイルは、PR 7 で D1 を外すかどうかが決まるまで消さずに残す。
 
-lang = fr, de, es, it, pt, ru, ar, hi, ja, zh
+## 旧 CSV（PR 3 で消したもの）
 
-| 列 | 内容 |
-|---|---|
-| en | 英単語（words.csv と同一の行集合・同一順序） |
-| translation | 対象言語での訳語（性別あり8言語のみ） |
-| gender | 文法性（性別あり8言語のみ） |
-| meaning_translation | meaning_en の翻訳（全10言語） |
+PR 3 までの正本は `data/` のタブ区切りの CSV（`words.csv`・`translations_{lang}.csv`・`example_translations.csv`・`memory_tricks_creation.csv`）だった。
 
-### data/example_translations.csv — 例文翻訳（縦持ち）
-
-| 列 | 内容 |
-|---|---|
-| en | 英単語 |
-| lang | 言語コード（10言語） |
-| example_translation | example_en の翻訳 |
-
-- 全 (en × 10言語) の組がちょうど1行ずつ存在する（10 × 4,592 = 45,920行）。未翻訳は空欄
-
-### data/memory_tricks_creation.csv — 記憶術作成ワークシート
-
-列: `en, meaning_en, target_lang, translation, gender, ui_lang, trick_text_en, trick_text_translated, status`
-
-`status=ready` の行だけが D1 の memory_tricks テーブルに同期される。
-
-## 二層言語モデル
-
-| 層 | 言語 | 持つデータ |
-|---|---|---|
-| 性別あり言語（8） | fr, de, es, it, pt, ru, ar, hi | translation + gender + meaning_translation |
-| 表示専用言語（2） | ja, zh | meaning_translation のみ。**translation と gender は常に空** |
-
-意味翻訳・例文翻訳は10言語すべて、訳語と文法性は8言語のみ。
-
-### gender の値
-
-- 全8言語: `m` / `f`
-- de, ru のみ追加で: `n`（中性）、`pl`（複数形のみの名詞 = plurale tantum。例: de "Kosten", ru "ворота"）
-
-## コンテンツ規則
-
-1. **meaning_en は複数語義を `; ` で区切ってよい。ただし名詞の語義を必ず左端に置く**
-2. **example_en と全言語の meaning_translation / example_translation は左端（名詞）の語義だけから作る**
-3. 翻訳は英語からの忠実・直訳寄り。meaning_en のセミコロン構造は翻訳でも保持する
-4. 循環定義の禁止: meaning_en に見出し語そのものを含めない
-5. meaning_en は20文字以上
-
-## パイプライン工程（順序）
-
-1. スケルトン追加 — words.csv と全10 translations ファイルに en 行を挿入（順序維持）
-2. meaning_en 生成
-3. example_en 生成
-4. meaning_translation 翻訳 ×10言語
-5. translation + gender 付与 ×8言語
-6. example_translation 翻訳 ×10言語
-
-## バッチ規律
-
-- **1工程あたり100語以下のバッチ**で進める（大量一括はやらない）
-- **コミット前に必ず検証ゲートを通す**:
-  ```bash
-  uv run python3 scripts/validate.py
-  ```
-  exit 0（PASS）のみコミット可。FAILは構造破壊、WARNは品質・未充填の情報
-- **列の全消去→再充填はしない**。修正はインプレースで行単位に移行する
-- Python の実行は常に `uv run python3`
-
-## D1 同期手順
-
-1. `uv run python3 scripts/validate.py` が PASS であることを確認
-2. 全削除→全挿入の同期を実行:
-   ```bash
-   ./scripts/d1_sync_all.sh
-   ```
-   （内部で `sync_to_d1.py` を呼ぶ。DB名 noun-gender-db、`wrangler d1 execute --remote --file` を500行ずつバッチ実行）
-3. 事前確認だけしたい場合: `uv run python3 scripts/sync_to_d1.py --dry-run`
-4. スキーマ変更時のみ `./scripts/d1_reset.sh`（scripts/d1_schema.sql を再適用）
-
-### CSV → D1 テーブル対応
-
-| CSV | D1テーブル |
-|---|---|
-| words.csv (en) | words_en |
-| words.csv (example_en) | examples |
-| translations_{8言語}.csv | words_{lang} |
-| words.csv + 全10 meaning_translation | word_meanings（11言語列） |
-| example_translations.csv | example_translations（キーは example_en 本文） |
-| memory_tricks_creation.csv (status=ready) | memory_tricks |
+- 旧 CSV は git の履歴に残っている。PR 3 の基準のコミット `bd080d1` の `data/` にある（例 `git show bd080d1:data/words.csv`）。
+- 旧 CSV から語ファイルへの移し方（残したもの・捨てたもの）は data-model.md 7章。移行のスクリプト `scripts/migrate_from_csv.py` は、移行の記録としてテストと一緒に残してある。
+- 旧 CSV の規則（列・性の値・作成の手順・D1 との対応）を書いたこの文書の前の版は、`git show bd080d1:docs/data-pipeline.md` で読める。

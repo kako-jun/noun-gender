@@ -1,0 +1,55 @@
+{
+  "en": "vintage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Wine year",
+      "tr": {
+        "fr": {
+          "word": "millésime",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jahrgang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cosecha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "annata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "safra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "урожай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शराब का वर्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

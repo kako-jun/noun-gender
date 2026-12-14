@@ -1,0 +1,56 @@
+{
+  "en": "gossip",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Casual or idle conversation about other people's private affairs, often including rumors or unverified information",
+      "example_en": "The office gossip spread quickly through email chains and water cooler conversations every day.",
+      "tr": {
+        "fr": {
+          "word": "commérage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klatsch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "chisme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pettegolezzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fofoca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сплетня",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نميمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गपशप",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

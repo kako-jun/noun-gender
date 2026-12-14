@@ -1,0 +1,59 @@
+{
+  "en": "kinship",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Blood relationship between individuals",
+      "example_en": "Tribal kinship systems determine social roles, responsibilities, and inheritance patterns within communities.",
+      "tr": {
+        "fr": {
+          "word": "parenté",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verwandtschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parentesco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parentela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parentesco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "родство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قرابة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रिश्तेदारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "family connection",
+    "a feeling of being close or related to others"
+  ],
+  "retired": []
+}

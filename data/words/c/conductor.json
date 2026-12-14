@@ -1,0 +1,55 @@
+{
+  "en": "conductor",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Orchestra leader",
+      "tr": {
+        "fr": {
+          "word": "chef",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dirigent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "director",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "direttore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "maestro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дирижёр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قائد أوركسترا",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कंडक्टर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

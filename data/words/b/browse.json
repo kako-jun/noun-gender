@@ -1,0 +1,58 @@
+{
+  "en": "browse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A casual look or examination",
+      "example_en": "The leisurely browse through the bookstore revealed several interesting titles worth purchasing today.",
+      "tr": {
+        "fr": {
+          "word": "parcours",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stöbern",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ojeada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sfogliata",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "navegação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "просмотр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تصفح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ब्राउज़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "leisurely survey of items"
+  ],
+  "retired": []
+}

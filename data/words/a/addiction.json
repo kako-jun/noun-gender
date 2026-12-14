@@ -1,0 +1,56 @@
+{
+  "en": "addiction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fact or condition of being dependent on a particular substance, thing, or activity",
+      "example_en": "Overcoming addiction to painkillers required months of intensive therapy and strong family support.",
+      "tr": {
+        "fr": {
+          "word": "dépendance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sucht",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "adicción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dipendenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vício",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зависимость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إدمان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यसन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

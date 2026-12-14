@@ -1,0 +1,58 @@
+{
+  "en": "couch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long upholstered piece of furniture for several people to sit on",
+      "example_en": "The leather couch provided comfortable seating in the living room for guests.",
+      "tr": {
+        "fr": {
+          "word": "canapé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Couch",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sofá",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "divano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sofá",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "диван",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أريكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सोफा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a sofa"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "dominion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sovereignty or control over a territory",
+      "example_en": "British dominion extended across multiple continents historically during empire at its peak.",
+      "tr": {
+        "fr": {
+          "word": "domination",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herrschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dominio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dominio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "domínio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "владение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيادة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अधिराज्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the territory of a sovereign or government"
+  ],
+  "retired": []
+}

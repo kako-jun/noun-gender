@@ -1,0 +1,58 @@
+{
+  "en": "grove",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small wood or other group of trees",
+      "example_en": "The peaceful grove of oak trees provided welcome shade for families enjoying summer picnics on warm sunny afternoons.",
+      "tr": {
+        "fr": {
+          "word": "bosquet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arboleda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "boschetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bosque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "роща",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بستان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुंज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an orchard of fruit trees"
+  ],
+  "retired": []
+}

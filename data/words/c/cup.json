@@ -1,0 +1,56 @@
+{
+  "en": "cup",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small bowl-shaped container for drinking from, typically with a handle",
+      "example_en": "The championship cup celebrated the team's outstanding victory during the season finale.",
+      "tr": {
+        "fr": {
+          "word": "coupe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tasse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "copa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tazza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "xícara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чашка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كأس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कप",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

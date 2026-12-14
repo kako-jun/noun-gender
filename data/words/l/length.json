@@ -1,0 +1,58 @@
+{
+  "en": "length",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The measurement or extent of something from end to end",
+      "example_en": "The epic film's total length exceeded three full hours of continuous runtime without any intermission.",
+      "tr": {
+        "fr": {
+          "word": "longueur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Länge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "longitud",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lunghezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "comprimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "длина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طول",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लंबाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the greater of two or the greatest of three dimensions"
+  ],
+  "retired": []
+}

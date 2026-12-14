@@ -1,0 +1,58 @@
+{
+  "en": "nomination",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of nominating or state of being nominated",
+      "example_en": "The presidential nomination launched an intensive campaign season across the country.",
+      "tr": {
+        "fr": {
+          "word": "nomination",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nominierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nominación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "nomina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nomeação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "номинация",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ترشيح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नामांकन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a formal suggestion of someone for a position"
+  ],
+  "retired": []
+}

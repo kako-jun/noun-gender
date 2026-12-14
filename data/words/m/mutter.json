@@ -1,0 +1,56 @@
+{
+  "en": "mutter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A barely audible utterance, especially a dissatisfied or irritated one",
+      "example_en": "An angry mutter under his breath expressed dissatisfaction and frustration without risking direct confrontation with authority.",
+      "tr": {
+        "fr": {
+          "word": "marmonnement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Murmeln",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "murmullo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "borbottio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "murmúrio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бормотание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمتمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बड़बड़ाहट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

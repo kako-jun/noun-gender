@@ -1,0 +1,59 @@
+{
+  "en": "inside",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The inner side or surface of a thing",
+      "example_en": "The inside of the antique jewelry box featured intricate carvings and a hidden compartment for storing valuable items.",
+      "tr": {
+        "fr": {
+          "word": "intérieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Innenseite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "interior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "interno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "interior",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "внутренность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "داخل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंदर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the inner part",
+    "the interior"
+  ],
+  "retired": []
+}

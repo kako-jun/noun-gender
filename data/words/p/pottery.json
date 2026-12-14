@@ -1,0 +1,58 @@
+{
+  "en": "pottery",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Pots, dishes, and other articles made of fired clay",
+      "example_en": "Ancient pottery revealed cultural practices of early civilizations through decorative patterns and forms.",
+      "tr": {
+        "fr": {
+          "word": "poterie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Töpferei",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cerámica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ceramica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cerâmica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "керамика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فخار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिट्टी के बर्तन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the craft or activity of making such articles"
+  ],
+  "retired": []
+}

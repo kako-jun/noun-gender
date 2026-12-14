@@ -1,0 +1,55 @@
+{
+  "en": "want",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Desire",
+      "tr": {
+        "fr": {
+          "word": "désir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wunsch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deseo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "desiderio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "желание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رغبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इच्छा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "lavender",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small aromatic evergreen shrub with narrow leaves and bluish-purple flowers",
+      "example_en": "The fragrant purple lavender plants filled the entire cottage garden with their distinctly soothing and calming scent.",
+      "tr": {
+        "fr": {
+          "word": "lavande",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lavendel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lavanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lavanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "alfazema",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лаванда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خزامى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लैवेंडर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

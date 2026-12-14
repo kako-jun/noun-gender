@@ -1,0 +1,56 @@
+{
+  "en": "handkerchief",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A square piece of cloth or paper used for wiping the nose or face or as a decorative accessory",
+      "example_en": "The embroidered handkerchief was her grandmother's precious gift passed down through three generations.",
+      "tr": {
+        "fr": {
+          "word": "mouchoir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Taschentuch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pañuelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fazzoletto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lenço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "носовой платок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منديل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रूमाल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

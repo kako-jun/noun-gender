@@ -1,0 +1,58 @@
+{
+  "en": "reason",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A cause, explanation, or justification for an action or event",
+      "example_en": "The valid reason was a cause for action explaining the unexpected absence from work.",
+      "tr": {
+        "fr": {
+          "word": "raison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grund",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "razón",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ragione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "razão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "причина",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سبب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कारण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the power of the mind to think logically"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "billion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of a thousand and a million",
+      "example_en": "The technology company's valuation exceeded one billion dollars after successful initial public offering.",
+      "tr": {
+        "fr": {
+          "word": "milliard",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Milliarde",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mil millones",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "miliardo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bilhão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "миллиард",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مليار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अरब",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one thousand million"
+  ],
+  "retired": []
+}

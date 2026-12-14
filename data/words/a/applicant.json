@@ -1,0 +1,56 @@
+{
+  "en": "applicant",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who makes a formal application for something, especially a job or educational place",
+      "example_en": "The highly qualified applicant impressed the interview panel with exceptional credentials and relevant experience.",
+      "tr": {
+        "fr": {
+          "word": "candidat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewerber",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "solicitante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "candidato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "candidato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заявитель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "متقدم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवेदक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

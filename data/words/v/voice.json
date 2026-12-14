@@ -1,0 +1,55 @@
+{
+  "en": "voice",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sound",
+      "tr": {
+        "fr": {
+          "word": "voix",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stimme",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "voz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "voce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "voz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "голос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صوت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवाज़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

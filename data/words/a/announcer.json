@@ -1,0 +1,56 @@
+{
+  "en": "announcer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who announces something, especially someone who introduces programs on radio or television",
+      "example_en": "The enthusiastic sports announcer's commentary made the exciting baseball game even more thrilling.",
+      "tr": {
+        "fr": {
+          "word": "annonceur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ansager",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "locutor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "annunciatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "locutor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "диктор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مذيع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उद्घोषक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

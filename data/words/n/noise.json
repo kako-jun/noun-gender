@@ -1,0 +1,58 @@
+{
+  "en": "noise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Sound, especially loud or unpleasant sound",
+      "example_en": "The constant construction noise disrupted the peaceful neighborhood mornings throughout the week.",
+      "tr": {
+        "fr": {
+          "word": "bruit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lärm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ruido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rumore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ruído",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шум",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضوضاء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शोर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "irregular fluctuations accompanying a signal"
+  ],
+  "retired": []
+}

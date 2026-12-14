@@ -1,0 +1,56 @@
+{
+  "en": "escort",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person, vehicle, or group accompanying another for protection or as a mark of rank",
+      "example_en": "The diplomatic escort ensured the ambassador's safe passage through the volatile region.",
+      "tr": {
+        "fr": {
+          "word": "escorte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Begleitung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escolta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scorta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escolta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сопровождение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرافق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुरक्षक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "compass",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Navigation instrument showing direction",
+      "tr": {
+        "fr": {
+          "word": "boussole",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kompass",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "brújula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bussola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bússola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "компас",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بوصلة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दिशासूचक यंत्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

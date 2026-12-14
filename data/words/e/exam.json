@@ -1,0 +1,56 @@
+{
+  "en": "exam",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A formal test of a person's knowledge or proficiency in a subject or skill",
+      "example_en": "The comprehensive final exam covered all material taught throughout the entire semester.",
+      "tr": {
+        "fr": {
+          "word": "examen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prüfung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "examen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "экзамен",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "امتحان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "परीक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "duckling",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A young duck",
+      "example_en": "The fluffy duckling followed mother duck everywhere obediently always throughout the day.",
+      "tr": {
+        "fr": {
+          "word": "caneton",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entenküken",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "patito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anatroccolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "patinho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "утенок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بطة صغيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बत्तख का बच्चा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the offspring of a duck before reaching full maturity"
+  ],
+  "retired": []
+}

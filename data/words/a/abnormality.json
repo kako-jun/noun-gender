@@ -1,0 +1,56 @@
+{
+  "en": "abnormality",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A feature or quality that deviates from what is normal or expected",
+      "example_en": "The medical scan detected a small abnormality that required further investigation.",
+      "tr": {
+        "fr": {
+          "word": "anomalie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abnormalität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "anormalidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "anomalia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "anormalidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аномалия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شذوذ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "असामान्यता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

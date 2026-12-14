@@ -1,7 +1,7 @@
 # データの検査（docs/data-model.md 5章）。
-# CSV（PR 3 まで正本）の検査、検査スクリプトのテスト、schema と例の突き合わせ、語ファイルの検査と整形の確認を毎回動かす。
+# 検査スクリプトのテスト、schema と例の突き合わせ、語ファイル（data/words/。正本）の検査と整形の確認を毎回動かす。
 # PR では語ファイルの検査を --base 付きで1回だけ動かし、E・W に加えて変更前との比較（D01〜D04）もする。
-# data/words/ が無くても語ファイルの検査は動かす（PR 3 の前は 0 件で通り、data/words/ ごと消した PR は D04 で落ちる）。
+# data/words/ が無くても語ファイルの検査は動かす（data/words/ ごと消した PR は D04 で落ちる）。
 # Python と jsonschema の版を固定する（NFC・E12・W04 は unicodedata の版で、invalid/expected.tsv は jsonschema の
 # エラーの出し方で変わりうるため）。
 name: data
@@ -49,9 +49,6 @@ jobs:
           sys.exit(sys.version_info[:2] != (3, 13) or m.version('jsonschema') != '4.26.0')"
           && uv run python3 -c "import sys; print(sys.version); sys.exit(sys.version_info[:2] != (3, 13))"
 
-      - name: CSV の検査
-        run: uv run python3 scripts/validate.py
-
       - name: 検査スクリプトのテスト
         run: uv run --with jsonschema==4.26.0 python3 -m unittest discover -s scripts/tests -v
 
@@ -59,19 +56,19 @@ jobs:
         run: uv run --with jsonschema==4.26.0 python3 scripts/check_schema_examples.py
 
       - name: 例の語ファイルの検査
-        run: uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py data/schema/examples/*.json
+        run: uv run --with jsonschema==4.26.0 python3 scripts/validate.py data/schema/examples/*.json
 
       # PR では次の --base の検査が同じ E・W も確かめるので、ここは push だけ
       - name: 語ファイルの検査
         if: github.event_name != 'pull_request'
-        run: uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py
+        run: uv run --with jsonschema==4.26.0 python3 scripts/validate.py
 
       # data/words/ が無い・消えた PR でも必ず動かす（消えた語ファイルは D04）
       - name: 語ファイルの検査と変更前との比較（D01〜D04）
         if: github.event_name == 'pull_request'
         env:
           BASE_REF: ${{ github.base_ref }}
-        run: uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py --base "origin/$BASE_REF"
+        run: uv run --with jsonschema==4.26.0 python3 scripts/validate.py --base "origin/$BASE_REF"
 
       - name: 語ファイルの正規形の確認
         run: uv run python3 scripts/fmt.py --check

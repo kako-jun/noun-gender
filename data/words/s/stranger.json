@@ -1,0 +1,56 @@
+{
+  "en": "stranger",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person whom one does not know or with whom one is not familiar",
+      "example_en": "The kind stranger helped carry groceries when she saw the elderly woman struggling with bags.",
+      "tr": {
+        "fr": {
+          "word": "étranger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fremder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "desconocido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "estraneo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estranho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "незнакомец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غريب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अजनबी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

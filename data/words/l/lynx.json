@@ -1,0 +1,56 @@
+{
+  "en": "lynx",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A wild cat with yellowish-brown fur, tufted ears, and a short tail",
+      "example_en": "The extremely elusive lynx silently prowled the dense northern forest hunting rabbits and other small prey.",
+      "tr": {
+        "fr": {
+          "word": "lynx",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Luchs",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lince",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lince",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lince",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рысь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وشق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लिंक्स",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

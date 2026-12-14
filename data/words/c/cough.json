@@ -1,0 +1,56 @@
+{
+  "en": "cough",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sudden expulsion of air from the lungs with a sharp sound to clear the breathing passages",
+      "example_en": "The persistent cough interrupted the important business meeting repeatedly throughout the afternoon.",
+      "tr": {
+        "fr": {
+          "word": "toux",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Husten",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tos",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tosse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tosse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кашель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سعال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खांसी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

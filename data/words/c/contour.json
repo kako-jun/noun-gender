@@ -1,0 +1,58 @@
+{
+  "en": "contour",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The outline of a figure or shape",
+      "example_en": "The mountain contour on the map indicated very steep and challenging hiking terrain.",
+      "tr": {
+        "fr": {
+          "word": "contour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kontur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contorno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "контур",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समोच्च",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a line on a map joining points of equal elevation"
+  ],
+  "retired": []
+}

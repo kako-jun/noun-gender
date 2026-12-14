@@ -1,0 +1,59 @@
+{
+  "en": "reservation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of reserving something",
+      "example_en": "The dinner reservation was the action of reserving something securing popular restaurant table tonight.",
+      "tr": {
+        "fr": {
+          "word": "réservation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reservierung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reserva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prenotazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reserva",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бронирование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حجز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आरक्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an arrangement whereby something is reserved",
+    "an area of land set aside for specific use"
+  ],
+  "retired": []
+}

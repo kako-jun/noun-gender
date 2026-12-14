@@ -1,0 +1,55 @@
+{
+  "en": "tool",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Instrument",
+      "tr": {
+        "fr": {
+          "word": "outil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Werkzeug",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "herramienta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attrezzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ferramenta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "инструмент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أداة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "औजार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

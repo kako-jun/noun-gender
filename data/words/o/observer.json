@@ -1,0 +1,58 @@
+{
+  "en": "observer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who watches or notices something",
+      "example_en": "The trained observer documented wildlife migration patterns throughout the season.",
+      "tr": {
+        "fr": {
+          "word": "observateur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beobachter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "observador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "osservatore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "observador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "наблюдатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مراقب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पर्यवेक्षक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person who attends a meeting to listen"
+  ],
+  "retired": []
+}

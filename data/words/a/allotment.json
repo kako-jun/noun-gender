@@ -1,0 +1,58 @@
+{
+  "en": "allotment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A portion of something allocated to someone",
+      "example_en": "His vegetable allotment produces enough fresh produce to feed the entire family all summer long.",
+      "tr": {
+        "fr": {
+          "word": "parcelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zuteilung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parcela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assegnazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lote",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "надел",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حصة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूखंड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a plot of land rented for growing vegetables or flowers"
+  ],
+  "retired": []
+}

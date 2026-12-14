@@ -1,0 +1,58 @@
+{
+  "en": "ridge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long narrow hilltop, mountain range, or watershed",
+      "example_en": "The hikers followed the narrow ridge for several hours before reaching the summit of the mountain.",
+      "tr": {
+        "fr": {
+          "word": "crête",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Grat",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cresta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cresta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crista",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хребет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سلسلة جبلية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चोटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a raised strip of arable land"
+  ],
+  "retired": []
+}

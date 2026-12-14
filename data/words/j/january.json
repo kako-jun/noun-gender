@@ -1,0 +1,57 @@
+{
+  "en": "january",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "January",
+      "gloss_en": "The first month of the year in the Gregorian calendar, consisting of thirty-one days",
+      "example_en": "The cold January weather in the northern states required heavy winter clothing daily.",
+      "tr": {
+        "fr": {
+          "word": "janvier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Januar",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "enero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gennaio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "janeiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "январь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يناير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जनवरी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

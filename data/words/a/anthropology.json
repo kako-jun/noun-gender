@@ -1,0 +1,58 @@
+{
+  "en": "anthropology",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The study of human societies and cultures and their development",
+      "example_en": "Her doctoral research in anthropology focused on traditional kinship systems in remote indigenous societies.",
+      "tr": {
+        "fr": {
+          "word": "anthropologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anthropologie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "antropología",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "antropologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "antropologia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "антропология",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "علم إنسان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मानवशास्त्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the study of human biological and physiological characteristics"
+  ],
+  "retired": []
+}

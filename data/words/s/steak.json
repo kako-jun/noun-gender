@@ -1,0 +1,56 @@
+{
+  "en": "steak",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A slice of meat cut from the fleshy part of a beef carcass or other animal",
+      "example_en": "The perfectly grilled ribeye steak was cooked to medium-rare and seasoned simply with salt.",
+      "tr": {
+        "fr": {
+          "word": "steak",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Steak",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bistec",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bistecca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "bife",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "стейк",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شريحة لحم",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्टेक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

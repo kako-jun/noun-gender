@@ -1,0 +1,58 @@
+{
+  "en": "sentiment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A view of or attitude toward a situation or event",
+      "example_en": "The prevailing sentiment among voters favored increased government spending on public education and infrastructure projects.",
+      "tr": {
+        "fr": {
+          "word": "sentiment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gefühl",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sentimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sentimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sentimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чувство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شعور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भावना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an opinion"
+  ],
+  "retired": []
+}

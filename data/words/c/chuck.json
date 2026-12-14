@@ -1,0 +1,57 @@
+{
+  "en": "chuck",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Gentle tap under chin",
+      "tr": {
+        "fr": {
+          "word": "tape",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klapps",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "golpecito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "colpetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tapinha",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "похлопывание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ربت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "थपकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "device holding workpiece in lathe"
+  ],
+  "retired": []
+}

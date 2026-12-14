@@ -1,0 +1,56 @@
+{
+  "en": "massage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The rubbing and kneading of muscles and joints of the body with the hands to relieve tension or pain",
+      "example_en": "Therapeutic massage reduced chronic back pain significantly through manipulation of muscles and soft tissues.",
+      "tr": {
+        "fr": {
+          "word": "massage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Massage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "masaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "massaggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "massagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "массаж",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدليك",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मालिश",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

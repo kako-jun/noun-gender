@@ -1,0 +1,56 @@
+{
+  "en": "lance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A long weapon with a wooden shaft and a pointed steel head, used by a horseman in charging",
+      "example_en": "The medieval knight charged forward courageously with his long lance pointed directly at enemy shields during battle.",
+      "tr": {
+        "fr": {
+          "word": "lance",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lanze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "lanza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lancia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "копьё",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رمح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

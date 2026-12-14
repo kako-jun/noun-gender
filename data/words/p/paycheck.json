@@ -1,0 +1,56 @@
+{
+  "en": "paycheck",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A check for salary or wages made out to an employee",
+      "example_en": "The weekly paycheck covered all essential living costs and bills monthly.",
+      "tr": {
+        "fr": {
+          "word": "chèque de paie",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gehaltsscheck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cheque de pago",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "busta paga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contracheque",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зарплатный чек",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شيك راتب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तनख्वाह",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "thirty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of three and ten",
+      "example_en": "The temperature reached thirty degrees celsius making it uncomfortably hot for outdoor activities.",
+      "tr": {
+        "fr": {
+          "word": "trente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dreißig",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "treinta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "trenta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trinta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тридцать",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثلاثون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तीस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "ten less than forty"
+  ],
+  "retired": []
+}

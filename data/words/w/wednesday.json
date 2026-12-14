@@ -1,0 +1,57 @@
+{
+  "en": "wednesday",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "Wednesday",
+      "gloss_en": "Third day of week",
+      "example_en": "Busy Wednesday third day of week marked the middle of work.",
+      "tr": {
+        "fr": {
+          "word": "mercredi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mittwoch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "miércoles",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "mercoledì",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quarta-feira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "среда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "الأربعاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बुधवार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

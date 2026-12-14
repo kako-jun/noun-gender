@@ -1,0 +1,58 @@
+{
+  "en": "medic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A medical practitioner or student",
+      "example_en": "The brave military medic treated severely wounded soldiers courageously under extremely dangerous battlefield conditions.",
+      "tr": {
+        "fr": {
+          "word": "médecin",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sanitäter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "médico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "medico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "médico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "медик",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسعف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चिकित्सक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person trained in emergency medical services"
+  ],
+  "retired": []
+}

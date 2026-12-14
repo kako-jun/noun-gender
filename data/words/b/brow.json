@@ -1,0 +1,55 @@
+{
+  "en": "brow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Eyebrow",
+      "tr": {
+        "fr": {
+          "word": "sourcil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stirn",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ceja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sopracciglio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sobrancelha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бровь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حاجب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भौं",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "molecule",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A group of atoms bonded together representing the smallest fundamental unit of a chemical compound",
+      "example_en": "The simple water molecule consists of two hydrogen atoms bonded to one oxygen atom.",
+      "tr": {
+        "fr": {
+          "word": "molécule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Molekül",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "molécula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "molecola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "molécula",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "молекула",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جزيء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अणु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

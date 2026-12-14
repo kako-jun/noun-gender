@@ -1,0 +1,58 @@
+{
+  "en": "assistance",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of helping someone with a job or task",
+      "example_en": "The elderly gentleman gratefully accepted assistance carrying his heavy groceries to the car.",
+      "tr": {
+        "fr": {
+          "word": "aide",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hilfe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asistencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assistenza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assistência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "помощь",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مساعدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सहायता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "help or support"
+  ],
+  "retired": []
+}

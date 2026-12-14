@@ -1,0 +1,58 @@
+{
+  "en": "facing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A piece of material sewn on the inside of a garment, especially at the neck and armholes, to strengthen it",
+      "example_en": "The stone facing protected the building's exterior from harsh weather conditions effectively.",
+      "tr": {
+        "fr": {
+          "word": "revêtement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verkleidung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "revestimiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rivestimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "revestimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "облицовка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كسوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आवरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an outer layer covering the surface of a wall"
+  ],
+  "retired": []
+}

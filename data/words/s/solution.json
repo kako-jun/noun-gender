@@ -1,0 +1,58 @@
+{
+  "en": "solution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A means of solving a problem or dealing with a difficult situation",
+      "example_en": "The innovative solution to the problem saved the company millions of dollars in potential losses.",
+      "tr": {
+        "fr": {
+          "word": "solution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lösung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "solución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "soluzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "solução",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "решение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समाधान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a liquid mixture in which the minor component is uniformly distributed"
+  ],
+  "retired": []
+}

@@ -1,0 +1,55 @@
+{
+  "en": "cap",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Hat",
+      "tr": {
+        "fr": {
+          "word": "casquette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mütze",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gorra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "berretto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "boné",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кепка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قبعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टोपी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

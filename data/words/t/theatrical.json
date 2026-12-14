@@ -1,0 +1,58 @@
+{
+  "en": "theatrical",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A professional actor or actress",
+      "example_en": "The dramatic theatrical performance received standing ovations from critics and audiences alike throughout its run.",
+      "tr": {
+        "fr": {
+          "word": "théâtral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Theaterkünstler",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "actor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "teatrale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "teatral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "актёр",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ممثل مسرحي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाटकीय प्रदर्शन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a theatrical performance"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "mileage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A number of miles traveled or covered",
+      "example_en": "The used car's total mileage was recorded at over one hundred thousand miles on the odometer.",
+      "tr": {
+        "fr": {
+          "word": "kilométrage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kilometerstand",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "kilometraje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "chilometraggio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quilometragem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пробег",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسافة بالأميال",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माइलेज",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the number of miles a vehicle can travel on a gallon of fuel"
+  ],
+  "retired": []
+}

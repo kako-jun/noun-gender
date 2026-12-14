@@ -1,0 +1,56 @@
+{
+  "en": "physics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of science concerned with the nature and properties of matter and energy",
+      "example_en": "The quantum physics was the branch of science concerned with nature and properties of matter.",
+      "tr": {
+        "fr": {
+          "word": "physique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Physik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "física",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fisica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "física",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "физика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فيزياء",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भौतिकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

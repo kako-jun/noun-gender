@@ -1,0 +1,58 @@
+{
+  "en": "reimbursement",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of repaying someone who has spent or lost money",
+      "example_en": "The expense reimbursement was the action of repaying someone covering business travel costs completely.",
+      "tr": {
+        "fr": {
+          "word": "remboursement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erstattung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reembolso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rimborso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reembolso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "возмещение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تعويض",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिपूर्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "compensation for expenses or losses"
+  ],
+  "retired": []
+}

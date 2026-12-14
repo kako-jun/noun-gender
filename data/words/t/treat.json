@@ -1,0 +1,58 @@
+{
+  "en": "treat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A special food or entertainment",
+      "example_en": "The homemade ice cream was a delicious treat that everyone enjoyed on hot summer afternoons.",
+      "tr": {
+        "fr": {
+          "word": "friandise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Leckerbissen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "regalo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "piacere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "угощение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكافأة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यंजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an enjoyable occasion"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "northward",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The direction or region toward the north",
+      "example_en": "The bird migration northward signaled the arrival of spring season.",
+      "tr": {
+        "fr": {
+          "word": "nord",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nordrichtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dirección norte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "settentrione",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "norte",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "север",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شمالا",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्तर की ओर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "in a northerly direction"
+  ],
+  "retired": []
+}

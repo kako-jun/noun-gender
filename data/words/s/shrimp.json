@@ -1,0 +1,56 @@
+{
+  "en": "shrimp",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small free-swimming crustacean with an elongated body, typically marine and frequently harvested for food",
+      "example_en": "The jumbo shrimp appetizer was seasoned with garlic butter and fresh herbs from the garden.",
+      "tr": {
+        "fr": {
+          "word": "crevette",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Garnele",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "camarón",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gamberetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "camarão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "креветка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جمبري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "झींगा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

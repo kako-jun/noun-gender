@@ -1,0 +1,58 @@
+{
+  "en": "scan",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A medical examination using a scanner",
+      "example_en": "The MRI scan was a medical examination using scanner revealing brain tumor location.",
+      "tr": {
+        "fr": {
+          "word": "scanner",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Scan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escaneo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scansione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сканирование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فحص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्कैन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action of looking at something quickly but thoroughly"
+  ],
+  "retired": []
+}

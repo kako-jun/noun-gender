@@ -1,0 +1,58 @@
+{
+  "en": "affair",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An event or sequence of events of a specified kind or having particular significance",
+      "example_en": "The diplomatic affair required delicate negotiations between the two countries to resolve peacefully.",
+      "tr": {
+        "fr": {
+          "word": "affaire",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Angelegenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "affare",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assunto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дело",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شأن",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मामला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a matter that concerns or involves someone"
+  ],
+  "retired": []
+}

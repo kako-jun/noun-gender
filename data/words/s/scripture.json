@@ -1,0 +1,58 @@
+{
+  "en": "scripture",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sacred writings of a religion",
+      "example_en": "The ancient scripture was the sacred writing of religion providing spiritual guidance to believers.",
+      "tr": {
+        "fr": {
+          "word": "écriture",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schrift",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escritura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scrittura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escritura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "писание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كتاب مقدس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धर्मग्रंथ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a particular passage from the Bible or other religious text"
+  ],
+  "retired": []
+}

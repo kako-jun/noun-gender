@@ -1,0 +1,58 @@
+{
+  "en": "pacific",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The largest of Earth's oceanic divisions, lying between Asia and the Americas",
+      "example_en": "The Pacific Ocean contains thousands of islands and represents the largest body of water on Earth.",
+      "tr": {
+        "fr": {
+          "word": "Pacifique",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pazifik",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "Pacífico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pacifico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pacífico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Тихий океан",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محيط هادئ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रशांत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "something peaceful in character"
+  ],
+  "retired": []
+}

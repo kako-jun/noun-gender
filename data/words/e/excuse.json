@@ -1,0 +1,56 @@
+{
+  "en": "excuse",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A reason or explanation put forward to defend or justify a fault or offense",
+      "example_en": "His weak excuse for missing the important meeting failed to convince the supervisor.",
+      "tr": {
+        "fr": {
+          "word": "excuse",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Entschuldigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "excusa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scusa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "desculpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "оправдание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عذر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बहाना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

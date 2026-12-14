@@ -1,0 +1,55 @@
+{
+  "en": "tissue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Paper",
+      "tr": {
+        "fr": {
+          "word": "tissu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Taschentuch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pañuelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tessuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lenço",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "салфетка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منديل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊतक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

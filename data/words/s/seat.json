@@ -1,0 +1,58 @@
+{
+  "en": "seat",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A thing made or used for sitting on",
+      "example_en": "The comfortable seat was a thing made for sitting supporting tired back perfectly.",
+      "tr": {
+        "fr": {
+          "word": "siège",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sitz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sedile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сиденье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقعد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीट",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a place in an elected legislative or deliberative body"
+  ],
+  "retired": []
+}

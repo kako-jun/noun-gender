@@ -1,0 +1,56 @@
+{
+  "en": "mister",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A title used before a surname or full name to address or refer to a man without higher or professional title",
+      "example_en": "Polite children addressed adults as Mister followed by their surname out of respect.",
+      "tr": {
+        "fr": {
+          "word": "monsieur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Herr",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "señor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "signore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "senhor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "господин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिस्टर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

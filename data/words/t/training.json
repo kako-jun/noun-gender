@@ -1,0 +1,55 @@
+{
+  "en": "training",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Education",
+      "tr": {
+        "fr": {
+          "word": "formation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausbildung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "capacitación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "addestramento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "treinamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обучение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تدريب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रशिक्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

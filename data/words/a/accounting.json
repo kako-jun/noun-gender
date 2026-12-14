@@ -1,0 +1,56 @@
+{
+  "en": "accounting",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of keeping financial accounts",
+      "example_en": "Proper accounting practices are essential for maintaining accurate financial records in any business.",
+      "tr": {
+        "fr": {
+          "word": "comptabilité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Buchhaltung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "contabilidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "contabilità",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "contabilidade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бухгалтерия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محاسبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "लेखाकरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

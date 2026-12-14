@@ -1,0 +1,58 @@
+{
+  "en": "strength",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The quality or state of being physically strong",
+      "example_en": "The incredible strength required to lift such heavy weights comes from years of training.",
+      "tr": {
+        "fr": {
+          "word": "force",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Stärke",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fuerza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "forza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "força",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сила",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قوة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शक्ति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the capacity of an object or substance to withstand great force or pressure"
+  ],
+  "retired": []
+}

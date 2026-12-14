@@ -1,0 +1,56 @@
+{
+  "en": "deer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A hoofed grazing or browsing animal with branched bony antlers usually borne by males",
+      "example_en": "The graceful deer bounded swiftly through the autumn forest with elegant movements.",
+      "tr": {
+        "fr": {
+          "word": "cerf",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hirsch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ciervo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cervo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "veado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "олень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غزال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हिरण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

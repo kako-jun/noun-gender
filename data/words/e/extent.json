@@ -1,0 +1,58 @@
+{
+  "en": "extent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The area covered by something",
+      "example_en": "The full extent of the environmental damage became apparent only after inspection.",
+      "tr": {
+        "fr": {
+          "word": "étendue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausmaß",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "extensión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "estensione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "extensão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "степень",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدى",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सीमा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the particular degree to which something is or is believed to be the case"
+  ],
+  "retired": []
+}

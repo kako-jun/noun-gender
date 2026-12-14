@@ -1,0 +1,55 @@
+{
+  "en": "wardrobe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Collection of clothes",
+      "tr": {
+        "fr": {
+          "word": "garde-robe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Garderobe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "guardarropa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "guardaroba",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "guarda-roupa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гардероб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خزانة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अलमारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

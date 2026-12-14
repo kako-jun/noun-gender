@@ -1,0 +1,58 @@
+{
+  "en": "judiciary",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The judicial authorities of a country collectively",
+      "example_en": "An independent judiciary is essential for protecting constitutional rights and ensuring justice for all citizens.",
+      "tr": {
+        "fr": {
+          "word": "magistrature",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Justiz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "judicatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "magistratura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "judiciário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "судебная власть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قضاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "न्यायपालिका",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the branch of government responsible for administering justice"
+  ],
+  "retired": []
+}

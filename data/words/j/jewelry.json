@@ -1,0 +1,56 @@
+{
+  "en": "jewelry",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Personal ornaments such as necklaces, rings, or bracelets made from precious metals and stones",
+      "example_en": "The expensive jewelry collection required comprehensive insurance coverage to protect against theft or loss.",
+      "tr": {
+        "fr": {
+          "word": "bijoux",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schmuck",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "joyería",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gioielleria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "joalheria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ювелирные изделия",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مجوهرات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आभूषण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

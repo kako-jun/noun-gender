@@ -1,0 +1,58 @@
+{
+  "en": "start",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The point in time or space at which something has its origin",
+      "example_en": "The fresh start in a new city offered opportunities and challenges that excited and scared her.",
+      "tr": {
+        "fr": {
+          "word": "début",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Anfang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "comienzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "começo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "начало",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بداية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुरुआत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the beginning of something"
+  ],
+  "retired": []
+}

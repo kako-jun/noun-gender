@@ -1,0 +1,55 @@
+{
+  "en": "toast",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Browned bread",
+      "tr": {
+        "fr": {
+          "word": "pain grillé",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Toast",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tostada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pane tostato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "torrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тост",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خبز محمص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "टोस्ट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

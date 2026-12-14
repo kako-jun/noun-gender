@@ -1,0 +1,58 @@
+{
+  "en": "percentage",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rate, number, or amount in each hundred",
+      "example_en": "The high percentage indicated the successful outcome of the educational intervention program this year.",
+      "tr": {
+        "fr": {
+          "word": "pourcentage",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prozentsatz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "porcentaje",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "percentuale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "percentagem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "процент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نسبة مئوية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिशतता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a proportion of a larger sum"
+  ],
+  "retired": []
+}

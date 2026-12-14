@@ -1,0 +1,55 @@
+{
+  "en": "charge",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Fee",
+      "tr": {
+        "fr": {
+          "word": "frais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gebühr",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cargo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tariffa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "taxa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "плата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رسم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शुल्क",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

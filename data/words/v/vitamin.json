@@ -1,0 +1,55 @@
+{
+  "en": "vitamin",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Nutrient for health",
+      "tr": {
+        "fr": {
+          "word": "vitamine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vitamin",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vitamina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vitamina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "vitamina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "витамин",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فيتامين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विटामिन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

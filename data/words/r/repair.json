@@ -1,0 +1,58 @@
+{
+  "en": "repair",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of fixing or mending something that is broken or damaged",
+      "example_en": "The roof repair was the action of fixing something broken preventing further water damage.",
+      "tr": {
+        "fr": {
+          "word": "réparation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reparatur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reparación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riparazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reparo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ремонт",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إصلاح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मरम्मत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a result of repairing something"
+  ],
+  "retired": []
+}

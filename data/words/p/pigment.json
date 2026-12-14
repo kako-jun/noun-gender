@@ -1,0 +1,58 @@
+{
+  "en": "pigment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The natural coloring matter of animal or plant tissue",
+      "example_en": "The natural pigment in butterfly wings creates brilliant colors through microscopic structures rather than chemical dyes.",
+      "tr": {
+        "fr": {
+          "word": "pigment",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pigment",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pigmento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pigmento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pigmento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пигмент",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صبغة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रंगद्रव्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a substance used for coloring or painting"
+  ],
+  "retired": []
+}

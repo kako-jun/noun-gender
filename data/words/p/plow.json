@@ -1,0 +1,56 @@
+{
+  "en": "plow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large farming implement with blades for cutting furrows in soil and turning it over to prepare for planting",
+      "example_en": "The horse-drawn plow prepared fields for seasonal crop planting in traditional farming communities.",
+      "tr": {
+        "fr": {
+          "word": "charrue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Pflug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aratro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "плуг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "محراث",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

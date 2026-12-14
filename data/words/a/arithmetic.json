@@ -1,0 +1,56 @@
+{
+  "en": "arithmetic",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of mathematics dealing with properties and manipulation of numbers",
+      "example_en": "Basic arithmetic skills are absolutely essential for managing personal finances and household budgets effectively.",
+      "tr": {
+        "fr": {
+          "word": "arithmétique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arithmetik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aritmética",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aritmetica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aritmética",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "арифметика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حساب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंकगणित",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

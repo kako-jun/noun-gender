@@ -1,0 +1,56 @@
+{
+  "en": "garment",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An item of clothing or piece of apparel worn on the body",
+      "example_en": "The delicate silk garment required special care and gentle hand washing to prevent damage.",
+      "tr": {
+        "fr": {
+          "word": "vêtement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kleidungsstück",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prenda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "indumento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peça de roupa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "одежда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثوب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वस्त्र",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

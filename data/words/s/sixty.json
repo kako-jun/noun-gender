@@ -1,0 +1,58 @@
+{
+  "en": "sixty",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of six and ten",
+      "example_en": "The speed limit on this highway is sixty miles per hour in normal conditions.",
+      "tr": {
+        "fr": {
+          "word": "soixante",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sechzig",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sesenta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sessanta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sessenta",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шестьдесят",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ستون",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साठ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "ten less than seventy"
+  ],
+  "retired": []
+}

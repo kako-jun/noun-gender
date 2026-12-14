@@ -1,0 +1,56 @@
+{
+  "en": "lawsuit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A claim or dispute brought to a court of law for adjudication",
+      "example_en": "The extremely complex lawsuit involved multiple parties and numerous overlapping claims spanning several years.",
+      "tr": {
+        "fr": {
+          "word": "procès",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Klage",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "demanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "causa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "processo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "судебный иск",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دعوى قضائية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मुकदमा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

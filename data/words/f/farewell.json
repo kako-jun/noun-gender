@@ -1,0 +1,56 @@
+{
+  "en": "farewell",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An act of parting or of marking someone's departure",
+      "example_en": "The emotional farewell marked the end of a long and meaningful friendship.",
+      "tr": {
+        "fr": {
+          "word": "adieu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abschied",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "despedida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "addio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "despedida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "прощание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وداع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विदाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

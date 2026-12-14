@@ -1,0 +1,58 @@
+{
+  "en": "contest",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A competition between rivals for supremacy or a prize",
+      "example_en": "The singing contest attracted talented performers from across the entire country this year.",
+      "tr": {
+        "fr": {
+          "word": "concours",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wettbewerb",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "concurso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "gara",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "concurso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "конкурс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسابقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतियोगिता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an event in which people compete"
+  ],
+  "retired": []
+}

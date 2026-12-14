@@ -1,0 +1,58 @@
+{
+  "en": "model",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A three-dimensional representation of a person or thing",
+      "example_en": "The detailed architectural scale model demonstrated the building design concepts clearly to potential investors.",
+      "tr": {
+        "fr": {
+          "word": "modèle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Modell",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "modelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "modello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "modelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "модель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نموذج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मॉडल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a system or thing serving as an example"
+  ],
+  "retired": []
+}

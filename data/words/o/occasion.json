@@ -1,0 +1,58 @@
+{
+  "en": "occasion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A particular time or instance of an event",
+      "example_en": "The special occasion deserved a memorable family celebration with everyone.",
+      "tr": {
+        "fr": {
+          "word": "occasion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gelegenheit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ocasión",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "occasione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ocasião",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "случай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مناسبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अवसर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a special event or celebration"
+  ],
+  "retired": []
+}

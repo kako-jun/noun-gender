@@ -1,0 +1,58 @@
+{
+  "en": "lady",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A woman of good social position",
+      "example_en": "The elegant lady consistently impressed all dinner guests with her gracious hospitality and impeccable manners.",
+      "tr": {
+        "fr": {
+          "word": "dame",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dame",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "signora",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дама",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سيدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "महिला",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a polite or formal way of referring to a woman"
+  ],
+  "retired": []
+}

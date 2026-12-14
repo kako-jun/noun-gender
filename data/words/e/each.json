@@ -1,0 +1,56 @@
+{
+  "en": "each",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Every one of two or more people or things considered individually",
+      "example_en": "Each of the budget items required careful analysis today by the team.",
+      "tr": {
+        "fr": {
+          "word": "chacun",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Jeder",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "unidad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ciascuno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cada um",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "каждый",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فرد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रत्येक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

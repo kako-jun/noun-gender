@@ -1,0 +1,55 @@
+{
+  "en": "vein",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Blood vessel",
+      "tr": {
+        "fr": {
+          "word": "veine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ader",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "vena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "vena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "veia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вена",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وريد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नस",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

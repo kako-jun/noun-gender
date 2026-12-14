@@ -1,0 +1,56 @@
+{
+  "en": "fatigue",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Extreme tiredness resulting from mental or physical exertion or illness",
+      "example_en": "Mental fatigue from prolonged concentration significantly affected the student's test performance negatively.",
+      "tr": {
+        "fr": {
+          "word": "fatigue",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ermüdung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fatiga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fatica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fadiga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "усталость",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إرهاق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "थकान",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

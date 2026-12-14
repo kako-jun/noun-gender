@@ -1,0 +1,56 @@
+{
+  "en": "proverb",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A short pithy saying in general use, stating a general truth or piece of advice",
+      "example_en": "The traditional proverb contains wisdom passed down through many generations about human nature and moral behavior.",
+      "tr": {
+        "fr": {
+          "word": "proverbe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sprichwort",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "proverbio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "proverbio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "provérbio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пословица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مثل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कहावत",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

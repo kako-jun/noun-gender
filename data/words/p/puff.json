@@ -1,0 +1,58 @@
+{
+  "en": "puff",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A short burst of breath or wind",
+      "example_en": "A sudden puff of wind scattered autumn leaves across the yard in colorful swirling patterns everywhere.",
+      "tr": {
+        "fr": {
+          "word": "bouffée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hauch",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bocanada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sbuffo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sopro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дуновение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نفخة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "फुलाव",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a light pastry case filled with cream or jam"
+  ],
+  "retired": []
+}

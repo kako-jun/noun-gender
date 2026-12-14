@@ -1,0 +1,56 @@
+{
+  "en": "playground",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An outdoor area provided for children to play in, especially at school or in a park",
+      "example_en": "The school playground featured safe equipment and soft surfaces for children to play.",
+      "tr": {
+        "fr": {
+          "word": "terrain de jeu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Spielplatz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "patio de recreo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "parco giochi",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "parque infantil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "детская площадка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ملعب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खेल का मैदान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

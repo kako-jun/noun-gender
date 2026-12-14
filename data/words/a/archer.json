@@ -1,0 +1,56 @@
+{
+  "en": "archer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who shoots with a bow and arrows, especially at a target for sport",
+      "example_en": "The skilled archer consistently hit the bullseye target from over seventy meters away.",
+      "tr": {
+        "fr": {
+          "word": "archer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bogenschütze",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arquero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "arciere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arqueiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "лучник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رامي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तीरंदाज",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

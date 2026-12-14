@@ -1,0 +1,58 @@
+{
+  "en": "journal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A daily record of news and events",
+      "example_en": "The daily journal helped her systematically track personal growth progress throughout the challenging year.",
+      "tr": {
+        "fr": {
+          "word": "journal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tagebuch",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diario",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "giornale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "diário",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "журнал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "يومية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पत्रिका",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a periodical dealing with a particular subject"
+  ],
+  "retired": []
+}

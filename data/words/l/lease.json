@@ -1,0 +1,56 @@
+{
+  "en": "lease",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A contract by which one party conveys land, property, or services to another for a specified time",
+      "example_en": "The comprehensive apartment lease agreement explicitly included all utilities and one assigned parking space.",
+      "tr": {
+        "fr": {
+          "word": "bail",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mietvertrag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "arrendamiento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "locazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arrendamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "аренда",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عقد إيجار",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पट्टा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

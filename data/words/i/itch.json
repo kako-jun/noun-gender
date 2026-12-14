@@ -1,0 +1,56 @@
+{
+  "en": "itch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An uncomfortable sensation on the skin that causes a desire to scratch",
+      "example_en": "The persistent itch from the mosquito bite caused constant discomfort throughout the night.",
+      "tr": {
+        "fr": {
+          "word": "démangeaison",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Juckreiz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "picazón",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prurito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "coceira",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "зуд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "खुजली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

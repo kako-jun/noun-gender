@@ -1,0 +1,55 @@
+{
+  "en": "tomorrow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Day after today",
+      "tr": {
+        "fr": {
+          "word": "demain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Morgen",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mañana",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "domani",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "amanhã",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "завтра",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "غد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

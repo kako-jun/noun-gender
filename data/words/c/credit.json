@@ -1,0 +1,58 @@
+{
+  "en": "credit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Recognition and praise for an achievement",
+      "example_en": "Bank credit enabled the family to purchase their dream home successfully.",
+      "tr": {
+        "fr": {
+          "word": "crédit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kredit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "crédito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "credito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crédito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кредит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ائتمان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उधार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an arrangement to receive goods before payment"
+  ],
+  "retired": []
+}

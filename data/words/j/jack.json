@@ -1,0 +1,56 @@
+{
+  "en": "jack",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A lifting device",
+      "example_en": "The jack demonstrates the concept clearly in practical everyday situations.",
+      "tr": {
+        "fr": {
+          "word": "cric",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Heber",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gato",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "martinetto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "macaco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "домкрат",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رافعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जैक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

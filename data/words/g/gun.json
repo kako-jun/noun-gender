@@ -1,0 +1,56 @@
+{
+  "en": "gun",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A weapon incorporating a metal tube from which bullets or shells are propelled by explosive force",
+      "example_en": "Comprehensive safety training covered proper gun handling, storage procedures, and legal responsibilities for owners.",
+      "tr": {
+        "fr": {
+          "word": "fusil",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gewehr",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pistola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pistola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "arma",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пистолет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بندقية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बंदूक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

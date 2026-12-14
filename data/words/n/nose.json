@@ -1,0 +1,56 @@
+{
+  "en": "nose",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The part of the face bearing the nostrils and used for breathing and smelling",
+      "example_en": "The broken nose from the accident required surgical repair procedure.",
+      "tr": {
+        "fr": {
+          "word": "nez",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Nase",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "nariz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "naso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "nariz",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нос",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أنف",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "receiver",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person or thing that receives something",
+      "example_en": "The football receiver was a person that received something catching touchdown pass perfectly tonight.",
+      "tr": {
+        "fr": {
+          "word": "récepteur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Empfänger",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "receptor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricevitore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "receptor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "получатель",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مستقبل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्राप्तकर्ता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the part of a telephone containing the earpiece and mouthpiece"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "dictation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of saying words aloud to be typed, written down, or recorded",
+      "example_en": "Office dictation improved document production speed significantly today compared to typing manually.",
+      "tr": {
+        "fr": {
+          "word": "dictée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diktat",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dictado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dettatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ditado",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "диктовка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إملاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "श्रुतलेख",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

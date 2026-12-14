@@ -1,0 +1,56 @@
+{
+  "en": "gear",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A toothed wheel that works with others to alter the relation between the speed of a driving mechanism and the speed of the driven parts",
+      "example_en": "The camping gear included essential outdoor survival equipment for the mountain hiking expedition.",
+      "tr": {
+        "fr": {
+          "word": "équipement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausrüstung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "equipo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "attrezzatura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "equipamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "снаряжение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "معدات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "गियर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

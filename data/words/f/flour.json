@@ -1,0 +1,56 @@
+{
+  "en": "flour",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A powder obtained by grinding grain, typically wheat, and used to make bread, cakes, and pastry",
+      "example_en": "The high-quality wheat flour created perfect bread texture with consistent results every time.",
+      "tr": {
+        "fr": {
+          "word": "farine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mehl",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "harina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "farina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "farinha",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мука",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دقيق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आटा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

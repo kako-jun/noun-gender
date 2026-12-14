@@ -1,0 +1,56 @@
+{
+  "en": "prosecution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The institution and conducting of legal proceedings against someone in respect of a criminal charge",
+      "example_en": "The criminal prosecution was the institution of legal proceedings against someone respecting criminal charge.",
+      "tr": {
+        "fr": {
+          "word": "poursuite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Strafverfolgung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "acusación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "accusa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "acusação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "обвинение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ادعاء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभियोजन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

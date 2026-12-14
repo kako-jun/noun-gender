@@ -1,7 +1,16 @@
 # 開発メモ
 
-データ関連の正本仕様は [docs/data-pipeline.md](../docs/data-pipeline.md) を参照。
+正本データは `data/words/` の語ファイル（1語1ファイルの JSON）。旧 CSV は PR 3 で消した。
 
-- CSVスキーマ・二層言語モデル・コンテンツ規則
-- バッチ規律（100語以下・コミット前に `uv run python3 scripts/validate.py`）
-- D1同期手順（`./scripts/d1_sync_all.sh`）
+- 語ファイルの形・書式・検査の規則: [docs/data-model.md](../docs/data-model.md)（正本の仕様）と `data/schema/word.schema.json`
+- 語ファイルを直す手順・コマンド・語ファイルからアプリまでの今の流れ: [docs/data-pipeline.md](../docs/data-pipeline.md)
+- データ作業の進め方（1回50語ずつ）: [Issue #10](https://github.com/kako-jun/noun-gender/issues/10)
+
+語ファイルを直したら、コミットの前に次を実行する（コマンドは [CLAUDE.md](../CLAUDE.md) の「データ更新手順」と同じ）。検査のエラー（E・D）が無いときだけコミットする。
+
+```bash
+uv run python3 scripts/fmt.py                                  # 語ファイルを正規形に書き直す
+uv run --with jsonschema==4.26.0 python3 scripts/validate.py   # 語ファイルの検査
+```
+
+D1 の同期のスクリプト（`scripts/sync_to_d1.py`・`scripts/d1_sync_all.sh`・`scripts/d1_reset.sh`）は旧 CSV を読むので、もう使えない。D1 は今、入れ直せない（語ファイルの中身がアプリに届くのは PR 5 から）。

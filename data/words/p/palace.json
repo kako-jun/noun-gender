@@ -1,0 +1,56 @@
+{
+  "en": "palace",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large impressive building forming the official residence of a sovereign, president, or other head of state",
+      "example_en": "The royal palace hosted diplomatic ceremonies and state functions throughout the year.",
+      "tr": {
+        "fr": {
+          "word": "palais",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Palast",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "palacio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "palazzo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "palácio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дворец",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قصر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "महल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

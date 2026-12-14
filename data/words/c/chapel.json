@@ -1,0 +1,55 @@
+{
+  "en": "chapel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Small church",
+      "tr": {
+        "fr": {
+          "word": "chapelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kapelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "capilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cappella",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "capela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "капелла",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كنيسة صغيرة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चैपल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

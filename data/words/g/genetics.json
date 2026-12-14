@@ -1,0 +1,56 @@
+{
+  "en": "genetics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The study of heredity and the variation of inherited characteristics",
+      "example_en": "Modern genetics enables personalized medicine approaches that tailor treatments to individual patients' genetic profiles for better outcomes.",
+      "tr": {
+        "fr": {
+          "word": "génétique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Genetik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "genética",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "genetica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "genética",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "генетика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وراثة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आनुवंशिकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

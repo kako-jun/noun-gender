@@ -1,0 +1,58 @@
+{
+  "en": "god",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A superhuman being or spirit worshiped as having power over nature or human fortunes",
+      "example_en": "Ancient Greeks worshiped Zeus as the supreme god ruling over Mount Olympus.",
+      "tr": {
+        "fr": {
+          "word": "dieu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gott",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dios",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бог",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إله",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "देवता",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a deity"
+  ],
+  "retired": []
+}

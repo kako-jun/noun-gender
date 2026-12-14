@@ -1,0 +1,55 @@
+{
+  "en": "catch",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Capture",
+      "tr": {
+        "fr": {
+          "word": "prise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fang",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "captura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cattura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "captura",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "улов",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صيد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पकड़",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

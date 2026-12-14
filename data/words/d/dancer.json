@@ -1,0 +1,56 @@
+{
+  "en": "dancer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A person who dances or whose profession is dancing, especially in a performance context",
+      "example_en": "The professional dancer captivated the audience with incredible grace and beautiful movements.",
+      "tr": {
+        "fr": {
+          "word": "danseur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tänzer",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bailarín",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ballerino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "dançarino",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "танцор",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "راقص",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नर्तक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

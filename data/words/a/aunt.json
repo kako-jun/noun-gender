@@ -1,0 +1,56 @@
+{
+  "en": "aunt",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The sister of one's father or mother or the wife of one's uncle",
+      "example_en": "His favorite aunt always remembered birthdays and sent thoughtful cards with generous monetary gifts.",
+      "tr": {
+        "fr": {
+          "word": "tante",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tante",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "zia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тётя",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चाची",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

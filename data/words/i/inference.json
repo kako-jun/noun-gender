@@ -1,0 +1,56 @@
+{
+  "en": "inference",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A conclusion reached on the basis of evidence and reasoning",
+      "example_en": "The detective's logical inference connected seemingly unrelated clues and solved the mysterious case that puzzled investigators.",
+      "tr": {
+        "fr": {
+          "word": "inférence",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlussfolgerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "inferencia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deduzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "inferência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "вывод",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استنتاج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "निष्कर्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

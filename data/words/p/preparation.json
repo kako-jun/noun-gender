@@ -1,0 +1,58 @@
+{
+  "en": "preparation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of making something ready for use or consideration",
+      "example_en": "The meal preparation was the action of making something ready for use taking hours.",
+      "tr": {
+        "fr": {
+          "word": "préparation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorbereitung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "preparación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "preparazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "preparação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подготовка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحضير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तैयारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a substance prepared for use"
+  ],
+  "retired": []
+}

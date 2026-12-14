@@ -1,0 +1,58 @@
+{
+  "en": "premium",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An amount paid for insurance coverage",
+      "example_en": "The insurance premium was an amount paid for coverage that increased after the accident.",
+      "tr": {
+        "fr": {
+          "word": "prime",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Prämie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prima",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "premio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prêmio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "премия",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قسط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रीमियम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an additional payment above a standard rate or charge"
+  ],
+  "retired": []
+}

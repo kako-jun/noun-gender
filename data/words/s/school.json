@@ -1,0 +1,56 @@
+{
+  "en": "school",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An institution for educating children or for instruction in a particular skill or field",
+      "example_en": "The elementary school was an institution for educating children welcoming enthusiastic young students.",
+      "tr": {
+        "fr": {
+          "word": "école",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schule",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "escuela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "scuola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "escola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "школа",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مدرسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्कूल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

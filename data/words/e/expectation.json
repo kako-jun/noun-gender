@@ -1,0 +1,58 @@
+{
+  "en": "expectation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A strong belief that something will happen or be the case in the future",
+      "example_en": "High parental expectation motivated the student to achieve exceptional academic performance consistently.",
+      "tr": {
+        "fr": {
+          "word": "attente",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erwartung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "expectativa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "aspettativa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "expectativa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ожидание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توقع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपेक्षा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a belief that someone will or should achieve something"
+  ],
+  "retired": []
+}

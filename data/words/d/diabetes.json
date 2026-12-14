@@ -1,0 +1,56 @@
+{
+  "en": "diabetes",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A disease in which the body's ability to produce or respond to insulin is impaired",
+      "example_en": "Type two diabetes requires careful diet management and monitoring throughout entire life.",
+      "tr": {
+        "fr": {
+          "word": "diabète",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Diabetes",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "diabetes",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "diabete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "diabetes",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "диабет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سكري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मधुमेह",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

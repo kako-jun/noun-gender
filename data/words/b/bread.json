@@ -1,0 +1,55 @@
+{
+  "en": "bread",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Food",
+      "tr": {
+        "fr": {
+          "word": "pain",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Brot",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "pan",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pane",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хлеб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "خبز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रोटी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

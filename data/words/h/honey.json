@@ -1,0 +1,56 @@
+{
+  "en": "honey",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sweet, sticky yellowish-brown fluid made by bees and other insects from nectar collected from flowers",
+      "example_en": "The natural honey harvested from beehives provided sweet flavor and health benefits.",
+      "tr": {
+        "fr": {
+          "word": "miel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Honig",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "miel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "miele",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мёд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عسل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शहद",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

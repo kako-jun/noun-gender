@@ -1,0 +1,56 @@
+{
+  "en": "inn",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small hotel or pub providing food, drink, and lodging, typically in the countryside",
+      "example_en": "The historic inn welcomed weary travelers for over two centuries with comfortable rooms and hospitality.",
+      "tr": {
+        "fr": {
+          "word": "auberge",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gasthaus",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "posada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "locanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "pousada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "гостиница",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نزل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सराय",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "productivity",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The effectiveness of productive effort measured in terms of output rate",
+      "example_en": "The worker productivity was the effectiveness of productive effort measured in terms of output.",
+      "tr": {
+        "fr": {
+          "word": "productivité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Produktivität",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "productividad",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "produttività",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "produtividade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "производительность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إنتاجية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उत्पादकता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "efficiency in industrial production"
+  ],
+  "retired": []
+}

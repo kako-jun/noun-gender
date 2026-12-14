@@ -1,0 +1,58 @@
+{
+  "en": "electronics",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The branch of physics and technology concerned with the design of circuits using transistors and microchips",
+      "example_en": "Modern consumer electronics have revolutionized how people communicate and work daily.",
+      "tr": {
+        "fr": {
+          "word": "électronique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elektronik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "electrónica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elettronica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eletrônica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "электроника",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إلكترونيات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इलेक्ट्रॉनिक्स",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "electronic devices collectively"
+  ],
+  "retired": []
+}

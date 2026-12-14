@@ -1,0 +1,55 @@
+{
+  "en": "chronicle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Historical record",
+      "tr": {
+        "fr": {
+          "word": "chronique",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Chronik",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "crónica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cronaca",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crônica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "хроника",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "سجل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "इतिहास",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

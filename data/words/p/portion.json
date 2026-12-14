@@ -1,0 +1,59 @@
+{
+  "en": "portion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A part of a whole",
+      "example_en": "Restaurant portion sizes increased significantly over past decades, contributing to obesity concerns.",
+      "tr": {
+        "fr": {
+          "word": "portion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Portion",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "porción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "porzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "porção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "порция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جزء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हिस्सा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an amount of food suitable for one person",
+    "a person's destiny or lot"
+  ],
+  "retired": []
+}

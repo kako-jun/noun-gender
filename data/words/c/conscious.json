@@ -1,0 +1,57 @@
+{
+  "en": "conscious",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Aware and awake",
+      "tr": {
+        "fr": {
+          "word": "conscience",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bewusstsein",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estado consciente",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coscienza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "consciência",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сознание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وعي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चेतन अवस्था",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "deliberate"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "fraud",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Wrongful or criminal deception intended to result in financial or personal gain",
+      "example_en": "The elaborate credit card fraud scheme resulted in significant financial losses for victims.",
+      "tr": {
+        "fr": {
+          "word": "fraude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Betrug",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fraude",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "frode",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fraude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "мошенничество",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "احتيال",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "धोखाधड़ी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

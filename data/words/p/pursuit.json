@@ -1,0 +1,58 @@
+{
+  "en": "pursuit",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of following or pursuing someone or something",
+      "example_en": "The police pursuit was the action of following someone that ended with arrest tonight.",
+      "tr": {
+        "fr": {
+          "word": "poursuite",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verfolgung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "persecución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inseguimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "perseguição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "преследование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مطاردة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पीछा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an activity that one engages in regularly"
+  ],
+  "retired": []
+}

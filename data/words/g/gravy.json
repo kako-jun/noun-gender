@@ -1,0 +1,56 @@
+{
+  "en": "gravy",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sauce made from the juices of cooked meat, often thickened with flour or cornstarch",
+      "example_en": "The rich, flavorful gravy complemented the roasted turkey perfectly during the traditional Thanksgiving dinner.",
+      "tr": {
+        "fr": {
+          "word": "sauce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Soße",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "salsa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sugo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "molho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подливка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مرق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "रसेदार सॉस",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

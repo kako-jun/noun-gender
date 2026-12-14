@@ -1,0 +1,59 @@
+{
+  "en": "base",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The lowest part or edge of something",
+      "example_en": "The sturdy stone base of the monument supports the entire structure weighing several tons.",
+      "tr": {
+        "fr": {
+          "word": "base",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Basis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "base",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "base",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "base",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "основание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قاعدة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आधार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the main place where a person works or stays",
+    "a starting point"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "department",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A division of a large organization dealing with a specific area of activity",
+      "example_en": "The marketing department launched an innovative advertising campaign successfully across all platforms.",
+      "tr": {
+        "fr": {
+          "word": "département",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Abteilung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "departamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dipartimento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "departamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отдел",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "قسم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विभाग",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

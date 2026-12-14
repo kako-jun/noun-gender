@@ -1,0 +1,56 @@
+{
+  "en": "drum",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A percussion instrument with a membrane stretched over a frame, played by beating with sticks or hands",
+      "example_en": "The African drum created hypnotic rhythmic patterns during ceremony for all participants.",
+      "tr": {
+        "fr": {
+          "word": "tambour",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Trommel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tambor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tamburo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tambor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "барабан",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "طبل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ढोल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

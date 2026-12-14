@@ -1,0 +1,56 @@
+{
+  "en": "all",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The whole quantity or extent of a particular group or thing",
+      "example_en": "All was lost when the warehouse fire destroyed the company's entire inventory overnight.",
+      "tr": {
+        "fr": {
+          "word": "tout",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Alles",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "todo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tutto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "всё",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सब कुछ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

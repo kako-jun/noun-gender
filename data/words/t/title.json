@@ -1,0 +1,55 @@
+{
+  "en": "title",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Name",
+      "tr": {
+        "fr": {
+          "word": "titre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Titel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "título",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "titolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "título",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "название",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عنوان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शीर्षक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

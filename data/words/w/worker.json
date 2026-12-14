@@ -1,0 +1,55 @@
+{
+  "en": "worker",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Employee",
+      "tr": {
+        "fr": {
+          "word": "travailleur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Arbeiter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "trabajador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "lavoratore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "trabalhador",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "работник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عامل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कर्मचारी",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

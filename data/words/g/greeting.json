@@ -1,0 +1,56 @@
+{
+  "en": "greeting",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A polite word or sign of welcome or recognition when meeting someone",
+      "example_en": "The warm, friendly greeting made visitors feel immediately welcome and comfortable in the home.",
+      "tr": {
+        "fr": {
+          "word": "salutation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gruß",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "saludo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "saluto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "saudação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приветствие",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تحية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अभिवादन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

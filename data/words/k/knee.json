@@ -1,0 +1,56 @@
+{
+  "en": "knee",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The joint between the thigh and the lower leg in humans",
+      "example_en": "The severely injured knee required immediate surgical intervention followed by months of intensive physical therapy.",
+      "tr": {
+        "fr": {
+          "word": "genou",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Knie",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rodilla",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ginocchio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "joelho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "колено",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ركبة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घुटना",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

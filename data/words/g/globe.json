@@ -1,0 +1,59 @@
+{
+  "en": "globe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A spherical representation of the earth with a map on its surface",
+      "example_en": "The antique desk globe displayed historical national boundaries and territories from the colonial era.",
+      "tr": {
+        "fr": {
+          "word": "globe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Globus",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "globo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "globo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "globo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "глобус",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "كرة أرضية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूमंडल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the earth itself",
+    "any spherical object"
+  ],
+  "retired": []
+}

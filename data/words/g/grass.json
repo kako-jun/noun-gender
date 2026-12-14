@@ -1,0 +1,56 @@
+{
+  "en": "grass",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Vegetation consisting of typically short plants with long narrow leaves, growing wild or cultivated on lawns and pasture",
+      "example_en": "The lush green grass covered the entire lawn after weeks of rain.",
+      "tr": {
+        "fr": {
+          "word": "herbe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gras",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "hierba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "erba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grama",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "трава",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عشب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "घास",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

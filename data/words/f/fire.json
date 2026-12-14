@@ -1,0 +1,55 @@
+{
+  "en": "fire",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Combustion or burning, in which substances combine chemically with oxygen from the air and typically give out bright light, heat, and smoke",
+      "tr": {
+        "fr": {
+          "word": "feu",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Feuer",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "fuego",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fuoco",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "fogo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "огонь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نار",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आग",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "direction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A course along which someone or something moves",
+      "example_en": "Clear direction helped the team achieve goals efficiently throughout the project timeline.",
+      "tr": {
+        "fr": {
+          "word": "direction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Richtung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "dirección",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "direzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "direção",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "направление",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اتجاه",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दिशा",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "guidance or supervision of operations"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "assault",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A physical attack",
+      "example_en": "The assault charge resulted in serious criminal penalties including imprisonment and substantial fines.",
+      "tr": {
+        "fr": {
+          "word": "agression",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Angriff",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "asalto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "assalto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "assalto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "нападение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "اعتداء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हमला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a concerted attempt to do something demanding"
+  ],
+  "retired": []
+}

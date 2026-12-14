@@ -1,0 +1,56 @@
+{
+  "en": "crocodile",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A large predatory semiaquatic reptile with long jaws, long tail, and thick scaled skin",
+      "example_en": "The ancient crocodile basked lazily on the muddy riverbank in hot sun.",
+      "tr": {
+        "fr": {
+          "word": "crocodile",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Krokodil",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cocodrilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "coccodrillo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "crocodilo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "крокодил",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمساح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मगरमच्छ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

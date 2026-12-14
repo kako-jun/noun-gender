@@ -1,0 +1,55 @@
+{
+  "en": "bureau",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Office",
+      "tr": {
+        "fr": {
+          "word": "bureau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Büro",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "oficina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ufficio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "departamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "бюро",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مكتب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कार्यालय",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

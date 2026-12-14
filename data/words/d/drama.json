@@ -1,0 +1,58 @@
+{
+  "en": "drama",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A play for theater, radio, or television",
+      "example_en": "The Shakespearean drama captivated the theater audience completely tonight with powerful performances.",
+      "tr": {
+        "fr": {
+          "word": "drame",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Drama",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "drama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "dramma",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "drama",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "драма",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دراما",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाटक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an exciting or emotional series of events"
+  ],
+  "retired": []
+}

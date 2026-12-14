@@ -1,0 +1,59 @@
+{
+  "en": "public",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Ordinary people in general",
+      "example_en": "The concerned public consisted of ordinary people in general demanding government accountability and transparency.",
+      "tr": {
+        "fr": {
+          "word": "public",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Öffentlichkeit",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "público",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pubblico",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "público",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "публика",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عامة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जनता",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the community as a whole",
+    "people with a particular interest or connection"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "approval",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of officially agreeing to something or accepting something as satisfactory",
+      "example_en": "The city council's unanimous approval allowed the construction project to begin immediately.",
+      "tr": {
+        "fr": {
+          "word": "approbation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Zustimmung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aprobación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "approvazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aprovação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "одобрение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "موافقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अनुमोदन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

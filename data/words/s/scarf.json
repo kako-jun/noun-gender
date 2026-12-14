@@ -1,0 +1,56 @@
+{
+  "en": "scarf",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A length or square of fabric worn around the neck or head for warmth or decoration",
+      "example_en": "The silk scarf was a length of fabric worn around neck for warmth.",
+      "tr": {
+        "fr": {
+          "word": "écharpe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "bufanda",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sciarpa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cachecol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шарф",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "وشاح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्कार्फ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

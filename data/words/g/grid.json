@@ -1,0 +1,58 @@
+{
+  "en": "grid",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A framework of spaced bars or parallel lines crossing at right angles",
+      "example_en": "The electrical power grid reliably supplied electricity to millions of homes throughout the region.",
+      "tr": {
+        "fr": {
+          "word": "grille",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Gitter",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "red",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "griglia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "grade",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сетка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شبكة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "जाली",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a network of cables for distributing electricity"
+  ],
+  "retired": []
+}

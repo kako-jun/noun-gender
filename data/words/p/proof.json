@@ -1,0 +1,58 @@
+{
+  "en": "proof",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Evidence or argument establishing a fact or the truth of a statement",
+      "example_en": "The DNA proof was evidence establishing a fact or the truth of statement conclusively.",
+      "tr": {
+        "fr": {
+          "word": "preuve",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Beweis",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "prueba",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prova",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prova",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "доказательство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دليل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रमाण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a trial impression of printed material"
+  ],
+  "retired": []
+}

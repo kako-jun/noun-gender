@@ -1,0 +1,58 @@
+{
+  "en": "south",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The direction toward the point of the horizon 90 degrees clockwise from east",
+      "example_en": "The migrating birds headed south for the winter seeking warmer climates and abundant food.",
+      "tr": {
+        "fr": {
+          "word": "sud",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Süden",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sur",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "sud",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sul",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "юг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنوب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "दक्षिण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the southern part of a place"
+  ],
+  "retired": []
+}

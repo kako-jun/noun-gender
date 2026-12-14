@@ -1,0 +1,56 @@
+{
+  "en": "harmonica",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small rectangular wind instrument with a row of metal reeds along its length",
+      "example_en": "The blues musician's soulful harmonica created haunting melodies during the evening performance at the jazz club.",
+      "tr": {
+        "fr": {
+          "word": "harmonica",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Mundharmonika",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "armónica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "armonica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "harmônica",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "губная гармошка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "هارمونيكا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "हारमोनिका",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

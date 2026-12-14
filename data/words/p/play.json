@@ -1,0 +1,58 @@
+{
+  "en": "play",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A dramatic work for stage or broadcast",
+      "example_en": "The Shakespeare play was a dramatic work for stage that captivated the theater audience.",
+      "tr": {
+        "fr": {
+          "word": "pièce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Theaterstück",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "obra",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "opera",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "peça",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "пьеса",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مسرحية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नाटक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "engagement in activity for enjoyment rather than serious purpose"
+  ],
+  "retired": []
+}

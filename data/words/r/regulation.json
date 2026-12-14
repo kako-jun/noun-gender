@@ -1,0 +1,58 @@
+{
+  "en": "regulation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A rule or directive made and maintained by an authority",
+      "example_en": "The safety regulation was a rule made by authority preventing workplace accidents very effectively.",
+      "tr": {
+        "fr": {
+          "word": "règlement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorschrift",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "regulación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "regolamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "regulamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "правило",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تنظيم",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "नियम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the action or process of regulating or being regulated"
+  ],
+  "retired": []
+}

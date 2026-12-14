@@ -1,0 +1,56 @@
+{
+  "en": "monument",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A statue, building, or other structure erected to commemorate a notable person or event",
+      "example_en": "The impressive historic monument attracted thousands of interested tourists and visitors every year.",
+      "tr": {
+        "fr": {
+          "word": "monument",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Denkmal",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "monumento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "monumento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "monumento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "памятник",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نصب تذكاري",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्मारक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

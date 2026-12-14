@@ -1,0 +1,56 @@
+{
+  "en": "animal",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A living organism that feeds on organic matter, typically having specialized sense organs and nervous system",
+      "example_en": "Every animal in the sanctuary receives specialized veterinary care and nutritious meals daily.",
+      "tr": {
+        "fr": {
+          "word": "animal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tier",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "animal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "animale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "animal",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "животное",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حيوان",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पशु",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

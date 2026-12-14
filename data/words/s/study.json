@@ -1,0 +1,58 @@
+{
+  "en": "study",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The devotion of time and attention to gaining knowledge of an academic subject",
+      "example_en": "The scientific study examined the effects of sleep deprivation on cognitive function and decision making.",
+      "tr": {
+        "fr": {
+          "word": "étude",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Studium",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "estudio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "studio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "estudo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "исследование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دراسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अध्ययन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a room used or designed for reading, writing, or academic work"
+  ],
+  "retired": []
+}

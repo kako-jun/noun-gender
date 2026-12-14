@@ -1,0 +1,55 @@
+{
+  "en": "toad",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Amphibious animal",
+      "tr": {
+        "fr": {
+          "word": "crapaud",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kröte",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sapo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "rospo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sapo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "жаба",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضفدع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मेंढक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

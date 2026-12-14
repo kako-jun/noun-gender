@@ -1,0 +1,58 @@
+{
+  "en": "ascent",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An upward slope or path that one may walk or climb",
+      "example_en": "The mountaineer's difficult ascent to the summit took over fourteen hours of continuous climbing.",
+      "tr": {
+        "fr": {
+          "word": "ascension",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Aufstieg",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ascenso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ascesa",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "subida",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "восхождение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صعود",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चढ़ाई",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an instance of rising or moving up through the air"
+  ],
+  "retired": []
+}

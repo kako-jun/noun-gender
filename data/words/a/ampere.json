@@ -1,0 +1,56 @@
+{
+  "en": "ampere",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The base unit of electric current in the International System of Units",
+      "example_en": "An ampere measures the flow of electrical current through a conductor in a circuit.",
+      "tr": {
+        "fr": {
+          "word": "ampère",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ampere",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "amperio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ampere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ampere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "ампер",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمبير",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "एम्पियर",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

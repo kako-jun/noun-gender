@@ -1,0 +1,58 @@
+{
+  "en": "merchandise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Goods to be bought and sold",
+      "example_en": "The high-quality unique merchandise in the store naturally attracted many curious customers and repeat buyers.",
+      "tr": {
+        "fr": {
+          "word": "marchandise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ware",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "mercancía",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "merce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "mercadoria",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "товар",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بضائع",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "माल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "products used to promote a particular entity"
+  ],
+  "retired": []
+}

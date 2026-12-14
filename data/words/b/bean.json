@@ -1,0 +1,58 @@
+{
+  "en": "bean",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An edible seed growing in long pods on certain leguminous plants",
+      "example_en": "The coffee bean must be carefully roasted to develop its complex flavor profile.",
+      "tr": {
+        "fr": {
+          "word": "haricot",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bohne",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "frijol",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "fagiolo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "feijão",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "боб",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "فاصوليا",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बीन",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the plant producing these seeds"
+  ],
+  "retired": []
+}

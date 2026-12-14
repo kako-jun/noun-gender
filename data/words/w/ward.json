@@ -1,0 +1,55 @@
+{
+  "en": "ward",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Hospital section",
+      "tr": {
+        "fr": {
+          "word": "salle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Station",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "reparto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ala",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "палата",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جناح",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "वार्ड",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

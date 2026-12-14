@@ -1,0 +1,55 @@
+{
+  "en": "completion",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action of finishing something",
+      "tr": {
+        "fr": {
+          "word": "achèvement",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Fertigstellung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "finalización",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "completamento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "conclusão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "завершение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إتمام",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "समापन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

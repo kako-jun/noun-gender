@@ -1,0 +1,58 @@
+{
+  "en": "reflex",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An action performed without conscious thought as a response to stimulus",
+      "example_en": "The knee reflex was an action performed without conscious thought testing neurological function.",
+      "tr": {
+        "fr": {
+          "word": "réflexe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reflex",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reflejo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "riflesso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "reflexo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "рефлекс",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "منعكس",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रतिवर्त",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "light reflected in a mirror"
+  ],
+  "retired": []
+}

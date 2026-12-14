@@ -1,0 +1,58 @@
+{
+  "en": "recollection",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or faculty of remembering something",
+      "example_en": "The vague recollection was the action of remembering something suggesting childhood summer vacation memories.",
+      "tr": {
+        "fr": {
+          "word": "souvenir",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Erinnerung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "recuerdo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ricordo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "lembrança",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "воспоминание",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ذكرى",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "स्मृति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a memory or thing remembered from the past"
+  ],
+  "retired": []
+}

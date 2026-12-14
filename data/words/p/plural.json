@@ -1,0 +1,58 @@
+{
+  "en": "plural",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A form of a word used to denote more than one",
+      "example_en": "The plural of child is children, which follows an irregular pattern in English grammar rules.",
+      "tr": {
+        "fr": {
+          "word": "pluriel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Plural",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "plural",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "plurale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "plural",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "множественное число",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جمع",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बहुवचन",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the plural number"
+  ],
+  "retired": []
+}

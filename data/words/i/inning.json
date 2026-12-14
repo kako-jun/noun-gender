@@ -1,0 +1,56 @@
+{
+  "en": "inning",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Each division of a game during which both sides have a turn at bat",
+      "example_en": "The extra inning extended the exciting baseball game well past midnight to the delight of fans.",
+      "tr": {
+        "fr": {
+          "word": "manche",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Inning",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "entrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "inning",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "entrada",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "иннинг",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شوط",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

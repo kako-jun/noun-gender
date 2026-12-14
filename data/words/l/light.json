@@ -1,0 +1,58 @@
+{
+  "en": "light",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The natural agent that stimulates sight and makes things visible",
+      "example_en": "The beautiful morning light streamed brilliantly through the bedroom windows and illuminated the entire room naturally.",
+      "tr": {
+        "fr": {
+          "word": "lumière",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Licht",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "luz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "luce",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "luz",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свет",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ضوء",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "प्रकाश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a source of illumination"
+  ],
+  "retired": []
+}

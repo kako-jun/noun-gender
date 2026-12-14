@@ -1,0 +1,56 @@
+{
+  "en": "cookie",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small sweet cake, typically round and flat, made from flour, sugar, and butter",
+      "example_en": "The chocolate cookie perfectly satisfied afternoon sweet cravings for the hungry children.",
+      "tr": {
+        "fr": {
+          "word": "biscuit",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Keks",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "galleta",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "biscotto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "biscoito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "печенье",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بسكويت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कुकी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

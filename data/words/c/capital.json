@@ -1,0 +1,55 @@
+{
+  "en": "capital",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "City",
+      "tr": {
+        "fr": {
+          "word": "capitale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hauptstadt",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "capital",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "capitale",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "capital",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "столица",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "عاصمة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "राजधानी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

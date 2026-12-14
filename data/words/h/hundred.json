@@ -1,0 +1,59 @@
+{
+  "en": "hundred",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The number equivalent to the product of ten and ten",
+      "example_en": "Exactly one hundred participants registered for the annual marathon race scheduled to begin early tomorrow morning.",
+      "tr": {
+        "fr": {
+          "word": "cent",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Hundert",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cien",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cento",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cem",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "сто",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مائة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "सौ",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "one more than ninety-nine",
+    "100"
+  ],
+  "retired": []
+}

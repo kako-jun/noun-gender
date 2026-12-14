@@ -1,0 +1,58 @@
+{
+  "en": "deflation",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The action or process of deflating or being deflated",
+      "example_en": "Economic deflation lowered consumer purchasing power significantly over time in the region.",
+      "tr": {
+        "fr": {
+          "word": "déflation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Deflation",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "deflación",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "deflazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "deflação",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "дефляция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "انكماش",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अपस्फीति",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "reduction of the general level of prices"
+  ],
+  "retired": []
+}

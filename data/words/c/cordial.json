@@ -1,0 +1,58 @@
+{
+  "en": "cordial",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sweet fruit-flavored drink",
+      "example_en": "The elderflower cordial refreshed all the guests at the pleasant summer garden party.",
+      "tr": {
+        "fr": {
+          "word": "sirop",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sirup",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cordial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cordiale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cordial",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "кордиал",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شراب",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "शर्बत",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a liqueur made from fruit juice and spirits"
+  ],
+  "retired": []
+}

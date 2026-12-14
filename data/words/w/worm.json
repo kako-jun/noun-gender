@@ -1,0 +1,55 @@
+{
+  "en": "worm",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Long soft animal",
+      "tr": {
+        "fr": {
+          "word": "ver",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Wurm",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "gusano",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "verme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "verme",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "червь",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دودة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कीड़ा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

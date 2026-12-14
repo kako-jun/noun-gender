@@ -1,0 +1,58 @@
+{
+  "en": "distraction",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Something that prevents concentration or diverts attention",
+      "example_en": "Constant distraction reduced workplace productivity levels dramatically every day for all workers.",
+      "tr": {
+        "fr": {
+          "word": "distraction",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ablenkung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "distracción",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "distrazione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "distração",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "отвлечение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تشتيت",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विकर्षण",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "extreme agitation of mind"
+  ],
+  "retired": []
+}

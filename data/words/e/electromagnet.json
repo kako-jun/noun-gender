@@ -1,0 +1,56 @@
+{
+  "en": "electromagnet",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A soft metal core made into a magnet by the passage of electric current through a coil",
+      "example_en": "The industrial electromagnet lifted several tons of scrap metal safely and efficiently at the recycling facility daily.",
+      "tr": {
+        "fr": {
+          "word": "électroaimant",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Elektromagnet",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "electroimán",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "elettromagnete",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "eletroímã",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "электромагнит",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مغناطيس كهربائي",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "विद्युत चुंबक",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

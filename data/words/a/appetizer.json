@@ -1,0 +1,56 @@
+{
+  "en": "appetizer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A small dish of food or drink taken before a meal to stimulate the appetite",
+      "example_en": "The restaurant serves complimentary shrimp appetizer to all guests while they review the menu.",
+      "tr": {
+        "fr": {
+          "word": "entrée",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Vorspeise",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "aperitivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "antipasto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "aperitivo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "закуска",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "مقبلات",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "भूख बढ़ाने वाला",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

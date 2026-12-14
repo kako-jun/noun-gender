@@ -1,0 +1,55 @@
+{
+  "en": "camel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Desert animal",
+      "tr": {
+        "fr": {
+          "word": "chameau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Kamel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "camello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "cammello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "camelo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "верблюд",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جمل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "ऊंट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

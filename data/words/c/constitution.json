@@ -1,0 +1,56 @@
+{
+  "en": "constitution",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The fundamental principles or established precedents that govern a state or organization",
+      "example_en": "The national constitution guarantees fundamental rights and freedoms to all citizens everywhere.",
+      "tr": {
+        "fr": {
+          "word": "constitution",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Verfassung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "constitución",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "costituzione",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "constituição",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "конституция",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دستور",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संविधान",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

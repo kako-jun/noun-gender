@@ -1,0 +1,55 @@
+{
+  "en": "borrowing",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Act of taking temporarily",
+      "tr": {
+        "fr": {
+          "word": "emprunt",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Ausleihe",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "préstamo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prestito",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "empréstimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "заимствование",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استعارة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "उधार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

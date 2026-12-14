@@ -1,0 +1,55 @@
+{
+  "en": "treasurer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Person managing money",
+      "tr": {
+        "fr": {
+          "word": "trésorier",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schatzmeister",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "tesorero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tesoriere",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tesoureiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "казначей",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمين الصندوق",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कोषाध्यक्ष",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "puzzle",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A game, toy, or problem designed to test ingenuity or knowledge",
+      "example_en": "The crossword puzzle challenged vocabulary and general knowledge skills during leisure time.",
+      "tr": {
+        "fr": {
+          "word": "puzzle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rätsel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "rompecabezas",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "puzzle",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "quebra-cabeça",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "головоломка",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لغز",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पहेली",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a person or thing difficult to understand"
+  ],
+  "retired": []
+}

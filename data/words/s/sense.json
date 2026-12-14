@@ -1,0 +1,58 @@
+{
+  "en": "sense",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A faculty by which the body perceives an external stimulus",
+      "example_en": "The sense of smell helped detect potential dangers in the immediate environment.",
+      "tr": {
+        "fr": {
+          "word": "sens",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sinn",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "sentido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "senso",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sentido",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "чувство",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "حاسة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "संवेदना",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "any of the faculties of sight, smell, hearing, taste, and touch"
+  ],
+  "retired": []
+}

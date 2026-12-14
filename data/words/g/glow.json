@@ -1,0 +1,58 @@
+{
+  "en": "glow",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A steady radiance of light or heat without flame",
+      "example_en": "The romantic candles cast a warm, soft glow throughout the elegant restaurant dining room.",
+      "tr": {
+        "fr": {
+          "word": "lueur",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Glühen",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "resplandor",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bagliore",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "brilho",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "свечение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "توهج",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चमक",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a feeling of warmth in the face from exertion or emotion"
+  ],
+  "retired": []
+}

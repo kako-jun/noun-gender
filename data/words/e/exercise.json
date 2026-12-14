@@ -1,0 +1,58 @@
+{
+  "en": "exercise",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Activity requiring physical effort, carried out to sustain or improve health and fitness",
+      "example_en": "Regular cardiovascular exercise significantly improves heart health and overall physical fitness.",
+      "tr": {
+        "fr": {
+          "word": "exercice",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Übung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "ejercicio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "esercizio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "exercício",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "упражнение",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "تمرين",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "व्यायाम",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the use or application of a faculty, right, or process"
+  ],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "bitter",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A pale amber-colored beer with a distinctive hoppy flavor",
+      "example_en": "The bartender served a pint of bitter with its characteristic hoppy flavor to the customer.",
+      "tr": {
+        "fr": {
+          "word": "bière amère",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bitterbier",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "cerveza amarga",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "bitter",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "cerveja",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "горькое пиво",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "بيرة مرة",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "कड़वी बीयर",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an alcoholic preparation flavored with plant extracts"
+  ],
+  "retired": []
+}

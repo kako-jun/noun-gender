@@ -1,0 +1,58 @@
+{
+  "en": "thirteenth",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Constituting number thirteen in a sequence",
+      "example_en": "The thirteenth amendment to the Constitution abolished slavery throughout the United States permanently.",
+      "tr": {
+        "fr": {
+          "word": "treizième",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Dreizehntel",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "decimotercero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "tredicesimo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "décimo terceiro",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "тринадцатая часть",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "ثالث عشر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तेरहवां",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "each of thirteen equal parts into which something is divided"
+  ],
+  "retired": []
+}

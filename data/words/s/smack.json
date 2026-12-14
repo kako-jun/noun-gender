@@ -1,0 +1,58 @@
+{
+  "en": "smack",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A sharp slap or blow, typically one given with the palm of the hand",
+      "example_en": "The gentle smack on the hand served as a mild correction for the child's behavior.",
+      "tr": {
+        "fr": {
+          "word": "claque",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Schlag",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "golpe",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "schiaffo",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "tapa",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "шлепок",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "صفعة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "थप्पड़",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a loud kiss"
+  ],
+  "retired": []
+}

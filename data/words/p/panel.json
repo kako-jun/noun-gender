@@ -1,0 +1,58 @@
+{
+  "en": "panel",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A flat or curved component forming part of a surface",
+      "example_en": "The large solar panel on the roof generated renewable energy efficiently.",
+      "tr": {
+        "fr": {
+          "word": "panneau",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Tafel",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "panel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "pannello",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "painel",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "панель",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "لوحة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पैनल",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a group of people assembled for discussion"
+  ],
+  "retired": []
+}

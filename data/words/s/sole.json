@@ -1,0 +1,58 @@
+{
+  "en": "sole",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The underside of a person's foot",
+      "example_en": "The rubber sole of the hiking boot provided excellent traction on slippery rocky terrain.",
+      "tr": {
+        "fr": {
+          "word": "semelle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Sohle",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "suela",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "suola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "sola",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "подошва",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "نعل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तलवा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "the section forming the underside of a piece of footwear"
+  ],
+  "retired": []
+}

@@ -1,0 +1,56 @@
+{
+  "en": "paralysis",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "Loss of the ability to move and feel parts of the body, typically caused by illness or injury to nerves or spinal cord",
+      "example_en": "Spinal injury caused permanent paralysis below waist level, requiring extensive rehabilitation and adaptation.",
+      "tr": {
+        "fr": {
+          "word": "paralysie",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Lähmung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "parálisis",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "paralisi",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "paralisia",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "паралич",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "شلل",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "पक्षाघात",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

@@ -1,0 +1,58 @@
+{
+  "en": "order",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "The arrangement of people or things according to a particular sequence",
+      "example_en": "The military order demanded immediate troop deployment to the region.",
+      "tr": {
+        "fr": {
+          "word": "ordre",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Befehl",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "orden",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "ordine",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "ordem",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "приказ",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "أمر",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "आदेश",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "an authoritative command"
+  ],
+  "retired": []
+}

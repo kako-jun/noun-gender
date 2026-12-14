@@ -1,0 +1,56 @@
+{
+  "en": "reindeer",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A deer of arctic and subarctic regions with large antlers, both sexes having branched antlers",
+      "example_en": "The arctic reindeer was a deer of arctic regions with large branched antlers.",
+      "tr": {
+        "fr": {
+          "word": "renne",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Rentier",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "reno",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "renna",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "rena",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "северный олень",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "رنة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "बारहसिंगा",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

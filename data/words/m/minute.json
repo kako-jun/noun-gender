@@ -1,0 +1,58 @@
+{
+  "en": "minute",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A period of time equal to sixty seconds",
+      "example_en": "Every single precious minute counted during the emergency rescue operation to save trapped miners.",
+      "tr": {
+        "fr": {
+          "word": "minute",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Minute",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "minuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "minuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "minuto",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "минута",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "دقيقة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "मिनट",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "a brief note of the proceedings"
+  ],
+  "retired": []
+}

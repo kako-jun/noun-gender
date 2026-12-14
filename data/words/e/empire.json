@@ -1,0 +1,56 @@
+{
+  "en": "empire",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "An extensive group of states or countries under a single supreme authority",
+      "example_en": "The British Empire once controlled territories on every continent across the globe.",
+      "tr": {
+        "fr": {
+          "word": "empire",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Reich",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "imperio",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "impero",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "império",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "империя",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "إمبراطورية",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "साम्राज्य",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}

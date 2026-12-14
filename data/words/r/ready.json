@@ -1,0 +1,59 @@
+{
+  "en": "ready",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "In a suitable state for an action or situation",
+      "example_en": "The state of ready was being in suitable condition for action prepared for deployment.",
+      "tr": {
+        "fr": {
+          "word": "disponibilité",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "Bereitschaft",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "disposición",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "prontezza",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "prontidão",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "готовность",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "استعداد",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "तैयारी",
+          "gender": "f",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [
+    "fully prepared",
+    "willing to do something"
+  ],
+  "retired": []
+}
