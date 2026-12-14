@@ -1,0 +1,159 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "noun-gender word file",
+  "description": "1語1ファイル data/words/{slug の先頭1文字}/{slug}.json の形。仕様は docs/data-model.md。ここで書けない検査（rep・id・retired の相互関係、ファイル名との一致など）は docs/data-model.md の「検査の規則」にあり、scripts/validate.py が行う。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["en", "rep", "next_id", "senses", "draft_senses", "retired"],
+  "properties": {
+    "en": {
+      "description": "英語の見出し語（小文字）。slug は en の空白を _ に置き換えたもの。大文字の表記は senses[].form に持つ。",
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:[ -][a-z0-9]+)*$",
+      "allOf": [
+        { "$ref": "#/$defs/noControl" },
+        { "not": { "pattern": "^(?:con|prn|aux|nul|com[0-9]|lpt[0-9])$" } }
+      ]
+    },
+    "rep": {
+      "description": "代表の意味の id。senses のどれかの id と同じ値（validate.py が検査）。",
+      "$ref": "#/$defs/senseId"
+    },
+    "next_id": {
+      "description": "次に新しい意味へ振る id。senses と retired のすべての id より大きい（validate.py が検査）。減らさない。",
+      "type": "integer",
+      "minimum": 2
+    },
+    "senses": {
+      "description": "認めた意味。id の昇順に並べる。",
+      "type": "array",
+      "minItems": 1,
+      "items": { "$ref": "#/$defs/sense" }
+    },
+    "draft_senses": {
+      "description": "まだ意味として認めていない英語の説明文。id を持たない。空でも省かない。",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "$ref": "#/$defs/text" }
+    },
+    "retired": {
+      "description": "消した意味の id の記録。id の昇順に並べる。空でも省かない。",
+      "type": "array",
+      "items": { "$ref": "#/$defs/retired" }
+    }
+  },
+  "$defs": {
+    "noControl": {
+      "description": "制御文字（改行・タブを含む）と U+2028・U+2029 を含まない。",
+      "type": "string",
+      "not": { "pattern": "[\\u0000-\\u001f\\u007f-\\u009f\\u2028\\u2029]" }
+    },
+    "text": {
+      "description": "空でない1行の文字列。先頭と末尾に空白がない。",
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\S(?:.*\\S)?$",
+      "allOf": [{ "$ref": "#/$defs/noControl" }]
+    },
+    "senseId": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "status": {
+      "description": "訳語（と性）がこの意味のものかについての印。legacy: 旧データから移しただけ / filled: 意味の id を見て記入 / reviewed: 人が確認。",
+      "enum": ["legacy", "filled", "reviewed"]
+    },
+    "statusNoLegacy": {
+      "description": "ja・zh は旧データから移す訳が無いので legacy を使わない。",
+      "enum": ["filled", "reviewed"]
+    },
+    "sense": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "gloss_en", "tr"],
+      "properties": {
+        "id": { "$ref": "#/$defs/senseId" },
+        "form": {
+          "description": "この意味の英語の表記が en と大文字小文字だけ違うときの表記（例 Turkey）。大文字を1つ以上含む。",
+          "type": "string",
+          "pattern": "^(?=.*[A-Z])[A-Za-z0-9]+(?:[ -][A-Za-z0-9]+)*$",
+          "allOf": [{ "$ref": "#/$defs/noControl" }]
+        },
+        "gloss_en": { "$ref": "#/$defs/text" },
+        "example_en": { "$ref": "#/$defs/text" },
+        "tr": {
+          "description": "言語ごとの訳。キーが無い言語は「訳は未収録」。キーの順序は fr, de, es, it, pt, ru, ar, hi, ja, zh。",
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "fr": { "$ref": "#/$defs/trMF" },
+            "de": { "$ref": "#/$defs/trMFN" },
+            "es": { "$ref": "#/$defs/trMF" },
+            "it": { "$ref": "#/$defs/trMF" },
+            "pt": { "$ref": "#/$defs/trMF" },
+            "ru": { "$ref": "#/$defs/trMFN" },
+            "ar": { "$ref": "#/$defs/trMF" },
+            "hi": { "$ref": "#/$defs/trMF" },
+            "ja": { "$ref": "#/$defs/trLabel" },
+            "zh": { "$ref": "#/$defs/trLabel" }
+          }
+        }
+      }
+    },
+    "trMF": {
+      "description": "fr, es, it, pt, ar, hi の訳。性は m・f・mf。複数形だけの名詞（plural_only）でも性は必須。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word", "gender", "status"],
+      "properties": {
+        "word": { "$ref": "#/$defs/text" },
+        "gender": { "enum": ["m", "f", "mf"] },
+        "plural_only": { "const": true },
+        "gloss": { "$ref": "#/$defs/text" },
+        "example": { "$ref": "#/$defs/text" },
+        "status": { "$ref": "#/$defs/status" }
+      }
+    },
+    "trMFN": {
+      "description": "de, ru の訳。性は m・f・n・mf。plural_only: true のときだけ gender を省ける。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word", "status"],
+      "properties": {
+        "word": { "$ref": "#/$defs/text" },
+        "gender": { "enum": ["m", "f", "n", "mf"] },
+        "plural_only": { "const": true },
+        "gloss": { "$ref": "#/$defs/text" },
+        "example": { "$ref": "#/$defs/text" },
+        "status": { "$ref": "#/$defs/status" }
+      },
+      "if": {
+        "required": ["plural_only"],
+        "properties": { "plural_only": { "const": true } }
+      },
+      "else": { "required": ["gender"] }
+    },
+    "trLabel": {
+      "description": "ja, zh の訳。word は短い見出し訳（例 銀行）。性は持たない。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word", "status"],
+      "properties": {
+        "word": { "$ref": "#/$defs/text" },
+        "gloss": { "$ref": "#/$defs/text" },
+        "example": { "$ref": "#/$defs/text" },
+        "status": { "$ref": "#/$defs/statusNoLegacy" }
+      }
+    },
+    "retired": {
+      "description": "消した意味。merged_into はまとめ先の意味の id（今ある意味）。まとめ先が無く捨てた意味では merged_into を省く。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id"],
+      "properties": {
+        "id": { "$ref": "#/$defs/senseId" },
+        "merged_into": { "$ref": "#/$defs/senseId" }
+      }
+    }
+  }
+}

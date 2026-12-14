@@ -1,0 +1,109 @@
+{
+  "en": "china",
+  "rep": 1,
+  "next_id": 4,
+  "senses": [
+    {
+      "id": 1,
+      "form": "China",
+      "gloss_en": "Asian country",
+      "tr": {
+        "fr": {
+          "word": "Chine",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "de": {
+          "word": "China",
+          "gender": "n",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "China",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "Cina",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "China",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "Китай",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "الصين",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "चीन",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ja": {
+          "word": "中国",
+          "status": "filled"
+        },
+        "zh": {
+          "word": "中国",
+          "status": "filled"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "gloss_en": "Fine white ceramic made by firing clay at a high temperature, or dishes made of it",
+      "example_en": "She keeps her grandmother's china in a glass cabinet.",
+      "tr": {
+        "fr": {
+          "word": "porcelaine",
+          "gender": "f",
+          "status": "filled"
+        },
+        "de": {
+          "word": "Porzellan",
+          "gender": "n",
+          "status": "filled"
+        },
+        "es": {
+          "word": "porcelana",
+          "gender": "f",
+          "status": "filled"
+        },
+        "it": {
+          "word": "porcellana",
+          "gender": "f",
+          "status": "filled"
+        },
+        "ru": {
+          "word": "фарфор",
+          "gender": "m",
+          "status": "filled"
+        },
+        "ja": {
+          "word": "磁器",
+          "status": "filled"
+        },
+        "zh": {
+          "word": "瓷器",
+          "status": "filled"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": [
+    {
+      "id": 3,
+      "merged_into": 2
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "en": "funeral",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "gloss_en": "A ceremony or service held shortly after a person's death, usually including the person's burial or cremation",
+      "example_en": "The solemn funeral service honored the beloved community leader's life and lasting contributions.",
+      "tr": {
+        "fr": {
+          "word": "funérailles",
+          "gender": "f",
+          "plural_only": true,
+          "status": "reviewed"
+        },
+        "de": {
+          "word": "Beerdigung",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "es": {
+          "word": "funeral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "it": {
+          "word": "funerale",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "pt": {
+          "word": "funeral",
+          "gender": "m",
+          "status": "legacy"
+        },
+        "ru": {
+          "word": "похороны",
+          "plural_only": true,
+          "status": "legacy"
+        },
+        "ar": {
+          "word": "جنازة",
+          "gender": "f",
+          "status": "legacy"
+        },
+        "hi": {
+          "word": "अंतिम संस्कार",
+          "gender": "m",
+          "status": "legacy"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}
