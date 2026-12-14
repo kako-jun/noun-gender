@@ -4,9 +4,9 @@
 設計の経緯は [Issue #8](https://github.com/kako-jun/noun-gender/issues/8)（意味を単位にする再設計）にある。
 データ作業の進め方は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10)、見た目は [Issue #9](https://github.com/kako-jun/noun-gender/issues/9) で扱う。
 
-**今の状態（PR 2 の時点）**: この文書と `data/schema/word.schema.json`（PR 1）に、語ファイルの検査 `scripts/validate_words.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）が入った。`data/words/` はまだ無い。
-アプリと D1 が読んでいる生きたデータは、移行の PR（下の「実装の順序」の PR 3）が入るまで `data/*.csv` のまま。
-CSV の規則は [docs/data-pipeline.md](data-pipeline.md) にある。
+**今の状態（PR 3 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
+入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）。
+アプリはまだ語ファイルを読まず、PR 3 の前に CSV から入れた D1 を読んでいる。語ファイルを直してもアプリには届かず、D1 を CSV から入れ直すこともできない。アプリが語ファイルを読むのは PR 4・PR 5 から（9章）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
 
 この文書だけを読んで、PR 2 の検査スクリプト（`scripts/validate_words.py`・`scripts/fmt.py`）と PR 3 の移行スクリプト（`scripts/migrate_from_csv.py`）が書けるように書く。
 
@@ -49,7 +49,7 @@ CSV の規則は [docs/data-pipeline.md](data-pipeline.md) にある。
 ## 3. 語ファイルの形
 
 形の定義は `data/schema/word.schema.json`（JSON Schema draft 2020-12）1つ。
-JSON Schema で書けない規則は 5章にあり、`scripts/validate_words.py`（PR 2 で足した。名前は 5章の冒頭）が検査する。
+JSON Schema で書けない規則は 5章にあり、`scripts/validate.py`（PR 2 で `validate_words.py` として足し、PR 3 で名前を変えた。5章の冒頭）が検査する。
 TS の型は PR 4 で、この schema から機械的に作る（型を手で書いて schema とずれないようにする。生成の道具は PR 4 で決める）。
 
 ### 3.1 語の階層
@@ -206,17 +206,17 @@ uv run python3 scripts/fmt.py --check    # 書き直さず、正規形でない�
 
 ## 5. 検査の規則
 
-`scripts/validate_words.py`（PR 2 で足した）が、`data/words/` の全ファイルに対して次を検査する。
+`scripts/validate.py` が、`data/words/` の全ファイルに対して次を検査する。
 
-スクリプトの名前: 今の `scripts/validate.py` は CSV の検査で、CLAUDE.md が「コミット前に必ず実行」とするもの。CSV は PR 3 まで正本なので、PR 2 では今の `validate.py` に手を付けず、JSON の検査を別の名前 `scripts/validate_words.py` で足す（PR 2〜PR 3 の間は両方を動かす）。PR 3 で CSV を消すとき、今の `validate.py` を消し、`validate_words.py` を `validate.py` に名前を変え、CLAUDE.md の手順も書き換える。この文書の `validate_words.py` は、PR 3 のあとは `validate.py` と読み替える。
+スクリプトの名前: PR 2 の時点の `scripts/validate.py` は CSV の検査だった。CSV は PR 3 まで正本だったので、PR 2 では CSV の検査に手を付けず、JSON の検査を別の名前 `scripts/validate_words.py` で足した（PR 2〜PR 3 の間は両方を動かした）。PR 3 で CSV を消したとき、CSV の検査を消し、`validate_words.py` を `validate.py` に名前を変え、CLAUDE.md の手順も書き換えた。この文書のうち PR 2 のことを書いた箇所に残る `validate_words.py` は、今の `validate.py` のこと。
 エラー（E・D）が1つでもあれば終了コード 1。警告（W）は一覧を出すだけで終了コードは 0（`--strict` を付けると警告でも 1）。
 番号は PR 2 のテストとメッセージで使う。
 
 ```bash
-uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py                          # data/words/ の全部
-uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py data/schema/examples/*.json   # ファイルやディレクトリを指定
-uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py --base origin/main       # D01〜D04 も（5.3）
-uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py --strict                 # 警告でも失敗にする
+uv run --with jsonschema==4.26.0 python3 scripts/validate.py                          # data/words/ の全部
+uv run --with jsonschema==4.26.0 python3 scripts/validate.py data/schema/examples/*.json   # ファイルやディレクトリを指定
+uv run --with jsonschema==4.26.0 python3 scripts/validate.py --base origin/main       # D01〜D04 も（5.3）
+uv run --with jsonschema==4.26.0 python3 scripts/validate.py --strict                 # 警告でも失敗にする
 ```
 
 CI（`.github/workflows/data.yml`）は Python 3.13 と jsonschema 4.26.0 に固定して動かす。NFC（E03・E12）と W04 は Python の `unicodedata` の版で、`data/schema/examples/invalid/expected.tsv` は jsonschema のエラーの出し方で、結果が変わりうるため。手元でも同じ版を使う。リポジトリの根の `.python-version`（`3.13`）で、手元の `uv run` も Python 3.13 で動く（CI では setup-uv が渡す `UV_PYTHON` が優先される）。
@@ -253,7 +253,7 @@ CI（`.github/workflows/data.yml`）は Python 3.13 と jsonschema 4.26.0 に固
 PR の検査（GitHub Actions、PR 2 で入れる）では、PR の基準のブランチと PR の先頭（head）の共通の祖先（merge-base）の語ファイルと、head の語ファイルを比べる。以下の「base」はこの merge-base のこと。
 
 - CI: `actions/checkout` に `ref: ${{ github.event.pull_request.head.sha }}` と `fetch-depth: 0` を指定し、PR の先頭のコミットそのものを取り出す（既定のままだと、取り出されるのは GitHub が作る試しのマージコミット `refs/pull/N/merge` で、PR の先頭ではない）。head はこのコミットの `data/words/`。`git merge-base origin/<基準のブランチ> HEAD` で base を求める（GitHub Actions では `<基準のブランチ>` は `github.base_ref`）。
-- 手元: `validate_words.py --base <git の参照>` は、`git merge-base <git の参照> HEAD` で base を求め、作業ツリーの `data/words/`（コミットしていない変更を含む）を head として同じ検査をする。
+- 手元: `validate.py --base <git の参照>` は、`git merge-base <git の参照> HEAD` で base を求め、作業ツリーの `data/words/`（コミットしていない変更を含む）を head として同じ検査をする。
 - base の語ファイルは `git ls-tree` と `git cat-file --batch` でまとめて読む（`git show` を1ファイルずつ呼ぶと 4,592回になるため。読む中身は同じ）。比べるのは同じパスのファイルどうし。base で読めないファイルは比べない。
 - `--base` の参照が無いとき、merge-base が見つからないときは、そう出して終了コード 2 にする（D の検査を黙って飛ばさない）。浅い clone（`git rev-parse --is-shallow-repository` が `true`）では、merge-base が見つかっても終了コード 2 にし、`fetch-depth: 0` を指定するよう出す。切られた履歴の上では、見つかった merge-base が本当の共通の祖先と違うことがあるため。
 - head のファイルが読めず base と比べられないとき（E01、またはシンボリックリンクで E04）は D01〜D03 を確かめない。引数でファイルを絞ったときなど、通常の検査がそのファイルに E01・E04 を出していなければ、「比べられない」としてその番号で出す（黙って飛ばさない）。base の側のシンボリックリンク（git のモード 120000）は語ファイルとみなさない。
@@ -270,8 +270,8 @@ PR の検査（GitHub Actions、PR 2 で入れる）では、PR の基準のブ�
 - W02: `example_en` が見出し語を含まない。判定: `en` と、同じ意味の `form`（あれば）のそれぞれの `’`（U+2019）を `'` に置き換えたものを `h`、`example_en` の `’` を `'` に置き換えたものを `t` として、`re.search(rf"\b{re.escape(h)}(?:s|es|'s|s')?(?!\w)", t, re.IGNORECASE)`（Python）がどれにも当たらなければ警告。`’` をそろえるのは、`form` が `o’clock` で例文が `o'clock` のとき（逆も）に要らない警告を出さないため。単語の境界で囲むので、複数形 boxes・所有格 bank's は通り、mice（mouse）や chemistry（chemist）は警告になる。後ろの境界を `\b` でなく `(?!\w)` にするのは、`form` がアポストロフィで終わるときのため。`'` の後ろの `\b` は「次が単語の文字」のときにしか当たらないので、`\b` では、文の中で後ろに空白や句読点が続く `form` を見つけられない。ただしこの違いが結果に出るのは、`form` が単語の中にもアポストロフィを持ち、`en` が例文に当たらないときだけ。例: `en` が `rocknrollin`、`form` が `rock'n'rollin'` で、例文 `They were rock'n'rollin' all night.` は、`en` では当たらず、`form` も `\b` では当たらない（`(?!\w)` なら当たる）。`goin'`（`en` は `goin`）のように末尾だけにアポストロフィがある `form` では、`en` の `goin` が `goin'` の中で当たるので、どちらでも同じ。`h` が単語の文字で終わるとき（`en` はいつもそう）は、`\b` と `(?!\w)` の結果は同じ。
 - W03: `gloss_en` が見出し語を含む（循環定義の疑い）。判定: W02 と同じく `’` を `'` に置き換えた `h` と、`gloss_en` の `’` を `'` に置き換えた `t` で、`re.search(rf"\b{re.escape(h)}(?!\w)", t, re.IGNORECASE)`（Python）がどれかに当たれば警告（後ろの境界は W02 と同じ理由で `(?!\w)`）。
 - W04: 訳語の文字の種類が言語に合わない。許す文字: fr・de・es・it・pt はラテン文字（アクセント付きを含む）、ru はキリル文字、ar はアラビア文字、hi はデーヴァナーガリー（ZWJ・ZWNJ を含む）、ja は漢字・ひらがな・カタカナ・長音符「ー」（U+30FC）・繰り返し記号「々」（U+3005）・「ヶ」（U+30F6）、zh は漢字。どの言語でも半角空白・ハイフン・アポストロフィ（`'` と `’`）は許す。中黒は ja・zh だけで許し、`・`（U+30FB）と `·`（U+00B7）の両方を許す。旧データの実情を PR 2 で測ってから、#10 の `apply.py` ではエラーにする。
-  - 判定（`validate_words.py` の `char_ok()`）: ラテン文字は Unicode の名前が `LATIN ` で始まる文字（`L` の類。`ß`・`œ` を含む）と、合成済みの形が無いときのアクセント記号 U+0300〜U+036F。キリル文字・アラビア文字・デーヴァナーガリーは、名前が `CYRILLIC `・`ARABIC `・`DEVANAGARI ` で始まる文字（`L` と `M` の類。アラビア文字の母音記号とタトウィール、デーヴァナーガリーの母音記号とヴィラーマを含み、句読点・数字は含まない）。漢字は名前が `CJK UNIFIED IDEOGRAPH`・`CJK COMPATIBILITY IDEOGRAPH` で始まる文字。ひらがなは U+3041〜U+3096、カタカナは U+30A1〜U+30FA。数字はどの言語でも許さない。
-  - PR 2 で測った結果: 今の CSV を 7.2 の手順で語ファイルにして検査すると、W04 は1件だけ（bulgogi の ru の訳語がラテン文字の `bulgogi`）。
+  - 判定（`validate.py` の `char_ok()`）: ラテン文字は Unicode の名前が `LATIN ` で始まる文字（`L` の類。`ß`・`œ` を含む）と、合成済みの形が無いときのアクセント記号 U+0300〜U+036F。キリル文字・アラビア文字・デーヴァナーガリーは、名前が `CYRILLIC `・`ARABIC `・`DEVANAGARI ` で始まる文字（`L` と `M` の類。アラビア文字の母音記号とタトウィール、デーヴァナーガリーの母音記号とヴィラーマを含み、句読点・数字は含まない）。漢字は名前が `CJK UNIFIED IDEOGRAPH`・`CJK COMPATIBILITY IDEOGRAPH` で始まる文字。ひらがなは U+3041〜U+3096、カタカナは U+30A1〜U+30FA。数字はどの言語でも許さない。
+  - PR 2 で測った結果: 旧 CSV を 7.2 の手順で語ファイルにして検査すると、W04 は1件だけ（bulgogi の ru の訳語がラテン文字の `bulgogi`）。
 - W05: de・ru の訳で `plural_only: true` と `gender` の両方がある。
 - W06: `draft_senses` の文字列が、同じ語のどれかの意味の `gloss_en` と同じ。
 - W07: `form` を持つ意味に `status: legacy` の訳がある。移行直後は大文字の64語が全部当たる。Turkey（鳥と国）、China（国と磁器）、Polish（説明は磨き剤なのに訳はポーランド語）のように意味が混ざった語を、#10 の確認タスクで先に直すための一覧。
@@ -287,8 +287,8 @@ PR の検査（GitHub Actions、PR 2 で入れる）では、PR の基準のブ�
 - NFD に崩した例が正規形と判定されない（`canonicalize()` が NFC に直す）。
 - この章の JSON が例のファイルと1文字も違わない。8.2 の参照実装がスクリプトの `normalize()` と同じで、8.2 の例の表がそのとおりに正規化される。
 
-正しい例のうち、bank・america・people の3つは移行（7章）が今の CSV から作るファイルとまったく同じ中身（PR 3 のテストの期待値に使える）。
-funeral・turkey・china・artist の4つは、移行のあとで #10 の作業や人の確認が進んだ状態の想像例（中身の一部は今の CSV と違う）。facade は今の CSV に無い語で、移行のあとに #10 で足したときの形を示す想像例（移したデータではない）。
+正しい例のうち、bank・america・people の3つは移行（7章）が旧 CSV から作ったファイルとまったく同じ中身（PR 3 の移行のテスト `scripts/tests/test_migrate_from_csv.py` の期待値に使っている）。
+funeral・turkey・china・artist の4つは、移行のあとで #10 の作業や人の確認が進んだ状態の想像例（中身の一部は旧 CSV と違う）。facade は旧 CSV に無い語で、移行のあとに #10 で足したときの形を示す想像例（移したデータではない）。
 
 ### 6.1 bank（移行の結果。意味の候補がある普通の語）
 
@@ -858,7 +858,7 @@ fr・es・it・pt の訳は指す人で性が変わるので、人が確認し�
 
 ### 6.8 facade（#10 であとから足す語の想像例。アクセント付きの form）
 
-facade は今の CSV（`data/words.csv`）に無い語で、移行（7章）では作られない。この例は、移行のあとで #10 の作業として新しい語を足したときの形を示すための想像例で、移したデータではない。訳は意味1を見て書いたので、性のある8言語と ja・zh の全部が `filled`。
+facade は旧 CSV（`data/words.csv`）に無い語で、移行（7章）では作られない。この例は、移行のあとで #10 の作業として新しい語を足したときの形を示すための想像例で、移したデータではない。訳は意味1を見て書いたので、性のある8言語と ja・zh の全部が `filled`。
 
 `en` と slug はアクセントを外した `facade`、本当の綴り `façade` は意味1の `form` に持つ。`form` を E11 の手順（3.2）にかけると `facade` になり、slug と同じ（E11 を通る）。英語の例文は `façade` を含むので、W02 も `form` で通る。
 
@@ -960,11 +960,22 @@ facade は今の CSV（`data/words.csv`）に無い語で、移行（7章）で�
 | `draft-senses-duplicate.json` | `draft_senses` に同じ文字列が2つある |
 | `next-id-1.json` | `next_id` が 1（2以上） |
 
-rep・id・retired の相互関係の誤り（5.2）は schema では見つからないので、`validate_words.py` のテスト（`scripts/tests/test_validate_words.py`）で扱う（`check_schema_examples.py` は、正しい例がこれらを満たすことだけを確かめる）。`validate_words.py` も、正しい例（`data/schema/examples/*.json`）をエラーなしで通し（警告は america と china の W07 だけ）、正しくない例を全部 E02 で落とす。
+rep・id・retired の相互関係の誤り（5.2）は schema では見つからないので、`validate.py` のテスト（`scripts/tests/test_validate.py`）で扱う（`check_schema_examples.py` は、正しい例がこれらを満たすことだけを確かめる）。`validate.py` も、正しい例（`data/schema/examples/*.json`）をエラーなしで通し（警告は america と china の W07 だけ）、正しくない例を全部 E02 で落とす。
 
 ## 7. 旧 CSV からの移行
 
-PR 3 の1回だけのスクリプト `scripts/migrate_from_csv.py` が、旧 CSV から `data/words/` の 4,592ファイルを作る。同じ PR で旧 CSV を消す（git の履歴には残る）。
+PR 3 の1回だけのスクリプト `scripts/migrate_from_csv.py` が、旧 CSV から `data/words/` の 4,592ファイルを作った。同じ PR で旧 CSV を消した（git の履歴には残る）。
+
+- 旧 CSV は、PR 3 の基準のコミット `bd080d1`（main）の `data/` にある。例 `git show bd080d1:data/words.csv`。
+- `migrate_from_csv.py` は、移行の手順の記録として、テスト `scripts/tests/test_migrate_from_csv.py`（小さな CSV で動かす）と一緒にリポジトリに残す。旧 CSV が無いので、作業ツリーのままでは動かさない。移行をやり直して確かめるときは、旧 CSV を取り出して `--src` に、`data/words/` の無い別のディレクトリを `--root` に渡す。
+
+```bash
+mkdir -p /tmp/old /tmp/out && git archive bd080d1 data | tar -x -C /tmp/old
+uv run --with jsonschema==4.26.0 python3 scripts/migrate_from_csv.py --src /tmp/old/data --root /tmp/out
+diff -r /tmp/out/data/words data/words   # 何も出なければ同じ
+```
+
+- スクリプトの動き: 7.1 と 7.2 のエラーを全部集め、1つでもあれば全部を出して止める（終了コード 1）。エラーが無ければ語ファイルを `data/` の下の一時ディレクトリに書き、`scripts/validate.py` の検査（E01〜E14）を通してから `data/words/` に名前を変える（終了コード 0）。検査に通らなければ一時ディレクトリを消して止める。どの場合も、止めたときは `data/words/` を作らずファイルを1つも残さない。`data/words/` がもうあれば、何もせずに止める（上書きしない）。
 
 ### 7.1 入力
 
@@ -1005,10 +1016,11 @@ PR 3 の1回だけのスクリプト `scripts/migrate_from_csv.py` が、旧 CSV
 
 ### 7.3 移行の確かめ
 
-- 移行の直後に `validate_words.py`（同じ PR で `validate.py` に名前を変えたもの）が E・D なしで通ること。
-- 数の期待値（今の CSV で測った値。PR 3 の説明に実測を書く）: ファイル 4,592、羅列型 707、`example_en` あり 3,709・なし 883、`form` あり 64、`draft_senses` が空でない語 2,014（合計 2,166個）、`plural_only` 14、ディレクトリごとの最大 `s` 529。整形した語ファイルの合計は約 5.8 MB（1ファイルの中央値 約 1.3 KB）。
+- 移行の直後に `validate.py`（PR 3 で `validate_words.py` から名前を変えたもの）が E・D なしで通ること。
+- 数の期待値（旧 CSV で測った値。PR 3 の実測は下）: ファイル 4,592、羅列型 707、`example_en` あり 3,709・なし 883、`form` あり 64、`draft_senses` が空でない語 2,014（合計 2,166個）、`plural_only` 14、ディレクトリごとの最大 `s` 529。整形した語ファイルの合計は約 5.8 MB（1ファイルの中央値 約 1.3 KB）。
 - 6.1〜6.3 の例（bank・america・people）と、移行が作るファイルがバイト単位で同じこと。
 - 警告 W01 の組の数が、5.4 に書いた期待値（旧 CSV での実測と同じ。fr 8、es 6、it 5、pt 3、ar 4、hi 20、de 4、ru 0）と合うこと。
+- PR 3 で測った結果: 上の数は全部期待値と同じ（合計 5.79 MB、中央値 1,285 バイト）。bank・america・people は例とバイト単位で同じ。`validate.py` はエラー 0・警告 W01 50（言語ごとの組の数も期待値と同じ）・W03 1（swift）・W04 1（bulgogi の ru）・W07 64。`fmt.py --check` は正規形でないもの 0。PR 1 と PR 2 のレビューで作った別の移行の試作とも、全ファイルがバイト単位で同じ。
 
 ### 7.4 移行で残すもの・捨てるもの（まとめ）
 
@@ -1224,3 +1236,12 @@ PR 2 のレビュー（2回目）で決めた細部。
 28. `data/words/` の上（`data/`）がシンボリックリンクのときも、`--base` の有無にかかわらず E04 にしてたどらない。`fmt.py` も書き直さない（5.2）。同じファイルに同じ行は1回だけ出す（schema が必須のキーの数だけ同じ E02 を出すため。5章の冒頭）。
 29. リポジトリの根に `.python-version`（`3.13`）を置き、手元の `uv run` を CI と同じ Python 3.13 にした（5章の冒頭）。
 30. テストと `--base` の検査は、git に何にも当たらないかもしれないパス（pathspec）を渡さない（git 2.56 は、追跡しているファイルが全部消えたときの `git add --update -- .` をエラーにする）。`--base` は `git ls-tree` の出力を `data/words/` で絞る（5.3）。
+
+PR 3 で決めた細部（移行の実装で決めたこと）。
+
+31. `migrate_from_csv.py` は、語ファイルを `data/` の下の一時ディレクトリに書いて `validate.py` の検査（E01〜E14）を通してから、`data/words/` に名前を変える。7.1 の「作った語ファイルが schema か 5.2 の規則に合わない」を、検査と同じ実装で確かめるため。止めたときはファイルを1つも残さず、`data/words/` がもうあれば上書きしない（7章の冒頭）。
+32. 7.2 の 9. で `translation` が空のときは、`gender` の値を見ずにキーを作らない（手順の順序どおり。今のデータでは訳語は全部埋まっている）。
+33. 読めない・UTF-8 でない・見出し行が違う CSV は、ファイルごとにエラーを1つだけ出し、行ごとの検査（欄の数・重複・つなぎ方）はしない。translations のファイルが読めないとき、語ごとの「行が無い」を 4,592個並べないため。
+34. `migrate_from_csv.py` は消さずにテストと一緒に残す（7章の冒頭）。旧 CSV は `bd080d1` から取り出せる。
+35. D1 の同期のスクリプト（`sync_to_d1.py`・`d1_sync_all.sh`・`d1_reset.sh`・`d1_schema.sql`）は旧 CSV を読むので、もう使えない。D1 を外すのは PR 7 の判断（9章の 7.）なので消さず、先頭に使えないことを書いた。`d1_sync_all.sh` と `d1_reset.sh` は D1 の中身を消してから CSV を読むので、旧 CSV が1つでも無ければ D1 に触る前に止める。`sync_to_d1.py` も旧 CSV が無ければ止める。
+36. CLAUDE.md・docs/data-pipeline.md・docs/architecture.md を語ファイルの形に書き換えた。README.md は英語の利用者向けの文書なので、データの節を英語で足した。

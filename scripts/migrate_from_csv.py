@@ -6,8 +6,10 @@ PR 3 で data/words/ を作り、同じ PR で旧 CSV を消した。旧 CSV は
 このスクリプトを作業ツリーのまま動かすことはない。移行の手順の記録として、テスト
 （scripts/tests/test_migrate_from_csv.py。小さな CSV で動かす）と一緒に残す。
 
-実行（旧 CSV を git の履歴から取り出したディレクトリを --src に渡す）:
-    uv run --with jsonschema==4.26.0 python3 scripts/migrate_from_csv.py --src DIR
+実行（旧 CSV は PR 3 の基準のコミット bd080d1 の data/ にある。取り出したディレクトリを --src に、
+data/words/ の無い別のディレクトリを --root に渡す。docs/data-model.md 7章の冒頭）:
+    mkdir -p /tmp/old /tmp/out && git archive bd080d1 data | tar -x -C /tmp/old
+    uv run --with jsonschema==4.26.0 python3 scripts/migrate_from_csv.py --src /tmp/old/data --root /tmp/out
 
     --src DIR   旧 CSV のあるディレクトリ（既定は data/）
     --root DIR  語ファイルを書くリポジトリの根（既定はこのスクリプトのリポジトリ）。DIR/data/words/ に書く

@@ -29,7 +29,16 @@
 - **CI/CD**: `npm run deploy` (手動デプロイ)
 - **Domain**: noun-gender.llll-ll.com
 
+## データの正本と流れ（Issue #8 の作り直しの途中）
+
+- **正本**: `data/words/` の語ファイル（1語1ファイルの JSON、4,592ファイル）。形・書式・検査の規則は [data-model.md](data-model.md)、直す手順とコマンドは [data-pipeline.md](data-pipeline.md)。
+- **検査**: `scripts/validate.py`（語ファイルの検査）・`scripts/fmt.py`（正規形への書き直し）。PR では GitHub Actions（`.github/workflows/data.yml`）が動かす。
+- **アプリが読むデータ**: 下の「データベース設計」の D1。中身は PR 3 の前に旧 CSV から入れたもので、旧 CSV を消したので入れ直せない。語ファイルを直してもアプリには届かない。
+- **今後の流れ**（data-model.md 9章）: PR 4 で語ファイルから検索・一覧・クイズ用の索引をビルドの時に作り（data-model.md 8章）、PR 5 でアプリが D1 の代わりに索引を読む。D1 と KV を外すかどうかは PR 7 で決める。
+
 ## データベース設計
+
+PR 5 まではアプリがこの D1 を読む。D1 の同期のスクリプト（`scripts/sync_to_d1.py`・`scripts/d1_sync_all.sh`・`scripts/d1_reset.sh`）は旧 CSV を読むもので、PR 3 からは使えない。
 
 ### 正規化スキーマ (2025-08-08)
 
