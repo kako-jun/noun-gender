@@ -1,0 +1,55 @@
+{
+  "en": "cafe",
+  "rep": 1,
+  "next_id": 2,
+  "senses": [
+    {
+      "id": 1,
+      "form": "café",
+      "gloss_en": "A small restaurant selling coffee, drinks and light meals",
+      "example_en": "We met at a small café near the station for coffee and croissants.",
+      "tr": {
+        "fr": {
+          "word": "café",
+          "gender": "m",
+          "status": "filled"
+        },
+        "de": {
+          "word": "Café",
+          "gender": "n",
+          "status": "filled"
+        },
+        "es": {
+          "word": "cafetería",
+          "gender": "f",
+          "status": "filled"
+        },
+        "it": {
+          "word": "caffè",
+          "gender": "m",
+          "status": "filled"
+        },
+        "pt": {
+          "word": "café",
+          "gender": "m",
+          "status": "filled"
+        },
+        "ru": {
+          "word": "кафе",
+          "gender": "n",
+          "status": "filled"
+        },
+        "ja": {
+          "word": "カフェ",
+          "status": "filled"
+        },
+        "zh": {
+          "word": "咖啡馆",
+          "status": "filled"
+        }
+      }
+    }
+  ],
+  "draft_senses": [],
+  "retired": []
+}
