@@ -1,4 +1,4 @@
-// src/lib/data.ts（語ファイルをビルドのときに読む部品。docs/data-model.md 2章・10章の 1.・76.・87.）と src/app/sitemap.ts（78.）のテスト。
+// src/lib/data.ts（語ファイルをビルドのときに読む部品。docs/data-model.md 2章・10章の 1.・76.・87.）と src/app/sitemap.ts（78.・88.）のテスト。
 // 本物の data/words は数を決め打ちしない（語を足すたびにテストを直さないため）。別の方法で数えた数と比べる。
 // { todo } のテストは、実装が仕様と違うところ。実装を直したら todo を外す。
 
@@ -233,39 +233,30 @@ describe("headingOf・repSense", () => {
   });
 });
 
-// ---- sitemap（10章の 78.） ----
-// src/app/sitemap.ts は `import { MetadataRoute } from 'next'`（type でない import）と '@/lib/data' を使うので、Node では直接 import
-// できない（F14）。写しの import を `import type` と本物の src/lib/data.ts に書き換えて読む。直接 import できるようになったら
-// 写しをやめ、下の todo を外す。
+// ---- sitemap（10章の 78.・88.） ----
+// src/app/sitemap.ts は `import type { MetadataRoute } from 'next'` と相対パスの ../lib/data.ts だけを使うので、Node が型を外して
+// 本物のファイルを直接 import する（F14）。
 
 const BASE = "https://noun-gender.llll-ll.com";
 type SitemapEntry = { url: string; lastModified?: unknown; changeFrequency?: string; priority?: number };
+type SitemapModule = { default: () => SitemapEntry[]; dynamic?: string };
 
-let sitemapCounter = 0;
-async function loadSitemapCopy(t: TestContext): Promise<() => SitemapEntry[]> {
-  const d = tmpDir(t, "ng-sitemap-");
-  let src = readFileSync(join(ROOT, "src", "app", "sitemap.ts"), "utf8");
-  src = src.replace(/import\s+\{\s*MetadataRoute\s*\}\s+from\s+(['"])next\1/, "import type { MetadataRoute } from 'next'");
-  src = src.replace(/(from\s+)(['"])(?:@\/lib\/data|\.\.\/lib\/data\.ts)\2/, `$1"${pathToFileURL(join(ROOT, "src", "lib", "data.ts")).href}"`);
-  assert.ok(!/from\s+['"]@\//.test(src), "sitemap.ts の '@/' の import を全部書き換えた");
-  writeFileSync(join(d, "package.json"), '{"type":"module"}\n');
-  writeFileSync(join(d, "sitemap.ts"), src);
-  const m = (await import(`${pathToFileURL(join(d, "sitemap.ts")).href}?v=${++sitemapCounter}`)) as { default: () => SitemapEntry[]; dynamic?: string };
-  assert.equal(m.dynamic, "force-static", "NEXT_OUTPUT=export のため");
+async function loadSitemap(): Promise<() => SitemapEntry[]> {
+  const m = (await import(pathToFileURL(join(ROOT, "src", "app", "sitemap.ts")).href)) as SitemapModule;
   return m.default;
 }
 
 describe("sitemap", () => {
   it("SM-01 項目は今の4ページと全部の語のページ", async (t) => {
-    const entries = (await loadSitemapCopy(t))();
+    const entries = (await loadSitemap())();
     const slugs = listSlugs(REAL_WORDS_DIR);
     assert.equal(entries.length, 4 + slugs.length);
     assert.deepEqual(entries.slice(0, 4).map((e) => e.url), [BASE, `${BASE}/search`, `${BASE}/quiz`, `${BASE}/about`]);
     t.diagnostic(`sitemap の URL ${entries.length}`);
   });
 
-  it("SM-02 語の項目は listSlugs() の順で /word/{slug}。キーは url だけ（lastModified を書かない）。URL は重ならない", async (t) => {
-    const entries = (await loadSitemapCopy(t))();
+  it("SM-02 語の項目は listSlugs() の順で /word/{slug}。キーは url だけ（lastModified を書かない）。URL は重ならない", async () => {
+    const entries = (await loadSitemap())();
     const words = entries.slice(4);
     assert.deepEqual(words.map((e) => e.url), listSlugs(REAL_WORDS_DIR).map((s) => `${BASE}/word/${s}`));
     for (const e of words) {
@@ -276,12 +267,9 @@ describe("sitemap", () => {
     assert.equal(new Set(entries.map((e) => e.url)).size, entries.length);
   });
 
-  test(
-    "SM-03 src/app/sitemap.ts を Node のテストから直接 import できる",
-    { todo: "F14: sitemap.ts が `import { MetadataRoute } from 'next'` と '@/lib/data' を使い、型外しの Node で読めない（写しで試している）" },
-    async () => {
-      const m = (await import(pathToFileURL(join(ROOT, "src", "app", "sitemap.ts")).href)) as { default: () => SitemapEntry[] };
-      assert.equal(m.default().length, 4 + listSlugs(REAL_WORDS_DIR).length);
-    },
-  );
+  test("SM-03 src/app/sitemap.ts を Node のテストから直接 import でき、ビルドで1回だけ作る（dynamic = 'force-static'）", async () => {
+    const m = (await import(pathToFileURL(join(ROOT, "src", "app", "sitemap.ts")).href)) as SitemapModule;
+    assert.equal(m.dynamic, "force-static", "NEXT_OUTPUT=export のため");
+    assert.equal(m.default().length, 4 + listSlugs(REAL_WORDS_DIR).length);
+  });
 });
