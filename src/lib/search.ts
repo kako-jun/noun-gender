@@ -23,6 +23,9 @@ import {
 
 export type { BrowseResult, Card, CardTranslation, QuizQuestion, SearchTableResult, Stats } from '@/lib/index-table';
 
+/** 検索ページの URL の lang を言語の並びにする（lang が無ければ全部の言語、`lang=` なら言語なし。中身は index-table.ts） */
+export { langsFromParam } from '@/lib/index-table';
+
 /** 索引を読んで検索キーの表を作る（1回だけ。失敗したら次に読み直す） */
 const loadTable = createIndexLoader(async () => {
   const res = await fetch(INDEX_URL);

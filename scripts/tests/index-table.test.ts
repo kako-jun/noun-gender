@@ -16,6 +16,7 @@ import {
   browseTable,
   buildTable,
   createIndexLoader,
+  langsFromParam,
   letterCountsTable,
   queryLower,
   quizTable,
@@ -518,6 +519,22 @@ describe("searchTable（本物のデータ）", () => {
       assert.equal(a.total, b.total);
       assert.deepEqual(a.cards, b.cards.slice(0, 50), q);
     }
+  });
+});
+
+// ---- 検索ページの URL の lang ----
+
+describe("langsFromParam（検索ページの URL の lang。10章の 72.・73.）", () => {
+  it("IT-73 lang が無い（null）ときだけ全部の言語（CARD_LANGS の順）。`lang=`（\"\"）は言語なしで、英語の表記だけで当たる", () => {
+    assert.deepEqual(langsFromParam(null), [...CARD_LANGS]);
+    assert.deepEqual(langsFromParam(new URLSearchParams("q=bank").get("lang")), [...CARD_LANGS], "lang が無い");
+    assert.deepEqual(langsFromParam(new URLSearchParams("q=bank&lang=").get("lang")), [], "lang= は空（全部の言語にしない）");
+    assert.deepEqual(langsFromParam(""), []);
+    assert.deepEqual(langsFromParam("fr-de"), ["fr", "de"]);
+    assert.deepEqual(langsFromParam("-fr--de-"), ["fr", "de"], "空の言語は除く");
+    const got = searchTable(fx(), "bank", langsFromParam(""), 50);
+    assert.deepEqual(ids(got.cards), ["bank#1", "banker#1"], "de の Bank（bench）では当たらない");
+    assert.ok(got.cards.every((c) => c.translations.length === 0), "カードに訳を出さない");
   });
 });
 

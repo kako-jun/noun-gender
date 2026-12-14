@@ -137,9 +137,8 @@ export const SearchBox = forwardRef<SearchBoxRef, SearchBoxProps>(function Searc
     return debounce((query: string, languages: string[]) => {
       const params = new URLSearchParams();
       if (query.trim()) params.set('q', query.trim());
-      if (languages.length > 0) {
-        params.set('lang', languages.join('-'));
-      }
+      // 言語を全部外したときも lang= を書く（lang が無いと全部の言語になる。docs/data-model.md 10章の 73.）
+      params.set('lang', languages.join('-'));
       window.history.replaceState(null, '', `/search?${params.toString()}`);
     }, 300);
   }, [])();
@@ -173,9 +172,8 @@ export const SearchBox = forwardRef<SearchBoxRef, SearchBoxProps>(function Searc
     if (activeTab === 'search' && query.trim()) {
       const params = new URLSearchParams();
       params.set('q', query.trim());
-      if (selectedLanguages.length > 0) {
-        params.set('lang', selectedLanguages.join('-'));
-      }
+      // 言語を全部外したときも lang= を書く（lang が無いと全部の言語になる。docs/data-model.md 10章の 73.）
+      params.set('lang', selectedLanguages.join('-'));
       window.history.replaceState(null, '', `/search?${params.toString()}`);
     }
   }, [selectedLanguages, activeTab, query]);

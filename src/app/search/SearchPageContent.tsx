@@ -13,17 +13,11 @@ import { ScrollToTop } from '@/components/ScrollToTop';
 import { useKeyboardShortcuts } from '@/hooks/useKeyboardShortcuts';
 import { useTranslations } from '@/hooks/useTranslations';
 import type { Card } from '@/types';
-import { SUPPORTED_LANGUAGES } from '@/types';
 import { Info } from 'lucide-react';
-import { search } from '@/lib/search';
+import { langsFromParam, search } from '@/lib/search';
 
 /** 1回に出す件数。「もっと見る」を押すたびにこの数ずつ増やす（docs/data-model.md 8.3） */
 const PAGE_SIZE = 50;
-
-/** URL の lang（- でつないだ言語）。無ければ全部の言語（検索欄の初期の選択と同じ） */
-function langsFromParam(param: string | null): string[] {
-  return param ? param.split('-').filter(Boolean) : Object.keys(SUPPORTED_LANGUAGES);
-}
 
 function SearchContent() {
   const [searchResults, setSearchResults] = useState<Card[]>([]);

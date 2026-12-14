@@ -44,6 +44,15 @@ export type Card = {
 /** 一覧のカードに出す言語の順序（今の画面と同じ） */
 export const CARD_LANGS: readonly IndexGenderLang[] = ["ar", "fr", "de", "hi", "it", "pt", "ru", "es"];
 
+/**
+ * 検索ページの URL の lang（言語を - でつないだもの）を言語の並びにする（10章の 72.・73.）。
+ * lang が無い（null）ときは全部の言語（CARD_LANGS の順。画面の言語の選択の最初の状態と同じ）。
+ * lang が空（`lang=`）なら言語なし（英語の表記だけで検索する）。searchParams.get() は `lang=` に "" を返すので、null だけを「無い」とする。
+ */
+export function langsFromParam(param: string | null): string[] {
+  return param === null ? [...CARD_LANGS] : param.split("-").filter(Boolean);
+}
+
 /** norm の欄の位置: 0 が英語の表記、1〜10 が INDEX_LANGS の順 */
 function normPos(lang: IndexLang): number {
   return 1 + INDEX_LANGS.indexOf(lang);
