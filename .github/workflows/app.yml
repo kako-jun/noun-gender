@@ -1,0 +1,79 @@
+# アプリのビルド（docs/data-model.md 8.4・9章の 5.）。npm の依存を入れ、検索索引を作り、型・lint・next build・
+# OpenNext（@opennextjs/cloudflare）のビルドを動かして、デプロイするファイルの数と大きさを出す。
+# デプロイはしない（Cloudflare には触らない。デプロイは PR 7 で決める）。データの検査は data.yml（npm を使わない）。
+# npm ci は --legacy-peer-deps を付けない（package-lock.json のとおりに入らなければ落とす）。
+name: app
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  build:
+    name: アプリのビルド
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      NEXT_TELEMETRY_DISABLED: "1"
+      WRANGLER_SEND_METRICS: "false"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+
+      - name: npm の依存
+        run: npm ci
+
+      - name: 検索索引のビルド
+        run: npm run build-data
+
+      - name: 型の確認
+        run: npm run typecheck
+
+      - name: lint
+        run: npm run lint
+
+      - name: next build
+        run: npm run build
+
+      # Cloudflare に載せる形（.open-next/）。中で next build をもう一度動かす（standalone の出力が要るため）
+      - name: OpenNext のビルド
+        run: npx opennextjs-cloudflare build
+
+      # デプロイするファイル: .open-next/assets と、デプロイのときに assets の cdn-cgi/_next_cache に写す .open-next/cache。
+      # Workers の静的ファイルは無料プランで 20,000 個まで。18,000 を超えたら警告を出す（ビルドは止めない）
+      - name: デプロイするファイルの数と大きさ
+        run: |
+          assets=$(find .open-next/assets -type f | wc -l)
+          cache=$(find .open-next/cache -type f | wc -l)
+          total=$((assets + cache))
+          handler=.open-next/server-functions/default/handler.mjs
+          handler_bytes=$(wc -c < "$handler")
+          handler_gzip=$(gzip -9 -c "$handler" | wc -c)
+          echo "assets $assets 個（$(du -sh .open-next/assets | cut -f1)）、cache $cache 個（$(du -sh .open-next/cache | cut -f1)）、合計 $total 個"
+          echo "handler.mjs $handler_bytes バイト（gzip $handler_gzip バイト）、.open-next $(du -sh .open-next | cut -f1)"
+          if [ "$total" -gt 18000 ]; then
+            echo "::warning title=デプロイするファイルの数::$total 個（無料プランの上限 20,000 の9割 18,000 を超えた）"
+          fi
+          {
+            echo "### デプロイするファイル（OpenNext）"
+            echo ""
+            echo "| assets | cache | 合計 | handler.mjs | gzip |"
+            echo "|---|---|---|---|---|"
+            echo "| $assets | $cache | $total | $handler_bytes バイト | $handler_gzip バイト |"
+            echo ""
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -1,6 +1,9 @@
 import { MetadataRoute } from 'next'
 import { listSlugs } from '@/lib/data'
 
+// ビルドで1回だけ作る（NEXT_OUTPUT=export の output: 'export' でも要る）
+export const dynamic = 'force-static'
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://noun-gender.llll-ll.com'
 

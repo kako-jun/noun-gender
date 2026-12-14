@@ -1,6 +1,9 @@
 import type { NextConfig } from 'next';
 
 const nextConfig: NextConfig = {
+  // NEXT_OUTPUT=export のときだけ静的ファイルだけを書き出す（out/）。切り替えるかは PR 7 で決める（docs/data-model.md 8.4）。
+  // 既定は OpenNext（@opennextjs/cloudflare）で Cloudflare Workers に載せる形
+  ...(process.env.NEXT_OUTPUT === 'export' ? { output: 'export' as const } : {}),
   images: {
     unoptimized: true,
   },
