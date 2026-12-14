@@ -67,7 +67,7 @@ scripts/
 ├── wordlib.py       # 語ファイルの共通の部品（正規形・正規化・規則）
 ├── check_schema_examples.py # schema・例・文書の突き合わせ
 ├── migrate_from_csv.py # 旧 CSV から data/words/ を作った1回だけの移行（記録として残す）
-├── build-data.ts    # 語ファイルから検索索引を作る（npm run build の prebuild。部品は lib/build-index.ts）
+├── build-data.ts    # 語ファイルから検索索引を作る（npm run build の prebuild。部品は lib/build-index.ts・lib/build-files.ts）
 ├── gen-types.ts     # schema から TS の型 src/types/word.ts を作る（--check で比べるだけ）
 ├── lib/             # Node のスクリプトの部品
 ├── tests/           # スクリプトのテスト（Python の unittest と Node の *.test.ts）

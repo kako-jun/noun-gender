@@ -7,6 +7,7 @@
 // 2 動かせない: 引数の誤り・指定したディレクトリが無い・ファイルを読み書きできない（EACCES、manifest のパスがディレクトリなど。
 // スタックトレースを出さずに1行で止める）。
 // 書く順序: 新しい索引 → manifest → 古い索引を消す（manifest が無い索引を指す時間を作らない。docs/data-model.md 8.1）。
+// 消す前に manifest を読み直し、違うデータで同時に動いた別の実行が書き換えていたら古い索引を消さない。
 // 既定のパスはリポジトリの根から: --words data/words、--out public/data、--manifest src/generated/data-manifest.ts。
 // --measure を付けると brotli（品質11）の大きさ、検索キーが「小文字にしただけ」と違う欄の数、
 // node --expose-gc で動かしたときはヒープの差も出す。
@@ -14,8 +15,8 @@
 import { appendFileSync, existsSync, lstatSync, mkdirSync, readdirSync, readFileSync, renameSync, statSync, unlinkSync, writeFileSync } from "node:fs";
 import { randomBytes } from "node:crypto";
 import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
+import { ignoreENOENT, isSystemError, removeOldIndexes } from "./lib/build-files.ts";
 import {
-  INDEX_FILE_PATTERN,
   TEMP_FILE_PATTERN,
   brotliSize,
   buildIndex,
@@ -80,20 +81,6 @@ function isDir(p: string): boolean {
     return statSync(p).isDirectory();
   } catch {
     return false;
-  }
-}
-
-/** 書き込み・読み込みのエラー（Node のシステムエラー）。code は "EACCES"・"EISDIR" など */
-function isSystemError(e: unknown): e is NodeJS.ErrnoException {
-  return e instanceof Error && typeof (e as NodeJS.ErrnoException).code === "string";
-}
-
-/** ENOENT（もう無い）だけを無視して fn を呼ぶ。同時に動いている別の実行が先に消したときのため */
-function ignoreENOENT(fn: () => void): void {
-  try {
-    fn();
-  } catch (e) {
-    if (!(isSystemError(e) && e.code === "ENOENT")) throw e;
   }
 }
 
@@ -181,19 +168,12 @@ function main(): void {
   // 1. 新しい索引  2. manifest（ここで新しい索引を指す）  3. 古い索引を消す。
   // どの時点で止まっても、manifest は書き終えた索引を指す（2 で止まれば古い manifest と古い索引がそのまま残る）
   if (writeAtomic(join(args.out, fileName), bytes)) written++;
-  if (writeAtomic(args.manifest, Buffer.from(manifestSource(fileName, index.rows.length), "utf8"))) written++;
+  const manifestBytes = Buffer.from(manifestSource(fileName, index.rows.length), "utf8");
+  if (writeAtomic(args.manifest, manifestBytes)) written++;
   // 名前が index.{10桁の16進}.json の古いファイルだけを消す（シンボリックリンクとほかのファイルには触らない）。
-  // 同時に動いている別の実行が先に消したもの（ENOENT）は無視する
-  let removed = 0;
-  for (const name of readdirSync(args.out)) {
-    if (name === fileName || !INDEX_FILE_PATTERN.test(name)) continue;
-    const p = join(args.out, name);
-    ignoreENOENT(() => {
-      if (!lstatSync(p).isFile()) return;
-      unlinkSync(p);
-      removed++;
-    });
-  }
+  // 同時に動いている別の実行が先に消したもの（ENOENT）は無視する。消す前に manifest を読み直し、
+  // 別の実行が書き換えていたら（違うデータで同時に動いたとき）その実行の索引を消さないよう1つも消さない
+  const { removed, skipped } = removeOldIndexes(args.out, fileName, args.manifest, manifestBytes);
   const elapsed = performance.now() - started;
 
   const rows = index.rows.length;
@@ -203,7 +183,7 @@ function main(): void {
     `索引 ${show(join(args.out, fileName))}`,
     `  行数 ${rows}（語 ${checked.words.length}）`,
     `  大きさ ${bytes.length} バイト（${kib(bytes.length)} KiB）、gzip ${gzip} バイト（${kib(gzip)} KiB）`,
-    `  build-data の時間 ${(elapsed / 1000).toFixed(2)} 秒、書いたファイル ${written}（索引と manifest のうち中身が変わったもの）、消した古い索引 ${removed}`,
+    `  build-data の時間 ${(elapsed / 1000).toFixed(2)} 秒、書いたファイル ${written}（索引と manifest のうち中身が変わったもの）、消した古い索引 ${removed}${skipped ? "（manifest が別の実行の書いた中身に変わっていたので消さなかった）" : ""}`,
     `manifest ${show(args.manifest)}`,
   ];
   process.stdout.write(lines.join("\n") + "\n");

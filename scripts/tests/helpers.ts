@@ -230,6 +230,7 @@ export function makeRepoCopy(t: TestContext): string {
   for (const rel of [
     "package.json",
     "scripts/build-data.ts",
+    "scripts/lib/build-files.ts",
     "scripts/lib/build-index.ts",
     "scripts/gen-types.ts",
     "src/lib/normalize.ts",

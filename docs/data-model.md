@@ -5,7 +5,7 @@
 データ作業の進め方は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10)、見た目は [Issue #9](https://github.com/kako-jun/noun-gender/issues/9) で扱う。
 
 **今の状態（PR 4 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
-入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）、検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts`。`npm run build` の前に prebuild で動く）・検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`・schema から作る型 `src/types/word.ts` とその生成器 `scripts/gen-types.ts`（PR 4）。
+入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）、検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts` と、古い索引を消す `scripts/lib/build-files.ts`。`npm run build` の前に prebuild で動く）・検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`・schema から作る型 `src/types/word.ts` とその生成器 `scripts/gen-types.ts`（PR 4）。
 アプリはまだ語ファイルも索引も読まず、PR 3 の前に CSV から入れた D1 を読んでいる。語ファイルを直してもアプリには届かず、D1 を CSV から入れ直すこともできない。アプリが索引と語ファイルを読むのは PR 5 から（9章）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
 
 この文書だけを読んで、PR 2 の検査スクリプト（`scripts/validate.py`・`scripts/fmt.py`）と PR 3 の移行スクリプト（`scripts/migrate_from_csv.py`）が書けるように書く。
@@ -1050,7 +1050,7 @@ PR 4 のビルドスクリプト `scripts/build-data.ts`（Node）が、語フ�
 ### 8.1 索引の中身と形
 
 - ファイル名は `index.{hash}.json`。`{hash}` はファイルの中身（バイト列）の SHA-256 の16進数の先頭10文字。中身が変わると名前が変わるので、無期限にキャッシュしてよい（`Cache-Control: public, max-age=31536000, immutable`）。このヘッダーは PR 5 で `public/_headers` に書く。
-- 置き場所は `public/data/index.{hash}.json`（URL は `/data/index.{hash}.json`）。OpenNext でも `output: 'export'` でも、そのまま静的ファイルとして配られる。`scripts/build-data.ts` は (1) 新しい索引を一時的な名前で書いてから名前を変え、(2) manifest（次の項目）を同じように書き、(3) そのあとで `public/data/` の中の名前が `^index\.[0-9a-f]{10}\.json$` に合う古いファイルだけを消す（ほかのファイルとシンボリックリンクには触らない。消す前にもう無くなっていたファイルは無視する。同時に2つ動かしたとき片方が落ちないため）。この順序なので、どこで止まっても manifest が無い索引を指すことはない。`public/data/` には索引が1つだけ残る。中身が同じファイルは書き直さない。一時的な名前は `.build-data-{pid}-{16進8桁}.tmp` で、毎回書く前に、書き出し先と manifest のディレクトリにあるこの形の普通のファイルのうち最後に書かれてから10分より古いもの（前の実行が落ちて残したもの）を消す（10分より新しいものは、同時に動いている別の実行のものかもしれないので残す）。
+- 置き場所は `public/data/index.{hash}.json`（URL は `/data/index.{hash}.json`）。OpenNext でも `output: 'export'` でも、そのまま静的ファイルとして配られる。`scripts/build-data.ts` は (1) 新しい索引を一時的な名前で書いてから名前を変え、(2) manifest（次の項目）を同じように書き、(3) そのあとで `public/data/` の中の名前が `^index\.[0-9a-f]{10}\.json$` に合う古いファイルだけを消す（ほかのファイルとシンボリックリンクには触らない。消す前にもう無くなっていたファイルは無視する。同時に2つ動かしたとき片方が落ちないため）。消す前に manifest を読み直し、(2) で書いた中身のままのときだけ消す。違うデータで同時に動いた別の実行が後から manifest を書き換えていたら、その実行の索引を消さないよう1つも消さず、出力の「消した古い索引 0」の後ろにそう書く（残った古い索引は次の実行が消す）。この順序なので、どこで止まっても manifest が無い索引を指すことはない。`public/data/` には索引が1つだけ残る（読み直して消さなかったときを除く）。違うデータで同時に動かしたときは、読み直しても、読み直してから消すまでの間や、別の実行が索引を書いてから manifest を書くまでの間に重なると、manifest が消えた索引を指すことがまだありうる。同時に動かしたときに約束するのは、どの実行も落ちないことと、同じデータなら索引が1つ残って manifest がそれを指すことだけ（ビルドを違うデータで同時に動かすことは想定しない）。中身が同じファイルは書き直さない。一時的な名前は `.build-data-{pid}-{16進8桁}.tmp` で、毎回書く前に、書き出し先と manifest のディレクトリにあるこの形の普通のファイルのうち最後に書かれてから10分より古いもの（前の実行が落ちて残したもの）を消す（10分より新しいものは、同時に動いている別の実行のものかもしれないので残す）。
 - アプリが索引の名前を知る方法: `build-data.ts` が新しい索引を書いた後に `src/generated/data-manifest.ts` を書く。中身は定数 `INDEX_URL`（例 `"/data/index.c7b27c48df.json"`）・`INDEX_VERSION`・`INDEX_ROWS` だけで、時刻のように毎回変わる値は書かない。PR 5 の `src/lib/search.ts` がこれを import する。
 - 索引と `src/generated/` は git に入れない（`.gitignore` に `/public/data/` と `/src/generated/`）。#10 で50語ずつ PR を出すたびにハッシュが変わり、差分がぶつかるため。`npm run build` の前に prebuild（`node scripts/build-data.ts`）で毎回作る。
 - 索引の形の定数と型（`version`・`langs`・列の位置・`IndexRow`・`IndexNorm`・`IndexFile`）は `src/lib/search-index.ts` にある。
@@ -1227,7 +1227,7 @@ PR 4 の実測（Node 22.23、PR 3 の直後の 4,592語、上の方法）:
 1. 仕様（PR #11）: `docs/data-model.md`、`data/schema/word.schema.json`、例と `scripts/check_schema_examples.py`
 2. 検査（PR 2）: `scripts/validate_words.py`（JSON の検査。CSV の検査の `scripts/validate.py` は PR 2 ではそのまま残し、PR 3 で消した）・`scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・unittest（`scripts/tests/`）、GitHub Actions の CI（`.github/workflows/data.yml`）
 3. 移行: `scripts/migrate_from_csv.py` で `data/words/` を作り、同じ PR で旧 CSV を消した。CSV の検査の `scripts/validate.py` を消し、`validate_words.py` を `validate.py` に名前を変えた。CLAUDE.md・README.md・docs/data-pipeline.md を新しい形に書き換えた
-4. ビルド: 検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts`）と prebuild、検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`、schema から TS の型を作る `scripts/gen-types.ts`（`src/types/word.ts`）。CI に Node の版の確認・型の確認・Node のテスト・索引のビルドを足した。索引の大きさと build-data の時間を測った（8.4）。npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 の最初に行う
+4. ビルド: 検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts`・`scripts/lib/build-files.ts`）と prebuild、検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`、schema から TS の型を作る `scripts/gen-types.ts`（`src/types/word.ts`）。CI に Node の版の確認・型の確認・Node のテスト・索引のビルドを足した。索引の大きさと build-data の時間を測った（8.4）。npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 の最初に行う
 5. アプリの配線: `src/lib/db.ts` → `src/lib/data.ts`、`src/lib/search.ts`、型と API。記憶術は削除
 6. 意味の表示: 語ページ・検索結果・クイズ
 7. デプロイと D1・KV の撤去（kako-jun の判断）
@@ -1311,7 +1311,7 @@ PR 4 で決めた細部（検索索引のビルドで決めたこと）。
 PR 4 のレビュー（テスト設計）で決めた細部。
 
 52. `build-data.ts` の書く順序を「新しい索引 → manifest → 古い索引を消す」にした（manifest が無い索引を指す時間を作らないため。8.1）。ファイルを読み書きできないとき（EACCES、manifest のパスがディレクトリなど）は、スタックトレースを出さずに1行のメッセージで終了コード 2 にした。終了コード 2 は「動かせない」（引数の誤り・指定したディレクトリが無いときと同じ）で、1 は語ファイルが索引に要る形に合わないときだけ。
-53. 古い索引を消すとき、もう無くなっていたファイル（ENOENT）は無視する（同時に2つ動かしたとき片方が落ちないため。8.1）。
+53. 古い索引を消すとき、もう無くなっていたファイル（ENOENT）は無視する（同時に2つ動かしたとき片方が落ちないため。8.1）。消す前に manifest を読み直すことは 61.。
 54. 一時ファイルの名前を `.build-data-{pid}-{16進8桁}.tmp` にし、毎回書く前に、書き出し先と manifest のディレクトリにあるこの形の普通のファイルで最後に書かれてから10分より古いものを消す（落ちた実行の消し残し。10分より新しいものは同時に動いている別の実行のものかもしれないので残す。ENOENT は無視する。8.1）。語ファイルが形に合わず終了コード 1 で止めるときは消さない（何も書き換えない）。
 55. `build-data.ts` が確かめる形に、`form` が空でない文字列であること、`en`・`form`・`word` が整形式の Unicode（`String.prototype.isWellFormed()`）であることを足した（43.）。
 56. 検索キーが空になる訳語の `norm` の欄は `""`（`0` ではない）のままにし、PR 5 の `search.ts` が真偽値で判定しないことを 8.1 に書いた。
@@ -1319,3 +1319,7 @@ PR 4 のレビュー（テスト設計）で決めた細部。
 58. `.gitattributes` で `src/types/word.ts` と `data/**` の改行を LF に固定した（Windows の `core.autocrlf` で CRLF にならないように。`gen-types.ts --check` と `fmt.py --check` はバイト単位で比べる）。今のファイルは全部 LF で、足しても作業ツリーは変わらない。
 59. 8.4 のメモリを、PR 4 で決めた測り方（`measureHeap()`）の実測で書き直した（今 約 5.1 MB、ja・zh を埋めた推定 約 5.5 MB、1行あたり約 1,197 バイト）。メモリ 10 MB に届く行数の目安を 11,600行からおよそ 8,300行に直した。設計レビューの値（約 3.6 MB）は別の測り方として表に残した。gzip 500 KiB（およそ 7,000行）が先に届くことは変わらない。切り替え条件と警告の条件は変えていない。
 60. CI の Node のテストは、TAP の出力の `# tests N` を数え、0件なら落とす（`node --test` は0件でも終了コード 0 のため。テストのファイルの置き場所や名前を間違えたまま通らないように）。
+
+PR 4 のレビュー（1回目）で決めた細部。
+
+61. `build-data.ts` は古い索引を消す前に manifest を読み直し、自分が書いた中身のままのときだけ消す。違うデータで同時に動いた別の実行が後から manifest を書き換えていたら、1つも消さず、出力の「消した古い索引 0」の後ろにそう書く（その実行の索引を消して、manifest が消えた索引を指すのを防ぐため）。manifest が無くなっていたときも消さない。これでも重なり方によっては manifest が消えた索引を指しうるので、同時に動かしたときに約束するのは「どの実行も落ちない」「同じデータなら索引が1つ残り、manifest がそれを指す」だけにした（8.1）。消す部品は `scripts/lib/build-files.ts` の `removeOldIndexes()` に分け、読み直しと ENOENT を無視することを、部品を直接呼ぶテストで確かめる（子プロセスを並べても確実には起きないため。一覧を取ってから消すまでの間にファイルを消すテスト用のフックを持ち、`build-data.ts` は渡さない）。
