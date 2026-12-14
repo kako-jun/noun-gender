@@ -131,6 +131,20 @@ describe("removeOldIndexes", () => {
     assert.deepEqual(r, { removed: 1, skipped: false }, "先に消されたものは数えない");
     assert.deepEqual(readdirSync(s.out), [NEW]);
   });
+
+  it("普通のファイルだと確かめてから消すまでの間に別の実行が消したファイルは、消した数に入れない", (t) => {
+    const s = setup(t);
+    const seen: string[] = [];
+    const r = removeOldIndexes(s.out, NEW, s.manifest, s.bytes, {
+      beforeUnlink: (p) => {
+        seen.push(p);
+        if (p === join(s.out, OLD1)) unlinkSync(p); // 別の実行が先に消した（この実行の unlink は ENOENT）
+      },
+    });
+    assert.deepEqual(seen.sort(), [join(s.out, OLD1), join(s.out, OLD2)].sort(), "古い索引ごとに1回呼ぶ");
+    assert.deepEqual(r, { removed: 1, skipped: false }, "この実行が消した OLD2 だけを数える");
+    assert.deepEqual(readdirSync(s.out), [NEW]);
+  });
 });
 
 describe("writeAtomic", () => {

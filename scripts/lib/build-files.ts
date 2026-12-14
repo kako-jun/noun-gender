@@ -69,6 +69,8 @@ function sameFile(path: string, bytes: Uint8Array, hooks: WriteAtomicHooks): boo
 export type RemoveOldIndexesHooks = {
   /** ディレクトリの一覧を取ったあと、1つのファイルを確かめて消す直前に呼ぶ */
   beforeRemove?: (path: string) => void;
+  /** 普通のファイルだと確かめたあと、消す（unlink）直前に呼ぶ */
+  beforeUnlink?: (path: string) => void;
 };
 
 /** removed: 消した古い索引の数。skipped: manifest がこの実行の索引を指していなかったので、1つも消さなかった */
@@ -107,6 +109,7 @@ export function removeOldIndexes(
     hooks.beforeRemove?.(p);
     ignoreENOENT(() => {
       if (!lstatSync(p).isFile()) return;
+      hooks.beforeUnlink?.(p);
       unlinkSync(p);
       removed++;
     });
