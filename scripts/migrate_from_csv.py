@@ -20,7 +20,8 @@ data/words/ の無い別のディレクトリを --root に渡す。docs/data-mo
        （E01〜E14。schema と 5.2 の規則）。
     3. エラーが1つも無いときだけ、一時ディレクトリを data/words/ に名前を変える。
        エラーがあれば一時ディレクトリを消し、data/words/ を作らない（ファイルを1つも残さない）。
-    data/words/ がもうあるときは、何もせずに止める（上書きしない）。
+    data/words/ がもうあるとき（シンボリックリンクも含む）と、data/ がシンボリックリンクのときは、
+    何もせずに止める（上書きしない。リンク先に書かない）。
 
 終了コード:
     0 = data/words/ を作った
@@ -35,6 +36,7 @@ import shutil
 import statistics
 import sys
 import tempfile
+import unicodedata
 from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
@@ -49,6 +51,7 @@ TR_COLUMNS = ["en", "translation", "gender", "meaning_translation"]
 EN_RE = re.compile(r"^[a-z0-9]+(?:[ -][a-z0-9]+)*$")  # docs/data-model.md 3.1（schema の en と同じ）
 RESERVED_RE = re.compile(r"^(?:con|prn|aux|nul|com[0-9]|lpt[0-9])$")  # Windows の予約名（2章）
 NEUTER_LANGS = {"de", "ru"}  # n（中性）と pl（複数形だけ）を移す言語
+IGNORED_COLUMNS = {"meaning_translation"}  # 読むが中身を捨てる欄（7.1）。NFC の検査もしない
 
 
 @dataclass
@@ -111,7 +114,13 @@ def read_table(path: Path, columns: list[str], errors: list[str]) -> list[Row] |
             if len(values) != len(columns):
                 errors.append(f"{name}:{i}: 欄の数が {len(values)} で、見出し行の {len(columns)} と違う")
                 continue
-            rows.append(Row(name, i, dict(zip(columns, values))))
+            row = Row(name, i, dict(zip(columns, values)))
+            for col, v in row.values.items():
+                # 4章の正規形は NFC。NFC でない値をそのまま移すと canonicalize() が黙って書き換え、
+                # 語ファイルが CSV と違ってしまう（例 U+212A KELVIN SIGN の K）。直さずに止める
+                if col not in IGNORED_COLUMNS and unicodedata.normalize("NFC", v) != v:
+                    errors.append(f"{name}:{i}: 欄 {col} の値 {v!r} が NFC でない")
+            rows.append(row)
     return rows
 
 
@@ -129,12 +138,18 @@ def load_inputs(src: Path, errors: list[str]) -> tuple[list[Row], dict[str, dict
     """words.csv の行と、言語ごとの {en: translations の行} を返す。7.1 のつなぎ方の問題も errors に足す。
 
     読めなかった translations の言語は None（その言語の「行が無い」を語ごとに出さない）。
+    words.csv が読めなかったときは、translations の行ごとの「words.csv に無い」も出さない（10章の 33.）。
+    words.csv に移せる語の行が1つも無いときもエラーにする（空の data/words/ を作らない）。
     """
     words = read_table(src / "words.csv", WORDS_COLUMNS, errors)
+    word_ens: set[str] | None = None
     if words is None:
         words = []
-    _duplicates(words, errors)
-    word_ens = {r.values["en"] for r in words}
+    else:
+        if not words:
+            errors.append("words.csv: 移せる語の行が1つも無い")
+        _duplicates(words, errors)
+        word_ens = {r.values["en"] for r in words}
     trs: dict[str, dict[str, Row] | None] = {}
     for lang in wl.GENDER_LANGS:
         rows = read_table(src / f"translations_{lang}.csv", TR_COLUMNS, errors)
@@ -143,7 +158,7 @@ def load_inputs(src: Path, errors: list[str]) -> tuple[list[Row], dict[str, dict
             continue
         _duplicates(rows, errors)
         for r in rows:
-            if r.values["en"] not in word_ens:
+            if word_ens is not None and r.values["en"] not in word_ens:
                 errors.append(f"{r.file}:{r.line}: en {r.values['en']!r} が words.csv に無い")
         trs[lang] = {}
         for r in rows:
@@ -263,11 +278,24 @@ def _count(built: list[Built]) -> Stats:
     return st
 
 
+def _refuse(data_dir: Path, words_dir: Path) -> str | None:
+    """data/ がシンボリックリンクか、data/words/ がもうある（壊れたリンクも含む）なら、止める理由を返す。"""
+    if data_dir.is_symlink():
+        return f"止めた: {data_dir} がシンボリックリンク（リンク先に書かない）"
+    if words_dir.is_symlink():
+        return f"止めた: {words_dir} がもうある（シンボリックリンク。上書きしない）"
+    if os.path.lexists(words_dir):
+        return f"止めた: {words_dir} がもうある（上書きしない）"
+    return None
+
+
 def migrate(src: Path, root: Path, out=print) -> int:
     root = root.resolve()
-    words_dir = root / "data" / "words"
-    if os.path.lexists(words_dir):
-        out(f"止めた: {words_dir} がもうある（上書きしない）")
+    data_dir = root / "data"
+    words_dir = data_dir / "words"
+    reason = _refuse(data_dir, words_dir)
+    if reason:
+        out(reason)
         return 1
 
     errors: list[str] = []
@@ -289,8 +317,8 @@ def migrate(src: Path, root: Path, out=print) -> int:
     # 語ファイルを data/ の下の一時ディレクトリに書き、検査を通ってから data/words/ に名前を変える
     import validate  # jsonschema が要るので、ここで読み込む
 
-    (root / "data").mkdir(parents=True, exist_ok=True)
-    tmp = Path(tempfile.mkdtemp(prefix=".words-migrating-", dir=root / "data"))
+    data_dir.mkdir(parents=True, exist_ok=True)
+    tmp = Path(tempfile.mkdtemp(prefix=".words-migrating-", dir=data_dir))
     try:
         sizes = []
         for b in built:
@@ -307,14 +335,25 @@ def migrate(src: Path, root: Path, out=print) -> int:
         bad = [p for p in shown if p.code[0] in "ED"]
         if bad:
             return _stop([f"作った語ファイルが検査に通らない: {p.line()}" for p in bad], out)
-        os.rename(tmp, words_dir)
+        # 検査の間に data/ や data/words/ ができていないか、名前を変える直前にもう一度確かめる。
+        # POSIX の rename は空のディレクトリを黙って置き換えるので、確かめてから名前を変える。
+        # それでも間に合わずに何かができていたら（空でないディレクトリ・ファイル・リンク）、rename が失敗する
+        reason = _refuse(data_dir, words_dir)
+        if reason:
+            out(reason)
+            return 1
+        try:
+            os.rename(tmp, words_dir)
+        except OSError as e:
+            out(f"止めた: 一時ディレクトリを {words_dir} に名前を変えられない: {e}")
+            return 1
     finally:
         if tmp.exists():
             shutil.rmtree(tmp)
 
     st = _count(built)
     per_dir = Counter(b.slug[0] for b in built)
-    top_dir, top_n = per_dir.most_common(1)[0]
+    top_dir, top_n = per_dir.most_common(1)[0] if per_dir else ("-", 0)
     warnings = Counter(p.code for p in shown if p.code[0] == "W")
     out(f"{words_dir.relative_to(root).as_posix()}/ に語ファイルを {nfiles} 件作った")
     out(f"  羅列型 {st.enumeration}")
@@ -323,7 +362,8 @@ def migrate(src: Path, root: Path, out=print) -> int:
     out(f"  draft_senses が空でない語 {st.draft_words}（合計 {st.draft_total} 個）")
     out(f"  plural_only {st.plural_only}")
     out(f"  ディレクトリごとの最大 {top_dir} {top_n}")
-    out(f"  合計 {sum(sizes) / 1e6:.2f} MB（1ファイルの中央値 {statistics.median(sizes):.0f} バイト）")
+    median = statistics.median(sizes) if sizes else 0
+    out(f"  合計 {sum(sizes) / 1e6:.2f} MB（1ファイルの中央値 {median:.0f} バイト）")
     out("検査（scripts/validate.py）: エラー 0 件、警告 " + (
         "、".join(f"{k} {v}" for k, v in sorted(warnings.items())) if warnings else "0 件"
     ))

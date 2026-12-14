@@ -1,6 +1,8 @@
 """scripts/migrate_from_csv.py のテスト（docs/data-model.md 7章）。小さな CSV を一時ディレクトリに作って移行する。"""
 
 import json
+import os
+from unittest import mock
 
 from support import EXAMPLES, RepoCase, run_cli, wl
 
@@ -73,15 +75,24 @@ class MigrateCase(RepoCase):
         self.assertEqual(len(words), 1)
         return next(iter(words.values()))["senses"][0]
 
+    def assert_nothing_written(self) -> None:
+        """data/words/ も一時ディレクトリも残っていない（data/ は無いか空）。"""
+        self.assertFalse(os.path.lexists(self.words))
+        data = self.root / "data"
+        self.assertEqual(sorted(data.iterdir()) if data.exists() else [], [])
+
+    def stops(self) -> list[str]:
+        """今の旧 CSV で移行し、止まって何も書かないことを確かめて出力を返す。"""
+        code, out = self.migrate()
+        self.assertEqual(code, 1, "\n".join(out))
+        self.assert_nothing_written()
+        return out
+
     def fails(self, *entries, expect: str, **extra) -> list[str]:
         """移行が止まり、expect を含む行が出て、data/words/ も一時ディレクトリも残らないことを確かめる。"""
         self.write(*entries, **extra)
-        code, out = self.migrate()
-        self.assertEqual(code, 1, "\n".join(out))
+        out = self.stops()
         self.assertTrue(any(expect in line for line in out), "\n".join(out))
-        self.assertFalse(self.words.exists())
-        data = self.root / "data"
-        self.assertEqual(sorted(data.iterdir()) if data.exists() else [], [])
         return out
 
 
@@ -208,6 +219,18 @@ class TranslationTest(MigrateCase):
         tr = self.sense(entry("window", ru=("окно", "n")))["tr"]
         self.assertEqual(tr["ru"]["gender"], "n")
 
+    def test_meaning_translation_is_ignored(self):
+        # meaning_translation の中身は捨てる（7.1）。NFC でなくても止めない
+        self.write(entry("thing"))
+        p = self.src / "translations_fr.csv"
+        p.write_text(p.read_text(encoding="utf-8").replace("thing\tchose\tf\t", "thing\tchose\tf\tune chose e\u0301"),
+                     encoding="utf-8", newline="")
+        code, out = self.migrate()
+        self.assertEqual(code, 0, "\n".join(out))
+        raw = (self.words / "t/thing.json").read_text(encoding="utf-8")
+        self.assertNotIn("une chose", raw)
+        self.assertEqual(json.loads(raw)["senses"][0]["tr"]["fr"], {"word": "chose", "gender": "f", "status": "legacy"})
+
     def test_word_is_stripped_and_empty_word_dropped(self):
         tr = self.sense(entry("thing", fr=("  chose ", "f"), es=("   ", "f"), it=("", "")))["tr"]
         self.assertEqual(tr["fr"]["word"], "chose")
@@ -256,7 +279,10 @@ class ExampleTest(MigrateCase):
                 self.assertIsNone(self.example(en, ex))
 
     def test_matches_lowercased_en_for_capitalized_word(self):
-        self.assertEqual(self.example("America", "Visit america soon."), "Visit america soon.")
+        # 判定は re.IGNORECASE なので結果では en と en0 を区別できない。小文字の en で判定することを呼び出しで確かめる
+        with mock.patch.object(mig, "has_headword", wraps=mig.has_headword) as hw:
+            self.assertEqual(self.example("America", "Visit america soon."), "Visit america soon.")
+        hw.assert_called_once_with("america", "Visit america soon.")
 
 
 class StopTest(MigrateCase):
@@ -266,29 +292,62 @@ class StopTest(MigrateCase):
         self.write(entry("thing"))
         p = self.src / "translations_fr.csv"
         p.write_bytes(p.read_bytes().replace(b"\n", b"\r\n"))
-        code, out = self.migrate()
-        self.assertEqual(code, 1)
+        out = self.stops()
         self.assertIn("translations_fr.csv: \\r を 2 個含む（改行は LF だけ）", out)
-        self.assertFalse(self.words.exists())
 
     def test_header(self):
         self.write(entry("thing"))
         p = self.src / "words.csv"
         p.write_text(p.read_text(encoding="utf-8").replace("example_en", "example"), encoding="utf-8")
-        code, out = self.migrate()
-        self.assertEqual(code, 1)
+        out = self.stops()
         self.assertTrue(any(line.startswith("words.csv:1: 見出し行が") for line in out), out)
-        self.assertFalse(self.words.exists())
 
     def test_translation_file_missing_reports_once(self):
         self.write(entry("thing"), entry("other"))
         (self.src / "translations_hi.csv").unlink()
-        code, out = self.migrate()
-        self.assertEqual(code, 1)
+        out = self.stops()
         hi = [line for line in out if "translations_hi.csv" in line]
         self.assertEqual(len(hi), 1, out)  # 語ごとの「行が無い」を出さない
         self.assertTrue(hi[0].startswith("translations_hi.csv: 読めない:"), hi)
-        self.assertFalse(self.words.exists())
+
+    def test_not_utf8(self):
+        self.write(entry("thing"))
+        p = self.src / "translations_ru.csv"
+        p.write_bytes(p.read_bytes() + b"other\t\xff\tf\t\n")
+        out = self.stops()
+        self.assertEqual(out[0], f"translations_ru.csv: UTF-8 として読めない（{p.stat().st_size - 5} バイト目）")
+        self.assertEqual(len(out), 2, out)  # その言語の行ごとの検査をしない
+
+    def test_unreadable_words_csv_reports_once(self):
+        # words.csv が読めないときは、translations の行ごとの「words.csv に無い」を並べない（10章の 33.）
+        cases = {
+            "bom": lambda p: p.write_bytes(b"\xef\xbb\xbf" + p.read_bytes()),
+            "not_utf8": lambda p: p.write_bytes(p.read_bytes() + b"caf\xe9\tx\t\n"),
+            "missing": lambda p: p.unlink(),
+        }
+        for name, spoil in cases.items():
+            with self.subTest(name):
+                self.tearDown()
+                self.setUp()
+                self.write(entry("thing"), entry("other"), entry("bank"))
+                spoil(self.src / "words.csv")
+                out = self.stops()
+                self.assertEqual(len(out), 2, out)
+                self.assertTrue(out[0].startswith("words.csv"), out)
+                self.assertEqual(out[1], "止めた: エラー 1 件。data/words/ は作っていない")
+
+    def test_empty_input(self):
+        # 見出し行だけの CSV からは何も作らない（空の data/words/ を作らない）
+        self.write()
+        out = self.stops()
+        self.assertEqual(out, ["words.csv: 移せる語の行が1つも無い", "止めた: エラー 1 件。data/words/ は作っていない"])
+
+    def test_not_nfc(self):
+        # U+212A KELVIN SIGN の K は小文字にすると ASCII の k になるが、NFC でないので移さない
+        self.fails(entry("\u212aey"), expect="words.csv:2: 欄 en の値 '\u212aey' が NFC でない")
+        self.tearDown()
+        self.setUp()
+        self.fails(entry("thing", fr=("chose\u0301", "f")), expect="translations_fr.csv:2: 欄 translation の値")
 
     def test_column_count(self):
         self.fails(entry("thing"), words_extra="broken\tonly two\n", expect="words.csv:3: 欄の数が 2 で、見出し行の 3 と違う")
@@ -347,6 +406,50 @@ class StopTest(MigrateCase):
         self.assertEqual(code, 1)
         self.assertIn("がもうある（上書きしない）", out[0])
         self.assertEqual(list(self.words.iterdir()), [])
+        self.assertEqual(list((self.root / "data").iterdir()), [self.words])
+
+    def test_dangling_symlink_at_words(self):
+        self.write(entry("thing"))
+        (self.root / "data").mkdir()
+        os.symlink(self.root / "nowhere", self.words)
+        code, out = self.migrate()
+        self.assertEqual((code, out), (1, [f"止めた: {self.words} がもうある（シンボリックリンク。上書きしない）"]))
+        self.assertTrue(self.words.is_symlink())
+        self.assertFalse((self.root / "nowhere").exists())
+        self.assertEqual(list((self.root / "data").iterdir()), [self.words])
+
+    def test_data_is_symlink(self):
+        self.write(entry("thing"))
+        outside = self.root / "outside"
+        outside.mkdir()
+        os.symlink(outside, self.root / "data")
+        code, out = self.migrate()
+        self.assertEqual((code, out), (1, [f"止めた: {self.root / 'data'} がシンボリックリンク（リンク先に書かない）"]))
+        self.assertEqual(list(outside.iterdir()), [])
+
+    def test_words_directory_appears_during_validation(self):
+        # 検査の間に data/words/ ができたら、名前を変えずに止め、一時ディレクトリを消す
+        import validate
+
+        def run_and_create(*args, **kwargs):
+            result = real_run(*args, **kwargs)
+            (self.words / "x").mkdir(parents=True)
+            return result
+
+        real_run = validate.run
+        self.write(entry("thing"))
+        with mock.patch.object(validate, "run", run_and_create):
+            code, out = self.migrate()
+        self.assertEqual((code, out), (1, [f"止めた: {self.words} がもうある（上書きしない）"]))
+        self.assertEqual(list((self.root / "data").iterdir()), [self.words])
+        self.assertEqual(list(self.words.iterdir()), [self.words / "x"])
+
+    def test_rename_failure(self):
+        self.write(entry("thing"))
+        with mock.patch.object(mig.os, "rename", side_effect=OSError(39, "Directory not empty")):
+            out = self.stops()
+        self.assertEqual(len(out), 1, out)
+        self.assertTrue(out[0].startswith(f"止めた: 一時ディレクトリを {self.words} に名前を変えられない:"), out)
 
     def test_all_errors_are_listed(self):
         out = self.fails(entry("thing", fr=("chose", "n")), entry("other", de=("Ding", "q")), expect="止めた: エラー 2 件")
