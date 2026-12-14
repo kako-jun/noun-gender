@@ -1314,3 +1314,4 @@ PR 4 のレビュー（テスト設計）で決めた細部。
 55. `build-data.ts` が確かめる形に、`form` が空でない文字列であること、`en`・`form`・`word` が整形式の Unicode（`String.prototype.isWellFormed()`）であることを足した（43.）。
 56. 検索キーが空になる訳語の `norm` の欄は `""`（`0` ではない）のままにし、PR 5 の `search.ts` が真偽値で判定しないことを 8.1 に書いた。
 57. Node と Python の正規化の違いを 8.2 に正確に書いた（1文字ずつでは一致し、語末のシグマの判定だけが前後の文字によって分かれる）。
+58. `.gitattributes` で `src/types/word.ts` と `data/**` の改行を LF に固定した（Windows の `core.autocrlf` で CRLF にならないように。`gen-types.ts --check` と `fmt.py --check` はバイト単位で比べる）。今のファイルは全部 LF で、足しても作業ツリーは変わらない。
