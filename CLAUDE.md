@@ -49,6 +49,11 @@ data/              # CSVマスターデータ（単一の真実の源、全フ�
 
 scripts/           # 検証・D1同期スクリプト
 ├── validate.py      # 検証ゲート（コミット前に必ず実行）
+├── validate_words.py # 語ファイル（data/words/）の検査（PR 3 で validate.py に名前を変える）
+├── fmt.py           # 語ファイルを正規形に書き直す
+├── wordlib.py       # 語ファイルの共通の部品（正規形・正規化・規則）
+├── check_schema_examples.py # schema・例・文書の突き合わせ
+├── tests/           # 検査スクリプトの unittest
 ├── sync_to_d1.py    # CSV→D1同期ロジック
 ├── d1_sync_all.sh   # 全削除→全挿入（日常使い）
 ├── d1_reset.sh      # スキーマ再作成→全挿入
@@ -68,6 +73,25 @@ uv run python3 scripts/validate.py
 # 事前確認のみ
 uv run python3 scripts/sync_to_d1.py --dry-run
 ```
+
+新しい語ファイル（`data/words/`。PR 3 の移行で作る。仕様は [docs/data-model.md](docs/data-model.md)）の検査と整形。`data/words/` がまだ無いうちは、どれも「まだ無い」と出して終了コード 0 で終わる。
+
+```bash
+# 語ファイルを正規形に書き直す（--check は書き直さずに一覧を出し、正規形でなければ終了コード 1）
+uv run python3 scripts/fmt.py
+uv run python3 scripts/fmt.py --check
+
+# 語ファイルの検査（エラーがあれば終了コード 1。警告は一覧だけ。--strict で警告も失敗にする）
+uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py
+# 変更前と比べる検査 D01〜D04 も（基準のブランチとの merge-base と、作業ツリーを比べる）
+uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py --base origin/main
+
+# schema・例・文書が合っているか、と検査スクリプトのテスト
+uv run --with jsonschema==4.26.0 python3 scripts/check_schema_examples.py
+PYTHONDONTWRITEBYTECODE=1 uv run --with jsonschema==4.26.0 python3 -m unittest discover -s scripts/tests
+```
+
+PR では GitHub Actions（`.github/workflows/data.yml`）が、CSV の検査・テスト・例の検査・語ファイルの整形の確認と、`--base` 付きの語ファイルの検査（E・W と D01〜D04。`data/words/` が無くても動かし、消えた語ファイルは D04 で落ちる）を動かす。CI は Python 3.13・jsonschema 4.26.0 に固定している（NFC と W04 は Python の版、`invalid/expected.tsv` は jsonschema の版で変わりうる）。リポジトリの根の `.python-version`（`3.13`）で手元の `uv run` も Python 3.13 になるので、上のコマンドのままで CI と同じ版で動く（jsonschema はコマンドの `--with jsonschema==4.26.0` で固定する）。
 
 Python の実行は常に `uv run python3` を使う。
 

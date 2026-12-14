@@ -1,0 +1,77 @@
+# データの検査（docs/data-model.md 5章）。
+# CSV（PR 3 まで正本）の検査、検査スクリプトのテスト、schema と例の突き合わせ、語ファイルの検査と整形の確認を毎回動かす。
+# PR では語ファイルの検査を --base 付きで1回だけ動かし、E・W に加えて変更前との比較（D01〜D04）もする。
+# data/words/ が無くても語ファイルの検査は動かす（PR 3 の前は 0 件で通り、data/words/ ごと消した PR は D04 で落ちる）。
+# Python と jsonschema の版を固定する（NFC・E12・W04 は unicodedata の版で、invalid/expected.tsv は jsonschema の
+# エラーの出し方で変わりうるため）。
+name: data
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  check:
+    name: データの検査
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      # PR では試しのマージコミットでなく PR の先頭のコミットそのものを取り出す。
+      # fetch-depth: 0 は、--base の merge-base を求めるのに基準のブランチの履歴が要るため。
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.11.32"
+          python-version: "3.13"
+          enable-cache: false
+
+      # uv run python3 が本当に 3.13 と jsonschema 4.26.0 で動くかを確かめる（違えばここで止める）
+      - name: Python と jsonschema の版
+        run: >-
+          uv run --with jsonschema==4.26.0 python3 -c
+          "import sys, unicodedata, importlib.metadata as m;
+          print(sys.version, 'unicodedata', unicodedata.unidata_version, 'jsonschema', m.version('jsonschema'));
+          sys.exit(sys.version_info[:2] != (3, 13) or m.version('jsonschema') != '4.26.0')"
+          && uv run python3 -c "import sys; print(sys.version); sys.exit(sys.version_info[:2] != (3, 13))"
+
+      - name: CSV の検査
+        run: uv run python3 scripts/validate.py
+
+      - name: 検査スクリプトのテスト
+        run: uv run --with jsonschema==4.26.0 python3 -m unittest discover -s scripts/tests -v
+
+      - name: schema・例・文書の突き合わせ
+        run: uv run --with jsonschema==4.26.0 python3 scripts/check_schema_examples.py
+
+      - name: 例の語ファイルの検査
+        run: uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py data/schema/examples/*.json
+
+      # PR では次の --base の検査が同じ E・W も確かめるので、ここは push だけ
+      - name: 語ファイルの検査
+        if: github.event_name != 'pull_request'
+        run: uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py
+
+      # data/words/ が無い・消えた PR でも必ず動かす（消えた語ファイルは D04）
+      - name: 語ファイルの検査と変更前との比較（D01〜D04）
+        if: github.event_name == 'pull_request'
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py --base "origin/$BASE_REF"
+
+      - name: 語ファイルの正規形の確認
+        run: uv run python3 scripts/fmt.py --check

@@ -1,7 +1,7 @@
 """data/schema/word.schema.json・data/schema/examples/・docs/data-model.md が互いに合っているかを確かめる。
 
 実行:
-    uv run --with jsonschema python3 scripts/check_schema_examples.py
+    uv run --with jsonschema==4.26.0 python3 scripts/check_schema_examples.py
 
 確かめること:
 - word.schema.json が JSON Schema（draft 2020-12）として正しい
@@ -14,10 +14,11 @@
   invalid/expected.tsv と完全に同じ（意図しない理由で落ちていたら失敗）
 - canonicalize() が文字列を NFC にする（NFD に崩したファイルは正規形と判定されない）
 - docs/data-model.md 6章の JSON が、例のファイルと1文字も違わない
-- docs/data-model.md 8.2 の正規化の参照実装が下の normalize() と同じで、例の表がそのとおりに正規化される
+- docs/data-model.md 8.2 の正規化の参照実装が scripts/wordlib.py の normalize() と同じで、例の表がそのとおりに正規化される
 
-schema で書けない検査の本体（rep・id・retired の相互関係など）は PR 2 の scripts/validate_words.py が行う。
-ここにある semantic_errors() はその一部を、例のファイルを確かめるためだけに書いたもの。
+正規形・E11・8.2 の参照実装（canonicalize()・form_key()・normalize()）と、schema で書けない規則のうち
+1つの語ファイルの中で決まるもの（word_problems()・value_problems()）は scripts/wordlib.py にあり、
+scripts/validate_words.py と同じものを使う。全部の規則の検査は scripts/validate_words.py が行う。
 """
 
 import copy
@@ -27,178 +28,44 @@ import sys
 import unicodedata
 from pathlib import Path
 
-from jsonschema import Draft202012Validator
+# scripts/__pycache__/ を作らない（wordlib を読み込む前に設定する。.gitignore にもある）
+sys.dont_write_bytecode = True
 
-ROOT = Path(__file__).resolve().parent.parent
-SCHEMA_PATH = ROOT / "data" / "schema" / "word.schema.json"
+from jsonschema import Draft202012Validator  # noqa: E402
+
+import wordlib  # noqa: E402
+from wordlib import (  # noqa: E402
+    ROOT,
+    SCHEMA_PATH,
+    SENSE_KEYS,
+    _ordered,
+    canonicalize,
+    form_key,
+    load,
+    normalize,
+    schema_location,
+    slug_of,
+    value_problems,
+    word_problems,
+)
+
 EXAMPLES_DIR = ROOT / "data" / "schema" / "examples"
 INVALID_DIR = EXAMPLES_DIR / "invalid"
 EXPECTED_PATH = INVALID_DIR / "expected.tsv"
 DOC_PATH = ROOT / "docs" / "data-model.md"
 
-# docs/data-model.md 4章のキーの順序
-WORD_KEYS = ["en", "rep", "next_id", "senses", "draft_senses", "retired"]
-SENSE_KEYS = ["id", "form", "gloss_en", "example_en", "tr"]
-LANGS = ["fr", "de", "es", "it", "pt", "ru", "ar", "hi", "ja", "zh"]
-TR_KEYS = ["word", "gender", "plural_only", "gloss", "example", "status"]
-RETIRED_KEYS = ["id", "merged_into"]
-
-
-def _ordered(obj: dict, keys: list[str]) -> dict:
-    out = {k: obj[k] for k in keys if k in obj}
-    out.update({k: v for k, v in obj.items() if k not in out})
-    return out
-
-
-def _nfc(value):
-    """キーと値の文字列を全部 NFC にする。"""
-    if isinstance(value, str):
-        return unicodedata.normalize("NFC", value)
-    if isinstance(value, list):
-        return [_nfc(v) for v in value]
-    if isinstance(value, dict):
-        return {_nfc(k): _nfc(v) for k, v in value.items()}
-    return value
-
-
-def canonicalize(word: dict) -> str:
-    """語ファイルの正規形の文字列を返す（schema に合う入力を前提にする）。文字列は NFC に直す。"""
-    w = _ordered(_nfc(word), WORD_KEYS)
-    senses = []
-    for s in sorted(w.get("senses", []), key=lambda s: s["id"]):
-        s = _ordered(s, SENSE_KEYS)
-        if "tr" in s:
-            tr = _ordered(s["tr"], LANGS)
-            s["tr"] = {lang: _ordered(entry, TR_KEYS) for lang, entry in tr.items()}
-        senses.append(s)
-    w["senses"] = senses
-    w["retired"] = [_ordered(r, RETIRED_KEYS) for r in sorted(w.get("retired", []), key=lambda r: r["id"])]
-    return json.dumps(w, ensure_ascii=False, indent=2) + "\n"
-
-
-# --- normalize: begin（docs/data-model.md 8.2 の参照実装。ここを変えたら文書も同じに直す）
-import re
-import unicodedata
-
-SPACES = re.compile(r"[\t\n\v\f\r \u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+")
-FOLD = str.maketrans({
-    "ß": "ss", "œ": "oe", "æ": "ae",  # ラテン文字の合字
-    "\u2018": "'", "\u2019": "'",  # ‘ ’ → '
-    "\u0649": "\u064a", "\u0629": "\u0647",  # ar: ى → ي、ة → ه
-})
-
-
-def normalize(s: str) -> str:
-    s = unicodedata.normalize("NFKD", s).lower().translate(FOLD)
-    out = []
-    for ch in s:
-        cp = ord(ch)
-        if 0x0300 <= cp <= 0x036F:  # ラテン文字・キリル文字のアクセント記号
-            if cp == 0x0306 and out and out[-1] == "и":  # й は残す
-                out.append(ch)
-            continue
-        if 0x064B <= cp <= 0x065F or cp == 0x0670 or cp == 0x0640:  # ar: 母音記号・ハムザ・マッダ・タトウィール
-            continue
-        if cp == 0x093C:  # hi: ヌクタ
-            continue
-        out.append(ch)
-    return SPACES.sub(" ", unicodedata.normalize("NFC", "".join(out))).strip(" ")
-# --- normalize: end
-
-
-def slug_of(en: str) -> str:
-    return en.replace(" ", "_")
-
-
-FORM_FOLD = str.maketrans({"æ": "ae", "œ": "oe", "ß": "ss", "\u2019": "'"})
-
-
-def form_key(form: str) -> str:
-    """E11 の手順（docs/data-model.md 3.2）。結果が slug と同じなら E11 を通る。
-
-    NFKD でなく NFD を使うので、互換文字（ſ・ǅ・ĳ など）は ASCII にならず落ちる。
-    ø・ł・đ・þ・ð・ı など NFD で分かれない文字も落ちる。
-    """
-    s = unicodedata.normalize("NFD", form).lower().translate(FORM_FOLD)
-    s = "".join(ch for ch in s if not 0x0300 <= ord(ch) <= 0x036F)
-    return slug_of(s.replace("'", ""))
-
 
 def semantic_errors(word: dict, slug: str) -> list[str]:
-    """E04（slug とファイル名）・E06〜E13 のうち、例のファイルを確かめるのに要るもの。"""
+    """E04（slug とファイル名）・E06〜E13 のうち、例のファイルを確かめるのに要るもの。
+
+    規則の本体は scripts/wordlib.py（scripts/validate_words.py と同じもの）。
+    """
     errs = []
     if slug_of(word["en"]) != slug:
         errs.append(f"E04: slug {slug_of(word['en'])!r} がファイル名 {slug!r} と違う")
-    ids = [s["id"] for s in word["senses"]]
-    rids = [r["id"] for r in word["retired"]]
-    if len(set(ids)) != len(ids):
-        errs.append("E06: senses の id が重複")
-    if any(i >= word["next_id"] for i in ids + rids):
-        errs.append("E07: next_id 以上の id がある")
-    if word["rep"] not in ids:
-        errs.append("E08: rep の意味が無い")
-    if len(set(rids)) != len(rids) or set(rids) & set(ids):
-        errs.append("E09: retired の id が重複、または senses にもある")
-    for r in word["retired"]:
-        if "merged_into" in r and (r["merged_into"] not in ids or r["merged_into"] == r["id"]):
-            errs.append(f"E10: retired {r['id']} の merged_into が今ある意味を指していない")
-    for s in word["senses"]:
-        if "form" in s:
-            form = s["form"]
-            if form == word["en"] or form_key(form) != slug_of(word["en"]):
-                errs.append(f"E11: form {form!r} が en {word['en']!r} に合わない")
-
-    def walk(v):
-        if isinstance(v, str):
-            if unicodedata.normalize("NFC", v) != v:
-                errs.append(f"E12: NFC でない文字列 {v!r}")
-        elif isinstance(v, float):
-            errs.append(f"E13: 整数の欄が小数 {v!r}")
-        elif isinstance(v, list):
-            for x in v:
-                walk(x)
-        elif isinstance(v, dict):
-            for k, x in v.items():
-                walk(k)
-                walk(x)
-
-    walk(word)
+    errs += [f"{code}: {msg}" for code, msg in word_problems(word) if code != "E14"]
+    errs += [f"{code}: {msg}" for code, msg in value_problems(word)]
     return errs
-
-
-def _no_duplicate_keys(pairs):
-    seen = {}
-    for key, value in pairs:
-        if key in seen:
-            raise ValueError(f"キーが重複している: {key!r}")
-        seen[key] = value
-    return seen
-
-
-def load(path: Path) -> tuple[bytes, dict]:
-    raw = path.read_bytes()
-    if raw.startswith(b"\xef\xbb\xbf"):
-        raise ValueError("先頭に BOM がある")
-    text = raw.decode("utf-8")
-    return raw, json.loads(text, object_pairs_hook=_no_duplicate_keys)
-
-
-def _schema_location(schema: dict, path) -> str:
-    """エラーの absolute_schema_path を、$ref をたどった先の schema の中の場所（例 #/$defs/noControl/not）にする。
-
-    jsonschema の absolute_schema_path は $ref を飛ばして参照先のキーワードを続けるので、
-    次のキーが今の場所に無く $ref があるときは、$ref の先に移ってから進む。
-    """
-    node, loc = schema, "#"
-    for key in path:
-        while isinstance(node, dict) and key not in node and "$ref" in node:
-            loc = node["$ref"]
-            node = schema
-            for part in loc.removeprefix("#/").split("/"):
-                node = node[part]
-        node = node[key]
-        loc += f"/{key}"
-    return loc
 
 
 def _errors(validator, data) -> list[tuple[str, str, str]]:
@@ -206,7 +73,7 @@ def _errors(validator, data) -> list[tuple[str, str, str]]:
         (
             "/".join(str(p) for p in e.absolute_path) or "(root)",
             e.validator,
-            _schema_location(validator.schema, e.absolute_schema_path),
+            schema_location(validator.schema, e.absolute_schema_path),
         )
         for e in validator.iter_errors(data)
     )
@@ -286,7 +153,7 @@ def check_docs_normalize() -> list[str]:
     """8.2 の参照実装がこのファイルの normalize() と同じか。例の表がそのとおりに正規化されるか。"""
     text = DOC_PATH.read_text(encoding="utf-8")
     problems = []
-    src = Path(__file__).read_text(encoding="utf-8")
+    src = Path(wordlib.__file__).read_text(encoding="utf-8")
     impl = re.search(r"# --- normalize: begin[^\n]*\n(.*?)# --- normalize: end", src, re.S).group(1)
     sec = re.search(r"^### 8\.2 .*?(?=^### )", text, re.M | re.S)
     if not sec:
@@ -294,7 +161,7 @@ def check_docs_normalize() -> list[str]:
     sec = sec.group(0)
     code = re.search(r"```python\n(.*?)```", sec, re.S)
     if not code or code.group(1) != impl:
-        problems.append("docs/data-model.md 8.2 の参照実装が scripts/check_schema_examples.py の normalize() と違う")
+        problems.append("docs/data-model.md 8.2 の参照実装が scripts/wordlib.py の normalize() と違う")
     rows = 0
     for line in sec.splitlines():
         cells = line.split("|")
