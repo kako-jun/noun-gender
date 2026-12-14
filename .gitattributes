@@ -1,0 +1,4 @@
+# 改行を LF に固定する（Windows の core.autocrlf で CRLF にならないように）。
+# src/types/word.ts は gen-types.ts --check がバイト単位で比べる。語ファイルと schema は fmt.py --check が比べる。
+src/types/word.ts text eol=lf
+data/** text eol=lf

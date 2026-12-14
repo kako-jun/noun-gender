@@ -4,9 +4,9 @@
 設計の経緯は [Issue #8](https://github.com/kako-jun/noun-gender/issues/8)（意味を単位にする再設計）にある。
 データ作業の進め方は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10)、見た目は [Issue #9](https://github.com/kako-jun/noun-gender/issues/9) で扱う。
 
-**今の状態（PR 3 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
-入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）。
-アプリはまだ語ファイルを読まず、PR 3 の前に CSV から入れた D1 を読んでいる。語ファイルを直してもアプリには届かず、D1 を CSV から入れ直すこともできない。アプリが語ファイルを読むのは PR 4・PR 5 から（9章）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
+**今の状態（PR 4 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
+入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）、検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts` と、索引と manifest を書いて古い索引を消す `scripts/lib/build-files.ts`。`npm run build` の前に prebuild で動く）・検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`・schema から作る型 `src/types/word.ts` とその生成器 `scripts/gen-types.ts`（PR 4）。
+アプリはまだ語ファイルも索引も読まず、PR 3 の前に CSV から入れた D1 を読んでいる。語ファイルを直してもアプリには届かず、D1 を CSV から入れ直すこともできない。アプリが索引と語ファイルを読むのは PR 5 から（9章）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
 
 この文書だけを読んで、PR 2 の検査スクリプト（`scripts/validate.py`・`scripts/fmt.py`）と PR 3 の移行スクリプト（`scripts/migrate_from_csv.py`）が書けるように書く。
 
@@ -50,7 +50,10 @@
 
 形の定義は `data/schema/word.schema.json`（JSON Schema draft 2020-12）1つ。
 JSON Schema で書けない規則は 5章にあり、`scripts/validate.py`（PR 2 で `validate_words.py` として足し、PR 3 で名前を変えた。5章の冒頭）が検査する。
-TS の型は PR 4 で、この schema から機械的に作る（型を手で書いて schema とずれないようにする。生成の道具は PR 4 で決める）。
+TS の型 `src/types/word.ts` は、この schema から `scripts/gen-types.ts`（npm の依存なし。PR 4）で機械的に作る（型を手で書いて schema とずれないようにする）。
+schema を変えたら `npm run gen-types` で型を作り直し、同じ PR に入れる。CI は `node scripts/gen-types.ts --check` で、schema から作った型がコミットした `src/types/word.ts` と同じかを確かめる（違えば終了コード 1）。
+型は schema より緩い。`pattern`・`minLength`・`minItems`・`minimum`・`uniqueItems`・`not` と `if`/`else` の制約は型に出さない（検査は `validate.py`）。たとえば `trMFN` の `gender` は、`plural_only: true` のときだけ省けるが、型では省ける欄（`gender?:`）にする。
+生成器が知らないキーワードが schema に出たら、型を書かずに止まる（終了コード 2）。型に出すかどうかを人が決めて、生成器の一覧に足す（10章の 45.）。
 
 ### 3.1 語の階層
 
@@ -975,7 +978,7 @@ uv run --with jsonschema==4.26.0 python3 scripts/migrate_from_csv.py --src /tmp/
 diff -r /tmp/out/data/words data/words   # 何も出なければ同じ
 ```
 
-- スクリプトの動き: 7.1 と 7.2 のエラーを全部集め、1つでもあれば全部を出して止める（終了コード 1）。エラーが無ければ語ファイルを `data/` の下の一時ディレクトリに書き、`scripts/validate.py` の検査（E01〜E14）を通してから `data/words/` に名前を変える（終了コード 0）。検査に通らなければ一時ディレクトリを消して止める。どの場合も、止めたときは `data/words/` を作らずファイルを1つも残さない。`data/words/` がもうあれば（シンボリックリンクも、リンク先の無いリンクも含む）、何もせずに止める（上書きしない）。`data/` がシンボリックリンクのときも、リンク先に書かずに止める。名前を変える直前にも `data/words/` が無いことを確かめ、名前を変えられなければ一時ディレクトリを消して止める。
+- スクリプトの動き: 7.1 と 7.2 のエラーを全部集め、1つでもあれば全部を出して止める（終了コード 1）。エラーが無ければ語ファイルを `data/` の下の一時ディレクトリに書き、`scripts/validate.py` の検査（E01〜E14）を通してから `data/words/` に名前を変える（終了コード 0）。検査に通らなければ一時ディレクトリを消して止める。どの場合も、止めたときは `data/words/` を作らずファイルを1つも残さない。`data/words/` がもうあれば（シンボリックリンクも、リンク先の無いリンクも含む）、何もせずに止める（上書きしない）。`data/` がシンボリックリンクのときも、何もせずに止める（一時ディレクトリと `data/words/` をリンク先に作らないため）。`data/` がディレクトリでないとき（ファイルなど）も、CSV を読む前に何もせずに止める（`data/` の下に一時ディレクトリを作れないため。CSV を読んで検査したあとで書けずに止まるより、先に止める）。名前を変える直前にも `data/words/` が無いことを確かめ、名前を変えられなければ一時ディレクトリを消して止める。
 
 ### 7.1 入力
 
@@ -1046,7 +1049,12 @@ PR 4 のビルドスクリプト `scripts/build-data.ts`（Node）が、語フ�
 
 ### 8.1 索引の中身と形
 
-- ファイル名は `index.{hash}.json`。`{hash}` はファイルの中身（バイト列）の SHA-256 の16進数の先頭10文字。中身が変わると名前が変わるので、無期限にキャッシュしてよい（`Cache-Control: public, max-age=31536000, immutable`）。置き場所とアプリへの名前の渡し方は PR 4 で決める。
+- ファイル名は `index.{hash}.json`。`{hash}` はファイルの中身（バイト列）の SHA-256 の16進数の先頭10文字。中身が変わると名前が変わるので、無期限にキャッシュしてよい（`Cache-Control: public, max-age=31536000, immutable`）。このヘッダーは PR 5 で `public/_headers` に書く。
+- 置き場所は `public/data/index.{hash}.json`（URL は `/data/index.{hash}.json`）。OpenNext でも `output: 'export'` でも、そのまま静的ファイルとして配られる。`scripts/build-data.ts` は (1) 新しい索引を一時的な名前で書いてから名前を変え、(2) manifest（次の項目）を同じように書き、(3) そのあとで `public/data/` の中の名前が `^index\.[0-9a-f]{10}\.json$` に合う古いファイルだけを消す（ほかのファイルとシンボリックリンクには触らない。消す前にもう無くなっていたファイルは無視する。同時に2つ動かしたとき片方が落ちないため）。消す前に manifest を読み直し、(2) で書いた中身のままのときだけ消す。違うデータで同時に動いた別の実行が後から manifest を書き換えていたら、その実行の索引を消さないよう1つも消さず、出力の「消した古い索引 0」の後ろにそう書く（残った古い索引は次の実行が消す）。この順序なので、どこで止まっても manifest が無い索引を指すことはない。`public/data/` には索引が1つだけ残る（読み直して消さなかったときを除く）。違うデータで同時に動かしたときは、読み直しても、読み直してから消すまでの間や、別の実行が索引を書いてから manifest を書くまでの間に重なると、manifest が消えた索引を指すことがまだありうる。同時に動かしたときに約束するのは、どの実行も落ちないこと（違うデータでも）と、同じデータなら索引が1つ残って manifest がそれを指すことだけ（ビルドを違うデータで同時に動かすことは想定しない）。中身が同じファイルは書き直さない。中身を比べる間にそのファイルが無くなっていたら（違うデータで同時に動いた別の実行が古い索引として消したとき）、無いものとして書く（落ちないため）。一時的な名前は `.build-data-{pid}-{16進8桁}.tmp` で、毎回書く前に、書き出し先と manifest のディレクトリにあるこの形の普通のファイルのうち最後に書かれてから10分より古いもの（前の実行が落ちて残したもの）を消す（10分より新しいものは、同時に動いている別の実行のものかもしれないので残す）。
+- アプリが索引の名前を知る方法: `build-data.ts` が新しい索引を書いた後に `src/generated/data-manifest.ts` を書く。中身は定数 `INDEX_URL`（例 `"/data/index.c7b27c48df.json"`）・`MANIFEST_INDEX_VERSION`（索引の `version` と同じ値）・`INDEX_ROWS` だけで、時刻のように毎回変わる値は書かない。PR 5 の `src/lib/search.ts` がこれを import する。版の定数の名前を `src/lib/search-index.ts` の `INDEX_VERSION` と変えてあるので、両方を import しても名前がぶつからない。
+- 索引と `src/generated/` は git に入れない（`.gitignore` に `/public/data/` と `/src/generated/`）。#10 で50語ずつ PR を出すたびにハッシュが変わり、差分がぶつかるため。`npm run build` の前に prebuild（`node scripts/build-data.ts`）で毎回作る。
+- 索引の形の定数と型（`version`・`langs`・列の位置・`IndexRow`・`IndexNorm`・`IndexFile`）は `src/lib/search-index.ts` にある。
+- `build-data.ts` は索引に要る形だけを確かめる（10章の 43.）。合わない語ファイルがあれば、当たったものを全部「パス: 説明」で出し、ファイルを1つも書かずに終了コード 1 で止める。全部の規則の検査は `validate.py` の役目。
 - JSON は空白を入れずに1行で書く。ASCII 以外の文字は `\uXXXX` に置き換えない。
 - 形はキー付きのオブジェクトでなく配列の配列（キー付きにすると gzip 442 KiB・メモリ 4.7 MB に増えるため）。
 
@@ -1067,6 +1075,7 @@ PR 4 のビルドスクリプト `scripts/build-data.ts`（Node）が、語フ�
 - `norm`: 検索用に正規化した文字列。`rows` と同じ順序・同じ個数の配列。対象は各行の11個の文字列（`rows` の 2（英語の表記）と10言語の訳語・見出し訳。英語・fr・de・es・it・pt・ru・ar・hi・ja・zh の順）で、それぞれに 8.2 の正規化をかけたものを「検索キー」と呼ぶ。大きさを抑えるため、検索キーが元の文字列を小文字にしただけ（JS の `toLowerCase()`）と同じ欄は書かない:
   - 行の11欄が全部「小文字にしただけ」と同じなら、その行の `norm` は `0`。
   - そうでなければ11個の配列で、「小文字にしただけ」と同じ欄は `0`、違う欄だけ検索キーの文字列を書く。
+  - 欄の値 `""` は検索キーが空という意味で（例 空白や結合文字だけの訳語）、`0`（小文字にしただけと同じ）とは別。PR 5 の `search.ts` は欄を真偽値で判定せず（`""` も `0` も偽になるため）、`=== 0` で見分ける。
   - ブラウザは読み込んだときに、`0` の欄を元の文字列の `toLowerCase()` で埋めて検索キーの表を作る。8.2 の正規化そのものはビルド時に済ませ、ブラウザでは検索語にだけかける。
   - 今のデータでは、41,328欄（訳の無い欄を除く）のうち検索キーが「小文字にしただけ」と違うのは 6,867欄（ar 1,871、pt 1,469、fr 1,227、es 1,189、de 631、hi 193、it 189、ru 98、英語の表記 0）。全部の検索キーを書くと gzip が倍近くになる（8.4）。
 - 行に入れる意味: どの語でも代表の意味の行を必ず入れる。代表でない意味は、`tr` に訳が1つ以上あるときだけ行を入れる。
@@ -1150,6 +1159,10 @@ def normalize(s: str) -> str:
     return SPACES.sub(" ", unicodedata.normalize("NFC", "".join(out))).strip(" ")
 ```
 
+TS の実装は `src/lib/normalize.ts`（PR 4）。`build-data.ts` が索引の検索キーを作るときと、PR 5 でブラウザが検索語を受け取るときの両方に使う。実行時の import は無い。code point ごとに回し、`и` の直後の U+0306 を残す判定は最後に残した文字で見る。空白の正規表現は上の一覧のとおりの文字で書き、前後から除くのは U+0020 だけにする（`trim()`・`\s`・`toLocaleLowerCase()` は使わない）。
+
+Node（22.23 の ICU は Unicode 17.0）と Python 3.13（`unicodedata` は Unicode 15.1）の違い: 1文字ずつ比べると、Python 3.13 で割り当てのある全文字（287,346文字）で `toLowerCase()`/`lower()` と NFKD の結果が一致する（PR 4 のレビューで確かめた）。ただし、語末のシグマ（Final_Sigma。`Σ` を語末なら `ς`、そうでなければ `σ` にする）の判定に使う文字の性質（Cased・Case_Ignorable）が Unicode 15.1 と 17.0 で変わった文字があるため、前後の文字によって `Σ` の小文字が Node と Python で `σ`/`ς` に分かれる並びがある。`Σ` の前後に1文字を置いて試すと分かれるのは U+0295（`ʕ`）と U+1171E の前後で、NFKD で U+0295 になる U+02E4（`ˤ`）も同じ（例 `AΣˤ` は Node で `aςʕ`、Python で `aσʕ`）。今のデータにギリシャ文字は無いので索引には出ない。PR 4 のテストで見張る。
+
 ### 8.3 検索のしかた（PR 5 の初期の動き）
 
 - 検索は `src/lib/search.ts` の `search(query, langs, limit)` 1つに閉じ込める。画面は `search()` だけを呼ぶ（あとで中身を Worker 側の検索に差し替えても画面を変えないため）。
@@ -1161,7 +1174,7 @@ def normalize(s: str) -> str:
 
 ### 8.4 大きさの目安と切り替え条件
 
-7.2 の移行を書いたとおりに実装した出力（4,592語）から 8.1 のとおりに索引を作って測った数字。ja・zh の見出し訳はまだ無いので、空のままのものと、全行を乱数の漢字2〜3文字で埋めた推定の両方を書く（漢字は検索キーが「小文字にしただけ」と同じなので、`norm` は増えない）。大きさは Node 22 の zlib（gzip レベル9、brotli 品質11）。メモリは `node --expose-gc` で、`JSON.parse` と検索キーの表（`norm` の `0` を `toLowerCase()` で埋めたもの）を作った前後に GC して測ったヒープの差。
+7.2 の移行を書いたとおりに実装した出力（4,592語）から 8.1 のとおりに索引を作って測った数字。ja・zh の見出し訳はまだ無いので、空のままのものと、全行を乱数の漢字2〜3文字で埋めた推定の両方を書く（漢字は検索キーが「小文字にしただけ」と同じなので、`norm` は増えない）。大きさは Node 22 の zlib（gzip レベル9、brotli 品質11）。メモリは `node --expose-gc` で GC して測ったヒープの差で、設計レビューの測り方の値と、PR 4 で決めた測り方（下の `measureHeap()`。`JSON.parse` と検索キーの表（`norm` の `0` を `toLowerCase()` で埋めたもの）を作った前後の差。切り替え条件はこちらで判定する）の値の2つを書く。2つは別の測り方で、値が違う（差の理由は確かめていない）。
 
 | 項目 | 今（ja・zh は空） | ja・zh を埋めた推定 |
 |---|---|---|
@@ -1169,17 +1182,43 @@ def normalize(s: str) -> str:
 | 索引の大きさ | 909 KiB、gzip 253 KiB、brotli 195 KiB | 977 KiB、gzip 326 KiB、brotli 251 KiB |
 | （参考）`norm` を除いた大きさ | 754 KiB、gzip 216 KiB | 821 KiB、gzip 289 KiB |
 | （参考）検索キーを全部書いた場合 | 1,305 KiB、gzip 392 KiB | 1,440 KiB、gzip 535 KiB |
-| ブラウザのメモリ（V8 ヒープ） | 約 3.6 MB | 約 4.0 MB |
+| ブラウザのメモリ（V8 ヒープ。設計レビューの測り方） | 約 3.6 MB | 約 4.0 MB |
+| ブラウザのメモリ（V8 ヒープ。PR 4 で決めた測り方） | 約 5.1 MB（5,061,616 バイト） | 約 5.5 MB（5,496,552 バイト） |
 | 読み込み（`JSON.parse`）・検索キーの表を作る時間 | 約 8〜11 ms・約 7〜10 ms（サーバー用 CPU） | 同じくらい |
 | 検索1回（設計レビューの測定） | ふつうの語で 0.07〜0.3 ms、最悪（1文字の a・e）で 1.4 ms | |
 
-1行あたりでは、ja・zh を埋めた推定で gzip 約 0.071 KiB、メモリ約 0.86 KB。
+1行あたりでは、ja・zh を埋めた推定で gzip 約 0.071 KiB（333,202 バイト ÷ 4,592行）、メモリ約 1.20 KB（PR 4 の測り方。5,496,552 バイト ÷ 4,592行 ≈ 1,197 バイト。設計レビューの測り方では約 0.86 KB）。
 
-切り替え条件: 索引が **gzip 500 KiB** を超えるか（今 253 KiB、ja・zh を埋めた推定で 326 KiB）、ブラウザのメモリが **10 MB** を超えたら（今 約 3.6 MB、推定 約 4.0 MB）、ブラウザ内の全件検索をやめ、言語ごとの分割か Worker 側の検索（有料プランが前提）に切り替える。1行あたりの数字から見ると、gzip 500 KiB に先に届き、それは行の数でおよそ 7,000行（今 4,592行）。メモリ 10 MB はおよそ 11,600行。
+切り替え条件: 索引が **gzip 500 KiB** を超えるか（今 253 KiB、ja・zh を埋めた推定で 326 KiB）、ブラウザのメモリが **10 MB** を超えたら（PR 4 の測り方で今 約 5.1 MB、推定 約 5.5 MB）、ブラウザ内の全件検索をやめ、言語ごとの分割か Worker 側の検索（有料プランが前提）に切り替える。1行あたりの数字（1行あたり × 行数）から見ると、gzip 500 KiB に先に届き、それは行の数でおよそ 7,000行（500 KiB ÷ 0.071 KiB。今 4,592行）。メモリ 10 MB はおよそ 8,300行（10,000,000 バイト ÷ 1,197 バイト ≈ 8,354。設計レビューの測り方の約 0.86 KB で計算した 11,600行から直した）で、7,000行より多いので gzip が先に届くことは変わらない。
 
 - `build-data.ts` は、索引の行数と gzip（レベル9）の大きさを毎回出力し、gzip が **450 KiB**（切り替え条件の9割。今 253 KiB）を超えるか、行数が **6,300**（ja・zh を埋めた推定で gzip がおよそ 450 KiB になる行数。今 4,592）を超えたら警告を出す（ビルドは止めない）。
 - 警告が出たら、上と同じ方法でヒープの差を測り、10 MB を超えるか確かめる。gzip とメモリのどちらかが切り替え条件を超えていたら、切り替えの Issue を立てる。
-- 2万語×意味3つまで育つと gzip 3.6 MB・メモリ 33〜44 MB・遅いスマホで読み込み 0.5〜1.5 秒になり、ブラウザ内検索は使えない。
+- 2万語×意味3つまで育つと gzip 3.6 MB・メモリ 33〜44 MB（設計レビューの推定。PR 4 の測り方の1行あたりで計算すると約 72 MB）・遅いスマホで読み込み 0.5〜1.5 秒になり、ブラウザ内検索は使えない。
+
+`build-data.ts` が毎回出すもの: 行数、索引のバイト数、gzip（レベル9）の大きさ、build-data の時間（語ファイルの読み込みから書き込みまで）、書いたファイルの数（索引と manifest のうち中身が変わったもの）、消した古い索引の数。警告は終了コード 0 のまま出し、環境変数 `GITHUB_ACTIONS` がちょうど `true` のとき（GitHub Actions の上）だけ `::warning::` も出す。`GITHUB_ACTIONS` が `true` で `$GITHUB_STEP_SUMMARY` もあるときだけ、行数と大きさをそこに書く（`GITHUB_ACTIONS` が無いか `true` 以外の値なら、どちらも出さない）。
+`--measure` を付けたときだけ、brotli（品質11）の大きさ、検索キーが「小文字にしただけ」と違う欄の数（英語の表記と10言語ごと）、`node --expose-gc` で動かしたときはヒープの差も出す。
+
+ヒープの差の測り方（PR 4 で決めた。実装は `scripts/lib/build-index.ts` の `measureHeap()`）: 索引の JSON を文字列にしてから GC し、`process.memoryUsage().heapUsed` を読む。`JSON.parse` と検索キーの表（1行ごとに11個の文字列の配列。`norm` の `0` の欄は、`rows` の元の文字列を `toLowerCase()` で埋める）を作り、もう一度 GC して読んだ値との差。
+
+```bash
+node --expose-gc scripts/build-data.ts --measure
+```
+
+PR 4 の実測（Node 22.23、PR 3 の直後の 4,592語、上の方法）:
+
+| 項目 | 値 |
+|---|---|
+| 行の数 | 4,592 |
+| 索引の大きさ | 931,174 バイト（909.3 KiB）、gzip 259,028 バイト（253.0 KiB）、brotli 199,432 バイト（194.8 KiB） |
+| ハッシュ | `c7b27c48df`（Python で別に書いた同じ手順の出力とバイト単位で一致） |
+| 検索キーが「小文字にしただけ」と違う欄 | 6,867（8.1 の言語ごとの数と同じ） |
+| ヒープの差 | 約 5.1 MB（5,061,616 バイト。`JSON.parse` だけでは約 3.9 MB） |
+| ヒープの差（ja・zh を全行乱数の漢字2〜3文字で埋めた推定） | 約 5.5 MB（5,496,552 バイト。このとき gzip 333,202 バイト（325.4 KiB）） |
+| build-data の時間 | 約 0.2〜0.4 秒（gzip と brotli の測定を除く） |
+
+ヒープの差は設計レビューの測り方の約 3.6 MB より大きい。差の理由は確かめていない。切り替え条件のメモリ 10 MB はこの測り方で判定し、行数の目安（およそ 8,300行）もこの測り方の値で計算した（上）。切り替え条件そのもの（gzip 500 KiB・メモリ 10 MB）と警告の条件（gzip 450 KiB・6,300行）は変えていない。ヒープの差は同じプロセスで続けて測ると値がぶれることがあった（5回のうち1回だけ約 1.1 MB。理由は確かめていない）ので、`build-data.ts --measure` のように新しいプロセスで1回だけ測った値を使う（同じ測り方で何度か動かすと 5,059,408〜5,066,608 バイト）。
+
+`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較は npm の依存（`npm ci`）が要るので PR 4 では測らず、PR 5 の最初に測る。
 
 ## 9. 実装の順序
 
@@ -1188,8 +1227,8 @@ def normalize(s: str) -> str:
 1. 仕様（PR #11）: `docs/data-model.md`、`data/schema/word.schema.json`、例と `scripts/check_schema_examples.py`
 2. 検査（PR 2）: `scripts/validate_words.py`（JSON の検査。CSV の検査の `scripts/validate.py` は PR 2 ではそのまま残し、PR 3 で消した）・`scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・unittest（`scripts/tests/`）、GitHub Actions の CI（`.github/workflows/data.yml`）
 3. 移行: `scripts/migrate_from_csv.py` で `data/words/` を作り、同じ PR で旧 CSV を消した。CSV の検査の `scripts/validate.py` を消し、`validate_words.py` を `validate.py` に名前を変えた。CLAUDE.md・README.md・docs/data-pipeline.md を新しい形に書き換えた
-4. ビルド: `scripts/build-data.ts` と prebuild。ファイル数・ビルド時間・索引の大きさを測る。schema から TS の型を作る
-5. アプリの配線: `src/lib/db.ts` → `src/lib/data.ts`、`src/lib/search.ts`、型と API。記憶術は削除
+4. ビルド: 検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts`・`scripts/lib/build-files.ts`）と prebuild、検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`、schema から TS の型を作る `scripts/gen-types.ts`（`src/types/word.ts`）。CI に Node の版の確認・型の確認・Node のテスト・索引のビルドを足した。索引の大きさと build-data の時間を測った（8.4）。npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 の最初に行う
+5. アプリの配線: `src/lib/db.ts` → `src/lib/data.ts`、`src/lib/search.ts`、型と API。記憶術は削除。気をつけることは10章の 65.
 6. 意味の表示: 語ページ・検索結果・クイズ
 7. デプロイと D1・KV の撤去（kako-jun の判断）
 8. #10: `tasks.py` と `apply.py`
@@ -1254,3 +1293,43 @@ PR 3 のレビュー（1回目）で決めた細部。
 38. `words.csv` に移せる語の行が1つも無い入力はエラーにし、何も書かない（7.1）。このときも translations の行ごとの「`words.csv` に無い」は出さない。
 39. CSV の使う欄の値が NFC でなければ、直さずに止める（7.1）。エラーの値は `ascii()` で書く（見た目が同じ文字の違いが見えるように。例 `'\u212aey'`）。NFC に直してから移す方法もあるが、移行はデータを黙って変えない方針（7.1 の止める条件）に合わせた。例えば U+212A KELVIN SIGN の `K` は、小文字にすると ASCII の `k` になって 3.1 の正規表現に合ってしまい、`form` だけが書くときに `K` に変わる。
 40. `migrate_from_csv.py` は、`data/` がシンボリックリンクのときと、ディレクトリでないとき（ファイルなど）も止める（一時ディレクトリをリンク先に作らないため）。名前を変える直前にもう一度 `data/words/` が無いことを確かめ、名前を変えられないときも止めた扱いにする（7章の冒頭）。
+
+PR 4 で決めた細部（検索索引のビルドで決めたこと）。
+
+41. 索引の置き場所を `public/data/index.{hash}.json`、アプリへの名前の渡し方を `src/generated/data-manifest.ts`（定数 `INDEX_URL`・`MANIFEST_INDEX_VERSION`・`INDEX_ROWS` だけ。版の定数の名前は 63.）にした。どちらも git に入れず（`.gitignore`）、`npm run build` の prebuild で毎回作る。新しい索引を書いてから、名前が `^index\.[0-9a-f]{10}\.json$` に合う普通のファイルだけを消す（8.1）。語ページのデータは PR 5 でビルド時に `data/words/` を直接読み、PR 4 では作らない。長いキャッシュのヘッダーは PR 5 で `public/_headers` に書く（確かめる道具が PR 4 に無いため）。
+42. 索引のバイト列は `JSON.stringify` の出力そのもの（1行、末尾改行なし、キーの順序は `version`・`langs`・`rows`・`norm`）。slug は `<` で比べる（`localeCompare` は実行する環境の言語で順序が変わるので使わない）。入力の読み込み順に依らず同じバイト列になる（8.1）。
+43. `build-data.ts` が確かめるのは索引に要る形だけ: `data/words/` に語ファイルが1つ以上ある。`data/words/` の下は1段のディレクトリとその中の `.json` だけ（シンボリックリンクはたどらずエラー）。BOM なし・UTF-8・`JSON.parse` できる。ルートがオブジェクト、`en` が 3.1 の正規表現に合う、`rep` が整数、`senses` が空でない配列、各意味の `id` が整数で重ならない、`form` があれば空でない文字列、`tr` がオブジェクトでキーは10言語のどれか、各訳の `word` が空でない文字列、`en`・`form`・`word` が整形式の Unicode（`String.prototype.isWellFormed()`。JSON に `\ud800` のように書いた対になっていないサロゲートを止める）、性のある8言語の `gender` がその言語で使える値（3.4）、`gender` が無くてよいのは de・ru で `plural_only: true` のときだけ、`plural_only` は `true` かキーなし。ファイルの場所が `{slug の先頭1文字}/{slug}.json`。`rep` を `id` に持つ意味がある。当たったものを全部出してファイルを1つも書かずに終了コード 1。全部の規則の検査は `validate.py` の役目なので重複させず、`build-data.ts` は Python を呼ばない。
+44. `build-data.ts` の引数は `--words`（既定 `data/words`）・`--out`（既定 `public/data`）・`--manifest`（既定 `src/generated/data-manifest.ts`）・`--measure`。既定のパスはリポジトリの根から決める。引数の誤りと、引数で指定したディレクトリ（`--words`・`--out`・`--manifest` を置くディレクトリ）が無いときは終了コード 2（動かせない）。既定の `public/data/` と `src/generated/` は無ければ作る（git に入れないので、clone の直後には無いため）。大きさの警告は終了コード 0 のまま出す（8.4）。
+45. TS の型は `scripts/gen-types.ts` が schema から作る（npm の依存を入れない。3章）。型に出すキーワードは `type`・`properties`・`required`・`additionalProperties`・`items`・`$ref`・`$defs`・`enum`・`const`・`allOf`・`if`/`else`、型に出さないキーワードは `pattern`・`not`・`minLength`・`minItems`・`minimum`・`uniqueItems`・`title`・`description`（JSDoc に書く）・`$schema`。ほかのキーワードが出たら止まる（終了コード 2）。型は schema より緩くてよいが、きつくしない（`if`/`else` は型に出さない）。出力は schema のキーの順序だけで決まる（ルートが `Word`、`$defs` のキーの先頭を大文字にした名前）。`--check` は書かずに比べ、違えば終了コード 1。
+46. スクリプトは Node 22 の組み込み（`node:fs`・`node:path`・`node:crypto`・`node:zlib`・`node:test`・`node:assert` など）だけで書き、`.ts` を型を外して直接動かす。Node 22.18 で型を外すことが既定になったので（Node の変更履歴の 22.18.0「Type stripping is enabled by default」）、`package.json` の `engines.node` を `>=22.18`、`.node-version` を `22` にした。型を外すだけで動くよう、`enum`・`namespace`・parameter properties を使わず、import のパスに `.ts` まで書き、型だけの import は `import type` にする。`package.json` に `"type": "module"` は足さない（`tailwind.config.js` が `module.exports` を使うため）。そのため Node は `.ts` を読むたびに MODULE_TYPELESS_PACKAGE_JSON の警告を出すので、npm のスクリプトと CI では `--disable-warning=MODULE_TYPELESS_PACKAGE_JSON` を付ける。
+47. npm のスクリプトに `prebuild`（`npm run build` の前に `build-data.ts`）・`build-data`・`gen-types`・`test:data`（`node --test scripts/tests/*.test.ts`。Node 22 の `--test` はグロブを自分で展開するので、シェルが展開しない環境でも動く）を足した。`package-lock.json` は変えていない（`npm ci` は依存の指定だけを `package.json` と比べ、`engines` は比べないため。次に `npm install` したときに npm が `packages[""]` に `engines` を書く）。
+48. CI は `actions/setup-node` をコミットの SHA で固定し（`package-manager-cache: false`）、`.node-version` の Node で、Node の版の確認（22 で `process.features.typescript` が `strip`）・`gen-types.ts --check`・Node のテスト・索引のビルドを動かす。`npm ci` はしない（npm の依存を使わないため）。権限は `contents: read` のまま。
+49. ヒープの差の測り方を「`JSON.parse` と、`norm` の `0` を `toLowerCase()` で埋めた検索キーの表（1行ごとに11個の配列）を作った前後に GC して差」に決めた（8.4）。
+50. npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 の最初に行う（9章の 4.）。
+51. PR 3 の残り: 7章の冒頭に、`migrate_from_csv.py` が `data/` がディレクトリでないときも止めること（40.）を、シンボリックリンクのときと理由を分けて書いた。
+
+PR 4 のレビュー（テスト設計）で決めた細部。
+
+52. `build-data.ts` の書く順序を「新しい索引 → manifest → 古い索引を消す」にした（manifest が無い索引を指す時間を作らないため。8.1）。ファイルを読み書きできないとき（EACCES、manifest のパスがディレクトリなど）は、スタックトレースを出さずに1行のメッセージで終了コード 2 にした。終了コード 2 は「動かせない」（引数の誤り・指定したディレクトリが無いときと同じ）で、1 は語ファイルが索引に要る形に合わないときだけ。
+53. 古い索引を消すとき、もう無くなっていたファイル（ENOENT）は無視する（同時に2つ動かしたとき片方が落ちないため。8.1）。消す前に manifest を読み直すことは 61.。
+54. 一時ファイルの名前を `.build-data-{pid}-{16進8桁}.tmp` にし、毎回書く前に、書き出し先と manifest のディレクトリにあるこの形の普通のファイルで最後に書かれてから10分より古いものを消す（落ちた実行の消し残し。10分より新しいものは同時に動いている別の実行のものかもしれないので残す。ENOENT は無視する。8.1）。語ファイルが形に合わず終了コード 1 で止めるときは消さない（何も書き換えない）。
+55. `build-data.ts` が確かめる形に、`form` が空でない文字列であること、`en`・`form`・`word` が整形式の Unicode（`String.prototype.isWellFormed()`）であることを足した（43.）。
+56. 検索キーが空になる訳語の `norm` の欄は `""`（`0` ではない）のままにし、PR 5 の `search.ts` が真偽値で判定しないことを 8.1 に書いた。
+57. Node と Python の正規化の違いを 8.2 に正確に書いた（1文字ずつでは一致し、語末のシグマの判定だけが前後の文字によって分かれる）。
+58. `.gitattributes` で `src/types/word.ts` と `data/**` の改行を LF に固定した（Windows の `core.autocrlf` で CRLF にならないように。`gen-types.ts --check` と `fmt.py --check` はバイト単位で比べる）。今のファイルは全部 LF で、足しても作業ツリーは変わらない。
+59. 8.4 のメモリを、PR 4 で決めた測り方（`measureHeap()`）の実測で書き直した（今 約 5.1 MB、ja・zh を埋めた推定 約 5.5 MB、1行あたり約 1,197 バイト）。メモリ 10 MB に届く行数の目安を 11,600行からおよそ 8,300行に直した。設計レビューの値（約 3.6 MB）は別の測り方として表に残した。gzip 500 KiB（およそ 7,000行）が先に届くことは変わらない。切り替え条件と警告の条件は変えていない。
+60. CI の Node のテストは、TAP の出力の `# tests N` を数え、0件なら落とす（`node --test` は0件でも終了コード 0 のため。テストのファイルの置き場所や名前を間違えたまま通らないように）。
+
+PR 4 のレビュー（1回目）で決めた細部。
+
+61. `build-data.ts` は古い索引を消す前に manifest を読み直し、自分が書いた中身のままのときだけ消す。違うデータで同時に動いた別の実行が後から manifest を書き換えていたら、1つも消さず、出力の「消した古い索引 0」の後ろにそう書く（その実行の索引を消して、manifest が消えた索引を指すのを防ぐため）。manifest が無くなっていたときも消さない。これでも重なり方によっては manifest が消えた索引を指しうるので、同時に動かしたときに約束するのは「どの実行も落ちない」「同じデータなら索引が1つ残り、manifest がそれを指す」だけにした（8.1）。消す部品は `scripts/lib/build-files.ts` の `removeOldIndexes()` に分け、読み直しと ENOENT を無視することを、部品を直接呼ぶテストで確かめる（子プロセスを並べても確実には起きないため。一覧を取ってから消すまでの間にファイルを消すテスト用のフックを持ち、`build-data.ts` は渡さない）。
+62. `gen-types.ts` は、`$defs` の2つのキーが同じ型の名前になるとき（例 `text` と `Text` がどちらも `Text`）と、`$defs` のキーがルートの型の名前 `Word` になるとき（`word`・`Word`）に止まる（終了コード 2。`--check` でも）。同じ名前の型を2回 export すると `tsc` で初めて落ち、データの CI は `tsc` を動かさないため（45.）。
+63. manifest が export する索引の形の版の定数を、`INDEX_VERSION` から `MANIFEST_INDEX_VERSION` に変えた。`src/lib/search-index.ts` も `INDEX_VERSION` を export するので、PR 5 の `src/lib/search.ts` が両方を import したときに名前がぶつからないようにするため（8.1・41.）。値は同じ（索引の `version`）。
+64. `build-data.ts` の `--measure` を2回書くのも引数の誤り（終了コード 2、何も書かない）にした。`--words`・`--out`・`--manifest` の2回と、`gen-types.ts` の `--check` の2回に合わせた（44.）。
+65. PR 5 で気をつけること（PR 4 のレビューで分かったこと。PR 4 の不具合ではない）: (1) `prebuild` があるので、`npm run build` と、それを通る `npm run deploy`・`npm run preview`（`opennextjs-cloudflare build`）や Cloudflare 側のビルドは、どれも動かす場所に Node 22.18 以上が要る。`package.json` の `engines` に書いたが、デプロイする場所の Node の版を確かめる（`docs/architecture.md` は手動のデプロイと Cloudflare Pages の GitHub 連携の自動デプロイの両方を書いている。PR 4 より前から）。(2) `tsconfig.json` に `allowImportingTsExtensions` が無いので、`src/lib/` で `.ts` まで書いた import（Node のテストが import するファイルには要る。例 `src/lib/search.ts` から `./normalize.ts`）を使うと `tsc` が落ちる。使うなら `allowImportingTsExtensions` を足す（`noEmit` が true なので足せる）か、Node が import するファイルには import を書かない。(3) `npm run lint`（`next lint`）は `scripts/` を見ない。`eslint .` で `scripts/` まで通るとは思わない。(4) manifest の版の定数は 63. で `MANIFEST_INDEX_VERSION` にしたので、`src/lib/search-index.ts` の `INDEX_VERSION` と名前を変えずに一緒に import できる。
+
+PR 4 のレビュー（2回目）で決めた細部。
+
+66. `build-data.ts` が索引と manifest を書く部品 `writeAtomic()` を `scripts/lib/build-files.ts` に移し、中身が同じかを比べる間に書く先が無くなっていたら（ENOENT）、無いものとして書くようにした。違うデータで同時に動いた別の実行が、この実行の索引を古い索引として消すと、比べる途中で ENOENT になり終了コード 2 で止まっていたため。これで 8.1 と 61. の「どの実行も落ちない」が違うデータで同時に動かしたときにも成り立つ。比べる直前にファイルを消すテスト用のフック（`beforeRead`）を持ち、`build-data.ts` は渡さない。
+67. 出力の「消した古い索引 N」と、消さなかったときにその後ろに書く注記（8.1・61.）を作る部品を `scripts/lib/build-files.ts` の `formatRemoved()` に分け、注記が出ることを部品を直接呼ぶテストで確かめる（消さなかった場面は子プロセスでは確実に作れないため）。
+68. `removeOldIndexes()` に、普通のファイルだと確かめてから消す直前に呼ぶテスト用のフック（`beforeUnlink`）を足し、その間に別の実行が消したファイル（この実行の unlink が ENOENT）を「消した古い索引」の数に入れないことをテストで確かめる（数えるのは unlink が成功したあと）。`build-data.ts` は渡さない。

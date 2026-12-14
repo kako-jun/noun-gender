@@ -1,5 +1,7 @@
-# データの検査（docs/data-model.md 5章）。
+# データの検査（docs/data-model.md 5章）と検索索引のビルド（8章）。
 # 検査スクリプトのテスト、schema と例の突き合わせ、語ファイル（data/words/。正本）の検査と整形の確認を毎回動かす。
+# Node では、schema から作った型（src/types/word.ts）の確認、Node のテスト、索引のビルド（scripts/build-data.ts）を動かす。
+# Node は npm の依存を使わない（npm ci はしない）。.node-version の 22 で .ts を型を外して直接動かす。
 # PR では語ファイルの検査を --base 付きで1回だけ動かし、E・W に加えて変更前との比較（D01〜D04）もする。
 # data/words/ が無くても語ファイルの検査は動かす（data/words/ ごと消した PR は D04 で落ちる）。
 # Python と jsonschema の版を固定する（NFC・E12・W04 は unicodedata の版で、invalid/expected.tsv は jsonschema の
@@ -40,6 +42,11 @@ jobs:
           python-version: "3.13"
           enable-cache: false
 
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+
       # uv run python3 が本当に 3.13 と jsonschema 4.26.0 で動くかを確かめる（違えばここで止める）
       - name: Python と jsonschema の版
         run: >-
@@ -72,3 +79,32 @@ jobs:
 
       - name: 語ファイルの正規形の確認
         run: uv run python3 scripts/fmt.py --check
+
+      # Node が 22 で、.ts の型を外して動かせる（process.features.typescript が strip）ことを確かめる（違えばここで止める）
+      - name: Node の版
+        run: >-
+          node -e "console.log(process.version, 'typescript', process.features.typescript);
+          process.exit(process.versions.node.split('.')[0] === '22' && process.features.typescript === 'strip' ? 0 : 1)"
+
+      - name: schema から作った型の確認
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/gen-types.ts --check
+
+      # node --test はテストが0件でも終了コード 0 なので、TAP の「# tests N」を数えて0件なら落とす
+      # （テストのファイルの置き場所や名前を間違えたまま通らないように）
+      - name: Node のテスト
+        run: |
+          tap="$RUNNER_TEMP/node-test.tap"
+          node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \
+            --test-reporter=spec --test-reporter-destination=stdout \
+            --test-reporter=tap --test-reporter-destination="$tap" \
+            scripts/tests/*.test.ts
+          tests=$(sed -n 's/^# tests \([0-9][0-9]*\)$/\1/p' "$tap")
+          echo "Node のテストの数: ${tests:-（数えられない）}"
+          if [ "${tests:-0}" -eq 0 ]; then
+            echo "::error title=Node のテスト::テストが1件も無い（scripts/tests/*.test.ts）"
+            exit 1
+          fi
+
+      # 行数と大きさを出し、切り替え条件に近づいたら ::warning:: を出す（ビルドは止めない。8.4）
+      - name: 検索索引のビルド
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-data.ts
