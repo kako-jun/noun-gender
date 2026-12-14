@@ -179,6 +179,12 @@ describe("readWord", () => {
     },
   );
 
+  it("DA-06 ファイルが無い（ENOENT）でない読み込みのエラーは null でなく投げる（b/bank.json がディレクトリ: EISDIR）", (t) => {
+    const d = join(tmpDir(t, "ng-data-"), "words");
+    mkdirSync(join(d, "b", "bank.json"), { recursive: true });
+    assert.throws(() => readWord("bank", d), (e: NodeJS.ErrnoException) => e.code === "EISDIR");
+  });
+
   it("SLUG_PATTERN は docs/data-model.md 2章の正規表現と同じ", () => {
     const md = readFileSync(join(ROOT, "docs", "data-model.md"), "utf8");
     assert.ok(md.includes(SLUG_PATTERN.source), SLUG_PATTERN.source);
