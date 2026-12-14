@@ -219,7 +219,7 @@ uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py --base origin
 uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py --strict                 # 警告でも失敗にする
 ```
 
-CI（`.github/workflows/data.yml`）は Python 3.13 と jsonschema 4.26.0 に固定して動かす。NFC（E03・E12）と W04 は Python の `unicodedata` の版で、`data/schema/examples/invalid/expected.tsv` は jsonschema のエラーの出し方で、結果が変わりうるため。手元でも同じ版を使う（`uv run --python 3.13 ...`）。
+CI（`.github/workflows/data.yml`）は Python 3.13 と jsonschema 4.26.0 に固定して動かす。NFC（E03・E12）と W04 は Python の `unicodedata` の版で、`data/schema/examples/invalid/expected.tsv` は jsonschema のエラーの出し方で、結果が変わりうるため。手元でも同じ版を使う。リポジトリの根の `.python-version`（`3.13`）で、手元の `uv run` も Python 3.13 で動く（CI では setup-uv が渡す `UV_PYTHON` が優先される）。
 
 - 出力は1行に1つの問題で、`パス: 規則の番号: 説明`（日本語）。最後に、検査した語ファイルの数と、エラー・警告の規則ごとの数を出す。W01 のように全ファイルを横断する問題は、関わるファイルのうち名前が一番前のもののパスで出す。
 - 引数のディレクトリは語ファイルの根（`data/words/` と同じ並び）として下を全部読み、E04 の並びも確かめる。引数のファイルは、`data/words/` の中にあればその並びも確かめ、外にあれば「ファイル名が slug と同じ」ことだけを確かめる（`data/schema/examples/*.json` を検査するため）。E05 と W01 は、その回に読んだ全ファイルの間で確かめる。
@@ -236,7 +236,7 @@ CI（`.github/workflows/data.yml`）は Python 3.13 と jsonschema 4.26.0 に固
 
 ### 5.2 JSON Schema で書けない規則（エラー）
 
-- E04: ファイルの場所が `data/words/{slug[0]}/{slug}.json` でない。slug は `en` の半角空白を `_` に置き換えたもの。`data/words/` の下に、この形でないファイルやディレクトリ（`.json` 以外のファイルを含む）を置かない。git が無視するファイル（macOS の `.DS_Store` など）も、作業ツリーにあれば手元の検査では E04 になる（CI には来ない）。シンボリックリンク（`data/words/` そのもの、その下のディレクトリやファイル、引数に渡したリンク）も E04 にし、リンクの先はたどらず読まない（ディレクトリへのリンクの中身が黙って検査から漏れることと、リポジトリの外のファイルを読んでメッセージに出すことを防ぐため）。
+- E04: ファイルの場所が `data/words/{slug[0]}/{slug}.json` でない。slug は `en` の半角空白を `_` に置き換えたもの。`data/words/` の下に、この形でないファイルやディレクトリ（`.json` 以外のファイルを含む）を置かない。git が無視するファイル（macOS の `.DS_Store` など）も、作業ツリーにあれば手元の検査では E04 になる（CI には来ない）。シンボリックリンク（`data/words/` そのものやその上の `data/`、その下のディレクトリやファイル、引数に渡したリンク）も E04 にし、リンクの先はたどらず読まない（ディレクトリへのリンクの中身が黙って検査から漏れることと、リポジトリの外のファイルを読んでメッセージに出すことを防ぐため）。`data/` や `data/words/` そのものがリンクのときは、`--base` の有無にかかわらずそのリンクを E04 にし、リンクを通る引数も読まない。同じファイルに同じ行（規則の番号と説明が同じもの）は1回だけ出す。
 - E05: ファイル名を小文字にしたときに重なる2つのファイルがある（slug は小文字なので E04 を通れば起きないが、大文字のファイル名が紛れたときのために別に検査する）。
 - E06: `senses` の中で `id` が重複している。
 - E07: `senses` または `retired` の `id` が `next_id` 以上。
@@ -1218,3 +1218,9 @@ PR 2 のレビュー（1回目）で決めた細部。
 25. `--base` は浅い clone では merge-base が見つかっても検査せず終了コード 2（5.3）。引数でファイルを絞ったときも、読めず比べられない head のファイルを黙って飛ばさない（5.3）。
 26. CI の Python を 3.13、jsonschema を 4.26.0 に固定した（5章の冒頭）。検査のスクリプトは `sys.dont_write_bytecode = True` で `scripts/__pycache__/` を作らない（`.gitignore` にも `__pycache__/` を足した）。
 27. E10 の「`merged_into` が自分の `id`」、E11 の「`form` が `en` と同じ」、キーの E12 は、今はほかの規則や schema が先に止めるので単独では出ないが、規則や schema を変えたときのための二重の守りとして残す（5.2）。
+
+PR 2 のレビュー（2回目）で決めた細部。
+
+28. `data/words/` の上（`data/`）がシンボリックリンクのときも、`--base` の有無にかかわらず E04 にしてたどらない。`fmt.py` も書き直さない（5.2）。同じファイルに同じ行は1回だけ出す（schema が必須のキーの数だけ同じ E02 を出すため。5章の冒頭）。
+29. リポジトリの根に `.python-version`（`3.13`）を置き、手元の `uv run` を CI と同じ Python 3.13 にした（5章の冒頭）。
+30. テストと `--base` の検査は、git に何にも当たらないかもしれないパス（pathspec）を渡さない（git 2.56 は、追跡しているファイルが全部消えたときの `git add --update -- .` をエラーにする）。`--base` は `git ls-tree` の出力を `data/words/` で絞る（5.3）。

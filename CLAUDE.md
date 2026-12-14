@@ -91,7 +91,7 @@ uv run --with jsonschema==4.26.0 python3 scripts/check_schema_examples.py
 PYTHONDONTWRITEBYTECODE=1 uv run --with jsonschema==4.26.0 python3 -m unittest discover -s scripts/tests
 ```
 
-PR では GitHub Actions（`.github/workflows/data.yml`）が、CSV の検査・テスト・例の検査・語ファイルの整形の確認と、`--base` 付きの語ファイルの検査（E・W と D01〜D04。`data/words/` が無くても動かし、消えた語ファイルは D04 で落ちる）を動かす。CI は Python 3.13・jsonschema 4.26.0 に固定している（NFC と W04 は Python の版、`invalid/expected.tsv` は jsonschema の版で変わりうる）ので、手元でも結果が合わないときは `uv run --python 3.13 --with jsonschema==4.26.0 ...` で動かす。
+PR では GitHub Actions（`.github/workflows/data.yml`）が、CSV の検査・テスト・例の検査・語ファイルの整形の確認と、`--base` 付きの語ファイルの検査（E・W と D01〜D04。`data/words/` が無くても動かし、消えた語ファイルは D04 で落ちる）を動かす。CI は Python 3.13・jsonschema 4.26.0 に固定している（NFC と W04 は Python の版、`invalid/expected.tsv` は jsonschema の版で変わりうる）。リポジトリの根の `.python-version`（`3.13`）で手元の `uv run` も Python 3.13 になるので、上のコマンドのままで CI と同じ版で動く（jsonschema はコマンドの `--with jsonschema==4.26.0` で固定する）。
 
 Python の実行は常に `uv run python3` を使う。
 
