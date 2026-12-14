@@ -26,6 +26,7 @@
     "education"
   ],
   "scripts": {
+    "predev": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-data.ts",
     "dev": "next dev",
     "prebuild": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-data.ts",
     "build": "next build",
@@ -34,6 +35,7 @@
     "test:data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test scripts/tests/*.test.ts",
     "start": "next start",
     "lint": "next lint",
+    "pretypecheck": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-data.ts",
     "typecheck": "tsc --noEmit",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",

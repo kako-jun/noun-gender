@@ -11,51 +11,28 @@ import { Footer } from '@/components/Footer';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { useTranslations } from '@/hooks/useTranslations';
 import { getGenderStyle } from '@/utils/genderStyles';
-import { SUPPORTED_LANGUAGES } from '@/types';
-import type { WordData } from '@/lib/db';
+import { SUPPORTED_LANGUAGES, type LanguageCode } from '@/types';
+import type { Word } from '@/types/word';
 import { Info, ArrowLeft } from 'lucide-react';
 
 interface Props {
-  wordData: WordData;
+  word: Word;
 }
 
-export default function WordPageClient({ wordData }: Props) {
+export default function WordPageClient({ word }: Props) {
   const router = useRouter();
-  const { t, locale, isLoading: translationsLoading } = useTranslations();
+  const { t, isLoading: translationsLoading } = useTranslations();
 
-  const getMeaning = () => {
-    if (wordData.meanings) {
-      return wordData.meanings[locale] || wordData.meanings['en'] || wordData.meaning_en;
-    }
-    return wordData.meaning_en;
-  };
-
-  const getMemoryTrick = (translation: (typeof wordData.translations)[0]): string | null => {
-    switch (locale) {
-      case 'ja':
-        return translation.memory_trick_ja || null;
-      case 'zh':
-        return translation.memory_trick_zh || null;
-      case 'fr':
-        return translation.memory_trick_fr || null;
-      case 'de':
-        return translation.memory_trick_de || null;
-      case 'es':
-        return translation.memory_trick_es || null;
-      case 'it':
-        return translation.memory_trick_it || null;
-      case 'pt':
-        return translation.memory_trick_pt || null;
-      case 'ru':
-        return translation.memory_trick_ru || null;
-      case 'ar':
-        return translation.memory_trick_ar || null;
-      case 'hi':
-        return translation.memory_trick_hi || null;
-      default:
-        return translation.memory_trick_en || translation.memory_trick_ja || null;
-    }
-  };
+  // 代表の意味（PR 6 で意味ごとに出す）。見出しは代表の意味の form、無ければ en
+  const rep = word.senses.find((s) => s.id === word.rep) ?? word.senses[0];
+  const heading = rep.form ?? word.en;
+  // 今の D1 と同じく、性が m・f・n の訳だけを今の言語の順に
+  const translations = (Object.keys(SUPPORTED_LANGUAGES) as LanguageCode[]).flatMap((language) => {
+    const tr = rep.tr[language];
+    return tr && (tr.gender === 'm' || tr.gender === 'f' || tr.gender === 'n')
+      ? [{ language, translation: tr.word, gender: tr.gender }]
+      : [];
+  });
 
   return (
     <div className="min-h-screen flex flex-col bg-solarized-base3 dark:bg-solarized-base03 transition-colors">
@@ -109,10 +86,10 @@ export default function WordPageClient({ wordData }: Props) {
         {/* Word Header */}
         <div className="bg-solarized-base2 dark:bg-solarized-base02 rounded-lg p-6 mb-6">
           <h2 className="text-3xl font-bold text-solarized-base01 dark:text-solarized-base1 mb-2">
-            {wordData.english}
+            {heading}
           </h2>
-          {getMeaning() && (
-            <p className="text-lg text-solarized-base00 dark:text-solarized-base0">{getMeaning()}</p>
+          {rep.gloss_en && (
+            <p className="text-lg text-solarized-base00 dark:text-solarized-base0">{rep.gloss_en}</p>
           )}
         </div>
 
@@ -122,9 +99,7 @@ export default function WordPageClient({ wordData }: Props) {
             {translationsLoading ? 'Translations' : t('word.translations') || 'Translations'}
           </h3>
 
-          {wordData.translations.map((translation, index) => {
-            const memoryTrick = getMemoryTrick(translation);
-
+          {translations.map((translation, index) => {
             return (
               <div
                 key={`${translation.language}-${index}`}
@@ -168,41 +143,22 @@ export default function WordPageClient({ wordData }: Props) {
                       <CopyButton text={translation.translation} />
                     </div>
                   </div>
-
-                  {/* Memory trick */}
-                  {memoryTrick && (
-                    <div className="mt-3 pt-3 border-t border-solarized-base1/20 dark:border-solarized-base01/20">
-                      <p className="text-sm text-solarized-base00 dark:text-solarized-base0 italic">
-                        💡 {memoryTrick}
-                      </p>
-                    </div>
-                  )}
                 </div>
               </div>
             );
           })}
         </div>
 
-        {/* Example */}
-        {wordData.example && (
+        {/* Example（例文の訳は語ファイルに無いので出さない） */}
+        {rep.example_en && (
           <div className="mt-8">
             <h3 className="text-xl font-semibold text-solarized-base01 dark:text-solarized-base1 mb-4">
               {translationsLoading ? 'Example' : t('word.example') || 'Example'}
             </h3>
             <div className="bg-solarized-base2 dark:bg-solarized-base02 rounded-lg p-4">
               <p className="text-solarized-base01 dark:text-solarized-base1 font-medium mb-2">
-                {wordData.example.example_en}
+                {rep.example_en}
               </p>
-              {wordData.example.example_translations &&
-                Object.entries(wordData.example.example_translations).length > 0 && (
-                  <div className="space-y-1 text-sm text-solarized-base00 dark:text-solarized-base0">
-                    {Object.entries(wordData.example.example_translations).map(([lang, text]) => (
-                      <p key={lang}>
-                        <span className="font-medium">{lang.toUpperCase()}:</span> {text}
-                      </p>
-                    ))}
-                  </div>
-                )}
             </div>
           </div>
         )}
