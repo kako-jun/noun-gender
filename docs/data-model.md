@@ -4,9 +4,9 @@
 設計の経緯は [Issue #8](https://github.com/kako-jun/noun-gender/issues/8)（意味を単位にする再設計）にある。
 データ作業の進め方は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10)、見た目は [Issue #9](https://github.com/kako-jun/noun-gender/issues/9) で扱う。
 
-**今の状態（PR 3 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
-入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）。
-アプリはまだ語ファイルを読まず、PR 3 の前に CSV から入れた D1 を読んでいる。語ファイルを直してもアプリには届かず、D1 を CSV から入れ直すこともできない。アプリが語ファイルを読むのは PR 4・PR 5 から（9章）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
+**今の状態（PR 4 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
+入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）、検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts`。`npm run build` の前に prebuild で動く）・検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`・schema から作る型 `src/types/word.ts` とその生成器 `scripts/gen-types.ts`（PR 4）。
+アプリはまだ語ファイルも索引も読まず、PR 3 の前に CSV から入れた D1 を読んでいる。語ファイルを直してもアプリには届かず、D1 を CSV から入れ直すこともできない。アプリが索引と語ファイルを読むのは PR 5 から（9章）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
 
 この文書だけを読んで、PR 2 の検査スクリプト（`scripts/validate.py`・`scripts/fmt.py`）と PR 3 の移行スクリプト（`scripts/migrate_from_csv.py`）が書けるように書く。
 
@@ -50,7 +50,10 @@
 
 形の定義は `data/schema/word.schema.json`（JSON Schema draft 2020-12）1つ。
 JSON Schema で書けない規則は 5章にあり、`scripts/validate.py`（PR 2 で `validate_words.py` として足し、PR 3 で名前を変えた。5章の冒頭）が検査する。
-TS の型は PR 4 で、この schema から機械的に作る（型を手で書いて schema とずれないようにする。生成の道具は PR 4 で決める）。
+TS の型 `src/types/word.ts` は、この schema から `scripts/gen-types.ts`（npm の依存なし。PR 4）で機械的に作る（型を手で書いて schema とずれないようにする）。
+schema を変えたら `npm run gen-types` で型を作り直し、同じ PR に入れる。CI は `node scripts/gen-types.ts --check` で、schema から作った型がコミットした `src/types/word.ts` と同じかを確かめる（違えば終了コード 1）。
+型は schema より緩い。`pattern`・`minLength`・`minItems`・`minimum`・`uniqueItems`・`not` と `if`/`else` の制約は型に出さない（検査は `validate.py`）。たとえば `trMFN` の `gender` は、`plural_only: true` のときだけ省けるが、型では省ける欄（`gender?:`）にする。
+生成器が知らないキーワードが schema に出たら、型を書かずに止まる（終了コード 2）。型に出すかどうかを人が決めて、生成器の一覧に足す（10章の 45.）。
 
 ### 3.1 語の階層
 
@@ -975,7 +978,7 @@ uv run --with jsonschema==4.26.0 python3 scripts/migrate_from_csv.py --src /tmp/
 diff -r /tmp/out/data/words data/words   # 何も出なければ同じ
 ```
 
-- スクリプトの動き: 7.1 と 7.2 のエラーを全部集め、1つでもあれば全部を出して止める（終了コード 1）。エラーが無ければ語ファイルを `data/` の下の一時ディレクトリに書き、`scripts/validate.py` の検査（E01〜E14）を通してから `data/words/` に名前を変える（終了コード 0）。検査に通らなければ一時ディレクトリを消して止める。どの場合も、止めたときは `data/words/` を作らずファイルを1つも残さない。`data/words/` がもうあれば（シンボリックリンクも、リンク先の無いリンクも含む）、何もせずに止める（上書きしない）。`data/` がシンボリックリンクのときも、リンク先に書かずに止める。名前を変える直前にも `data/words/` が無いことを確かめ、名前を変えられなければ一時ディレクトリを消して止める。
+- スクリプトの動き: 7.1 と 7.2 のエラーを全部集め、1つでもあれば全部を出して止める（終了コード 1）。エラーが無ければ語ファイルを `data/` の下の一時ディレクトリに書き、`scripts/validate.py` の検査（E01〜E14）を通してから `data/words/` に名前を変える（終了コード 0）。検査に通らなければ一時ディレクトリを消して止める。どの場合も、止めたときは `data/words/` を作らずファイルを1つも残さない。`data/words/` がもうあれば（シンボリックリンクも、リンク先の無いリンクも含む）、何もせずに止める（上書きしない）。`data/` がシンボリックリンクのときも、何もせずに止める（一時ディレクトリと `data/words/` をリンク先に作らないため）。`data/` がディレクトリでないとき（ファイルなど）も、CSV を読む前に何もせずに止める（`data/` の下に一時ディレクトリを作れないため。CSV を読んで検査したあとで書けずに止まるより、先に止める）。名前を変える直前にも `data/words/` が無いことを確かめ、名前を変えられなければ一時ディレクトリを消して止める。
 
 ### 7.1 入力
 
@@ -1046,7 +1049,12 @@ PR 4 のビルドスクリプト `scripts/build-data.ts`（Node）が、語フ�
 
 ### 8.1 索引の中身と形
 
-- ファイル名は `index.{hash}.json`。`{hash}` はファイルの中身（バイト列）の SHA-256 の16進数の先頭10文字。中身が変わると名前が変わるので、無期限にキャッシュしてよい（`Cache-Control: public, max-age=31536000, immutable`）。置き場所とアプリへの名前の渡し方は PR 4 で決める。
+- ファイル名は `index.{hash}.json`。`{hash}` はファイルの中身（バイト列）の SHA-256 の16進数の先頭10文字。中身が変わると名前が変わるので、無期限にキャッシュしてよい（`Cache-Control: public, max-age=31536000, immutable`）。このヘッダーは PR 5 で `public/_headers` に書く。
+- 置き場所は `public/data/index.{hash}.json`（URL は `/data/index.{hash}.json`）。OpenNext でも `output: 'export'` でも、そのまま静的ファイルとして配られる。`scripts/build-data.ts` は新しい索引を一時的な名前で書いてから名前を変え、そのあとで `public/data/` の中の名前が `^index\.[0-9a-f]{10}\.json$` に合う古いファイルだけを消す（ほかのファイルとシンボリックリンクには触らない）。`public/data/` には索引が1つだけ残る。中身が同じファイルは書き直さない。
+- アプリが索引の名前を知る方法: `build-data.ts` が最後に `src/generated/data-manifest.ts` を書く。中身は定数 `INDEX_URL`（例 `"/data/index.c7b27c48df.json"`）・`INDEX_VERSION`・`INDEX_ROWS` だけで、時刻のように毎回変わる値は書かない。PR 5 の `src/lib/search.ts` がこれを import する。
+- 索引と `src/generated/` は git に入れない（`.gitignore` に `/public/data/` と `/src/generated/`）。#10 で50語ずつ PR を出すたびにハッシュが変わり、差分がぶつかるため。`npm run build` の前に prebuild（`node scripts/build-data.ts`）で毎回作る。
+- 索引の形の定数と型（`version`・`langs`・列の位置・`IndexRow`・`IndexNorm`・`IndexFile`）は `src/lib/search-index.ts` にある。
+- `build-data.ts` は索引に要る形だけを確かめる（10章の 43.）。合わない語ファイルがあれば、当たったものを全部「パス: 説明」で出し、ファイルを1つも書かずに終了コード 1 で止める。全部の規則の検査は `validate.py` の役目。
 - JSON は空白を入れずに1行で書く。ASCII 以外の文字は `\uXXXX` に置き換えない。
 - 形はキー付きのオブジェクトでなく配列の配列（キー付きにすると gzip 442 KiB・メモリ 4.7 MB に増えるため）。
 
@@ -1150,6 +1158,8 @@ def normalize(s: str) -> str:
     return SPACES.sub(" ", unicodedata.normalize("NFC", "".join(out))).strip(" ")
 ```
 
+TS の実装は `src/lib/normalize.ts`（PR 4）。`build-data.ts` が索引の検索キーを作るときと、PR 5 でブラウザが検索語を受け取るときの両方に使う。実行時の import は無い。code point ごとに回し、`и` の直後の U+0306 を残す判定は最後に残した文字で見る。空白の正規表現は上の一覧のとおりの文字で書き、前後から除くのは U+0020 だけにする（`trim()`・`\s`・`toLocaleLowerCase()` は使わない）。
+
 ### 8.3 検索のしかた（PR 5 の初期の動き）
 
 - 検索は `src/lib/search.ts` の `search(query, langs, limit)` 1つに閉じ込める。画面は `search()` だけを呼ぶ（あとで中身を Worker 側の検索に差し替えても画面を変えないため）。
@@ -1181,6 +1191,30 @@ def normalize(s: str) -> str:
 - 警告が出たら、上と同じ方法でヒープの差を測り、10 MB を超えるか確かめる。gzip とメモリのどちらかが切り替え条件を超えていたら、切り替えの Issue を立てる。
 - 2万語×意味3つまで育つと gzip 3.6 MB・メモリ 33〜44 MB・遅いスマホで読み込み 0.5〜1.5 秒になり、ブラウザ内検索は使えない。
 
+`build-data.ts` が毎回出すもの: 行数、索引のバイト数、gzip（レベル9）の大きさ、build-data の時間（語ファイルの読み込みから書き込みまで）、書いたファイルの数（索引と manifest のうち中身が変わったもの）、消した古い索引の数。警告は終了コード 0 のまま出し、CI（環境変数 `GITHUB_ACTIONS`）では `::warning::` も出す。CI で `$GITHUB_STEP_SUMMARY` があれば、行数と大きさをそこに書く。
+`--measure` を付けたときだけ、brotli（品質11）の大きさ、検索キーが「小文字にしただけ」と違う欄の数（英語の表記と10言語ごと）、`node --expose-gc` で動かしたときはヒープの差も出す。
+
+ヒープの差の測り方（PR 4 で決めた。実装は `scripts/lib/build-index.ts` の `measureHeap()`）: 索引の JSON を文字列にしてから GC し、`process.memoryUsage().heapUsed` を読む。`JSON.parse` と検索キーの表（1行ごとに11個の文字列の配列。`norm` の `0` の欄は、`rows` の元の文字列を `toLowerCase()` で埋める）を作り、もう一度 GC して読んだ値との差。
+
+```bash
+node --expose-gc scripts/build-data.ts --measure
+```
+
+PR 4 の実測（Node 22.23、PR 3 の直後の 4,592語、上の方法）:
+
+| 項目 | 値 |
+|---|---|
+| 行の数 | 4,592 |
+| 索引の大きさ | 931,174 バイト（909.3 KiB）、gzip 259,028 バイト（253.0 KiB）、brotli 199,432 バイト（194.8 KiB） |
+| ハッシュ | `c7b27c48df`（Python で別に書いた同じ手順の出力とバイト単位で一致） |
+| 検索キーが「小文字にしただけ」と違う欄 | 6,867（8.1 の言語ごとの数と同じ） |
+| ヒープの差 | 約 5.1 MB（5,061,616 バイト。`JSON.parse` だけでは約 3.9 MB） |
+| build-data の時間 | 約 0.2〜0.4 秒（gzip と brotli の測定を除く） |
+
+ヒープの差は上の表の約 3.6 MB（設計レビューの測定）より大きい。差の理由は PR 4 では確かめていない。上の表と切り替え条件の行数の目安（メモリ 10 MB はおよそ 11,600行）は書き換えていない。
+
+`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較は npm の依存（`npm ci`）が要るので PR 4 では測らず、PR 5 の最初に測る。
+
 ## 9. 実装の順序
 
 設計第2版 8章のとおり。
@@ -1188,7 +1222,7 @@ def normalize(s: str) -> str:
 1. 仕様（PR #11）: `docs/data-model.md`、`data/schema/word.schema.json`、例と `scripts/check_schema_examples.py`
 2. 検査（PR 2）: `scripts/validate_words.py`（JSON の検査。CSV の検査の `scripts/validate.py` は PR 2 ではそのまま残し、PR 3 で消した）・`scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・unittest（`scripts/tests/`）、GitHub Actions の CI（`.github/workflows/data.yml`）
 3. 移行: `scripts/migrate_from_csv.py` で `data/words/` を作り、同じ PR で旧 CSV を消した。CSV の検査の `scripts/validate.py` を消し、`validate_words.py` を `validate.py` に名前を変えた。CLAUDE.md・README.md・docs/data-pipeline.md を新しい形に書き換えた
-4. ビルド: `scripts/build-data.ts` と prebuild。ファイル数・ビルド時間・索引の大きさを測る。schema から TS の型を作る
+4. ビルド: 検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts`）と prebuild、検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`、schema から TS の型を作る `scripts/gen-types.ts`（`src/types/word.ts`）。CI に Node の版の確認・型の確認・Node のテスト・索引のビルドを足した。索引の大きさと build-data の時間を測った（8.4）。npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 の最初に行う
 5. アプリの配線: `src/lib/db.ts` → `src/lib/data.ts`、`src/lib/search.ts`、型と API。記憶術は削除
 6. 意味の表示: 語ページ・検索結果・クイズ
 7. デプロイと D1・KV の撤去（kako-jun の判断）
@@ -1254,3 +1288,17 @@ PR 3 のレビュー（1回目）で決めた細部。
 38. `words.csv` に移せる語の行が1つも無い入力はエラーにし、何も書かない（7.1）。このときも translations の行ごとの「`words.csv` に無い」は出さない。
 39. CSV の使う欄の値が NFC でなければ、直さずに止める（7.1）。エラーの値は `ascii()` で書く（見た目が同じ文字の違いが見えるように。例 `'\u212aey'`）。NFC に直してから移す方法もあるが、移行はデータを黙って変えない方針（7.1 の止める条件）に合わせた。例えば U+212A KELVIN SIGN の `K` は、小文字にすると ASCII の `k` になって 3.1 の正規表現に合ってしまい、`form` だけが書くときに `K` に変わる。
 40. `migrate_from_csv.py` は、`data/` がシンボリックリンクのときと、ディレクトリでないとき（ファイルなど）も止める（一時ディレクトリをリンク先に作らないため）。名前を変える直前にもう一度 `data/words/` が無いことを確かめ、名前を変えられないときも止めた扱いにする（7章の冒頭）。
+
+PR 4 で決めた細部（検索索引のビルドで決めたこと）。
+
+41. 索引の置き場所を `public/data/index.{hash}.json`、アプリへの名前の渡し方を `src/generated/data-manifest.ts`（定数 `INDEX_URL`・`INDEX_VERSION`・`INDEX_ROWS` だけ）にした。どちらも git に入れず（`.gitignore`）、`npm run build` の prebuild で毎回作る。新しい索引を書いてから、名前が `^index\.[0-9a-f]{10}\.json$` に合う普通のファイルだけを消す（8.1）。語ページのデータは PR 5 でビルド時に `data/words/` を直接読み、PR 4 では作らない。長いキャッシュのヘッダーは PR 5 で `public/_headers` に書く（確かめる道具が PR 4 に無いため）。
+42. 索引のバイト列は `JSON.stringify` の出力そのもの（1行、末尾改行なし、キーの順序は `version`・`langs`・`rows`・`norm`）。slug は `<` で比べる（`localeCompare` は実行する環境の言語で順序が変わるので使わない）。入力の読み込み順に依らず同じバイト列になる（8.1）。
+43. `build-data.ts` が確かめるのは索引に要る形だけ: `data/words/` に語ファイルが1つ以上ある。`data/words/` の下は1段のディレクトリとその中の `.json` だけ（シンボリックリンクはたどらずエラー）。BOM なし・UTF-8・`JSON.parse` できる。ルートがオブジェクト、`en` が 3.1 の正規表現に合う、`rep` が整数、`senses` が空でない配列、各意味の `id` が整数で重ならない、`form` があれば文字列、`tr` がオブジェクトでキーは10言語のどれか、各訳の `word` が空でない文字列、性のある8言語の `gender` がその言語で使える値（3.4）、`gender` が無くてよいのは de・ru で `plural_only: true` のときだけ、`plural_only` は `true` かキーなし。ファイルの場所が `{slug の先頭1文字}/{slug}.json`。`rep` を `id` に持つ意味がある。当たったものを全部出してファイルを1つも書かずに終了コード 1。全部の規則の検査は `validate.py` の役目なので重複させず、`build-data.ts` は Python を呼ばない。
+44. `build-data.ts` の引数は `--words`（既定 `data/words`）・`--out`（既定 `public/data`）・`--manifest`（既定 `src/generated/data-manifest.ts`）・`--measure`。既定のパスはリポジトリの根から決める。引数の誤りと、引数で指定したディレクトリ（`--words`・`--out`・`--manifest` を置くディレクトリ）が無いときは終了コード 2。既定の `public/data/` と `src/generated/` は無ければ作る（git に入れないので、clone の直後には無いため）。大きさの警告は終了コード 0 のまま出す（8.4）。
+45. TS の型は `scripts/gen-types.ts` が schema から作る（npm の依存を入れない。3章）。型に出すキーワードは `type`・`properties`・`required`・`additionalProperties`・`items`・`$ref`・`$defs`・`enum`・`const`・`allOf`・`if`/`else`、型に出さないキーワードは `pattern`・`not`・`minLength`・`minItems`・`minimum`・`uniqueItems`・`title`・`description`（JSDoc に書く）・`$schema`。ほかのキーワードが出たら止まる（終了コード 2）。型は schema より緩くてよいが、きつくしない（`if`/`else` は型に出さない）。出力は schema のキーの順序だけで決まる（ルートが `Word`、`$defs` のキーの先頭を大文字にした名前）。`--check` は書かずに比べ、違えば終了コード 1。
+46. スクリプトは Node 22 の組み込み（`node:fs`・`node:path`・`node:crypto`・`node:zlib`・`node:test`・`node:assert` など）だけで書き、`.ts` を型を外して直接動かす。Node 22.18 で型を外すことが既定になったので（Node の変更履歴の 22.18.0「Type stripping is enabled by default」）、`package.json` の `engines.node` を `>=22.18`、`.node-version` を `22` にした。型を外すだけで動くよう、`enum`・`namespace`・parameter properties を使わず、import のパスに `.ts` まで書き、型だけの import は `import type` にする。`package.json` に `"type": "module"` は足さない（`tailwind.config.js` が `module.exports` を使うため）。そのため Node は `.ts` を読むたびに MODULE_TYPELESS_PACKAGE_JSON の警告を出すので、npm のスクリプトと CI では `--disable-warning=MODULE_TYPELESS_PACKAGE_JSON` を付ける。
+47. npm のスクリプトに `prebuild`（`npm run build` の前に `build-data.ts`）・`build-data`・`gen-types`・`test:data`（`node --test scripts/tests/*.test.ts`。Node 22 の `--test` はグロブを自分で展開するので、シェルが展開しない環境でも動く）を足した。`package-lock.json` は変えていない（`npm ci` は依存の指定だけを `package.json` と比べ、`engines` は比べないため。次に `npm install` したときに npm が `packages[""]` に `engines` を書く）。
+48. CI は `actions/setup-node` をコミットの SHA で固定し（`package-manager-cache: false`）、`.node-version` の Node で、Node の版の確認（22 で `process.features.typescript` が `strip`）・`gen-types.ts --check`・Node のテスト・索引のビルドを動かす。`npm ci` はしない（npm の依存を使わないため）。権限は `contents: read` のまま。
+49. ヒープの差の測り方を「`JSON.parse` と、`norm` の `0` を `toLowerCase()` で埋めた検索キーの表（1行ごとに11個の配列）を作った前後に GC して差」に決めた（8.4）。
+50. npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 の最初に行う（9章の 4.）。
+51. PR 3 の残り: 7章の冒頭に、`migrate_from_csv.py` が `data/` がディレクトリでないときも止めること（40.）を、シンボリックリンクのときと理由を分けて書いた。

@@ -1,7 +1,7 @@
 # データの流れ（正本の語ファイルと、アプリが読むデータ）
 
 noun-gender の正本データは `data/words/` の語ファイル（1語1ファイルの JSON、4,592ファイル）。
-語ファイルの形・書式・検査の規則は [docs/data-model.md](data-model.md) に全部ある。この文書は、語ファイルを直す手順と、語ファイルからアプリまでの今の流れを書く。
+語ファイルの形・書式・検査の規則は [docs/data-model.md](data-model.md) に全部ある。この文書は、語ファイルを直す手順と、語ファイルから検索索引を作る手順と、語ファイルからアプリまでの今の流れを書く。
 
 ## 正本: `data/words/` の語ファイル
 
@@ -18,6 +18,7 @@ noun-gender の正本データは `data/words/` の語ファイル（1語1ファ
    - エラー（E・D）が1つでもあれば終了コード 1。エラーが無いときだけコミットする。
    - 警告（W）は一覧が出るだけ。PR 3 の時点の警告は W01 50件・W03 1件・W04 1件・W07 64件（data-model.md 5.4・7.3）。
 4. 語ファイルの削除と名前の変更（slug を変えること）は、手順を決めるまで CI のエラー（D04）になる。意味の id は消さずに `retired` に記録する（data-model.md 3.7）。
+5. `data/schema/word.schema.json` を変えたときは、TS の型を作り直して同じ PR に入れる: `npm run gen-types`（data-model.md 3章）。
 
 データ作業の進め方（意味を分ける・訳を埋める・legacy の訳を確かめる。1回50語ずつ）は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10) で決める。
 
@@ -38,7 +39,30 @@ uv run --with jsonschema==4.26.0 python3 scripts/check_schema_examples.py
 PYTHONDONTWRITEBYTECODE=1 uv run --with jsonschema==4.26.0 python3 -m unittest discover -s scripts/tests
 ```
 
-PR では GitHub Actions（`.github/workflows/data.yml`）が、テスト・schema と例の突き合わせ・例の検査・`--base` 付きの語ファイルの検査・`fmt.py --check` を動かす（data-model.md 5章の冒頭）。
+### 検索索引と型（Node。PR 4 から）
+
+Node 22.18 以上（`.node-version` は `22`）で、`.ts` を型を外して直接動かす。npm の依存は使わないので、`npm install` しなくても動く。
+
+```bash
+# 語ファイルから検索索引 public/data/index.{hash}.json と src/generated/data-manifest.ts を作る
+# （npm run build の前に prebuild で自動で動く。行数と大きさを毎回出す）
+npm run build-data
+# brotli の大きさ・検索キーの欄の数・ヒープの差も出す（data-model.md 8.4）
+node --expose-gc scripts/build-data.ts --measure
+
+# schema から TS の型 src/types/word.ts を作り直す（--check は書かずに比べ、違えば終了コード 1）
+npm run gen-types
+node scripts/gen-types.ts --check
+
+# Node のテスト（scripts/tests/*.test.ts）
+npm run test:data
+```
+
+- `public/data/` と `src/generated/` は生成物なので git に入れない（`.gitignore`）。
+- `build-data.ts` は索引に要る形だけを確かめる。合わない語ファイルがあれば「パス: 説明」を全部出し、ファイルを1つも書かずに終了コード 1 で止める（data-model.md 10章の 43.）。全部の規則の検査は `validate.py`。
+- 索引の gzip が 450 KiB か行数が 6,300 を超えたら警告を出す（ビルドは止めない。data-model.md 8.4）。
+
+PR では GitHub Actions（`.github/workflows/data.yml`）が、テスト・schema と例の突き合わせ・例の検査・`--base` 付きの語ファイルの検査・`fmt.py --check` と、Node の版の確認・`gen-types.ts --check`・Node のテスト・索引のビルドを動かす（data-model.md 5章の冒頭・10章の 48.）。
 
 ## 語ファイルからアプリまで（今の流れ）
 
@@ -46,12 +70,13 @@ PR では GitHub Actions（`.github/workflows/data.yml`）が、テスト・sche
 |---|---|
 | 正本 | `data/words/` の語ファイル（PR 3 から） |
 | アプリが読むデータ | Cloudflare D1。PR 3 の前に旧 CSV から入れた中身のまま |
-| 語ファイル → アプリ | まだつながっていない。PR 4 で語ファイルから検索・一覧・クイズ用の索引を作り（data-model.md 8章）、PR 5 でアプリが索引を読むようにする |
+| 語ファイル → 索引 | PR 4 から。`npm run build` の前に prebuild の `scripts/build-data.ts` が、語ファイルから検索・一覧・クイズ用の索引 `public/data/index.{hash}.json` と `src/generated/data-manifest.ts` を作る（data-model.md 8章） |
+| 索引 → アプリ | まだつながっていない。PR 5 でアプリが索引（と、語ページでは語ファイル）を読むようにする |
 | D1 と KV | PR 7 で外すかどうかを kako-jun が決める（data-model.md 9章） |
 
 ### PR 3 から PR 5 までの間に使えないもの
 
-- 語ファイルを直しても、アプリの画面には出ない。アプリは D1 を読んでいて、D1 の中身は PR 3 の前のまま。
+- 語ファイルを直しても、アプリの画面には出ない。アプリは D1 を読んでいて、D1 の中身は PR 3 の前のまま。PR 4 からビルドのたびに索引は作られるが、アプリはまだ読まない。
 - D1 を入れ直すことはできない。D1 の同期のスクリプト `scripts/sync_to_d1.py`・`scripts/d1_sync_all.sh`・`scripts/d1_reset.sh`・`scripts/d1_schema.sql` は旧 CSV を読むもので、旧 CSV は PR 3 で消した。
   - `d1_sync_all.sh` と `d1_reset.sh` は D1 の中身を消してから CSV を読むので、旧 CSV が1つでも無ければ D1 に触る前に止める。`sync_to_d1.py` も旧 CSV が無ければ止める。
   - 4つのファイルは、PR 7 で D1 を外すかどうかが決まるまで消さずに残す。

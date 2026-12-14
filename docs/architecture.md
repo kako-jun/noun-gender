@@ -33,8 +33,9 @@
 
 - **正本**: `data/words/` の語ファイル（1語1ファイルの JSON、4,592ファイル）。形・書式・検査の規則は [data-model.md](data-model.md)、直す手順とコマンドは [data-pipeline.md](data-pipeline.md)。
 - **検査**: `scripts/validate.py`（語ファイルの検査）・`scripts/fmt.py`（正規形への書き直し）。PR では GitHub Actions（`.github/workflows/data.yml`）が動かす。
+- **検索索引**（PR 4 から）: `npm run build` の前に prebuild の `scripts/build-data.ts`（Node 22.18 以上。npm の依存なし）が、語ファイルから `public/data/index.{hash}.json` と、その名前を持つ `src/generated/data-manifest.ts` を作る。どちらも git に入れない。形は data-model.md 8章。schema から作る型は `src/types/word.ts`（`scripts/gen-types.ts`）。
 - **アプリが読むデータ**: 下の「データベース設計」の D1。中身は PR 3 の前に旧 CSV から入れたもので、旧 CSV を消したので入れ直せない。語ファイルを直してもアプリには届かない。
-- **今後の流れ**（data-model.md 9章）: PR 4 で語ファイルから検索・一覧・クイズ用の索引をビルドの時に作り（data-model.md 8章）、PR 5 でアプリが D1 の代わりに索引を読む。D1 と KV を外すかどうかは PR 7 で決める。
+- **今後の流れ**（data-model.md 9章）: PR 5 でアプリが D1 の代わりに索引を読む（PR 4 では索引を作るだけで、アプリは変えていない）。npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 の最初に行う。D1 と KV を外すかどうかは PR 7 で決める。
 
 ## データベース設計
 

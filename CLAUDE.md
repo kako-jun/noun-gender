@@ -1,6 +1,6 @@
 # Noun Gender Learning App - Project Navigation
 
-> **データの形を作り直している途中（[Issue #8](https://github.com/kako-jun/noun-gender/issues/8)）**: 正本データは `data/words/` の語ファイル（1語1ファイルの JSON）。仕様は [docs/data-model.md](docs/data-model.md) と `data/schema/word.schema.json` にある。旧 CSV は PR 3 で消した。アプリはまだ語ファイルを読まず、PR 3 の前に CSV から入れた D1 を読んでいる（PR 4・PR 5 で語ファイルを読むようにする）。今は、語ファイルを直してもアプリに届かず、D1 を入れ直すこともできない（[docs/data-pipeline.md](docs/data-pipeline.md)）。
+> **データの形を作り直している途中（[Issue #8](https://github.com/kako-jun/noun-gender/issues/8)）**: 正本データは `data/words/` の語ファイル（1語1ファイルの JSON）。仕様は [docs/data-model.md](docs/data-model.md) と `data/schema/word.schema.json` にある。旧 CSV は PR 3 で消した。PR 4 から `npm run build` の前に語ファイルから検索索引を作るが、アプリはまだ索引も語ファイルも読まず、PR 3 の前に CSV から入れた D1 を読んでいる（PR 5 で索引と語ファイルを読むようにする）。今は、語ファイルを直してもアプリに届かず、D1 を入れ直すこともできない（[docs/data-pipeline.md](docs/data-pipeline.md)）。
 
 ## プロジェクト概要
 名詞に性別のある言語（ドイツ語、フランス語、スペイン語など）の学習・検索用Webアプリケーション。
@@ -34,18 +34,29 @@ Next.js 15 (SSR + @opennextjs/cloudflare) + D1 + KV で実装された、4,592�
 ## 🚀 開発ガイド
 
 ### 環境セットアップ
+
+Node 22.18 以上（`.node-version` は `22`）。データのスクリプト（`scripts/*.ts`）は npm の依存を使わず、`.ts` を型を外して直接動かす。
+
 ```bash
 npm run dev        # 開発サーバー起動
 npm run lint       # Lint（next lint）
 npm run typecheck  # 型チェック（tsc --noEmit）
-npm run build      # 本番ビルド
+npm run build      # 本番ビルド（前に prebuild で scripts/build-data.ts が検索索引を作る）
+npm run build-data # 語ファイルから検索索引だけを作る（public/data/・src/generated/。git に入れない）
+npm run gen-types  # schema から TS の型 src/types/word.ts を作り直す
+npm run test:data  # データのスクリプトの Node のテスト（scripts/tests/*.test.ts）
 ```
 
-npm のテストのスクリプトは無い。スクリプトのテストは下の「データ更新手順」の unittest。
+Python のスクリプトのテストは下の「データ更新手順」の unittest。
 
 ### 主要ディレクトリ
 ```
 src/               # Next.js アプリ本体（PR 5 までは D1 を読む）
+├── lib/normalize.ts     # 検索用の正規化（docs/data-model.md 8.2。ビルドとブラウザが使う）
+├── lib/search-index.ts  # 検索索引の形の定数と型
+├── types/word.ts        # schema から作った語ファイルの型（手で直さない。npm run gen-types）
+└── generated/           # build-data.ts が作る data-manifest.ts（git に入れない）
+public/data/       # build-data.ts が作る検索索引 index.{hash}.json（git に入れない）
 data/
 ├── words/         # 語ファイル（正本。1語1ファイルの JSON、4,592ファイル）
 └── schema/        # 語ファイルの JSON Schema（word.schema.json）と例
@@ -56,7 +67,10 @@ scripts/
 ├── wordlib.py       # 語ファイルの共通の部品（正規形・正規化・規則）
 ├── check_schema_examples.py # schema・例・文書の突き合わせ
 ├── migrate_from_csv.py # 旧 CSV から data/words/ を作った1回だけの移行（記録として残す）
-├── tests/           # スクリプトの unittest
+├── build-data.ts    # 語ファイルから検索索引を作る（npm run build の prebuild。部品は lib/build-index.ts）
+├── gen-types.ts     # schema から TS の型 src/types/word.ts を作る（--check で比べるだけ）
+├── lib/             # Node のスクリプトの部品
+├── tests/           # スクリプトのテスト（Python の unittest と Node の *.test.ts）
 ├── sync_to_d1.py    # 使えない: 旧 CSV → D1 の同期（旧 CSV は PR 3 で消した。PR 7 まで残す）
 ├── d1_sync_all.sh   # 使えない: D1 の全削除→全挿入（旧 CSV が無ければ D1 に触る前に止める）
 ├── d1_reset.sh      # 使えない: D1 のスキーマ再作成→全挿入（同上）
@@ -84,11 +98,12 @@ uv run --with jsonschema==4.26.0 python3 scripts/check_schema_examples.py
 PYTHONDONTWRITEBYTECODE=1 uv run --with jsonschema==4.26.0 python3 -m unittest discover -s scripts/tests
 ```
 
+- `data/schema/word.schema.json` を変えたら `npm run gen-types` で型を作り直し、同じコミットに入れる（CI が `node scripts/gen-types.ts --check` で確かめる）。
 - 語ファイルの削除と名前の変更は、手順を決めるまで CI のエラー（D04）になる。意味の id は消さずに `retired` に記録する（[docs/data-model.md](docs/data-model.md) 3.7）。
 - データ作業の進め方（1回50語ずつ）は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10) で決める。
 - D1 は今、入れ直せない（D1 の同期のスクリプトは旧 CSV を読むもので、旧 CSV は消した）。語ファイルの中身がアプリに届くのは PR 5 から。
 
-PR では GitHub Actions（`.github/workflows/data.yml`）が、テスト・例の検査・語ファイルの整形の確認と、`--base` 付きの語ファイルの検査（E・W と D01〜D04。`data/words/` が無くても動かし、消えた語ファイルは D04 で落ちる）を動かす。CI は Python 3.13・jsonschema 4.26.0 に固定している（NFC と W04 は Python の版、`invalid/expected.tsv` は jsonschema の版で変わりうる）。リポジトリの根の `.python-version`（`3.13`）で手元の `uv run` も Python 3.13 になるので、上のコマンドのままで CI と同じ版で動く（jsonschema はコマンドの `--with jsonschema==4.26.0` で固定する）。
+PR では GitHub Actions（`.github/workflows/data.yml`）が、テスト・例の検査・語ファイルの整形の確認と、`--base` 付きの語ファイルの検査（E・W と D01〜D04。`data/words/` が無くても動かし、消えた語ファイルは D04 で落ちる）を動かす。Node（`.node-version` の 22）では、型の確認（`gen-types.ts --check`）・Node のテスト・検索索引のビルドを動かす（`npm ci` はしない）。CI は Python 3.13・jsonschema 4.26.0 に固定している（NFC と W04 は Python の版、`invalid/expected.tsv` は jsonschema の版で変わりうる）。リポジトリの根の `.python-version`（`3.13`）で手元の `uv run` も Python 3.13 になるので、上のコマンドのままで CI と同じ版で動く（jsonschema はコマンドの `--with jsonschema==4.26.0` で固定する）。
 
 Python の実行は常に `uv run python3` を使う。
 
