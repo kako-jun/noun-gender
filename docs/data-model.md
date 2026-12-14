@@ -4,7 +4,7 @@
 設計の経緯は [Issue #8](https://github.com/kako-jun/noun-gender/issues/8)（意味を単位にする再設計）にある。
 データ作業の進め方は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10)、見た目は [Issue #9](https://github.com/kako-jun/noun-gender/issues/9) で扱う。
 
-**今の状態（PR 1 の時点）**: この文書と `data/schema/word.schema.json` は仕様だけを先に入れたもの。
+**今の状態（PR 2 の時点）**: この文書と `data/schema/word.schema.json`（PR 1）に、語ファイルの検査 `scripts/validate_words.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）が入った。`data/words/` はまだ無い。
 アプリと D1 が読んでいる生きたデータは、移行の PR（下の「実装の順序」の PR 3）が入るまで `data/*.csv` のまま。
 CSV の規則は [docs/data-pipeline.md](data-pipeline.md) にある。
 
@@ -49,7 +49,7 @@ CSV の規則は [docs/data-pipeline.md](data-pipeline.md) にある。
 ## 3. 語ファイルの形
 
 形の定義は `data/schema/word.schema.json`（JSON Schema draft 2020-12）1つ。
-JSON Schema で書けない規則は 5章にあり、`scripts/validate_words.py`（PR 2。名前は 5章の冒頭）が検査する。
+JSON Schema で書けない規則は 5章にあり、`scripts/validate_words.py`（PR 2 で足した。名前は 5章の冒頭）が検査する。
 TS の型は PR 4 で、この schema から機械的に作る（型を手で書いて schema とずれないようにする。生成の道具は PR 4 で決める）。
 
 ### 3.1 語の階層
@@ -89,7 +89,7 @@ TS の型は PR 4 で、この schema から機械的に作る（型を手で書
   4. U+0300〜U+036F のアクセント記号を消す。
   5. アポストロフィ `'` を消し、半角空白を `_` に置き換える。
 
-  例: `Turkey` → `turkey`、`façade` → `facade`、`Résumé` → `resume`、`Encyclopædia` → `encyclopaedia`、`o'clock` → `oclock`、`jack-o’-lantern` → `jack-o-lantern`。参照実装は `scripts/check_schema_examples.py` の `form_key()`。
+  例: `Turkey` → `turkey`、`façade` → `facade`、`Résumé` → `resume`、`Encyclopædia` → `encyclopaedia`、`o'clock` → `oclock`、`jack-o’-lantern` → `jack-o-lantern`。参照実装は `scripts/wordlib.py` の `form_key()`。
 - このため E11 を通る文字は、ASCII の英数字、NFD で「ASCII の英字とアクセント記号」に分かれる文字（`é`・`ç`・`ñ`・`ü`・`å`・`ō` など）、`æ`・`œ`・`ß`（大文字の `Æ`・`Œ` を含む）だけ。
   - `ø`・`ł`・`đ`・`ħ`・`þ`・`ð`・`ı`（点の無い i）は、NFD で分かれず ASCII にならないので、schema は通しても E11 で必ず落ちる。これらを ASCII でどう綴るかは言語ごとに違い（`ø` は `o` とも `oe` とも書く）、1つに決められないため。英語ではふつう ASCII の綴り（smorgasbord）で書くので、こうした語は `form` を持たない。
   - `ſ`（長い s）・`ǅ`・`ĳ`・`ŉ` のような互換文字も落ちる。NFKD なら ASCII に分かれるが、NFD では分かれない。`ſoup` を soup の `form` にするような、見た目だけ違う書き方を止めるため。E11 に 8.2 の検索用の正規化（NFKD）を使わないのはこのため。
@@ -181,6 +181,14 @@ ja・zh の訳に `gender` と `plural_only` は置けない。
 
 語ファイルは次の正規形で保存する。`scripts/fmt.py` が正規形に書き直し、`scripts/fmt.py --check` が正規形でないファイルを止める（PR 2）。人が手で直してもよいが、コミットの前に `fmt.py` を通す。
 
+```bash
+uv run python3 scripts/fmt.py            # data/words/ の全部を正規形に書き直す（引数でファイルやディレクトリも指定できる）
+uv run python3 scripts/fmt.py --check    # 書き直さず、正規形でないファイルを一覧にする（1つでもあれば終了コード 1）
+```
+
+- `fmt.py` は先頭の BOM を外し、`1.0` のように書いた整数を `1` にして書き直す。UTF-8 や JSON として読めないファイルと、同じオブジェクトに同じキーが2回あるファイル（E01。直し方が1つに決まらない）は書き直さずに場所を出し、終了コード 1 にする。schema に合わないファイルでも、形が崩れていなければ（`senses` が配列でその要素に `id` がある、など）書き直す。
+- `data/words/` が無いときは何もせずに終了コード 0。引数のパスが無いときは終了コード 2。
+
 - 文字コードは UTF-8。先頭に BOM を付けない。ASCII 以外の文字は `\uXXXX` に置き換えずにそのまま書く。
 - 文字列（キーと値）は全部 Unicode の NFC（合成済みの形）にする。`fmt.py` は NFC でない文字列を NFC に書き直す（`--check` では止める）。
 - 改行は LF。ファイルの末尾に改行を1つだけ置く。
@@ -194,25 +202,39 @@ ja・zh の訳に `gender` と `plural_only` は置けない。
   - `retired` の記録: `id`, `merged_into`
 - 配列の順序: `senses` と `retired` は `id` の昇順。`draft_senses` は書かれた順のまま（並べ替えない）。
 
-この正規形は、文字列を全部 NFC にし、キーを上の順序に並べ替えたオブジェクトを Python の `json.dumps(obj, ensure_ascii=False, indent=2) + "\n"` で書いた結果と同じ。Node の `JSON.stringify(obj, null, 2) + "\n"` でも、語ファイルで使う値（制御文字を含まない文字列・整数・`true`）なら同じバイト列になる。参照実装は `scripts/check_schema_examples.py` の `canonicalize()`（NFC に直してから書く）。
+この正規形は、文字列を全部 NFC にし、キーを上の順序に並べ替えたオブジェクトを Python の `json.dumps(obj, ensure_ascii=False, indent=2) + "\n"` で書いた結果と同じ。Node の `JSON.stringify(obj, null, 2) + "\n"` でも、語ファイルで使う値（制御文字を含まない文字列・整数・`true`）なら同じバイト列になる。参照実装は `scripts/wordlib.py` の `canonicalize()`（NFC に直し、`1.0` のような整数を `1` にしてから書く）。`fmt.py --check` と E03 は、どちらもこの関数の結果とファイルのバイト列を比べる。
 
 ## 5. 検査の規則
 
-`scripts/validate_words.py`（PR 2 で足す）が、`data/words/` の全ファイルに対して次を検査する。
+`scripts/validate_words.py`（PR 2 で足した）が、`data/words/` の全ファイルに対して次を検査する。
 
 スクリプトの名前: 今の `scripts/validate.py` は CSV の検査で、CLAUDE.md が「コミット前に必ず実行」とするもの。CSV は PR 3 まで正本なので、PR 2 では今の `validate.py` に手を付けず、JSON の検査を別の名前 `scripts/validate_words.py` で足す（PR 2〜PR 3 の間は両方を動かす）。PR 3 で CSV を消すとき、今の `validate.py` を消し、`validate_words.py` を `validate.py` に名前を変え、CLAUDE.md の手順も書き換える。この文書の `validate_words.py` は、PR 3 のあとは `validate.py` と読み替える。
-エラー（E・D）が1つでもあれば終了コード 1。警告（W）は一覧を出すだけで終了コードは 0。
+エラー（E・D）が1つでもあれば終了コード 1。警告（W）は一覧を出すだけで終了コードは 0（`--strict` を付けると警告でも 1）。
 番号は PR 2 のテストとメッセージで使う。
+
+```bash
+uv run --with jsonschema python3 scripts/validate_words.py                          # data/words/ の全部
+uv run --with jsonschema python3 scripts/validate_words.py data/schema/examples/*.json   # ファイルやディレクトリを指定
+uv run --with jsonschema python3 scripts/validate_words.py --base origin/main       # D01〜D04 も（5.3）
+uv run --with jsonschema python3 scripts/validate_words.py --strict                 # 警告でも失敗にする
+```
+
+- 出力は1行に1つの問題で、`パス: 規則の番号: 説明`（日本語）。最後に、検査した語ファイルの数と、エラー・警告の規則ごとの数を出す。W01 のように全ファイルを横断する問題は、関わるファイルのうち名前が一番前のもののパスで出す。
+- 引数のディレクトリは語ファイルの根（`data/words/` と同じ並び）として下を全部読み、E04 の並びも確かめる。引数のファイルは、`data/words/` の中にあればその並びも確かめ、外にあれば「ファイル名が slug と同じ」ことだけを確かめる（`data/schema/examples/*.json` を検査するため）。E05 と W01 は、その回に読んだ全ファイルの間で確かめる。
+- 引数が無く `data/words/` も無いとき（PR 3 の前）は、そのことを出して終了コード 0。
+- 検査そのものができないとき（引数のパスが無い、`--base` の参照や merge-base が見つからない）は終了コード 2。
+- E01 か E02 があるファイルでは、E04（ファイル名と slug）・E06〜E11・E14 と警告を確かめない（形が崩れていると判定できないため）。E12・E13 は形にかかわらず確かめ、E03 は正規形を作れる形なら確かめる。
+- `--root` でリポジトリの根を変えられる（テスト用。既定はスクリプトのあるリポジトリ）。schema はいつもスクリプトのあるリポジトリの `data/schema/word.schema.json` を使う。
 
 ### 5.1 ファイルを読む（エラー）
 
-- E01: UTF-8 として読めない、BOM がある、JSON として読めない、同じオブジェクトに同じキーが2回ある（JSON の読み込みでは後の値が黙って勝つので、読み込み時に止める）。
+- E01: UTF-8 として読めない、BOM がある、JSON として読めない（JSON に無い `NaN`・`Infinity` を含む。Python の `json` は既定で読んでしまうので止める）、同じオブジェクトに同じキーが2回ある（JSON の読み込みでは後の値が黙って勝つので、読み込み時に止める）。BOM だけは `fmt.py` が外して直せる。
 - E02: `data/schema/word.schema.json` に合わない。JSON Schema で検査するのは: キーの有無と余分なキー、型、`en` の正規表現と Windows の予約名、`form` の正規表現（3.2 の「`form` の規則」の1つ目と2つ目）、文字列が空でない・前後に空白が無い・制御文字（改行・タブを含む）と U+2028・U+2029 を含まない・目に見えない文字（U+200B・U+2060・U+FEFF）と文字の向きを変える制御文字（U+200E・U+200F・U+202A〜U+202E・U+2066〜U+2069）と対になっていないサロゲートを含まない（U+200C・U+200D は hi などで正しく使うので許す）、`tr` の言語キー、言語ごとの `gender` の許可値、de・ru で `plural_only: true` のときだけ `gender` を省ける、ja・zh に `gender` が無い・`legacy` を使わない、`plural_only` は `true` だけ、`draft_senses` の重複、整数の下限。
 - E03: 正規形（4章）でない。`fmt.py --check` と同じ判定。
 
 ### 5.2 JSON Schema で書けない規則（エラー）
 
-- E04: ファイルの場所が `data/words/{slug[0]}/{slug}.json` でない。slug は `en` の半角空白を `_` に置き換えたもの。`data/words/` の下に、この形でないファイルやディレクトリ（`.json` 以外のファイルを含む）を置かない。
+- E04: ファイルの場所が `data/words/{slug[0]}/{slug}.json` でない。slug は `en` の半角空白を `_` に置き換えたもの。`data/words/` の下に、この形でないファイルやディレクトリ（`.json` 以外のファイルを含む）を置かない。git が無視するファイル（macOS の `.DS_Store` など）も、作業ツリーにあれば手元の検査では E04 になる（CI には来ない）。
 - E05: ファイル名を小文字にしたときに重なる2つのファイルがある（slug は小文字なので E04 を通れば起きないが、大文字のファイル名が紛れたときのために別に検査する）。
 - E06: `senses` の中で `id` が重複している。
 - E07: `senses` または `retired` の `id` が `next_id` 以上。
@@ -230,19 +252,23 @@ PR の検査（GitHub Actions、PR 2 で入れる）では、PR の基準のブ�
 
 - CI: `actions/checkout` に `ref: ${{ github.event.pull_request.head.sha }}` と `fetch-depth: 0` を指定し、PR の先頭のコミットそのものを取り出す（既定のままだと、取り出されるのは GitHub が作る試しのマージコミット `refs/pull/N/merge` で、PR の先頭ではない）。head はこのコミットの `data/words/`。`git merge-base origin/<基準のブランチ> HEAD` で base を求める（GitHub Actions では `<基準のブランチ>` は `github.base_ref`）。
 - 手元: `validate_words.py --base <git の参照>` は、`git merge-base <git の参照> HEAD` で base を求め、作業ツリーの `data/words/`（コミットしていない変更を含む）を head として同じ検査をする。
+- base の語ファイルは `git ls-tree` と `git cat-file --batch` でまとめて読む（`git show` を1ファイルずつ呼ぶと 4,592回になるため。読む中身は同じ）。比べるのは同じパスのファイルどうし。base で読めないファイルは比べない。
+- `--base` の参照が無いとき、merge-base が見つからないとき（浅い clone で履歴が足りないときなど）は、そう出して終了コード 2 にする（D の検査を黙って飛ばさない）。浅い clone なら `fetch-depth: 0` を指定するよう出す。
 - 基準のブランチの先頭とそのまま比べないのは、ブランチを切ったあとに基準のブランチに足された語ファイルを「head で消えた」と間違えて D04 にしないため（merge-base には、そのファイルはまだ無い）。
 
 - D01: base の語ファイルにあった id（`senses` と `retired` の id）が、head の同じファイルの `senses` にも `retired` にも無い（id が黙って消えた）。
-- D02: base の `retired` にあった id が head の `retired` に無い（`retired` の記録を消した、または `senses` に戻した）。
+- D02: base の `retired` にあった id が head の `retired` に無い（`retired` の記録を消した、または `senses` に戻した）。`retired` の記録ごと id を消したときは D01 と D02 の両方が出る。
 - D03: head の `next_id` が base の `next_id` より小さい。
-- D04: base にあった語ファイルが head で消えた、または名前が変わった。語ごと消す・slug を変える手順はまだ決めていない（10章）ので、今はエラーにする。
+- D04: base にあった語ファイル（`data/words/` の下の `.json`）が head で消えた、または名前が変わった。語ごと消す・slug を変える手順はまだ決めていない（10章）ので、今はエラーにする。
 
 ### 5.4 警告
 
 - W01: 同じ言語で、同じ訳語（`word` の完全一致）に違う性が付いている組（全ファイルの全意味を横断）。同形異性語（3.4）のように正しい組もあるので警告にとどめる。de・ru で `gender` が無く `plural_only: true` の訳は、性を `pl` とみなして比べる（de の Kosten は cost が複数形だけ、expense が `f` で、`f` はおそらく誤り。こうした組を一覧から落とさないため）。旧 CSV での実測と移行後の期待値（同じ）: fr 8組、es 6、it 5、pt 3、ar 4、hi 20、de 4（Band・Erlass・Kiefer・Kosten）、ru 0。
-- W02: `example_en` が見出し語を含まない。判定: `en` と、同じ意味の `form`（あれば）のそれぞれの `’`（U+2019）を `'` に置き換えたものを `h`、`example_en` の `’` を `'` に置き換えたものを `t` として、`re.search(rf"\b{re.escape(h)}(?:s|es|'s|s')?\b", t, re.IGNORECASE)`（Python）がどれにも当たらなければ警告。`’` をそろえるのは、`form` が `o’clock` で例文が `o'clock` のとき（逆も）に要らない警告を出さないため。単語の境界で囲むので、複数形 boxes・所有格 bank's は通り、mice（mouse）や chemistry（chemist）は警告になる。
-- W03: `gloss_en` が見出し語を含む（循環定義の疑い）。判定: W02 と同じく `’` を `'` に置き換えた `h` と、`gloss_en` の `’` を `'` に置き換えた `t` で、`re.search(rf"\b{re.escape(h)}\b", t, re.IGNORECASE)`（Python）がどれかに当たれば警告。
+- W02: `example_en` が見出し語を含まない。判定: `en` と、同じ意味の `form`（あれば）のそれぞれの `’`（U+2019）を `'` に置き換えたものを `h`、`example_en` の `’` を `'` に置き換えたものを `t` として、`re.search(rf"\b{re.escape(h)}(?:s|es|'s|s')?(?!\w)", t, re.IGNORECASE)`（Python）がどれにも当たらなければ警告。`’` をそろえるのは、`form` が `o’clock` で例文が `o'clock` のとき（逆も）に要らない警告を出さないため。単語の境界で囲むので、複数形 boxes・所有格 bank's は通り、mice（mouse）や chemistry（chemist）は警告になる。後ろの境界を `\b` でなく `(?!\w)` にするのは、`goin'` のように `form` がアポストロフィで終わるとき、`'` の後ろの `\b` が「次が単語の文字」のときにしか当たらず、`We were goin' home.` で見出し語を見つけられないため。`h` が単語の文字で終わるとき（`en` はいつもそう）は、`\b` と `(?!\w)` の結果は同じ。
+- W03: `gloss_en` が見出し語を含む（循環定義の疑い）。判定: W02 と同じく `’` を `'` に置き換えた `h` と、`gloss_en` の `’` を `'` に置き換えた `t` で、`re.search(rf"\b{re.escape(h)}(?!\w)", t, re.IGNORECASE)`（Python）がどれかに当たれば警告（後ろの境界は W02 と同じ理由で `(?!\w)`）。
 - W04: 訳語の文字の種類が言語に合わない。許す文字: fr・de・es・it・pt はラテン文字（アクセント付きを含む）、ru はキリル文字、ar はアラビア文字、hi はデーヴァナーガリー（ZWJ・ZWNJ を含む）、ja は漢字・ひらがな・カタカナ・長音符「ー」（U+30FC）・繰り返し記号「々」（U+3005）・「ヶ」（U+30F6）、zh は漢字。どの言語でも半角空白・ハイフン・アポストロフィ（`'` と `’`）は許す。中黒は ja・zh だけで許し、`・`（U+30FB）と `·`（U+00B7）の両方を許す。旧データの実情を PR 2 で測ってから、#10 の `apply.py` ではエラーにする。
+  - 判定（`validate_words.py` の `char_ok()`）: ラテン文字は Unicode の名前が `LATIN ` で始まる文字（`L` の類。`ß`・`œ` を含む）と、合成済みの形が無いときのアクセント記号 U+0300〜U+036F。キリル文字・アラビア文字・デーヴァナーガリーは、名前が `CYRILLIC `・`ARABIC `・`DEVANAGARI ` で始まる文字（`L` と `M` の類。アラビア文字の母音記号とタトウィール、デーヴァナーガリーの母音記号とヴィラーマを含み、句読点・数字は含まない）。漢字は名前が `CJK UNIFIED IDEOGRAPH`・`CJK COMPATIBILITY IDEOGRAPH` で始まる文字。ひらがなは U+3041〜U+3096、カタカナは U+30A1〜U+30FA。数字はどの言語でも許さない。
+  - PR 2 で測った結果: 今の CSV を 7.2 の手順で語ファイルにして検査すると、W04 は1件だけ（bulgogi の ru の訳語がラテン文字の `bulgogi`）。
 - W05: de・ru の訳で `plural_only: true` と `gender` の両方がある。
 - W06: `draft_senses` の文字列が、同じ語のどれかの意味の `gloss_en` と同じ。
 - W07: `form` を持つ意味に `status: legacy` の訳がある。移行直後は大文字の64語が全部当たる。Turkey（鳥と国）、China（国と磁器）、Polish（説明は磨き剤なのに訳はポーランド語）のように意味が混ざった語を、#10 の確認タスクで先に直すための一覧。
@@ -931,7 +957,7 @@ facade は今の CSV（`data/words.csv`）に無い語で、移行（7章）で�
 | `draft-senses-duplicate.json` | `draft_senses` に同じ文字列が2つある |
 | `next-id-1.json` | `next_id` が 1（2以上） |
 
-rep・id・retired の相互関係の誤り（5.2）は schema では見つからないので、PR 2 の `validate_words.py` のテストで扱う（`check_schema_examples.py` は、正しい例がこれらを満たすことだけを確かめる）。
+rep・id・retired の相互関係の誤り（5.2）は schema では見つからないので、`validate_words.py` のテスト（`scripts/tests/test_validate_words.py`）で扱う（`check_schema_examples.py` は、正しい例がこれらを満たすことだけを確かめる）。`validate_words.py` も、正しい例（`data/schema/examples/*.json`）をエラーなしで通し（警告は america と china の W07 だけ）、正しくない例を全部 E02 で落とす。
 
 ## 7. 旧 CSV からの移行
 
@@ -969,7 +995,7 @@ PR 3 の1回だけのスクリプト `scripts/migrate_from_csv.py` が、旧 CSV
 5. `gloss_en` = `parts` の1つ目。空の文字列ならエラー（今のデータでは起きない）。
 6. `draft_senses`: 羅列型なら空の配列。羅列型でなければ、`parts` の2つ目以降を順に並べ、空の文字列・`gloss_en` と同じ文字列・前に出た文字列と同じ文字列を除いたもの。大文字小文字は変えない（今のデータでは除かれるものは無く、2,014語に合計 2,166個できる）。
 7. `form`: `en0` と `en` が違う（`en0` に大文字がある）ときだけ、意味1に `"form": en0` を置く（64語）。意味が混ざった語（Turkey、China、Polish など）もこのとおり機械的に作り、警告 W07 で拾って #10 で直す。
-8. `example_en`: `ex` = `example_en` の前後の空白を除いたもの。W02 と同じ単語の境界の判定 `re.search(rf"\b{re.escape(en)}(?:s|es|'s|s')?\b", ex, re.IGNORECASE)` が当たれば `"example_en": ex` を置く（3,709語。W02 は `’` を `'` にそろえてから比べるが、今の CSV に `’` は無く、`en` も ASCII なので、この式と結果は同じ）。当たらなければ欄を置かない（883語。ほとんどは見出し語が定義文に置き換わった壊れた例文。残りの25語は、見出し語が別の語の一部としてだけ出てくる例文で、見出し語の名詞の例文になっていない。例 chemist → chemistry、christ → christian、yes → yesterday、up → upward、chick → chicken、due → overdue、wild → wilderness、bee → honeybee）。
+8. `example_en`: `ex` = `example_en` の前後の空白を除いたもの。W02 と同じ単語の境界の判定 `re.search(rf"\b{re.escape(en)}(?:s|es|'s|s')?(?!\w)", ex, re.IGNORECASE)` が当たれば `"example_en": ex` を置く（3,709語。W02 は `’` を `'` にそろえてから比べるが、今の CSV に `’` は無く、`en` も ASCII なので、この式と結果は同じ）。当たらなければ欄を置かない（883語。ほとんどは見出し語が定義文に置き換わった壊れた例文。残りの25語は、見出し語が別の語の一部としてだけ出てくる例文で、見出し語の名詞の例文になっていない。例 chemist → chemistry、christ → christian、yes → yesterday、up → upward、chick → chicken、due → overdue、wild → wilderness、bee → honeybee）。
 9. `tr`: 性のある8言語それぞれについて、`translation` の前後の空白を除いた文字列 `w` が空ならキーを作らない（今のデータでは全部埋まっている）。`gender` が `m`・`f` のとき、または言語が de・ru で `gender` が `n` のとき（de 979件、ru 968件）は `{"word": w, "gender": gender, "status": "legacy"}`。言語が de・ru で `gender` が `pl`（de と ru の 7語ずつ、計14件）なら `{"word": w, "plural_only": true, "status": "legacy"}`。それ以外（de・ru 以外の `n`・`pl`、そのほかの値、空）なら移行を止めてエラーにする。ja・zh のキーは作らない。
 10. 語ファイル: `{"en": en, "rep": 1, "next_id": 2, "senses": [意味1], "draft_senses": 6. の配列, "retired": []}`。意味1は `{"id": 1, "form": 7., "gloss_en": 5., "example_en": 8., "tr": 9.}`（無い欄は置かない）。
 11. 4章の正規形で `data/words/{slug[0]}/{slug}.json` に書く。
@@ -1076,7 +1102,7 @@ PR 4 のビルドスクリプト `scripts/build-data.ts`（Node）が、語フ�
 | `ज़मीन`、`फ़िल्म`、`क़लम` | `जमीन`、`फिल्म`、`कलम` | ヌクタ（क़ は1文字の U+0958） |
 | `ｶﾞｽ` | `ガス` | 半角カナ |
 
-参照実装（Python。`scripts/check_schema_examples.py` の `normalize()` と同じもの。TS でも同じ手順を書く）:
+参照実装（Python。`scripts/wordlib.py` の `normalize()` と同じもの。TS でも同じ手順を書く）:
 
 ```python
 import re
@@ -1142,8 +1168,8 @@ def normalize(s: str) -> str:
 
 設計第2版 8章のとおり。
 
-1. 仕様（この PR）: `docs/data-model.md`、`data/schema/word.schema.json`、例と `scripts/check_schema_examples.py`
-2. 検査: `scripts/validate_words.py`（JSON の検査。CSV の検査の今の `scripts/validate.py` はそのまま残す）・`scripts/fmt.py`・unittest、GitHub Actions の CI
+1. 仕様（PR #11）: `docs/data-model.md`、`data/schema/word.schema.json`、例と `scripts/check_schema_examples.py`
+2. 検査（PR 2）: `scripts/validate_words.py`（JSON の検査。CSV の検査の今の `scripts/validate.py` はそのまま残す）・`scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・unittest（`scripts/tests/`）、GitHub Actions の CI（`.github/workflows/data.yml`）
 3. 移行: `scripts/migrate_from_csv.py` で `data/words/` を作り、同じ PR で旧 CSV を消す。CSV の検査の `scripts/validate.py` を消し、`validate_words.py` を `validate.py` に名前を変える。CLAUDE.md・README.md・docs/data-pipeline.md を新しい形に書き換える
 4. ビルド: `scripts/build-data.ts` と prebuild。ファイル数・ビルド時間・索引の大きさを測る。schema から TS の型を作る
 5. アプリの配線: `src/lib/db.ts` → `src/lib/data.ts`、`src/lib/search.ts`、型と API。記憶術は削除
@@ -1170,3 +1196,13 @@ PR 1 で決めた細部。変えるときはこの文書と schema を同じ PR 
 12. 索引は「1行1意味」とし、代表でない意味は訳があるときだけ行を入れる。同じ slug の最初の行が代表の意味。性の符号に `+pl`・`pl` を使う。`norm` を `rows` と別の配列に持ち、検索キーが「小文字にしただけ」と違う欄だけを書く。ハッシュは SHA-256 の先頭10文字。切り替え条件は gzip 500 KiB・メモリ 10 MB のまま、ビルドの警告を gzip 450 KiB・6,300行にした（8.4）。
 13. 検査の番号（E01〜E14、D01〜D04、W01〜W07）と、W02〜W07 の判定方法。W01 では de・ru の性の無い `plural_only` を `pl` とみなす。JSON の検査は PR 2 で `scripts/validate_words.py` として足し、PR 3 で `scripts/validate.py` に名前を変える（5章の冒頭）。
 14. CLAUDE.md・README.md・docs/data-pipeline.md の書き換えを、設計第2版 8章の PR 1 から PR 3 に移した（9章の 3.）。CSV は PR 3 まで正本で、これらの文書は CSV の手順を書いているため。PR 1 では CLAUDE.md と docs/data-pipeline.md の先頭に、この文書への案内を1文足しただけにした。
+
+PR 2 で決めた細部（検査と整形の実装で決めたこと）。
+
+15. 参照実装（`canonicalize()`・`form_key()`・`normalize()`）と、1つの語ファイルの中で決まる規則（E06〜E14）を `scripts/wordlib.py` にまとめ、`validate_words.py`・`fmt.py`・`check_schema_examples.py` が同じものを使う。`check_schema_examples.py` の判定は変えていない。
+16. `validate_words.py` の終了コード 2（検査できない）を足した。`--base` の参照や merge-base が見つからないときに、D の検査を黙って飛ばさないため（5.3）。
+17. 引数のファイルが `data/words/` の外にあるときは、並びを確かめずファイル名と slug だけを確かめる（5章の冒頭）。CI はこれで `data/schema/examples/*.json` も検査する。
+18. BOM は `validate_words.py` では E01 だが、`fmt.py` は外して書き直す。ほかの E01（UTF-8 や JSON として読めない・キーの重複）は `fmt.py` も直さない（4章）。`canonicalize()` は `1.0` のような整数を `1` にする。
+19. W02・W03 の後ろの単語の境界を `\b` から `(?!\w)` にした（`form` がアポストロフィで終わるときのため。5.4）。7.2 の 8. の式も同じにした（`en` では結果は変わらない）。
+20. W04 の文字の判定を Unicode の名前と類で決めた（5.4）。今の CSV から作った語ファイルで測ると W04 は1件。同じ測り方で W01 は 5.4 の期待値（fr 8、es 6、it 5、pt 3、ar 4、hi 20、de 4、ru 0）と合い、W07 は 64件、W02 は0件、W03 は1件（swift）、E・D は0件。4,592ファイルの検査は手元で約5秒・最大メモリ約 65 MB。
+21. `retired` の記録ごと id を消したときは D01 と D02 の両方を出す。D04 は `data/words/` の下の `.json` だけを見る。
