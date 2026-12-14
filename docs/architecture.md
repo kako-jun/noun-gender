@@ -171,7 +171,7 @@ interface Card {
 ```
 /                    # ホーム（/browse に移る）
 /browse              # A-Z辞書ブラウズ
-/search              # 検索（?q=、?lang=fr-de など。lang が無ければ全部の言語）
+/search              # 検索（?q=、?lang=fr-de など。lang が無ければ全部の言語、lang= なら英語だけ）
 /quiz                # クイズ
 /word/[slug]         # 語ページ（ビルドのときに全部の語を静的に作る）
 /about               # このアプリについて
@@ -280,7 +280,7 @@ export default function SearchView() {
 
 - **CI**: `.github/workflows/data.yml`（語ファイルの検査・型・索引のビルド）と `.github/workflows/app.yml`（アプリのビルドと大きさ）。どちらもデプロイしない。
 - **デプロイ**: `npm run deploy`（手動）。main にマージしてもデプロイされない（前にここに書いてあった Cloudflare Pages の GitHub 連携の自動デプロイは、今は動いていない）。デプロイのしかたは PR 7 で決める。
-- **手元の確認**: `npm run preview`（`wrangler dev`。ログインは要らない）
+- **手元の確認**: `npm run preview`（`wrangler dev`。ログインは要らない。ただし起動のときに `workers.cloudflare.com` に `Request.cf` を取りに行く。取れなくても警告を出して代わりの値で動く）
 
 ### 監視・分析
 - **Performance Monitoring**: Cloudflare Analytics + Core Web Vitals
