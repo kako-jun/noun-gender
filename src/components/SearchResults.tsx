@@ -10,7 +10,6 @@ import { useTranslations } from '@/hooks/useTranslations';
 import { getGenderStyle } from '@/utils/genderStyles';
 import { HighlightedText } from '@/utils/textHighlight';
 import { ExampleSection } from './ExampleSection';
-import { useState } from 'react';
 
 interface SearchResultsProps {
   results: SearchResult[];
@@ -30,36 +29,9 @@ const TranslationCard = React.memo(function TranslationCard({
   mode: string;
   searchQuery: string;
 }) {
-  const [isExpanded, setIsExpanded] = useState(true);
-  const { locale } = useTranslations();
-  
-  const toggleCard = () => {
-    setIsExpanded(!isExpanded);
-  };
-
-  // 記憶術データを既存のtranslationデータから取得
-  const getMemoryTrick = (): string | null => {
-    switch (locale) {
-      case 'ja':
-        return translation.memory_trick_ja || null;
-      case 'en':
-        return translation.memory_trick_en || null;
-      case 'zh':
-        return translation.memory_trick_zh || null;
-      default:
-        // フォールバック：英語→日本語の順で試す
-        return translation.memory_trick_en || translation.memory_trick_ja || null;
-    }
-  };
-
-  const memoryTrick = getMemoryTrick();
-
   return (
     <div 
-      className={`relative bg-solarized-base3 dark:bg-solarized-base03 rounded-lg transition-all duration-200 overflow-hidden border border-solarized-base2 dark:border-solarized-base02 hover:scale-[1.01] hover:shadow-md ${
-        memoryTrick ? 'cursor-pointer' : 'cursor-default'
-      }`}
-      onClick={memoryTrick ? toggleCard : undefined}
+      className="relative bg-solarized-base3 dark:bg-solarized-base03 rounded-lg transition-all duration-200 overflow-hidden border border-solarized-base2 dark:border-solarized-base02 hover:scale-[1.01] hover:shadow-md cursor-default"
     >
       {/* Gender background - spans full container */}
       <div className="absolute inset-0 opacity-40" style={getGenderStyle(translation.gender)}></div>
@@ -113,26 +85,6 @@ const TranslationCard = React.memo(function TranslationCard({
             </div>
           </div>
         </div>
-      </div>
-      
-      {/* 展開部分 - 常に存在、CSSのみでアニメーション */}
-      <div 
-        className={`overflow-hidden transition-all duration-300 ease-in-out ${
-          isExpanded ? 'max-h-40 opacity-100' : 'max-h-0 opacity-0'
-        }`}
-      >
-        {memoryTrick && (
-          <div className="relative bg-solarized-base2/70 dark:bg-solarized-base02/70 border-t border-solarized-base1 dark:border-solarized-base01 px-3 py-3">
-            <div className="text-sm text-solarized-base00 dark:text-solarized-base0">
-              <div className="flex items-start gap-2">
-                <span className="text-solarized-blue dark:text-blue-400">💭</span>
-                <span>
-                  {memoryTrick}
-                </span>
-              </div>
-            </div>
-          </div>
-        )}
       </div>
     </div>
   );

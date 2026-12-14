@@ -908,24 +908,3 @@ export async function getQuizQuestions(
   return allCandidates.slice(0, count);
 }
 
-export async function getMemoryTricksForWord(
-  word: string,
-  uiLanguage: string
-): Promise<Record<string, string>> {
-  const db = getDB();
-
-  const { results } = await db
-    .prepare(
-      `SELECT translation_lang, trick_text
-       FROM memory_tricks
-       WHERE en = ? AND ui_lang = ?`
-    )
-    .bind(word, uiLanguage)
-    .all();
-
-  const tricks: Record<string, string> = {};
-  for (const row of results as { translation_lang: string; trick_text: string }[]) {
-    tricks[row.translation_lang] = row.trick_text;
-  }
-  return tricks;
-}
