@@ -1,11 +1,12 @@
 // アプリの配線（PR 5。docs/data-model.md 8.3、10章 70・75〜78・83・84）をソースを読んで確かめる。動かさない。
 // import はファイル全体に正規表現をかけて拾う（複数行の import も）。'@/' は src/ に、拡張子の無いものは .ts・.tsx・/index.ts・
 // /index.tsx の順に解決する。`import type`・`export type` は束ねられないので、たどらない。
+// '@/generated/' は build-data.ts が作るファイルで、CI は Node のテストを build-data の前に動かすので、ファイルが無くても解決する。
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
-import { dirname, join, relative } from "node:path";
+import { dirname, join, relative, sep } from "node:path";
 import { ROOT } from "./helpers.ts";
 
 const SRC = join(ROOT, "src");
@@ -37,9 +38,17 @@ function importsOf(file: string): Import[] {
   return out;
 }
 
-/** 指定をファイルに解決する。npm のパッケージと node: は null */
+/** build-data.ts が作るファイル（src/generated/。git に入れない）。新しく clone した木と CI の Node のテストのときには無い */
+const GENERATED = join(SRC, "generated");
+const isGenerated = (f: string) => f.startsWith(GENERATED + sep);
+
+/** 指定をファイルに解決する。npm のパッケージと node: は null。'@/generated/' はファイルが無くても src/generated/….ts とする */
 function resolveSpec(from: string, spec: string): string | null {
   let base: string;
+  if (spec.startsWith("@/generated/")) {
+    const p = join(SRC, spec.slice(2));
+    return /\.tsx?$/.test(p) ? p : `${p}.ts`;
+  }
   if (spec.startsWith("@/")) base = join(SRC, spec.slice(2));
   else if (spec.startsWith(".")) base = join(dirname(from), spec);
   else return null;
@@ -49,7 +58,7 @@ function resolveSpec(from: string, spec: string): string | null {
   throw new Error(`${rel(from)} の import "${spec}" を解決できない`);
 }
 
-/** start からたどれるファイル（型だけの import はたどらない）と、外のパッケージの指定 */
+/** start からたどれるファイル（型だけの import はたどらない。生成物の中の import もたどらない）と、外のパッケージの指定 */
 function reach(start: string): { files: Set<string>; externals: Set<string> } {
   const files = new Set<string>();
   const externals = new Set<string>();
@@ -58,7 +67,7 @@ function reach(start: string): { files: Set<string>; externals: Set<string> } {
     const f = stack.pop() as string;
     if (files.has(f)) continue;
     files.add(f);
-    if (!/\.(ts|tsx)$/.test(f)) continue;
+    if (!/\.(ts|tsx)$/.test(f) || isGenerated(f)) continue;
     for (const im of importsOf(f)) {
       if (im.typeOnly) continue;
       const r = resolveSpec(f, im.spec);
