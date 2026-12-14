@@ -264,6 +264,22 @@ class SymlinkTest(RepoCase):
             self.assertEqual([(p.path, p.code) for p in problems], [("data", "E04")], args)
             self.assert_not_followed(problems)
 
+    def test_data_link_through_root_alias(self):
+        # リポジトリの根をリンクを通る別の名前（alias）で渡し、引数も alias を通して書く。
+        # 字面では data/ のリンクの下と分からなくても、リンクの先を読まない
+        (self.outside / "words/b").mkdir(parents=True)
+        w = bank()
+        w["senses"][0]["tr"]["fr"]["gender"] = self.SECRET
+        (self.outside / "words/b/bank.json").write_bytes(wl.canonicalize(w).encode())
+        os.symlink(self.outside, self.root / "data")
+        alias = self.root.parent / f"{self.root.name}-alias"
+        os.symlink(self.root, alias)
+        self.addCleanup(alias.unlink)
+        for arg in [alias / "data/words/b/bank.json", alias / "data/words", alias / "data/words/b"]:
+            problems = vw.run([arg], alias)[0]
+            self.assertEqual({(p.path, p.code) for p in problems}, {("data", "E04")}, arg)
+            self.assert_not_followed(problems)
+
     def test_arguments(self):
         self.bad_outside()
         (self.words / "b").mkdir(parents=True)

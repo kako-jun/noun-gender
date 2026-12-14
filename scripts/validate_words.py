@@ -476,10 +476,16 @@ def _first_symlink(root: Path, rel: str) -> str | None:
     return None
 
 
-def _lexically_under(path: Path, top: Path) -> bool:
-    """path が top そのものか top の下にあるか（シンボリックリンクを解決せずに比べる）。"""
+def _under_link(path: Path, link: Path) -> bool:
+    """path がリンク link そのものか link を通る場所か。
+
+    まずシンボリックリンクを解決せずに比べる。リポジトリの根がリンクを通る別の名前で渡されたとき
+    （macOS の /tmp → /private/tmp など）は字面では比べられないので、両方の実際のパスでも比べる。
+    """
     p = Path(os.path.abspath(path))
-    return p == top or p.is_relative_to(top)
+    if p == link or p.is_relative_to(link):
+        return True
+    return Path(os.path.realpath(p)).is_relative_to(Path(os.path.realpath(link)))
 
 
 def compare_with_base(root: Path, mb: str, base: dict[str, bytes], reported: set[tuple[str, str]]) -> list[Problem]:
@@ -546,7 +552,7 @@ def run(paths: list[Path] | None, root: Path, base: str | None = None) -> tuple[
         # （compare_with_base() は同じ E04 を二重に出さない）。リンクを通る引数も読まない
         problems.append(Problem(link, "E04", SYMLINK_MSG))
         inside = root / link
-        paths = [p for p in paths or [] if not _lexically_under(p, inside)]
+        paths = [p for p in paths or [] if not _under_link(p, inside)]
     elif paths is None:
         words = root / WORDS_REL
         if words.is_dir():
