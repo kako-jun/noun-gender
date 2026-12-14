@@ -8,7 +8,7 @@
 入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）。
 アプリはまだ語ファイルを読まず、PR 3 の前に CSV から入れた D1 を読んでいる。語ファイルを直してもアプリには届かず、D1 を CSV から入れ直すこともできない。アプリが語ファイルを読むのは PR 4・PR 5 から（9章）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
 
-この文書だけを読んで、PR 2 の検査スクリプト（`scripts/validate_words.py`・`scripts/fmt.py`）と PR 3 の移行スクリプト（`scripts/migrate_from_csv.py`）が書けるように書く。
+この文書だけを読んで、PR 2 の検査スクリプト（`scripts/validate.py`・`scripts/fmt.py`）と PR 3 の移行スクリプト（`scripts/migrate_from_csv.py`）が書けるように書く。
 
 ## 目次
 
@@ -975,19 +975,21 @@ uv run --with jsonschema==4.26.0 python3 scripts/migrate_from_csv.py --src /tmp/
 diff -r /tmp/out/data/words data/words   # 何も出なければ同じ
 ```
 
-- スクリプトの動き: 7.1 と 7.2 のエラーを全部集め、1つでもあれば全部を出して止める（終了コード 1）。エラーが無ければ語ファイルを `data/` の下の一時ディレクトリに書き、`scripts/validate.py` の検査（E01〜E14）を通してから `data/words/` に名前を変える（終了コード 0）。検査に通らなければ一時ディレクトリを消して止める。どの場合も、止めたときは `data/words/` を作らずファイルを1つも残さない。`data/words/` がもうあれば、何もせずに止める（上書きしない）。
+- スクリプトの動き: 7.1 と 7.2 のエラーを全部集め、1つでもあれば全部を出して止める（終了コード 1）。エラーが無ければ語ファイルを `data/` の下の一時ディレクトリに書き、`scripts/validate.py` の検査（E01〜E14）を通してから `data/words/` に名前を変える（終了コード 0）。検査に通らなければ一時ディレクトリを消して止める。どの場合も、止めたときは `data/words/` を作らずファイルを1つも残さない。`data/words/` がもうあれば（シンボリックリンクも、リンク先の無いリンクも含む）、何もせずに止める（上書きしない）。`data/` がシンボリックリンクのときも、リンク先に書かずに止める。名前を変える直前にも `data/words/` が無いことを確かめ、名前を変えられなければ一時ディレクトリを消して止める。
 
 ### 7.1 入力
 
 - 使う: `data/words.csv`（`en`, `meaning_en`, `example_en`）と、性のある8言語の `data/translations_{fr,de,es,it,pt,ru,ar,hi}.csv` の `translation` と `gender`。全部タブ区切り。
 - 使わない（中身を捨てる）: 全10言語の `meaning_translation`（中身があるのは fr の50件だけ）、`data/translations_ja.csv`・`data/translations_zh.csv`（中身が無い）、`data/example_translations.csv`（例文訳 1,902件。今の `example_en` と別の文の訳だった）、`data/memory_tricks_creation.csv`（記憶術）、D1 と KV の中身。
-- 読み方: UTF-8、改行は LF、タブ区切り、1行目は見出し行。Python では `open(path, encoding="utf-8", newline="")` を `csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE)` で読む（今の `scripts/validate.py` の `read_tsv()` と同じ読み方）。引用符 `"` を特別扱いしない（今のデータに `"` は1つも無い）。欄の値は、この文書の手順に書いた場所でだけ前後の空白を除く。
+- 読み方: UTF-8、改行は LF、タブ区切り、1行目は見出し行。Python では `open(path, encoding="utf-8", newline="")` を `csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE)` で読む（PR 2 の時点（`bd080d1`）の CSV の検査 `scripts/validate.py` の `read_tsv()` と同じ読み方。CSV の検査は PR 3 で消した）。引用符 `"` を特別扱いしない（今のデータに `"` は1つも無い）。欄の値は、この文書の手順に書いた場所でだけ前後の空白を除く。
 - 見出し行: `words.csv` は `en`・`meaning_en`・`example_en`、`translations_{lang}.csv` は `en`・`translation`・`gender`・`meaning_translation`。この順序で完全に同じであること。
 - つなぎ方: `words.csv` の行と `translations_{lang}.csv` の行を、`en` の完全一致（大文字小文字を区別し、前後の空白も除かない）でつなぐ。今のデータでは、この方法で全部の行が1対1につながる。
 
 次のどれかが起きたら、ファイルを1つも書かずに移行を止め、起きた場所を全部出してエラーにする（今のデータではどれも起きないことを確かめてある）:
 
 - どれかの CSV に `\r` がある。見出し行が上と違う。欄の数が見出し行と違う行がある。
+- どれかの CSV の使う欄（`meaning_translation` 以外）の値が NFC でない（4章の正規形は NFC で、NFC でない値は書くときに黙って書き換わり、語ファイルが CSV と違ってしまうため。今のデータは全部 NFC）。
+- `words.csv` に移せる語の行が1つも無い（空の `data/words/` を作らないため）。
 - どれかの CSV の中で、同じ `en` の行が2つ以上ある。
 - `words.csv` の語に対して、どれかの `translations_{lang}.csv`（8言語）に行が無い。
 - どれかの `translations_{lang}.csv`（8言語）に、`words.csv` に無い `en` の行がある。
@@ -1184,7 +1186,7 @@ def normalize(s: str) -> str:
 設計第2版 8章のとおり。
 
 1. 仕様（PR #11）: `docs/data-model.md`、`data/schema/word.schema.json`、例と `scripts/check_schema_examples.py`
-2. 検査（PR 2）: `scripts/validate_words.py`（JSON の検査。CSV の検査の今の `scripts/validate.py` はそのまま残す）・`scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・unittest（`scripts/tests/`）、GitHub Actions の CI（`.github/workflows/data.yml`）
+2. 検査（PR 2）: `scripts/validate_words.py`（JSON の検査。CSV の検査の `scripts/validate.py` は PR 2 ではそのまま残し、PR 3 で消した）・`scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・unittest（`scripts/tests/`）、GitHub Actions の CI（`.github/workflows/data.yml`）
 3. 移行: `scripts/migrate_from_csv.py` で `data/words/` を作り、同じ PR で旧 CSV を消す。CSV の検査の `scripts/validate.py` を消し、`validate_words.py` を `validate.py` に名前を変える。CLAUDE.md・README.md・docs/data-pipeline.md を新しい形に書き換える
 4. ビルド: `scripts/build-data.ts` と prebuild。ファイル数・ビルド時間・索引の大きさを測る。schema から TS の型を作る
 5. アプリの配線: `src/lib/db.ts` → `src/lib/data.ts`、`src/lib/search.ts`、型と API。記憶術は削除
@@ -1245,3 +1247,10 @@ PR 3 で決めた細部（移行の実装で決めたこと）。
 34. `migrate_from_csv.py` は消さずにテストと一緒に残す（7章の冒頭）。旧 CSV は `bd080d1` から取り出せる。
 35. D1 の同期のスクリプト（`sync_to_d1.py`・`d1_sync_all.sh`・`d1_reset.sh`・`d1_schema.sql`）は旧 CSV を読むので、もう使えない。D1 を外すのは PR 7 の判断（9章の 7.）なので消さず、先頭に使えないことを書いた。`d1_sync_all.sh` と `d1_reset.sh` は D1 の中身を消してから CSV を読むので、旧 CSV が1つでも無ければ D1 に触る前に止める。`sync_to_d1.py` も旧 CSV が無ければ止める。
 36. CLAUDE.md・docs/data-pipeline.md・docs/architecture.md を語ファイルの形に書き換えた。README.md は英語の利用者向けの文書なので、データの節を英語で足した。
+
+PR 3 のレビュー（1回目）で決めた細部。
+
+37. 33. を `words.csv` にも広げた。`words.csv` が読めないときは、translations の行ごとの「`words.csv` に無い」を出さない（BOM が1つ付いただけで 36,737件並ぶため）。
+38. `words.csv` に移せる語の行が1つも無い入力はエラーにし、何も書かない（7.1）。
+39. CSV の使う欄の値が NFC でなければ、直さずに止める（7.1）。NFC に直してから移す方法もあるが、移行はデータを黙って変えない方針（7.1 の止める条件）に合わせた。例えば U+212A KELVIN SIGN の `K` は、小文字にすると ASCII の `k` になって 3.1 の正規表現に合ってしまい、`form` だけが書くときに `K` に変わる。
+40. `migrate_from_csv.py` は、`data/` がシンボリックリンクのときも止める（一時ディレクトリをリンク先に作らないため）。名前を変える直前にもう一度 `data/words/` が無いことを確かめ、名前を変えられないときも止めた扱いにする（7章の冒頭）。

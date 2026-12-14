@@ -35,10 +35,13 @@ Next.js 15 (SSR + @opennextjs/cloudflare) + D1 + KV で実装された、4,592�
 
 ### 環境セットアップ
 ```bash
-npm run dev    # 開発サーバー起動
-npm test       # テスト実行
-npm run build  # 本番ビルド
+npm run dev        # 開発サーバー起動
+npm run lint       # Lint（next lint）
+npm run typecheck  # 型チェック（tsc --noEmit）
+npm run build      # 本番ビルド
 ```
+
+npm のテストのスクリプトは無い。スクリプトのテストは下の「データ更新手順」の unittest。
 
 ### 主要ディレクトリ
 ```
