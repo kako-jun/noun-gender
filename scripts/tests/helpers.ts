@@ -268,10 +268,10 @@ export function snapshot(dir: string): Record<string, Entry> {
 
 let manifestCounter = 0;
 /** manifest（.ts）を動的 import して定数を読む（同じパスを読み直せるよう、毎回 URL を変える） */
-export async function readManifest(path: string): Promise<{ INDEX_URL: string; INDEX_VERSION: number; INDEX_ROWS: number }> {
+export async function readManifest(path: string): Promise<{ INDEX_URL: string; MANIFEST_INDEX_VERSION: number; INDEX_ROWS: number }> {
   const url = pathToFileURL(path);
   url.search = `?v=${++manifestCounter}`;
-  return (await import(url.href)) as { INDEX_URL: string; INDEX_VERSION: number; INDEX_ROWS: number };
+  return (await import(url.href)) as { INDEX_URL: string; MANIFEST_INDEX_VERSION: number; INDEX_ROWS: number };
 }
 
 /** ディレクトリの中の索引のファイル名（index.{10桁}.json の普通のファイル） */

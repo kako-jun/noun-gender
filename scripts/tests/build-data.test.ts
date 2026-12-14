@@ -100,7 +100,7 @@ describe("build-data.ts", { concurrency: 6 }, () => {
     assert.equal(name, `index.${sha256hex(readFileSync(join(s.out, name))).slice(0, 10)}.json`);
   });
 
-  it("manifest を import すると INDEX_URL のファイルが実在し、INDEX_ROWS が行数、INDEX_VERSION が 1", async (t) => {
+  it("manifest を import すると INDEX_URL のファイルが実在し、INDEX_ROWS が行数、MANIFEST_INDEX_VERSION が 1 で、INDEX_VERSION は無い", async (t) => {
     const s = setup(t);
     const r = await run(s);
     assert.equal(r.code, 0, msg(r));
@@ -111,7 +111,9 @@ describe("build-data.ts", { concurrency: 6 }, () => {
     const idx = JSON.parse(readFileSync(file, "utf8"));
     assert.equal(m.INDEX_ROWS, idx.rows.length);
     assert.equal(m.INDEX_ROWS, 10);
-    assert.equal(m.INDEX_VERSION, 1);
+    assert.equal(m.MANIFEST_INDEX_VERSION, 1);
+    // src/lib/search-index.ts の INDEX_VERSION と同じ名前を export しない（PR 5 で両方を import するため）
+    assert.deepEqual(Object.keys(m).sort(), ["INDEX_ROWS", "INDEX_URL", "MANIFEST_INDEX_VERSION"]);
   });
 
   it("標準出力の形（索引のパス・行数・大きさと gzip・時間と書いた数と消した数・manifest のパス）", async (t) => {

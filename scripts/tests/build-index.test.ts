@@ -418,12 +418,12 @@ test("TEMP_FILE_PATTERN は .build-data-{pid}-{16進8桁}.tmp だけに合う", 
   }
 });
 
-test("manifestSource は INDEX_URL・INDEX_VERSION・INDEX_ROWS だけを決まった形で書く", () => {
+test("manifestSource は INDEX_URL・MANIFEST_INDEX_VERSION・INDEX_ROWS だけを決まった形で書く", () => {
   const expected =
     "// scripts/build-data.ts が作るファイル。手で直さない（git に入れない。docs/data-model.md 8.1）。\n" +
     "\n" +
     'export const INDEX_URL = "/data/index.c7b27c48df.json";\n' +
-    `export const INDEX_VERSION = ${INDEX_VERSION};\n` +
+    `export const MANIFEST_INDEX_VERSION = ${INDEX_VERSION};\n` +
     "export const INDEX_ROWS = 4592;\n";
   assert.equal(manifestSource("index.c7b27c48df.json", 4592), expected);
 });

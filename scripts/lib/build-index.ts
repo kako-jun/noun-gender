@@ -283,13 +283,16 @@ export const INDEX_FILE_PATTERN = /^index\.[0-9a-f]{10}\.json$/;
 /** build-data.ts が書く一時ファイルの名前（.build-data-{pid}-{16進8桁}.tmp）。10分より古いものは消し残しとして消す */
 export const TEMP_FILE_PATTERN = /^\.build-data-[0-9]+-[0-9a-f]{8}\.tmp$/;
 
-/** src/generated/data-manifest.ts の中身。毎回変わる値（時刻など）は書かない */
+/**
+ * src/generated/data-manifest.ts の中身。毎回変わる値（時刻など）は書かない。
+ * 索引の形の版は src/lib/search-index.ts の INDEX_VERSION と同じ名前にしない（PR 5 で両方を import するため）
+ */
 export function manifestSource(fileName: string, rows: number): string {
   return [
     "// scripts/build-data.ts が作るファイル。手で直さない（git に入れない。docs/data-model.md 8.1）。",
     "",
     `export const INDEX_URL = ${JSON.stringify(`/data/${fileName}`)};`,
-    `export const INDEX_VERSION = ${INDEX_VERSION};`,
+    `export const MANIFEST_INDEX_VERSION = ${INDEX_VERSION};`,
     `export const INDEX_ROWS = ${rows};`,
     "",
   ].join("\n");
