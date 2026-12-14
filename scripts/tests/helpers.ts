@@ -1,0 +1,340 @@
+// Node のテスト（scripts/tests/*.test.ts）の共通の部品。このファイル自体はテストでない（名前が *.test.ts でない）。
+// 一時ディレクトリは tmpDir(t) で作り、テストの終わり（t.after）に消す。本物のリポの public/data と src/generated には書かない。
+// 子プロセスの環境からは GITHUB_*・CI を消す（本物の CI のサマリーや出力を汚さないため）。
+
+import { spawn, spawnSync } from "node:child_process";
+import { createHash } from "node:crypto";
+import {
+  copyFileSync,
+  lstatSync,
+  mkdirSync,
+  mkdtempSync,
+  readdirSync,
+  readFileSync,
+  readlinkSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join, resolve } from "node:path";
+import { pathToFileURL } from "node:url";
+import type { TestContext } from "node:test";
+import type { LoadedWord } from "../lib/build-index.ts";
+
+/** リポジトリの根 */
+export const ROOT = resolve(import.meta.dirname, "..", "..");
+export const EXAMPLES_DIR = join(ROOT, "data", "schema", "examples");
+export const REAL_BUILD_DATA = join(ROOT, "scripts", "build-data.ts");
+export const REAL_GEN_TYPES = join(ROOT, "scripts", "gen-types.ts");
+/** npm のスクリプトと CI と同じ Node のフラグ */
+export const NODE_FLAGS = ["--disable-warning=MODULE_TYPELESS_PACKAGE_JSON"];
+/** 例の8語の名前（data/schema/examples/*.json） */
+export const EXAMPLE_NAMES = ["america", "artist", "bank", "china", "facade", "funeral", "people", "turkey"];
+/** CI（GitHub Actions）の上で動いているか（このテストのプロセス自身の環境で見る） */
+export const ON_CI = process.env.GITHUB_ACTIONS === "true";
+
+/** 一時ディレクトリを作り、テストの終わりに消す */
+export function tmpDir(t: TestContext, prefix = "ng-test-"): string {
+  const d = mkdtempSync(join(tmpdir(), prefix));
+  t.after(() => rmSync(d, { recursive: true, force: true }));
+  return d;
+}
+
+/** 失敗メッセージに入れる文字列。GitHub Actions のワークフローコマンド（"::warning" など）として読まれないよう "::" を崩す */
+export function safeMsg(s: string): string {
+  return s.replaceAll("::", ": :");
+}
+
+/** 子プロセスの環境。GITHUB_*・CI・NODE_TEST_CONTEXT を消し、extra を足す（値が undefined のキーは消す） */
+export function childEnv(extra: Record<string, string | undefined> = {}): NodeJS.ProcessEnv {
+  const env: NodeJS.ProcessEnv = { ...process.env };
+  for (const k of Object.keys(env)) {
+    if (k.startsWith("GITHUB_") || k === "CI" || k === "NODE_TEST_CONTEXT") delete env[k];
+  }
+  for (const [k, v] of Object.entries(extra)) {
+    if (v === undefined) delete env[k];
+    else env[k] = v;
+  }
+  return env;
+}
+
+export type RunResult = { code: number | null; signal: NodeJS.Signals | null; stdout: string; stderr: string };
+export type RunOptions = { cwd?: string; env?: Record<string, string | undefined>; nodeFlags?: string[] };
+
+/** 本物のリポのスクリプトを、本物のリポに書く形で動かそうとしていないかを確かめる */
+function guard(script: string, args: string[]): void {
+  const s = resolve(script);
+  if (s === REAL_BUILD_DATA && (!args.includes("--out") || !args.includes("--manifest"))) {
+    throw new Error("本物の build-data.ts は --out と --manifest を両方付けて動かす（本物の public/data と src/generated に書かないため）");
+  }
+  if (s === REAL_GEN_TYPES && !args.includes("--check")) {
+    throw new Error("本物の gen-types.ts は --check を付けて動かす（本物の src/types/word.ts を書かないため）。書く場合はリポの写しで動かす");
+  }
+}
+
+/** node で script を動かす（非同期。並列に動かせる） */
+export function runNode(script: string, args: string[], opts: RunOptions = {}): Promise<RunResult> {
+  guard(script, args);
+  return new Promise((done, fail) => {
+    const child = spawn(process.execPath, [...NODE_FLAGS, ...(opts.nodeFlags ?? []), script, ...args], {
+      cwd: opts.cwd ?? ROOT,
+      env: childEnv(opts.env),
+      stdio: ["ignore", "pipe", "pipe"],
+    });
+    const out: Buffer[] = [];
+    const err: Buffer[] = [];
+    child.stdout.on("data", (b: Buffer) => out.push(b));
+    child.stderr.on("data", (b: Buffer) => err.push(b));
+    child.on("error", fail);
+    child.on("close", (code, signal) =>
+      done({ code, signal, stdout: Buffer.concat(out).toString("utf8"), stderr: Buffer.concat(err).toString("utf8") }),
+    );
+  });
+}
+
+/** node -e 相当（ES モジュールとして code を動かす）。同期 */
+export function runNodeEval(code: string, opts: RunOptions = {}): RunResult {
+  const r = spawnSync(process.execPath, [...NODE_FLAGS, "--input-type=module", "-e", code], {
+    cwd: opts.cwd ?? ROOT,
+    env: childEnv(opts.env),
+    encoding: "utf8",
+    maxBuffer: 64 * 1024 * 1024,
+  });
+  if (r.error) throw r.error;
+  return { code: r.status, signal: r.signal, stdout: r.stdout, stderr: r.stderr };
+}
+
+/** 決まった種の乱数（mulberry32）。0 以上 1 未満 */
+export function rng(seed: number): () => number {
+  let a = seed >>> 0;
+  return () => {
+    a = (a + 0x6d2b79f5) >>> 0;
+    let t = a;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/** 配列を決まった種で並べ替えた写し */
+export function shuffled<T>(xs: readonly T[], rand: () => number): T[] {
+  const a = [...xs];
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+export function sha256hex(bytes: Uint8Array): string {
+  return createHash("sha256").update(bytes).digest("hex");
+}
+
+// ---- 語ファイルの部品（scripts/tests/support.py の word()/sense() に合わせる） ----
+
+export type Json = null | boolean | number | string | Json[] | { [key: string]: Json };
+
+/** 性のある言語の訳 */
+export function tr(word: string, gender?: string, extra: Record<string, Json> = {}): Record<string, Json> {
+  const t: Record<string, Json> = { word };
+  if (gender !== undefined) t.gender = gender;
+  return { ...t, ...extra, status: "filled" };
+}
+
+/** 見出し訳（ja・zh） */
+export function label(word: string): Record<string, Json> {
+  return { word, status: "filled" };
+}
+
+/** 意味。tr の既定は空 */
+export function sense(id: number, extra: Record<string, Json> = {}): Record<string, Json> {
+  return { id, gloss_en: "A thing used in tests", tr: {}, ...extra };
+}
+
+/** 意味1つの語。tr の既定は fr だけ（support.py の word() と同じ） */
+export function word(
+  en: string,
+  opts: { tr?: Record<string, Json>; senses?: Record<string, Json>[]; rep?: Json; form?: string } = {},
+): Record<string, Json> {
+  const s0: Record<string, Json> = { id: 1 };
+  if (opts.form !== undefined) s0.form = opts.form;
+  s0.gloss_en = "A thing used in tests";
+  s0.tr = opts.tr ?? { fr: tr("chose", "f") };
+  const senses = opts.senses ?? [s0];
+  const maxId = Math.max(1, ...senses.map((s) => (s !== null && typeof s === "object" && typeof s.id === "number" ? s.id : 0)));
+  return { en, rep: opts.rep ?? 1, next_id: maxId + 1, senses, draft_senses: [], retired: [] };
+}
+
+export function slugOf(en: string): string {
+  return en.replaceAll(" ", "_");
+}
+
+/** 語を words/{slug の先頭1文字}/{slug}.json に書く。rel で words からの場所、raw でバイト列を指定できる */
+export function putWord(wordsDir: string, w: Json | undefined, opts: { rel?: string; raw?: Uint8Array | string } = {}): string {
+  let rel = opts.rel;
+  if (rel === undefined) {
+    const en = (w as { en: string }).en;
+    const slug = slugOf(en);
+    rel = `${slug[0]}/${slug}.json`;
+  }
+  const p = join(wordsDir, rel);
+  mkdirSync(dirname(p), { recursive: true });
+  writeFileSync(p, opts.raw ?? JSON.stringify(w, null, 2) + "\n");
+  return p;
+}
+
+/** checkWords() に渡す形の語。dir/file は en から決まる正しい場所（en が文字列でなければ x/x.json） */
+export function loaded(data: unknown, rel?: string): LoadedWord {
+  let r = rel;
+  if (r === undefined) {
+    const en = (data as { en?: unknown } | null)?.en;
+    const slug = typeof en === "string" && en !== "" ? slugOf(en) : "x";
+    r = `${slug[0]}/${slug}.json`;
+  }
+  const [dir, file] = r.split("/");
+  return { path: `words/${r}`, dir, file, data };
+}
+
+/** 例の8語を読み込んだ形 */
+export function examplesAsLoaded(): LoadedWord[] {
+  return EXAMPLE_NAMES.map((n) => loaded(JSON.parse(readFileSync(join(EXAMPLES_DIR, `${n}.json`), "utf8"))));
+}
+
+/** 例の8語を words/{先頭1文字}/{slug}.json に写す（バイト列そのまま） */
+export function copyExamples(wordsDir: string): void {
+  for (const n of EXAMPLE_NAMES) {
+    mkdirSync(join(wordsDir, n[0]), { recursive: true });
+    copyFileSync(join(EXAMPLES_DIR, `${n}.json`), join(wordsDir, n[0], `${n}.json`));
+  }
+}
+
+/** 意味が n 個（どれも fr の訳あり）の語。行が n 行になる。jaLen を付けると ja に乱数の漢字を jaLen 文字ずつ入れる */
+export function manySensesWord(n: number, opts: { en?: string; seed?: number; jaLen?: number } = {}): Record<string, Json> {
+  const rand = rng(opts.seed ?? 1);
+  const senses: Record<string, Json>[] = [];
+  for (let i = 1; i <= n; i++) {
+    const t: Record<string, Json> = { fr: tr(`mot${i}`, "m") };
+    if (opts.jaLen) {
+      let s = "";
+      for (let k = 0; k < opts.jaLen; k++) s += String.fromCodePoint(0x4e00 + Math.floor(rand() * 20000));
+      t.ja = label(s);
+    }
+    senses.push(sense(i, { tr: t }));
+  }
+  return word(opts.en ?? "many", { senses });
+}
+
+/** リポの写し（build-data.ts・gen-types.ts とその import 先、schema、型）を一時ディレクトリに作る。data/words は空で作る */
+export function makeRepoCopy(t: TestContext): string {
+  const d = tmpDir(t, "ng-repo-");
+  for (const rel of [
+    "package.json",
+    "scripts/build-data.ts",
+    "scripts/lib/build-index.ts",
+    "scripts/gen-types.ts",
+    "src/lib/normalize.ts",
+    "src/lib/search-index.ts",
+    "src/types/word.ts",
+    "data/schema/word.schema.json",
+  ]) {
+    mkdirSync(dirname(join(d, rel)), { recursive: true });
+    copyFileSync(join(ROOT, rel), join(d, rel));
+  }
+  mkdirSync(join(d, "data", "words"), { recursive: true });
+  return d;
+}
+
+export type Entry = { type: string; size?: number; mtimeMs?: number; sha?: string; link?: string };
+
+/** ディレクトリの下の全部（種類・大きさ・mtime・中身のハッシュ・リンク先）。並び順は名前順 */
+export function snapshot(dir: string): Record<string, Entry> {
+  const out: Record<string, Entry> = {};
+  const walk = (rel: string) => {
+    const p = rel === "" ? dir : join(dir, rel);
+    for (const name of readdirSync(p).sort()) {
+      const r = rel === "" ? name : `${rel}/${name}`;
+      const st = lstatSync(join(dir, r));
+      if (st.isSymbolicLink()) out[r] = { type: "link", link: readlinkSync(join(dir, r)), mtimeMs: st.mtimeMs };
+      else if (st.isDirectory()) {
+        out[r] = { type: "dir" };
+        walk(r);
+      } else out[r] = { type: "file", size: st.size, mtimeMs: st.mtimeMs, sha: sha256hex(readFileSync(join(dir, r))) };
+    }
+  };
+  walk("");
+  return out;
+}
+
+let manifestCounter = 0;
+/** manifest（.ts）を動的 import して定数を読む（同じパスを読み直せるよう、毎回 URL を変える） */
+export async function readManifest(path: string): Promise<{ INDEX_URL: string; INDEX_VERSION: number; INDEX_ROWS: number }> {
+  const url = pathToFileURL(path);
+  url.search = `?v=${++manifestCounter}`;
+  return (await import(url.href)) as { INDEX_URL: string; INDEX_VERSION: number; INDEX_ROWS: number };
+}
+
+/** ディレクトリの中の索引のファイル名（index.{10桁}.json の普通のファイル） */
+export function indexFiles(dir: string): string[] {
+  return readdirSync(dir)
+    .filter((n) => /^index\.[0-9a-f]{10}\.json$/.test(n) && lstatSync(join(dir, n)).isFile())
+    .sort();
+}
+
+// ---- Python（uv run python3 -I）----
+
+let uvChecked: boolean | undefined;
+/** uv が使えるか */
+export function hasUv(): boolean {
+  if (uvChecked === undefined) {
+    const r = spawnSync("uv", ["--version"], { encoding: "utf8", env: childEnv() });
+    uvChecked = !r.error && r.status === 0;
+  }
+  return uvChecked;
+}
+
+/**
+ * Python のコードを `uv run python3 -I -B -c code` で動かす（cwd はリポの根。.python-version で 3.13）。
+ * input は JSON にして標準入力に渡し、標準出力を JSON として読んで返す。
+ */
+export function py(code: string, input: unknown = null): unknown {
+  const r = spawnSync("uv", ["run", "--quiet", "python3", "-I", "-B", "-c", code], {
+    cwd: ROOT,
+    input: JSON.stringify(input),
+    encoding: "utf8",
+    maxBuffer: 512 * 1024 * 1024,
+    env: childEnv(),
+  });
+  if (r.error) throw r.error;
+  if (r.status !== 0) throw new Error(`Python が終了コード ${r.status} で止まった: ${safeMsg(r.stderr)}`);
+  return JSON.parse(r.stdout);
+}
+
+/** Python 側の決まった前置き（標準入力の JSON を data に読み、scripts/wordlib.py の normalize を import する） */
+export const PY_PRELUDE = [
+  "import sys, json",
+  "sys.path.insert(0, 'scripts')",
+  "from wordlib import normalize",
+  "data = json.loads(sys.stdin.read())",
+  "def out(v): sys.stdout.write(json.dumps(v, ensure_ascii=True))",
+].join("\n");
+
+/** docs/data-model.md 8.2 の例の表を読む（入力と結果の組）。表の行の数も返す */
+export function readNormalizeTable(): { input: string; expected: string }[] & { tableRows?: number } {
+  const md = readFileSync(join(ROOT, "docs", "data-model.md"), "utf8");
+  const start = md.indexOf("| 入力 | 正規化の結果 | メモ |");
+  if (start < 0) throw new Error("8.2 の例の表が見つからない");
+  const lines = md.slice(start).split("\n");
+  const pairs: { input: string; expected: string }[] & { tableRows?: number } = [];
+  let rows = 0;
+  for (const line of lines.slice(2)) {
+    if (!line.startsWith("|")) break;
+    rows++;
+    const cells = line.split("|").slice(1, -1);
+    const ins = [...cells[0].matchAll(/`([^`]*)`/g)].map((m) => m[1]);
+    const outs = [...cells[1].matchAll(/`([^`]*)`/g)].map((m) => m[1]);
+    if (ins.length !== outs.length || ins.length === 0) throw new Error(`表の行の入力と結果の数が合わない: ${line}`);
+    ins.forEach((input, i) => pairs.push({ input, expected: outs[i] }));
+  }
+  pairs.tableRows = rows;
+  return pairs;
+}
