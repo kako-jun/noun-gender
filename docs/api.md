@@ -11,7 +11,7 @@ PR 5 で HTTP の API（`/api/*`）と D1 を読む `src/lib/db.ts` を消した
 
 ## `src/lib/search.ts`（検索・一覧・クイズ・統計）
 
-manifest（`src/generated/data-manifest.ts` の `INDEX_URL`）の索引を最初の呼び出しで1回だけ `fetch` し、表にして覚えておく。読み込みが落ちたら覚えを消し、次の呼び出しでもう一度読む。manifest の `MANIFEST_INDEX_VERSION` が `INDEX_VERSION`（`src/lib/search-index.ts`）と違えば止まる。どの関数も Promise を返す。
+manifest（`src/generated/data-manifest.ts` の `INDEX_URL`）の索引を最初の呼び出しで1回だけ `fetch` し、表にして覚えておく。読み込みが落ちたら覚えを消し、次の呼び出しでもう一度読む。manifest の `MANIFEST_INDEX_VERSION` が `INDEX_VERSION`（`src/lib/search-index.ts`）と違えば `fetch` せずに止まる。この決めごとは `index-table.ts` の `createIndexLoader()` にあり、`search.ts` は `fetch` と manifest の値を渡すだけ。どの関数も Promise を返す。
 
 | 関数 | 返すもの |
 |---|---|
@@ -36,7 +36,8 @@ type Card = { slug: string; id: number; en: string; translations: CardTranslatio
 
 `search.ts` の中身。Node のテスト（`scripts/tests/`）が直接 import するので、import のパスに `.ts` まで書く。
 
-- `buildTable(json)`: 索引の JSON を確かめて表にする（`version` が違う・形が合わないと止まる）。
+- `buildTable(json)`: 索引の JSON を確かめて表にする（`version` が違う・`langs` が `INDEX_LANGS` と違う・形が合わない・`norm` の欄が `0` でも文字列でもないと止まる）。
+- `createIndexLoader(fetchIndex, manifestVersion)`: 索引を1回だけ読んで表にする関数を返す。`fetchIndex` は索引の JSON を返す関数。同時の呼び出しも後の呼び出しも同じ表を使い、失敗したら次の呼び出しで読み直す。`manifestVersion` が `INDEX_VERSION` と違えば `fetchIndex` を呼ばずに失敗する。
 - `searchTable`・`browseTable`・`letterCountsTable`・`wordRangeTable`・`wordAtOffsetTable`・`quizTable`・`statsTable`: 上の関数の中身。`quizTable` は乱数の関数を受け取れる（テストのため）。
 - `rowTranslations`・`toCard`・`queryLower`・`CARD_LANGS`。
 
@@ -46,10 +47,12 @@ type Card = { slug: string; id: number; en: string; translations: CardTranslatio
 
 | 関数 | 返すもの |
 |---|---|
-| `listSlugs(dir?)` | `data/words/` の全部の slug（ASCII の昇順）。語ページの `generateStaticParams()` と sitemap が使う |
-| `readWord(slug, dir?)` | 語ファイルの中身（型は `src/types/word.ts` の `Word`）。slug の形が合わないか、ファイルが無ければ `null` |
+| `listSlugs(dir?)` | `data/words/` の全部の slug（ASCII の昇順）。語ページの `generateStaticParams()` と sitemap が使う。語ファイルでない物（違う場所・slug の形でない名前・`.json` でない物・シンボリックリンクなど）があれば投げる |
+| `readWord(slug, dir?)` | 語ファイルの中身（型は `src/types/word.ts` の `Word`）。slug の形が合わないか、ファイルが無ければ `null`。JSON として読めなければ、そのパスを書いて投げる |
 | `repSense(word)` | 代表の意味 |
 | `headingOf(word)` | 見出し（代表の意味の `form`、無ければ `en`） |
+| `slugOf(word)` | slug（`en` の空白を `_` にしたもの） |
+| `wordMetadata(word)` | 語ページの metadata（タイトル・説明・キーワード・og）。og:url は `/word/{slug}`（見出しの表記でない） |
 
 語ページは `/word/[slug]`（例 `/word/bank`）。全部の語をビルドのときに静的に作り、ほかの slug は 404。
 
