@@ -82,16 +82,16 @@ uv run python3 scripts/fmt.py
 uv run python3 scripts/fmt.py --check
 
 # 語ファイルの検査（エラーがあれば終了コード 1。警告は一覧だけ。--strict で警告も失敗にする）
-uv run --with jsonschema python3 scripts/validate_words.py
+uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py
 # 変更前と比べる検査 D01〜D04 も（基準のブランチとの merge-base と、作業ツリーを比べる）
-uv run --with jsonschema python3 scripts/validate_words.py --base origin/main
+uv run --with jsonschema==4.26.0 python3 scripts/validate_words.py --base origin/main
 
 # schema・例・文書が合っているか、と検査スクリプトのテスト
-uv run --with jsonschema python3 scripts/check_schema_examples.py
-PYTHONDONTWRITEBYTECODE=1 uv run --with jsonschema python3 -m unittest discover -s scripts/tests
+uv run --with jsonschema==4.26.0 python3 scripts/check_schema_examples.py
+PYTHONDONTWRITEBYTECODE=1 uv run --with jsonschema==4.26.0 python3 -m unittest discover -s scripts/tests
 ```
 
-PR では GitHub Actions（`.github/workflows/data.yml`）が、CSV の検査・テスト・例の検査と、`data/words/` があれば語ファイルの検査・整形の確認・`--base` の比較を動かす。
+PR では GitHub Actions（`.github/workflows/data.yml`）が、CSV の検査・テスト・例の検査・語ファイルの整形の確認と、`--base` 付きの語ファイルの検査（E・W と D01〜D04。`data/words/` が無くても動かし、消えた語ファイルは D04 で落ちる）を動かす。CI は Python 3.13・jsonschema 4.26.0 に固定している（NFC と W04 は Python の版、`invalid/expected.tsv` は jsonschema の版で変わりうる）ので、手元でも結果が合わないときは `uv run --python 3.13 --with jsonschema==4.26.0 ...` で動かす。
 
 Python の実行は常に `uv run python3` を使う。
 
