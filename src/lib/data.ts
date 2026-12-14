@@ -9,6 +9,9 @@ import type { Word } from "../types/word.ts";
 /** slug の形（docs/data-model.md 2章） */
 export const SLUG_PATTERN = /^[a-z0-9]+(?:[-_][a-z0-9]+)*$/;
 
+/** サイトの URL（sitemap と語ページの og:url） */
+export const SITE_URL = "https://noun-gender.llll-ll.com";
+
 /** 語ファイルのディレクトリ。next build はリポジトリの根で動く */
 export function wordsDir(): string {
   return join(process.cwd(), "data", "words");
@@ -68,4 +71,49 @@ export function repSense(word: Word): Word["senses"][number] {
 /** 語の見出しの表記: 代表の意味の form、無ければ en（docs/data-model.md 10章の 1.） */
 export function headingOf(word: Word): string {
   return repSense(word).form ?? word.en;
+}
+
+/** 語の slug: en の空白を _ にしたもの（docs/data-model.md 2章） */
+export function slugOf(word: Word): string {
+  return word.en.replaceAll(" ", "_");
+}
+
+/** 語ページの説明文とキーワードに出す言語の順（画面の SUPPORTED_LANGUAGES・一覧のカードの CARD_LANGS と同じ） */
+export const META_LANGS = ["ar", "fr", "de", "hi", "it", "pt", "ru", "es"] as const;
+
+/** 語ページの metadata（Next の Metadata に入る形。data.ts は next を import しないので形だけを書く） */
+export type WordMetadata = {
+  title: string;
+  description: string;
+  keywords: string[];
+  openGraph: { title: string; description: string; url: string };
+};
+
+/**
+ * 語ページ /word/{slug} の metadata（docs/data-model.md 10章の 90.）。見出しは headingOf()、訳は代表の意味の性が m・f・n の訳だけを
+ * META_LANGS の順に。og:url は slug で作る（見出しの表記 /word/America は dynamicParams = false で 404 になる）。
+ */
+export function wordMetadata(word: Word): WordMetadata {
+  const heading = headingOf(word);
+  const rep = repSense(word);
+  const translations = META_LANGS.flatMap((lang) => {
+    const t = rep.tr[lang];
+    return t && (t.gender === "m" || t.gender === "f" || t.gender === "n") ? [{ language: lang, translation: t.word }] : [];
+  });
+  const languages = translations.map((t) => t.language.toUpperCase()).join(", ");
+  const description = rep.gloss_en
+    ? `${heading}: ${rep.gloss_en}. Gender info in ${languages}.`
+    : `Find the gender of "${heading}" in ${languages}.`;
+  const title = `${heading} - Noun Gender`;
+  return {
+    title,
+    description,
+    keywords: [
+      heading,
+      "noun gender",
+      ...translations.map((t) => t.translation),
+      ...translations.map((t) => `${t.language} gender`),
+    ],
+    openGraph: { title, description, url: `${SITE_URL}/word/${slugOf(word)}` },
+  };
 }

@@ -158,13 +158,14 @@ test("AW-07 一覧・検索・クイズのページから search.ts に届き、
   assert.deepEqual(users.map(rel), ["src/lib/search.ts"]);
 });
 
-test("AW-08 語ページは全部の slug をビルドで作り（dynamicParams = false）、og:url は slug で作る（見出しの表記でない）", () => {
+test("AW-08 語ページは全部の slug をビルドで作り（dynamicParams = false）、metadata は data.ts の wordMetadata() で作る", () => {
+  // og:url を slug で作ることは data.test.ts の DA-09 が wordMetadata() を呼んで確かめる
   const code = read(P("app", "word", "[slug]", "page.tsx"));
   assert.match(code, /export const dynamicParams = false;/);
   assert.match(code, /export (async )?function generateStaticParams\(/);
   assert.match(code, /return listSlugs\(\)\.map\(\(slug\) => \(\{ slug \}\)\);/);
-  assert.match(code, /url: `https:\/\/noun-gender\.llll-ll\.com\/word\/\$\{slug\}`/, "og:url は slug で作る（/word/America は 404）");
-  assert.ok(!/word\/\$\{(encodeURIComponent\()?(heading|english|word\.en)/.test(code), "見出しの表記で URL を作らない");
+  assert.match(code, /return wordMetadata\(word\);/);
+  assert.ok(!/openGraph|\/word\//.test(code), "page.tsx で URL や openGraph を組み立てない");
   assert.ok(!existsSync(P("app", "word", "[slug]", "route.ts")));
 });
 

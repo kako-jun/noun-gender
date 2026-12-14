@@ -1,4 +1,4 @@
-// src/lib/data.ts（語ファイルをビルドのときに読む部品。docs/data-model.md 2章・10章の 1.・76.・87.）と src/app/sitemap.ts（78.・88.）のテスト。
+// src/lib/data.ts（語ファイルをビルドのときに読む部品。docs/data-model.md 2章・10章の 1.・76.・87.・90.）と src/app/sitemap.ts（78.・88.）のテスト。
 // 本物の data/words は数を決め打ちしない（語を足すたびにテストを直さないため）。別の方法で数えた数と比べる。
 // { todo } のテストは、実装が仕様と違うところ。実装を直したら todo を外す。
 
@@ -8,7 +8,7 @@ import assert from "node:assert/strict";
 import { mkdirSync, readdirSync, readFileSync, symlinkSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { pathToFileURL } from "node:url";
-import { SLUG_PATTERN, headingOf, listSlugs, readWord, repSense, wordsDir } from "../../src/lib/data.ts";
+import { META_LANGS, SITE_URL, SLUG_PATTERN, headingOf, listSlugs, readWord, repSense, slugOf, wordMetadata, wordsDir } from "../../src/lib/data.ts";
 import type { Word } from "../../src/types/word.ts";
 import { COL_EN, COL_SLUG } from "../../src/lib/search-index.ts";
 import {
@@ -230,6 +230,91 @@ describe("headingOf・repSense", () => {
     }
     assert.equal(headingOf(readWord("turkey") as Word), "Turkey");
     t.diagnostic(`form のある語 ${form}、draft_senses のある語 ${drafts}、example_en のある語 ${examples}`);
+  });
+});
+
+describe("wordMetadata（語ページの metadata。10章の 90.）", () => {
+  it("DA-09 og:url は slug で作る（見出しの表記でない）: america → /word/america、ice cream → /word/ice_cream", (t) => {
+    const d = exampleWords(t);
+    const america = readWord("america", d) as Word;
+    const m = wordMetadata(america);
+    assert.equal(m.openGraph.url, `${SITE_URL}/word/america`, "/word/America は dynamicParams = false で 404");
+    assert.equal(m.title, "America - Noun Gender");
+    assert.equal(m.openGraph.title, m.title);
+    assert.equal(m.openGraph.description, m.description);
+    assert.equal(
+      m.description,
+      "America: A landmass comprising North and South continents. Gender info in AR, FR, DE, HI, IT, PT, RU, ES.",
+    );
+    assert.deepEqual(m.keywords, [
+      "America",
+      "noun gender",
+      "أمريكا",
+      "Amérique",
+      "Amerika",
+      "अमेरिका",
+      "America",
+      "América",
+      "Америка",
+      "América",
+      "ar gender",
+      "fr gender",
+      "de gender",
+      "hi gender",
+      "it gender",
+      "pt gender",
+      "ru gender",
+      "es gender",
+    ]);
+    const ice = word("ice cream", { senses: [sense(1, { tr: { fr: tr("glace", "f") } })] }) as unknown as Word;
+    assert.equal(slugOf(ice), "ice_cream");
+    assert.equal(wordMetadata(ice).openGraph.url, `${SITE_URL}/word/ice_cream`);
+    assert.equal(wordMetadata(ice).title, "ice cream - Noun Gender");
+  });
+
+  it("DA-09 見出しは代表の意味の form（turkey は代表 id 1 に form が無いので turkey）、URL は slug", (t) => {
+    const d = exampleWords(t);
+    const m = wordMetadata(readWord("turkey", d) as Word);
+    assert.equal(m.title, "turkey - Noun Gender");
+    assert.equal(m.openGraph.url, `${SITE_URL}/word/turkey`);
+    const rep2 = word("polish", {
+      rep: 2,
+      senses: [sense(1, { tr: { fr: tr("cirage", "m") } }), sense(2, { form: "Polish", tr: { fr: tr("polonais", "m") } })],
+    }) as unknown as Word;
+    assert.equal(wordMetadata(rep2).title, "Polish - Noun Gender");
+    assert.equal(wordMetadata(rep2).openGraph.url, `${SITE_URL}/word/polish`);
+    assert.deepEqual(wordMetadata(rep2).keywords, ["Polish", "noun gender", "polonais", "fr gender"], "代表の意味の訳だけ");
+  });
+
+  it("DA-09 訳は性の符号が m・f・n のものだけを META_LANGS の順に（mf・性の無い複数形は出さない）", () => {
+    const w = word("x", {
+      senses: [
+        sense(1, {
+          tr: {
+            es: tr("equis", "f"),
+            fr: tr("ixe", "mf"),
+            de: { word: "Iksen", plural_only: true, status: "legacy" },
+            ru: tr("икс", "m"),
+            ar: tr("إكس", "m"),
+          },
+        }),
+      ],
+    }) as unknown as Word;
+    const m = wordMetadata(w);
+    assert.deepEqual(m.keywords, ["x", "noun gender", "إكس", "икс", "equis", "ar gender", "ru gender", "es gender"]);
+    assert.ok(m.description.endsWith("Gender info in AR, RU, ES."), m.description);
+  });
+
+  it("DA-09 本物のデータの全部の語: og:url は sitemap の語の URL と同じ（全部が listSlugs() の slug）", () => {
+    const slugs = listSlugs();
+    for (const slug of slugs) {
+      assert.equal(wordMetadata(readWord(slug) as Word).openGraph.url, `${SITE_URL}/word/${slug}`, slug);
+    }
+  });
+
+  it("META_LANGS は一覧のカードの言語の順 CARD_LANGS と同じ", async () => {
+    const { CARD_LANGS } = await import("../../src/lib/index-table.ts");
+    assert.deepEqual([...META_LANGS], [...CARD_LANGS]);
   });
 });
 
