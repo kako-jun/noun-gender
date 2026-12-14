@@ -12,6 +12,5 @@ User-agent: Bingbot
 Allow: /
 
 # Block unnecessary paths
-Disallow: /api/
 Disallow: /_next/
 Disallow: /node_modules/

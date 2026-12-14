@@ -5,7 +5,7 @@ import { Search, X } from 'lucide-react';
 import { SUPPORTED_LANGUAGES } from '@/types';
 import { KeyboardShortcuts } from './KeyboardShortcuts';
 import { Button } from './ui/Button';
-import { getApiUrl } from '@/lib/api';
+import { letterCounts, wordAtOffset, wordRange as fetchWordRange } from '@/lib/search';
 
 interface SearchBoxProps {
   onSearch: (query: string, languages: string[]) => void;
@@ -82,10 +82,9 @@ export const SearchBox = forwardRef<SearchBoxRef, SearchBoxProps>(function Searc
     // プレビュー単語を更新
     try {
       const prefix = letterHierarchy.join('');
-      const response = await fetch(getApiUrl(`/api/word-at-offset?prefix=${prefix}&offset=${value}`));
-      const data = await response.json() as { success?: boolean; data?: { word?: string } };
-      if (data.success && data.data?.word) {
-        setPreviewWord(data.data.word);
+      const word = await wordAtOffset(prefix, value);
+      if (word) {
+        setPreviewWord(word);
       }
     } catch (error) {
       console.error('Failed to get preview word:', error);
@@ -262,15 +261,7 @@ export const SearchBox = forwardRef<SearchBoxRef, SearchBoxProps>(function Searc
     const loadLetterStats = async () => {
       try {
         const prefix = letterHierarchy.join('');
-        const url = prefix
-          ? getApiUrl(`/api/letter-stats-detailed?prefix=${prefix}`)
-          : getApiUrl('/api/letter-stats');
-
-        const response = await fetch(url);
-        const data = await response.json() as { success?: boolean; data?: { letter: string; count: number }[] };
-        if (data.success && data.data) {
-          setLetterStats(data.data);
-        }
+        setLetterStats(await letterCounts(prefix));
       } catch (error) {
         console.error('Failed to load letter stats:', error);
       }
@@ -286,12 +277,9 @@ export const SearchBox = forwardRef<SearchBoxRef, SearchBoxProps>(function Searc
     const loadWordRange = async () => {
       try {
         const prefix = letterHierarchy.join('');
-        const response = await fetch(getApiUrl(`/api/word-range?prefix=${prefix}`));
-        const data = await response.json() as { success?: boolean; data?: { firstWord: string; lastWord: string; totalCount: number } };
-        if (data.success && data.data) {
-          setWordRange(data.data);
-          setPreviewWord(data.data.firstWord || ''); // 初期プレビューを最初の単語に
-        }
+        const range = await fetchWordRange(prefix);
+        setWordRange(range);
+        setPreviewWord(range.firstWord || ''); // 初期プレビューを最初の単語に
       } catch (error) {
         console.error('Failed to load word range:', error);
       }

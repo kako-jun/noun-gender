@@ -1,55 +1,5 @@
-// Translation data types
-export interface Translation {
-  id: number;
-  word_id: number;
-  language: string;
-  translation: string;
-  gender: 'm' | 'f' | 'n';
-  frequency?: number;
-  example?: string;
-  example_native?: string;
-  pronunciation?: string;
-  usage_notes?: string;
-  gender_explanation?: string;
-}
-
-export interface Word {
-  id: number;
-  word_en: string;
-  search_terms?: string;
-  frequency_score?: number;
-  category?: string;
-  example_en?: string;
-  meaning_en?: string;
-  meanings?: { [key: string]: string };  // 各言語の意味 { "de": "...", "fr": "...", ... }
-}
-
-export interface ExampleSentence {
-  example_en: string;
-  example_translations?: { [key: string]: string };  // 各言語の翻訳 { "de": "...", "fr": "...", ... }
-}
-
-export interface SearchResult {
-  word?: Word;  // 既存の検索結果用
-  english?: string;  // 新しいブラウズ結果用
-  meaning_en?: string;  // Browse result meanings
-  meanings?: { [key: string]: string };  // 各言語の意味
-  translations: Translation[];
-  example?: ExampleSentence;  // 例文データ
-}
-
-// API types
-export interface SearchParams {
-  q: string;
-  languages?: string[];
-  limit?: number;
-}
-
-export interface ApiResponse<T> {
-  data: T;
-  total?: number;
-  error?: string;
-}
+// 画面の型。検索・一覧のカードの形は src/lib/index-table.ts（索引から作る）、語ファイルの形は src/types/word.ts（schema から作る）
+export type { Card, CardTranslation } from '@/lib/index-table';
 
 // Language codes
 export type LanguageCode = 'ar' | 'fr' | 'de' | 'hi' | 'it' | 'pt' | 'ru' | 'es';

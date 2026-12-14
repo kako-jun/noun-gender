@@ -7,17 +7,7 @@ import { AudioButton } from './AudioButton';
 import { Button } from './ui/Button';
 import { getGenderStyle, getGenderSymbol } from '@/utils/genderStyles';
 import { useTranslations } from '@/contexts/TranslationsContext';
-import { getApiUrl } from '@/lib/api';
-
-interface QuizQuestion {
-  id: number;
-  english: string;
-  translation: string;
-  language: string;
-  correctGender: string;
-  options: string[];
-  explanation: string;
-}
+import { quizQuestions, type QuizQuestion } from '@/lib/search';
 
 interface QuizProps {
   onClose: () => void;
@@ -40,10 +30,10 @@ export function Quiz({ onClose }: QuizProps) {
   const loadQuestions = async (language: string) => {
     setIsLoading(true);
     try {
-      const response = await fetch(getApiUrl(`/api/quiz?lang=${language}&count=10`));
-      const data = await response.json() as { questions?: QuizQuestion[] };
-      setQuestions(data.questions || []);
-      setAnswers(new Array(data.questions?.length || 0).fill(null));
+      // 索引から10問（索引はブラウザで1回だけ読む。src/lib/search.ts）
+      const loaded = await quizQuestions(language.split('-'), 10);
+      setQuestions(loaded);
+      setAnswers(new Array(loaded.length).fill(null));
       setQuizStarted(true);
     } catch (error) {
       console.error('Failed to load quiz:', error);

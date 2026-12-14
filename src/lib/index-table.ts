@@ -200,11 +200,16 @@ function repRowsWithPrefix(table: IndexTable, prefix: string): number[] {
 
 export type BrowseResult = { cards: Card[]; hasMore: boolean };
 
+/** 0 以上の整数にする（数でない・無限大なら def。URL の ?offset= が数でないときのため） */
+function toCount(n: number | undefined, def: number): number {
+  return n !== undefined && Number.isFinite(n) ? Math.max(0, Math.floor(n)) : def;
+}
+
 /** 一覧: slug ごとの代表の意味の行を slug の昇順に、prefix で絞って offset から limit 件。カードの訳は CARD_LANGS の順 */
 export function browseTable(table: IndexTable, opts: { prefix?: string; offset?: number; limit?: number } = {}): BrowseResult {
   const list = repRowsWithPrefix(table, opts.prefix ?? "");
-  const offset = Math.max(0, Math.floor(opts.offset ?? 0));
-  const limit = Math.max(0, Math.floor(opts.limit ?? 50));
+  const offset = toCount(opts.offset, 0);
+  const limit = toCount(opts.limit, 50);
   const cards = list.slice(offset, offset + limit).map((i) => toCard(table.rows[i], CARD_LANGS));
   return { cards, hasMore: offset + limit < list.length };
 }
