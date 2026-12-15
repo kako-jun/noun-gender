@@ -1,7 +1,8 @@
 // next build が作った静的な HTML（.next/server/app/）を調べる（PR 6。レビュー 1 の S1）。npm run build のあとに動かす。
 // ソースの文字を見るテスト（app-wiring.test.ts）では分からない、本物の出力の決まりを確かめる。
 //   1. どのページにも、文言のキー（public/messages/en.json の a.b の形）がそのまま見える文字や属性の値として出ていない
-//      （文言を読む前は英語を出す。docs/data-model.md 8.4）。
+//      （文言を読む前は英語を出す。docs/data-model.md 8.4）。<script>・<style> の中身は見える文字ではないので除く
+//      （RSC のデータなどにキーの文字列だけの値があっても数えない。<script> のタグ自身の属性は見る）。
 //   2. 語ページ（word/{slug}.html）ごとに、意味の <section id="s{id}"> の id の集まりが語ファイルの意味の id と同じ。
 //      消した意味の <span id="s{id}"> の集まりが retired のうち今の意味に無い id と同じ。★は意味が2つ以上の語だけで、
 //      代表の意味の <section> の中に1つ（10章の 95.・97.・99.）。
@@ -23,9 +24,11 @@ export function messageKeys(o: unknown, pre = ""): string[] {
   return [pre];
 }
 
-/** HTML のうち、見える文字（タグの間の文字。前後の空白は除く）と属性の値がキーそのものの所 */
+/** HTML のうち、見える文字（タグの間の文字。前後の空白は除く。<script>・<style> の中身は除く）と属性の値がキーそのものの所 */
 export function rawKeyHits(html: string, keys: ReadonlySet<string>): string[] {
   const hits: string[] = [];
+  // <script>・<style> の中身を空にする（開きタグと閉じタグは残すので、タグ自身の属性は下で見る）
+  html = html.replace(/(<(script|style)\b[^<>]*>)[\s\S]*?(<\/\2\s*>)/gi, "$1$3");
   for (const m of html.matchAll(/>([^<>]+)</g)) {
     const text = m[1].trim();
     if (keys.has(text)) hits.push(`文字 ${text}`);
@@ -77,7 +80,7 @@ function main(argv: string[]): number {
   const opts: Record<string, string> = { app: ".next/server/app", words: "data/words", messages: "public/messages/en.json" };
   for (let i = 0; i < argv.length; i += 2) {
     const name = argv[i]?.replace(/^--/, "");
-    if (!argv[i]?.startsWith("--") || !(name in opts) || argv[i + 1] === undefined) {
+    if (!argv[i]?.startsWith("--") || !Object.hasOwn(opts, name) || argv[i + 1] === undefined) {
       console.error(`引数の誤り: ${argv.slice(i).join(" ")}（--app DIR・--words DIR・--messages FILE）`);
       return 2;
     }
