@@ -1,0 +1,1429 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>意味の辞典 — 試作</title>
+<style>
+:root{--paper:#f4ecd8;--card:#fbf6e8;--ink:#2b2118;--sub:#6b5a45;--rule:#c9b78f;--accent:#7a2e1d;--m:#2f4f7a;--f:#8a2f55;--n:#3f6b3f;--x:#6b6b6b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",Georgia,"Times New Roman",serif;line-height:1.6}
+[hidden]{display:none}
+header{padding:20px 16px 12px;border-bottom:3px double var(--rule);text-align:center}
+h1{margin:0;font-size:1.6rem;letter-spacing:.15em;font-weight:700}
+header p{margin:4px 0 0;color:var(--sub);font-size:.85rem}
+.bar{max-width:880px;margin:0 auto;padding:14px 16px 0}
+.search{display:flex;gap:8px}
+#q{flex:1;min-width:0;font:inherit;font-size:1.1rem;padding:10px 12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:2px}
+.views{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:.85rem;color:var(--sub)}
+.views button{font:inherit;padding:3px 10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;border-radius:2px}
+.views button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.status{margin:12px 0 4px;font-size:.9rem;color:var(--sub)}
+main{max-width:880px;margin:0 auto;padding:0 16px 40px}
+.card{background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--accent);margin:12px 0;padding:12px 14px;cursor:pointer}
+.card:hover{background:#fffaf0}
+.cardhead{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.emoji{font-size:1.3rem}
+.title{font-size:1.35rem;font-weight:700}
+.title .scaf{color:var(--sub);font-weight:400;font-size:1rem}
+.tag{font-size:.72rem;border:1px solid var(--rule);padding:0 6px;color:var(--sub);border-radius:2px;white-space:nowrap}
+.hint{font-size:.82rem;color:var(--sub);margin:2px 0}
+.gloss{margin:6px 0 8px;font-size:.95rem}
+.fb{font-size:.72rem;color:#fff;background:#9a7b2f;padding:0 6px;margin-right:6px;border-radius:2px;white-space:nowrap}
+.rows{display:grid;gap:3px}
+.row{display:grid;grid-template-columns:5.2em 1fr;gap:6px;border-top:1px dotted var(--rule);padding:3px 0}
+.lang{font-size:.78rem;color:var(--sub)}
+.lang b{font-variant:small-caps;color:var(--ink)}
+.cells{display:flex;flex-wrap:wrap;gap:4px 14px}
+.w{display:inline-flex;flex-wrap:wrap;gap:2px 6px;align-items:baseline}
+.w.hit{background:#f6dd8e;outline:2px solid #f6dd8e}
+.art{color:var(--sub)}
+.word{font-size:1.1rem;font-weight:700}
+.badge{font-size:.7rem;font-weight:700;color:#fff;padding:0 6px;border-radius:9px}
+.g-m{background:var(--m)}.g-f{background:var(--f)}.g-n{background:var(--n)}.g-x{background:var(--x)}
+.sim{display:inline-flex;align-items:center;gap:4px;font-size:.72rem}
+.meter{display:inline-block;width:56px;height:7px;background:#e4d8b8;border:1px solid var(--rule)}
+.meter i{display:block;height:100%}
+.b-same{background:#2f6b3a}.b-near{background:#c0842a}.b-far{background:#a89f8a}.b-q{background:var(--accent)}
+.num{font-variant-numeric:tabular-nums;font-weight:700}
+.band{color:var(--sub)}.band.b-same{color:#2f6b3a;background:none}.band.b-near{color:#a3601a;background:none}.band.b-far{color:#7d7566;background:none}.band.b-q{color:var(--accent);background:none}
+.notice{background:#f3e0b0;border:1px solid #c9a24a;padding:6px 10px;font-size:.8rem;margin:10px 0 0}
+.pl{font-size:.82rem;color:var(--sub)}
+.unv{font-size:.68rem;color:#a33}
+.none{color:var(--sub);font-style:italic;font-size:.85rem}
+.matched{font-size:.82rem;color:var(--accent);margin-top:6px}
+.empty{text-align:center;padding:40px 10px;color:var(--sub);border:1px dashed var(--rule);margin-top:16px}
+#detail{position:fixed;inset:0;background:rgba(43,33,24,.55);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:16px;z-index:5}
+#detail[hidden]{display:none}
+.sheet{background:var(--paper);max-width:760px;width:100%;padding:16px;border:1px solid var(--rule)}
+.sheet h2{margin:0 0 6px}
+.close{float:right;font:inherit;border:1px solid var(--rule);background:var(--card);padding:2px 12px;cursor:pointer}
+.sec{margin-top:12px}.sec h3{font-size:.95rem;border-bottom:1px solid var(--rule);margin:0 0 4px}
+.legend{font-size:.78rem;color:var(--sub);margin-top:16px}
+@media (max-width:520px){.row{grid-template-columns:1fr}h1{font-size:1.3rem}.title{font-size:1.15rem}}
+</style>
+</head>
+<body>
+<header><h1>意味の辞典</h1><p>意味空間の「近さ」で、各言語の語を並べる ── 試作（名詞のみ・例データ）</p></header>
+<div class="bar">
+  <div class="search"><input id="q" type="search" placeholder="どの言語の語でも（例: 喜び / joie / plaisir / braccia / agua / bank）" autocomplete="off" aria-label="検索"></div>
+  <div class="views" id="views"><span>見る言語:</span></div>
+</div>
+<main>
+  <div class="notice" id="notice"></div>
+  <div class="status" id="status"></div>
+  <div id="list"></div>
+  <div class="empty" id="empty" hidden></div>
+  <div class="legend">
+    性: <span class="badge g-m">m</span> 男 <span class="badge g-f">f</span> 女 <span class="badge g-n">n</span> 中 <span class="badge g-x">—</span> 区別なし（複数形など）　
+    近さ: <span class="band b-same">同じ意味 0.85〜</span> / <span class="band b-near">近い意味 0.55〜</span> / <span class="band b-far">ゆるく関連</span>　
+    <span class="fb">他言語の定義</span> 見る言語に定義がないため英語を足場に表示
+  </div>
+</main>
+<div id="detail" hidden><div class="sheet" id="sheet"></div></div>
+
+<script id="data" type="application/json">
+{
+"langs": [
+{
+"c": "ja",
+"n": "日本語",
+"g": false
+},
+{
+"c": "en",
+"n": "英語",
+"g": false
+},
+{
+"c": "zh",
+"n": "中国語",
+"g": false
+},
+{
+"c": "fr",
+"n": "フランス語",
+"g": true
+},
+{
+"c": "de",
+"n": "ドイツ語",
+"g": true
+},
+{
+"c": "es",
+"n": "スペイン語",
+"g": true
+},
+{
+"c": "it",
+"n": "イタリア語",
+"g": true
+},
+{
+"c": "pt",
+"n": "ポルトガル語",
+"g": true
+},
+{
+"c": "ru",
+"n": "ロシア語",
+"g": true
+},
+{
+"c": "ar",
+"n": "アラビア語",
+"g": true
+},
+{
+"c": "hi",
+"n": "ヒンディー語",
+"g": true
+}
+],
+"meanings": [
+{
+"id": "m01",
+"emoji": "😊",
+"domain": {
+"ja": "感情",
+"en": "emotion"
+},
+"hyper": {
+"ja": "心の状態",
+"en": "state of mind"
+},
+"gloss": {
+"en": "a feeling of great happiness or delight",
+"ja": "うれしくて心が晴れる感情",
+"fr": "sentiment de bonheur vif"
+},
+"examples": {
+"en": "Her face was full of joy."
+},
+"words": {
+"ja": [
+{
+"w": "喜び",
+"sim": 0.96
+}
+],
+"en": [
+{
+"w": "joy",
+"sim": 0.96
+},
+{
+"w": "pleasure",
+"sim": 0.7
+}
+],
+"zh": [
+{
+"w": "喜悦",
+"verified": false,
+"sim": 0.93
+}
+],
+"fr": [
+{
+"w": "joie",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "joies",
+"art": "les",
+"g": "f"
+},
+"sim": 0.96
+},
+{
+"w": "plaisir",
+"art": "le",
+"g": "m",
+"pl": {
+"w": "plaisirs",
+"art": "les",
+"g": "m"
+},
+"sim": 0.7
+}
+],
+"de": [
+{
+"w": "Freude",
+"art": "die",
+"g": "f",
+"pl": {
+"w": "Freuden",
+"art": "die",
+"g": null
+},
+"sim": 0.96
+},
+{
+"w": "Vergnügen",
+"art": "das",
+"g": "n",
+"pl": {
+"w": "Vergnügen",
+"art": "die",
+"g": null
+},
+"sim": 0.7
+}
+],
+"es": [
+{
+"w": "alegría",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "alegrías",
+"art": "las",
+"g": "f"
+},
+"sim": 0.96
+},
+{
+"w": "placer",
+"art": "el",
+"g": "m",
+"pl": {
+"w": "placeres",
+"art": "los",
+"g": "m"
+},
+"sim": 0.7
+}
+],
+"it": [
+{
+"w": "gioia",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "gioie",
+"art": "le",
+"g": "f"
+},
+"sim": 0.96
+},
+{
+"w": "piacere",
+"art": "il",
+"g": "m",
+"pl": {
+"w": "piaceri",
+"art": "i",
+"g": "m"
+},
+"sim": 0.7
+}
+],
+"pt": [
+{
+"w": "alegria",
+"art": "a",
+"g": "f",
+"sim": 0.96
+},
+{
+"w": "prazer",
+"art": "o",
+"g": "m",
+"sim": 0.7
+}
+],
+"ru": [
+{
+"w": "радость",
+"art": null,
+"g": "f",
+"pl": {
+"w": "радости",
+"art": null,
+"g": null
+},
+"verified": false,
+"sim": 0.93
+},
+{
+"w": "удовольствие",
+"art": null,
+"g": "n",
+"verified": false,
+"sim": 0.66
+}
+],
+"ar": [
+{
+"w": "فرح",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.93
+}
+],
+"hi": [
+{
+"w": "खुशी",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.93
+},
+{
+"w": "आनंद",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.72
+}
+]
+}
+},
+{
+"id": "m02",
+"emoji": "💪",
+"domain": {
+"ja": "身体",
+"en": "body"
+},
+"hyper": {
+"ja": "体の部位（肩から手首まで）",
+"en": "body part (shoulder to wrist)"
+},
+"gloss": {
+"en": "the upper limb of the human body, from shoulder to wrist",
+"ja": "肩から手首までの体の部分",
+"fr": "membre supérieur, de l'épaule à la main"
+},
+"examples": {
+"en": "She broke her arm."
+},
+"words": {
+"ja": [
+{
+"w": "腕",
+"sim": 0.96
+}
+],
+"en": [
+{
+"w": "arm",
+"sim": 0.96
+}
+],
+"zh": [
+{
+"w": "手臂",
+"verified": false,
+"sim": 0.93
+}
+],
+"fr": [
+{
+"w": "bras",
+"art": "le",
+"g": "m",
+"pl": {
+"w": "bras",
+"art": "les",
+"g": "m"
+},
+"sim": 0.96
+}
+],
+"de": [
+{
+"w": "Arm",
+"art": "der",
+"g": "m",
+"pl": {
+"w": "Arme",
+"art": "die",
+"g": null
+},
+"sim": 0.96
+}
+],
+"es": [
+{
+"w": "brazo",
+"art": "el",
+"g": "m",
+"pl": {
+"w": "brazos",
+"art": "los",
+"g": "m"
+},
+"sim": 0.96
+}
+],
+"it": [
+{
+"w": "braccio",
+"art": "il",
+"g": "m",
+"pl": {
+"w": "braccia",
+"art": "le",
+"g": "f"
+},
+"note": "複数形 le braccia は -a で女性に変わる（別に i bracci もあるが意味が違う）",
+"sim": 0.96
+}
+],
+"pt": [
+{
+"w": "braço",
+"art": "o",
+"g": "m",
+"pl": {
+"w": "braços",
+"art": "os",
+"g": "m"
+},
+"sim": 0.96
+}
+],
+"ru": [
+{
+"w": "рука",
+"art": null,
+"g": "f",
+"note": "рука は「手」と「腕」を兼ねる",
+"verified": false,
+"sim": 0.62
+}
+],
+"ar": [
+{
+"w": "ذراع",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.93
+}
+],
+"hi": [
+{
+"w": "बाँह",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.93
+}
+]
+}
+},
+{
+"id": "m03",
+"emoji": "💧",
+"domain": {
+"ja": "自然・物質",
+"en": "nature / substance"
+},
+"hyper": {
+"ja": "液体",
+"en": "liquid"
+},
+"gloss": {
+"en": "the clear liquid that falls as rain and fills rivers and seas",
+"ja": "雨や川や海をなす、透明な液体"
+},
+"examples": {
+"en": "A glass of water."
+},
+"words": {
+"ja": [
+{
+"w": "水",
+"sim": 0.96
+}
+],
+"en": [
+{
+"w": "water",
+"sim": 0.96
+}
+],
+"zh": [
+{
+"w": "水",
+"sim": 0.96
+}
+],
+"fr": [
+{
+"w": "eau",
+"art": "l'",
+"g": "f",
+"pl": {
+"w": "eaux",
+"art": "les",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"de": [
+{
+"w": "Wasser",
+"art": "das",
+"g": "n",
+"sim": 0.96
+}
+],
+"es": [
+{
+"w": "agua",
+"art": "el",
+"g": "f",
+"pl": {
+"w": "aguas",
+"art": "las",
+"g": "f"
+},
+"note": "単数で el agua（女性名詞）。形容詞は女性: el agua fría",
+"sim": 0.96
+}
+],
+"it": [
+{
+"w": "acqua",
+"art": "l'",
+"g": "f",
+"pl": {
+"w": "acque",
+"art": "le",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"pt": [
+{
+"w": "água",
+"art": "a",
+"g": "f",
+"pl": {
+"w": "águas",
+"art": "as",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"ru": [
+{
+"w": "вода",
+"art": null,
+"g": "f",
+"pl": {
+"w": "воды",
+"art": null,
+"g": null
+},
+"sim": 0.96
+}
+],
+"ar": [
+{
+"w": "ماء",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.93
+}
+],
+"hi": [
+{
+"w": "पानी",
+"art": null,
+"g": "m",
+"pl": null,
+"sim": 0.96
+}
+]
+}
+},
+{
+"id": "m04",
+"emoji": "🏦",
+"domain": {
+"ja": "金融",
+"en": "finance"
+},
+"hyper": {
+"ja": "お金を扱う機関",
+"en": "institution handling money"
+},
+"gloss": {
+"en": "an institution that keeps and lends money",
+"ja": "お金を預かり、貸し出す機関",
+"fr": "établissement qui garde et prête de l'argent"
+},
+"examples": {
+"en": "I opened an account at the bank."
+},
+"words": {
+"ja": [
+{
+"w": "銀行",
+"sim": 0.96
+}
+],
+"en": [
+{
+"w": "bank",
+"sim": 0.96
+}
+],
+"zh": [
+{
+"w": "银行",
+"sim": 0.96
+}
+],
+"fr": [
+{
+"w": "banque",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "banques",
+"art": "les",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"de": [
+{
+"w": "Bank",
+"art": "die",
+"g": "f",
+"pl": {
+"w": "Banken",
+"art": "die",
+"g": null
+},
+"sim": 0.96
+}
+],
+"es": [
+{
+"w": "banco",
+"art": "el",
+"g": "m",
+"pl": {
+"w": "bancos",
+"art": "los",
+"g": "m"
+},
+"sim": 0.96
+}
+],
+"it": [
+{
+"w": "banca",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "banche",
+"art": "le",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"pt": [
+{
+"w": "banco",
+"art": "o",
+"g": "m",
+"pl": {
+"w": "bancos",
+"art": "os",
+"g": "m"
+},
+"sim": 0.96
+}
+],
+"ru": [
+{
+"w": "банк",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.93
+}
+],
+"ar": [
+{
+"w": "بنك",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.93
+}
+],
+"hi": [
+{
+"w": "बैंक",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.93
+}
+]
+}
+},
+{
+"id": "m05",
+"emoji": "🌊",
+"domain": {
+"ja": "地理",
+"en": "geography"
+},
+"hyper": {
+"ja": "水辺の地形",
+"en": "waterside landform"
+},
+"gloss": {
+"en": "the land alongside a river or lake",
+"ja": "川や湖に沿った陸地の縁"
+},
+"examples": {
+"en": "They picnicked on the river bank."
+},
+"words": {
+"ja": [
+{
+"w": "川岸",
+"sim": 0.96
+}
+],
+"en": [
+{
+"w": "bank",
+"sim": 0.96
+}
+],
+"zh": [
+{
+"w": "河岸",
+"verified": false,
+"sim": 0.93
+}
+],
+"fr": [
+{
+"w": "rive",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "rives",
+"art": "les",
+"g": "f"
+},
+"sim": 0.96
+},
+{
+"w": "berge",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "berges",
+"art": "les",
+"g": "f"
+},
+"sim": 0.93
+}
+],
+"de": [
+{
+"w": "Ufer",
+"art": "das",
+"g": "n",
+"pl": {
+"w": "Ufer",
+"art": "die",
+"g": null
+},
+"sim": 0.96
+}
+],
+"es": [
+{
+"w": "orilla",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "orillas",
+"art": "las",
+"g": "f"
+},
+"sim": 0.96
+},
+{
+"w": "ribera",
+"art": "la",
+"g": "f",
+"sim": 0.78
+}
+],
+"it": [
+{
+"w": "riva",
+"art": "la",
+"g": "f",
+"sim": 0.96
+},
+{
+"w": "sponda",
+"art": "la",
+"g": "f",
+"verified": false,
+"sim": 0.66
+}
+],
+"pt": [
+{
+"w": "margem",
+"art": "a",
+"g": "f",
+"pl": {
+"w": "margens",
+"art": "as",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"ru": [
+{
+"w": "берег",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.7
+}
+],
+"ar": [
+{
+"w": "ضفة",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.93
+}
+],
+"hi": [
+{
+"w": "किनारा",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.74
+}
+]
+}
+},
+{
+"id": "m06",
+"emoji": "🔑",
+"domain": {
+"ja": "道具",
+"en": "tools"
+},
+"hyper": {
+"ja": "錠を開閉する道具",
+"en": "device that opens a lock"
+},
+"gloss": {
+"en": "a small metal tool used to open or close a lock",
+"ja": "錠を開け閉めする小さな金属の道具",
+"fr": "petit objet métallique qui ouvre une serrure"
+},
+"examples": {
+"en": "I lost my house key."
+},
+"words": {
+"ja": [
+{
+"w": "鍵",
+"sim": 0.96
+}
+],
+"en": [
+{
+"w": "key",
+"sim": 0.96
+}
+],
+"zh": [
+{
+"w": "钥匙",
+"verified": false,
+"sim": 0.93
+}
+],
+"fr": [
+{
+"w": "clé",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "clés",
+"art": "les",
+"g": "f"
+},
+"note": "clef とも綴る",
+"sim": 0.96
+}
+],
+"de": [
+{
+"w": "Schlüssel",
+"art": "der",
+"g": "m",
+"pl": {
+"w": "Schlüssel",
+"art": "die",
+"g": null
+},
+"sim": 0.96
+}
+],
+"es": [
+{
+"w": "llave",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "llaves",
+"art": "las",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"it": [
+{
+"w": "chiave",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "chiavi",
+"art": "le",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"pt": [
+{
+"w": "chave",
+"art": "a",
+"g": "f",
+"pl": {
+"w": "chaves",
+"art": "as",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"ru": [
+{
+"w": "ключ",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.93
+}
+],
+"ar": [
+{
+"w": "مفتاح",
+"art": null,
+"g": "m",
+"pl": {
+"w": "مفاتيح",
+"art": null,
+"g": "f"
+},
+"note": "人以外の複数は女性単数として扱う",
+"verified": false,
+"sim": 0.93
+}
+],
+"hi": [
+{
+"w": "चाबी",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.93
+},
+{
+"w": "कुंजी",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.78
+}
+]
+}
+},
+{
+"id": "m07",
+"emoji": "🕊️",
+"domain": {
+"ja": "抽象・社会",
+"en": "abstract / society"
+},
+"hyper": {
+"ja": "状態・権利",
+"en": "state / right"
+},
+"gloss": {
+"en": "the state of being free to act, speak or choose without constraint"
+},
+"examples": {},
+"words": {
+"ja": [
+{
+"w": "自由",
+"sim": 0.96
+}
+],
+"en": [
+{
+"w": "freedom",
+"sim": 0.96
+},
+{
+"w": "liberty",
+"sim": 0.8
+}
+],
+"zh": [
+{
+"w": "自由",
+"sim": 0.96
+}
+],
+"fr": [
+{
+"w": "liberté",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "libertés",
+"art": "les",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"de": [
+{
+"w": "Freiheit",
+"art": "die",
+"g": "f",
+"pl": {
+"w": "Freiheiten",
+"art": "die",
+"g": null
+},
+"sim": 0.96
+}
+],
+"es": [
+{
+"w": "libertad",
+"art": "la",
+"g": "f",
+"pl": {
+"w": "libertades",
+"art": "las",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"it": [
+{
+"w": "libertà",
+"art": "la",
+"g": "f",
+"pl": null,
+"sim": 0.96
+}
+],
+"pt": [
+{
+"w": "liberdade",
+"art": "a",
+"g": "f",
+"pl": {
+"w": "liberdades",
+"art": "as",
+"g": "f"
+},
+"sim": 0.96
+}
+],
+"ru": [
+{
+"w": "свобода",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.93
+}
+],
+"ar": [
+{
+"w": "حرية",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.93
+}
+],
+"hi": [
+{
+"w": "आज़ादी",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.93
+},
+{
+"w": "स्वतंत्रता",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.89
+}
+]
+}
+},
+{
+"id": "m08",
+"emoji": "❤️",
+"domain": {
+"ja": "感情",
+"en": "emotion"
+},
+"hyper": {
+"ja": "人や物への強い愛情",
+"en": "deep affection"
+},
+"gloss": {
+"en": "a deep feeling of affection for a person or thing",
+"ja": "人や物への深い愛情"
+},
+"examples": {
+"en": "A mother's love."
+},
+"words": {
+"ja": [
+{
+"w": "愛",
+"sim": 0.96
+}
+],
+"en": [
+{
+"w": "love",
+"sim": 0.96
+}
+],
+"zh": [
+{
+"w": "爱",
+"verified": false,
+"sim": 0.93
+}
+],
+"fr": [
+{
+"w": "amour",
+"art": "l'",
+"g": "m",
+"pl": {
+"w": "amours",
+"art": "les",
+"g": "m"
+},
+"sim": 0.96
+}
+],
+"de": [
+{
+"w": "Liebe",
+"art": "die",
+"g": "f",
+"pl": {
+"w": "Lieben",
+"art": "die",
+"g": null
+},
+"sim": 0.96
+}
+],
+"es": [
+{
+"w": "amor",
+"art": "el",
+"g": "m",
+"pl": {
+"w": "amores",
+"art": "los",
+"g": "m"
+},
+"sim": 0.96
+}
+],
+"it": [
+{
+"w": "amore",
+"art": "l'",
+"g": "m",
+"pl": {
+"w": "amori",
+"art": "gli",
+"g": "m"
+},
+"sim": 0.96
+}
+],
+"pt": [
+{
+"w": "amor",
+"art": "o",
+"g": "m",
+"pl": {
+"w": "amores",
+"art": "os",
+"g": "m"
+},
+"sim": 0.96
+}
+],
+"ru": [
+{
+"w": "любовь",
+"art": null,
+"g": "f",
+"verified": false,
+"sim": 0.93
+}
+],
+"ar": [
+{
+"w": "حب",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.93
+}
+],
+"hi": [
+{
+"w": "प्यार",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.93
+},
+{
+"w": "प्रेम",
+"art": null,
+"g": "m",
+"verified": false,
+"sim": 0.89
+}
+]
+}
+}
+],
+"meta": {
+"simIsPlaceholder": true,
+"simNote": "sim は手書きの仮の値（0〜1）。本物の多言語埋め込みで測った、語と意味の中心との近さに差し替える",
+"simSpace": "語 → 意味の中心（その塊の定義文・例文）への近さ"
+}
+}
+</script>
+
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const LN=Object.fromEntries(D.langs.map(l=>[l.c,l]));
+const $=id=>document.getElementById(id);
+const norm=s=>s.normalize('NFD').replace(/[̀-ًͯ-ٟ]/g,'').toLowerCase().trim();
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let view='ja', query='';
+
+// 見る言語ボタン
+D.langs.forEach(l=>{const b=document.createElement('button');b.textContent=l.c;b.title=l.n;b.dataset.c=l.c;b.setAttribute('aria-pressed',l.c===view);
+ b.onclick=()=>{view=l.c;[...$('views').querySelectorAll('button')].forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===view));render()};
+ $('views').appendChild(b)});
+
+const pick=(obj)=>{ // 見る言語を優先、無ければ en を足場に
+  if(!obj) return null;
+  if(obj[view]!=null) return {t:obj[view],fb:false,lang:view};
+  if(obj.en!=null) return {t:obj.en,fb:true,lang:'en'};
+  return null;};
+const fbBadge=(p)=>p&&p.fb?`<span class="fb">他言語の定義（${p.lang}）</span>`:'';
+
+const band=v=>v>=0.85?['同じ意味','b-same']:v>=0.55?['近い意味','b-near']:['ゆるく関連','b-far'];
+function match(m,q){
+  const nq=norm(q); if(!nq) return {ok:true,hits:[],qsim:0};
+  const hits=[];
+  for(const [c,ws] of Object.entries(m.words)) ws.forEach((w,i)=>{
+    if(norm(w.w).includes(nq)) hits.push({c,i,kind:'word'});
+    else if(w.pl&&norm(w.pl.w).includes(nq)) hits.push({c,i,kind:'plural'});
+  });
+  const qsim=Math.max(0,...hits.map(h=>m.words[h.c][h.i].sim));
+  return {ok:hits.length>0,hits,qsim};
+}
+const score=(w,hit,qsim)=>hit?1:(qsim?w.sim*qsim:w.sim);
+function wordHtml(w,hit,sc){
+  const g=w.g?`<span class="badge g-${w.g}">${w.g}</span>`:'';
+  const [bl,bc]=hit?['検索語','b-q']:band(sc);
+  const unv=w.verified===false?'<span class="unv" title="未検証">?未検証</span>':'';
+  return `<span class="w${hit?' hit':''}">${w.art?`<span class="art">${esc(w.art)}${w.art.endsWith("'")?'':' '}</span>`:''}<span class="word">${esc(w.w)}</span>${g}${unv}
+   <span class="sim"><span class="meter" title="仮の値"><i class="${bc}" style="width:${Math.round(sc*100)}%"></i></span><span class="num">${sc.toFixed(2)}</span><span class="band ${bc}">${bl}</span></span></span>`;
+}
+function pluralHtml(w,c,hit){
+  if(!LN[c].g) return '';
+  if(w.pl===undefined) return `<span class="pl">複数形: 未調査</span>`;
+  if(w.pl===null) return `<span class="pl">複数形: なし</span>`;
+  const g=w.pl.g?`<span class="badge g-${w.pl.g}">${w.pl.g}</span>`:`<span class="badge g-x" title="複数では性の区別が出ない">—</span>`;
+  return `<span class="pl${hit?' hit':''}">複数: ${w.pl.art?esc(w.pl.art)+' ':''}<b>${esc(w.pl.w)}</b> ${g}</span>`;
+}
+function rowHtml(m,c,hits,qsim){
+  const ws=m.words[c];
+  let inner;
+  if(ws===undefined) inner=`<span class="none">未収録</span>`;
+  else if(ws.length===0) inner=`<span class="none">この意味にあたる語なし</span>`;
+  else inner=ws.map((w,i)=>{const h=hits.find(x=>x.c===c&&x.i===i);return {w,h,sc:score(w,h&&h.kind==='word',qsim)}})
+    .sort((a,b)=>b.sc-a.sc).map(({w,h,sc})=>{
+    const pl=pluralHtml(w,c,h&&h.kind==='plural');
+    return `<span class="cell">${wordHtml(w,h&&h.kind==='word',sc)} ${pl}${w.note?`<div class="pl">注: ${esc(w.note)}</div>`:''}</span>`}).join('');
+  return `<div class="row" data-lang="${c}"><div class="lang"><b>${c}</b> ${esc(LN[c].n)}</div><div class="cells">${inner}</div></div>`;
+}
+function titleHtml(m,qsim=0,hits=[]){
+  const ws=(m.words[view]||[]).filter(w=>w.sim>=0.85);
+  if(ws.length) return ws.map(w=>esc(w.w)).join(' / ');
+  const en=(m.words.en||[]).filter(w=>w.sim>=0.85).map(w=>esc(w.w)).join(' / ');
+  return `<span class="scaf">（${view} に同じ意味の語なし）</span> ${en}<span class="fb">他言語の語（en）</span>`;
+}
+function cardHtml(m,hits,qsim){
+  const gl=pick(m.gloss), dom=pick(m.domain), hy=pick(m.hyper);
+  const ex=pick(m.examples&&Object.keys(m.examples).length?m.examples:null);
+  const matched=hits.length?`<div class="matched">検索語に当たった語: ${[...new Set(hits.map(h=>h.c+' '+(h.kind==='plural'?'（複数形）':'')+m.words[h.c][h.i].w))].map(esc).join(' ・ ')} ／ 以下は、その語に近い順（近さ＝検索語の近さ × 各語の近さ。仮の値）</div>`:'';
+  const order=[view,...D.langs.map(l=>l.c).filter(c=>c!==view)];
+  return `<article class="card" data-id="${m.id}" tabindex="0">
+   <div class="cardhead"><span class="emoji">${m.emoji}</span><span class="title">${titleHtml(m)}</span>
+    <span class="tag">${esc(dom?dom.t:'')}</span></div>
+   <div class="hint">文脈: ${esc(hy?hy.t:'')}${hy&&hy.fb?` <span class="fb">en</span>`:''}${ex?` ／ 例: <i>${esc(ex.t)}</i>`:''}</div>
+   <div class="gloss">${fbBadge(gl)}${gl?esc(gl.t):'<span class="none">定義なし</span>'}</div>
+   ${matched}<div class="rows">${order.map(c=>rowHtml(m,c,hits,qsim)).join('')}</div></article>`;
+}
+function render(){
+  const res=D.meanings.map(m=>({m,...match(m,query)})).filter(r=>r.ok).sort((a,b)=>b.qsim-a.qsim);
+  $('list').innerHTML=res.map(r=>cardHtml(r.m,r.hits,r.qsim)).join('');
+  const em=$('empty');
+  if(!res.length){em.hidden=false;em.textContent=`「${query}」に近い語は、この例データにはありません。`}
+  else em.hidden=true;
+  $('status').textContent=query?`「${query}」の近くにある語の塊: ${res.length} 件（文脈ごとに別の塊）`:`例の塊 ${res.length} 件 ── 見る言語: ${LN[view].n}`;
+}
+function openDetail(id){
+  const m=D.meanings.find(x=>x.id===id);
+  const glosses=Object.entries(m.gloss).map(([c,t])=>`<div><b>${c}</b> ${esc(t)}</div>`).join('');
+  const missing=D.langs.map(l=>l.c).filter(c=>m.gloss[c]==null);
+  const ex=Object.entries(m.examples||{}).map(([c,t])=>`<div><b>${c}</b> ${esc(t)}</div>`).join('')||'<span class="none">例文なし</span>';
+  $('sheet').innerHTML=`<button class="close" id="cl">閉じる</button>
+   <h2>${m.emoji} ${titleHtml(m)}</h2>
+   <div class="hint">${esc(pick(m.domain).t)} ／ ${esc(pick(m.hyper).t)}</div>
+   <div class="sec"><h3>定義（言語別）</h3>${glosses}<div class="pl">定義なし: ${missing.join(' ')}</div></div>
+   <div class="sec"><h3>例文</h3>${ex}</div>
+   <div class="sec"><h3>全言語の語</h3><div class="rows">${D.langs.map(l=>rowHtml(m,l.c,[],0)).join('')}</div></div>`;
+  $('detail').hidden=false; $('cl').onclick=()=>$('detail').hidden=true;
+}
+$('detail').addEventListener('click',e=>{if(e.target.id==='detail')$('detail').hidden=true});
+$('list').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openDetail(c.dataset.id)});
+$('list').addEventListener('keydown',e=>{if(e.key==='Enter'){const c=e.target.closest('.card');if(c)openDetail(c.dataset.id)}});
+$('q').addEventListener('input',e=>{query=e.target.value;render()});
+$('notice').textContent='【仮の値】'+D.meta.simNote;
+render();
+</script>
+</body>
+</html>
