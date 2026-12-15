@@ -186,3 +186,50 @@ test("MS-05 src で useTranslations() の t を別の名前で受けていない
     }
   }
 });
+
+test("MS-06（レビュー 3 の N1）文言を読む前の英語を出すかどうかは、どこでも TranslationsContext の isReady で決め、isLoading では決めない（isLoading は言語を切り替えるたびに true になり、英語が一瞬出る）", (t) => {
+  // 条件を (…) で拾うので、文字列リテラルは3つ目の括弧（\2 で閉じる）
+  const L = String.raw`(['"])((?:(?!\2)[^\\]|\\.)*)\2`;
+  const bad: string[] = [];
+  let nTr = 0;
+  let nLit = 0;
+  let nProp = 0;
+  for (const f of srcFiles()) {
+    const code = stripComments(readFileSync(f, "utf8"));
+    // tr の包み: const tr = (key…) => (isReady ? t(key) : 英語) の形だけ
+    const defs = [...code.matchAll(/\bconst tr = \(([^)]*)\)\s*=>\s*([^;\n]*)/g)];
+    if ([...code.matchAll(/\bconst tr\b/g)].length !== defs.length) bad.push(`${rel(f)}: const tr = (key…) => … の形でない tr の定義がある`);
+    for (const m of defs) {
+      nTr++;
+      if (!/^\(isReady \? t\(key\) : (?:fallback|enText\(key\))\)$/.test(m[2].trim())) bad.push(`${rel(f)}: const tr = (${m[1]}) => ${m[2].trim()}`);
+    }
+    // 文字列の英語と t('…') を選ぶ三項演算子: 条件は !isReady（英語が先）か isReady（t が先）だけ
+    for (const m of code.matchAll(new RegExp(String.raw`([!\w.]+)\s*\?\s*${L}\s*:\s*t\(`, "g"))) {
+      nLit++;
+      if (m[1] !== "!isReady") bad.push(`${rel(f)}: ${m[0]}`);
+    }
+    for (const m of code.matchAll(new RegExp(String.raw`([!\w.]+)\s*\?\s*t\([^()]*\)\s*:\s*${L}`, "g"))) {
+      nLit++;
+      if (m[1] !== "isReady") bad.push(`${rel(f)}: ${m[0]}`);
+    }
+    // 一覧の部品に渡す翻訳（読む前は undefined にして部品の中の英語を使わせる）
+    for (const m of code.matchAll(/\btranslations=\{\s*([!\w.]+)\s*\?/g)) {
+      nProp++;
+      if (m[1] !== "!isReady") bad.push(`${rel(f)}: ${m[0]}`);
+    }
+    // useTranslations() の isLoading を受けるファイルでは、isLoading はボタンを押せなくする disabled={isLoading} にだけ使う
+    const ctx = [...code.matchAll(/\{([^{}]*)\}\s*=\s*useTranslations\(\)/g)];
+    if (ctx.some((m) => /(^|[\s,])isLoading\s*(,|$)/.test(m[1]))) {
+      const rest = code.replace(/\{[^{}]*\}\s*=\s*useTranslations\(\)/g, "");
+      for (const u of rest.matchAll(/\bisLoading\b/g)) {
+        const around = rest.slice(Math.max(0, u.index - 10), u.index + 10);
+        if (!around.includes("disabled={isLoading}")) bad.push(`${rel(f)}: useTranslations() の isLoading を使っている …${around.replace(/\s+/g, " ")}…`);
+      }
+    }
+  }
+  assert.deepEqual(bad, []);
+  assert.ok(nTr >= 9, `拾った const tr = … の数 ${nTr}`);
+  assert.ok(nLit >= 4, `拾った ? '英語' : t('…') の数 ${nLit}`);
+  assert.ok(nProp >= 2, `拾った translations={… ? の数 ${nProp}`);
+  t.diagnostic(`const tr ${nTr}、'英語' と t の三項 ${nLit}、translations= ${nProp}`);
+});
