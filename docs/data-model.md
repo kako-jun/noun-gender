@@ -152,12 +152,12 @@ ja・zh の訳に `gender` と `plural_only` は置けない。
 | 値 | 意味 | 付ける場面 |
 |---|---|---|
 | `legacy` | 旧データから移しただけ。どの意味の訳かを確かめていない | 移行（7章）が付ける。性のある8言語だけ |
-| `filled` | 意味の id を見て記入した | #10 のタスクで書いたとき（word_gender・label の新しい訳、verify の `ok`・`fix`。11章） |
+| `filled` | 意味の id を見て記入した | #10 のタスクで書いたとき（word_gender・label の新しい訳、verify の `ok`・`fix`。11章。verify の `ok` は PR 8 の推奨で、PR 9 の前に kako-jun に再確認する） |
 | `reviewed` | 人が確認した | 人が確かめたときだけ（エージェントの verify では付けない） |
 
 移行で作る訳は、意味が1つしかない語の訳も含めて全部 `legacy`（意味が1つでも訳と意味が食い違う例がある。Polish は説明が磨き剤なのに訳はポーランド語）。
 
-#10 の verify タスク（11章）でエージェントが「正しい」（`ok`）と答えた訳も、直した訳（`fix`）も `filled` にする。エージェントの確認は人の確認ではないので `reviewed` にしない（`reviewed` を付けると、あとで人が確かめた訳と見分けられなくなる）。`reviewed` は人が語ファイルを確かめたときに手で付ける。`gloss`・`example` を書いても `status` は変えない（`status` は訳語と性の印）。
+#10 の verify タスク（11章）でエージェントが「正しい」（`ok`）と答えた訳も、直した訳（`fix`）も `filled` にする（PR 8 の推奨。PR 9 で語ファイルに書く前に kako-jun に再確認する）。エージェントの確認は人の確認ではないので `reviewed` にしない（`reviewed` を付けると、あとで人が確かめた訳と見分けられなくなる）。`reviewed` は人が語ファイルを確かめたときに手で付ける。`gloss`・`example` を書いても `status` は変えない（`status` は訳語と性の印）。
 
 ### 3.6 意味の候補（`draft_senses`）
 
@@ -1456,7 +1456,7 @@ PR 6（意味の表示）で決めた細部。
 
 PR 8（#10 の作業の仕組み）で決めた細部。仕様は11章。
 
-108. verify でエージェントが `ok` と答えた訳は `filled` にする（`reviewed` にしない。kako-jun が決めた）。`fix` も `filled`。`reviewed` は人が確かめたときだけ（3.5）。エージェントの確認と人の確認を、あとで見分けられるようにするため。
+108. verify でエージェントが `ok` と答えた訳は `filled` にする（`reviewed` にしない）。`fix` も `filled`。`reviewed` は人が確かめたときだけ（3.5）。`ok` を `filled` にするのは PR 8 の推奨で、kako-jun が決めたことではない。PR 9 で語ファイルに書く前に kako-jun に再確認する。エージェントの確認と人の確認を、あとで見分けられるようにするため。
 109. タスクのキーは、訳に `:{lang}` を付けた `{slug}#{id}:{lang}`、意味の候補に `{slug}~{n}` を使う（3.8・11.1）。設計第2版 7章の例 `bank#2` に言語を付けるのは、8言語をまとめた verify で1つの意味の8つの訳のキーが重ならないようにするため。`~{n}` は作ったときの位置で、`apply.py` は作ったときの文字列で当てる（同じ語の別の候補を先に昇格させて位置がずれても、正しい候補に当たる）。
 110. 結果の一部の項目を却下しても、ほかの項目は書く。全部を止めるのは、キーの集まりがタスクと違うとき（T04）と、外側の形・タスクの状態の誤り（T01〜T03）だけ。1つの誤りで50語の作業を無駄にしないため（設計第2版 7章）。却下した項目と `skip` の項目は書かず、次の `tasks.py make` でまた選ばれる。
 111. example（訳の言語の例文）は `legacy` でない訳にだけ書く。verify で訳語が変わると、`legacy` の訳語で書いた例文が合わなくなるため。gloss（訳の言語の説明文）は `gloss_en` の訳で訳語によらないので、`legacy` の訳にも書く。verify の `fix` は `gloss`・`example` を残す。
@@ -1542,7 +1542,9 @@ uv run --with jsonschema==4.26.0 python3 scripts/apply.py --dry-run .tasks/{id}.
    - T01: `task_id` を発行していない（`.tasks/{task_id}.task.json` が無い）。
    - T02: タスクがもう `applied` か `dropped`。
    - T04: キーの集まりがタスクと完全に同じでない。足りない・余分・2回以上を全部出す。
-2. 前提の検査。当たれば何も書かずに終了コード 2: `validate.py` にエラー（E・D）がある、`data/words/` にコミットしていない変更がある（112.）、ほかの `apply.py` が動いている（`.tasks/.lock`）。
+2. 前提の検査。当たれば何も書かずに終了コード 2。実装の順はロック→T の検査→前提（ロックを先に取るのは、T の検査と書き込みの間に別の `apply.py` が入らないようにするため）。強制終了で `.tasks/.lock` が残ったら手で消す。
+   - ほかの `apply.py` が動いている（`.tasks/.lock`）。
+   - `validate.py` にエラー（E・D）がある、`data/words/` にコミットしていない変更がある（112.）。
 3. 項目ごとの検査。`keys` の順に、メモリの中の語に1つずつ当てる。当たった項目だけを却下し、ほかは書く。
    - R01: 項目が種類の結果の形（`result.schema.json` の種類ごとの `$defs`）に合わない。許されない欄がある・型が違う・`action`・`verdict` が無いか知らない値。
    - R02: 性の値が訳の言語で使えない（`word.schema.json` の `trMF`・`trMFN` から引く）。`gender` が要るのに無い（`gender` を省けるのは de・ru の `plural_only` だけ）。
@@ -1564,7 +1566,7 @@ uv run --with jsonschema==4.26.0 python3 scripts/apply.py --dry-run .tasks/{id}.
 `apply.py` ではエラー（R03〜R05）。規則は `tasklib.py` の `text_problem()`・`check_word()`・`check_label()`・`check_sentence()`・`check_english()` にあり、決まりの文（`rules_text()`）も同じ値から作る。
 
 - どの欄も: 空でない・前後に空白が無い・改行・タブ・制御文字・目に見えない文字が無い（R03）。
-- 訳語（word_gender・verify の `fix`）: 1文字ずつ `validate.char_ok()`（W04 の判定。半角空白・ハイフン・アポストロフィを許し、数字と記号を許さない）。de は大文字で始まる。fr・de・es・it・pt は冠詞（fr `le `・`la `・`les `・`l'`・`un `・`une `・`des `、de `der `・`die `・`das `・`den `・`dem `・`des `・`ein `・`eine `、es `el `・`la `・`los `・`las `・`un `・`una `・`unos `・`unas `、it `il `・`lo `・`la `・`i `・`gli `・`le `・`l'`・`un `・`uno `・`una `・`un'`、pt `o `・`a `・`os `・`as `・`um `・`uma `・`uns `・`umas `。大文字小文字を区別しない）で始まらない。ar の `ال` は止めない（冠詞を外せない語がある）。今の 36,736個の訳語でこの検査に落ちるのは bulgogi の ru（ラテン文字）の1つだけ。
+- 訳語（word_gender・verify の `fix`）: 1文字ずつ `validate.char_ok()`（W04 の判定。半角空白・ハイフン・アポストロフィを許し、数字と記号を許さない）。de は大文字で始まる。fr・de・es・it・pt は冠詞（fr `le `・`la `・`les `・`l'`・`un `・`une `・`des `、de `der `・`die `・`das `・`den `・`dem `・`des `・`ein `・`eine `、es `el `・`la `・`los `・`las `・`un `・`una `・`unos `・`unas `、it `il `・`lo `・`la `・`i `・`gli `・`le `・`l'`・`un `・`uno `・`una `・`un'`、pt `o `・`a `・`os `・`as `・`um `・`uma `・`uns `・`umas `。大文字小文字を区別しない）で始まらない。ar の `ال` は止めない（冠詞を外せない語がある）。今の 36,736個の訳語でこの検査に落ちるのは bulgogi の ru（ラテン文字）の1つだけ。冠詞付きの固有名詞（es の El Salvador 等）は冠詞検査で却下されるので、skip にして人が直す。
 - 見出し訳（label）: ja・zh の `char_ok()`（ja は漢字・かな・ー・々・ヶ・中黒、zh は漢字・中黒）。
 - 訳の言語の文（gloss・example）: 訳の言語の文字（`char_ok()`）・ASCII の数字・言語ごとの句読点だけで、訳の言語の文字を1つ以上含む。句読点は、fr・de・it・pt・ru が `. , ; : ! ? ( ) " « » “ ” „ ‘ ’ – — …`、es はそれに `¿ ¡`、ar が `، ؛ ؟ . ! ( ) « »` とアラビア数字 U+0660〜U+0669、hi が `। ॥ , . ? ! ( ) "` とデーヴァナーガリーの数字 U+0966〜U+096F、ja が `。、「」『』（）！？…` と全角数字、zh が `。，、；：！？「」“”（）《》…` と全角数字。ru・ar・hi・ja・zh の文のラテン文字は却下する（試しの50語で却下の数を見て緩めるか決める）。
 - 英語の文（example_en・senses の `gloss_en`）: ASCII の英数字・半角空白・`. , ' - ( ) ? ! : ; "` と、アクセント付きのラテン文字（今の `é`・`œ` のため）。senses の `gloss_en` は大文字で始まる。`example_en` が見出し語を含まない（W02）と、`gloss_en` が見出し語を含む（W03）は R07。

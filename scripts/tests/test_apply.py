@@ -547,6 +547,31 @@ class RollbackTest(ApplyCase):
         self.assertFalse((self.root / ".tasks" / ".lock").exists())
         self.assertEqual(self.git("status", "--porcelain", "--", "data").strip(), "")
 
+    def test_cannot_run_after_write_restores_and_exits_2(self):
+        self.start(mk("cloud", {"fr": tr("nuage", "m")}))
+        tid = self.make("verify", "fr")
+        out = self.write_out(tid, [{"key": "cloud#1:fr", "verdict": "fix", "word": "nuée", "gender": "f"}])
+        before = self.snapshot_words()
+        real = vw.run
+        n = []
+
+        def fake(paths, root, base=None):
+            n.append(1)
+            if len(n) == 1:
+                return real(paths, root, base)
+            raise vw.CannotRun("テスト用")
+
+        buf = io.StringIO()
+        with mock.patch.object(vw, "run", fake), contextlib.redirect_stdout(buf):
+            code = ap.main(["--root", str(self.root), str(out)])
+        self.assertEqual(code, 2, buf.getvalue())
+        self.assertIn("もとに戻した", buf.getvalue())
+        self.assertEqual(self.snapshot_words(), before)
+        self.assertEqual(self.task_meta(tid)["state"], "open")
+        self.assertEqual(self.report(tid)["outcome"], "rolled_back")
+        self.assertEqual(self.holds(), [])
+        self.assertFalse((self.root / ".tasks" / ".lock").exists())
+
     def test_rollback_keeps_holds_unwritten(self):
         self.start(mk("turkey", {"fr": tr("dinde", "f")}))
         tid = self.make("verify", "fr")

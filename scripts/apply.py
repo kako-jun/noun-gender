@@ -402,6 +402,13 @@ def run(root: Path, out_path: Path, dry_run: bool, allow_dirty: bool) -> int:
                 _replace_bytes(path, wl.canonicalize(words[slug]).encode("utf-8"))
             problems, _, _ = vw.run(None, root)
             errors = [p for p in problems if p.code[0] in "ED"]
+        except vw.CannotRun as e:
+            for path, raw in originals.items():
+                _replace_bytes(path, raw)
+            report["outcome"] = "rolled_back"
+            report["errors"] = [f"validate.py が動かない: {e}"]
+            tl.write_json_atomic(tl.task_file(root, task_id, "report"), report)
+            raise Stop(2, [f"書いたあとの validate.py が動かなかったので、書いた語ファイルを全部もとに戻した: {e}"]) from None
         except BaseException:
             for path, raw in originals.items():
                 _replace_bytes(path, raw)
