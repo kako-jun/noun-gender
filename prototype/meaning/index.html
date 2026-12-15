@@ -6,7 +6,7 @@
 <title>意味の辞典 — 試作</title>
 <style>
 /* 紙とインクの2色だけ。書体はセリフ体1系統。色味は古い象牙色の本の紙（tools/gen_paper.py で生成） */
-:root{--paper:#e6d9b4;--ink:#231a10;--serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",Georgia,"Times New Roman",serif}
+:root{--solid:url(assets/ink-grain.webp) 3px 5px/173px 173px,url(assets/ink-grain.webp) 71px 33px/251px 251px,var(--ink);--paper:#e6d9b4;--ink:#231a10;--serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
 [hidden]{display:none}
 html{margin:0;background-color:var(--paper);background-image:url("assets/paper.webp");background-repeat:repeat;background-size:2048px 2048px}
@@ -17,84 +17,102 @@ body::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;b
 /* 見出しの文字: インクの地に紙色の点を重ね、文字の形で切り抜く（本文より強い欠け） */
 h1,.title{color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;background:url(assets/ink-grain.webp) 13px 7px/211px 211px,url(assets/ink-grain.webp) 90px 40px/337px 337px,var(--ink);-webkit-background-clip:text;background-clip:text}
 .title .scaf,.title .fb{-webkit-text-fill-color:initial}
-.fold{position:absolute;left:0;right:0;height:96px;margin-top:-48px;z-index:-1;pointer-events:none;background:url(assets/paper-fold.webp) repeat-x center top/2048px 96px}
-header{padding:16px 16px 10px;border:solid transparent;border-width:5px 0 3px;border-image:url(assets/ink-rule-hl0.webp) 10 0 6 0/5px 0 3px 0/1px 0 repeat;text-align:center}
+header{padding:14px 16px 10px;border:solid transparent;border-width:0 0 3px;border-image:url(assets/ink-rule-hl0.webp) 10 0 6 0/0 0 3px 0/0 0 1px 0 repeat;text-align:center}
 h1{margin:0;font-size:1.6rem;letter-spacing:.15em;font-weight:700}
 header p{margin:4px 0 0;font-size:.85rem;font-style:italic}
-.bar{max-width:880px;margin:0 auto;padding:14px 16px 0}
+.bar{max-width:1100px;margin:0 auto;padding:14px 16px 0}
 .search{display:flex;gap:8px;align-items:center;padding:8px 10px;border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat}
-#q{flex:1;min-width:0;font:inherit;font-size:1.1rem;padding:6px 4px;border:0;outline-offset:2px;background:transparent;color:var(--ink);border-radius:0}
+#q{flex:1;min-width:0;font:inherit;font-size:1.1rem;line-height:1.4;height:34px;padding:0 4px;border:0;outline-offset:2px;background:transparent;color:var(--ink);border-radius:0}
+#q:focus-visible{outline:2px solid var(--ink)}
+#q::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
 #q::placeholder{color:var(--ink);opacity:.55}
-button{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--ink);border-radius:0;padding:3px 10px;cursor:pointer}
-button:disabled{opacity:.4;cursor:default}
-.views{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px;padding:6px 0;font-size:.85rem;border:solid transparent;border-width:3px 0;border-image:url(assets/ink-rule-ll0.webp) 6 0/3px 0 3px 0/0 repeat}
-.views button[aria-pressed="true"]{background:var(--ink);color:var(--paper);text-shadow:none}
+/* ボタン・札・バッジの枠は CSS の実線でなく、omaha の枠から切り出した ink-btn-0..2 を敷く（言語コードから決定的に割り当て） */
+button{font:inherit;color:var(--ink);background:transparent;border:3px solid transparent;border-image:url(assets/ink-btn-0.webp) 6/3px/0 repeat;border-radius:0;padding:0 9px;min-height:32px;display:inline-grid;place-items:center;line-height:1.2;cursor:pointer}
+button.k1{border-image-source:url(assets/ink-btn-1.webp)}button.k2{border-image-source:url(assets/ink-btn-2.webp)}
+button:hover{filter:drop-shadow(0 0 .5px var(--ink))}
+button:focus-visible{outline:0;filter:drop-shadow(0 0 .6px var(--ink)) drop-shadow(0 0 .6px var(--ink))}
+button:disabled{opacity:.4;cursor:default;filter:none}
+.views{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px;padding:4px 0;font-size:.85rem;line-height:1.2}
+.views button[aria-pressed="true"]{background:var(--solid);color:var(--paper);text-shadow:none}
 .status{margin:12px 0 4px;font-size:.9rem;font-style:italic}
-main{max-width:880px;margin:0 auto;padding:0 16px 40px}
+main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .card{border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat;margin:22px 0;padding:0 12px 10px}
-.cardhead{padding:10px 0 8px;margin-bottom:6px;border:solid transparent;border-width:5px 0 3px;border-image:url(assets/ink-rule-hl0.webp) 10 0 6 0/5px 0 3px 0/1px 0 repeat}
+.cardhead{padding:12px 0 8px;margin-bottom:6px;border:solid transparent;border-width:0 0 3px;border-image:url(assets/ink-rule-hl0.webp) 10 0 6 0/0 0 3px 0/0 0 1px 0 repeat}
 .card.v1 .cardhead{border-image-source:url(assets/ink-rule-hl1.webp)}
 .card.v2 .cardhead{border-image-source:url(assets/ink-rule-hl2.webp)}
-.cardhead{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
+.cardhead{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;line-height:1.3}
 .pic{width:72px;height:72px;flex:none;align-self:center;mix-blend-mode:multiply;border:0}
 .title{font-size:1.35rem;font-weight:900}
 .title .scaf{font-weight:400;font-size:1rem;font-style:italic}
-.tag{font-size:.72rem;border:1px solid var(--ink);padding:0 6px;white-space:nowrap}
+.tag{font-size:.72rem;border:3px solid transparent;border-image:url(assets/ink-btn-1.webp) 6/3px/0 repeat;padding:0 4px;white-space:nowrap;display:inline-grid;place-items:center;min-height:1.7em;line-height:1.2}
 .hint{font-size:.82rem;margin:2px 0;font-style:italic}
 .gloss{margin:6px 0 8px;font-size:.95rem}
 .gloss.sub{margin:2px 0 4px;font-size:.88rem}
-.fb{font-size:.72rem;color:var(--paper);background:var(--ink);padding:0 6px;margin-right:6px;white-space:nowrap;text-shadow:none}
+.fb{font-size:.72rem;color:var(--paper);background:var(--solid);display:inline-flex;align-items:center;line-height:1.5;padding:0 6px;margin-right:6px;white-space:nowrap;text-shadow:none}
 .rows{display:grid;gap:0;margin-top:8px;border:solid transparent;border-width:3px 0 0;border-image:url(assets/ink-rule-ll1.webp) 6 0/3px 0 0 0/0 repeat}
-.card.v1 .rows{border-image-source:url(assets/ink-rule-ll2.webp)}.card.v2 .rows{border-image-source:url(assets/ink-rule-ll0.webp)}
-.row{display:grid;grid-template-columns:5.2em 1fr;gap:8px;padding:5px 0 6px;background:url(assets/ink-brule1-0.webp) repeat-x left bottom/1451px 3px}
-.row:nth-child(even){background-image:url(assets/ink-brule1-1.webp);background-position:-411px bottom}
-.card.v1 .row{background-position:-173px bottom}.card.v2 .row{background-position:-701px bottom}
-.row:last-child{background:none}
 .lang{font-size:.78rem}
 .lang b{font-variant:small-caps}
-.cells{display:flex;flex-direction:column;gap:4px;min-width:0;padding-left:10px;border:solid transparent;border-width:0 0 0 3px;border-image:url(assets/ink-side.webp) 0 6/0 0 0 3px/0 1px repeat}
-.cell{display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:0}
-.w{display:inline-flex;flex-wrap:wrap;gap:2px 6px;align-items:baseline}
-.w.hit{background:var(--ink);color:var(--paper);padding:0 4px;text-shadow:none}
-.w.hit .word.link{color:var(--paper)}
-.w.hit .badge{color:var(--paper);border-color:var(--paper)}
-.w.hit .g-m{background:var(--paper);color:var(--ink)}
-.w.hit .g-x{border-bottom-color:var(--paper)}
-.art{font-style:italic}
 .word{font-size:1.1rem;font-weight:700}
 .word.link{cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
 .word.link:hover,.word.link:focus-visible{text-decoration-style:solid}
 #back{margin-left:0;white-space:nowrap}
 /* 性は色でなく字形と罫で表す: m=黒地の四角 / f=丸枠 / n=二重枠 / —=枠なし */
-.badge{font-size:.7rem;font-weight:700;padding:0 6px;text-shadow:none}
-.g-m{background:var(--ink);color:var(--paper)}
-.g-f{border:1px solid var(--ink);border-radius:9px;font-style:italic}
-.g-n{border:3px double var(--ink)}
-.g-x{border-bottom:1px solid var(--ink)}
+.badge{display:inline-grid;place-items:center;min-width:1.6em;height:1.6em;padding:0 5px;font-size:.7rem;font-weight:700;line-height:1;text-shadow:none;white-space:nowrap}
+.g-m{color:var(--paper);background:var(--solid)}
+.g-f{font-style:italic;min-width:1.6em;padding:0;background:url(assets/ink-grain.webp) 11px 9px/384px 384px,radial-gradient(farthest-side,transparent calc(100% - 1.3px),var(--ink) calc(100% - 1.3px))}
+.g-n{border:2px solid transparent;border-image:url(assets/ink-btn-2.webp) 6/2px/0 repeat;padding:0 3px;height:1.8em}
+.g-x{background:url(assets/ink-brule1-0.webp) repeat-x left bottom/200px 3px}
 /* 近さはインクの太さと数: 同じ意味=太い棒 / 近い意味=中 / ゆるく関連=細い罫 */
-.sim{display:inline-flex;align-items:center;gap:4px;font-size:.72rem}
-.meter{display:inline-block;width:56px;height:9px;border-left:1px solid var(--ink);border-right:1px solid var(--ink);position:relative}
-.meter i{display:block;position:absolute;left:0;top:50%;transform:translateY(-50%);background:var(--ink)}
-.meter i.b-same{height:7px}.meter i.b-near{height:3px}.meter i.b-far{height:1px}.meter i.b-q{height:9px}
+.meter{display:inline-block;width:56px;height:9px;border:solid transparent;border-width:0 1px;border-image:url(assets/ink-side.webp) 0 6/0 1px/0 repeat;position:relative}
+/* 近さは特色インクの色刷り（黒の目盛り罫の中に、色版を multiply で重ねる）。
+   藍=同じ意味 / 朱赤=近い意味 / 緑青=ゆるく関連。色版は 1.5px・1px ずらして刷る（版ズレ）。
+   ベタ内は紙色の網点・ink-grain・ink-mottle で欠けとムラを出す */
+:root{--sp-same:#2b4b7e;--sp-near:#b9452c;--sp-far:#3f8573}
+.meter i{display:block;position:absolute;left:0;top:50%;transform:translate(1.5px,calc(-50% + 1px));mix-blend-mode:multiply;background-color:var(--sp);
+ background-image:radial-gradient(circle,transparent 0 .9px,rgba(230,217,180,.55) 1.2px) 0 0/2.4px 2.4px,url(assets/ink-grain.webp) 7px 3px/160px 160px,url(assets/ink-mottle.webp) 0 0/90px 104px}
+.meter i.b-same{height:7px;--sp:var(--sp-same)}.meter i.b-near{height:3px;--sp:var(--sp-near)}.meter i.b-far{height:2px;--sp:var(--sp-far)}.meter i.b-q{height:9px;background:var(--paper);mix-blend-mode:normal;transform:translateY(-50%)}
 .num{font-variant-numeric:tabular-nums;font-weight:700}
 .band.b-same{font-weight:900}.band.b-far{font-style:italic}
 .notice{border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat;padding:6px 10px;font-size:.8rem;margin:14px 0 0}
-.pl{font-size:.82rem}
-.unv{font-size:.68rem;font-style:italic;text-decoration:underline}
 .none{font-style:italic;font-size:.85rem}
 .matched{font-size:.82rem;margin-top:6px;font-style:italic}
 .empty{text-align:center;padding:40px 10px;border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat;margin-top:16px}
 .legend{font-size:.78rem;margin-top:16px;padding-top:8px;border:solid transparent;border-width:3px 0 0;border-image:url(assets/ink-rule-ll2.webp) 6 0/3px 0 0 0/0 repeat}
-@media (max-width:520px){.row{grid-template-columns:1fr;gap:0}.cells{padding-left:0;border:0;border-image:none}h1{font-size:1.3rem}.title{font-size:1.15rem}}
+.row{display:grid;grid-template-columns:1fr;gap:0;padding:6px 0 7px;background:url(assets/ink-brule1-0.webp) repeat-x left bottom/1451px 3px}
+.row:nth-child(even){background-image:url(assets/ink-brule1-1.webp);background-position:-411px bottom}
+.card.v1 .row{background-position:-173px bottom}.card.v2 .row{background-position:-701px bottom}
+.row:last-child{background:none}
+.row>.lang{white-space:nowrap;display:flex;align-items:center;min-height:30px;gap:.3em;line-height:1.4}
+.cells{display:flex;flex-direction:column;gap:6px;min-width:0}
+.cell{display:grid;grid-template-columns:max-content max-content 1fr;grid-template-areas:"w b p" "bar num unv" "note note note";gap:2px 10px;align-items:center;min-width:0;line-height:1.4}
+.cell>*{display:flex;align-items:center;gap:.3em;min-height:30px;min-width:0}
+.c-word{grid-area:w;white-space:nowrap}.c-badge{grid-area:b}.c-pl{grid-area:p;white-space:nowrap}.c-bar{grid-area:bar}.c-num{grid-area:num;white-space:nowrap;font-size:.72rem}.c-unv{grid-area:unv}.c-note{grid-area:note;font-size:.82rem;font-style:italic}
+.c-badge:empty,.c-pl:empty,.c-unv:empty{display:none}
+.c-word.hit{background:var(--solid);color:var(--paper);padding:0 4px;text-shadow:none}
+.c-word.hit .word.link{color:var(--paper)}
+.pl.hit b{background:var(--solid);color:var(--paper);padding:0 3px;text-shadow:none}
+.art{font-style:italic}
+.pl{font-size:.82rem;display:inline-flex;align-items:center;gap:.3em}
+.unv{font-size:.68rem;font-style:italic;text-decoration:underline;white-space:nowrap}
+.sim{display:inline-flex;align-items:center;font-size:.72rem;line-height:1}
+/* 幅 760px 以上: 1 語＝1 行の列そろえ。列幅はカード内の全言語・全語で共通（subgrid） */
+@media (min-width:760px){
+ .rows{grid-template-columns:7.2em max-content max-content max-content 64px max-content 1fr;column-gap:14px}
+ .row{grid-column:1/-1;grid-template-columns:subgrid;align-items:start}
+ .cells{grid-column:2/-1;display:grid;grid-template-columns:subgrid;gap:6px 14px;padding-left:12px;margin-left:-8px;border:solid transparent;border-width:0 0 0 3px;border-image:url(assets/ink-side.webp) 0 6/0 0 0 3px/0 1px repeat}
+ .cell{grid-column:1/-1;grid-template-columns:subgrid;grid-template-areas:"w b p bar num unv" "note note note note note note";gap:2px 14px;align-items:center}
+ .c-badge:empty,.c-pl:empty,.c-unv:empty{display:flex}
+ .cells > .none{grid-column:1/-1}
+}
+@media (max-width:520px){h1{font-size:1.3rem}.title{font-size:1.15rem}}
 </style>
 </head>
 <body>
 <header><h1>意味の辞典</h1><p>意味空間の「近さ」で、各言語の語を並べる ── 試作（名詞のみ・例データ）</p></header>
 <div class="bar">
-  <div class="search"><button id="back" type="button" disabled>← 戻る</button><input id="q" type="search" placeholder="どの言語の語でも（例: 喜び / joie / plaisir / braccia / agua / bank）" autocomplete="off" aria-label="検索"></div>
+  <div class="search"><button id="back" class="k2" type="button" disabled>← 戻る</button><input id="q" type="search" placeholder="どの言語の語でも（例: 喜び / joie / plaisir / braccia / agua / bank）" autocomplete="off" aria-label="検索"></div>
   <div class="views" id="views"><span>見る言語:</span></div>
 </div>
-<div class="fold" aria-hidden="true"></div>
 <main>
   <div class="notice" id="notice"></div>
   <div class="status" id="status"></div>
@@ -1350,7 +1368,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',
 let view='ja', query='';
 
 // 見る言語ボタン
-D.langs.forEach(l=>{const b=document.createElement('button');b.textContent=l.c;b.title=l.n;b.dataset.c=l.c;b.setAttribute('aria-pressed',l.c===view);
+D.langs.forEach(l=>{const b=document.createElement('button');b.textContent=l.c;b.title=l.n;b.dataset.c=l.c;b.className='k'+((l.c.charCodeAt(0)+l.c.charCodeAt(1))%3);b.setAttribute('aria-pressed',l.c===view);
  b.onclick=()=>{view=l.c;[...$('views').querySelectorAll('button')].forEach(x=>x.setAttribute('aria-pressed',x.dataset.c===view));render()};
  $('views').appendChild(b)});
 
@@ -1373,29 +1391,30 @@ function match(m,q){
   return {ok:hits.length>0,hits,qsim};
 }
 const score=(w,hit,qsim)=>hit?1:(qsim?w.sim*qsim:w.sim);
-function wordHtml(w,hit,sc){
-  const g=w.g?`<span class="badge g-${w.g}">${w.g}</span>`:'';
-  const [bl,bc]=hit?['検索語','b-q']:band(sc);
+function barHtml(sc,bc){return `<span class="sim"><span class="meter" title="仮の値"><i class="${bc}" style="width:${Math.round(sc*100)}%"></i></span></span>`}
+function cellHtml(w,c,hit,plhit,sc,bl,bc){
+  const g=LN[c].g?(w.g?`<span class="badge g-${w.g}">${w.g}</span>`:`<span class="badge g-x" title="性の区別なし">—</span>`):'';
   const unv=w.verified===false?'<span class="unv" title="未検証">?未検証</span>':'';
-  return `<span class="w${hit?' hit':''}">${w.art?`<span class="art">${esc(w.art)}${w.art.endsWith("'")?'':' '}</span>`:''}<span class="word link" role="link" tabindex="0" data-w="${esc(w.w)}" title="この語で検索">${esc(w.w)}</span>${g}${unv}
-   <span class="sim"><span class="meter" title="仮の値"><i class="${bc}" style="width:${Math.round(sc*100)}%"></i></span><span class="num">${sc.toFixed(2)}</span><span class="band ${bc}">${bl}</span></span></span>`;
-}
-function pluralHtml(w,c,hit){
-  if(!LN[c].g) return '';
-  if(w.pl===undefined) return `<span class="pl">複数形: 未調査</span>`;
-  if(w.pl===null) return `<span class="pl">複数形: なし</span>`;
-  const g=w.pl.g?`<span class="badge g-${w.pl.g}">${w.pl.g}</span>`:`<span class="badge g-x" title="複数では性の区別が出ない">—</span>`;
-  return `<span class="pl${hit?' hit':''}">複数: ${w.pl.art?esc(w.pl.art)+' ':''}<b>${esc(w.pl.w)}</b> ${g}</span>`;
+  let pl='';
+  if(LN[c].g){
+    if(w.pl===undefined) pl='<span class="pl">複数: 未調査</span>';
+    else if(w.pl===null) pl='<span class="pl">複数: なし</span>';
+    else{const pg=w.pl.g?`<span class="badge g-${w.pl.g}">${w.pl.g}</span>`:`<span class="badge g-x" title="複数では性の区別が出ない">—</span>`;
+      pl=`<span class="pl${plhit?' hit':''}">複数: ${w.pl.art?esc(w.pl.art)+' ':''}<b>${esc(w.pl.w)}</b> ${pg}</span>`}}
+  return `<span class="cell">
+   <span class="c-word${hit?' hit':''}">${w.art?`<span class="art">${esc(w.art)}${w.art.endsWith("'")?'':' '}</span>`:''}<span class="word link" role="link" tabindex="0" data-w="${esc(w.w)}" title="この語で検索">${esc(w.w)}</span></span>
+   <span class="c-badge">${g}</span><span class="c-pl">${pl}</span>
+   <span class="c-bar">${barHtml(sc,bc)}</span>
+   <span class="c-num"><span class="num">${sc.toFixed(2)}</span> <span class="band ${bc}">${bl}</span></span>
+   <span class="c-unv">${unv}</span>${w.note?`<span class="c-note">注: ${esc(w.note)}</span>`:''}</span>`;
 }
 function rowHtml(m,c,hits,qsim){
   const ws=m.words[c];
   let inner;
   if(ws===undefined) inner=`<span class="none">未収録</span>`;
   else if(ws.length===0) inner=`<span class="none">この意味にあたる語なし</span>`;
-  else inner=ws.map((w,i)=>{const h=hits.find(x=>x.c===c&&x.i===i);return {w,h,sc:score(w,h&&h.kind==='word',qsim)}})
-    .sort((a,b)=>b.sc-a.sc).map(({w,h,sc})=>{
-    const pl=pluralHtml(w,c,h&&h.kind==='plural');
-    return `<span class="cell">${wordHtml(w,h&&h.kind==='word',sc)} ${pl}${w.note?`<div class="pl">注: ${esc(w.note)}</div>`:''}</span>`}).join('');
+  else inner=ws.map((w,i)=>{const h=hits.find(x=>x.c===c&&x.i===i);const hw=h&&h.kind==='word';return {w,h,hw,sc:score(w,hw,qsim)}})
+    .sort((a,b)=>b.sc-a.sc).map(({w,h,hw,sc})=>{const [bl,bc]=hw?['検索語','b-q']:band(sc);return cellHtml(w,c,hw,h&&h.kind==='plural',sc,bl,bc)}).join('');
   return `<div class="row" data-lang="${c}"><div class="lang"><b>${c}</b> ${esc(LN[c].n)}</div><div class="cells">${inner}</div></div>`;
 }
 function titleHtml(m,qsim=0,hits=[]){
