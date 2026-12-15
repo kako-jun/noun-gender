@@ -4,6 +4,7 @@
 // 本物の data/words での検索は、このファイルの中に 8.3 をそのまま書いた参照の実装（検索キーを norm から作らず、元の文字列に
 // normalize() をかけて作る）と比べる（数は決め打ちしない）。
 // { todo } のテストは、実装が仕様（8.1・8.3）と違うところ。実装を直したら todo を外す。
+// PR 6（意味の表示）のテストは fs()（helpers.ts の fixtureSenseIndex()。31行・23 slug）も使う。期待値は PR 6 のテスト設計（D1〜D5・G2・G3・G11）から書いた。
 
 import { describe, it, test } from "node:test";
 import type { TestContext } from "node:test";
@@ -13,12 +14,14 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import {
   CARD_LANGS,
+  QUIZ_GENDERS,
   SEARCH_LANGS,
   browseTable,
   buildTable,
   createIndexLoader,
   langsFromParam,
   letterCountsTable,
+  parseGenderCode,
   queryLower,
   quizTable,
   rowTranslations,
@@ -27,12 +30,15 @@ import {
   statsTable,
   toCard,
   wordAtOffsetTable,
+  wordHref,
   wordRangeTable,
 } from "../../src/lib/index-table.ts";
 import type { IndexTable } from "../../src/lib/index-table.ts";
 import { normalize } from "../../src/lib/normalize.ts";
 import {
   COL_EN,
+  COL_GENDER,
+  COL_ID,
   COL_SLUG,
   COL_WORD,
   INDEX_GENDER_LANGS,
@@ -41,11 +47,13 @@ import {
   NORM_COLS,
 } from "../../src/lib/search-index.ts";
 import type { IndexFile, IndexNorm, IndexRow } from "../../src/lib/search-index.ts";
-import { serializeIndex } from "../lib/build-index.ts";
+import { checkWords, serializeIndex } from "../lib/build-index.ts";
 import {
   ROOT,
   fixtureExtraWords,
   fixtureIndex,
+  fixtureSenseIndex,
+  fixtureSenseWords,
   ids,
   indexOfWords,
   realIndex,
@@ -53,6 +61,7 @@ import {
   rng,
   sense,
   shuffled,
+  slugOf,
   tmpDir,
   tr,
   word,
@@ -68,6 +77,31 @@ let fixtureTable: IndexTable | undefined;
 function fx(): IndexTable {
   if (fixtureTable === undefined) fixtureTable = buildTable(fixtureIndex());
   return fixtureTable;
+}
+
+let senseTable: IndexTable | undefined;
+/** PR 6 の fixture の表（例の8語・fixtureExtraWords()・fixtureSenseWords()。31行・23 slug。1回だけ作る） */
+function fs(): IndexTable {
+  if (senseTable === undefined) senseTable = buildTable(fixtureSenseIndex());
+  return senseTable;
+}
+
+/** 訳を "言語 訳語 性" の文字列にする（複数形だけなら後ろに " pl"） */
+function tstr(ts: readonly { language: string; translation: string; gender: string | null; pluralOnly: boolean }[]): string[] {
+  return ts.map((t) => `${t.language} ${t.translation} ${t.gender}${t.pluralOnly ? " pl" : ""}`);
+}
+
+/** 呼んだ回数を数える乱数（mulberry32 の rng(seed) を包む） */
+function countingRng(seed: number): { rand: () => number; calls: () => number } {
+  const r = rng(seed);
+  let n = 0;
+  return {
+    rand: () => {
+      n++;
+      return r();
+    },
+    calls: () => n,
+  };
 }
 
 let realTable: IndexTable | undefined;
@@ -524,11 +558,174 @@ describe("searchTable（本物のデータ）", () => {
   });
 });
 
+// ---- PR 6: 意味の行・代表の印・見出し訳・mf と複数形（fs()。D3） ----
+
+/** 1枚目のカード */
+function first(table: IndexTable, query: string, langs: readonly string[]) {
+  const r = searchTable(table, query, langs, 50);
+  assert.ok(r.cards.length > 0, `${query} [${langs.join(",")}] で当たらない`);
+  return r.cards[0];
+}
+
+/** P3 oclock（意味1 form 無し、意味2 form o'clock。IT-19 と同じ語）の表 */
+function oclockTable(): IndexTable {
+  return buildTable(
+    indexOfWords([
+      word("oclock", {
+        senses: [sense(1, { tr: { fr: tr("heure", "f") } }), sense(2, { form: "o'clock", tr: { fr: tr("pile", "f") } })],
+      }),
+    ]),
+  );
+}
+
+describe("searchTable（PR 6 の fixture。意味の行と代表の印）", () => {
+  it("IT-84 見出し訳だけの意味（seal#2 の ja 印章）: ja を選べば当たり、訳は0個。ja を選ばなければ当たらない。lang が無いときは ja も探す", () => {
+    const r = searchTable(fs(), "印章", ["ja"], 50);
+    assert.deepEqual(ids(r.cards), ["seal#2"]);
+    assert.equal(r.total, 1);
+    const c = r.cards[0];
+    assert.equal(c.rep, false);
+    assert.deepEqual(c.translations, [], "訳が1つも出ない語の例（IT-20 の people から移した）");
+    assert.equal(c.ja, "印章");
+    assert.equal(c.zh, "");
+    for (const langs of [ALL, [], ["zh"]]) assert.deepEqual(find(fs(), "印章", langs), [], `[${langs.join(",")}]`);
+    assert.deepEqual(find(fs(), "印章", langsFromParam(null)), ["seal#2"]);
+  });
+
+  it("IT-85 mf の訳の行（model#2）: 訳に mf を出し、渡した言語の順。ja・zh の見出し訳でも当たる", () => {
+    const es = first(fs(), "modelo", ["es"]);
+    assert.equal(`${es.slug}#${es.id}`, "model#2");
+    assert.equal(es.rep, false);
+    assert.deepEqual(tstr(es.translations), ["es modelo mf"]);
+    assert.deepEqual(tstr(first(fs(), "modelo", ["pt", "es"]).translations), ["pt modelo mf", "es modelo mf"]);
+    const all = first(fs(), "modelo", ALL);
+    assert.equal(`${all.slug}#${all.id}`, "model#2");
+    assert.deepEqual(tstr(all.translations), ["fr mannequin m", "de Model n", "es modelo mf", "it modella f", "pt modelo mf", "ru модель f"]);
+    for (const [q, l] of [["モデル", "ja"], ["模特", "zh"]]) {
+      const c = first(fs(), q, [l]);
+      assert.equal(`${c.slug}#${c.id}`, "model#2", q);
+      assert.equal(c.ja, "モデル");
+      assert.equal(c.zh, "模特");
+    }
+  });
+
+  it("IT-86 英語の表記の当たりが先で代表の行: model（de の Model も完全一致）→ model#1、date → date#2（代表が id 2）", () => {
+    for (const [q, langs] of [["model", ALL], ["Model", ["de"]]] as const) {
+      const c = first(fs(), q, langs);
+      assert.equal(`${c.slug}#${c.id}`, "model#1", q);
+      assert.equal(c.rep, true, q);
+    }
+    const d = first(fs(), "date", ALL);
+    assert.equal(`${d.slug}#${d.id}`, "date#2");
+    assert.equal(d.rep, true);
+  });
+
+  it("IT-87 代表かどうか: 訳語・見出し訳で当たっても、その行が代表なら rep: true。代表でない行は rep: false", () => {
+    for (const [q, langs] of [["fecha", ALL], ["日付", ["ja"]]] as const) {
+      const c = first(fs(), q, langs);
+      assert.equal(`${c.slug}#${c.id}`, "date#2", q);
+      assert.equal(c.rep, true, q);
+    }
+    const datte = first(fs(), "datte", ALL);
+    assert.equal(`${datte.slug}#${datte.id}`, "date#1");
+    assert.equal(datte.rep, false);
+    assert.equal(datte.ja, "デーツ");
+    assert.equal(datte.zh, "");
+    assert.deepEqual(tstr(datte.translations), ["fr datte f", "de Dattel f", "es dátil m"]);
+    const dt = first(fs(), "デート", ["ja"]);
+    assert.equal(`${dt.slug}#${dt.id}`, "date#4");
+    assert.equal(dt.rep, false);
+    assert.deepEqual(find(fs(), "デー", ["ja"]), ["date#1"], "date#1 と date#4 は同じ組。索引で先の行（代表の date#2 には当たらない）");
+  });
+
+  it("IT-88 plan の例（fx() と fs() で同じ）: Turquie・トルコ・土耳其 → turkey#2、Spielfeld → pitch#3、China → china#1、porcelaine → china#2、pitch → pitch#2", () => {
+    const check = (table: IndexTable, q: string, langs: readonly string[], id: string, rep: boolean) => {
+      const c = first(table, q, langs);
+      assert.equal(`${c.slug}#${c.id}`, id, q);
+      assert.equal(c.rep, rep, `${q} の rep`);
+      return c;
+    };
+    for (const [name, table] of [["fx", fx()], ["fs", fs()]] as const) {
+      assert.equal(check(table, "Turquie", ["fr"], "turkey#2", false).ja, "トルコ", name);
+      check(table, "トルコ", ["ja"], "turkey#2", false);
+      assert.deepEqual(find(table, "トルコ", ALL), [], `${name}: ja を選ばなければ当たらない`);
+      check(table, "土耳其", ["zh"], "turkey#2", false);
+      check(table, "Spielfeld", ALL, "pitch#3", false);
+      check(table, "China", ALL, "china#1", true);
+      check(table, "porcelaine", ALL, "china#2", false);
+      check(table, "pitch", ALL, "pitch#2", true);
+    }
+    const oc = first(oclockTable(), "o'clock", []);
+    assert.equal(`${oc.slug}#${oc.id}`, "oclock#1");
+    assert.equal(oc.rep, true, "代表でない行の form だけで当たっても代表の行");
+  });
+
+  it("IT-89 複数形だけの訳（funeral の ru pl・fr f+pl）で当たり、その訳を出す", () => {
+    const ru = first(fs(), "похороны", ["ru"]);
+    assert.equal(`${ru.slug}#${ru.id}`, "funeral#1");
+    assert.deepEqual(tstr(ru.translations), ["ru похороны null pl"]);
+    const fr = first(fs(), "funérailles", ["fr"]);
+    assert.equal(`${fr.slug}#${fr.id}`, "funeral#1");
+    assert.deepEqual(tstr(fr.translations), ["fr funérailles f pl"]);
+  });
+
+  it("IT-90 一覧のカードは全部 rep: true。ja・zh は代表の行の見出し訳", () => {
+    const r = browseTable(fs());
+    assert.equal(r.cards.length, 23);
+    assert.equal(r.hasMore, false);
+    assert.ok(r.cards.every((c) => c.rep === true));
+    const labels: Record<string, [string, string]> = {
+      china: ["中国", "中国"],
+      date: ["日付", "日期"],
+      facade: ["ファサード", "外立面"],
+      seal: ["アザラシ", ""],
+      turkey: ["七面鳥", "火鸡"],
+    };
+    for (const c of r.cards) assert.deepEqual([c.ja, c.zh], labels[c.slug] ?? ["", ""], c.slug);
+  });
+});
+
+describe("wordHref（語ページへのリンク先。D3）", () => {
+  it("IT-91 代表なら /word/{slug}、ほかは /word/{slug}#s{id}（rep の引数に従う）", () => {
+    assert.equal(wordHref("bank", 1, true), "/word/bank");
+    assert.equal(wordHref("turkey", 2, false), "/word/turkey#s2");
+    assert.equal(wordHref("pitch", 2, true), "/word/pitch", "代表は id に関係なく # を付けない");
+    assert.equal(wordHref("ice_cream", 1, true), "/word/ice_cream");
+    assert.equal(wordHref("all-nighter", 3, false), "/word/all-nighter#s3");
+    assert.equal(wordHref("x", 1, false), "/word/x#s1");
+  });
+
+  it("IT-92 fs() の検索のカードの行き先は形が正しく、# は rep: false のときだけ、#s{id} の id はその語の意味の id", () => {
+    const senseIds = new Map<string, Set<number>>();
+    const all = [...examplesAsLoaded().map((l) => l.data), ...fixtureExtraWords(), ...fixtureSenseWords()] as {
+      en: string;
+      senses: { id: number }[];
+    }[];
+    for (const w of all) senseIds.set(slugOf(w.en), new Set(w.senses.map((s) => s.id)));
+    const re = /^\/word\/[a-z0-9]+(?:[-_][a-z0-9]+)*(?:#s[1-9][0-9]*)?$/;
+    let n = 0;
+    for (const q of ["a", "e", "d", "デ", "modelo", "印章"]) {
+      for (const langs of [ALL, SEARCH_LANGS]) {
+        for (const c of searchTable(fs(), q, langs, 1000).cards) {
+          n++;
+          const href = wordHref(c.slug, c.id, c.rep);
+          assert.match(href, re, href);
+          assert.equal(href.includes("#"), !c.rep, href);
+          const m = /#s(\d+)$/.exec(href);
+          if (m) assert.ok(senseIds.get(c.slug)?.has(Number(m[1])), `${href} の id が ${c.slug} の意味に無い`);
+        }
+      }
+    }
+    assert.ok(n > 30, `カードの数 ${n}`);
+  });
+});
+
 // ---- 検索ページの URL の lang ----
 
 describe("langsFromParam（検索ページの URL の lang。10章の 72.・73.）", () => {
-  it("IT-73 lang が無い（null）ときだけ全部の言語（SEARCH_LANGS の10言語）。`lang=`（\"\"）は言語なしで、英語の表記だけで当たる。ボタンの無い言語は捨てる", () => {
-    assert.deepEqual(SEARCH_LANGS, [...CARD_LANGS, "ja", "zh"]);
+  it("IT-73 lang が無い（null）ときだけ全部の言語（SEARCH_LANGS の10言語）。`lang=`（\"\"）は言語なし。SEARCH_LANGS に無い符号は捨て、SEARCH_LANGS の順に並べる（D4）", () => {
+    assert.deepEqual(SEARCH_LANGS, ["ar", "fr", "de", "hi", "it", "pt", "ru", "es", "ja", "zh"]);
+    assert.deepEqual(SEARCH_LANGS, [...CARD_LANGS, "ja", "zh"], "CARD_LANGS のあとに ja・zh");
     assert.deepEqual(langsFromParam(null), [...SEARCH_LANGS]);
     assert.deepEqual(langsFromParam(new URLSearchParams("q=bank").get("lang")), [...SEARCH_LANGS], "lang が無い");
     assert.deepEqual(langsFromParam(new URLSearchParams("q=bank&lang=").get("lang")), [], "lang= は空（全部の言語にしない）");
@@ -537,14 +734,31 @@ describe("langsFromParam（検索ページの URL の lang。10章の 72.・73.�
     assert.deepEqual(langsFromParam("-fr--de-"), ["fr", "de"], "空の言語は除く");
     assert.deepEqual(langsFromParam("fr-xx"), ["fr"], "ボタンの無い言語の符号は捨てる（URL に書き戻さない）");
     assert.deepEqual(langsFromParam(new URLSearchParams("lang=fr,xx").get("lang")), [], "区切りは - だけ（fr,xx は1つの知らない符号）");
-    assert.deepEqual(langsFromParam("zh-ja"), ["ja", "zh"], "ja・zh も残す（10章の 102.）");
+    assert.deepEqual(langsFromParam("ja-zh"), ["ja", "zh"]);
+    assert.deepEqual(langsFromParam("zh-ja"), ["ja", "zh"]);
+    assert.deepEqual(langsFromParam("zh-fr-ja"), ["fr", "ja", "zh"]);
+    assert.deepEqual(langsFromParam("ja-ja"), ["ja"]);
+    assert.deepEqual(langsFromParam("fr-xx-ja"), ["fr", "ja"]);
+    assert.deepEqual(langsFromParam("-ja--"), ["ja"]);
+    for (const p of ["JA", "en", "__proto__"]) assert.deepEqual(langsFromParam(p), [], p);
+    assert.deepEqual(langsFromParam(new URLSearchParams("lang=ja,zh").get("lang")), [], "ja,zh は1つの知らない符号");
     assert.deepEqual(langsFromParam("de-fr-de-es"), ["fr", "de", "es"], "SEARCH_LANGS の順に並べ、同じ言語は1つにする");
+    assert.deepEqual(langsFromParam([...SEARCH_LANGS].reverse().join("-")), [...SEARCH_LANGS]);
     const got = searchTable(fx(), "bank", langsFromParam(""), 50);
     assert.deepEqual(ids(got.cards), ["bank#1", "banker#1"], "de の Bank（bench）では当たらない");
     assert.ok(got.cards.every((c) => c.translations.length === 0), "カードに訳を出さない");
   });
 
-  it("IT-73b searchUrl は言語が空でも lang= を書き（全部の言語にしない）、langsFromParam で同じ言語に戻る", () => {
+  it("IT-73c langsFromParam が返す配列は毎回新しい（書き換えても SEARCH_LANGS・CARD_LANGS・次の結果は変わらない）", () => {
+    langsFromParam(null).push("xx");
+    langsFromParam("fr").push("xx");
+    assert.equal(SEARCH_LANGS.length, 10);
+    assert.deepEqual(langsFromParam(null), [...SEARCH_LANGS]);
+    assert.equal(langsFromParam(null).length, 10);
+    assert.equal(CARD_LANGS.length, 8);
+  });
+
+  it("IT-73b searchUrl は言語が空でも lang= を書き（全部の言語にしない）、langsFromParam で同じ言語に戻る（ja・zh も）", () => {
     const back = (url: string) => langsFromParam(new URL(url, "https://example.invalid").searchParams.get("lang"));
     assert.equal(searchUrl("bank", []), "/search?q=bank&lang=");
     assert.ok(new URL(searchUrl("bank", []), "https://example.invalid").searchParams.has("lang"), "lang がある");
@@ -554,6 +768,18 @@ describe("langsFromParam（検索ページの URL の lang。10章の 72.・73.�
     assert.deepEqual(back(searchUrl("bank", ["fr", "de"])), ["fr", "de"]);
     assert.deepEqual(back(searchUrl("bank", [...CARD_LANGS])), [...CARD_LANGS]);
     assert.equal(new URL(searchUrl("a&b=c", ["fr"]), "https://example.invalid").searchParams.get("q"), "a&b=c", "q はエスケープする");
+    assert.equal(searchUrl("x", ["ja", "zh"]), "/search?q=x&lang=ja-zh");
+    assert.deepEqual(back(searchUrl("x", ["ja", "zh"])), ["ja", "zh"]);
+    assert.equal(searchUrl("x", [...SEARCH_LANGS]), "/search?q=x&lang=ar-fr-de-hi-it-pt-ru-es-ja-zh");
+    assert.deepEqual(back(searchUrl("x", [...SEARCH_LANGS])), [...SEARCH_LANGS]);
+    assert.equal(searchUrl("x", ["zh", "fr"]), "/search?q=x&lang=zh-fr", "選んだ順のまま書く");
+    assert.deepEqual(back(searchUrl("x", ["zh", "fr"])), ["fr", "zh"]);
+  });
+
+  it("IT-73d lang が無いときの検索は ja・zh の見出し訳も探す（中国 → china#1、磁器 → china#2）。bank は今と同じ", () => {
+    assert.deepEqual(find(fx(), "中国", langsFromParam(null)), ["china#1"]);
+    assert.deepEqual(find(fx(), "磁器", langsFromParam(null)), ["china#2"], "PR 5 では0件");
+    assert.deepEqual(find(fx(), "bank", langsFromParam(null)), ["bank#1", "bench#1", "banker#1"]);
   });
 });
 
@@ -599,25 +825,103 @@ describe("rowTranslations・toCard", () => {
     assert.deepEqual(tl("black#1"), ["ru чёрный цвет m"]);
   });
 
-  it("IT-41 検索の順（渡した順）。重なり・性の無い言語は出さない", () => {
-    const tl = (s: string, langs: string[]) => rowTranslations(rowOf(s), langs).map((t) => `${t.language} ${t.translation} ${t.gender}`);
-    assert.deepEqual(tl("bank#1", ["es", "fr"]), ["es banco m", "fr banque f"]);
-    assert.deepEqual(tl("china#2", ALL), ["fr porcelaine f", "de Porzellan n", "es porcelana f", "it porcellana f", "ru фарфор m"]);
-    assert.deepEqual(tl("bank#1", ["es", "es", "ja", "xx"]), ["es banco m"]);
+  it("IT-41 検索の順（渡した順）。重なりは1回。ja・zh・知らない言語は訳に入らない。pluralOnly も持つ", () => {
+    assert.deepEqual(tstr(rowTranslations(rowOf("bank#1"), ["es", "fr"])), ["es banco m", "fr banque f"]);
+    const china2 = rowTranslations(rowOf("china#2"), ALL);
+    assert.deepEqual(tstr(china2), ["fr porcelaine f", "de Porzellan n", "es porcelana f", "it porcellana f", "ru фарфор m"]);
+    assert.ok(china2.every((t) => t.pluralOnly === false), "どれも pluralOnly: false");
+    assert.deepEqual(rowTranslations(rowOf("bank#1"), ["es", "es", "ja", "zh", "xx"]), [
+      { language: "es", translation: "banco", gender: "m", pluralOnly: false },
+    ], "ja・zh は訳に入らない");
   });
 
-  it("IT-41 toCard は slug・意味の id・行の英語の表記・訳", () => {
+  it("IT-41b toCard は slug・意味の id・rep（引数のまま）・行の英語の表記・ja・zh・訳。ja・zh は langs に関係なく行の列 19・20（G3）", () => {
     assert.deepEqual(toCard(rowOf("turkey#2"), ["fr"], false), {
       slug: "turkey",
       id: 2,
-      rep: false,
       en: "Turkey",
+      rep: false,
       ja: "トルコ",
       zh: "土耳其",
       translations: [{ language: "fr", translation: "Turquie", gender: "f", pluralOnly: false }],
     });
+    const bank = toCard(rowOf("bank#1"), [], true);
+    assert.equal(bank.rep, true);
+    assert.equal(bank.ja, "");
+    assert.equal(bank.zh, "");
+    assert.deepEqual(bank.translations, []);
+    assert.equal(toCard(rowOf("turkey#2"), [], false).ja, "トルコ", "langs に ja が無くても入る");
     const viaSearch = searchTable(fx(), "bank", ["es", "fr"], 1).cards[0];
     assert.deepEqual(viaSearch.translations.map((t) => t.language), ["es", "fr"], "検索のカードは渡した言語の順");
+  });
+
+  it("IT-83 手で書いた行: mf・+pl・pl も出し、訳語が空・符号が空・知らない符号の言語は出さない（D2）", () => {
+    const r1 = row("hand", 1, "hand", {
+      fr: ["a", "mf"],
+      de: ["b", "n+pl"],
+      es: ["c", "f+pl"],
+      it: ["d", "m+pl"],
+      pt: ["e", "mf+pl"],
+      ru: ["f", "pl"],
+      ar: ["g", "m"],
+      hi: ["", ""],
+    });
+    assert.deepEqual(tstr(rowTranslations(r1, INDEX_GENDER_LANGS)), [
+      "fr a mf",
+      "de b n pl",
+      "es c f pl",
+      "it d m pl",
+      "pt e mf pl",
+      "ru f null pl",
+      "ar g m",
+    ], "hi は訳語が空で出ない（7個）");
+    const r2 = row("hand", 2, "hand", { fr: ["h", "f"], de: ["i", "n"], es: ["", "m"], it: ["j", ""], pt: ["k", "x"] });
+    assert.deepEqual(tstr(rowTranslations(r2, INDEX_GENDER_LANGS)), ["fr h f", "de i n"], "es は訳語が空、it は符号が空、pt は知らない符号");
+  });
+});
+
+// ---- 性の符号（parseGenderCode。D1・G2） ----
+
+describe("parseGenderCode", () => {
+  it("IT-80 10個の符号を性と複数形だけに分ける（\"\" は null）", () => {
+    assert.deepEqual(parseGenderCode("m"), { gender: "m", pluralOnly: false });
+    assert.deepEqual(parseGenderCode("f"), { gender: "f", pluralOnly: false });
+    assert.deepEqual(parseGenderCode("n"), { gender: "n", pluralOnly: false });
+    assert.deepEqual(parseGenderCode("mf"), { gender: "mf", pluralOnly: false });
+    assert.deepEqual(parseGenderCode("m+pl"), { gender: "m", pluralOnly: true });
+    assert.deepEqual(parseGenderCode("f+pl"), { gender: "f", pluralOnly: true });
+    assert.deepEqual(parseGenderCode("n+pl"), { gender: "n", pluralOnly: true });
+    assert.deepEqual(parseGenderCode("mf+pl"), { gender: "mf", pluralOnly: true });
+    assert.deepEqual(parseGenderCode("pl"), { gender: null, pluralOnly: true });
+    assert.equal(parseGenderCode(""), null);
+  });
+
+  it("IT-81 知らない符号は null。文字列でない値（数・null・undefined）も投げずに null（G2）", () => {
+    for (const c of ["x", "M", "+pl", "pl+pl", "m+pl+pl", " m", "m ", "mf+", "fm", "nm", "PL"]) {
+      assert.equal(parseGenderCode(c), null, JSON.stringify(c));
+    }
+    for (const v of [0, 1, null, undefined]) {
+      let got: unknown = "投げた";
+      try {
+        got = parseGenderCode(v as unknown as string);
+      } catch {
+        // got は "投げた" のまま
+      }
+      assert.equal(got, null, `${String(v)} は投げずに null`);
+    }
+  });
+
+  it("IT-82 本物の索引の性の欄に出る値（\"\" を除く）は全部 null 以外になる", (t) => {
+    const seen = new Set<string>();
+    for (const r of real().rows) {
+      for (const l of INDEX_GENDER_LANGS) {
+        const code = r[COL_GENDER[l]] as string;
+        if (code === "") continue;
+        seen.add(code);
+        assert.notEqual(parseGenderCode(code), null, `${r[COL_SLUG]}#${r[COL_ID]} ${l} ${code}`);
+      }
+    }
+    t.diagnostic(`本物の索引の性の符号: ${[...seen].sort().join(" ")}`);
   });
 });
 
@@ -759,7 +1063,7 @@ describe("quizTable", () => {
     assert.deepEqual(a, b);
   });
 
-  it("IT-61 各問の形: 代表の行の英語の表記と訳、正解は m・f・n、選択肢は fr の性 m・f（この順）、id は 1 から", () => {
+  it("IT-61 各問の形: 代表の行の英語の表記と訳、選択肢は QUIZ_GENDERS[言語]（順序まで）、正解は選択肢にある、id は 1 から", () => {
     const t = fx();
     for (let seed = 1; seed <= 20; seed++) {
       const qs = quizTable(t, ["fr"], 10, rng(seed));
@@ -767,8 +1071,10 @@ describe("quizTable", () => {
       qs.forEach((q, n) => {
         assert.equal(q.id, n + 1);
         assert.equal(q.language, "fr");
-        assert.ok(["m", "f"].includes(q.correctGender));
+        assert.deepEqual(q.options, [...QUIZ_GENDERS[q.language]], "選択肢は QUIZ_GENDERS の順（並べ替えない）");
         assert.deepEqual(q.options, ["m", "f"], "fr の選択肢は m・f（n は入らない。10章の 103.）");
+        assert.ok(!(q.options as string[]).includes("n"), "fr の問題に n が無い");
+        assert.ok(q.options.includes(q.correctGender), "正解は選択肢にある");
         const rep = t.repRows.map((i) => t.rows[i]).find((r) => r[COL_EN] === q.english) as IndexRow;
         assert.ok(rep !== undefined, q.english);
         assert.equal(q.translation, rep[COL_WORD.fr]);
@@ -836,6 +1142,134 @@ describe("quizTable", () => {
       t.repRows.filter((i) => ["m", "f", "n"].includes(t.rows[i][COL_WORD[l] + 1] as string)).length;
     for (const l of INDEX_GENDER_LANGS) assert.equal(n(l), mfn(l), l);
     assert.equal(n("de"), total - pl("de") - t.repRows.filter((i) => t.rows[i][COL_WORD.de] === "").length);
+  });
+});
+
+describe("quizTable（PR 6: 選択肢・slug・本物のデータ。D5・G11）", () => {
+  it("IT-93 QUIZ_GENDERS は word.schema.json の各言語の性の enum から mf を除いたもの（並びもそのまま）。キーは性のある8言語", () => {
+    const schema = JSON.parse(readFileSync(join(ROOT, "data", "schema", "word.schema.json"), "utf8")) as {
+      $defs: Record<string, { properties?: Record<string, { enum?: string[] }> }> & {
+        sense: { properties: { tr: { properties: Record<string, { $ref?: string }> } } };
+      };
+    };
+    const trProps = schema.$defs.sense.properties.tr.properties;
+    assert.deepEqual(Object.keys(QUIZ_GENDERS).sort(), [...INDEX_GENDER_LANGS].sort(), "ja・zh は無い");
+    for (const l of INDEX_GENDER_LANGS) {
+      const ref = trProps[l]?.$ref;
+      assert.ok(typeof ref === "string" && ref.startsWith("#/$defs/"), `${l} の $ref`);
+      const def = schema.$defs[ref.slice("#/$defs/".length)];
+      const genders = (def.properties?.gender?.enum ?? []).filter((g) => g !== "mf");
+      assert.deepEqual([...QUIZ_GENDERS[l]], genders, l);
+    }
+    assert.deepEqual([...QUIZ_GENDERS.fr], ["m", "f"]);
+    assert.deepEqual([...QUIZ_GENDERS.de], ["m", "f", "n"]);
+  });
+
+  it("IT-94 de の選択肢は m・f・n。fr と de の混ざった問題では言語ごとに選択肢が変わる", () => {
+    const de = quizTable(fx(), ["de"], 1000, rng(1));
+    assert.equal(de.length, 11);
+    for (const q of de) assert.deepEqual(q.options, ["m", "f", "n"], q.english);
+    const mixed = quizTable(fx(), ["fr", "de"], 1000, rng(2));
+    assert.ok(mixed.some((q) => q.language === "fr") && mixed.some((q) => q.language === "de"));
+    for (const q of mixed) assert.deepEqual(q.options, q.language === "de" ? ["m", "f", "n"] : ["m", "f"], `${q.english} ${q.language}`);
+  });
+
+  it("IT-95 選択肢に乱数を使わない: 乱数を呼ぶのは並べ替えの 候補の数 - 1 回だけ。同じ種なら PR 5 と同じ語が同じ順に出る", () => {
+    const fr = countingRng(95);
+    quizTable(fx(), ["fr"], 10, fr.rand);
+    assert.equal(fr.calls(), 15, "候補 16 の Fisher–Yates だけ（PR 5 は 35 回）");
+    const de = countingRng(95);
+    quizTable(fx(), ["de"], 10, de.rand);
+    assert.equal(de.calls(), 10, "候補 11");
+    // PR 5 と同じ問題の選び方: 候補（代表の行の順。IT-64 の 0.999999 の並び）を同じ種で Fisher–Yates したものの先頭
+    const base = quizTable(fx(), ["fr"], 1000, () => 0.999999).map((q) => q.english);
+    assert.deepEqual(base.slice(0, 10), ["America", "annoyance", "bank", "banker", "bench", "China", "façade", "fir", "ice-cream", "ice2"]);
+    for (let seed = 1; seed <= 10; seed++) {
+      assert.deepEqual(
+        quizTable(fx(), ["fr"], 10, rng(seed)).map((q) => q.english),
+        shuffled(base, rng(seed)).slice(0, 10),
+        `seed ${seed}`,
+      );
+    }
+  });
+
+  it("IT-96 options は問題ごとに別の配列（1問の配列を書き換えても、ほかの問題と QUIZ_GENDERS は変わらない）", () => {
+    const qs = quizTable(fx(), ["fr"], 10, rng(96));
+    (qs[0].options as string[]).push("x");
+    assert.deepEqual(qs[1].options, ["m", "f"]);
+    assert.deepEqual([...QUIZ_GENDERS.fr], ["m", "f"]);
+    assert.notEqual(qs[1].options, QUIZ_GENDERS.fr, "QUIZ_GENDERS の配列そのものを渡さない");
+  });
+
+  it("IT-97 その言語で使えない性の符号（fr の n）を持つ行は候補にしない（正解がいつも選択肢にある。G11）", () => {
+    const bad = row("bad", 1, "bad", { fr: ["x", "n"] });
+    const good = row("good", 1, "good", { fr: ["y", "m"] });
+    const table = buildTable({ version: INDEX_VERSION, langs: [...INDEX_LANGS], rows: [bad, good], norm: [0, 0] });
+    const qs = quizTable(table, ["fr"], 10, rng(97));
+    assert.deepEqual(qs.map((q) => q.english), ["good"]);
+    for (const q of qs) assert.ok(q.options.includes(q.correctGender));
+  });
+
+  it("IT-98 slug・senseId は代表の行の列 0・1（pitch は senseId 2、ice cream の slug は ice_cream）", () => {
+    const t = fx();
+    const qs = quizTable(t, ["fr"], 1000, rng(98));
+    assert.equal(qs.length, 16);
+    for (const q of qs) {
+      const r = t.repRows.map((i) => t.rows[i]).find((x) => x[COL_EN] === q.english) as IndexRow;
+      assert.equal(q.slug, r[COL_SLUG], q.english);
+      assert.equal(q.senseId, r[COL_ID], q.english);
+      assert.equal(wordHref(q.slug, q.senseId, true), `/word/${q.slug}`);
+    }
+    const by = (en: string) => qs.find((q) => q.english === en);
+    assert.equal(by("pitch")?.slug, "pitch");
+    assert.equal(by("pitch")?.senseId, 2);
+    assert.equal(by("ice cream")?.slug, "ice_cream");
+    assert.equal(by("America")?.slug, "america");
+  });
+
+  it("IT-99 本物のデータ: 一覧の全部のカードの訳の数は行の8言語の空でない訳語の数。複数形だけの訳の数は語ファイルの代表の意味の plural_only の数", (t) => {
+    const table = real();
+    const cards = browseTable(table, { limit: table.repRows.length }).cards;
+    assert.equal(cards.length, table.repRows.length);
+    const pl: Record<string, number> = {};
+    cards.forEach((c, k) => {
+      const r = table.rows[table.repRows[k]];
+      assert.equal(`${c.slug}#${c.id}`, `${r[COL_SLUG]}#${r[COL_ID]}`);
+      const nonEmpty = CARD_LANGS.filter((l) => r[COL_WORD[l]] !== "").length;
+      assert.equal(c.translations.length, nonEmpty, c.slug);
+      for (const x of c.translations) {
+        if (!x.pluralOnly) continue;
+        pl[x.language] = (pl[x.language] ?? 0) + 1;
+        if (x.language === "de" || x.language === "ru") assert.equal(x.gender, null, `${c.slug} ${x.language}`);
+      }
+    });
+    const want: Record<string, number> = {};
+    for (const w of realWordsLoaded()) {
+      const d = w.data as { rep: number; senses: { id: number; tr: Record<string, { plural_only?: boolean }> }[] };
+      const rs = d.senses.find((s) => s.id === d.rep);
+      for (const l of CARD_LANGS) if (rs?.tr[l]?.plural_only === true) want[l] = (want[l] ?? 0) + 1;
+    }
+    assert.deepEqual(pl, want);
+    const counts = new Map<number, number>();
+    for (const c of cards) counts.set(c.translations.length, (counts.get(c.translations.length) ?? 0) + 1);
+    t.diagnostic(`訳の数ごとのカードの数: ${JSON.stringify(Object.fromEntries(counts))}、複数形だけの訳: ${JSON.stringify(pl)}`);
+  });
+
+  it("IT-99b 本物のデータ: 全部の候補でクイズを作っても、fr の選択肢は m・f で正解は m か f。de・ru は m・f・n", () => {
+    const table = real();
+    for (const l of INDEX_GENDER_LANGS) {
+      const qs = quizTable(table, [l], Infinity, rng(99));
+      const mfn = table.repRows.filter((i) => ["m", "f", "n"].includes(table.rows[i][COL_GENDER[l]] as string)).length;
+      assert.equal(qs.length, mfn, `${l} の候補の数`);
+      for (const q of qs) {
+        assert.deepEqual(q.options, [...QUIZ_GENDERS[l]], `${l} ${q.english}`);
+        assert.ok(q.options.includes(q.correctGender), `${l} ${q.english}`);
+      }
+    }
+    for (const q of quizTable(table, ["fr"], Infinity, rng(1))) {
+      assert.deepEqual(q.options, ["m", "f"]);
+      assert.ok(q.correctGender === "m" || q.correctGender === "f");
+    }
   });
 });
 
@@ -1054,6 +1488,18 @@ describe("search.ts の配線（写しで試す）", () => {
   });
 });
 
+describe("search.ts の配線（PR 6）", () => {
+  it("IT-W5 search.ts の写しが wordHref・SEARCH_LANGS を出し、index-table.ts のものと同じ。'@/' の import は @/generated/ と @/lib/ だけ（G15）", async (t) => {
+    const m = (await loadSearchCopy(t)) as SearchModule & { wordHref?: unknown; SEARCH_LANGS?: unknown };
+    assert.equal(m.wordHref, wordHref);
+    assert.equal(m.SEARCH_LANGS, SEARCH_LANGS);
+    const code = readFileSync(join(ROOT, "src", "lib", "search.ts"), "utf8");
+    const specs = [...code.matchAll(/\bfrom\s+(['"])(@\/[^'"]+)\1/g)].map((x) => x[2]);
+    assert.ok(specs.length > 0);
+    for (const sp of specs) assert.ok(sp.startsWith("@/generated/") || sp.startsWith("@/lib/"), sp);
+  });
+});
+
 test("fixture の索引は 24行・20 slug（テストの前提）", () => {
   const idx = fixtureIndex();
   assert.equal(idx.rows.length, 24);
@@ -1064,6 +1510,22 @@ test("fixture の索引は 24行・20 slug（テストの前提）", () => {
       "america#1", "annoyance#1", "anus#1", "artist#1", "bank#1", "banker#1", "bench#1", "black#1", "china#1", "china#2", "facade#1",
       "fir#1", "funeral#1", "ice-cream#1", "ice2#1", "ice_cream#1", "icebox#1", "people#1", "pitch#2", "pitch#1", "pitch#3",
       "turkey#1", "turkey#2", "year#1",
+    ],
+  );
+});
+
+test("PR 6 の fixture の索引は 31行・23 slug で、行の順序は設計のとおり。checkWords() の問題が0（テストの前提）", () => {
+  const ws = [...examplesAsLoaded(), ...fixtureExtraWords().map((w) => loaded(w)), ...fixtureSenseWords().map((w) => loaded(w))];
+  assert.deepEqual(checkWords(ws).problems, []);
+  const idx = fixtureSenseIndex();
+  assert.equal(idx.rows.length, 31);
+  assert.equal(new Set(idx.rows.map((r) => r[COL_SLUG])).size, 23);
+  assert.deepEqual(
+    ids(idx.rows.map((r) => ({ slug: r[COL_SLUG], id: r[1] }))),
+    [
+      "america#1", "annoyance#1", "anus#1", "artist#1", "bank#1", "banker#1", "bench#1", "black#1", "china#1", "china#2",
+      "date#2", "date#1", "date#4", "facade#1", "fir#1", "funeral#1", "ice-cream#1", "ice2#1", "ice_cream#1", "icebox#1",
+      "model#1", "model#2", "people#1", "pitch#2", "pitch#1", "pitch#3", "seal#1", "seal#2", "turkey#1", "turkey#2", "year#1",
     ],
   );
 });
