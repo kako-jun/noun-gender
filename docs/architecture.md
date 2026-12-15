@@ -35,7 +35,7 @@
 - **検査**: `scripts/validate.py`（語ファイルの検査）・`scripts/fmt.py`（正規形への書き直し）。PR では GitHub Actions（`.github/workflows/data.yml`）が動かす。
 - **検索索引**（PR 4 から）: `npm run build` の前に prebuild の `scripts/build-data.ts`（Node 22.18 以上。npm の依存なし）が、語ファイルから `public/data/index.{hash}.json` と、その名前を持つ `src/generated/data-manifest.ts` を作る。どちらも git に入れない。形は data-model.md 8章。schema から作る型は `src/types/word.ts`（`scripts/gen-types.ts`）。
 - **アプリが読むデータ**（PR 5 から）: ブラウザは検索索引を読み（data-model.md 8.3）、語ページはビルドのときに語ファイルから作る。語ファイルを直すと、次のビルドでアプリに届く。ビルドの時間と大きさは data-model.md 8.4。
-- **CI**: `.github/workflows/app.yml` が `npm ci`・`build-data`・`typecheck`・`lint`・`npm run build`・`opennextjs-cloudflare build` を動かし、デプロイするファイルの数と Worker（`handler.mjs`）の大きさを出す（デプロイはしない）。
+- **CI**: `.github/workflows/app.yml` が `npm ci`・`build-data`・`typecheck`・`lint`・`npm run build`・`npm run check-built-html`（`scripts/check-built-html.ts`。静的な HTML の検査）・`opennextjs-cloudflare build` を動かし、デプロイするファイルの数と Worker（`handler.mjs`）の大きさを出す（デプロイはしない）。
 - **意味の表示**（PR 6 から）: 語ページは全部の意味・意味の候補を出し（`src/lib/word-view.ts`）、検索・一覧・クイズの結果から語ページへリンクする（`wordHref()`）。索引の形は変えていない。
 - **今後の流れ**（data-model.md 9章）: デプロイと D1・KV を外すかどうかは PR 7 で決める。見た目の作り込みは #9、データの穴埋めは #10。
 

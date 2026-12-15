@@ -42,6 +42,7 @@ npm run dev        # 開発サーバー起動（前に predev で検索索引を
 npm run lint       # Lint（next lint）
 npm run typecheck  # 型チェック（tsc --noEmit。前に pretypecheck で検索索引と manifest を作る）
 npm run build      # 本番ビルド（前に prebuild で scripts/build-data.ts が検索索引を作る。語ページ 4,592 を静的に作る）
+npm run check-built-html # next build が作った静的な HTML を調べる（文言のキーがそのまま出ていない・語ページの意味の場所と★）
 npm run preview    # Cloudflare Worker を手元で動かす（opennextjs-cloudflare build と wrangler dev）
 npm run build-data # 語ファイルから検索索引だけを作る（public/data/・src/generated/。git に入れない）
 npm run gen-types  # schema から TS の型 src/types/word.ts を作り直す
@@ -75,6 +76,7 @@ scripts/
 ├── migrate_from_csv.py # 旧 CSV から data/words/ を作った1回だけの移行（記録として残す）
 ├── build-data.ts    # 語ファイルから検索索引を作る（npm run build の prebuild。部品は lib/build-index.ts・lib/build-files.ts）
 ├── gen-types.ts     # schema から TS の型 src/types/word.ts を作る（--check で比べるだけ）
+├── check-built-html.ts # next build のあとに静的な HTML を調べる（CI の app.yml）
 ├── lib/             # Node のスクリプトの部品
 ├── tests/           # スクリプトのテスト（Python の unittest と Node の *.test.ts）
 ├── sync_to_d1.py    # 使えない: 旧 CSV → D1 の同期（旧 CSV は PR 3 で消した。PR 7 まで残す）
@@ -111,7 +113,7 @@ PYTHONDONTWRITEBYTECODE=1 uv run --with jsonschema==4.26.0 python3 -m unittest d
 
 PR では GitHub Actions（`.github/workflows/data.yml`）が、テスト・例の検査・語ファイルの整形の確認と、`--base` 付きの語ファイルの検査（E・W と D01〜D04。`data/words/` が無くても動かし、消えた語ファイルは D04 で落ちる）を動かす。Node（`.node-version` の 22）では、型の確認（`gen-types.ts --check`）・Node のテスト・検索索引のビルドを動かす（`npm ci` はしない）。CI は Python 3.13・jsonschema 4.26.0 に固定している（NFC と W04 は Python の版、`invalid/expected.tsv` は jsonschema の版で変わりうる）。リポジトリの根の `.python-version`（`3.13`）で手元の `uv run` も Python 3.13 になるので、上のコマンドのままで CI と同じ版で動く（jsonschema はコマンドの `--with jsonschema==4.26.0` で固定する）。
 
-アプリは `.github/workflows/app.yml` が `npm ci`・`build-data`・`typecheck`・`lint`・`build`・`opennextjs-cloudflare build` を動かし、デプロイするファイルの数と Worker の大きさを出す（デプロイはしない）。
+アプリは `.github/workflows/app.yml` が `npm ci`・`build-data`・`typecheck`・`lint`・`build`・`check-built-html`・`opennextjs-cloudflare build` を動かし、デプロイするファイルの数と Worker の大きさを出す（デプロイはしない）。
 
 Python の実行は常に `uv run python3` を使う。
 
