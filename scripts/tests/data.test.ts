@@ -346,7 +346,7 @@ type RawWord = {
   rep: number;
   senses: { id: number; tr: Record<string, { word?: string; plural_only?: boolean; status?: string }> }[];
   draft_senses: string[];
-  retired: unknown[];
+  retired: { id: number; merged_into?: number }[];
 };
 
 /** 本物の索引の slug ごとの代表の行（slug の最初の行） */
@@ -365,6 +365,7 @@ describe("word-view.ts（本物のデータ）", () => {
     let draft = 0;
     let marks = 0;
     let legacyWords = 0;
+    let anchorWords = 0;
     for (const lw of words) {
       const raw = lw.data as RawWord;
       const x = lw.data as Word;
@@ -375,7 +376,27 @@ describe("word-view.ts（本物のデータ）", () => {
       const row = reps.get(slug);
       assert.ok(row !== undefined, `${slug} の代表の行`);
       assert.deepEqual(senseTranslations(repSense(x)), rowTranslations(row, CARD_LANGS), slug);
-      assert.deepEqual(retiredAnchors(x), { top: [], into: {} }, slug);
+      // 消した意味の場所: 今のデータに消した意味が無くても、あとで retired に記録しても通る形で（N4。数は決め打ちしない）
+      const anchors = retiredAnchors(x);
+      const live = new Set(raw.senses.map((y) => y.id));
+      const placed = [...anchors.top, ...Object.values(anchors.into).flat()];
+      assert.equal(new Set(placed).size, placed.length, `${slug}: 消した意味の id が2回出る`);
+      assert.deepEqual(
+        [...placed].sort((a, b) => a - b),
+        [...new Set(raw.retired.map((r) => r.id).filter((id) => !live.has(id)))].sort((a, b) => a - b),
+        `${slug}: 場所を作る id = retired のうち今の意味に無い id`,
+      );
+      assert.deepEqual(anchors.top, [...anchors.top].sort((a, b) => a - b), `${slug}: top は id の順`);
+      for (const id of anchors.top) {
+        const m = raw.retired.find((r) => r.id === id)?.merged_into;
+        assert.ok(m === undefined || !live.has(m), `${slug}: s${id} はまとめ先 ${m} があるのに一覧の先頭`);
+      }
+      for (const [k, ids] of Object.entries(anchors.into)) {
+        assert.ok(live.has(Number(k)), `${slug}: into のキー ${k} は今の意味の id`);
+        assert.deepEqual(ids, [...ids].sort((a, b) => a - b), `${slug}: into[${k}] は id の順`);
+        for (const id of ids) assert.equal(raw.retired.find((r) => r.id === id)?.merged_into, Number(k), `${slug}: s${id} のまとめ先`);
+      }
+      if (placed.length > 0) anchorWords++;
       if (showRepMark(x)) marks++;
       if (hasLegacy(x)) legacyWords++;
       // 別の数え方
@@ -385,7 +406,7 @@ describe("word-view.ts（本物のデータ）", () => {
     }
     assert.equal(marks, multi, "★の出る語 = 意味が2つ以上の語");
     assert.equal(legacyWords, legacy, "注記の出る語 = legacy の訳がある語");
-    t.diagnostic(`語 ${words.length}、意味が2つ以上 ${multi}、legacy がある語 ${legacy}、draft_senses がある語 ${draft}`);
+    t.diagnostic(`語 ${words.length}、意味が2つ以上 ${multi}、legacy がある語 ${legacy}、draft_senses がある語 ${draft}、消した意味の場所がある語 ${anchorWords}`);
   });
 
   it("DA-11 全部の語の wordMetadata: keywords の数は 2 + 2 × 代表の意味の8言語の訳の数。代表の意味の複数形だけの訳語も keywords にある", (t) => {

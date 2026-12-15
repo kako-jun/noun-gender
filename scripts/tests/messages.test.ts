@@ -62,31 +62,60 @@ test("MS-02 全部の値が空でない文字列で、{name} の差し込みの�
   t.diagnostic(`差し込みのあるキー: ${withVars.join(" ")}`);
 });
 
-test("MS-03 src の文字列で書いた t('…') のキーが全部 en.json にある（${ を含む t(`…`) は置かない）", (t) => {
-  const en = messages("en");
-  let n = 0;
-  for (const f of srcFiles()) {
-    for (const key of callKeys(stripComments(readFileSync(f, "utf8")), "t")) {
-      n++;
-      assert.ok(!key.includes("${"), `${rel(f)} の t(\`${key}\`) は差し込みのあるキー`);
-      assert.ok(en.has(key), `${rel(f)} の t('${key}') が en.json に無い`);
-    }
+/** src の全部のファイルの、文字列で書いた t('…')・tr('…') のキー（ファイルごと） */
+function literalKeys(fn: "t" | "tr"): { file: string; key: string }[] {
+  return srcFiles().flatMap((f) => callKeys(stripComments(readFileSync(f, "utf8")), fn).map((key) => ({ file: rel(f), key })));
+}
+
+/** キーが11言語の全部にあることを確かめる（MS-01 で集まりが同じことも確かめるが、ここでも言語ごとに見る） */
+function assertInAllLocales(uses: { file: string; key: string }[], fn: string) {
+  const all = LOCALES.map((l) => [l, messages(l)] as const);
+  for (const { file, key } of uses) {
+    assert.ok(!key.includes("${"), `${file} の ${fn}(\`${key}\`) は差し込みのあるキー`);
+    for (const [l, m] of all) assert.ok(m.has(key), `${file} の ${fn}('${key}') が ${l}.json に無い`);
   }
-  // 拾えていないことを見落とさないための下限（静的な HTML に出る文言は tr() に移したので、t() は 40 ほど）
-  assert.ok(n > 30, `拾った t() の数 ${n}`);
-  t.diagnostic(`t() ${n}`);
+}
+
+// 拾えていないことを見落とさないための下限。静的な HTML に出る文言を t() から tr()（文言を読む前は英語にする包み）に
+// 移したので、t() と tr() の数は移すたびに入れ替わる。それぞれの下限は低めにし、2つを足した数の下限で拾えていることを見る
+// （PR 6 の終わりで t() 41・tr() 40、合わせて 81）
+const FLOOR_T = 30;
+const FLOOR_TR = 30;
+const FLOOR_BOTH = 70;
+
+test("MS-03 src の文字列で書いた t('…') のキーが全部11言語にある（${ を含む t(`…`) は置かない）", (t) => {
+  const uses = literalKeys("t");
+  assertInAllLocales(uses, "t");
+  assert.ok(uses.length > FLOOR_T, `拾った t() の数 ${uses.length}`);
+  t.diagnostic(`t() ${uses.length}`);
 });
 
-test("MS-03b（設計に足した）src の文字列で書いた tr('…')（文言を読む前は英語にする t の包み。語ページ・TranslationCard・ヘッダーのボタン・クイズ・about など）のキーも en.json にある", () => {
-  const en = messages("en");
-  let n = 0;
+test("MS-03b（設計に足した）src の文字列で書いた tr('…')（文言を読む前は英語にする t の包み。語ページ・TranslationCard・ヘッダーのボタン・クイズ・about など）のキーも全部11言語にあり、t() と tr() を足した数が下限を超える", (t) => {
+  const uses = literalKeys("tr");
+  assertInAllLocales(uses, "tr");
+  const nt = literalKeys("t").length;
+  assert.ok(uses.length > FLOOR_TR, `拾った tr() の数 ${uses.length}`);
+  assert.ok(nt + uses.length > FLOOR_BOTH, `拾った t() ${nt} と tr() ${uses.length} の合計`);
+  t.diagnostic(`tr() ${uses.length}、t() と合わせて ${nt + uses.length}`);
+});
+
+test("MS-03c（設計に足した）文字列でない引数の t(…)・tr(…) は、tr の定義の中の t(key) と TranslationCard の tr(key[0], key[1]) だけで、genderKey() の返すキーも11言語にある", () => {
+  const others: string[] = [];
   for (const f of srcFiles()) {
-    for (const key of callKeys(stripComments(readFileSync(f, "utf8")), "tr")) {
-      n++;
-      assert.ok(en.has(key), `${rel(f)} の tr('${key}') が en.json に無い`);
+    const code = stripComments(readFileSync(f, "utf8"));
+    for (const m of code.matchAll(/\b(tr?)\(\s*(?!['"`])([^)]*)\)/g)) {
+      const at = code.lastIndexOf("\n", m.index) + 1;
+      const line = code.slice(at, code.indexOf("\n", m.index));
+      if (m[0] === "t(key)" && /^\s*const tr = \(key: string(?:, fallback: string)?\) => /.test(line)) continue;
+      others.push(`${rel(f)}: ${m[0]}`);
     }
   }
-  assert.ok(n > 0, "tr() を拾った");
+  assert.deepEqual(others, ["src/components/TranslationCard.tsx: tr(key[0], key[1])"]);
+  const card = stripComments(readFileSync(join(SRC, "components", "TranslationCard.tsx"), "utf8"));
+  const body = card.slice(card.indexOf("function genderKey("), card.indexOf("export const TranslationCard"));
+  const keys = [...body.matchAll(/return \[\s*'([^']+)'\s*,/g)].map((m) => ({ file: "src/components/TranslationCard.tsx", key: m[1] }));
+  assert.deepEqual(keys.map((k) => k.key), ["gender.masculine", "gender.feminine", "gender.neuter", "gender.common"]);
+  assertInAllLocales(keys, "genderKey");
 });
 
 test("MS-04 PR 6 の10個のキーが11言語にあり、値がキーの文字列そのものでない。ja・zh・ar・hi・ru の値は英語のままでない", () => {
