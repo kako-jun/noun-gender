@@ -189,7 +189,7 @@ export default function WordPageClient({ word }: Props) {
             onClick={() => router.push('/browse')}
             className="px-6 py-2 bg-solarized-base1 text-solarized-base3 dark:bg-solarized-base01 dark:text-solarized-base03 rounded-lg hover:opacity-80 transition-colors"
           >
-            {tr('tabs.browse', 'Browse A-Z')}
+            {tr('tabs.browse', 'Browse')}
           </button>
         </div>
       </main>
