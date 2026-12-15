@@ -250,6 +250,8 @@ class RealDataTest(unittest.TestCase):
         cls.root = Path(cls._tmp.name)
         (cls.root / "data").mkdir()
         (cls.root / "data" / "words").symlink_to(wl.ROOT / "data" / "words", target_is_directory=True)
+        real = wl.ROOT / ".tasks"  # 本物の .tasks/ は作業中のことがある（git 無視）ので、テスト前の中身を控える
+        cls._real_before = sorted(p.name for p in real.iterdir()) if real.is_dir() else None
 
     @classmethod
     def tearDownClass(cls):
@@ -269,20 +271,27 @@ class RealDataTest(unittest.TestCase):
 
     def test_group_a_first_fifty_words(self):
         words = tl.load_words(wl.ROOT)
-        first = [s for s in tl.ordered_slugs(words)][:5]
-        self.assertEqual(first, ["america", "american", "april", "ash", "asia"])
+        order = tl.ordered_slugs(words)
+        self.assertGreaterEqual(len(order), 50)
+        grp = tl.groups(words)
+        # 先頭50語は組 A → B → C の順で、同じ組の中は slug 順（データが変わっても成り立つ不変条件）
+        head = order[:50]
+        self.assertEqual(head, sorted(head, key=lambda s: (grp[s], s)))
+        self.assertEqual(grp[head[0]], min(grp.values()))
 
         v = self.make("verify", "fr")
-        self.assertEqual(len({i["sense"].split("#")[0] for i in v["items"]}), 50)
+        # 開いているタスクに入った語は選ばれないので、先頭50語そのものとは限らない。選ばれた語は組→slug の順に並ぶ
+        picked = list(dict.fromkeys(i["sense"].split("#")[0] for i in v["items"]))
+        self.assertEqual(picked, sorted(picked, key=lambda s: (grp[s], s)))
+        self.assertEqual(grp[picked[0]], min(grp.values()))
         self.assertEqual(len(v["keys"]), len(v["items"]))
-        self.assertEqual(v["items"][0]["sense"], "america#1")
         self.assertTrue(all(set(i["tr"]) == {"fr"} for i in v["items"]))
 
         g = self.make("verify", "gl8")
         self.assertEqual(len({i["sense"].split("#")[0] for i in g["items"]}), 50)
         self.assertTrue(all(0 < len(i["tr"]) <= 8 for i in g["items"]))
         self.assertTrue(all(len(k.split(":")) == 2 for k in g["keys"]))
-        self.assertEqual(len(g["keys"]), 8 * len(g["items"]))
+        self.assertEqual(len(g["keys"]), sum(len(i["tr"]) for i in g["items"]))
         self.assertGreater(self.size(g), self.size(v))
 
         s = self.make("senses")
@@ -290,10 +299,10 @@ class RealDataTest(unittest.TestCase):
         self.assertTrue(all(i["key"].count("~") == 1 for i in s["items"]))
 
         label = self.make("label", "ja")
-        self.assertEqual(len(label["items"]), 50)
+        self.assertGreaterEqual(len(label["items"]), 50)  # 50語分（意味が複数ある語は増える）
 
         e = self.make("example_en")
-        self.assertEqual(len(e["items"]), 50)
+        self.assertGreaterEqual(len(e["items"]), 50)
         self.assertLess(self.size(e), self.size(v))
 
         for inp in (v, g, s, label, e):
@@ -317,7 +326,9 @@ class RealDataTest(unittest.TestCase):
             self.assertLess(abs(sizes[name] - want) / want, 0.5, (name, sizes[name], want))
 
     def test_real_words_untouched(self):
-        self.assertFalse((wl.ROOT / ".tasks").exists())
+        real = wl.ROOT / ".tasks"
+        after = sorted(p.name for p in real.iterdir()) if real.is_dir() else None
+        self.assertEqual(after, self._real_before)
 
 
 if __name__ == "__main__":
