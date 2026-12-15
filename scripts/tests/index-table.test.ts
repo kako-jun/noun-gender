@@ -341,10 +341,10 @@ describe("searchTable（fixture）", () => {
     assert.deepEqual(find(fx(), "磁器", ALL), [], "ja を選んでいない");
   });
 
-  it("IT-20 訳が1つも出ない語（選んだ言語の訳が pl だけ）も、英語の表記で当たれば結果に入る", () => {
+  it("IT-20 選んだ言語の訳が性の無い複数形（pl）だけの語も、英語の表記で当たり、その訳を出す（10章の 92.）", () => {
     const r = searchTable(fx(), "people", ["de"], 50);
     assert.deepEqual(ids(r.cards), ["people#1"]);
-    assert.deepEqual(r.cards[0].translations, []);
+    assert.deepEqual(r.cards[0].translations, [{ language: "de", translation: "Leute", gender: null, pluralOnly: true }]);
     assert.equal(r.total, 1);
   });
 
@@ -560,21 +560,34 @@ describe("langsFromParam（検索ページの URL の lang。10章の 72.・73.�
 describe("rowTranslations・toCard", () => {
   const rowOf = (s: string) => fx().rows.find((r) => `${r[COL_SLUG]}#${r[1]}` === s) as IndexRow;
 
-  it("IT-40 一覧の順（CARD_LANGS: ar fr de hi it pt ru es）で、性の符号が m・f・n の訳だけ", () => {
+  it("IT-40 一覧の順（CARD_LANGS: ar fr de hi it pt ru es）で、訳語のある訳を全部（mf・+pl・pl も。10章の 92.）", () => {
     assert.deepEqual(CARD_LANGS, ["ar", "fr", "de", "hi", "it", "pt", "ru", "es"]);
-    const tl = (s: string) => rowTranslations(rowOf(s), CARD_LANGS).map((t) => `${t.language} ${t.translation} ${t.gender}`);
+    const tl = (s: string) =>
+      rowTranslations(rowOf(s), CARD_LANGS).map((t) => `${t.language} ${t.translation} ${t.gender}${t.pluralOnly ? " pl" : ""}`);
     assert.deepEqual(tl("funeral#1"), [
       "ar جنازة f",
+      "fr funérailles f pl",
       "de Beerdigung f",
       "hi अंतिम संस्कार m",
       "it funerale m",
       "pt funeral m",
+      "ru похороны null pl",
       "es funeral m",
-    ], "fr の f+pl と ru の pl は出ない");
-    assert.deepEqual(tl("artist#1"), ["ar فنان m", "de Künstler m", "hi कलाकार m", "ru художник m"], "mf の4つは出ない");
+    ], "fr の f+pl と ru の pl も出る");
+    assert.deepEqual(tl("artist#1"), [
+      "ar فنان m",
+      "fr artiste mf",
+      "de Künstler m",
+      "hi कलाकार m",
+      "it artista mf",
+      "pt artista mf",
+      "ru художник m",
+      "es artista mf",
+    ], "mf の4つも出る");
     assert.deepEqual(tl("people#1"), [
       "ar ناس m",
       "fr peuple m",
+      "de Leute null pl",
       "hi लोग m",
       "it gente f",
       "pt povo m",
@@ -592,11 +605,14 @@ describe("rowTranslations・toCard", () => {
   });
 
   it("IT-41 toCard は slug・意味の id・行の英語の表記・訳", () => {
-    assert.deepEqual(toCard(rowOf("turkey#2"), ["fr"]), {
+    assert.deepEqual(toCard(rowOf("turkey#2"), ["fr"], false), {
       slug: "turkey",
       id: 2,
+      rep: false,
       en: "Turkey",
-      translations: [{ language: "fr", translation: "Turquie", gender: "f" }],
+      ja: "トルコ",
+      zh: "土耳其",
+      translations: [{ language: "fr", translation: "Turquie", gender: "f", pluralOnly: false }],
     });
     const viaSearch = searchTable(fx(), "bank", ["es", "fr"], 1).cards[0];
     assert.deepEqual(viaSearch.translations.map((t) => t.language), ["es", "fr"], "検索のカードは渡した言語の順");
@@ -618,7 +634,7 @@ describe("一覧（browseTable・letterCountsTable・wordRangeTable・wordAtOffs
     assert.equal(r.cards.find((c) => c.slug === "china")?.id, 1);
     assert.equal(r.cards.find((c) => c.slug === "pitch")?.id, 2);
     assert.equal(r.cards.find((c) => c.slug === "turkey")?.id, 1);
-    assert.deepEqual(r.cards.find((c) => c.slug === "funeral")?.translations.map((t) => t.language), ["ar", "de", "hi", "it", "pt", "es"]);
+    assert.deepEqual(r.cards.find((c) => c.slug === "funeral")?.translations.map((t) => t.language), ["ar", "fr", "de", "hi", "it", "pt", "ru", "es"]);
     assert.deepEqual(browseTable(fx()), r, "既定は prefix \"\"・offset 0・limit 50");
   });
 

@@ -1,5 +1,5 @@
 // 画面の型。検索・一覧のカードの形は src/lib/index-table.ts（索引から作る）、語ファイルの形は src/types/word.ts（schema から作る）
-export type { Card, CardTranslation } from '@/lib/index-table';
+export type { Card, CardTranslation, TranslationGender } from '@/lib/index-table';
 
 // Language codes
 export type LanguageCode = 'ar' | 'fr' | 'de' | 'hi' | 'it' | 'pt' | 'ru' | 'es';
