@@ -350,6 +350,9 @@ export function wordAtOffsetTable(table: IndexTable, prefix: string, offset: num
 
 export type QuizQuestion = {
   id: number;
+  /** 語の slug と意味の id（結果の一覧から語ページへリンクする。wordHref()） */
+  slug: string;
+  senseId: number;
   english: string;
   translation: string;
   language: IndexGenderLang;
@@ -368,7 +371,14 @@ export function quizTable(
   count: number,
   rand: () => number = Math.random,
 ): QuizQuestion[] {
-  const candidates: { english: string; translation: string; language: IndexGenderLang; gender: "m" | "f" | "n" }[] = [];
+  const candidates: {
+    slug: string;
+    senseId: number;
+    english: string;
+    translation: string;
+    language: IndexGenderLang;
+    gender: "m" | "f" | "n";
+  }[] = [];
   const seen = new Set<string>();
   for (const lang of langs) {
     if (seen.has(lang) || !(INDEX_GENDER_LANGS as readonly string[]).includes(lang)) continue;
@@ -377,7 +387,15 @@ export function quizTable(
       for (const t of rowTranslations(table.rows[i], [lang])) {
         // mf と複数形だけの名詞は問題にしない（3.4）
         if (t.pluralOnly || (t.gender !== "m" && t.gender !== "f" && t.gender !== "n")) continue;
-        candidates.push({ english: table.rows[i][COL_EN], translation: t.translation, language: t.language, gender: t.gender });
+        const row = table.rows[i];
+        candidates.push({
+          slug: row[COL_SLUG],
+          senseId: row[COL_ID],
+          english: row[COL_EN],
+          translation: t.translation,
+          language: t.language,
+          gender: t.gender,
+        });
       }
     }
   }
@@ -390,6 +408,8 @@ export function quizTable(
     const options = [c.gender, ...incorrect.slice(0, 2)].sort(() => rand() - 0.5);
     return {
       id: index + 1,
+      slug: c.slug,
+      senseId: c.senseId,
       english: c.english,
       translation: c.translation,
       language: c.language,

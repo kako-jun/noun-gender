@@ -1,13 +1,14 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
+import Link from 'next/link';
 import { Play, RotateCcw, Check, X } from 'lucide-react';
 import { SUPPORTED_LANGUAGES } from '@/types';
 import { AudioButton } from './AudioButton';
 import { Button } from './ui/Button';
 import { getGenderStyle, getGenderSymbol } from '@/utils/genderStyles';
 import { useTranslations } from '@/contexts/TranslationsContext';
-import { quizQuestions, type QuizQuestion } from '@/lib/search';
+import { quizQuestions, wordHref, type QuizQuestion } from '@/lib/search';
 
 interface QuizProps {
   onClose: () => void;
@@ -268,9 +269,14 @@ Select Language
           <div className="space-y-2 mb-6">
             {questions.map((q, index) => (
               <div key={index} className="flex items-center justify-between text-sm mr-2">
-                <span className="text-solarized-base01 dark:text-solarized-base1">
+                {/* 語ページへ（同じタブ。先読みしない。docs/data-model.md 10章の 94.） */}
+                <Link
+                  href={wordHref(q.slug, q.senseId, true)}
+                  prefetch={false}
+                  className="text-solarized-base01 dark:text-solarized-base1 hover:text-solarized-blue hover:underline"
+                >
                   {getLanguageFlag(q.language)} {q.translation} ({q.english})
-                </span>
+                </Link>
                 <div className="flex items-center ml-4">
                   <span className={`mr-2 font-bold text-lg ${
                     q.correctGender === 'm' ? 'text-blue-500' :
