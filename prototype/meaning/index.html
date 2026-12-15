@@ -97,11 +97,16 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .sim{display:inline-flex;align-items:center;font-size:.72rem;line-height:1}
 /* 幅 760px 以上: 1 語＝1 行の列そろえ。列幅はカード内の全言語・全語で共通（subgrid） */
 @media (min-width:760px){
- .rows{grid-template-columns:7.2em max-content max-content max-content minmax(96px,1fr) max-content max-content;column-gap:clamp(16px,3.2vw,40px)}
- .c-bar .sim{width:100%}.c-bar .meter{width:100%}.c-bar{padding:0 4px 0 0}.c-pl{margin-left:clamp(0px,1.5vw,20px)}.c-unv{min-width:5.5em;justify-content:flex-end}
+ .rows{grid-template-columns:6em max-content max-content max-content minmax(8px,1fr) 84px max-content max-content;column-gap:clamp(10px,1.6vw,24px)}
+ .c-bar .meter{width:84px}.c-bar{padding:0}.c-num{margin-left:-8px}.c-pl{margin-left:clamp(0px,1.2vw,16px)}.c-unv{justify-content:flex-end}
+ .cell>*{min-height:42px}.row>.lang{min-height:42px}
+ .word{font-size:clamp(1.45rem,2vw,1.55rem);line-height:1.25}.art{font-size:clamp(.95rem,1.4vw,1.05rem)}
+ .pl{font-size:clamp(.95rem,1.4vw,1.1rem)}.pl b{font-weight:700}
+ .badge{font-size:.85rem;min-width:1.7em;height:1.7em}.g-n{height:2em}
+ .c-num{font-size:.8rem}
  .row{grid-column:1/-1;grid-template-columns:subgrid;align-items:start}
- .cells{grid-column:2/-1;display:grid;grid-template-columns:subgrid;gap:6px clamp(16px,3.2vw,40px);padding-left:12px;margin-left:-8px;border:solid transparent;border-width:0 0 0 3px;border-image:url(assets/ink-side.webp) 0 6/0 0 0 3px/0 1px repeat}
- .cell{grid-column:1/-1;grid-template-columns:subgrid;grid-template-areas:"w b p bar num unv" "note note note note note note";gap:2px clamp(16px,3.2vw,40px);align-items:center}
+ .cells{grid-column:2/-1;display:grid;grid-template-columns:subgrid;gap:6px clamp(10px,1.6vw,24px);padding-left:12px;margin-left:-8px;border:solid transparent;border-width:0 0 0 3px;border-image:url(assets/ink-side.webp) 0 6/0 0 0 3px/0 1px repeat}
+ .cell{grid-column:1/-1;grid-template-columns:subgrid;grid-template-areas:"w b p . bar num unv" "note note note note note note note";gap:2px clamp(10px,1.6vw,24px);align-items:center}
  .c-badge:empty,.c-pl:empty,.c-unv:empty{display:flex}
  .cells > .none{grid-column:1/-1}
 }
