@@ -7,7 +7,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { existsSync, readdirSync, readFileSync, statSync } from "node:fs";
 import { dirname, join, relative, sep } from "node:path";
-import { ROOT } from "./helpers.ts";
+import { ROOT, stripComments } from "./helpers.ts";
 
 const SRC = join(ROOT, "src");
 const rel = (p: string) => relative(ROOT, p).replaceAll("\\", "/");
@@ -28,9 +28,7 @@ type Import = { spec: string; typeOnly: boolean };
 
 /** ファイルの import と export ... from と動的 import（文字列の指定だけ）。コメントは消してから探す */
 function importsOf(file: string): Import[] {
-  const code = read(file)
-    .replace(/\/\*[\s\S]*?\*\//g, "")
-    .replace(/(^|[^:'"`])\/\/.*$/gm, "$1");
+  const code = stripComments(read(file));
   const out: Import[] = [];
   const re = /\b(import|export)\s+(type\s+)?(?:[\w*\s{},$]*?\s+from\s+)?(['"])([^'"\n]+)\3/g;
   for (const m of code.matchAll(re)) out.push({ spec: m[4], typeOnly: m[2] !== undefined });
@@ -127,15 +125,24 @@ test("AW-03 index-table.ts は ./normalize.ts と ./search-index.ts だけを im
   }
 });
 
-test("AW-04 data.ts の import は node: と ./word-view.ts と、型だけの相対パスの .ts だけ（Node のテストが直接 import する）", () => {
+test("AW-04 data.ts の import は node: と、型だけの相対パスの .ts と、./word-view.ts（型でない import はこれだけ）", () => {
   for (const im of importsOf(P("lib", "data.ts"))) {
-    if (im.spec.startsWith("node:") || im.spec === "./word-view.ts") continue;
+    if (im.spec.startsWith("node:")) continue;
+    if (im.spec === "./word-view.ts") continue;
     assert.ok(im.typeOnly && im.spec.startsWith(".") && im.spec.endsWith(".ts"), im.spec);
   }
-  // word-view.ts は語ページ（'use client'）も使うので node: と '@/' を import しない（型だけの相対パスの .ts だけ）
-  for (const im of importsOf(P("lib", "word-view.ts"))) {
+  assert.ok(importsOf(P("lib", "data.ts")).some((i) => !i.typeOnly && i.spec === "./word-view.ts"), "data.ts は ./word-view.ts を import する");
+});
+
+test("AW-04 word-view.ts の import は型だけの相対パスの .ts だけ（node:・'@/'・型でない import が無い）。data.ts を import せず、index-table.ts は型だけ", () => {
+  const ims = importsOf(P("lib", "word-view.ts"));
+  for (const im of ims) {
     assert.ok(im.typeOnly && im.spec.startsWith(".") && im.spec.endsWith(".ts"), `word-view.ts の ${im.spec}`);
+    assert.ok(!im.spec.startsWith("node:") && !im.spec.startsWith("@/"), im.spec);
   }
+  assert.ok(!ims.some((i) => /(^|\/)data(\.ts)?$/.test(i.spec)), "data.ts を import しない");
+  assert.ok(!ims.some((i) => !i.typeOnly && /index-table/.test(i.spec)), "index-table.ts を束ねない");
+  assert.deepEqual([...reach(P("lib", "word-view.ts")).files].map(rel), ["src/lib/word-view.ts"], "何も束ねない");
 });
 
 test("AW-05 data.ts を import するのは語ページと sitemap だけで、'use client' のファイルから data.ts と node: に届かない", () => {
@@ -148,6 +155,12 @@ test("AW-05 data.ts を import するのは語ページと sitemap だけで、'
   }
 });
 
+test("AW-05 語ページ（WordPageClient.tsx）から word-view.ts と TranslationCard.tsx に届く（新しい部品を本当に使う）", () => {
+  const r = reach(P("app", "word", "[slug]", "WordPageClient.tsx"));
+  assert.ok(r.files.has(P("lib", "word-view.ts")));
+  assert.ok(r.files.has(P("components", "TranslationCard.tsx")));
+});
+
 test("AW-06 語ページ・about・レイアウト・404 から、索引を読む部品（search.ts・index-table.ts・生成物）に届かない", () => {
   const forbidden = [P("lib", "search.ts"), P("lib", "index-table.ts"), P("generated", "data-manifest.ts")];
   for (const start of [
@@ -157,6 +170,8 @@ test("AW-06 語ページ・about・レイアウト・404 から、索引を読�
     P("app", "about", "AboutPageContent.tsx"),
     P("app", "layout.tsx"),
     P("app", "not-found.tsx"),
+    P("components", "TranslationCard.tsx"),
+    P("lib", "word-view.ts"),
   ]) {
     const r = reach(start);
     for (const f of forbidden) assert.ok(!r.files.has(f), `${rel(start)} から ${rel(f)}`);
@@ -190,6 +205,25 @@ test("AW-09 画面の言語の一覧（SUPPORTED_LANGUAGES）の順は一覧の�
   assert.deepEqual(keys, [...CARD_LANGS]);
 });
 
+/** `export const NAME ... = { ... };` のキー（2文字の言語の符号）の並び */
+function objectKeys(code: string, name: string): string[] {
+  const block = code.slice(code.indexOf(`export const ${name}`));
+  return [...block.slice(0, block.indexOf("};")).matchAll(/^\s*(\w\w):/gm)].map((m) => m[1]);
+}
+
+test("AW-09 LABEL_LANGUAGES は ja・zh。SUPPORTED_LANGUAGES（8個）のあとに LABEL_LANGUAGES を並べたものが SEARCH_LANGS。SearchBox のボタンは SEARCH_LANGS.map( で作る", async () => {
+  const { SEARCH_LANGS } = await import("../../src/lib/index-table.ts");
+  const code = read(P("types", "index.ts"));
+  const sup = objectKeys(code, "SUPPORTED_LANGUAGES");
+  const lab = objectKeys(code, "LABEL_LANGUAGES");
+  assert.equal(sup.length, 8);
+  assert.deepEqual(lab, ["ja", "zh"]);
+  assert.deepEqual([...sup, ...lab], [...SEARCH_LANGS]);
+  const box = stripComments(read(P("components", "SearchBox.tsx")));
+  assert.match(box, /\bSEARCH_LANGS\.map\(/);
+  assert.ok(!box.includes("Object.entries(SUPPORTED_LANGUAGES)"), "ボタンが8個に戻らない");
+});
+
 test("AW-10 検索ページの URL は searchUrl() だけで作る（言語を全部外しても lang= を書く。10章の 73.）", () => {
   for (const [f, n] of [[P("components", "SearchBox.tsx"), 2], [P("app", "browse", "page.tsx"), 1]] as const) {
     const code = read(f);
@@ -200,5 +234,92 @@ test("AW-10 検索ページの URL は searchUrl() だけで作る（言語を�
   for (const f of srcFiles()) {
     if (f === P("lib", "index-table.ts")) continue;
     assert.ok(!/['"`]\/search\?/.test(read(f)), `${rel(f)} で /search? を組み立てない（searchUrl() を使う）`);
+  }
+});
+
+/** 言語の配列の長さや中身で分ける書き方（AW-10）を探す。見つかった所を返す */
+function langGuard(code: string): string[] {
+  const out: string[] = [];
+  for (const re of [/\b\w*[Ll]anguages\??(?:\.length\b|\[0\]|\.some\(|\.every\()/g, /\blangs\??\.length\b/g]) {
+    for (const m of code.matchAll(re)) out.push(m[0]);
+  }
+  return out;
+}
+
+test("AW-10 langGuard の確かめ: searchUrl() を言語の数で囲む書き換え（レビューの m3 など）を見つける", () => {
+  const box = read(P("components", "SearchBox.tsx"));
+  const browse = read(P("app", "browse", "page.tsx"));
+  const line = "window.history.replaceState(null, '', searchUrl(query, languages));";
+  assert.ok(box.includes(line), "書き換えの元の行が SearchBox.tsx にある");
+  const bline = "router.push(searchUrl(query, selectedLanguages));";
+  assert.ok(browse.includes(bline), "書き換えの元の行が browse/page.tsx にある");
+  for (const mutated of [
+    box.replace(line, `if (languages.length > 0) ${line}`),
+    `${box}\nif (!selectedLanguages.length) {}`,
+    `${box}\nif (languages[0]) {}`,
+    `${box}\nselectedLanguages.some(Boolean) && go();`,
+    browse.replace(bline, `if (selectedLanguages.length) ${bline}`),
+  ]) {
+    assert.ok(langGuard(mutated).length > 0, "書き換えを見つける");
+  }
+});
+
+test("AW-10 SearchBox.tsx と browse/page.tsx に、言語の配列の長さや中身で分ける書き方が無い（lang= を書かない分かれ道を作らない）", () => {
+  for (const f of [P("components", "SearchBox.tsx"), P("app", "browse", "page.tsx")]) {
+    assert.deepEqual(langGuard(stripComments(read(f))), [], rel(f));
+  }
+});
+
+test("AW-11 語ページへのリンクは wordHref() だけで作る。/word/ を書くのは index-table.ts・data.ts・sitemap.ts だけ。Link は prefetch={false} で同じタブ", () => {
+  const writers = srcFiles().filter((f) => stripComments(read(f)).includes("/word/")).map(rel);
+  assert.deepEqual(writers.sort(), ["src/app/sitemap.ts", "src/lib/data.ts", "src/lib/index-table.ts"]);
+  for (const f of [P("components", "SearchResults.tsx"), P("components", "Quiz.tsx")]) {
+    const code = stripComments(read(f));
+    assert.match(code, /\bwordHref\(/, `${rel(f)} は wordHref() を呼ぶ`);
+    assert.ok(importsOf(f).some((i) => !i.typeOnly && i.spec === "next/link"), `${rel(f)} は next/link を import する`);
+    const tags = [...code.matchAll(/<Link\b[\s\S]*?>/g)].map((m) => m[0]);
+    assert.ok(tags.length > 0, `${rel(f)} に <Link`);
+    for (const tag of tags) {
+      assert.match(tag, /prefetch=\{false\}/, `${rel(f)}: ${tag}`);
+      assert.ok(!/\btarget=/.test(tag), `${rel(f)}: ${tag}`);
+    }
+  }
+  for (const f of srcFiles()) {
+    const code = stripComments(read(f));
+    assert.ok(!/<a\b[^>]*\bwordHref\(/.test(code), `${rel(f)} で <a href={wordHref(…)}`);
+    assert.ok(!/router\.push\(\s*wordHref\(/.test(code), `${rel(f)} で router.push(wordHref(…))`);
+  }
+});
+
+test("AW-12 訳の見た目は TranslationCard.tsx の1か所: SearchResults.tsx と WordPageClient.tsx が使い、自分で性の背景や画像を書かない", () => {
+  const card = P("components", "TranslationCard.tsx");
+  for (const f of [P("components", "SearchResults.tsx"), P("app", "word", "[slug]", "WordPageClient.tsx")]) {
+    assert.ok(importsOf(f).some((i) => !i.typeOnly && resolveSpec(f, i.spec) === card), `${rel(f)} は TranslationCard を import する`);
+    const code = stripComments(read(f));
+    assert.ok(!code.includes("getGenderStyle("), `${rel(f)} に getGenderStyle(`);
+    assert.ok(!code.includes("gender-${"), `${rel(f)} に gender-\${`);
+  }
+  assert.ok(!/\bconst TranslationCard\b/.test(read(P("components", "SearchResults.tsx"))));
+});
+
+test("AW-13 語ページの意味の場所は id=\"s{id}\" で、JS でスクロールしない", () => {
+  const code = stripComments(read(P("app", "word", "[slug]", "WordPageClient.tsx")));
+  assert.ok(code.includes("id={`s${"), "id={`s${…}`}");
+  for (const w of ["scrollIntoView", "location.hash", "window.location"]) assert.ok(!code.includes(w), w);
+});
+
+test("AW-14 クイズの画面は選択肢を並べ替えない（Math.random と options の .sort( が無い）", () => {
+  const code = stripComments(read(P("components", "Quiz.tsx")));
+  assert.ok(!code.includes("Math.random"));
+  assert.ok(!/options\??(?:\.\w+\([^)]*\))*\.sort\(/.test(code), "options の .sort(");
+  assert.ok(!/\.sort\(\s*\(\)\s*=>/.test(code), "乱数で並べる .sort(() => …)");
+});
+
+test("AW-15 SearchBox の initialLanguages の既定と browse/page.tsx が渡す initialLanguages は SEARCH_LANGS（Object.keys(SUPPORTED_LANGUAGES) でない。G7）", () => {
+  const box = stripComments(read(P("components", "SearchBox.tsx")));
+  const browse = stripComments(read(P("app", "browse", "page.tsx")));
+  for (const [name, code] of [["SearchBox.tsx", box], ["browse/page.tsx", browse]] as const) {
+    assert.ok(!code.includes("Object.keys(SUPPORTED_LANGUAGES)"), name);
+    assert.match(code, /initialLanguages\s*=\s*\{?\s*\[\s*\.\.\.SEARCH_LANGS\s*\]/, name);
   }
 });
