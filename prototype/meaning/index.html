@@ -22,7 +22,7 @@ h1{margin:0;font-size:1.6rem;letter-spacing:.15em;font-weight:700}
 header p{margin:4px 0 0;font-size:.85rem;font-style:italic}
 .bar{max-width:1100px;margin:0 auto;padding:14px 16px 0}
 .search{display:flex;gap:8px;align-items:center;padding:8px 10px;border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat}
-#q{flex:1;min-width:0;font:inherit;font-size:1.1rem;line-height:1.4;height:34px;padding:0 4px;border:0;outline-offset:2px;background:transparent;color:var(--ink);border-radius:0}
+#q{padding-bottom:2.8px!important;flex:1;min-width:0;font:inherit;font-size:1.1rem;line-height:1.4;height:34px;padding:0 4px;border:0;outline-offset:2px;background:transparent;color:var(--ink);border-radius:0}
 #q:focus-visible{outline:2px solid var(--ink)}
 #q::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
 #q::placeholder{color:var(--ink);opacity:.55}
@@ -31,8 +31,11 @@ button{font:inherit;color:var(--ink);background:transparent;border:3px solid tra
 button.k1{border-image-source:url(assets/ink-btn-1.webp)}button.k2{border-image-source:url(assets/ink-btn-2.webp)}
 button:hover{filter:drop-shadow(0 0 .5px var(--ink))}
 button:focus-visible{outline:0;filter:drop-shadow(0 0 .6px var(--ink)) drop-shadow(0 0 .6px var(--ink))}
+.arr{filter:url(#ink-rough);display:block}.arr.l{transform:scaleX(-1)}
+#back{gap:5px;grid-auto-flow:column;padding:0 11px 2.8px 9px}
 button:disabled{opacity:.4;cursor:default;filter:none}
 .views{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px;padding:4px 0;font-size:.85rem;line-height:1.2}
+.views button[data-c=ja]{padding-bottom:2.6px}.views button[data-c=pt]{padding-bottom:3px}.views button[data-c=ru]{padding-bottom:2.4px}.views button[data-c=hi]{padding-bottom:2.4px}.vg button[data-g=m]{padding-bottom:1px}
 .views button[aria-pressed="true"]{background:var(--solid);color:var(--paper);text-shadow:none}
 .status{margin:12px 0 4px;font-size:.9rem;font-style:italic}
 main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
@@ -44,22 +47,21 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .pic{width:72px;height:72px;flex:none;align-self:center;mix-blend-mode:multiply;border:0}
 .title{font-size:1.35rem;font-weight:900}
 .title .scaf{font-weight:400;font-size:1rem;font-style:italic}
-.tag{font-size:.72rem;border:3px solid transparent;border-image:url(assets/ink-btn-1.webp) 6/3px/0 repeat;padding:0 4px;white-space:nowrap;display:inline-grid;place-items:center;min-height:1.7em;line-height:1.2}
 /* カード上部の情報: 語の表と同じ「ラベル列＋内容列」。内容列の左端は語の列の左端にそろえる */
 .ib{display:grid;grid-template-columns:1fr;gap:1px;align-items:start;margin-bottom:10px}
 .rtop{grid-column:1/-1;margin-top:4px;border:solid transparent;border-width:3px 0 0;border-image:url(assets/ink-rule-ll1.webp) 6 0/3px 0 0 0/0 repeat}
 .card.v1 .rtop{border-image-source:url(assets/ink-rule-ll2.webp)}.card.v2 .rtop{border-image-source:url(assets/ink-rule-ll0.webp)}
-.il{display:flex;align-items:center;height:calc(.95rem*1.55);font-size:.72rem;letter-spacing:.12em;line-height:1}
+.il{position:relative;top:1.6px;display:flex;align-items:center;height:calc(.95rem*1.55);font-size:.72rem;letter-spacing:.12em;line-height:1}
 .ic{font-size:.95rem;line-height:1.55;text-align:left}
 .ic .gl.sub{font-size:.82rem;margin-top:3px}
 .ic.ex i b{font-weight:900;font-style:normal}
-.fb{font-size:.72rem;color:var(--paper);background:var(--solid);display:inline-flex;align-items:center;line-height:1.5;padding:0 6px;margin-right:6px;white-space:nowrap;text-shadow:none}
+.fb{padding-bottom:3.4px!important;position:relative;top:0;font-size:.72rem;color:var(--paper);background:var(--solid);display:inline-flex;align-items:center;line-height:1.5;padding:0 6px;margin-right:6px;white-space:nowrap;text-shadow:none}
 .rows{display:grid;gap:0;margin-top:8px}
 .lang{font-size:.78rem}
 .lang b{font-variant:small-caps}
 .lang .lc{position:relative;top:-2px}
 /* 小さい字と大きい字の見た目の中心をそろえる微調整（4 倍の拡大画像で字面の上端・下端から実測） */
-.tag{position:relative;top:-1.25px}
+.tag{position:relative;top:-1.25px;padding-bottom:2.8px}
 .c-word .art{position:relative;top:3.25px}
 .word{font-size:1.1rem;font-weight:700}
 .word.link{cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
@@ -67,10 +69,9 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 #back{margin-left:0;white-space:nowrap}
 /* 性は色でなく字形と罫で表す: m=黒地の四角 / f=丸枠 / n=二重枠 / —=枠なし */
 .badge{display:inline-grid;place-items:center;min-width:1.6em;height:1.6em;padding:0 5px;font-size:.7rem;font-weight:700;line-height:1;text-shadow:none;white-space:nowrap}
-.g-m{color:var(--paper);background:var(--solid)}
+.g-m{color:var(--paper);background:var(--solid);padding-bottom:1px}
 .g-f{font-style:italic;min-width:1.6em;padding:0;background:url(assets/ink-grain.webp) 11px 9px/384px 384px,radial-gradient(farthest-side,transparent calc(100% - 1.3px),var(--ink) calc(100% - 1.3px))}
-.g-n{border:2px solid transparent;border-image:url(assets/ink-btn-2.webp) 6/2px/0 repeat;padding:0 3px;height:1.8em}
-.g-x{background:url(assets/ink-brule1-0.webp) repeat-x left bottom/200px 3px}
+.g-x{}
 /* 近さはインクの太さと数: 同じ意味=太い棒 / 近い意味=中 / ゆるく関連=細い罫 */
 .meter{display:inline-block;width:56px;height:9px;border:solid transparent;border-width:0 1px;border-image:url(assets/ink-side.webp) 0 6/0 1px/0 repeat;position:relative}
 /* 近さは特色インクの色刷り（黒の目盛り罫の中に、色版を multiply で重ねる）。
@@ -86,16 +87,25 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .none{font-style:italic;font-size:.85rem}
 .matched{grid-column:1/-1;font-size:.78rem;margin:4px 0 0;font-style:italic}
 .empty{text-align:center;padding:40px 10px;border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat;margin-top:16px}
-.legend{font-size:.78rem;margin-top:16px;padding-top:8px;border:solid transparent;border-width:3px 0 0;border-image:url(assets/ink-rule-ll2.webp) 6 0/3px 0 0 0/0 repeat}
+/* 凡例: カード上部と同じ「ラベル列＋内容列」。左端は語の表（カード内側＋15px）にそろえる */
+.legend{margin-top:22px;padding:0 15px;font-size:.82rem;line-height:1.55}
+.lb .il{white-space:nowrap}
+.lb{display:grid;grid-template-columns:1fr;gap:2px;margin-bottom:12px;padding-top:6px;border:solid transparent;border-width:3px 0 0;border-image:url(assets/ink-rule-ll2.webp) 6 0/3px 0 0 0/0 repeat}
+.lb:nth-child(2n){border-image-source:url(assets/ink-rule-ll1.webp)}
+.lcnt p{margin:0 0 2px}
+.sw{display:grid;grid-template-columns:6.4em 1fr;column-gap:12px;align-items:center;min-height:28px}
+.swm{display:inline-flex;align-items:center;gap:3px}
+.legend .word{font-size:1.05rem}
+@media (min-width:760px){.lb{grid-template-columns:8.6em 1fr;column-gap:clamp(10px,1.6vw,24px)}.lcnt{padding-left:7px}}
 .row{display:grid;grid-template-columns:1fr;gap:0;padding:6px 0 7px;background:url(assets/ink-brule1-0.webp) repeat-x left bottom/1451px 3px}
 .row:nth-child(even){background-image:url(assets/ink-brule1-1.webp);background-position:-411px bottom}
 .card.v1 .row{background-position:-173px bottom}.card.v2 .row{background-position:-701px bottom}
 .row:last-child{background:none}
 .row>.lang{white-space:nowrap;display:flex;align-items:center;min-height:30px;gap:.3em;line-height:1.4}
 .cells{display:flex;flex-direction:column;gap:6px;min-width:0}
-.cell{display:grid;grid-template-columns:max-content max-content max-content 1fr;grid-template-areas:"w b b b" "p p p p" "bar num t unv" "note note note note";gap:2px 10px;align-items:center;min-width:0;line-height:1.4}
+.cell{display:grid;grid-template-columns:max-content max-content max-content 1fr;grid-template-areas:"w b b unv" "p p p p" "bar num t t" "note note note note";gap:2px 10px;align-items:center;min-width:0;line-height:1.4}
 .cell>*{display:flex;align-items:center;gap:.3em;min-height:30px;min-width:0}
-.c-tools{grid-area:t;gap:2px}.c-word{grid-area:w;white-space:nowrap}.c-badge{grid-area:b}.c-pl{grid-area:p;white-space:nowrap}.c-bar{grid-area:bar}.c-num{grid-area:num;white-space:nowrap;font-size:.72rem}.c-unv{grid-area:unv}.c-note{grid-area:note;font-size:.82rem;font-style:italic}
+.c-tools{grid-area:t;gap:2px}.c-word{grid-area:w;white-space:nowrap}.c-badge{grid-area:b}.c-pl{grid-area:p;white-space:nowrap}.c-bar{grid-area:bar}.c-num{grid-area:num;white-space:nowrap;font-size:.72rem}.c-unv{grid-area:unv;justify-self:end}.c-note{grid-area:note;font-size:.82rem;font-style:italic}
 .c-badge:empty,.c-pl:empty,.c-unv:empty{display:none}
 .c-word.hit{background:var(--solid);color:var(--paper);padding:0 4px;text-shadow:none}
 .c-word.hit .word.link{color:var(--paper)}
@@ -112,20 +122,23 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .vg[hidden],.tool[hidden]{display:none}
 .jump{font-size:.66rem;font-weight:400;letter-spacing:.04em;align-self:flex-start;margin-top:.2em}
 .pl{font-size:.82rem;display:inline-flex;align-items:center;gap:.3em}
-.unv{font-size:.68rem;font-style:italic;text-decoration:underline;white-space:nowrap}
+.ilw{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+/* 同じ部品: 性バッジ n・分野タグ・未検証の判子は、文字の大きさ・枠の太さ・かすれを共通にする */
+.tag,.g-n,.stamp{display:inline-grid;place-items:center;box-sizing:border-box;font-size:.72rem;font-weight:700;line-height:1.2;min-height:1.9em;padding:0 5px;white-space:nowrap;border:2px solid transparent;border-image:url(assets/ink-btn-1.webp) 6/2px/0 repeat;text-shadow:none}
+.stamp{padding-top:2.6px;position:relative;top:.3px;font-weight:400;letter-spacing:.06em;color:transparent;-webkit-text-fill-color:transparent;background:url(assets/ink-grain.webp) 9px 5px/240px 240px,var(--ink);-webkit-background-clip:text;background-clip:text;border-image-source:url(assets/ink-btn-2.webp)}
 .sim{display:inline-flex;align-items:center;font-size:.72rem;line-height:1}
 /* 幅 760px 以上: 1 語＝1 行の列そろえ。列幅はカード内の全言語・全語で共通（subgrid） */
 @media (min-width:760px){
  .c-word .art{top:1.4px}
  .ib{grid-column:1/-1;grid-template-columns:subgrid;gap:0}
- .il{grid-column:1}
+ .ilw{grid-column:1}
  .ic{grid-column:2/-1;margin-left:-8px;padding-left:15px}
  .rows{grid-template-columns:6em max-content max-content max-content max-content minmax(8px,1fr) 84px max-content max-content;column-gap:clamp(10px,1.6vw,24px)}
- .c-bar .meter{width:84px}.c-bar{padding:0}.c-num{margin-left:-8px}.c-pl{margin-left:clamp(0px,1.2vw,16px)}.c-unv{justify-content:flex-end}
+ .c-bar .meter{width:84px}.c-bar{padding:0}.c-num{margin-left:-8px}.c-pl{margin-left:clamp(0px,1.2vw,16px)}.c-unv{justify-content:flex-end;min-width:4.6em}
  .cell>*{min-height:42px}.row>.lang{min-height:42px}
  .word{font-size:clamp(1.45rem,2vw,1.55rem);line-height:1.25}.art{font-size:clamp(.95rem,1.4vw,1.05rem)}
  .pl{font-size:clamp(.95rem,1.4vw,1.1rem)}.pl b{font-weight:700}
- .badge{font-size:.85rem;min-width:1.7em;height:1.7em}.g-n{height:2em}
+ .badge{font-size:.8rem}
  .c-num{font-size:.8rem}
  .row{grid-column:1/-1;grid-template-columns:subgrid;align-items:start}
  .cells{grid-column:2/-1;display:grid;grid-template-columns:subgrid;gap:6px clamp(10px,1.6vw,24px);padding-left:12px;margin-left:-8px;border:solid transparent;border-width:0 0 0 3px;border-image:url(assets/ink-side.webp) 0 6/0 0 0 3px/0 1px repeat}
@@ -137,9 +150,14 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<filter id="ink-rough" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" xChannelSelector="R" yChannelSelector="G"/></filter>
+<!-- 手描きのペンの矢印（右向き）。軸は始端が太く先へ細る塗り、矢じりは角を丸めた塗りの三角。向き違いは transform（.arr.l） -->
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" stroke-width=".9" stroke-linejoin="round" d="M2.4 10.4Q1.1 12 2.4 13.6L14 12.9V11.1ZM22 12 13.4 6.2Q12.1 5.6 12.2 7.1L13 12 12.2 16.9Q12.1 18.4 13.4 17.8Z"/></symbol>
+</defs></svg>
 <header><h1>意味の辞典</h1><p>意味空間の「近さ」で、各言語の語を並べる ── 試作（名詞のみ・例データ）</p></header>
 <div class="bar">
-  <div class="search"><button id="back" class="k2" type="button" disabled>← 戻る</button><input id="q" type="search" placeholder="どの言語の語でも（例: 喜び / joie / plaisir / braccia / agua / bank）" autocomplete="off" aria-label="検索"></div>
+  <div class="search"><button id="back" class="k2" type="button" disabled><svg class="arr l" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg><span>戻る</span></button><input id="q" type="search" placeholder="どの言語の語でも（例: 喜び / joie / plaisir / braccia / agua / bank）" autocomplete="off" aria-label="検索"></div>
   <div class="views" id="views"><span>見る言語:</span></div>
 </div>
 <main>
@@ -147,11 +165,26 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
   <div class="status" id="status"></div>
   <div id="list"></div>
   <div class="empty" id="empty" hidden></div>
-  <div class="legend">
-    性: <span class="badge g-m">m</span> 男 <span class="badge g-f">f</span> 女 <span class="badge g-n">n</span> 中 <span class="badge g-x">—</span> 区別なし（複数形など）　
-    近さ（検索語の近さ × 各語の近さ。仮の値）: <span class="meter"><i class="b-same" style="width:100%"></i></span> <span class="band b-same">同じ意味 0.85〜</span> / <span class="meter"><i class="b-near" style="width:100%"></i></span> <span class="band b-near">近い意味 0.55〜</span> / <span class="meter"><i class="b-far" style="width:100%"></i></span> <span class="band b-far">ゆるく関連</span>　
-    <span class="fb">他言語の定義</span> 見る言語に定義がないため英語を足場に表示
-  </div>
+  <section class="legend" aria-label="凡例と注記">
+    <div class="lb"><span class="il">辞典について</span><div class="lcnt">
+      <p>意味ごとに語の塊を作り、各言語の語を並べる。</p>
+      <p>名詞のみ。例のデータで作った試作。</p></div></div>
+    <div class="lb"><span class="il">近さの読み方</span><div class="lcnt">
+      <div class="sw"><span class="swm"><span class="meter"><i class="b-same" style="width:100%"></i></span></span><span>同じ意味（0.85 以上）</span></div>
+      <div class="sw"><span class="swm"><span class="meter"><i class="b-near" style="width:100%"></i></span></span><span>近い意味（0.55 以上）</span></div>
+      <div class="sw"><span class="swm"><span class="meter"><i class="b-far" style="width:100%"></i></span></span><span>ゆるく関連（0.55 未満）</span></div>
+      <p>近さ ＝ 検索語の近さ × 各語の近さ。</p></div></div>
+    <div class="lb"><span class="il">性の記号</span><div class="lcnt">
+      <div class="sw"><span class="swm"><span class="badge g-m">m</span></span><span>男性</span></div>
+      <div class="sw"><span class="swm"><span class="badge g-f">f</span></span><span>女性</span></div>
+      <div class="sw"><span class="swm"><span class="badge g-n">n</span></span><span>中性</span></div>
+      <div class="sw"><span class="swm"><span class="badge g-x">—</span></span><span>区別なし（複数形など）</span></div></div></div>
+    <div class="lb"><span class="il">印と札</span><div class="lcnt">
+      <div class="sw"><span class="swm"><span class="unv stamp">未検証</span></span><span>検証前の語・文。</span></div>
+      <div class="sw"><span class="swm"><span class="fb">他言語の定義</span></span><span>見る言語に定義がなく、英語で代用。</span></div>
+      <div class="sw"><span class="swm"><span class="word link" style="cursor:auto">plaisir</span><span class="jump">+1</span></span><span>押すと、その語が属する他の意味を出す。</span></div></div></div>
+    <div class="lb"><span class="il">仮の値</span><div class="lcnt" id="simnote"></div></div>
+  </section>
 </main>
 
 <script id="data" type="application/json">
@@ -1963,7 +1996,7 @@ const pick=(obj)=>{ // 見る言語を優先、無ければ en を足場に
   if(obj.en!=null) return one('en',true);
   return null;};
 const rich=t=>esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
-const unvMark=p=>p&&p.unv?' <span class="unv" title="未検証">?未検証</span>':'';
+const unvMark=p=>p&&p.unv?'<span class="unv stamp" title="未検証">未検証</span>':'';
 const pickEn=v=>typeof v==='object'?v.t:v;
 const fbBadge=(p)=>p&&p.fb?`<span class="fb">他言語の定義（${p.lang}）</span>`:'';
 
@@ -1987,7 +2020,7 @@ const spkBtn=(text,lang)=>`<button type="button" class="tool spk" data-say="${es
 function cellHtml(m,w,c,hit,plhit,sc,bl,bc){
   const say=(w.art?w.art+(w.art.endsWith("'")?'':' '):'')+w.w, cpy=say+(LN[c].g&&w.g?` (${w.g})`:'');
   const g=LN[c].g?(w.g?`<span class="badge g-${w.g}">${w.g}</span>`:`<span class="badge g-x" title="性の区別なし">—</span>`):'';
-  const unv=w.verified===false?'<span class="unv" title="未検証">?未検証</span>':'';
+  const unv=w.verified===false?'<span class="unv stamp" title="未検証">未検証</span>':'';
   let pl='';
   if(LN[c].g){
     if(w.pl===undefined) pl='<span class="pl">複数: 未調査</span>';
@@ -1995,7 +2028,7 @@ function cellHtml(m,w,c,hit,plhit,sc,bl,bc){
     else{const pg=w.pl.g?`<span class="badge g-${w.pl.g}">${w.pl.g}</span>`:`<span class="badge g-x" title="複数では性の区別が出ない">—</span>`;
       pl=`<span class="pl${plhit?' hit':''}">複数: ${w.pl.art?esc(w.pl.art)+' ':''}<b>${esc(w.pl.w)}</b> ${pg}</span>`}}
   return `<span class="cell">
-   <span class="c-word${hit?' hit':''}">${w.art?`<span class="art">${esc(w.art)}${w.art.endsWith("'")?'':' '}</span>`:''}${(()=>{const n=jumpCount(m,w);return n?`<span class="word link" role="link" tabindex="0" data-w="${esc(w.w)}" title="この語は他に ${n} つの意味に属する。押すとそれを出す">${esc(w.w)}</span><span class="jump" aria-hidden="true">+${n}</span>`:`<span class="word">${esc(w.w)}</span>`})()}</span>
+   <span class="c-word${hit?' hit':''}">${w.art?`<span class="art">${esc(w.art)}${w.art.endsWith("'")?'':' '}</span>`:''}${(()=>{const n=jumpCount(m,w);return n?`<span class="word link" lang="${c}" role="link" tabindex="0" data-w="${esc(w.w)}" title="この語は他に ${n} つの意味に属する。押すとそれを出す">${esc(w.w)}</span><span class="jump" aria-hidden="true">+${n}</span>`:`<span class="word" lang="${c}">${esc(w.w)}</span>`})()}</span>
    <span class="c-badge">${g}</span><span class="c-pl">${pl}</span>
    <span class="c-tools">${spkBtn(say,c)}<button type="button" class="tool cp" data-copy="${esc(cpy)}" title="コピー: ${esc(cpy)}" aria-label="コピー">${ICON_CP}</button></span>
    <span class="c-bar">${barHtml(sc,bc)}</span>
@@ -2026,10 +2059,10 @@ function cardHtml(m,hits,qsim){
    <div class="cardhead">${m.art?`<img class="pic" src="${esc(m.art)}" alt="${esc(gl?gl.t:'')}" width="72" height="72" onerror="this.remove()">`:''}<span class="title">${titleHtml(m)}</span>
     <span class="tag">${esc(dom?dom.t:'')}</span></div>
    <div class="rows">
-    <div class="ib"><span class="il">文脈</span><div class="ic">${esc(dom?dom.t:'')}${hy?` ／ ${esc(hy.t)}`:''}${hy&&hy.fb?` <span class="fb">en</span>`:''}</div></div>
-    <div class="ib"><span class="il">定義</span><div class="ic"><div class="gl" lang="${gl?gl.lang:'ja'}" dir="auto">${fbBadge(gl)}${gl?esc(gl.t)+unvMark(gl):'<span class="none">定義なし</span>'}</div>
+    <div class="ib"><div class="ilw"><span class="il">文脈</span></div><div class="ic">${esc(dom?dom.t:'')}${hy?` ／ ${esc(hy.t)}`:''}${hy&&hy.fb?` <span class="fb">en</span>`:''}</div></div>
+    <div class="ib"><div class="ilw"><span class="il">定義</span>${unvMark(gl)}</div><div class="ic"><div class="gl" lang="${gl?gl.lang:'ja'}" dir="auto">${fbBadge(gl)}${gl?esc(gl.t):'<span class="none">定義なし</span>'}</div>
      ${gl&&!gl.fb&&view!=='en'&&m.gloss.en?`<div class="gl sub" lang="en">en: ${esc(pickEn(m.gloss.en))}</div>`:''}</div></div>
-    ${ex?`<div class="ib"><span class="il">例文</span><div class="ic ex" lang="${ex.lang}" dir="auto">${ex.fb?'<span class="fb">他言語の例文（'+ex.lang+'）</span>':''}<i>${rich(ex.t)}</i>${unvMark(ex)}${spkBtn(ex.t.replace(/\*\*/g,''),ex.lang)}</div></div>`:''}
+    ${ex?`<div class="ib"><div class="ilw"><span class="il">例文</span>${unvMark(ex)}</div><div class="ic ex" lang="${ex.lang}" dir="auto">${ex.fb?'<span class="fb">他言語の例文（'+ex.lang+'）</span>':''}<i>${rich(ex.t)}</i>${spkBtn(ex.t.replace(/\*\*/g,''),ex.lang)}</div></div>`:''}
    ${matched}<div class="rtop"></div>
    ${order.map(c=>rowHtml(m,c,hits,qsim)).join('')}</div></article>`;
 }
@@ -2051,7 +2084,8 @@ $('list').addEventListener('click',e=>{
 $('list').addEventListener('keydown',e=>{if(e.key==='Enter'){const w=e.target.closest('.word.link');if(w)go(w.dataset.w,true)}});
 $('back').onclick=()=>{if(hist.length)go(hist.pop(),false)};
 $('q').addEventListener('input',e=>{query=e.target.value;render()});
-$('notice').textContent='【仮の値】'+D.meta.simNote;
+$('notice').textContent='【仮の値】近さの数値は手書きの仮の値です。読み方は末尾の凡例にあります。';
+$('simnote').innerHTML=D.meta.simNote.split('。').filter(Boolean).map(t=>'<p>'+esc(t)+'。</p>').join('');
 render();
 </script>
 </body>
