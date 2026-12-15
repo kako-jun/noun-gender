@@ -45,15 +45,22 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .title{font-size:1.35rem;font-weight:900}
 .title .scaf{font-weight:400;font-size:1rem;font-style:italic}
 .tag{font-size:.72rem;border:3px solid transparent;border-image:url(assets/ink-btn-1.webp) 6/3px/0 repeat;padding:0 4px;white-space:nowrap;display:inline-grid;place-items:center;min-height:1.7em;line-height:1.2}
-.hint{font-size:.82rem;margin:2px 0;font-style:italic}
-.gloss{margin:6px 0 8px;font-size:.95rem}
-.gloss{text-align:left}
-.gloss.ex i b{font-weight:900;font-style:normal}
-.gloss.sub{margin:2px 0 4px;font-size:.88rem}
+/* カード上部の情報: 語の表と同じ「ラベル列＋内容列」。内容列の左端は語の列の左端にそろえる */
+.ib{display:grid;grid-template-columns:1fr;gap:1px;align-items:start;margin-bottom:10px}
+.rtop{grid-column:1/-1;margin-top:4px;border:solid transparent;border-width:3px 0 0;border-image:url(assets/ink-rule-ll1.webp) 6 0/3px 0 0 0/0 repeat}
+.card.v1 .rtop{border-image-source:url(assets/ink-rule-ll2.webp)}.card.v2 .rtop{border-image-source:url(assets/ink-rule-ll0.webp)}
+.il{display:flex;align-items:center;height:calc(.95rem*1.55);font-size:.72rem;letter-spacing:.12em;line-height:1}
+.ic{font-size:.95rem;line-height:1.55;text-align:left}
+.ic .gl.sub{font-size:.82rem;margin-top:3px}
+.ic.ex i b{font-weight:900;font-style:normal}
 .fb{font-size:.72rem;color:var(--paper);background:var(--solid);display:inline-flex;align-items:center;line-height:1.5;padding:0 6px;margin-right:6px;white-space:nowrap;text-shadow:none}
-.rows{display:grid;gap:0;margin-top:8px;border:solid transparent;border-width:3px 0 0;border-image:url(assets/ink-rule-ll1.webp) 6 0/3px 0 0 0/0 repeat}
+.rows{display:grid;gap:0;margin-top:8px}
 .lang{font-size:.78rem}
 .lang b{font-variant:small-caps}
+.lang .lc{position:relative;top:-2px}
+/* 小さい字と大きい字の見た目の中心をそろえる微調整（4 倍の拡大画像で字面の上端・下端から実測） */
+.tag{position:relative;top:-1.25px}
+.c-word .art{position:relative;top:3.25px}
 .word{font-size:1.1rem;font-weight:700}
 .word.link{cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
 .word.link:hover,.word.link:focus-visible{text-decoration-style:solid}
@@ -77,7 +84,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .band.b-same{font-weight:900}.band.b-far{font-style:italic}
 .notice{border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat;padding:6px 10px;font-size:.8rem;margin:14px 0 0}
 .none{font-style:italic;font-size:.85rem}
-.matched{font-size:.82rem;margin-top:6px;font-style:italic}
+.matched{grid-column:1/-1;font-size:.78rem;margin:4px 0 0;font-style:italic}
 .empty{text-align:center;padding:40px 10px;border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat;margin-top:16px}
 .legend{font-size:.78rem;margin-top:16px;padding-top:8px;border:solid transparent;border-width:3px 0 0;border-image:url(assets/ink-rule-ll2.webp) 6 0/3px 0 0 0/0 repeat}
 .row{display:grid;grid-template-columns:1fr;gap:0;padding:6px 0 7px;background:url(assets/ink-brule1-0.webp) repeat-x left bottom/1451px 3px}
@@ -99,6 +106,10 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .sim{display:inline-flex;align-items:center;font-size:.72rem;line-height:1}
 /* 幅 760px 以上: 1 語＝1 行の列そろえ。列幅はカード内の全言語・全語で共通（subgrid） */
 @media (min-width:760px){
+ .c-word .art{top:1.4px}
+ .ib{grid-column:1/-1;grid-template-columns:subgrid;gap:0}
+ .il{grid-column:1}
+ .ic{grid-column:2/-1;margin-left:-8px;padding-left:15px}
  .rows{grid-template-columns:6em max-content max-content max-content minmax(8px,1fr) 84px max-content max-content;column-gap:clamp(10px,1.6vw,24px)}
  .c-bar .meter{width:84px}.c-bar{padding:0}.c-num{margin-left:-8px}.c-pl{margin-left:clamp(0px,1.2vw,16px)}.c-unv{justify-content:flex-end}
  .cell>*{min-height:42px}.row>.lang{min-height:42px}
@@ -112,7 +123,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
  .c-badge:empty,.c-pl:empty,.c-unv:empty{display:flex}
  .cells > .none{grid-column:1/-1}
 }
-@media (max-width:520px){h1{font-size:1.3rem}.title{font-size:1.15rem}}
+@media (max-width:520px){.tag{top:-2px}h1{font-size:1.3rem}.title{font-size:1.15rem}}
 </style>
 </head>
 <body>
@@ -128,7 +139,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
   <div class="empty" id="empty" hidden></div>
   <div class="legend">
     性: <span class="badge g-m">m</span> 男 <span class="badge g-f">f</span> 女 <span class="badge g-n">n</span> 中 <span class="badge g-x">—</span> 区別なし（複数形など）　
-    近さ: <span class="meter"><i class="b-same" style="width:100%"></i></span> <span class="band b-same">同じ意味 0.85〜</span> / <span class="meter"><i class="b-near" style="width:100%"></i></span> <span class="band b-near">近い意味 0.55〜</span> / <span class="meter"><i class="b-far" style="width:100%"></i></span> <span class="band b-far">ゆるく関連</span>　
+    近さ（検索語の近さ × 各語の近さ。仮の値）: <span class="meter"><i class="b-same" style="width:100%"></i></span> <span class="band b-same">同じ意味 0.85〜</span> / <span class="meter"><i class="b-near" style="width:100%"></i></span> <span class="band b-near">近い意味 0.55〜</span> / <span class="meter"><i class="b-far" style="width:100%"></i></span> <span class="band b-far">ゆるく関連</span>　
     <span class="fb">他言語の定義</span> 見る言語に定義がないため英語を足場に表示
   </div>
 </main>
@@ -1946,7 +1957,7 @@ function rowHtml(m,c,hits,qsim){
   else if(ws.length===0) inner=`<span class="none">この意味にあたる語なし</span>`;
   else inner=ws.map((w,i)=>{const h=hits.find(x=>x.c===c&&x.i===i);const hw=h&&h.kind==='word';return {w,h,hw,sc:score(w,hw,qsim)}})
     .sort((a,b)=>b.sc-a.sc).map(({w,h,hw,sc})=>{const [bl,bc]=hw?['検索語','b-q']:band(sc);return cellHtml(w,c,hw,h&&h.kind==='plural',sc,bl,bc)}).join('');
-  return `<div class="row" data-lang="${c}"><div class="lang"><b>${c}</b> ${esc(LN[c].n)}</div><div class="cells">${inner}</div></div>`;
+  return `<div class="row" data-lang="${c}"><div class="lang"><b class="lc">${c}</b><span class="ln">${esc(LN[c].n)}</span></div><div class="cells">${inner}</div></div>`;
 }
 function titleHtml(m,qsim=0,hits=[]){
   const ws=(m.words[view]||[]).filter(w=>w.sim>=0.85);
@@ -1957,16 +1968,18 @@ function titleHtml(m,qsim=0,hits=[]){
 function cardHtml(m,hits,qsim){
   const gl=pick(m.gloss), dom=pick(m.domain), hy=pick(m.hyper);
   const ex=pick(m.examples&&Object.keys(m.examples).length?m.examples:null);
-  const matched=hits.length?`<div class="matched">検索語に当たった語: ${[...new Set(hits.map(h=>h.c+' '+(h.kind==='plural'?'（複数形）':'')+m.words[h.c][h.i].w))].map(esc).join(' ・ ')} ／ 以下は、その語に近い順（近さ＝検索語の近さ × 各語の近さ。仮の値）</div>`:'';
+  const matched=hits.length?`<div class="matched">検索語に当たった: ${[...new Set(hits.map(h=>h.c+' '+(h.kind==='plural'?'（複数形）':'')+m.words[h.c][h.i].w))].map(esc).join(' ・ ')}</div>`:'';
   const order=[view,...D.langs.map(l=>l.c).filter(c=>c!==view)];
   return `<article class="card v${parseInt(m.id.slice(1),10)%3}" data-id="${m.id}">
    <div class="cardhead">${m.art?`<img class="pic" src="${esc(m.art)}" alt="${esc(gl?gl.t:'')}" width="72" height="72" onerror="this.remove()">`:''}<span class="title">${titleHtml(m)}</span>
     <span class="tag">${esc(dom?dom.t:'')}</span></div>
-   <div class="hint">文脈: ${esc(hy?hy.t:'')}${hy&&hy.fb?` <span class="fb">en</span>`:''}</div>
-   <div class="gloss" lang="${gl?gl.lang:'ja'}" dir="auto">${fbBadge(gl)}${gl?esc(gl.t)+unvMark(gl):'<span class="none">定義なし</span>'}</div>
-   ${gl&&!gl.fb&&view!=='en'&&m.gloss.en?`<div class="gloss sub"><span class="lang"><b>en</b></span> <span lang="en">${esc(pickEn(m.gloss.en))}</span></div>`:''}
-   ${ex?`<div class="gloss sub ex"><span class="lang"><b>${ex.lang}</b>${ex.fb?' <span class="fb">他言語の例文（'+ex.lang+'）</span>':''}</span> <i lang="${ex.lang}" dir="auto">${rich(ex.t)}</i>${unvMark(ex)}</div>`:''}
-   ${matched}<div class="rows">${order.map(c=>rowHtml(m,c,hits,qsim)).join('')}</div></article>`;
+   <div class="rows">
+    <div class="ib"><span class="il">文脈</span><div class="ic">${esc(dom?dom.t:'')}${hy?` ／ ${esc(hy.t)}`:''}${hy&&hy.fb?` <span class="fb">en</span>`:''}</div></div>
+    <div class="ib"><span class="il">定義</span><div class="ic"><div class="gl" lang="${gl?gl.lang:'ja'}" dir="auto">${fbBadge(gl)}${gl?esc(gl.t)+unvMark(gl):'<span class="none">定義なし</span>'}</div>
+     ${gl&&!gl.fb&&view!=='en'&&m.gloss.en?`<div class="gl sub" lang="en">en: ${esc(pickEn(m.gloss.en))}</div>`:''}</div></div>
+    ${ex?`<div class="ib"><span class="il">例文</span><div class="ic ex" lang="${ex.lang}" dir="auto">${ex.fb?'<span class="fb">他言語の例文（'+ex.lang+'）</span>':''}<i>${rich(ex.t)}</i>${unvMark(ex)}</div></div>`:''}
+   ${matched}<div class="rtop"></div>
+   ${order.map(c=>rowHtml(m,c,hits,qsim)).join('')}</div></article>`;
 }
 function render(){
   const res=D.meanings.map(m=>({m,...match(m,query)})).filter(r=>r.ok).sort((a,b)=>b.qsim-a.qsim);
