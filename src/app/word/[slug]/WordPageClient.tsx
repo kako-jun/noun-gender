@@ -122,8 +122,10 @@ export default function WordPageClient({ word }: Props) {
                     <span className="font-semibold">{index + 1}.</span>
                     {form && <span className="font-semibold text-solarized-base01 dark:text-solarized-base1">{form}</span>}
                     {repMark && sense.id === word.rep && (
-                      <span className="text-sm text-solarized-yellow" title={tr('word.representative', 'Main sense')}>
-                        ★ <span className="sr-only">{tr('word.representative', 'Main sense')}</span>
+                      // ★は読み上げない（aria-hidden）。読み上げは sr-only の文だけ、マウスの説明は★の title（同じ文を2回読ませない）
+                      <span className="text-sm text-solarized-yellow">
+                        <span aria-hidden="true" title={tr('word.representative', 'Main sense')}>★</span>
+                        <span className="sr-only">{tr('word.representative', 'Main sense')}</span>
                       </span>
                     )}
                   </div>

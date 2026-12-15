@@ -72,11 +72,12 @@ test("MS-03 src の文字列で書いた t('…') のキーが全部 en.json に
       assert.ok(en.has(key), `${rel(f)} の t('${key}') が en.json に無い`);
     }
   }
-  assert.ok(n > 50, `拾った t() の数 ${n}`);
+  // 拾えていないことを見落とさないための下限（静的な HTML に出る文言は tr() に移したので、t() は 40 ほど）
+  assert.ok(n > 30, `拾った t() の数 ${n}`);
   t.diagnostic(`t() ${n}`);
 });
 
-test("MS-03b（設計に足した）src の文字列で書いた tr('…')（語ページと TranslationCard の、文言を読む前は英語にする t の包み）のキーも en.json にある", () => {
+test("MS-03b（設計に足した）src の文字列で書いた tr('…')（文言を読む前は英語にする t の包み。語ページ・TranslationCard・ヘッダーのボタン・クイズ・about など）のキーも en.json にある", () => {
   const en = messages("en");
   let n = 0;
   for (const f of srcFiles()) {

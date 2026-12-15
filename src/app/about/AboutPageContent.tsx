@@ -9,9 +9,19 @@ import { VoiceSelector } from '@/components/VoiceSelector';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { useTranslations } from '@/hooks/useTranslations';
 import { Heart, Github, Coffee, Shield, Database, Lightbulb } from 'lucide-react';
+import enMessages from '../../../public/messages/en.json';
+
+/** 英語の文言（en.json）をキーで引く。about は文が長いので、英語を写さずに en.json を束ねる（about のページだけ） */
+function enText(key: string): string {
+  let v: unknown = enMessages;
+  for (const k of key.split('.')) v = v !== null && typeof v === 'object' ? (v as Record<string, unknown>)[k] : undefined;
+  return typeof v === 'string' ? v : key;
+}
 
 function AboutContent() {
-  const { t } = useTranslations();
+  const { t, isLoading } = useTranslations();
+  // 文言を読む前は英語（静的な HTML にキーの文字列を出さない）
+  const tr = (key: string) => (isLoading ? enText(key) : t(key));
   const router = useRouter();
 
   // 改行文字を<br>タグに変換するヘルパー関数
@@ -48,7 +58,7 @@ function AboutContent() {
               </button>
             </h1>
             <p className="text-lg text-stone-600 dark:text-stone-300">
-              {t('about.subtitle')}
+              {tr('about.subtitle')}
             </p>
           </div>
         </div>
@@ -63,28 +73,28 @@ function AboutContent() {
             <div className="flex items-center mb-4">
               <Database className="w-6 h-6 text-solarized-blue mr-2" />
               <h2 className="text-2xl font-bold text-stone-800 dark:text-stone-100">
-                {t('about.overview.title')}
+                {tr('about.overview.title')}
               </h2>
             </div>
             <p className="text-stone-600 dark:text-stone-300 leading-relaxed mb-4">
-              {formatText(t('about.overview.description'))}
+              {formatText(tr('about.overview.description'))}
             </p>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
               <div className="bg-solarized-base3 dark:bg-solarized-base03 rounded-lg p-3">
                 <div className="text-2xl font-bold text-solarized-blue">4,600+</div>
-                <div className="text-sm text-stone-600 dark:text-stone-300">{t('about.stats.words')}</div>
+                <div className="text-sm text-stone-600 dark:text-stone-300">{tr('about.stats.words')}</div>
               </div>
               <div className="bg-solarized-base3 dark:bg-solarized-base03 rounded-lg p-3">
                 <div className="text-2xl font-bold text-solarized-orange">8</div>
-                <div className="text-sm text-stone-600 dark:text-stone-300">{t('about.stats.languages')}</div>
+                <div className="text-sm text-stone-600 dark:text-stone-300">{tr('about.stats.languages')}</div>
               </div>
               <div className="bg-solarized-base3 dark:bg-solarized-base03 rounded-lg p-3">
                 <div className="text-2xl font-bold text-solarized-orange">11</div>
-                <div className="text-sm text-stone-600 dark:text-stone-300">{t('about.stats.ui_languages')}</div>
+                <div className="text-sm text-stone-600 dark:text-stone-300">{tr('about.stats.ui_languages')}</div>
               </div>
               <div className="bg-solarized-base3 dark:bg-solarized-base03 rounded-lg p-3">
                 <div className="text-2xl font-bold text-solarized-green">100%</div>
-                <div className="text-sm text-stone-600 dark:text-stone-300">{t('about.stats.free')}</div>
+                <div className="text-sm text-stone-600 dark:text-stone-300">{tr('about.stats.free')}</div>
               </div>
             </div>
           </section>
@@ -94,11 +104,11 @@ function AboutContent() {
             <div className="flex items-center mb-4">
               <Lightbulb className="w-6 h-6 text-solarized-yellow mr-2" />
               <h2 className="text-2xl font-bold text-stone-800 dark:text-stone-100">
-                {t('about.purpose.title')}
+                {tr('about.purpose.title')}
               </h2>
             </div>
             <p className="text-stone-600 dark:text-stone-300 leading-relaxed">
-              {formatText(t('about.purpose.description'))}
+              {formatText(tr('about.purpose.description'))}
             </p>
           </section>
 
@@ -107,18 +117,18 @@ function AboutContent() {
             <div className="flex items-center mb-4">
               <Shield className="w-6 h-6 text-solarized-orange mr-2" />
               <h2 className="text-2xl font-bold text-stone-800 dark:text-stone-100">
-                {t('about.disclaimer.title')}
+                {tr('about.disclaimer.title')}
               </h2>
             </div>
             <ul className="text-stone-600 dark:text-stone-300 space-y-2 list-disc list-inside">
               <li>
-                {t('about.disclaimer.accuracy')}
+                {tr('about.disclaimer.accuracy')}
               </li>
               <li>
-                {t('about.disclaimer.responsibility')}
+                {tr('about.disclaimer.responsibility')}
               </li>
               <li>
-                {t('about.disclaimer.liability')}
+                {tr('about.disclaimer.liability')}
               </li>
             </ul>
           </section>
@@ -128,11 +138,11 @@ function AboutContent() {
             <div className="flex items-center mb-4">
               <Github className="w-6 h-6 text-stone-600 dark:text-stone-300 mr-2" />
               <h2 className="text-2xl font-bold text-stone-800 dark:text-stone-100">
-                {t('about.opensource.title')}
+                {tr('about.opensource.title')}
               </h2>
             </div>
             <p className="text-stone-600 dark:text-stone-300 leading-relaxed mb-4">
-              {formatText(t('about.opensource.description'))}
+              {formatText(tr('about.opensource.description'))}
             </p>
             <a 
               href="https://github.com/kako-jun/noun-gender" 
@@ -141,7 +151,7 @@ function AboutContent() {
               className="inline-flex items-center px-4 py-2 bg-stone-600 hover:bg-stone-700 dark:bg-stone-500 dark:hover:bg-stone-600 text-white rounded-lg transition-colors font-medium"
             >
               <Github className="w-4 h-4 mr-2" />
-              {t('about.opensource.button')}
+              {tr('about.opensource.button')}
             </a>
           </section>
 
@@ -150,11 +160,11 @@ function AboutContent() {
             <div className="flex items-center mb-4">
               <Heart className="w-6 h-6 text-solarized-red mr-2" />
               <h2 className="text-2xl font-bold text-stone-800 dark:text-stone-100">
-                {t('about.support.title')}
+                {tr('about.support.title')}
               </h2>
             </div>
             <p className="text-stone-600 dark:text-stone-300 leading-relaxed mb-4">
-              {formatText(t('about.support.description'))}
+              {formatText(tr('about.support.description'))}
             </p>
             <a 
               href="https://github.com/sponsors/kako-jun" 
@@ -163,7 +173,7 @@ function AboutContent() {
               className="inline-flex items-center px-4 py-2 bg-solarized-blue hover:bg-solarized-blue/80 text-white rounded-lg transition-colors font-medium"
             >
               <Coffee className="w-4 h-4 mr-2" />
-              {t('about.support.button')}
+              {tr('about.support.button')}
             </a>
           </section>
 

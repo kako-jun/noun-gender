@@ -15,7 +15,9 @@ interface QuizProps {
 }
 
 export function Quiz({ onClose }: QuizProps) {
-  const { t } = useTranslations();
+  const { t, isLoading: translationsLoading } = useTranslations();
+  // 文言を読む前は英語（静的な HTML にキーの文字列を出さない。最初の画面の3つ）
+  const tr = (key: string, fallback: string) => (translationsLoading ? fallback : t(key));
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
@@ -177,7 +179,7 @@ export function Quiz({ onClose }: QuizProps) {
           <div className="bg-solarized-base2 dark:bg-solarized-base02 rounded-2xl p-8 m-4 max-w-md w-full border border-solarized-base1 dark:border-solarized-base01 shadow-xl pointer-events-auto">
             <div className="flex justify-between items-center mb-4">
               <h2 className="text-2xl font-bold text-solarized-base01 dark:text-solarized-base1">
-                {t('quiz.title')}
+                {tr('quiz.title', 'Gender Quiz')}
               </h2>
               <button
                 onClick={onClose}
@@ -187,7 +189,7 @@ export function Quiz({ onClose }: QuizProps) {
               </button>
             </div>
             <p className="text-solarized-base00 dark:text-solarized-base0 mb-6 whitespace-pre-line">
-              {t('quiz.description')}
+              {tr('quiz.description', 'Test your knowledge of noun genders!\nChoose a language and get 10 random words to identify their gender.')}
             </p>
             
             {/* Language Selection */}
@@ -224,7 +226,7 @@ Select Language
               ) : (
                 <>
                   <Play className="w-4 h-4 mr-2" />
-                  {t('quiz.startQuiz')}
+                  {tr('quiz.startQuiz', 'Start Quiz')}
                 </>
               )}
             </Button>

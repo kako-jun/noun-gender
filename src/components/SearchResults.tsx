@@ -32,7 +32,9 @@ export const SearchResults = React.memo(function SearchResults({
   total,
   onShowMore
 }: SearchResultsProps) {
-  const { t, locale } = useTranslations();
+  const { t, locale, isLoading: translationsLoading } = useTranslations();
+  // 文言を読む前は英語（キーの文字列を出さない。語ページ・TranslationCard と同じ）
+  const tr = (key: string, fallback: string) => (translationsLoading ? fallback : t(key));
   const totalCount = total ?? results.length;
 
   // 検索モードで検索クエリがない場合は何も表示しない
@@ -118,7 +120,7 @@ export const SearchResults = React.memo(function SearchResults({
               {/* 代表でない意味に当たったときの印（意味の番号は出さない。10章の 93.） */}
               {!result.rep && (
                 <span className="text-xs text-solarized-base00 dark:text-solarized-base0 border border-solarized-base1 dark:border-solarized-base01 rounded-full px-2 py-0.5">
-                  {t('search.otherSense')}
+                  {tr('search.otherSense', 'other sense')}
                 </span>
               )}
               <div className="transform transition-transform duration-200 hover:scale-110">
