@@ -1,7 +1,7 @@
 {
   "en": "blade",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -11,48 +11,51 @@
         "fr": {
           "word": "lame",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "de": {
           "word": "Klinge",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "es": {
           "word": "hoja",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "it": {
           "word": "lama",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "pt": {
           "word": "lâmina",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "ru": {
           "word": "лезвие",
           "gender": "n",
-          "status": "legacy"
+          "status": "filled"
         },
         "ar": {
           "word": "نصل",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "hi": {
           "word": "ब्लेड",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "A long narrow leaf of grass or a similar plant",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "a long narrow leaf of grass or similar plant"
-  ],
+  "draft_senses": [],
   "retired": []
 }

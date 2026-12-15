@@ -11,48 +11,46 @@
         "fr": {
           "word": "dépense",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "de": {
-          "word": "Kosten",
+          "word": "Ausgabe",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "es": {
           "word": "gasto",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "it": {
           "word": "spesa",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "pt": {
           "word": "despesa",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "ru": {
           "word": "расход",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "ar": {
           "word": "مصروف",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "hi": {
           "word": "खर्च",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         }
       }
     }
   ],
-  "draft_senses": [
-    "the costs incurred in or required for something"
-  ],
+  "draft_senses": [],
   "retired": []
 }

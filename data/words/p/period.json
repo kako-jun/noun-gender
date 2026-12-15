@@ -1,7 +1,7 @@
 {
   "en": "period",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -49,11 +49,13 @@
           "status": "legacy"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "A punctuation mark ending a sentence",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "the interval of time between recurrences",
-    "a punctuation mark"
-  ],
+  "draft_senses": [],
   "retired": []
 }

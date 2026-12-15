@@ -1,7 +1,7 @@
 {
   "en": "decree",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -11,48 +11,51 @@
         "fr": {
           "word": "décret",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "de": {
           "word": "Erlass",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "es": {
           "word": "decreto",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "it": {
           "word": "decreto",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "pt": {
           "word": "decreto",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "ru": {
           "word": "указ",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "ar": {
           "word": "مرسوم",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "hi": {
           "word": "फ़रमान",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "A judgment or decision of certain courts",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "a judgment or decision of certain courts"
-  ],
+  "draft_senses": [],
   "retired": []
 }

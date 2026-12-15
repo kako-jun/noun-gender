@@ -11,48 +11,46 @@
         "fr": {
           "word": "coût",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "de": {
           "word": "Kosten",
           "plural_only": true,
-          "status": "legacy"
+          "status": "filled"
         },
         "es": {
           "word": "costo",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "it": {
           "word": "costo",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "pt": {
           "word": "custo",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "ru": {
           "word": "стоимость",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "ar": {
           "word": "تكلفة",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "hi": {
           "word": "लागत",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         }
       }
     }
   ],
-  "draft_senses": [
-    "the price paid for something"
-  ],
+  "draft_senses": [],
   "retired": []
 }

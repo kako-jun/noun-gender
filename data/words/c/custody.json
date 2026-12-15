@@ -1,7 +1,7 @@
 {
   "en": "custody",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -11,48 +11,51 @@
         "fr": {
           "word": "garde",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "de": {
           "word": "Sorgerecht",
           "gender": "n",
-          "status": "legacy"
+          "status": "filled"
         },
         "es": {
           "word": "custodia",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "it": {
           "word": "custodia",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "pt": {
           "word": "custódia",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "ru": {
           "word": "опека",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "ar": {
           "word": "حضانة",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "hi": {
-          "word": "हिरासत",
-          "gender": "f",
-          "status": "legacy"
+          "word": "संरक्षण",
+          "gender": "m",
+          "status": "filled"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "Imprisonment or confinement by the authorities",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "imprisonment or confinement"
-  ],
+  "draft_senses": [],
   "retired": []
 }

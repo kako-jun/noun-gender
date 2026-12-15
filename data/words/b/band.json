@@ -1,7 +1,7 @@
 {
   "en": "band",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 4,
   "senses": [
     {
       "id": 1,
@@ -11,49 +11,56 @@
         "fr": {
           "word": "bande",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "de": {
           "word": "Band",
           "gender": "n",
-          "status": "legacy"
+          "status": "filled"
         },
         "es": {
           "word": "banda",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "it": {
           "word": "banda",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "pt": {
           "word": "banda",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "ru": {
           "word": "лента",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "ar": {
           "word": "شريط",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "hi": {
           "word": "पट्टी",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "A group of people with a common interest or purpose",
+      "tr": {}
+    },
+    {
+      "id": 3,
+      "gloss_en": "A musical ensemble",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "a group of people with a common interest or purpose",
-    "a musical ensemble"
-  ],
+  "draft_senses": [],
   "retired": []
 }

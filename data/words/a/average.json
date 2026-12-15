@@ -11,48 +11,46 @@
         "fr": {
           "word": "moyenne",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "de": {
           "word": "Durchschnitt",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "es": {
           "word": "promedio",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "it": {
           "word": "media",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "pt": {
           "word": "média",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         },
         "ru": {
           "word": "среднее",
           "gender": "n",
-          "status": "legacy"
+          "status": "filled"
         },
         "ar": {
           "word": "متوسط",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "hi": {
           "word": "औसत",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         }
       }
     }
   ],
-  "draft_senses": [
-    "the result obtained by adding quantities together and dividing"
-  ],
+  "draft_senses": [],
   "retired": []
 }

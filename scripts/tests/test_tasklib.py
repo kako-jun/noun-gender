@@ -1,5 +1,6 @@
 """scripts/tasklib.py のテスト（キー・組 A/B/C・対象の選び方・文字の検査。docs/data-model.md 11章）。"""
 
+import re
 import unittest
 
 from support import RepoCase, bank, sense, tr, vw, word, wl
@@ -340,25 +341,39 @@ class CheckEnglishTest(unittest.TestCase):
 
 
 class RealDataTest(unittest.TestCase):
-    """本物の data/words/（書かない）。訳語の検査で落ちるのは bulgogi の ru だけ。"""
+    """本物の data/words/（書かない）。データは作業のたびに変わるので、特定の語や件数に固定せず不変条件だけを見る。"""
 
-    def test_only_bulgogi_ru_fails(self):
+    def test_char_failures_match_w04(self):
+        # 訳語の文字検査（check_word の「使えない文字」）で落ちる (語, 意味, 言語) の集合が、validate.py の W04 と一致する。
         words = tl.load_words(wl.ROOT)
-        self.assertGreater(len(words), 4000)
-        bad = []
+        self.assertGreater(len(words), 0)
+        bad, w04 = set(), set()
         for slug, w in words.items():
             for s in w["senses"]:
                 for lang, t in s["tr"].items():
-                    if lang in wl.GENDER_LANGS and tl.check_word(lang, t["word"]):
-                        bad.append((slug, lang, t["word"]))
-        self.assertEqual(bad, [("bulgogi", "ru", "bulgogi")])
+                    if lang in wl.GENDER_LANGS and any("使えない文字" in m for _, m in tl.check_word(lang, t["word"])):
+                        bad.add((slug, s["id"], lang))
+            for code, msg in vw.word_warnings(w):
+                m = re.match(r"意味 (\d+) の (\w+) の訳語", msg)
+                if code == "W04" and m and m.group(2) in wl.GENDER_LANGS:
+                    w04.add((slug, int(m.group(1)), m.group(2)))
+        self.assertEqual(bad, w04)
 
     def test_groups_cover_every_word(self):
         words = tl.load_words(wl.ROOT)
         g = tl.groups(words)
         self.assertEqual(set(g), set(words))
-        self.assertEqual(g["bulgogi"], "A")  # W04
-        self.assertEqual(g["swift"], "A")  # W03
+        self.assertLessEqual(set(g.values()), {"A", "B", "C"})
+        a = tl.group_a(words)
+        self.assertEqual({s for s, k in g.items() if k == "A"}, a)  # 組 A は group_a と一致
+        # W03・W04 の警告がある語（form を持たない語）と、form を持つ語は、必ず組 A
+        for slug, w in words.items():
+            if any("form" in s for s in w["senses"]) or any(c in ("W03", "W04") for c, _ in vw.word_warnings(w)):
+                self.assertEqual(g[slug], "A", slug)
+        # 組 B は A 以外で draft_senses がある語、C は残り
+        for slug, w in words.items():
+            if g[slug] != "A":
+                self.assertEqual(g[slug], "B" if w["draft_senses"] else "C", slug)
 
 
 if __name__ == "__main__":
