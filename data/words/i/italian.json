@@ -1,7 +1,7 @@
 {
   "en": "italian",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -50,11 +50,13 @@
           "status": "legacy"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "The Romance language of Italy",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "a person of Italian descent",
-    "the Romance language of Italy"
-  ],
+  "draft_senses": [],
   "retired": []
 }

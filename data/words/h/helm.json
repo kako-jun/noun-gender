@@ -1,7 +1,7 @@
 {
   "en": "helm",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -49,10 +49,13 @@
           "status": "legacy"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "A position of leadership or control",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "a position of leadership or control"
-  ],
+  "draft_senses": [],
   "retired": []
 }

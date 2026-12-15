@@ -1,7 +1,7 @@
 {
   "en": "critic",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -49,10 +49,13 @@
           "status": "legacy"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "A professional reviewer of books, films, art, or performances",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "a professional reviewer"
-  ],
+  "draft_senses": [],
   "retired": []
 }

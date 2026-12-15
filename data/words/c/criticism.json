@@ -1,7 +1,7 @@
 {
   "en": "criticism",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -49,10 +49,13 @@
           "status": "legacy"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "Analysis and judgment of the merits and faults of a work",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "analysis and judgment of merits and faults"
-  ],
+  "draft_senses": [],
   "retired": []
 }

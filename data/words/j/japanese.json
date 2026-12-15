@@ -1,7 +1,7 @@
 {
   "en": "japanese",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -50,10 +50,13 @@
           "status": "legacy"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "The language spoken in Japan",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "the language spoken in Japan"
-  ],
+  "draft_senses": [],
   "retired": []
 }

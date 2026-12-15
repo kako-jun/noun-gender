@@ -1,7 +1,7 @@
 {
   "en": "funk",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 4,
   "senses": [
     {
       "id": 1,
@@ -49,11 +49,18 @@
           "status": "legacy"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "A strong musty smell",
+      "tr": {}
+    },
+    {
+      "id": 3,
+      "gloss_en": "A style of rhythmic dance music",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "a strong musty smell",
-    "a style of rhythmic dance music"
-  ],
+  "draft_senses": [],
   "retired": []
 }

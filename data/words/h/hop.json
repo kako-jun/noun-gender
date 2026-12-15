@@ -1,7 +1,7 @@
 {
   "en": "hop",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 4,
   "senses": [
     {
       "id": 1,
@@ -49,11 +49,18 @@
           "status": "legacy"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "A short journey, especially by air",
+      "tr": {}
+    },
+    {
+      "id": 3,
+      "gloss_en": "The dried flower cone of a climbing plant, used in brewing beer",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "a short journey, especially by air",
-    "the dried flower cone of the hop plant used in brewing"
-  ],
+  "draft_senses": [],
   "retired": []
 }

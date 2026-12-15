@@ -1,7 +1,7 @@
 {
   "en": "brilliant",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -48,10 +48,13 @@
           "status": "legacy"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "Exceptionally clever or talented",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "exceptionally clever"
-  ],
+  "draft_senses": [],
   "retired": []
 }

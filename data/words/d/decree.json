@@ -1,7 +1,7 @@
 {
   "en": "decree",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -49,10 +49,13 @@
           "status": "legacy"
         }
       }
+    },
+    {
+      "id": 2,
+      "gloss_en": "A judgment or decision of certain courts",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "a judgment or decision of certain courts"
-  ],
+  "draft_senses": [],
   "retired": []
 }
