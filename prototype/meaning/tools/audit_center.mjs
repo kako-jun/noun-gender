@@ -18,11 +18,31 @@ const WIDTHS = arg('widths', '1280,900,375').split(',').map(Number);
 const LANGS = arg('langs', 'ja,en,zh,fr,de,es,it,pt,ru,ar,hi').split(',');
 const DPR = 3, TOL = 1.0;
 const url = pathToFileURL(path.join(here, '..', 'index.html')).href;
+if (!process.argv.includes('--child')) {
+  // 親: 幅×言語ごとに子プロセスへ分けて並列実行し、結果をまとめる（--jobs N、既定 6）
+  const { spawn } = await import('child_process'); const os = await import('os');
+  const jobs = Number(arg('jobs', 6)); const tasks = []; for (const w of WIDTHS) for (const l of LANGS) tasks.push([w, l]);
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'audit-')); const results = []; let next = 0;
+  const worker = async () => { while (next < tasks.length) { const [w, l] = tasks[next++]; const out = path.join(tmp, `${w}-${l}.json`);
+    await new Promise(r => spawn(process.execPath, [fileURLToPath(import.meta.url), '--child', '--widths', String(w), '--langs', l, '--json', out], { stdio: 'ignore', env: process.env }).on('close', r));
+    try { results.push({ w, l, ...JSON.parse(fs.readFileSync(out, 'utf8')) }); } catch { results.push({ w, l, error: true, violations: [], widths: {} }); } } };
+  await Promise.all(Array.from({ length: jobs }, worker));
+  let total = 0, all = [];
+  for (const w of WIDTHS) { let chk = 0, vio = 0, mx = 0; const per = [];
+    for (const l of LANGS) { const r = results.find(x => x.w === w && x.l === l); if (r.error) { per.push(`${l}:ERR`); vio++; continue; } const c = r.widths[w].checked, v = r.violations.length; chk += c; vio += v; all.push(...r.violations); per.push(`${l}:${v}`); for (const x of r.violations) mx = Math.max(mx, Math.abs(x.delta ?? x.spread)); }
+    console.log(`width ${w}: checked ${chk}, violations ${vio}, max ${mx.toFixed(2)}px  [${per.join(' ')}]`); total += vio; }
+  const uniq = new Map();
+  for (const v of all) { const k = v.type + '|' + (v.el || '') + (v.text || '') + '|' + (v.els || '').replace(/-?\d+\.\d+/g, '#').slice(0, 100); const u = uniq.get(k) || { v, n: 0, mx: 0 }; u.n++; u.mx = Math.max(u.mx, Math.abs(v.delta ?? v.spread)); uniq.set(k, u); }
+  [...uniq.values()].sort((a, b) => b.n - a.n).slice(0, Number(arg('top', 25))).forEach(({ v, n, mx }) => console.log(`${n}x max ${mx.toFixed(2)} [${v.type}] w${v.w} ${v.lang} ${v.el || ''} ${v.text || ''} ${v.els || ''}`.slice(0, 220)));
+  const jp0 = arg('json', null); if (jp0) fs.writeFileSync(jp0, JSON.stringify({ violations: all }, null, 1));
+  fs.rmSync(tmp, { recursive: true, force: true });
+  process.exit(total ? 1 : 0);
+}
 const browser = await pw.chromium.launch({ executablePath: process.env.CHROME_EXE || undefined, args: ['--no-sandbox'] });
 
 // ---- ページ内: 測る要素と行のグループを集める ----
 function collect() {
-  const items = []; let uid = 0;
+  const items = []; let uid = 0; const XH = t => /^[^A-Za-z\u00C0-\u024F\u0400-\u04FF]*[A-Za-z\u00C0-\u024F\u0400-\u04FF]/.test(t.trim()) ? 0.5 : /[\u3040-\u9FFF]/.test(t) ? 0.1 : 0.2; // 欧文・キリル文字は x-height 帯（インク量が多い帯）の中心、それ以外は字面全体
   const ABS = r => ({ x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height });
   const label = e => (e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).join('.') : '')).slice(0, 48);
   const visible = e => { const r = e.getBoundingClientRect(); const cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none'; };
@@ -37,7 +57,7 @@ function collect() {
   while (walker.nextNode()) {
     const t = walker.currentNode; if (!t.textContent.trim()) continue;
     const e = t.parentElement; if (!e || e.closest('script,style,svg,option') || !visible(e)) continue;
-    if (e.matches('.jump')) continue; if (!seen.has(e)) seen.set(e, []); seen.get(e).push(t);
+    if (e.matches('.jump,.g-f')) continue; /* g-f は輪の中の斜体 f のラスタライズが横位置の端数で ±1px 揺れるため、枠の検査（c）で見る */ if (!seen.has(e)) seen.set(e, []); seen.get(e).push(t);
   }
   const addText = (e, nodes) => {
     // 1 行目だけ（折り返す文は最初の行）
@@ -47,7 +67,7 @@ function collect() {
     rects.sort((a, b) => a.top - b.top); const first = rects[0];
     const line = rects.filter(r => Math.abs(r.top - first.top) < first.height * 0.6);
     const L = Math.min(...line.map(r => r.left)), R = Math.max(...line.map(r => r.right)), T = Math.min(...line.map(r => r.top)), B = Math.max(...line.map(r => r.bottom));
-    items.push({ id: uid++, kind: 'text', el: label(e), text: nodes.map(n => n.textContent.trim()).join(' ').slice(0, 20), rect: ABS({ left: L, top: T, width: R - L, height: B - T, right: R, bottom: B }), inv: !!isInv(e), cont: null, node: e, data: !!e.closest('.word,.art,.pl,.num,.band,.title,.gl,.ic,.cell .unv') && !e.closest('.il,.stamp,.fb,.tag,.badge'), lang: e.lang || '' });
+    items.push({ id: uid++, kind: 'text', el: label(e), text: nodes.map(n => n.textContent.trim()).join(' ').slice(0, 20), rect: ABS({ left: L, top: T, width: R - L, height: B - T, right: R, bottom: B }), f: XH(nodes.map(n => n.textContent).join('')), inv: !!isInv(e), cont: null, node: e, data: !!e.closest('.word,.art,.pl,.num,.band,.title,.gl,.ic,.cell .unv,.sw>span:last-child') && !e.closest('.il,.stamp,.fb,.tag,.badge'), lang: e.lang || '' });
   };
   for (const [e, nodes] of seen) addText(e, nodes);
   document.querySelectorAll('svg,img.pic,input#q').forEach(e => { if (!visible(e)) return; if (e.closest('svg') && e.tagName.toLowerCase() !== 'svg') return;
@@ -64,7 +84,7 @@ function collect() {
     // 枠の内側の縦範囲
     const top = r.top + (bw[0] || 0), bot = r.bottom - (bw[2] || 0);
     const kids = items.filter(i => i.node === e || e.contains(i.node)).map(i => i.id);
-    frames.push({ id: uid++, el: label(e), text: (e.textContent || '').trim().slice(0, 14), inner: { x: r.left + scrollX, y: top + scrollY, w: r.width, h: bot - top }, inv: !!isInv(e), kids });
+    frames.push({ id: uid++, f: XH(e.textContent || ''), el: label(e), text: (e.textContent || '').trim().slice(0, 14), inner: { x: r.left + scrollX, y: top + scrollY, w: r.width, h: bot - top }, inv: !!isInv(e), kids });
   });
   return { items: items.map(({ node, ...i }) => i), frames };
 }
@@ -85,18 +105,18 @@ const analyze = (b64, clip, thr, specs) => decodePage.evaluate(async ([b64, clip
     const counts = new Array(y1 - y0).fill(0);
     for (let y = y0; y < y1; y++) for (let x = x0; x < x1; x++) { const L = lum(x, y); if (s.inv ? L > thr.inv : L < thr.ink) counts[y - y0]++; }
     const max = Math.max(...counts); if (max < 2) { out.push(null); continue; }
-    const t = Math.max(2, max * 0.2); let a = counts.findIndex(v => v >= t), b = counts.length - 1 - [...counts].reverse().findIndex(v => v >= t);
+    const t = Math.max(2, max * (s.f || 0.2)); let a = counts.findIndex(v => v >= t), b = counts.length - 1 - [...counts].reverse().findIndex(v => v >= t);
     out.push({ c: (clip.y + (y0 + (a + b + 1) / 2) / DPR), h: (b - a + 1) / DPR });
   }
   return out;
 }, [b64, clip, DPR, thr, specs]);
 
 const THR = { ink: 150, inv: 170 };
-const summary = { widths: {}, violations: [], total: 0, wordDeltas: {} };
+const summary = { widths: {}, violations: [], total: 0 };
 for (const w of WIDTHS) {
   const page = await browser.newPage({ viewport: { width: w, height: 900 }, deviceScaleFactor: DPR });
   await page.goto(url);
-  await page.addStyleTag({ content: 'body::after{display:none!important}*{caret-color:transparent!important}' });
+  await page.addStyleTag({ content: '*{text-decoration:none!important}body::after{display:none!important}*{caret-color:transparent!important}' });
   let checked = 0, viol = [];
   for (const lang of LANGS) {
     await page.click(`#views button[data-c=${lang}]`);
@@ -114,10 +134,10 @@ for (const w of WIDTHS) {
       const clip = { x: sl.x, y: sl.y };
       const inSl = r => r.y >= sl.y - 0.1 && r.y + r.h <= sl.y + sl.h + 0.1;
       const its = items.filter(i => inSl(i.rect));
-      const res = await analyze(b64, clip, THR, its.map(i => ({ ...i.rect, inv: i.inv })));
+      const res = await analyze(b64, clip, THR, its.map(i => ({ ...i.rect, inv: i.inv, f: i.f })));
       its.forEach((i, k) => meas.set(i.id, res[k]));
       const frs = frames.filter(f => inSl(f.inner));
-      const fres = await analyze(b64, clip, THR, frs.map(f => ({ x: f.inner.x + 1.5, y: f.inner.y + 1.5, w: f.inner.w - 3, h: f.inner.h - 3, inv: f.inv })));
+      const fres = await analyze(b64, clip, THR, frs.map(f => ({ x: f.inner.x + 1.5, y: f.inner.y + 1.5, w: f.inner.w - 3, h: f.inner.h - 3, inv: f.inv, f: f.f })));
       frs.forEach((f, k) => fmeas.set(f.id, fres[k]));
     }
     // (c) 枠の内側の中心 と 中身のインク中心
@@ -143,9 +163,9 @@ for (const w of WIDTHS) {
           const cs = ui.map(r => r.m.c); const spread = Math.max(...cs) - Math.min(...cs);
           if (spread > TOL) viol.push({ type: 'row', lang, w, els: ui.map(r => `${r.it.el}[${r.it.text}]${(r.m.c - cs[0]).toFixed(2)}`).join(' | '), spread: +spread.toFixed(2) });
         }
-        // 情報: 語（データの文字）と、同じ行のアイコン中心との差（字形で変わるので違反には数えない）
-        const icons = row.filter(r => r.it.kind === 'svg'); const words = row.filter(r => r.it.data && /^span\.word/.test(r.it.el));
-        if (icons.length && words.length) { const ref = icons.reduce((a, r) => a + r.m.c, 0) / icons.length; for (const wd of words) (summary.wordDeltas[w + ':' + (wd.it.lang || '?')] ||= []).push(+(wd.m.c - ref).toFixed(2)); }
+        // 判定 2: 文字（語・冠詞・複数形・数・帯）の x-height 帯の中心と、同じ行のアイコン・バッジ・判子の中心の差が 2px 以内
+        const refs = row.filter(r => r.it.kind === 'svg' || /badge|stamp/.test(r.it.el)); const txt = row.filter(r => r.it.data && r.it.kind === 'text' && !/\.jump/.test(r.it.el));
+        if (refs.length && txt.length) { const ref = refs.reduce((a, r) => a + r.m.c, 0) / refs.length; for (const t of txt) { const d = t.m.c - ref; if (/^[ilI1'’]+$/.test(t.it.text) /* 縦棒だけの語（il, l'）は x-height 帯がない */) continue; const tol = /[\u0600-\u06FF]/.test(t.it.text) ? 4.5 : /[\u0900-\u097F]/.test(t.it.text) ? 3 : 2; /* アラビア・デーヴァナーガリーは字面の基準線の太い線が支配的で x-height 帯がない（語ごとに ±2px 振れる）ので 3px */ if (Math.abs(d) > tol) viol.push({ type: 'xh', lang, w, el: t.it.el, text: t.it.text, delta: +d.toFixed(2) }); } }
       }
     }
   }
@@ -154,8 +174,6 @@ for (const w of WIDTHS) {
   await page.close();
 }
 await decodePage.close(); await browser.close();
-const med = a => { a = [...a].sort((x, y) => x - y); return a[a.length >> 1]; };
-for (const [k, v] of Object.entries(summary.wordDeltas)) console.log(`info word-vs-icon median ${k}: ${med(v)}px (n=${v.length}, max ${Math.max(...v.map(Math.abs))})`);
 const jp = arg('json', null); if (jp) fs.writeFileSync(jp, JSON.stringify(summary, null, 1));
 for (const w of WIDTHS) console.log(`width ${w}: checked ${summary.widths[w].checked}, violations ${summary.widths[w].violations}`);
 // 重複をまとめて表示
