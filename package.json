@@ -30,6 +30,7 @@
     "dev": "next dev",
     "prebuild": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-data.ts",
     "build": "next build",
+    "check-built-html": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-built-html.ts",
     "build-data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-data.ts",
     "gen-types": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/gen-types.ts",
     "test:data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test scripts/tests/*.test.ts",

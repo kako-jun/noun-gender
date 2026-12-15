@@ -1,10 +1,14 @@
 // 語ファイル data/words/ をビルドのときだけ読む（docs/data-model.md 2章・3章、設計第2版 8章 5.）。
 // import するのは語ページ（src/app/word/[slug]/page.tsx）と src/app/sitemap.ts だけ。ブラウザと Worker では読まない
 // （語ページはビルドで静的に作る）。Node のテスト（scripts/tests/）も直接 import するので、import のパスに .ts まで書く。
+// 語ページの組み立ての部品（repSense・headingOf・slugOf など）は node: を使わない ./word-view.ts にある（10章の 101.）。
 
 import { readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import type { Word } from "../types/word.ts";
+import { WORD_LANGS, headingOf, repSense, senseTranslations, slugOf } from "./word-view.ts";
+
+export { headingOf, repSense, slugOf } from "./word-view.ts";
 
 /** slug の形（docs/data-model.md 2章） */
 export const SLUG_PATTERN = /^[a-z0-9]+(?:[-_][a-z0-9]+)*$/;
@@ -61,25 +65,8 @@ export function readWord(slug: string, dir: string = wordsDir()): Word | null {
   }
 }
 
-/** 代表の意味 */
-export function repSense(word: Word): Word["senses"][number] {
-  const s = word.senses.find((x) => x.id === word.rep);
-  if (s === undefined) throw new Error(`${word.en}: rep ${word.rep} を id に持つ意味が無い`);
-  return s;
-}
-
-/** 語の見出しの表記: 代表の意味の form、無ければ en（docs/data-model.md 10章の 1.） */
-export function headingOf(word: Word): string {
-  return repSense(word).form ?? word.en;
-}
-
-/** 語の slug: en の空白を _ にしたもの（docs/data-model.md 2章） */
-export function slugOf(word: Word): string {
-  return word.en.replaceAll(" ", "_");
-}
-
-/** 語ページの説明文とキーワードに出す言語の順（画面の SUPPORTED_LANGUAGES・一覧のカードの CARD_LANGS と同じ） */
-export const META_LANGS = ["ar", "fr", "de", "hi", "it", "pt", "ru", "es"] as const;
+/** 語ページの説明文とキーワードに出す言語の順（語ページの訳の WORD_LANGS・画面の SUPPORTED_LANGUAGES・一覧のカードの CARD_LANGS と同じ） */
+export const META_LANGS = WORD_LANGS;
 
 /** 語ページの metadata（Next の Metadata に入る形。data.ts は next を import しないので形だけを書く） */
 export type WordMetadata = {
@@ -90,16 +77,14 @@ export type WordMetadata = {
 };
 
 /**
- * 語ページ /word/{slug} の metadata（docs/data-model.md 10章の 90.）。見出しは headingOf()、訳は代表の意味の性が m・f・n の訳だけを
- * META_LANGS の順に。og:url は slug で作る（見出しの表記 /word/America は dynamicParams = false で 404 になる）。
+ * 語ページ /word/{slug} の metadata（docs/data-model.md 10章の 90.・98.）。見出しは headingOf()、訳は代表の意味の訳を全部
+ * （mf と複数形だけの名詞も。senseTranslations()）META_LANGS の順に。og:url は slug で作る（見出しの表記 /word/America は
+ * dynamicParams = false で 404 になる）。
  */
 export function wordMetadata(word: Word): WordMetadata {
   const heading = headingOf(word);
   const rep = repSense(word);
-  const translations = META_LANGS.flatMap((lang) => {
-    const t = rep.tr[lang];
-    return t && (t.gender === "m" || t.gender === "f" || t.gender === "n") ? [{ language: lang, translation: t.word }] : [];
-  });
+  const translations = senseTranslations(rep);
   const languages = translations.map((t) => t.language.toUpperCase()).join(", ");
   const description = rep.gloss_en
     ? `${heading}: ${rep.gloss_en}. Gender info in ${languages}.`

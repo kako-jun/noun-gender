@@ -2,7 +2,8 @@
   "common": {
     "close": "Закрыть",
     "tryAgain": "Попробовать снова",
-    "changeLanguage": "Изменить язык"
+    "changeLanguage": "Изменить язык",
+    "back": "Назад"
   },
   "header": {
     "subtitle": "Освойте роды существительных во всех языках"
@@ -16,7 +17,8 @@
     "resultsFound": "Найдено {count} результатов",
     "showMore": "Показать ещё",
     "networkError": "Ошибка сети",
-    "networkErrorMessage": "Проверьте подключение к сети и попробуйте снова"
+    "networkErrorMessage": "Проверьте подключение к сети и попробуйте снова",
+    "otherSense": "другое значение"
   },
   "tabs": {
     "search": "Поиск",
@@ -29,7 +31,9 @@
   "gender": {
     "masculine": "Мужской",
     "feminine": "Женский",
-    "neuter": "Средний"
+    "neuter": "Средний",
+    "common": "Общий род",
+    "pluralOnly": "только мн. ч."
   },
   "languages": {
     "Arabic": "Арабский",
@@ -67,6 +71,14 @@
     "question": "Вопрос {current} / {total}",
     "complete": "Викторина завершена!",
     "loadingQuiz": "Загрузка викторины..."
+  },
+  "word": {
+    "translations": "Переводы",
+    "example": "Пример",
+    "representative": "Основное значение",
+    "senseCandidates": "Варианты значений",
+    "unsorted": "не разобраны",
+    "legacyNote": "Переводы этого слова перенесены из старых данных и ещё не проверены."
   },
   "about": {
     "subtitle": "О проекте",

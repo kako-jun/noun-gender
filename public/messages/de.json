@@ -2,7 +2,8 @@
   "common": {
     "close": "Schließen",
     "tryAgain": "Nochmal versuchen",
-    "changeLanguage": "Sprache ändern"
+    "changeLanguage": "Sprache ändern",
+    "back": "Zurück"
   },
   "header": {
     "subtitle": "Meistern Sie Substantivgeschlechter in allen Sprachen"
@@ -16,7 +17,8 @@
     "resultsFound": "{count} Ergebnisse gefunden",
     "showMore": "Mehr anzeigen",
     "networkError": "Netzwerkfehler",
-    "networkErrorMessage": "Bitte überprüfen Sie Ihre Netzwerkverbindung und versuchen Sie es erneut"
+    "networkErrorMessage": "Bitte überprüfen Sie Ihre Netzwerkverbindung und versuchen Sie es erneut",
+    "otherSense": "andere Bedeutung"
   },
   "tabs": {
     "search": "Suchen",
@@ -29,7 +31,9 @@
   "gender": {
     "masculine": "Maskulin",
     "feminine": "Feminin",
-    "neuter": "Neutrum"
+    "neuter": "Neutrum",
+    "common": "Maskulin oder Feminin",
+    "pluralOnly": "nur Plural"
   },
   "languages": {
     "Arabic": "Arabisch",
@@ -67,6 +71,14 @@
     "question": "Frage {current} / {total}",
     "complete": "Quiz abgeschlossen!",
     "loadingQuiz": "Quiz wird geladen..."
+  },
+  "word": {
+    "translations": "Übersetzungen",
+    "example": "Beispiel",
+    "representative": "Hauptbedeutung",
+    "senseCandidates": "Bedeutungskandidaten",
+    "unsorted": "unsortiert",
+    "legacyNote": "Die Übersetzungen dieses Wortes stammen aus den alten Daten und wurden noch nicht geprüft."
   },
   "about": {
     "subtitle": "Über dieses Projekt",

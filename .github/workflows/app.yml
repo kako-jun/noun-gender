@@ -50,6 +50,11 @@ jobs:
       - name: next build
         run: npm run build
 
+      # 作られた静的な HTML（.next/server/app/）に文言のキーがそのまま出ていないこと、語ページの意味の場所
+      # （<section id="s{id}">・消した意味の <span id>）と★が語ファイルと合うことを確かめる（scripts/check-built-html.ts）
+      - name: 静的な HTML の検査
+        run: npm run check-built-html
+
       # Cloudflare に載せる形（.open-next/）。中で next build をもう一度動かす（standalone の出力が要るため）
       - name: OpenNext のビルド
         run: npx opennextjs-cloudflare build

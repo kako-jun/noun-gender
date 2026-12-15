@@ -2,7 +2,8 @@
   "common": {
     "close": "Cerrar",
     "tryAgain": "Intentar de nuevo",
-    "changeLanguage": "Cambiar idioma"
+    "changeLanguage": "Cambiar idioma",
+    "back": "Volver"
   },
   "header": {
     "subtitle": "Domina los géneros de sustantivos en todos los idiomas"
@@ -16,7 +17,8 @@
     "resultsFound": "Se encontraron {count} resultados",
     "showMore": "Mostrar más",
     "networkError": "Error de red",
-    "networkErrorMessage": "Verifique su conexión de red e intente nuevamente"
+    "networkErrorMessage": "Verifique su conexión de red e intente nuevamente",
+    "otherSense": "otro sentido"
   },
   "tabs": {
     "search": "Buscar",
@@ -29,7 +31,9 @@
   "gender": {
     "masculine": "Masculino",
     "feminine": "Femenino",
-    "neuter": "Neutro"
+    "neuter": "Neutro",
+    "common": "Común",
+    "pluralOnly": "solo plural"
   },
   "languages": {
     "Arabic": "Árabe",
@@ -67,6 +71,14 @@
     "question": "Pregunta {current} / {total}",
     "complete": "¡Quiz Completo!",
     "loadingQuiz": "Cargando quiz..."
+  },
+  "word": {
+    "translations": "Traducciones",
+    "example": "Ejemplo",
+    "representative": "Sentido principal",
+    "senseCandidates": "Sentidos candidatos",
+    "unsorted": "sin ordenar",
+    "legacyNote": "Las traducciones de esta palabra provienen de los datos antiguos y aún no se han verificado."
   },
   "about": {
     "subtitle": "Acerca de este proyecto",

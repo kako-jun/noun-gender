@@ -11,6 +11,9 @@ import { pathToFileURL } from "node:url";
 import { META_LANGS, SITE_URL, SLUG_PATTERN, headingOf, listSlugs, readWord, repSense, slugOf, wordMetadata, wordsDir } from "../../src/lib/data.ts";
 import type { Word } from "../../src/types/word.ts";
 import { COL_EN, COL_SLUG } from "../../src/lib/search-index.ts";
+import { hasLegacy, orderedSenses, retiredAnchors, senseTranslations, showRepMark } from "../../src/lib/word-view.ts";
+import { CARD_LANGS, rowTranslations } from "../../src/lib/index-table.ts";
+import type { IndexRow } from "../../src/lib/search-index.ts";
 import {
   EXAMPLES_DIR,
   EXAMPLE_NAMES,
@@ -19,6 +22,7 @@ import {
   copyExamples,
   putWord,
   realIndex,
+  realWordsLoaded,
   sense,
   tmpDir,
   tr,
@@ -292,7 +296,7 @@ describe("wordMetadata（語ページの metadata。10章の 90.）", () => {
     assert.deepEqual(wordMetadata(rep2).keywords, ["Polish", "noun gender", "polonais", "fr gender"], "代表の意味の訳だけ");
   });
 
-  it("DA-09 訳は性の符号が m・f・n のものだけを META_LANGS の順に（mf・性の無い複数形は出さない）", () => {
+  it("DA-09 訳は代表の意味の訳を全部 META_LANGS の順に（mf・性の無い複数形も。10章の 98.）", () => {
     const w = word("x", {
       senses: [
         sense(1, {
@@ -307,8 +311,19 @@ describe("wordMetadata（語ページの metadata。10章の 90.）", () => {
       ],
     }) as unknown as Word;
     const m = wordMetadata(w);
-    assert.deepEqual(m.keywords, ["x", "noun gender", "إكس", "икс", "equis", "ar gender", "ru gender", "es gender"]);
-    assert.ok(m.description.endsWith("Gender info in AR, RU, ES."), m.description);
+    assert.deepEqual(m.keywords, [
+      "x", "noun gender", "إكس", "ixe", "Iksen", "икс", "equis", "ar gender", "fr gender", "de gender", "ru gender", "es gender",
+    ]);
+    assert.ok(m.description.endsWith("Gender info in AR, FR, DE, RU, ES."), m.description);
+  });
+
+  it("DA-09 例の people: de の Leute（性の無い複数形）が keywords の de の位置（fr peuple のあと、hi लोग の前）に入る", (t) => {
+    const kw = wordMetadata(readWord("people", exampleWords(t)) as Word).keywords;
+    const i = kw.indexOf("Leute");
+    assert.ok(i > 0, JSON.stringify(kw));
+    assert.equal(kw[i - 1], "peuple");
+    assert.equal(kw[i + 1], "लोग");
+    assert.ok(kw.includes("de gender"));
   });
 
   it("DA-09 本物のデータの全部の語: og:url は sitemap の語の URL と同じ（全部が listSlugs() の slug）", () => {
@@ -321,6 +336,93 @@ describe("wordMetadata（語ページの metadata。10章の 90.）", () => {
   it("META_LANGS は一覧のカードの言語の順 CARD_LANGS と同じ", async () => {
     const { CARD_LANGS } = await import("../../src/lib/index-table.ts");
     assert.deepEqual([...META_LANGS], [...CARD_LANGS]);
+  });
+});
+
+// ---- 語ページの部品（word-view.ts）を本物の全部の語で（PR 6。数は決め打ちしない。G13） ----
+
+type RawWord = {
+  en: string;
+  rep: number;
+  senses: { id: number; tr: Record<string, { word?: string; plural_only?: boolean; status?: string }> }[];
+  draft_senses: string[];
+  retired: { id: number; merged_into?: number }[];
+};
+
+/** 本物の索引の slug ごとの代表の行（slug の最初の行） */
+function realRepRows(): Map<string, IndexRow> {
+  const m = new Map<string, IndexRow>();
+  for (const r of realIndex().rows) if (!m.has(r[COL_SLUG])) m.set(r[COL_SLUG], r);
+  return m;
+}
+
+describe("word-view.ts（本物のデータ）", () => {
+  it("DA-10 全部の語で投げず、意味の順・訳・retired の場所・★・注記の数が別に数えた数と合う", (t) => {
+    const reps = realRepRows();
+    const words = realWordsLoaded();
+    let multi = 0;
+    let legacy = 0;
+    let draft = 0;
+    let marks = 0;
+    let legacyWords = 0;
+    let anchorWords = 0;
+    for (const lw of words) {
+      const raw = lw.data as RawWord;
+      const x = lw.data as Word;
+      const slug = raw.en.replaceAll(" ", "_");
+      const os = orderedSenses(x);
+      assert.equal(os[0].id, raw.rep, slug);
+      assert.equal(os.length, raw.senses.length, slug);
+      const row = reps.get(slug);
+      assert.ok(row !== undefined, `${slug} の代表の行`);
+      assert.deepEqual(senseTranslations(repSense(x)), rowTranslations(row, CARD_LANGS), slug);
+      // 消した意味の場所: 今のデータに消した意味が無くても、あとで retired に記録しても通る形で（N4。数は決め打ちしない）
+      const anchors = retiredAnchors(x);
+      const live = new Set(raw.senses.map((y) => y.id));
+      const placed = [...anchors.top, ...Object.values(anchors.into).flat()];
+      assert.equal(new Set(placed).size, placed.length, `${slug}: 消した意味の id が2回出る`);
+      assert.deepEqual(
+        [...placed].sort((a, b) => a - b),
+        [...new Set(raw.retired.map((r) => r.id).filter((id) => !live.has(id)))].sort((a, b) => a - b),
+        `${slug}: 場所を作る id = retired のうち今の意味に無い id`,
+      );
+      assert.deepEqual(anchors.top, [...anchors.top].sort((a, b) => a - b), `${slug}: top は id の順`);
+      for (const id of anchors.top) {
+        const m = raw.retired.find((r) => r.id === id)?.merged_into;
+        assert.ok(m === undefined || !live.has(m), `${slug}: s${id} はまとめ先 ${m} があるのに一覧の先頭`);
+      }
+      for (const [k, ids] of Object.entries(anchors.into)) {
+        assert.ok(live.has(Number(k)), `${slug}: into のキー ${k} は今の意味の id`);
+        assert.deepEqual(ids, [...ids].sort((a, b) => a - b), `${slug}: into[${k}] は id の順`);
+        for (const id of ids) assert.equal(raw.retired.find((r) => r.id === id)?.merged_into, Number(k), `${slug}: s${id} のまとめ先`);
+      }
+      if (placed.length > 0) anchorWords++;
+      if (showRepMark(x)) marks++;
+      if (hasLegacy(x)) legacyWords++;
+      // 別の数え方
+      if (new Set(raw.senses.map((y) => y.id)).size >= 2) multi++;
+      if (/"status":"legacy"/.test(JSON.stringify(raw.senses))) legacy++;
+      if (raw.draft_senses.length > 0) draft++;
+    }
+    assert.equal(marks, multi, "★の出る語 = 意味が2つ以上の語");
+    assert.equal(legacyWords, legacy, "注記の出る語 = legacy の訳がある語");
+    t.diagnostic(`語 ${words.length}、意味が2つ以上 ${multi}、legacy がある語 ${legacy}、draft_senses がある語 ${draft}、消した意味の場所がある語 ${anchorWords}`);
+  });
+
+  it("DA-11 全部の語の wordMetadata: keywords の数は 2 + 2 × 代表の意味の8言語の訳の数。代表の意味の複数形だけの訳語も keywords にある", (t) => {
+    let plWords = 0;
+    for (const lw of realWordsLoaded()) {
+      const raw = lw.data as RawWord;
+      const rs = raw.senses.find((y) => y.id === raw.rep);
+      assert.ok(rs !== undefined, raw.en);
+      const langs = CARD_LANGS.filter((l) => typeof rs.tr[l]?.word === "string" && rs.tr[l]?.word !== "");
+      const kw = wordMetadata(lw.data as Word).keywords;
+      assert.equal(kw.length, 2 + 2 * langs.length, raw.en);
+      const pls = langs.filter((l) => rs.tr[l]?.plural_only === true);
+      if (pls.length > 0) plWords++;
+      for (const l of pls) assert.ok(kw.includes(rs.tr[l]?.word as string), `${raw.en} ${l} ${rs.tr[l]?.word}`);
+    }
+    t.diagnostic(`代表の意味に複数形だけの訳がある語 ${plWords}`);
   });
 });
 

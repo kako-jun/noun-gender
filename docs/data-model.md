@@ -4,9 +4,9 @@
 設計の経緯は [Issue #8](https://github.com/kako-jun/noun-gender/issues/8)（意味を単位にする再設計）にある。
 データ作業の進め方は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10)、見た目は [Issue #9](https://github.com/kako-jun/noun-gender/issues/9) で扱う。
 
-**今の状態（PR 5 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
-入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）、検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts` と、索引と manifest を書いて古い索引を消す `scripts/lib/build-files.ts`。`npm run build` の前に prebuild で動く）・検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`・schema から作る型 `src/types/word.ts` とその生成器 `scripts/gen-types.ts`（PR 4）、索引を読む `src/lib/index-table.ts`・`src/lib/search.ts` と語ファイルを読む `src/lib/data.ts`、語ページの静的生成、CI `.github/workflows/app.yml`（PR 5）。
-アプリは D1 を読まなくなり、検索・一覧・クイズ・統計はブラウザで索引を読み（8.3）、語ページ（`/word/[slug]`）はビルドのときに語ファイルから全部の語を静的に作る。HTTP の API（`/api/*`）と記憶術は PR 5 で消した。語ファイルを直すと、次のビルドでアプリに届く。D1 と KV の設定（`wrangler.jsonc`）は残っているが使っていない（外すのは PR 7）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
+**今の状態（PR 6 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
+入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）、検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts` と、索引と manifest を書いて古い索引を消す `scripts/lib/build-files.ts`。`npm run build` の前に prebuild で動く）・検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`・schema から作る型 `src/types/word.ts` とその生成器 `scripts/gen-types.ts`（PR 4）、索引を読む `src/lib/index-table.ts`・`src/lib/search.ts` と語ファイルを読む `src/lib/data.ts`、語ページの静的生成、CI `.github/workflows/app.yml`（PR 5）、語ページの組み立ての部品 `src/lib/word-view.ts` と訳の1行の部品 `src/components/TranslationCard.tsx`・静的な HTML の検査 `scripts/check-built-html.ts`（`npm run check-built-html`。CI の `app.yml` が `next build` のあとに動かす）（PR 6）。
+アプリは D1 を読まなくなり、検索・一覧・クイズ・統計はブラウザで索引を読み（8.3）、語ページ（`/word/[slug]`）はビルドのときに語ファイルから全部の語を静的に作る。HTTP の API（`/api/*`）と記憶術は PR 5 で消した。PR 6 から語ページは全部の意味（代表の意味が先）と意味の候補を出し、検索・一覧・クイズの結果から語ページへリンクする。カードと語ページは通性 `mf` と複数形だけの名詞の訳も出し、検索は ja・zh の見出し訳でも探せる。語ファイルを直すと、次のビルドでアプリに届く。D1 と KV の設定（`wrangler.jsonc`）は残っているが使っていない（外すのは PR 7）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
 
 この文書だけを読んで、PR 2 の検査スクリプト（`scripts/validate.py`・`scripts/fmt.py`）と PR 3 の移行スクリプト（`scripts/migrate_from_csv.py`）が書けるように書く。
 
@@ -136,10 +136,11 @@ ja・zh の訳に `gender` と `plural_only` は置けない。
 | fr, es, it, pt, ar, hi | `m`（男性）・`f`（女性）・`mf`（通性） |
 | de, ru | `m`（男性）・`f`（女性）・`n`（中性）・`mf`（通性） |
 
-- `mf`（通性）: 指す人によって性が変わる名詞。例 es `el artista` / `la artista`、fr `un artiste` / `une artiste`、it `il collega` / `la collega`。クイズの問題からは外す（PR 5 から。8.3）。de の `Künstler`（女性は別の語 `Künstlerin`）のように男性形と女性形で語が変わるものは `mf` にしない。
+- `mf`（通性）: 指す人によって性が変わる名詞。例 es `el artista` / `la artista`、fr `un artiste` / `une artiste`、it `il collega` / `la collega`。クイズの問題からは外す（PR 5 から。8.3）。カードと語ページには出す（PR 6 から。10章の 92.）。de の `Künstler`（女性は別の語 `Künstlerin`）のように男性形と女性形で語が変わるものは `mf` にしない。
 - 複数形だけの名詞（`plural_only: true`）:
   - de と ru の複数形だけの名詞は文法上の性を持たない（例 de `Kosten`・`Leute`・`Daten`、ru `похороны`・`ворота`・`выборы`）。de と ru では `plural_only: true` のときだけ `gender` を省ける（省くのが普通。両方書くと警告 W05）。
   - fr, es, it, pt, ar, hi の複数形だけの名詞は性を持つ（例 fr `les funérailles` f、`les ciseaux` m、es `las tijeras` f）。これらの言語では `plural_only: true` でも `gender` は必須。
+- クイズの選択肢は、この表の言語の値から `mf` を除いたもの（fr, es, it, pt, ar, hi は `m`・`f`、de, ru は `m`・`f`・`n`）を、いつも `m`・`f`・`n` の順に出す（PR 6 から。`index-table.ts` の `QUIZ_GENDERS`。10章の 103.）。複数形だけの名詞も問題にしない。
 - 旧 CSV の `pl`（de・ru の「複数形だけ」）は `gender` の値でなくなり、`plural_only: true` に移る（7章）。
 - 同じ綴りで意味によって性が違う訳語（同形異性語）は普通にある。例 fr `livre`（本 m / ポンド f）、`somme`（合計 f / うたた寝 m）、de `Kiefer`（あご m / 松 f）、es `cometa`（彗星 m / 凧 f）。意味を単位にするのは、こうした語を正しく持つため。検査は「同じ言語の同じ訳語で性が違う組」を警告（W01）に出すが、エラーにはしない。
 
@@ -1163,18 +1164,21 @@ TS の実装は `src/lib/normalize.ts`（PR 4）。`build-data.ts` が索引の�
 
 Node（22.23 の ICU は Unicode 17.0）と Python 3.13（`unicodedata` は Unicode 15.1）の違い: 1文字ずつ比べると、Python 3.13 で割り当てのある全文字（287,346文字）で `toLowerCase()`/`lower()` と NFKD の結果が一致する（PR 4 のレビューで確かめた）。ただし、語末のシグマ（Final_Sigma。`Σ` を語末なら `ς`、そうでなければ `σ` にする）の判定に使う文字の性質（Cased・Case_Ignorable）が Unicode 15.1 と 17.0 で変わった文字があるため、前後の文字によって `Σ` の小文字が Node と Python で `σ`/`ς` に分かれる並びがある。`Σ` の前後に1文字を置いて試すと分かれるのは U+0295（`ʕ`）と U+1171E の前後で、NFKD で U+0295 になる U+02E4（`ˤ`）も同じ（例 `AΣˤ` は Node で `aςʕ`、Python で `aσʕ`）。今のデータにギリシャ文字は無いので索引には出ない。PR 4 のテストで見張る。
 
-### 8.3 検索のしかた（PR 5 の動き）
+### 8.3 検索のしかた（PR 6 の動き）
 
-- 索引を読むのは `src/lib/search.ts` だけ。画面が索引を使うときは `search.ts` の7つの関数だけを呼ぶ: `search(query, langs, limit)`（検索）、`browse({prefix, offset, limit})`（一覧）、`letterCounts(prefix)`・`wordRange(prefix)`・`wordAtOffset(prefix, offset)`（一覧の文字の案内）、`quizQuestions(langs, count)`（クイズ）、`stats()`（統計）。どれも Promise を返す（あとで中身を Worker 側の検索に差し替えても画面を変えないため）。画面はほかに、検索ページの URL を読み書きする `langsFromParam(param)`・`searchUrl(query, langs)` も `search.ts` から import する（`index-table.ts` の関数を `search.ts` がそのまま出す。索引を読まない普通の関数で、Promise は返さない。下の `lang` の項と10章の 73.）。
+- 索引を読むのは `src/lib/search.ts` だけ。画面が索引を使うときは `search.ts` の7つの関数だけを呼ぶ: `search(query, langs, limit)`（検索）、`browse({prefix, offset, limit})`（一覧）、`letterCounts(prefix)`・`wordRange(prefix)`・`wordAtOffset(prefix, offset)`（一覧の文字の案内）、`quizQuestions(langs, count)`（クイズ）、`stats()`（統計）。どれも Promise を返す（あとで中身を Worker 側の検索に差し替えても画面を変えないため）。画面はほかに、検索ページの URL を読み書きする `langsFromParam(param)`・`searchUrl(query, langs)`、検索の言語のボタンの順 `SEARCH_LANGS`、語ページへのリンク先を作る `wordHref(slug, id, rep)` も `search.ts` から import する（`index-table.ts` のものを `search.ts` がそのまま出す。索引を読まない普通の関数と定数で、Promise は返さない。下の `lang` とリンクの項、10章の 73.・94.・102.）。
 - `search.ts` は manifest の `INDEX_URL` を `fetch` して索引を1回だけ読み、表を作って覚えておく（読み込みが落ちたら覚えを消し、次の呼び出しでもう一度読む）。manifest の `MANIFEST_INDEX_VERSION` がコードの `INDEX_VERSION` と違えば `fetch` せずに止まる。この決めごとは `index-table.ts` の `createIndexLoader(fetchIndex, manifestVersion)` にあり、`search.ts` は `fetch` と manifest の値を渡すだけ（10章の 89.）。ネットワークを使わない部品（表を作る、読み込みの決めごと、検索、一覧、文字ごとの数、クイズ、統計）は `src/lib/index-table.ts` にあり、Node のテストが直接 import する。
 - 表を作る（`buildTable()`）: 索引の `version`、`langs`（`INDEX_LANGS` と同じ順・同じ数）と形（`norm` の欄は `0` か文字列）を確かめ、`norm` の `0` の欄を元の文字列の `toLowerCase()` で埋めて、1行ごとに11個の検索キーの表を作る（8.1）。`""` は `0` と `=== 0` で見分ける。
 - 検索語を 8.2 で正規化し、空なら何も返さない。各行の検索キーの、英語の表記（いつも調べる）と、`langs` の言語（10言語のうちのもの。ja・zh の見出し訳も）の欄について、完全一致・前方一致・部分一致を調べる。
 - 並べ方: (1) 当たり方（完全一致 → 前方一致 → 部分一致）、(2) 英語の表記での当たりを訳語での当たりより先、(3) 当たった欄の検索キーの code point の数が少ない順、(4) 当たった欄の元の文字列を `toLowerCase()` したものが、検索語を「NFC にして前後の空白（8.2 の手順6の空白の文字）を除き `toLowerCase()` したもの」と完全に一致する行を先（`año` と `ano` はどちらも検索キーが `ano` になるので、`año` と打った人に `año` を先に出す）、(5) slug の昇順（ASCII のバイト順）。今の D1 の検索の順位の考え方を引き継ぐ。
-- 同じ slug の行が複数当たったら、一番よい当たりの1件だけを残す（並べ方が同じなら行の順で先のもの）。英語の表記で当たったときは代表の意味の行を出し、訳語で当たったときは当たった訳語を持つ意味の行を出す（設計第2版 6章）。訳が1つも無い行も出す（英語の表記で当たったとき）。
-- カードの訳は `langs` のうち性のある8言語の、性の符号が `m`・`f`・`n` の訳だけ（`mf` と `pl` と `+pl` の付いたものは出さない。意味を表に出すのは PR 6）。カードには意味の行（説明文）も例文も無い（索引に入れていないため。8.1）。語ページには代表の意味の `gloss_en` と `example_en` が出る。
+- 同じ slug の行が複数当たったら、一番よい当たりの1件だけを残す（並べ方が同じなら行の順で先のもの）。英語の表記で当たったときは代表の意味の行を出し（カードの `rep: true`）、訳語・見出し訳で当たったときは当たった訳を持つ意味の行を出す（設計第2版 6章。代表でない意味なら `rep: false`）。訳が1つも無い行も出す（英語の表記で当たったとき）。
+- カード（`Card`）は slug・意味の id・`rep`（代表の意味の行か）・行の英語の表記（`form`、無ければ `en`）・行の ja・zh の見出し訳（無ければ `""`）・訳。訳は `langs` のうち性のある8言語の、訳語のある訳を全部出す（PR 6 から。`mf` も、`+pl`・`pl` の複数形だけの名詞も。`gender` は `m`・`f`・`n`・`mf` か、de・ru の性の無い複数形の `null`、`pluralOnly` が複数形だけかを示す。性の符号を分けるのは `parseGenderCode()`。10章の 92.）。カードには意味の行（説明文）も例文も無い（索引に入れていないため。8.1・10章の 91.）。
+- 代表でない意味に当たったカードは、見出し（行の英語の表記）の横に小さく「別の意味」と出す。意味の番号は出さない（語ページの番号は並べた順で id と違うことがあるため。10章の 93.）。UI の言語が ja・zh で行に見出し訳があれば、英語の見出しの下に出す（10章の 96.）。
+- カードの英語の見出しは語ページへのリンク: 代表の意味なら `/word/{slug}`、ほかの意味なら `/word/{slug}#s{id}`（`wordHref()`）。`next/link` に `prefetch={false}` を付け、同じタブで開く（50枚の先読みで語ページの RSC を約 390 KB 読まないため。10章の 94.）。クイズの結果の一覧の各行も `/word/{slug}` へのリンク（`QuizQuestion` に `slug`・`senseId` がある）。
+- 語ページ（ビルドのときに語ファイルから作る。索引は使わない）は全部の意味を「代表の意味が先、残りは id の昇順」に番号付きで出し、意味ごとに `gloss_en`（または見出し訳）・8言語の訳・`example_en` を出す。`draft_senses` は意味の後ろに「意味の候補（未整理）」として出し、`retired` の id には古いリンクのための空の場所を置く。部品は `src/lib/word-view.ts`（10章の 95.〜101.）。
 - 表示は上位50件と「もっと見る」（押すたびに50件ずつ増やす。検索し直して上位 N 件を取る）。件数には当たった slug の数（`total`）を出す。「a」で 4,061件当たるが、検索そのものは約 9 ms（サーバー用 CPU）で、重いのは描くこと。
-- 検索ページの URL の `lang` が無いときは、画面の最初の選択と同じく全部の言語で検索する。`lang=`（空）は言語なしで、英語の表記だけで検索する（言語を全部外すと画面は `lang=` を書く。画面は検索ページの URL を `searchUrl()` だけで作る）。`lang` の中の、画面にボタンの無い言語（ja・zh・知らない符号）は捨て、`CARD_LANGS` の順に並べる（10章の 73.）。URL の読み方は `index-table.ts` の `langsFromParam()`（`search.ts` が出す）。
-- 一覧は slug ごとの代表の意味の行を slug の昇順に、50件ずつ出す。文字の案内は slug の先頭の文字ごとの語の数。クイズは選んだ言語の代表の意味のうち性の符号が `m`・`f`・`n` の訳から出す（`mf`・複数形だけの名詞は出さない。3.4）。選択肢の作り方は D1 の API のときのまま（PR 6 で直す）。統計は全部の行の、性のある8言語の空でない訳語を数える。
+- 検索ページの URL の `lang` が無いときは、画面の最初の選択と同じく全部の言語で検索する。`lang=`（空）は言語なしで、英語の表記だけで検索する（言語を全部外すと画面は `lang=` を書く。画面は検索ページの URL を `searchUrl()` だけで作る）。検索の言語のボタンは `SEARCH_LANGS`（性のある8言語を `CARD_LANGS` の順に、そのあとに Japanese・Chinese。PR 6 から）で、`lang` が無いときは10言語全部。`lang` の中の知らない符号は捨て、`SEARCH_LANGS` の順に並べる（10章の 73.・102.）。区切りは `-` のまま。ja・zh は見出し訳を探すだけで、カードの訳には出ない（`CARD_LANGS`・画面の `SUPPORTED_LANGUAGES` は8言語のまま）。URL の読み方は `index-table.ts` の `langsFromParam()`（`search.ts` が出す）。
+- 一覧は slug ごとの代表の意味の行を slug の昇順に、50件ずつ出す。文字の案内は slug の先頭の文字ごとの語の数。クイズは選んだ言語の代表の意味のうち性の符号がその言語の `QUIZ_GENDERS` に入る訳から出す（`mf`・複数形だけの名詞と、その言語で使えない性の壊れた訳は出さない。3.4）。選択肢はその言語の `QUIZ_GENDERS`（fr などは `m`・`f`、de・ru は `m`・`f`・`n`）を、乱数で並べずいつも `m`・`f`・`n` の順に出す（PR 6 から。10章の 103.）。統計は全部の行の、性のある8言語の空でない訳語を数える。
 - 索引の読み込みは遅延: 検索・一覧・クイズのページを開いたとき（3つのページの統計の見出しが `stats()` を呼ぶ）。トップページは一覧に移るので、初めて来た人は索引を読む。語ページと about は索引を読まず、索引を読む部品もページの JS に入らない（8.4 の実測）。語ページだけ見る人は索引を落とさない。
 
 ### 8.4 大きさの目安と切り替え条件
@@ -1257,6 +1261,35 @@ PR 5 の終わりのコードで、`cloudflare-env.d.ts`（`npm run cf-typegen` 
 - 索引の読み込みと検索（Node、サーバー用 CPU、本物の索引）: 表を作るのに約 23 ms（`JSON.parse` を含む）、「a」の検索（4,061件）で約 9 ms。
 - 見込み（計画のときの推定）との比較: `next build` の増えは約 8 秒（推定 30〜120 秒）、`.next/server/app/word/` は 249 MB（推定 100〜150 MB。1語の HTML が約 41 KB と思ったより大きい）、デプロイするファイルは 4,683（推定 約 4,700）。
 
+#### PR 6 の実測（意味の表示）
+
+PR 6 の終わりのコードで、PR 5 と同じ条件で測った。「前」は PR 6 の前の main（084913a）で、計画を書いたときの値。時間は1回だけ測った値で、ぶれる。
+
+| 項目 | 前（084913a） | 後（PR 6） |
+|---|---|---|
+| 索引 | 4,592行、931,174 バイト、gzip 259,028 バイト、ハッシュ `c7b27c48df` | 同じ（形を変えていない。10章の 91.） |
+| `npm run build` の時間（prebuild を含む） | 約 36.5 秒 | 約 32.2 秒 |
+| 静的なページ | 4,601 | 4,601 |
+| 最初に読む JS（共通） | 102 kB | 102 kB |
+| 最初に読む JS（/search・/browse・/quiz） | 130 kB・130 kB・117 kB | 135 kB・136 kB・122 kB |
+| 最初に読む JS（/word/[slug]・/about・/） | 118 kB・110 kB・102 kB | 121 kB・112 kB・102 kB |
+| `bank.html`・`bank.rsc` | 41,328 バイト・7,777 バイト | 45,976 バイト・7,823 バイト |
+| `npm run check-built-html` の時間 | | 約 2.3 秒（HTML 4,598 個、問題 0 件） |
+| `opennextjs-cloudflare build` の時間 | | 約 51 秒（Next のビルドを含む） |
+| デプロイする静的なファイル（assets と cache） | | 4,686（assets 86、cache 4,600） |
+| `handler.mjs` | | 7,103,544 バイト（gzip 1,001,694） |
+| Node のテスト（`npm run test:data`） | 647件（646 成功、1 スキップ） | 721件（720 成功、1 スキップ） |
+| Python のテスト（unittest） | | 150件（全部成功） |
+
+- /search・/browse・/quiz の増え（5〜6 kB）は、カードとクイズの結果のリンクに使った `next/link` の分。語ページの増え（3 kB）は `word-view.ts` と `TranslationCard.tsx` の分。about の増え（2 kB）は、文言を読む前に出す英語として `public/messages/en.json` を読み込んだ分。
+- `bank.html` の増え（約 4.6 KB）は、意味の番号・注記・意味の候補と、訳の行の文言（性の名前の読み上げ用の文字）の分。
+- 複数の意味・`mf`・見出し訳は本物のデータに無いので、例の語（`data/schema/examples/` の turkey・china・artist）を一時的に `data/words/` に置いてビルドし、語ページの HTML を見て確かめた（コミットしていない）: turkey は `s3`（まとめ先なしの retired）が一覧の先頭、意味1に★、意味2の番号の横に Turkey。china は `s3`（意味2にまとめた retired）が意味2の場所。artist は fr・es・it・pt に「Common」（通性）と ⚥。people は de の Leute に「plural only」。bank に意味の候補と注記。また、本物のデータの `next build` で作った静的な HTML（4,598ファイル）を全部調べ、`public/messages/en.json` のキーと同じ文字列はどのページにも出ない（10章の 104.）。同じビルドの索引で、fr の `Turquie` と ja の `トルコ`（ja を選んだとき）は turkey の意味2（`rep: false`、リンク先 `/word/turkey#s2`）に当たり、fr のクイズを全部の候補で作っても選択肢は `m`・`f` だけだった。
+- ブラウザでは確かめていない（テスト設計の「手で確かめること」のうち、ブラウザが要るもの。#9 か PR 7 で確かめる）。代わりに確かめたことを並べる。
+  - 検索結果50枚と一覧で語ページの RSC を先読みしないこと（カードにマウスを置いたときも）: していない。代わりに、カードとクイズの結果の `<Link>` に全部 `prefetch={false}` が付いていることをソースで確かめた（AW-11）。
+  - 検索結果のカードから `/word/china#s2` に移ったとき、意味2の場所までスクロールすること（Next のページの移動で `#` に行くか）: していない。代わりに、例の語の turkey で、fr の `Turquie` のカードのリンク先が `/word/turkey#s2` になること（索引と `wordHref()`）と、語ページの HTML の意味2の `<section>` に `id="s2"` があることを、別々に確かめた。
+  - UI を ja・zh にしたときに見出しが切り替わること（ちらつき）: していない。静的な HTML は en で作るので、切り替わるのは文言を読んだあと。見出しの規則は `labelFor()` のテストで確かめた。
+  - クイズのボタンが fr で2つ、de で3つになること: 画面ではしていない。代わりに、本物の索引で fr のクイズを全部の候補で作り、選択肢が `m`・`f` だけになることを確かめた（クイズの画面は `question.options` の数だけボタンを出す）。
+
 ## 9. 実装の順序
 
 設計第2版 8章のとおり。
@@ -1266,7 +1299,7 @@ PR 5 の終わりのコードで、`cloudflare-env.d.ts`（`npm run cf-typegen` 
 3. 移行: `scripts/migrate_from_csv.py` で `data/words/` を作り、同じ PR で旧 CSV を消した。CSV の検査の `scripts/validate.py` を消し、`validate_words.py` を `validate.py` に名前を変えた。CLAUDE.md・README.md・docs/data-pipeline.md を新しい形に書き換えた
 4. ビルド: 検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts`・`scripts/lib/build-files.ts`）と prebuild、検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`、schema から TS の型を作る `scripts/gen-types.ts`（`src/types/word.ts`）。CI に Node の版の確認・型の確認・Node のテスト・索引のビルドを足した。索引の大きさと build-data の時間を測った（8.4）。npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 で行った（8.4）
 5. アプリの配線（PR 5）: `src/lib/db.ts` と HTTP の API を消し、語ファイルを読む `src/lib/data.ts`（語ページの静的生成と sitemap）と、索引を読む `src/lib/index-table.ts`・`src/lib/search.ts`（検索・一覧・クイズ・統計）にした。記憶術と next-intl を消し、`npm ci` が通るようにした。CI `.github/workflows/app.yml`。アプリのビルドを測った（8.4）。決めたことは10章の 69. から
-6. 意味の表示: 語ページ・検索結果・クイズ
+6. 意味の表示（PR 6）: 語ページに全部の意味（代表の意味が先、番号と `id="s{id}"`）・意味ごとの訳と例文・意味の候補・`retired` の場所・`legacy` の注記を出し（`src/lib/word-view.ts`）、訳の1行を `src/components/TranslationCard.tsx` にまとめた。カードに `mf`・複数形だけの名詞・`rep`・見出し訳を持たせ、検索・一覧・クイズの結果から語ページへリンクする（`wordHref()`）。ja・zh の見出し訳で探すボタン（`SEARCH_LANGS`）を足し、クイズの選択肢を言語の性に合わせた（`QUIZ_GENDERS`）。抜けていた語ページの文言のキーを11言語に足した。索引の形は変えていない（ハッシュは `c7b27c48df` のまま）。実測は 8.4。決めたことは10章の 91. から
 7. デプロイと D1・KV の撤去（kako-jun の判断）
 8. #10: `tasks.py` と `apply.py`
 9. 穴埋めと legacy の確認を50語ずつ
@@ -1395,3 +1428,23 @@ PR 5（アプリの配線）で決めた細部。
 88. `src/app/sitemap.ts` は `import type { MetadataRoute } from 'next'` と、`.ts` まで書いた相対パスの `../lib/data.ts` だけを import する。Node のテストが本物の `sitemap.ts` を直接 import して `sitemap()` を呼ぶため（CI のデータのジョブには `node_modules` が無い）。`dynamic = 'force-static'` は残す（78.）。
 89. 索引の読み込みの決めごと（Promise を1つ覚える・失敗したら捨てる・manifest の版を比べる）を `src/lib/index-table.ts` の `createIndexLoader(fetchIndex, manifestVersion)` に移した（8.3）。`search.ts` は `fetch(INDEX_URL)` と HTTP のエラーの確かめを `fetchIndex` として、`MANIFEST_INDEX_VERSION` と一緒に渡すだけ。`search.ts` は生成物の manifest を import するので Node のテストが直接読めず、決めごとにテストが無いまま残るため。`createIndexLoader` は偽の `fetchIndex` で直接試し、`search.ts` の配線は写しで試す。
 90. 語ページの metadata（タイトル・説明・キーワード・og）を作る部分を `src/lib/data.ts` の `wordMetadata(word)` に移し、`page.tsx` はそれを返すだけにした。og:url は slug（`en` の空白を `_` にしたもの。`slugOf()`）で作る（見出しの表記の `/word/America` は `dynamicParams = false` で 404 になる）。説明とキーワードの言語の順は `META_LANGS`（ar fr de hi it pt ru es。画面の `SUPPORTED_LANGUAGES` と一覧のカードの `CARD_LANGS` と同じ）。`data.ts` は `next` を import しないので、返す型 `WordMetadata` は Next の `Metadata` に入る形だけを書いた。サイトの URL は `SITE_URL` にまとめ、sitemap も使う。
+
+PR 6（意味の表示）で決めた細部。
+
+91. 索引の形は変えない（`INDEX_VERSION` は 1 のまま、ハッシュは `c7b27c48df` のまま）。索引の行は1行1意味で、意味の id・行の英語の表記・性の符号（`mf`・`+pl`・`pl` を含む）・ja・zh の見出し訳がもうあり、`searchTable()` は訳語の当たりで当たった意味の行をもう返していた。無いのは `gloss_en` だけで、大きさのために入れない（設計第2版 5章）。カードは `gloss_en` を出さず、意味の違いは「別の意味」の印（93.）と語ページへのリンク（94.）で示す。
+92. カードと語ページの訳は、訳語が空の言語だけを落とし、通性 `mf` と複数形だけの名詞も出す（PR 5 までは `m`・`f`・`n` だけで、複数形だけの名詞の14語（de 7・ru 7）の訳を1つずつ落としていた）。`CardTranslation` の `gender` は `"m" | "f" | "n" | "mf" | null`（`null` は de・ru の性の無い複数形）で、`pluralOnly: boolean` を足した。性の符号を分けるのは `index-table.ts` の `parseGenderCode(code)`（`""` と知らない符号は `null`）。訳の1行は `src/components/TranslationCard.tsx` の1つの部品にし、検索・一覧のカードと語ページの両方が使う。`mf` は性の背景を無彩色にし、記号 `⚥` と文字の「通性」を出す。複数形だけの名詞は訳語の横に「複数形のみ」と出す。de・ru の性の無い複数形は背景を無彩色にし、記号を出さない。色や画像の作り込みは #9。`wordMetadata()` の訳にも `mf` と複数形を入れた。
+93. `Card` に `rep`（代表の意味の行か）と `ja`・`zh`（行の見出し訳。無ければ `""`）を足した。検索で代表でない意味に当たったとき、カードの見出しは行の英語の表記（`form`、無ければ `en`）のまま、横に小さく「別の意味」と出す。カードに意味の番号は出さない（語ページの番号は並べた順で、id とは違うことがあるため）。英語の表記で当たったときは今と同じく代表の意味の行（`rep: true`）。
+94. 語ページへのリンク先は `index-table.ts` の `wordHref(slug, id, rep)` だけで作る（代表なら `/word/{slug}`、ほかは `/word/{slug}#s{id}`。`search.ts` も出す）。検索・一覧のカードは英語の見出しを `<Link href={wordHref(...)} prefetch={false}>` にする（一覧も `SearchResults` を使う）。`next/link` は本番で画面に入ったリンクの先を先読みし、検索結果の50枚で語ページの RSC（1つ約 7.8 KB）を約 390 KB 読むため。クイズの結果の一覧は各行を `/word/{slug}` へのリンクにし、`QuizQuestion` に `slug`・`senseId` を足した。どれも同じタブで開く。
+95. 語ページは意味を「代表の意味が先、残りは id の昇順」（7.）に全部出し、並べた順に 1. 2. と番号を付け、各意味の場所に `id="s{id}"` を付ける（`word-view.ts` の `orderedSenses()`）。
+96. 意味の見出しは、UI の言語が ja・zh で `tr.ja.word`・`tr.zh.word` があれば見出し訳にし、下に `gloss_en` を出す。無ければ `gloss_en` を見出しにする（同じ文を2回出さない。`senseHeading(sense, locale)`）。見出し訳を選ぶ規則は `labelFor(locale, ja, zh)` の1つで、カードの見出し訳もこれを使う。UI の言語はブラウザで決まるので、静的な HTML には英語の見出しが入り、文言を読んだあとに切り替わる。意味の英語の表記（`form`、無ければ `en`）がページの見出し（`headingOf()`）と違えば番号の横に出す（turkey の意味2の Turkey。`senseForm()`）。検索・一覧のカードでも、UI の言語が ja・zh で行に見出し訳があれば英語の見出しの下に出す。ほかの UI の言語では見出し訳を出さない（3.2）。
+97. ★代表の意味の印は、意味が2つ以上の語にだけ出す（`showRepMark()`。設計第2版 6章の図は意味が1つでも印があるが、今は 4,592語全部の意味が1つで、全部に同じ印が出ても意味が無いため）。
+98. 語ページの訳は意味ごとに `CARD_LANGS` と同じ順の8言語（`word-view.ts` の `WORD_LANGS`。`data.ts` の `META_LANGS` も同じもの）で、`mf` と複数形も出す。音声とコピーのボタンは今のまま。ja・zh は見出しにだけ使い、訳の行には出さない（`senseTranslations()`）。`example_en` は意味ごとに出す。`draft_senses` は意味の後ろに「意味の候補（未整理）」として小さく並べる。訳の言語の説明文・例文（`tr.{lang}.gloss`・`example`）と ja・zh の `gloss` は、今のデータに1つも無いので出さない（#10 で書き始めてから）。
+99. `retired` の意味は出さない。`merged_into` がある id は、まとめ先の意味の場所に空の `<span id="s{id}">` を置き、無い id（とまとめ先が `senses` に無い id）は意味の一覧の先頭に置く（3.8。JS は使わない。`retiredAnchors()`）。どの場所でも id の昇順に置き、今の意味の id と同じ id の記録は飛ばす（同じ `id="s{n}"` が2つできないように。E09 が止めるが、語ページは壊れない）。
+100. status は訳ごとには出さない（今は全部が `legacy` で、全部の訳に印が付くだけになるため）。出す意味の訳に `legacy` が1つでもあれば、ページに1行だけ「この語の訳は旧データから移したもので、まだ確かめていません」と出す（`hasLegacy()`）。
+101. 語ページの組み立ての部品を新しい `src/lib/word-view.ts` に置き（`node:` と `'@/'` を使わない純粋な関数）、`data.ts` の `repSense()`・`headingOf()`・`slugOf()` もここに移した。`data.ts` は `./word-view.ts` を import して3つをそのまま出す（AW-04 に `./word-view.ts` を足した）。`'use client'` の語ページ（`WordPageClient.tsx`）は `data.ts`（`node:fs`）に届いてはいけない（AW-05）ので、部品を分けた。`word-view.ts` は `index-table.ts` の型だけを使い、語ページから索引の部品に届かない（AW-06）。
+102. 検索に ja・zh の見出し訳で探すボタンを足した。`index-table.ts` の `SEARCH_LANGS`（`CARD_LANGS` のあとに `ja`・`zh`）がボタンの順で、名前は `src/types/index.ts` の `LABEL_LANGUAGES`（Japanese・Chinese）。`langsFromParam()` は `SEARCH_LANGS` に無い符号を捨てて `SEARCH_LANGS` の順に並べ、`lang` が無いときは10言語全部にする（73. の「全部の言語」に合わせた）。区切りは `-` のまま、`lang=` は英語だけのまま。`CARD_LANGS` と `SUPPORTED_LANGUAGES` は8言語のまま（カード・一覧・クイズが使う）。見出し訳は今 0 なので、検索の結果は今は変わらない。ja のかなでの検索（8.2 の `kana`）はまだ。
+103. クイズの選択肢を言語の性に合わせた: `index-table.ts` の `QUIZ_GENDERS` は fr・es・it・pt・ar・hi が `m`・`f`、de・ru が `m`・`f`・`n`（3.4 の使える値から `mf` を除いたもの）。選択肢は乱数で並べず、いつも `m`・`f`・`n` の順にする（ボタンの場所が毎回同じになり、テストも決まる）。乱数は問題を選ぶのにだけ使う。`mf` と複数形だけの名詞を問題にしないのは今のまま（85.）。その言語の `QUIZ_GENDERS` に無い性（fr の欄の `n` など、壊れた行）の訳も問題にしない（正解がいつも選択肢にある）。代表でない意味は問題にしない。
+104. 語ページが呼んでいた `common.back`・`word.translations`・`word.example` のキーが11言語の `public/messages/*.json` のどれにも無く、`t()` はキーが無いとキーの文字列を返すので画面に `common.back` と出ていた。抜けていた3つと、新しい `word.representative`・`word.senseCandidates`・`word.unsorted`・`word.legacyNote`・`search.otherSense`・`gender.common`・`gender.pluralOnly` を11言語に足した。語ページと訳の1行は、文言を読む前は英語を出す（静的な HTML にキーの文字列を入れない）。前からほかのページの静的な HTML にもキーの文字列が出ていた（ヘッダーのボタンの `title` の `common.changeLanguage`・`audio.selectVoiceGender`、カードのボタンの `audio.play`・`copy.copy`、クイズの最初の画面の `quiz.title` など3つ、about の本文の `about.*` 全部）ので、同じように文言を読む前は英語にした（`tr(key, 英語)`。about は文が長いので英語を写さず、about のページだけ `en.json` を束ねて引く）。検索の「別の意味」の印も同じ。de の「通性」は `Utrum`（スウェーデン語などの男性と女性が1つになった性を指す）をやめ、`Maskulin oder Feminin` にした（ほかの言語の訳語は、その言語の文法で同じ語が男性にも女性にもなる名詞を指す言い方なので、そのまま）。語ページの★は読み上げない（`aria-hidden`。読み上げは `sr-only` の文だけ）。
+105. フォントを自分で配ること（`next/font/local` では Google の文字の範囲ごとの分け方を写せない）は PR 6 に入れず、kako-jun の了承を取ってから別の小さな PR で行う。about の11言語の文章に残る記憶術の説明、見た目の作り込み（`mf` の色や画像、★の印、番号の見せ方、クイズの国旗と英語のままの「Select Language」）は #9、デプロイと D1・KV の撤去は PR 7。
+106. `.github/workflows/app.yml` は `next build` のあとに「静的な HTML の検査」の手順で `scripts/check-built-html.ts`（`npm run check-built-html`。npm の依存なし）を動かす。ソースの文字を見るテスト（`app-wiring.test.ts`）では分からない本物の出力を、`.next/server/app/` の全部の HTML で確かめる（104.・95.・97.・99. を守る）。(1) `public/messages/en.json` のキー（`a.b` の形）と同じ見える文字（タグの間の文字。`<script>`・`<style>` の中身は見える文字ではないので除く）や属性の値が無い。(2) 語ページ（`word/{slug}.html`）が語ファイルごとにあり、意味の `<section id="s{id}">` の id の集まりが語ファイルの意味の id と同じ。(3) 消した意味の `<span id="s{id}">` の集まりが `retired` のうち今の意味に無い id と同じ。(4) ★は意味が2つ以上の語だけで、代表の意味の `<section>` の中に1つ。終了コードは 0（問題なし）・1（問題がある。全部を出してから止める）・2（引数の誤り・ディレクトリが無い）。本物のデータには今、意味が2つ以上の語も `retired` も無いので、(3) と (4) の★の場所の検査は CI では動いていない（fixture のテスト CH-03・CH-04 とソースのテスト AW-13・AW-16 が守る。#10 で語が入ると動く）。
+107. 文言を読む前は英語を出す包み（`tr`。about は `enText`）は、`TranslationsContext` の `isReady` を見る。`isReady` は文言を一度でも読めたら `true` になり、そのあとは `false` に戻らない（最初の読み込みに失敗したときは `false` のままで、英語を出し続ける）。`isLoading` は言語を切り替えて読んでいるあいだも `true` になるので、`isLoading` を見ると切り替えのたびに「前の言語 → 英語 → 次の言語」と英語が一瞬出ていた。`isReady` なら切り替えのあいだは前の言語のまま。サーバーで作るときとブラウザの最初の描画では `isReady` は `false` なので、静的な HTML は英語のままで hydration のずれも無い。ヘッダーの副題と検索・一覧の文言の束（`translations`）も同じく `isReady` を見る。

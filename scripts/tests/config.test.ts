@@ -2,7 +2,7 @@
 
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import { ROOT } from "./helpers.ts";
@@ -160,21 +160,7 @@ test("CF-06 public/robots.txt: Disallow: /api/ を外し、Sitemap の行は残�
   assert.ok(txt.split("\n").includes("Sitemap: https://noun-gender.llll-ll.com/sitemap.xml"));
 });
 
-test("CF-07 public/messages の11言語は同じキーの集まりで、どれも search.showMore が空でない", () => {
-  const keys = (o: unknown, pre = ""): string[] =>
-    o !== null && typeof o === "object"
-      ? Object.entries(o as Record<string, unknown>).flatMap(([k, v]) => keys(v, pre ? `${pre}.${k}` : k))
-      : [pre];
-  const dir = join(ROOT, "public", "messages");
-  const files = readdirSync(dir).filter((f) => f.endsWith(".json")).sort();
-  assert.deepEqual(files, ["ar", "de", "en", "es", "fr", "hi", "it", "ja", "pt", "ru", "zh"].map((l) => `${l}.json`));
-  const en = keys(JSON.parse(read("public/messages/en.json"))).sort();
-  for (const f of files) {
-    const j = JSON.parse(read(`public/messages/${f}`)) as { search?: { showMore?: unknown } };
-    assert.deepEqual(keys(j).sort(), en, f);
-    assert.ok(typeof j.search?.showMore === "string" && j.search.showMore.trim() !== "", f);
-  }
-});
+// CF-07（public/messages の11言語のキー）は messages.test.ts の MS-01・MS-02 に移した
 
 test("CF-08 open-next.config.ts: incrementalCache に staticAssetsIncrementalCache", () => {
   const code = read("open-next.config.ts");

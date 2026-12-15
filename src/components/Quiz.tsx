@@ -1,20 +1,23 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
+import Link from 'next/link';
 import { Play, RotateCcw, Check, X } from 'lucide-react';
 import { SUPPORTED_LANGUAGES } from '@/types';
 import { AudioButton } from './AudioButton';
 import { Button } from './ui/Button';
 import { getGenderStyle, getGenderSymbol } from '@/utils/genderStyles';
 import { useTranslations } from '@/contexts/TranslationsContext';
-import { quizQuestions, type QuizQuestion } from '@/lib/search';
+import { quizQuestions, wordHref, type QuizQuestion } from '@/lib/search';
 
 interface QuizProps {
   onClose: () => void;
 }
 
 export function Quiz({ onClose }: QuizProps) {
-  const { t } = useTranslations();
+  const { t, isReady } = useTranslations();
+  // 文言を読む前は英語（静的な HTML にキーの文字列を出さない。最初の画面の3つ）
+  const tr = (key: string, fallback: string) => (isReady ? t(key) : fallback);
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);
@@ -176,7 +179,7 @@ export function Quiz({ onClose }: QuizProps) {
           <div className="bg-solarized-base2 dark:bg-solarized-base02 rounded-2xl p-8 m-4 max-w-md w-full border border-solarized-base1 dark:border-solarized-base01 shadow-xl pointer-events-auto">
             <div className="flex justify-between items-center mb-4">
               <h2 className="text-2xl font-bold text-solarized-base01 dark:text-solarized-base1">
-                {t('quiz.title')}
+                {tr('quiz.title', 'Gender Quiz')}
               </h2>
               <button
                 onClick={onClose}
@@ -186,7 +189,7 @@ export function Quiz({ onClose }: QuizProps) {
               </button>
             </div>
             <p className="text-solarized-base00 dark:text-solarized-base0 mb-6 whitespace-pre-line">
-              {t('quiz.description')}
+              {tr('quiz.description', 'Test your knowledge of noun genders!\nChoose a language and get 10 random words to identify their gender.')}
             </p>
             
             {/* Language Selection */}
@@ -223,7 +226,7 @@ Select Language
               ) : (
                 <>
                   <Play className="w-4 h-4 mr-2" />
-                  {t('quiz.startQuiz')}
+                  {tr('quiz.startQuiz', 'Start Quiz')}
                 </>
               )}
             </Button>
@@ -268,9 +271,14 @@ Select Language
           <div className="space-y-2 mb-6">
             {questions.map((q, index) => (
               <div key={index} className="flex items-center justify-between text-sm mr-2">
-                <span className="text-solarized-base01 dark:text-solarized-base1">
+                {/* 語ページへ（同じタブ。先読みしない。docs/data-model.md 10章の 94.） */}
+                <Link
+                  href={wordHref(q.slug, q.senseId, true)}
+                  prefetch={false}
+                  className="text-solarized-base01 dark:text-solarized-base1 hover:text-solarized-blue hover:underline"
+                >
                   {getLanguageFlag(q.language)} {q.translation} ({q.english})
-                </span>
+                </Link>
                 <div className="flex items-center ml-4">
                   <span className={`mr-2 font-bold text-lg ${
                     q.correctGender === 'm' ? 'text-blue-500' :

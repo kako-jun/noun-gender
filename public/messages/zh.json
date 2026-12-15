@@ -2,7 +2,8 @@
   "common": {
     "close": "关闭",
     "tryAgain": "重试",
-    "changeLanguage": "更改语言"
+    "changeLanguage": "更改语言",
+    "back": "返回"
   },
   "header": {
     "subtitle": "掌握各种语言的名词性别"
@@ -16,7 +17,8 @@
     "resultsFound": "找到 {count} 个结果",
     "showMore": "显示更多",
     "networkError": "网络错误",
-    "networkErrorMessage": "请检查网络连接并重试"
+    "networkErrorMessage": "请检查网络连接并重试",
+    "otherSense": "其他义项"
   },
   "tabs": {
     "search": "搜索",
@@ -29,7 +31,9 @@
   "gender": {
     "masculine": "阳性",
     "feminine": "阴性",
-    "neuter": "中性"
+    "neuter": "中性",
+    "common": "通性",
+    "pluralOnly": "仅复数"
   },
   "languages": {
     "Arabic": "阿拉伯语",
@@ -67,6 +71,14 @@
     "question": "问题 {current} / {total}",
     "complete": "测验完成！",
     "loadingQuiz": "加载测验中..."
+  },
+  "word": {
+    "translations": "翻译",
+    "example": "例句",
+    "representative": "主要义项",
+    "senseCandidates": "候选义项",
+    "unsorted": "未整理",
+    "legacyNote": "本词的翻译迁移自旧数据，尚未核实。"
   },
   "about": {
     "subtitle": "关于此项目",

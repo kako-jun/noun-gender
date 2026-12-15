@@ -22,10 +22,16 @@ import {
   type Stats,
 } from '@/lib/index-table';
 
-export type { BrowseResult, Card, CardTranslation, QuizQuestion, SearchTableResult, Stats } from '@/lib/index-table';
+export type { BrowseResult, Card, CardTranslation, QuizQuestion, SearchTableResult, Stats, TranslationGender } from '@/lib/index-table';
 
 /** 検索ページの URL の lang を言語の並びにする（lang が無ければ全部の言語、`lang=` なら言語なし）と、検索ページの URL を作る（言語が空でも lang= を書く）。中身は index-table.ts */
 export { langsFromParam, searchUrl } from '@/lib/index-table';
+
+/** 検索の言語のボタンの順（性のある8言語のあとに ja・zh） */
+export { SEARCH_LANGS } from '@/lib/index-table';
+
+/** 語ページへのリンク先（代表の意味なら /word/{slug}、ほかは /word/{slug}#s{id}。10章の 94.）。索引は読まない */
+export { wordHref } from '@/lib/index-table';
 
 /** 索引を読んで検索キーの表を作る（1回だけ。失敗したら次に読み直す） */
 const loadTable = createIndexLoader(async () => {

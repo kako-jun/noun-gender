@@ -417,3 +417,134 @@ export function realIndex(): IndexFile {
 export function ids(cards: readonly { slug: string; id: number }[]): string[] {
   return cards.map((c) => `${c.slug}#${c.id}`);
 }
+
+// ---- PR 6（意味の表示）の fixture と部品 ----
+
+/**
+ * PR 6 のテスト設計の3語（JSON をそのまま。tr() は status を filled にしてしまうので使わない）。
+ * seal: 代表でない意味2に ja の見出し訳だけ。model: 代表でない意味2に es・pt の mf、de は Modell（意味1）と Model（意味2）。
+ * date: rep 2、retired の 3・6 は代表にまとめ、5 はまとめ先なし。id 4 があり 3 が無い。訳は全部 filled・reviewed。draft_senses が1つ。
+ */
+export function fixtureSenseWords(): Record<string, Json>[] {
+  return [
+    {
+      en: "seal",
+      rep: 1,
+      next_id: 3,
+      senses: [
+        {
+          id: 1,
+          gloss_en: "A marine mammal with flippers that lives in cold coastal waters",
+          example_en: "A seal was resting on the rocks near the harbor.",
+          tr: {
+            fr: { word: "phoque", gender: "m", status: "filled" },
+            de: { word: "Robbe", gender: "f", status: "filled" },
+            ja: { word: "アザラシ", status: "filled" },
+          },
+        },
+        {
+          id: 2,
+          gloss_en: "An engraved stamp used to make an official mark on a document",
+          tr: { ja: { word: "印章", status: "filled" } },
+        },
+      ],
+      draft_senses: [],
+      retired: [],
+    },
+    {
+      en: "model",
+      rep: 1,
+      next_id: 3,
+      senses: [
+        {
+          id: 1,
+          gloss_en: "A small copy of a building or object that shows how it looks",
+          tr: {
+            fr: { word: "maquette", gender: "f", status: "filled" },
+            de: { word: "Modell", gender: "n", status: "filled" },
+            es: { word: "maqueta", gender: "f", status: "filled" },
+            it: { word: "modellino", gender: "m", status: "filled" },
+            ru: { word: "макет", gender: "m", status: "filled" },
+          },
+        },
+        {
+          id: 2,
+          gloss_en: "A person whose job is to wear clothes for photographs or fashion shows",
+          tr: {
+            fr: { word: "mannequin", gender: "m", status: "filled" },
+            de: { word: "Model", gender: "n", status: "filled" },
+            es: { word: "modelo", gender: "mf", status: "reviewed" },
+            it: { word: "modella", gender: "f", status: "filled" },
+            pt: { word: "modelo", gender: "mf", status: "reviewed" },
+            ru: { word: "модель", gender: "f", status: "filled" },
+            ja: { word: "モデル", status: "filled" },
+            zh: { word: "模特", status: "filled" },
+          },
+        },
+      ],
+      draft_senses: [],
+      retired: [],
+    },
+    {
+      en: "date",
+      rep: 2,
+      next_id: 7,
+      senses: [
+        {
+          id: 1,
+          gloss_en: "The sweet brown fruit of a palm tree",
+          tr: {
+            fr: { word: "datte", gender: "f", status: "filled" },
+            de: { word: "Dattel", gender: "f", status: "filled" },
+            es: { word: "dátil", gender: "m", status: "filled" },
+            ja: { word: "デーツ", status: "filled" },
+          },
+        },
+        {
+          id: 2,
+          gloss_en: "A particular day of the month or year",
+          example_en: "Please write the date at the top of the form.",
+          tr: {
+            fr: { word: "date", gender: "f", status: "reviewed" },
+            de: { word: "Datum", gender: "n", status: "reviewed" },
+            es: { word: "fecha", gender: "f", status: "reviewed" },
+            it: { word: "data", gender: "f", status: "filled" },
+            ru: { word: "дата", gender: "f", status: "filled" },
+            ja: { word: "日付", status: "reviewed" },
+            zh: { word: "日期", status: "filled" },
+          },
+        },
+        {
+          id: 4,
+          gloss_en: "A planned romantic meeting between two people",
+          tr: {
+            fr: { word: "rendez-vous", gender: "m", status: "filled" },
+            es: { word: "cita", gender: "f", status: "filled" },
+            ja: { word: "デート", status: "filled" },
+          },
+        },
+      ],
+      draft_senses: ["a social engagement with a friend"],
+      retired: [{ id: 3, merged_into: 2 }, { id: 5 }, { id: 6, merged_into: 2 }],
+    },
+  ];
+}
+
+/** 例の8語と fixtureExtraWords() の12語と fixtureSenseWords() の3語の索引（31行・23 slug） */
+export function fixtureSenseIndex(): IndexFile {
+  return indexOfLoaded([
+    ...examplesAsLoaded(),
+    ...fixtureExtraWords().map((w) => loaded(w)),
+    ...fixtureSenseWords().map((w) => loaded(w)),
+  ]);
+}
+
+/** 例の語ファイル（data/schema/examples/{name}.json）を読む。型は呼ぶ側で Word にする */
+export function exampleWord(name: string): Record<string, Json> {
+  return JSON.parse(readFileSync(join(EXAMPLES_DIR, `${name}.json`), "utf8")) as Record<string, Json>;
+}
+
+/** ソースのコメントを消す（app-wiring.test.ts の importsOf と同じ消し方。/* … *\/ と、: や引用符の直後でない // から行末まで） */
+export function stripComments(code: string): string {
+  return code.replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|[^:'"`])\/\/.*$/gm, "$1");
+}

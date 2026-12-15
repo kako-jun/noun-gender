@@ -12,7 +12,9 @@ interface CopyButtonProps {
 }
 
 export function CopyButton({ text, className = '' }: CopyButtonProps) {
-  const { t } = useTranslations();
+  const { t, isReady } = useTranslations();
+  // 文言を読む前は英語（静的な HTML にキーの文字列を出さない）
+  const tr = (key: string, fallback: string) => (isReady ? t(key) : fallback);
   const [copied, setCopied] = useState(false);
   const [showPopup, setShowPopup] = useState(false);
   const [popupPosition, setPopupPosition] = useState({ x: 0, y: 0 });
@@ -106,7 +108,7 @@ export function CopyButton({ text, className = '' }: CopyButtonProps) {
           disabled:opacity-50
           ${className}
         `}
-        title={t('copy.copy')}
+        title={tr('copy.copy', 'Copy to clipboard')}
         disabled={!text || copied}
       >
         {copied ? (

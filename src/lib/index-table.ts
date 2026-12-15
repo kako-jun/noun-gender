@@ -7,8 +7,10 @@ import {
   COL_EN,
   COL_GENDER,
   COL_ID,
+  COL_JA,
   COL_SLUG,
   COL_WORD,
+  COL_ZH,
   INDEX_GENDER_LANGS,
   INDEX_LANGS,
   INDEX_VERSION,
@@ -16,7 +18,7 @@ import {
   NORM_LENGTH,
   ROW_LENGTH,
 } from "./search-index.ts";
-import type { IndexGenderLang, IndexLang, IndexRow } from "./search-index.ts";
+import type { GenderCode, IndexGenderLang, IndexLang, IndexRow } from "./search-index.ts";
 
 /** 検索キーの表。rows は索引の rows のまま、keys[i] は rows[i] の11個の検索キー（英語の表記・fr〜hi・ja・zh の順） */
 export type IndexTable = {
@@ -28,33 +30,75 @@ export type IndexTable = {
   repOf: number[];
 };
 
-/** カードに出す1つの訳。性の符号が m・f・n の訳だけ */
-export type CardTranslation = { language: IndexGenderLang; translation: string; gender: "m" | "f" | "n" };
+/** 訳の性。mf は通性、null は性の無い複数形だけの名詞（de・ru の pl） */
+export type TranslationGender = "m" | "f" | "n" | "mf" | null;
+
+/** カードと語ページに出す1つの訳（10章の 92.） */
+export type CardTranslation = {
+  language: IndexGenderLang;
+  translation: string;
+  gender: TranslationGender;
+  /** 複数形だけの名詞（語ファイルの plural_only: true） */
+  pluralOnly: boolean;
+};
 
 /** 検索・一覧のカード1枚（1つの意味の行） */
 export type Card = {
   slug: string;
   /** 意味の id */
   id: number;
+  /** 代表の意味の行か（false なら検索で代表でない意味に当たった。10章の 93.） */
+  rep: boolean;
   /** 行の意味の英語の表記（form、無ければ en） */
   en: string;
+  /** 行の意味の ja の見出し訳。無ければ "" */
+  ja: string;
+  /** 行の意味の zh の見出し訳。無ければ "" */
+  zh: string;
   translations: CardTranslation[];
 };
+
+/**
+ * 性の符号（8.1。m・f・n・mf、後ろに +pl、性の無い複数形は pl）を性と「複数形だけ」に分ける。"" と知らない符号は null。
+ */
+export function parseGenderCode(code: string): { gender: TranslationGender; pluralOnly: boolean } | null {
+  // 壊れた索引で文字列でない値（数・null・undefined）が来ても投げずに null（訳なしと同じ）
+  if (typeof code !== "string") return null;
+  if (code === "pl") return { gender: null, pluralOnly: true };
+  const pluralOnly = code.endsWith("+pl");
+  const g = pluralOnly ? code.slice(0, -"+pl".length) : code;
+  if (g === "m" || g === "f" || g === "n" || g === "mf") return { gender: g, pluralOnly };
+  return null;
+}
+
+/**
+ * 語ページへのリンク先（10章の 94.）。代表の意味なら /word/{slug}、ほかの意味なら /word/{slug}#s{id}
+ * （語ページは意味ごとに id="s{id}" の場所を持つ）。画面は語ページへのリンクをこの関数だけで作る。
+ */
+export function wordHref(slug: string, id: number, rep: boolean): string {
+  return rep ? `/word/${slug}` : `/word/${slug}#s${id}`;
+}
 
 /** 一覧のカードに出す言語の順序（今の画面と同じ） */
 export const CARD_LANGS: readonly IndexGenderLang[] = ["ar", "fr", "de", "hi", "it", "pt", "ru", "es"];
 
 /**
- * 検索ページの URL の lang（言語を - でつないだもの）を言語の並びにする（10章の 72.・73.）。
- * lang が無い（null）ときは全部の言語（CARD_LANGS の順。画面の言語の選択の最初の状態と同じ）。
+ * 検索の言語のボタンの順（10章の 102.）: 性のある8言語（CARD_LANGS の順）のあとに、見出し訳の ja・zh。
+ * ja・zh は見出し訳を探すだけで、カードの訳には出ない（rowTranslations() は性のある8言語だけ）。
+ */
+export const SEARCH_LANGS: readonly IndexLang[] = [...CARD_LANGS, "ja", "zh"];
+
+/**
+ * 検索ページの URL の lang（言語を - でつないだもの）を言語の並びにする（10章の 72.・73.・102.）。
+ * lang が無い（null）ときは全部の言語（SEARCH_LANGS の10言語。画面の言語の選択の最初の状態と同じ）。
  * lang が空（`lang=`）なら言語なし（英語の表記だけで検索する）。searchParams.get() は `lang=` に "" を返すので、null だけを「無い」とする。
- * 画面にボタンの無い言語（CARD_LANGS に無いもの。ja・zh・知らない符号）は捨て、CARD_LANGS の順に並べ、同じ言語は1つにする
+ * 画面にボタンの無い言語（SEARCH_LANGS に無い知らない符号）は捨て、SEARCH_LANGS の順に並べ、同じ言語は1つにする
  * （残すと画面の選択に入り、言語を切り替えるたびに URL に書き戻されるため）。
  */
 export function langsFromParam(param: string | null): string[] {
-  if (param === null) return [...CARD_LANGS];
+  if (param === null) return [...SEARCH_LANGS];
   const given = new Set(param.split("-"));
-  return CARD_LANGS.filter((l) => given.has(l));
+  return SEARCH_LANGS.filter((l) => given.has(l));
 }
 
 /**
@@ -143,7 +187,9 @@ export function createIndexLoader(fetchIndex: () => Promise<unknown>, manifestVe
   };
 }
 
-/** 行の訳のうち性の符号が m・f・n のものを、langs の順に（性のある8言語だけ。重なりは1回） */
+/**
+ * 行の訳を langs の順に（性のある8言語だけ。重なりは1回）。訳語が空の言語だけを落とし、mf・複数形だけの名詞（+pl・pl）も出す（10章の 92.）。
+ */
 export function rowTranslations(row: IndexRow, langs: readonly string[]): CardTranslation[] {
   const out: CardTranslation[] = [];
   const seen = new Set<string>();
@@ -152,17 +198,25 @@ export function rowTranslations(row: IndexRow, langs: readonly string[]): CardTr
     seen.add(lang);
     const l = lang as IndexGenderLang;
     const word = row[COL_WORD[l]] as string;
-    const gender = row[COL_GENDER[l]] as string;
-    if (word !== "" && (gender === "m" || gender === "f" || gender === "n")) {
-      out.push({ language: l, translation: word, gender });
+    const parsed = parseGenderCode(row[COL_GENDER[l]] as GenderCode);
+    if (word !== "" && parsed !== null) {
+      out.push({ language: l, translation: word, gender: parsed.gender, pluralOnly: parsed.pluralOnly });
     }
   }
   return out;
 }
 
-/** 行をカードにする（訳は langs の順） */
-export function toCard(row: IndexRow, langs: readonly string[]): Card {
-  return { slug: row[COL_SLUG], id: row[COL_ID], en: row[COL_EN], translations: rowTranslations(row, langs) };
+/** 行をカードにする（訳は langs の順）。rep は行が代表の意味の行か */
+export function toCard(row: IndexRow, langs: readonly string[], rep: boolean): Card {
+  return {
+    slug: row[COL_SLUG],
+    id: row[COL_ID],
+    rep,
+    en: row[COL_EN],
+    ja: row[COL_JA],
+    zh: row[COL_ZH],
+    translations: rowTranslations(row, langs),
+  };
 }
 
 /** code point の数 */
@@ -202,7 +256,7 @@ export type SearchTableResult = { cards: Card[]; total: number };
  * 並べ方: (1) 完全一致 → 前方一致 → 部分一致 (2) 英語の表記での当たりが先 (3) 当たった欄の検索キーの code point の数が少ない順
  * (4) 当たった欄の元の文字列の toLowerCase() が queryLower(query) と同じ行が先 (5) slug の昇順。
  * 同じ slug の当たりは一番よいもの1件だけ（並べ方が同じなら行の順で先のもの）。英語の表記で当たったら代表の意味の行、
- * 訳語で当たったらその訳語を持つ意味の行を返す。カードの訳は langs のうち性のある言語の順。
+ * 訳語・見出し訳で当たったらその訳を持つ意味の行（代表でなければ rep: false）を返す。カードの訳は langs のうち性のある言語の順。
  * cards は上位 limit 件、total は当たった slug の数。
  */
 export function searchTable(table: IndexTable, query: string, langs: readonly string[], limit: number): SearchTableResult {
@@ -245,7 +299,7 @@ export function searchTable(table: IndexTable, query: string, langs: readonly st
     const sb = rows[b.row][COL_SLUG];
     return sa < sb ? -1 : sa > sb ? 1 : 0;
   });
-  const cards = hits.slice(0, Math.max(0, limit)).map((h) => toCard(rows[h.row], langs));
+  const cards = hits.slice(0, Math.max(0, limit)).map((h) => toCard(rows[h.row], langs, repOf[h.row] === h.row));
   return { cards, total: hits.length };
 }
 
@@ -268,7 +322,7 @@ export function browseTable(table: IndexTable, opts: { prefix?: string; offset?:
   const list = repRowsWithPrefix(table, opts.prefix ?? "");
   const offset = toCount(opts.offset, 0);
   const limit = toCount(opts.limit, 50);
-  const cards = list.slice(offset, offset + limit).map((i) => toCard(table.rows[i], CARD_LANGS));
+  const cards = list.slice(offset, offset + limit).map((i) => toCard(table.rows[i], CARD_LANGS, true));
   return { cards, hasMore: offset + limit < list.length };
 }
 
@@ -302,19 +356,38 @@ export function wordAtOffsetTable(table: IndexTable, prefix: string, offset: num
   return i === undefined ? "" : table.rows[i][COL_EN];
 }
 
+/**
+ * クイズの選択肢（10章の 103.）: 言語の使える性（3.4。mf を除く）を m・f・n の順に。fr・es・it・pt・ar・hi は m・f、de・ru は m・f・n。
+ * 乱数で並べない（ボタンの場所が毎回同じ）。
+ */
+export const QUIZ_GENDERS: Readonly<Record<IndexGenderLang, readonly ("m" | "f" | "n")[]>> = {
+  fr: ["m", "f"],
+  de: ["m", "f", "n"],
+  es: ["m", "f"],
+  it: ["m", "f"],
+  pt: ["m", "f"],
+  ru: ["m", "f", "n"],
+  ar: ["m", "f"],
+  hi: ["m", "f"],
+};
+
 export type QuizQuestion = {
   id: number;
+  /** 語の slug と意味の id（結果の一覧から語ページへリンクする。wordHref()） */
+  slug: string;
+  senseId: number;
   english: string;
   translation: string;
   language: IndexGenderLang;
   correctGender: "m" | "f" | "n";
-  options: string[];
+  /** 選択肢（QUIZ_GENDERS の言語の性。m・f・n の順） */
+  options: ("m" | "f" | "n")[];
   explanation: string;
 };
 
 /**
- * クイズ: langs の言語で性の符号が m・f・n の代表の意味から count 個。
- * 選択肢の作り方は D1 の API のときと同じ（正解と、ほかの2つの性。PR 6 で直す）。rand は [0, 1) の乱数（既定 Math.random）。
+ * クイズ: langs の言語で性の符号がその言語の QUIZ_GENDERS に入る代表の意味から count 個（mf と複数形だけの名詞は問題にしない。3.4）。
+ * 選択肢はその言語の QUIZ_GENDERS（m・f・n の順。乱数で並べない）。rand は [0, 1) の乱数（既定 Math.random。問題を選ぶのにだけ使う）。
  */
 export function quizTable(
   table: IndexTable,
@@ -322,14 +395,33 @@ export function quizTable(
   count: number,
   rand: () => number = Math.random,
 ): QuizQuestion[] {
-  const candidates: { english: string; translation: string; language: IndexGenderLang; gender: "m" | "f" | "n" }[] = [];
+  const candidates: {
+    slug: string;
+    senseId: number;
+    english: string;
+    translation: string;
+    language: IndexGenderLang;
+    gender: "m" | "f" | "n";
+  }[] = [];
   const seen = new Set<string>();
   for (const lang of langs) {
     if (seen.has(lang) || !(INDEX_GENDER_LANGS as readonly string[]).includes(lang)) continue;
     seen.add(lang);
     for (const i of table.repRows) {
       for (const t of rowTranslations(table.rows[i], [lang])) {
-        candidates.push({ english: table.rows[i][COL_EN], translation: t.translation, language: t.language, gender: t.gender });
+        // mf と複数形だけの名詞は問題にしない（3.4）。その言語の選択肢（QUIZ_GENDERS）に無い性（fr の n など、壊れた行）も
+        // 問題にしない（正解がいつも選択肢にあるように）
+        if (t.pluralOnly || t.gender === null || t.gender === "mf") continue;
+        if (!QUIZ_GENDERS[t.language].includes(t.gender)) continue;
+        const row = table.rows[i];
+        candidates.push({
+          slug: row[COL_SLUG],
+          senseId: row[COL_ID],
+          english: row[COL_EN],
+          translation: t.translation,
+          language: t.language,
+          gender: t.gender,
+        });
       }
     }
   }
@@ -338,10 +430,11 @@ export function quizTable(
     [candidates[i], candidates[j]] = [candidates[j], candidates[i]];
   }
   return candidates.slice(0, Math.max(0, count)).map((c, index) => {
-    const incorrect = ["m", "f", "n"].filter((g) => g !== c.gender);
-    const options = [c.gender, ...incorrect.slice(0, 2)].sort(() => rand() - 0.5);
+    const options = [...QUIZ_GENDERS[c.language]];
     return {
       id: index + 1,
+      slug: c.slug,
+      senseId: c.senseId,
       english: c.english,
       translation: c.translation,
       language: c.language,

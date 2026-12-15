@@ -12,7 +12,9 @@ interface VoiceSelectorProps {
 export function VoiceSelector({ }: VoiceSelectorProps) {
   const { preferFemaleVoice, setPreferFemaleVoice } = useVoice();
   const [isOpen, setIsOpen] = useState(false);
-  const { t } = useTranslations();
+  const { t, isReady } = useTranslations();
+  // 文言を読む前は英語（静的な HTML にキーの文字列を出さない）
+  const tr = (key: string, fallback: string) => (isReady ? t(key) : fallback);
 
   return (
     <div className="relative">
@@ -24,7 +26,7 @@ export function VoiceSelector({ }: VoiceSelectorProps) {
           dark:bg-solarized-base03 dark:hover:bg-solarized-base01 dark:border-solarized-base01
           text-solarized-base01 hover:text-solarized-base3 dark:text-solarized-base1 dark:hover:text-solarized-base03
         "
-        title={t('audio.selectVoiceGender')}
+        title={tr('audio.selectVoiceGender', 'Select voice gender')}
       >
         <Volume2 className="w-4 h-4" />
       </button>

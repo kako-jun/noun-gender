@@ -32,7 +32,9 @@ export function AudioButton({ text, language, className = '', size = 'normal' }:
   const [isPlaying, setIsPlaying] = useState(false);
   const [isSupported, setIsSupported] = useState(true);
   const { preferFemaleVoice } = useVoice();
-  const { t } = useTranslations();
+  const { t, isReady } = useTranslations();
+  // 文言を読む前は英語（静的な HTML にキーの文字列を出さない）
+  const tr = (key: string, fallback: string) => (isReady ? t(key) : fallback);
 
   const handleSpeak = () => {
     // Web Speech API サポートチェック
@@ -369,7 +371,7 @@ export function AudioButton({ text, language, className = '', size = 'normal' }:
         touch-manipulation
         ${className}
       `}
-      title={isPlaying ? t('audio.stop') : t('audio.play')}
+      title={isPlaying ? tr('audio.stop', 'Stop audio') : tr('audio.play', 'Play audio')}
       disabled={!text || text.trim() === ''}
     >
       {isPlaying ? (
