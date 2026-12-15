@@ -127,10 +127,14 @@ test("AW-03 index-table.ts は ./normalize.ts と ./search-index.ts だけを im
   }
 });
 
-test("AW-04 data.ts の import は node: と、型だけの相対パスの .ts だけ（Node のテストが直接 import する）", () => {
+test("AW-04 data.ts の import は node: と ./word-view.ts と、型だけの相対パスの .ts だけ（Node のテストが直接 import する）", () => {
   for (const im of importsOf(P("lib", "data.ts"))) {
-    if (im.spec.startsWith("node:")) continue;
+    if (im.spec.startsWith("node:") || im.spec === "./word-view.ts") continue;
     assert.ok(im.typeOnly && im.spec.startsWith(".") && im.spec.endsWith(".ts"), im.spec);
+  }
+  // word-view.ts は語ページ（'use client'）も使うので node: と '@/' を import しない（型だけの相対パスの .ts だけ）
+  for (const im of importsOf(P("lib", "word-view.ts"))) {
+    assert.ok(im.typeOnly && im.spec.startsWith(".") && im.spec.endsWith(".ts"), `word-view.ts の ${im.spec}`);
   }
 });
 

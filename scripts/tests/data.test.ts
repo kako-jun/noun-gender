@@ -292,7 +292,7 @@ describe("wordMetadata（語ページの metadata。10章の 90.）", () => {
     assert.deepEqual(wordMetadata(rep2).keywords, ["Polish", "noun gender", "polonais", "fr gender"], "代表の意味の訳だけ");
   });
 
-  it("DA-09 訳は性の符号が m・f・n のものだけを META_LANGS の順に（mf・性の無い複数形は出さない）", () => {
+  it("DA-09 訳は代表の意味の訳を全部 META_LANGS の順に（mf・性の無い複数形も。10章の 98.）", () => {
     const w = word("x", {
       senses: [
         sense(1, {
@@ -307,8 +307,10 @@ describe("wordMetadata（語ページの metadata。10章の 90.）", () => {
       ],
     }) as unknown as Word;
     const m = wordMetadata(w);
-    assert.deepEqual(m.keywords, ["x", "noun gender", "إكس", "икс", "equis", "ar gender", "ru gender", "es gender"]);
-    assert.ok(m.description.endsWith("Gender info in AR, RU, ES."), m.description);
+    assert.deepEqual(m.keywords, [
+      "x", "noun gender", "إكس", "ixe", "Iksen", "икс", "equis", "ar gender", "fr gender", "de gender", "ru gender", "es gender",
+    ]);
+    assert.ok(m.description.endsWith("Gender info in AR, FR, DE, RU, ES."), m.description);
   });
 
   it("DA-09 本物のデータの全部の語: og:url は sitemap の語の URL と同じ（全部が listSlugs() の slug）", () => {
