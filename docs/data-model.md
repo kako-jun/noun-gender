@@ -1268,19 +1268,21 @@ PR 6 の終わりのコードで、PR 5 と同じ条件で測った。「前」�
 | 項目 | 前（084913a） | 後（PR 6） |
 |---|---|---|
 | 索引 | 4,592行、931,174 バイト、gzip 259,028 バイト、ハッシュ `c7b27c48df` | 同じ（形を変えていない。10章の 91.） |
-| `npm run build` の時間（prebuild を含む） | 約 36.5 秒 | 約 32.5 秒 |
+| `npm run build` の時間（prebuild を含む） | 約 36.5 秒 | 約 32.2 秒 |
 | 静的なページ | 4,601 | 4,601 |
 | 最初に読む JS（共通） | 102 kB | 102 kB |
-| 最初に読む JS（/search・/browse・/quiz） | 130 kB・130 kB・117 kB | 134 kB・134 kB・122 kB |
-| 最初に読む JS（/word/[slug]・/about・/） | 118 kB・110 kB・102 kB | 120 kB・110 kB・102 kB |
-| `bank.html`・`bank.rsc` | 41,328 バイト・7,777 バイト | 45,799 バイト・7,777 バイト |
-| `opennextjs-cloudflare build` の時間 | | 約 53 秒（Next のビルドを含む） |
-| デプロイする静的なファイル（assets と cache） | | 4,685（assets 85、cache 4,600） |
-| `handler.mjs` | | 7,103,986 バイト（gzip 996,012） |
-| Node のテスト（`npm run test:data`） | 647件（646 成功、1 スキップ） | 647件（646 成功、1 スキップ。PR 6 のテストはあとで足す） |
+| 最初に読む JS（/search・/browse・/quiz） | 130 kB・130 kB・117 kB | 135 kB・136 kB・122 kB |
+| 最初に読む JS（/word/[slug]・/about・/） | 118 kB・110 kB・102 kB | 121 kB・112 kB・102 kB |
+| `bank.html`・`bank.rsc` | 41,328 バイト・7,777 バイト | 45,976 バイト・7,823 バイト |
+| `npm run check-built-html` の時間 | | 約 2.3 秒（HTML 4,598 個、問題 0 件） |
+| `opennextjs-cloudflare build` の時間 | | 約 51 秒（Next のビルドを含む） |
+| デプロイする静的なファイル（assets と cache） | | 4,686（assets 86、cache 4,600） |
+| `handler.mjs` | | 7,103,544 バイト（gzip 1,001,694） |
+| Node のテスト（`npm run test:data`） | 647件（646 成功、1 スキップ） | 716件（715 成功、1 スキップ） |
+| Python のテスト（unittest） | | 150件（全部成功） |
 
-- /search・/browse・/quiz の増え（4〜5 kB）は、カードとクイズの結果のリンクに使った `next/link` の分。語ページの増え（2 kB）は `word-view.ts` と `TranslationCard.tsx` の分。
-- `bank.html` の増え（約 4.5 KB）は、意味の番号・注記・意味の候補と、訳の行の文言（性の名前の読み上げ用の文字）の分。
+- /search・/browse・/quiz の増え（5〜6 kB）は、カードとクイズの結果のリンクに使った `next/link` の分。語ページの増え（3 kB）は `word-view.ts` と `TranslationCard.tsx` の分。about の増え（2 kB）は、文言を読む前に出す英語として `public/messages/en.json` を読み込んだ分。
+- `bank.html` の増え（約 4.6 KB）は、意味の番号・注記・意味の候補と、訳の行の文言（性の名前の読み上げ用の文字）の分。
 - 複数の意味・`mf`・見出し訳は本物のデータに無いので、例の語（`data/schema/examples/` の turkey・china・artist）を一時的に `data/words/` に置いてビルドし、語ページの HTML を見て確かめた（コミットしていない）: turkey は `s3`（まとめ先なしの retired）が一覧の先頭、意味1に★、意味2の番号の横に Turkey。china は `s3`（意味2にまとめた retired）が意味2の場所。artist は fr・es・it・pt に「Common」（通性）と ⚥。people は de の Leute に「plural only」。bank に意味の候補と注記。また、本物のデータの `next build` で作った静的な HTML（4,598ファイル）を全部調べ、`public/messages/en.json` のキーと同じ文字列はどのページにも出ない（10章の 104.）。同じビルドの索引で、fr の `Turquie` と ja の `トルコ`（ja を選んだとき）は turkey の意味2（`rep: false`、リンク先 `/word/turkey#s2`）に当たり、fr のクイズを全部の候補で作っても選択肢は `m`・`f` だけだった。
 - ブラウザでは確かめていない（テスト設計の「手で確かめること」のうち、ブラウザが要るもの。#9 か PR 7 で確かめる）。代わりに確かめたことを並べる。
   - 検索結果50枚と一覧で語ページの RSC を先読みしないこと（カードにマウスを置いたときも）: していない。代わりに、カードとクイズの結果の `<Link>` に全部 `prefetch={false}` が付いていることをソースで確かめた（AW-11）。
