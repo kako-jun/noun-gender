@@ -48,9 +48,13 @@ export const CARD_LANGS: readonly IndexGenderLang[] = ["ar", "fr", "de", "hi", "
  * 検索ページの URL の lang（言語を - でつないだもの）を言語の並びにする（10章の 72.・73.）。
  * lang が無い（null）ときは全部の言語（CARD_LANGS の順。画面の言語の選択の最初の状態と同じ）。
  * lang が空（`lang=`）なら言語なし（英語の表記だけで検索する）。searchParams.get() は `lang=` に "" を返すので、null だけを「無い」とする。
+ * 画面にボタンの無い言語（CARD_LANGS に無いもの。ja・zh・知らない符号）は捨て、CARD_LANGS の順に並べ、同じ言語は1つにする
+ * （残すと画面の選択に入り、言語を切り替えるたびに URL に書き戻されるため）。
  */
 export function langsFromParam(param: string | null): string[] {
-  return param === null ? [...CARD_LANGS] : param.split("-").filter(Boolean);
+  if (param === null) return [...CARD_LANGS];
+  const given = new Set(param.split("-"));
+  return CARD_LANGS.filter((l) => given.has(l));
 }
 
 /** norm の欄の位置: 0 が英語の表記、1〜10 が INDEX_LANGS の順 */

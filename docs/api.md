@@ -39,7 +39,7 @@ type Card = { slug: string; id: number; en: string; translations: CardTranslatio
 - `buildTable(json)`: 索引の JSON を確かめて表にする（`version` が違う・`langs` が `INDEX_LANGS` と違う・形が合わない・`norm` の欄が `0` でも文字列でもないと止まる）。
 - `createIndexLoader(fetchIndex, manifestVersion)`: 索引を1回だけ読んで表にする関数を返す。`fetchIndex` は索引の JSON を返す関数。同時の呼び出しも後の呼び出しも同じ表を使い、失敗したら次の呼び出しで読み直す。`manifestVersion` が `INDEX_VERSION` と違えば `fetchIndex` を呼ばずに失敗する。
 - `searchTable`・`browseTable`・`letterCountsTable`・`wordRangeTable`・`wordAtOffsetTable`・`quizTable`・`statsTable`: 上の関数の中身。`quizTable` は乱数の関数を受け取れる（テストのため）。
-- `langsFromParam(param)`: 検索ページの URL の `lang`（`searchParams.get('lang')`）を言語の配列にする。`null`（`lang` が無い）なら `CARD_LANGS` の全部、`""`（`lang=`）なら `[]`（英語の表記だけで検索する）。`search.ts` も同じものを出す（画面は `search.ts` から import する）。
+- `langsFromParam(param)`: 検索ページの URL の `lang`（`searchParams.get('lang')`）を言語の配列にする。`null`（`lang` が無い）なら `CARD_LANGS` の全部、`""`（`lang=`）なら `[]`（英語の表記だけで検索する）。それ以外は `-` で区切り、`CARD_LANGS` に無い言語（ja・zh・知らない符号）を捨てて `CARD_LANGS` の順に並べる（`fr-xx` → `["fr"]`、`de-fr` → `["fr", "de"]`）。`search.ts` も同じものを出す（画面は `search.ts` から import する）。
 - `rowTranslations`・`toCard`・`queryLower`・`CARD_LANGS`。
 
 ## `src/lib/data.ts`（語ページ）
