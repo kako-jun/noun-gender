@@ -2,22 +2,25 @@
 
 import React from 'react';
 import Image from 'next/image';
-import type { SearchResult, Translation } from '@/types';
+import type { Card, CardTranslation } from '@/types';
 import { SUPPORTED_LANGUAGES } from '@/types';
 import { AudioButton } from './AudioButton';
 import { CopyButton } from './CopyButton';
 import { useTranslations } from '@/hooks/useTranslations';
 import { getGenderStyle } from '@/utils/genderStyles';
 import { HighlightedText } from '@/utils/textHighlight';
-import { ExampleSection } from './ExampleSection';
-import { useState } from 'react';
+import { Button } from './ui/Button';
 
 interface SearchResultsProps {
-  results: SearchResult[];
+  results: Card[];
   isLoading: boolean;
   mode?: 'browse' | 'search';
   searchQuery?: string;
   searchError?: string | null;
+  /** 検索で当たった語の全体の数（results は上位の一部） */
+  total?: number;
+  /** 「もっと見る」を押したとき（検索だけ） */
+  onShowMore?: () => void;
 }
 
 // 個別カードコンポーネントで状態を分離
@@ -26,40 +29,13 @@ const TranslationCard = React.memo(function TranslationCard({
   mode, 
   searchQuery 
 }: {
-  translation: Translation;
+  translation: CardTranslation;
   mode: string;
   searchQuery: string;
 }) {
-  const [isExpanded, setIsExpanded] = useState(true);
-  const { locale } = useTranslations();
-  
-  const toggleCard = () => {
-    setIsExpanded(!isExpanded);
-  };
-
-  // 記憶術データを既存のtranslationデータから取得
-  const getMemoryTrick = (): string | null => {
-    switch (locale) {
-      case 'ja':
-        return translation.memory_trick_ja || null;
-      case 'en':
-        return translation.memory_trick_en || null;
-      case 'zh':
-        return translation.memory_trick_zh || null;
-      default:
-        // フォールバック：英語→日本語の順で試す
-        return translation.memory_trick_en || translation.memory_trick_ja || null;
-    }
-  };
-
-  const memoryTrick = getMemoryTrick();
-
   return (
     <div 
-      className={`relative bg-solarized-base3 dark:bg-solarized-base03 rounded-lg transition-all duration-200 overflow-hidden border border-solarized-base2 dark:border-solarized-base02 hover:scale-[1.01] hover:shadow-md ${
-        memoryTrick ? 'cursor-pointer' : 'cursor-default'
-      }`}
-      onClick={memoryTrick ? toggleCard : undefined}
+      className="relative bg-solarized-base3 dark:bg-solarized-base03 rounded-lg transition-all duration-200 overflow-hidden border border-solarized-base2 dark:border-solarized-base02 hover:scale-[1.01] hover:shadow-md cursor-default"
     >
       {/* Gender background - spans full container */}
       <div className="absolute inset-0 opacity-40" style={getGenderStyle(translation.gender)}></div>
@@ -114,26 +90,6 @@ const TranslationCard = React.memo(function TranslationCard({
           </div>
         </div>
       </div>
-      
-      {/* 展開部分 - 常に存在、CSSのみでアニメーション */}
-      <div 
-        className={`overflow-hidden transition-all duration-300 ease-in-out ${
-          isExpanded ? 'max-h-40 opacity-100' : 'max-h-0 opacity-0'
-        }`}
-      >
-        {memoryTrick && (
-          <div className="relative bg-solarized-base2/70 dark:bg-solarized-base02/70 border-t border-solarized-base1 dark:border-solarized-base01 px-3 py-3">
-            <div className="text-sm text-solarized-base00 dark:text-solarized-base0">
-              <div className="flex items-start gap-2">
-                <span className="text-solarized-blue dark:text-blue-400">💭</span>
-                <span>
-                  {memoryTrick}
-                </span>
-              </div>
-            </div>
-          </div>
-        )}
-      </div>
     </div>
   );
 });
@@ -143,9 +99,12 @@ export const SearchResults = React.memo(function SearchResults({
   isLoading, 
   mode = 'search',
   searchQuery = '',
-  searchError = null
+  searchError = null,
+  total,
+  onShowMore
 }: SearchResultsProps) {
-  const { t, locale } = useTranslations();
+  const { t } = useTranslations();
+  const totalCount = total ?? results.length;
 
   // 検索モードで検索クエリがない場合は何も表示しない
   if (mode === 'search' && !searchQuery?.trim()) {
@@ -204,7 +163,7 @@ export const SearchResults = React.memo(function SearchResults({
   return (
     <div className="space-y-4">
       {mode === 'search' && (
-        <p className="text-sm text-solarized-base00 dark:text-solarized-base0 animate-in fade-in duration-300">{t('search.resultsFound', { count: results.length })}</p>
+        <p className="text-sm text-solarized-base00 dark:text-solarized-base0 animate-in fade-in duration-300">{t('search.resultsFound', { count: totalCount })}</p>
       )}
       
       {results.map((result, index) => (
@@ -217,50 +176,17 @@ export const SearchResults = React.memo(function SearchResults({
             <div className="flex items-center gap-3 mb-2">
               <h3 className="text-xl font-bold text-solarized-base01 dark:text-solarized-base1">
                 <HighlightedText 
-                  text={result.english || result.word?.word_en || ''} 
+                  text={result.en} 
                   query={mode === 'search' ? searchQuery : ''}
                 />
               </h3>
               <div className="transform transition-transform duration-200 hover:scale-110">
                 <AudioButton 
-                  text={result.english || result.word?.word_en || ''} 
+                  text={result.en} 
                   language="en"
                 />
               </div>
             </div>
-            
-            {/* 意味の表示 */}
-            {(() => {
-              // 現在の言語に基づいて意味を取得、フォールバックは英語
-              const meanings = result.word?.meanings || result.meanings || {};
-              const meaning = meanings[locale] || meanings['en'] || result.meaning_en;
-              
-              if (meaning) {
-                // セミコロンで意味を分割（複数意味対応）- 半角・全角両対応
-                const meanings = meaning.split(/[;；]/).map(m => m.trim()).filter(m => m.length > 0);
-                
-                return (
-                  <div className="text-sm text-solarized-base00 dark:text-solarized-base0 mb-3">
-                    {meanings.map((meaningText, index) => (
-                      <span key={index} className="inline-block mr-4 mb-1">
-                        <span className="inline-flex items-center justify-center w-5 h-5 text-solarized-base01 dark:text-solarized-base1 text-xs font-bold rounded-full mr-1 border border-solarized-base01 dark:border-solarized-base1">
-                          {index + 1}
-                        </span>
-                        {meaningText}
-                      </span>
-                    ))}
-                  </div>
-                );
-              }
-              return null;
-            })()}
-
-            {/* 例文セクション */}
-            <ExampleSection 
-              word={result.english || result.word?.word_en || ''} 
-              example={result.example}
-              currentLanguage={result.translations[0]?.language}  // 最初の翻訳の言語を使用
-            />
           </div>
           
           <div className="grid gap-3">
@@ -275,6 +201,15 @@ export const SearchResults = React.memo(function SearchResults({
           </div>
         </div>
       ))}
+
+      {/* 上位50件のあとに「もっと見る」（押すたびに50件ずつ増やす。docs/data-model.md 8.3） */}
+      {mode === 'search' && onShowMore && results.length < totalCount && (
+        <div className="flex justify-center pt-2">
+          <Button type="button" variant="secondary" size="md" onClick={onShowMore}>
+            {t('search.showMore')}
+          </Button>
+        </div>
+      )}
     </div>
   );
 });

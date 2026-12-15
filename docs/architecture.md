@@ -8,7 +8,7 @@
 ## 技術スタック
 
 ### フロントエンド
-- **Framework**: Next.js 15 (SSR + @opennextjs/cloudflare)
+- **Framework**: Next.js 15 App Router（@opennextjs/cloudflare。語ページはビルドのときに静的に作る）
 - **Language**: TypeScript
 - **Styling**: Tailwind CSS
 - **UI Components**: shadcn/ui
@@ -16,17 +16,17 @@
 - **Theme**: next-themes (ダーク/ライト切り替え)
 - **State Management**: React Context
 
-### バックエンド
-- **API**: Next.js API Routes
-- **Database**: Cloudflare D1 (SQLite互換)
-- **Cache**: Cloudflare Workers KV (TTL 1時間)
-- **ORM**: Native SQL (型安全ヘルパー付き)
+### データ（PR 5 から）
+- **API Routes は無い**（PR 5 で消した）。検索・一覧・クイズ・統計はブラウザが検索索引 `/data/index.{hash}.json` を読んで行う（`src/lib/search.ts`・`src/lib/index-table.ts`）。語ページはビルドのときに語ファイルから作る（`src/lib/data.ts`）。詳しくは [api.md](api.md)。
+- **Cloudflare D1・Workers KV**: `wrangler.jsonc` に設定が残っているが、アプリは使っていない。外すのは PR 7（kako-jun の判断）。
 
 ### デプロイメント
 - **全体**: Cloudflare Workers (@opennextjs/cloudflare)
-- **Database**: Cloudflare D1
-- **Cache**: Cloudflare Workers KV
-- **CI/CD**: `npm run deploy` (手動デプロイ)
+- **ページのキャッシュ**: OpenNext の `staticAssetsIncrementalCache`（`open-next.config.ts`）。ビルドで作ったページ（語ページ 4,592 を含む）を Worker の静的なファイル（`cdn-cgi/_next_cache`）として配る。D1・KV・R2 は使わない。
+- **静的なファイルのヘッダー**: `public/_headers`（検索索引に `Cache-Control: public, max-age=31536000, immutable`）
+- **CI/CD**: `npm run deploy`（手動デプロイ）。main にマージしてもデプロイされない。デプロイのしかたは PR 7 で決める
+- **Node**: `npm run build`・`npm run preview`・`npm run deploy` は prebuild（`scripts/build-data.ts`）を通るので、動かす場所に Node 22.18 以上が要る（`package.json` の `engines`、`.node-version`）
+- **`output: 'export'`**: `NEXT_OUTPUT=export npm run build` で静的なファイルだけを `out/` に書き出せる（切り替えるかは PR 7）
 - **Domain**: noun-gender.llll-ll.com
 
 ## データの正本と流れ（Issue #8 の作り直しの途中）
@@ -34,12 +34,13 @@
 - **正本**: `data/words/` の語ファイル（1語1ファイルの JSON、4,592ファイル）。形・書式・検査の規則は [data-model.md](data-model.md)、直す手順とコマンドは [data-pipeline.md](data-pipeline.md)。
 - **検査**: `scripts/validate.py`（語ファイルの検査）・`scripts/fmt.py`（正規形への書き直し）。PR では GitHub Actions（`.github/workflows/data.yml`）が動かす。
 - **検索索引**（PR 4 から）: `npm run build` の前に prebuild の `scripts/build-data.ts`（Node 22.18 以上。npm の依存なし）が、語ファイルから `public/data/index.{hash}.json` と、その名前を持つ `src/generated/data-manifest.ts` を作る。どちらも git に入れない。形は data-model.md 8章。schema から作る型は `src/types/word.ts`（`scripts/gen-types.ts`）。
-- **アプリが読むデータ**: 下の「データベース設計」の D1。中身は PR 3 の前に旧 CSV から入れたもので、旧 CSV を消したので入れ直せない。語ファイルを直してもアプリには届かない。
-- **今後の流れ**（data-model.md 9章）: PR 5 でアプリが D1 の代わりに索引を読む（PR 4 では索引を作るだけで、アプリは変えていない）。npm の依存が要る測定（`next build`・`opennextjs-cloudflare build` の時間とファイル数、`output: 'export'` との比較）は PR 5 の最初に行う。D1 と KV を外すかどうかは PR 7 で決める。
+- **アプリが読むデータ**（PR 5 から）: ブラウザは検索索引を読み（data-model.md 8.3）、語ページはビルドのときに語ファイルから作る。語ファイルを直すと、次のビルドでアプリに届く。ビルドの時間と大きさは data-model.md 8.4。
+- **CI**: `.github/workflows/app.yml` が `npm ci`・`build-data`・`typecheck`・`lint`・`npm run build`・`opennextjs-cloudflare build` を動かし、デプロイするファイルの数と Worker（`handler.mjs`）の大きさを出す（デプロイはしない）。
+- **今後の流れ**（data-model.md 9章）: 意味の表示は PR 6、デプロイと D1・KV を外すかどうかは PR 7 で決める。
 
-## データベース設計
+## データベース設計（PR 5 より前。今は使っていない）
 
-PR 5 まではアプリがこの D1 を読む。D1 の同期のスクリプト（`scripts/sync_to_d1.py`・`scripts/d1_sync_all.sh`・`scripts/d1_reset.sh`）は旧 CSV を読むもので、PR 3 からは使えない。
+PR 5 まではアプリがこの D1 を読んでいた。今はどこからも読まない（D1 を外すのは PR 7）。D1 の同期のスクリプト（`scripts/sync_to_d1.py`・`scripts/d1_sync_all.sh`・`scripts/d1_reset.sh`）は旧 CSV を読むもので、PR 3 からは使えない。
 
 ### 正規化スキーマ (2025-08-08)
 
@@ -77,7 +78,7 @@ CREATE TABLE example_translations (
   FOREIGN KEY (example_en) REFERENCES examples(example_en) ON DELETE CASCADE
 );
 
--- 暗記術
+-- 暗記術（機能は PR 5 で消した）
 CREATE TABLE memory_tricks (
   id INTEGER PRIMARY KEY AUTOINCREMENT,
   en TEXT NOT NULL,
@@ -129,26 +130,13 @@ SELECT ROW_NUMBER() OVER (ORDER BY en) + 100000 as id,
 FROM words_en;
 ```
 
-## API設計
+## データの読み方
 
-### RESTful エンドポイント
-
-| エンドポイント | メソッド | 機能 |
-|---------------|---------|------|
-| `/api/search` | GET | 多言語検索 |
-| `/api/browse` | GET | A-Z辞書ブラウズ |
-| `/api/quiz` | GET | クイズ問題生成 |
-| `/api/stats` | GET | データベース統計 |
-| `/api/memory-tricks` | GET | 暗記術取得 |
+HTTP の API は無い（PR 5 で消した）。画面が呼ぶ関数は [api.md](api.md)。
 
 ### 検索アルゴリズム
 
-**優先順位付けロジック:**
-1. 完全一致 (English/Translation)
-2. 短単語の部分一致 (≤4文字)
-3. 前方一致 (Prefix)
-4. その他の部分一致
-5. 単語長 (短い方が優先)
+検索語と索引の検索キーを 8.2 の正規化でそろえ、(1) 完全一致 → 前方一致 → 部分一致、(2) 英語の表記での当たりが先、(3) 当たった検索キーが短い順、(4) 打ったとおりの綴りが先、(5) slug の昇順に並べる。正本は [data-model.md](data-model.md) の 8.3。
 
 ## UI/UXアーキテクチャ
 
@@ -169,23 +157,24 @@ interface ButtonProps {
   theme: 'light' | 'dark'
 }
 
-// 検索結果カード
-interface SearchResultCard {
-  word: Word
-  translations: Translation[]
-  example?: ExampleSentence
+// 検索結果カード（src/lib/index-table.ts の Card。意味の説明と例文は無い）
+interface Card {
+  slug: string
+  id: number
+  en: string
+  translations: { language: string; translation: string; gender: 'm' | 'f' | 'n' }[]
 }
 ```
 
 ### ページ構成
 
 ```
-/                    # ホーム (検索/ブラウズ/クイズ統合)
-├── ?tab=search     # 検索タブ
-├── ?tab=browse     # A-Z辞書ブラウズ
-└── ?tab=quiz       # クイズタブ
-
-/quiz               # 専用クイズページ
+/                    # ホーム（/browse に移る）
+/browse              # A-Z辞書ブラウズ
+/search              # 検索（?q=、?lang=fr-de など。lang が無ければ全部の言語、lang= なら英語だけ）
+/quiz                # クイズ
+/word/[slug]         # 語ページ（ビルドのときに全部の語を静的に作る）
+/about               # このアプリについて
 ```
 
 ### 状態管理戦略
@@ -233,36 +222,23 @@ interface UserSettings {
 
 ### i18n実装
 
+画面の文言は `public/messages/{locale}.json`（11言語）をブラウザで読み、`src/contexts/TranslationsContext.tsx` の `useTranslations()` が `t('search.placeholder')` のように引く。ライブラリ（next-intl）は使わない（PR 5 で外した）。
+
 ```typescript
-// next-intl設定
-import { useTranslations } from 'next-intl'
+import { useTranslations } from '@/contexts/TranslationsContext'
 
 export default function SearchView() {
-  const t = useTranslations('search')
-  
-  return (
-    <div>
-      <h1>{t('title')}</h1>
-      <input placeholder={t('placeholder')} />
-      <button>{t('searchButton')}</button>
-    </div>
-  )
+  const { t } = useTranslations()
+  return <input placeholder={t('search.placeholder')} />
 }
 ```
 
 ## パフォーマンス最適化
 
-### データベース最適化
-- **戦略的インデックス**: `en`, `lang`, `gender`カラム + COLLATE NOCASE
-- **外部キー制約**: 完全なデータ整合性保証
-- **クエリ最適化**: JOINの効率化とN+1問題回避
-- **バッチクエリ**: `db.batch()`による並列実行
-
-### KVキャッシュ
-- **対象**: browseWords API（ページネーション結果）
-- **TTL**: 1時間
-- **キー形式**: `browse:{limit}:{offset}:{language}:{startsWith}`
-- **効果**: レスポンス時間 ~7秒 → ~0.5秒
+### 検索索引
+- **1ファイル**: 全部の語の検索・一覧・クイズ・統計に使う索引を1つにまとめる（今 gzip 約 253 KiB。data-model.md 8.4）。名前に中身のハッシュが入るので無期限にキャッシュする。
+- **遅延読み込み**: 検索・一覧・クイズのページを開いたときに読む。語ページと about は読まない。
+- **切り替え条件**: gzip 500 KiB かメモリ 10 MB を超えたら、分割か Worker 側の検索に切り替える（data-model.md 8.4）。
 
 ### フロントエンド最適化
 - **Code Splitting**: 動的インポートによる遅延ローディング
@@ -289,10 +265,8 @@ export default function SearchView() {
 
 ## セキュリティ設計
 
-### データベースセキュリティ
-- **SQLインジェクション対策**: パラメータ化クエリ徹底 (D1 Prepared Statements)
-- **外部キー制約**: データ整合性保証
-- **エッジ実行**: Cloudflare D1によるセキュアなデータアクセス
+### データ
+- **サーバーのクエリは無い**: アプリはデータベースを読まず、静的なファイル（索引と語ページ）だけを配る。
 
 ### Webアプリケーションセキュリティ
 - **XSS対策**: React標準のエスケープ処理
@@ -304,29 +278,26 @@ export default function SearchView() {
 
 ### CI/CD パイプライン
 
-Cloudflare Pages のGitHub連携による自動デプロイ:
-
-1. **mainブランチへのpush** → 自動ビルド・デプロイ
-2. **プレビューデプロイ**: PRごとにプレビューURL生成
-3. **ロールバック**: Cloudflare Dashboardから即座に可能
+- **CI**: `.github/workflows/data.yml`（語ファイルの検査・型・索引のビルド）と `.github/workflows/app.yml`（アプリのビルドと大きさ）。どちらもデプロイしない。
+- **デプロイ**: `npm run deploy`（手動）。main にマージしてもデプロイされない（前にここに書いてあった Cloudflare Pages の GitHub 連携の自動デプロイは、今は動いていない）。デプロイのしかたは PR 7 で決める。
+- **手元の確認**: `npm run preview`（`wrangler dev`。ログインは要らない。ただし起動のときに `workers.cloudflare.com` に `Request.cf` を取りに行く。取れなくても警告を出して代わりの値で動く）
 
 ### 監視・分析
 - **Performance Monitoring**: Cloudflare Analytics + Core Web Vitals
 - **Error Tracking**: Cloudflare Workers Logs
 - **Usage Analytics**: Cloudflare Web Analytics (プライバシー配慮)
-- **Database Monitoring**: D1 Analytics
 
 ## 拡張性設計
 
 ### 機能拡張ポイント
-1. **新言語追加**: テーブル追加のみで対応可能
-2. **機能追加**: API駆動設計によるスケーラビリティ
+1. **新言語追加**: schema と索引の列を足す（data-model.md）
+2. **機能追加**: 画面は `src/lib/search.ts` の関数だけを呼ぶので、中身を Worker 側の検索に差し替えても画面は変わらない
 3. **データ拡張**: 正規化スキーマによる柔軟性
 4. **UI拡張**: コンポーネントベース設計
 
 ### スケーラビリティ対応
 - **水平スケーリング**: ステートレス設計
-- **キャッシュ戦略**: Cloudflare Workers KV導入済み
+- **キャッシュ戦略**: 静的なページと、名前にハッシュの入った索引
 - **CDN対応**: Cloudflare Assetsによる静的アセット配信
 - **API Rate Limiting**: 将来的な制限実装準備
 

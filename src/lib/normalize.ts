@@ -14,7 +14,7 @@ const FOLD: Record<string, string> = {
 };
 
 // 手順6で空白とみなす文字（8.2 の一覧）。\s と trim() は使わない（U+FEFF なども空白とみなし、Python と食い違うため）
-const SPACES = /[\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+/g;
+export const SPACES = /[\u0009-\u000d\u0020\u0085\u00a0\u1680\u2000-\u200a\u2028\u2029\u202f\u205f\u3000]+/g;
 
 export function normalize(s: string): string {
   // 1. NFKD に分解する  2. 小文字にする（toLocaleLowerCase は使わない。実行する環境の言語で結果が変わるため）

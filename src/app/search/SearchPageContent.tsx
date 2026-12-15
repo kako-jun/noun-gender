@@ -12,13 +12,17 @@ import { VoiceSelector } from '@/components/VoiceSelector';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { useKeyboardShortcuts } from '@/hooks/useKeyboardShortcuts';
 import { useTranslations } from '@/hooks/useTranslations';
-import type { SearchResult } from '@/types';
-import { SUPPORTED_LANGUAGES } from '@/types';
+import type { Card } from '@/types';
 import { Info } from 'lucide-react';
-import { getApiUrl } from '@/lib/api';
+import { langsFromParam, search } from '@/lib/search';
+
+/** 1回に出す件数。「もっと見る」を押すたびにこの数ずつ増やす（docs/data-model.md 8.3） */
+const PAGE_SIZE = 50;
 
 function SearchContent() {
-  const [searchResults, setSearchResults] = useState<SearchResult[]>([]);
+  const [searchResults, setSearchResults] = useState<Card[]>([]);
+  const [total, setTotal] = useState(0);
+  const lastSearch = useRef<{ query: string; languages: string[]; limit: number } | null>(null);
   const [isLoading, setIsLoading] = useState(false);
   const [searchError, setSearchError] = useState<string | null>(null);
   const searchBoxRef = useRef<SearchBoxRef>(null);
@@ -28,37 +32,28 @@ function SearchContent() {
   const searchParams = useSearchParams();
   const router = useRouter();
 
-  // 検索実行
-  const handleSearch = useCallback(async (query: string, selectedLanguages: string[]) => {
+  // 検索実行（索引はブラウザで1回だけ読む。src/lib/search.ts）。more は「もっと見る」（読み込み中の表示を出さない）
+  const runSearch = useCallback(async (query: string, selectedLanguages: string[], limit: number, more: boolean) => {
     if (!query.trim()) return;
     
     // 新しいリクエストIDを生成
     currentRequestId.current += 1;
     const requestId = currentRequestId.current;
     
-    setIsLoading(true);
+    if (!more) setIsLoading(true);
     setSearchError(null);
     
     try {
-      const params = new URLSearchParams();
-      params.set('q', query.trim());
-      if (selectedLanguages.length > 0) {
-        params.set('lang', selectedLanguages.join('-'));
-      }
-      
-      const response = await fetch(getApiUrl(`/api/search?${params.toString()}`));
-      const data = await response.json() as { data?: SearchResult[]; error?: string };
+      const result = await search(query.trim(), selectedLanguages, limit);
       
       // 古いリクエストの結果は無視
       if (requestId !== currentRequestId.current) {
         return;
       }
       
-      if (!response.ok) {
-        throw new Error(data.error || 'Search failed');
-      }
-      
-      setSearchResults(data.data || []);
+      setSearchResults(result.cards);
+      setTotal(result.total);
+      lastSearch.current = { query, languages: selectedLanguages, limit };
       
     } catch (error) {
       // 古いリクエストのエラーは無視
@@ -69,6 +64,7 @@ function SearchContent() {
       console.error('Search error:', error);
       setSearchError(error instanceof Error ? error.message : 'Search failed');
       setSearchResults([]);
+      setTotal(0);
     } finally {
       // 古いリクエストの場合はローディング状態を変更しない
       if (requestId === currentRequestId.current) {
@@ -77,13 +73,21 @@ function SearchContent() {
     }
   }, []);
 
+  const handleSearch = useCallback((query: string, selectedLanguages: string[]) => {
+    return runSearch(query, selectedLanguages, PAGE_SIZE, false);
+  }, [runSearch]);
+
+  const handleShowMore = () => {
+    const last = lastSearch.current;
+    if (last) runSearch(last.query, last.languages, last.limit + PAGE_SIZE, true);
+  };
+
   // URLからの初期検索実行
   useEffect(() => {
     const query = searchParams.get('q');
     
     if (query && query.trim()) {
-      const langArray = searchParams.get('lang')?.split('-').filter(Boolean) || [];
-      handleSearch(query, langArray);
+      handleSearch(query, langsFromParam(searchParams.get('lang')));
     }
   }, [searchParams, handleSearch]);
 
@@ -179,7 +183,7 @@ function SearchContent() {
           }}
           isLoading={isLoading}
           initialQuery={searchParams.get('q') || ''}
-          initialLanguages={searchParams.get('lang')?.split('-').filter(Boolean) || Object.keys(SUPPORTED_LANGUAGES)}
+          initialLanguages={langsFromParam(searchParams.get('lang'))}
           currentMode="search"
           initialLetter=""
           translations={translationsLoading ? undefined : {
@@ -204,6 +208,8 @@ function SearchContent() {
           mode="search"
           searchQuery={searchParams.get('q') || ''}
           searchError={searchError}
+          total={total}
+          onShowMore={handleShowMore}
         />
       </main>
 

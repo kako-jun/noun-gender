@@ -20,6 +20,7 @@ import {
   writeFileSync,
 } from "node:fs";
 import { join } from "node:path";
+import { pathToFileURL } from "node:url";
 import { gzipSync } from "node:zlib";
 import {
   REAL_BUILD_DATA,
@@ -600,5 +601,50 @@ describe("build-data.ts", { concurrency: 6 }, () => {
     const r = await run(s);
     assert.equal(r.code, 1, msg(r));
     assert.ok(existsSync(p));
+  });
+});
+
+// PR 4 のレビューの残り（PR 5 のテスト設計の F17）: 古い索引を消す前に manifest を読み直し、別の実行の中身に変わっていたら消さず、
+// 出力の「消した古い索引 0」の後ろに注記を書くこと（docs/data-model.md 10章の 61.・67.・69.）を、本物の build-data.ts で確かめる。
+// formatSummary() の単体テストだけでは、build-data.ts が removeOldIndexes() の結果を書き換えて渡す変更を見つけられないため。
+// --import で読む小さなファイルが fs.renameSync を包み、manifest の名前に変えた直後に manifest を別の中身で書き直す
+// （syncBuiltinESMExports() で、named import の renameSync にも効く）。
+describe("build-data.ts（manifest が別の実行の中身に変わったとき）", () => {
+  const OLD = "index.0123456789.json";
+  const preloadSource = [
+    'import fs from "node:fs";',
+    'import { syncBuiltinESMExports } from "node:module";',
+    "const orig = fs.renameSync;",
+    "fs.renameSync = (from, to) => {",
+    "  orig(from, to);",
+    '  if (String(to).endsWith("data-manifest.ts")) fs.writeFileSync(to, "// changed by another run\\n");',
+    "};",
+    "syncBuiltinESMExports();",
+    "",
+  ].join("\n");
+
+  it("BD-01 古い索引を消さず、出力の「消した古い索引 0」の後ろに注記を書く（終了コード 0）", async (t) => {
+    const s = setup(t);
+    writeFileSync(join(s.out, OLD), "old");
+    const preload = join(s.d, "preload.mjs");
+    writeFileSync(preload, preloadSource);
+    const r = await run(s, [], { nodeFlags: ["--import", pathToFileURL(preload).href] });
+    assert.equal(r.code, 0, msg(r));
+    assert.ok(
+      r.stdout.includes("消した古い索引 0（manifest が別の実行の書いた中身に変わっていたので消さなかった）\n"),
+      msg(r),
+    );
+    assert.ok(existsSync(join(s.out, OLD)), "古い索引は残る");
+    assert.equal(readFileSync(s.manifest, "utf8"), "// changed by another run\n", "preload が効いた");
+  });
+
+  it("BD-01 preload を付けない同じ実行では古い索引を消し、注記は無い", async (t) => {
+    const s = setup(t);
+    writeFileSync(join(s.out, OLD), "old");
+    const r = await run(s);
+    assert.equal(r.code, 0, msg(r));
+    assert.equal(counts(r).removed, 1, msg(r));
+    assert.ok(!r.stdout.includes("消さなかった"), msg(r));
+    assert.ok(!existsSync(join(s.out, OLD)));
   });
 });

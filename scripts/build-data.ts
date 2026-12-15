@@ -15,7 +15,7 @@
 
 import { appendFileSync, lstatSync, mkdirSync, readdirSync, statSync, unlinkSync } from "node:fs";
 import { dirname, isAbsolute, join, relative, resolve, sep } from "node:path";
-import { formatRemoved, ignoreENOENT, isSystemError, removeOldIndexes, writeAtomic } from "./lib/build-files.ts";
+import { formatSummary, ignoreENOENT, isSystemError, removeOldIndexes, writeAtomic } from "./lib/build-files.ts";
 import {
   TEMP_FILE_PATTERN,
   brotliSize,
@@ -153,13 +153,17 @@ function main(): void {
   const rows = index.rows.length;
   const gzip = gzipSize(bytes);
   const kib = (n: number) => (n / 1024).toFixed(1);
-  const lines = [
-    `索引 ${show(join(args.out, fileName))}`,
-    `  行数 ${rows}（語 ${checked.words.length}）`,
-    `  大きさ ${bytes.length} バイト（${kib(bytes.length)} KiB）、gzip ${gzip} バイト（${kib(gzip)} KiB）`,
-    `  build-data の時間 ${(elapsed / 1000).toFixed(2)} 秒、書いたファイル ${written}（索引と manifest のうち中身が変わったもの）、${formatRemoved(removal)}`,
-    `manifest ${show(args.manifest)}`,
-  ];
+  const lines = formatSummary({
+    indexPath: show(join(args.out, fileName)),
+    manifestPath: show(args.manifest),
+    rows,
+    words: checked.words.length,
+    bytes: bytes.length,
+    gzip,
+    elapsedMs: elapsed,
+    written,
+    removal,
+  });
   process.stdout.write(lines.join("\n") + "\n");
 
   const onCI = process.env.GITHUB_ACTIONS === "true";

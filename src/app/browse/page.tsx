@@ -12,13 +12,13 @@ import { VoiceSelector } from '@/components/VoiceSelector';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { useKeyboardShortcuts } from '@/hooks/useKeyboardShortcuts';
 import { useTranslations } from '@/hooks/useTranslations';
-import type { SearchResult } from '@/types';
+import type { Card } from '@/types';
 import { SUPPORTED_LANGUAGES } from '@/types';
 import { Info } from 'lucide-react';
-import { getApiUrl } from '@/lib/api';
+import { browse, searchUrl } from '@/lib/search';
 
 function BrowseContent() {
-  const [browseResults, setBrowseResults] = useState<SearchResult[]>([]);
+  const [browseResults, setBrowseResults] = useState<Card[]>([]);
   const [isLoading, setIsLoading] = useState(false);
   const [hasMore, setHasMore] = useState(true);
   const [isLoadingMore, setIsLoadingMore] = useState(false);
@@ -54,13 +54,8 @@ function BrowseContent() {
     }
     
     try {
-      let url = getApiUrl(`/api/browse?limit=50&offset=${offset}`);
-      if (startsWith) {
-        url += `&startsWith=${startsWith.toLowerCase()}`;
-      }
-
-      const response = await fetch(url);
-      const data = await response.json() as { data?: SearchResult[]; pagination?: { hasMore?: boolean } };
+      // 索引から slug の順に50件ずつ（索引はブラウザで1回だけ読む。src/lib/search.ts）
+      const data = await browse({ prefix: startsWith, offset, limit: 50 });
       
       // 古いリクエストの結果は無視（新規読み込みの場合のみ）
       if (!append && requestId !== currentRequestId.current) {
@@ -68,12 +63,12 @@ function BrowseContent() {
       }
       
       if (append) {
-        setBrowseResults(prev => [...prev, ...(data.data || [])]);
+        setBrowseResults(prev => [...prev, ...data.cards]);
       } else {
-        setBrowseResults(data.data || []);
+        setBrowseResults(data.cards);
       }
       
-      setHasMore(data.pagination?.hasMore || false);
+      setHasMore(data.hasMore);
     } catch (error) {
       // 古いリクエストのエラーは無視（新規読み込みの場合のみ）
       if (!append && requestId !== currentRequestId.current) {
@@ -192,12 +187,8 @@ function BrowseContent() {
         <SearchBox 
           ref={searchBoxRef}
           onSearch={(query, selectedLanguages) => {
-            const params = new URLSearchParams();
-            if (query.trim()) params.set('q', query.trim());
-            if (selectedLanguages.length > 0) {
-              params.set('lang', selectedLanguages.join('-'));
-            }
-            router.push(`/search?${params.toString()}`);
+            // 言語を全部外したときも lang= を書く（searchUrl()。lang が無いと全部の言語になる。docs/data-model.md 10章の 73.）
+            router.push(searchUrl(query, selectedLanguages));
           }}
           onBrowse={(letter) => {
             if (letter) {

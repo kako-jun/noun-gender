@@ -1,22 +1,14 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { getApiUrl } from '@/lib/api';
-
-interface Stats {
-  totalWords: number;
-  totalTranslations: number;
-  multilingualTerms: number;
-  searchLanguages: number;
-  languageStats: { language: string; count: number }[];
-}
+import { stats as loadStats, type Stats } from '@/lib/search';
 
 export function StatsHeader() {
   const [stats, setStats] = useState<Stats | null>(null);
 
   useEffect(() => {
-    fetch(getApiUrl('/api/stats'))
-      .then(res => res.json() as Promise<Stats>)
+    // 索引から数える（索引はブラウザで1回だけ読む。src/lib/search.ts）
+    loadStats()
       .then(setStats)
       .catch(console.error);
   }, []);

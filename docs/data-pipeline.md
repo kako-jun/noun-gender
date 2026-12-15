@@ -69,15 +69,16 @@ PR では GitHub Actions（`.github/workflows/data.yml`）が、テスト・sche
 | 段階 | 状態 |
 |---|---|
 | 正本 | `data/words/` の語ファイル（PR 3 から） |
-| アプリが読むデータ | Cloudflare D1。PR 3 の前に旧 CSV から入れた中身のまま |
-| 語ファイル → 索引 | PR 4 から。`npm run build` の前に prebuild の `scripts/build-data.ts` が、語ファイルから検索・一覧・クイズ用の索引 `public/data/index.{hash}.json` と `src/generated/data-manifest.ts` を作る（data-model.md 8章） |
-| 索引 → アプリ | まだつながっていない。PR 5 でアプリが索引（と、語ページでは語ファイル）を読むようにする |
-| D1 と KV | PR 7 で外すかどうかを kako-jun が決める（data-model.md 9章） |
+| 語ファイル → 索引 | PR 4 から。`npm run build` の前に prebuild の `scripts/build-data.ts` が、語ファイルから検索・一覧・クイズ用の索引 `public/data/index.{hash}.json` と `src/generated/data-manifest.ts` を作る（data-model.md 8章）。`npm run dev`・`npm run typecheck` の前にも動く（predev・pretypecheck） |
+| 索引 → アプリ | PR 5 から。検索・一覧・クイズ・統計のページを開くと、ブラウザが索引を読む（`src/lib/search.ts`。data-model.md 8.3） |
+| 語ファイル → 語ページ | PR 5 から。`npm run build` が `src/lib/data.ts` で全部の語ファイルを読み、語ページ `/word/{slug}` と sitemap を静的に作る |
+| D1 と KV | PR 5 からアプリは読まない。設定（`wrangler.jsonc`）を外すかどうかは PR 7 で kako-jun が決める（data-model.md 9章） |
 
-### PR 3 から PR 5 までの間に使えないもの
+語ファイルを直すと、次のビルド（とデプロイ）でアプリに出る。デプロイは手動の `npm run deploy` で、main にマージしてもデプロイされない（PR 7 で決める）。
 
-- 語ファイルを直しても、アプリの画面には出ない。アプリは D1 を読んでいて、D1 の中身は PR 3 の前のまま。PR 4 からビルドのたびに索引は作られるが、アプリはまだ読まない。
-- D1 を入れ直すことはできない。D1 の同期のスクリプト `scripts/sync_to_d1.py`・`scripts/d1_sync_all.sh`・`scripts/d1_reset.sh`・`scripts/d1_schema.sql` は旧 CSV を読むもので、旧 CSV は PR 3 で消した。
+### D1 の同期のスクリプト（使えない）
+
+- D1 を入れ直すことはできない（PR 5 からアプリは D1 を読まないので、入れ直す必要も無い）。D1 の同期のスクリプト `scripts/sync_to_d1.py`・`scripts/d1_sync_all.sh`・`scripts/d1_reset.sh`・`scripts/d1_schema.sql` は旧 CSV を読むもので、旧 CSV は PR 3 で消した。
   - `d1_sync_all.sh` と `d1_reset.sh` は D1 の中身を消してから CSV を読むので、旧 CSV が1つでも無ければ D1 に触る前に止める。`sync_to_d1.py` も旧 CSV が無ければ止める。
   - 4つのファイルは、PR 7 で D1 を外すかどうかが決まるまで消さずに残す。
 
