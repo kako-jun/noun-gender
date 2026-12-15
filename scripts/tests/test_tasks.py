@@ -311,19 +311,23 @@ class RealDataTest(unittest.TestCase):
             self.assertGreater(self.size(inp), 1_000, inp["kind"])
             Draft202012Validator.check_schema(inp["result_schema"])
 
-    def test_sizes_match_measured_numbers(self):
-        """PR 8 の方針に書いた測定値（試作。空白を詰めた UTF-8 のバイト数）と同じ桁・近い大きさになる（実装は意味の文脈も入れるので多少大きい）。"""
-        sizes = {
-            "verify fr": self.size(self.make("verify", "fr")),
-            "verify gl8": self.size(self.make("verify", "gl8")),
-            "senses": self.size(self.make("senses")),
-            "label ja": self.size(self.make("label", "ja")),
-            "example_en": self.size(self.make("example_en")),
+    def test_sizes_are_in_sane_bands(self):
+        """入力の大きさの不変条件（実データの大きさの固定でなく、データが変わっても成り立つ帯）。測定値の記録は docs/data-model.md 11章。"""
+        inputs = {
+            "verify fr": self.make("verify", "fr"),
+            "verify gl8": self.make("verify", "gl8"),
+            "senses": self.make("senses"),
+            "label ja": self.make("label", "ja"),
+            "example_en": self.make("example_en"),
         }
-
-        measured = {"verify fr": 10271, "verify gl8": 24692, "senses": 9235, "label ja": 8130, "example_en": 3665}
-        for name, want in measured.items():
-            self.assertLess(abs(sizes[name] - want) / want, 0.5, (name, sizes[name], want))
+        for name, inp in inputs.items():
+            size = self.size(inp)
+            self.assertGreater(size, 1_000, name)
+            self.assertLess(size, 60_000, name)
+            per_key = size / len(inp["keys"])
+            self.assertGreater(per_key, 30, (name, per_key))  # 実測は約 90〜400 バイト/キー
+            self.assertLess(per_key, 1_000, (name, per_key))
+        self.assertGreater(self.size(inputs["verify gl8"]), self.size(inputs["verify fr"]))
 
     def test_real_words_untouched(self):
         real = wl.ROOT / ".tasks"

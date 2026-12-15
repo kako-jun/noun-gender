@@ -1,12 +1,59 @@
 {
   "en": "chinese",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
       "form": "Chinese",
-      "gloss_en": "From China",
+      "gloss_en": "A person from China",
+      "tr": {
+        "fr": {
+          "word": "chinois",
+          "gender": "m",
+          "status": "filled"
+        },
+        "de": {
+          "word": "Chinese",
+          "gender": "m",
+          "status": "filled"
+        },
+        "es": {
+          "word": "chino",
+          "gender": "m",
+          "status": "filled"
+        },
+        "it": {
+          "word": "cinese",
+          "gender": "mf",
+          "status": "filled"
+        },
+        "pt": {
+          "word": "chinês",
+          "gender": "m",
+          "status": "filled"
+        },
+        "ru": {
+          "word": "китаец",
+          "gender": "m",
+          "status": "filled"
+        },
+        "ar": {
+          "word": "صيني",
+          "gender": "m",
+          "status": "filled"
+        },
+        "hi": {
+          "word": "चीनी व्यक्ति",
+          "gender": "m",
+          "status": "filled"
+        }
+      }
+    },
+    {
+      "id": 2,
+      "form": "Chinese",
+      "gloss_en": "The language of China",
       "tr": {
         "fr": {
           "word": "chinois",
@@ -16,7 +63,7 @@
         "de": {
           "word": "Chinesisch",
           "gender": "n",
-          "status": "legacy"
+          "status": "filled"
         },
         "es": {
           "word": "chino",
@@ -36,17 +83,17 @@
         "ru": {
           "word": "китайский язык",
           "gender": "m",
-          "status": "legacy"
+          "status": "filled"
         },
         "ar": {
-          "word": "صيني",
-          "gender": "m",
+          "word": "اللغة الصينية",
+          "gender": "f",
           "status": "filled"
         },
         "hi": {
-          "word": "चीनी",
+          "word": "चीनी भाषा",
           "gender": "f",
-          "status": "legacy"
+          "status": "filled"
         }
       }
     }
