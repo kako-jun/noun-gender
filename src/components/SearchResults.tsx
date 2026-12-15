@@ -32,9 +32,9 @@ export const SearchResults = React.memo(function SearchResults({
   total,
   onShowMore
 }: SearchResultsProps) {
-  const { t, locale, isLoading: translationsLoading } = useTranslations();
+  const { t, locale, isReady } = useTranslations();
   // 文言を読む前は英語（キーの文字列を出さない。語ページ・TranslationCard と同じ）
-  const tr = (key: string, fallback: string) => (translationsLoading ? fallback : t(key));
+  const tr = (key: string, fallback: string) => (isReady ? t(key) : fallback);
   const totalCount = total ?? results.length;
 
   // 検索モードで検索クエリがない場合は何も表示しない

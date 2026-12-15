@@ -15,9 +15,9 @@ interface QuizProps {
 }
 
 export function Quiz({ onClose }: QuizProps) {
-  const { t, isLoading: translationsLoading } = useTranslations();
+  const { t, isReady } = useTranslations();
   // 文言を読む前は英語（静的な HTML にキーの文字列を出さない。最初の画面の3つ）
-  const tr = (key: string, fallback: string) => (translationsLoading ? fallback : t(key));
+  const tr = (key: string, fallback: string) => (isReady ? t(key) : fallback);
   const [questions, setQuestions] = useState<QuizQuestion[]>([]);
   const [currentQuestion, setCurrentQuestion] = useState(0);
   const [selectedAnswer, setSelectedAnswer] = useState<string | null>(null);

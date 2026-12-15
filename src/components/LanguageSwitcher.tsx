@@ -6,10 +6,10 @@ import { locales, localeNames, localeFlags, type Locale } from '@/i18n/config';
 import { useTranslations } from '@/hooks/useTranslations';
 
 export function LanguageSwitcher() {
-  const { locale: currentLocale, changeLanguage, isLoading, t } = useTranslations();
+  const { locale: currentLocale, changeLanguage, isLoading, isReady, t } = useTranslations();
   const [isOpen, setIsOpen] = useState(false);
   // 文言を読む前は英語（静的な HTML にキーの文字列を出さない）
-  const tr = (key: string, fallback: string) => (isLoading ? fallback : t(key));
+  const tr = (key: string, fallback: string) => (isReady ? t(key) : fallback);
 
   const handleLanguageChange = async (locale: Locale) => {
     setIsOpen(false);

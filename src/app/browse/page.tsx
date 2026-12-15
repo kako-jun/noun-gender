@@ -26,7 +26,7 @@ function BrowseContent() {
   const isLoadingMoreRef = useRef(false);
   const currentRequestId = useRef(0);
   
-  const { t, isLoading: translationsLoading } = useTranslations();
+  const { t, isReady } = useTranslations();
   const searchParams = useSearchParams();
   const router = useRouter();
 
@@ -164,8 +164,8 @@ function BrowseContent() {
               </button>
             </h1>
             <p className="text-lg text-stone-600 dark:text-stone-300 mb-3">
-              {translationsLoading ? 'Master noun genders across languages' : t('header.subtitle')}
-              {!translationsLoading && (
+              {!isReady ? 'Master noun genders across languages' : t('header.subtitle')}
+              {isReady && (
                 <span className="mx-2 text-stone-500 dark:text-stone-400">|</span>
               )}
               <a 
@@ -220,7 +220,7 @@ function BrowseContent() {
           initialLanguages={[...SEARCH_LANGS]}
           currentMode="browse"
           initialLetter={searchParams.get('letter') || ''}
-          translations={translationsLoading ? undefined : {
+          translations={!isReady ? undefined : {
             placeholder: t('search.placeholder'),
             languagesOptional: t('search.languagesOptional'),
             searchButton: t('search.searchButton'),

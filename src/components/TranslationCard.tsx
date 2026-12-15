@@ -37,9 +37,9 @@ export const TranslationCard = React.memo(function TranslationCard({
   /** 語ページの大きな文字 */
   large?: boolean;
 }) {
-  const { t, isLoading } = useTranslations();
+  const { t, isReady } = useTranslations();
   // 文言を読むまでは英語（語ページの静的な HTML にキーの文字列が入らないように）
-  const tr = (key: string, fallback: string) => (isLoading ? fallback : t(key));
+  const tr = (key: string, fallback: string) => (isReady ? t(key) : fallback);
   const { gender, pluralOnly } = translation;
   const key = genderKey(gender);
   const hasImage = gender === 'm' || gender === 'f' || gender === 'n';

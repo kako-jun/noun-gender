@@ -27,9 +27,9 @@ interface Props {
 
 export default function WordPageClient({ word }: Props) {
   const router = useRouter();
-  const { t, locale, isLoading: translationsLoading } = useTranslations();
+  const { t, locale, isReady } = useTranslations();
   // 文言を読むまでは英語（静的な HTML には英語が入る）
-  const tr = (key: string, fallback: string) => (translationsLoading ? fallback : t(key));
+  const tr = (key: string, fallback: string) => (isReady ? t(key) : fallback);
 
   // 意味は代表の意味が先、残りは id の昇順（docs/data-model.md 10章の 95.）。番号はこの並びの順
   const heading = headingOf(word);
@@ -62,7 +62,7 @@ export default function WordPageClient({ word }: Props) {
               </button>
             </h1>
             <p className="text-lg text-stone-600 dark:text-stone-300 mb-3">
-              {translationsLoading ? 'Master noun genders across languages' : t('header.subtitle')}
+              {!isReady ? 'Master noun genders across languages' : t('header.subtitle')}
               <span className="mx-2 text-stone-500 dark:text-stone-400">|</span>
               <a
                 href="/about"

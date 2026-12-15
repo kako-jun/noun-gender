@@ -19,9 +19,9 @@ function enText(key: string): string {
 }
 
 function AboutContent() {
-  const { t, isLoading } = useTranslations();
+  const { t, isReady } = useTranslations();
   // 文言を読む前は英語（静的な HTML にキーの文字列を出さない）
-  const tr = (key: string) => (isLoading ? enText(key) : t(key));
+  const tr = (key: string) => (isReady ? t(key) : enText(key));
   const router = useRouter();
 
   // 改行文字を<br>タグに変換するヘルパー関数

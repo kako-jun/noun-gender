@@ -12,9 +12,9 @@ interface CopyButtonProps {
 }
 
 export function CopyButton({ text, className = '' }: CopyButtonProps) {
-  const { t, isLoading } = useTranslations();
+  const { t, isReady } = useTranslations();
   // 文言を読む前は英語（静的な HTML にキーの文字列を出さない）
-  const tr = (key: string, fallback: string) => (isLoading ? fallback : t(key));
+  const tr = (key: string, fallback: string) => (isReady ? t(key) : fallback);
   const [copied, setCopied] = useState(false);
   const [showPopup, setShowPopup] = useState(false);
   const [popupPosition, setPopupPosition] = useState({ x: 0, y: 0 });
