@@ -185,3 +185,16 @@ test("AW-09 画面の言語の一覧（SUPPORTED_LANGUAGES）の順は一覧の�
   const keys = [...block.slice(0, block.indexOf("};")).matchAll(/^\s*(\w\w):/gm)].map((m) => m[1]);
   assert.deepEqual(keys, [...CARD_LANGS]);
 });
+
+test("AW-10 検索ページの URL は searchUrl() だけで作る（言語を全部外しても lang= を書く。10章の 73.）", () => {
+  for (const [f, n] of [[P("components", "SearchBox.tsx"), 2], [P("app", "browse", "page.tsx"), 1]] as const) {
+    const code = read(f);
+    assert.equal(code.match(/\bsearchUrl\(query, /g)?.length ?? 0, n, `${rel(f)} は searchUrl() を ${n} か所で呼ぶ`);
+    assert.ok(!/['"`]\/search\?/.test(code), `${rel(f)} で /search? を自分で組み立てない`);
+    assert.ok(!/\.set\(\s*['"]lang['"]/.test(code), `${rel(f)} で lang を自分で書かない`);
+  }
+  for (const f of srcFiles()) {
+    if (f === P("lib", "index-table.ts")) continue;
+    assert.ok(!/['"`]\/search\?/.test(read(f)), `${rel(f)} で /search? を組み立てない（searchUrl() を使う）`);
+  }
+});

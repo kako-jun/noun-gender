@@ -5,7 +5,7 @@ import { Search, X } from 'lucide-react';
 import { SUPPORTED_LANGUAGES } from '@/types';
 import { KeyboardShortcuts } from './KeyboardShortcuts';
 import { Button } from './ui/Button';
-import { letterCounts, wordAtOffset, wordRange as fetchWordRange } from '@/lib/search';
+import { letterCounts, searchUrl, wordAtOffset, wordRange as fetchWordRange } from '@/lib/search';
 
 interface SearchBoxProps {
   onSearch: (query: string, languages: string[]) => void;
@@ -135,11 +135,8 @@ export const SearchBox = forwardRef<SearchBoxRef, SearchBoxProps>(function Searc
   // URL更新のみのデバウンス（検索は親コンポーネントのuseEffectで実行）
   const debouncedUrlUpdate = useCallback(() => {
     return debounce((query: string, languages: string[]) => {
-      const params = new URLSearchParams();
-      if (query.trim()) params.set('q', query.trim());
-      // 言語を全部外したときも lang= を書く（lang が無いと全部の言語になる。docs/data-model.md 10章の 73.）
-      params.set('lang', languages.join('-'));
-      window.history.replaceState(null, '', `/search?${params.toString()}`);
+      // 言語を全部外したときも lang= を書く（searchUrl()。lang が無いと全部の言語になる。docs/data-model.md 10章の 73.）
+      window.history.replaceState(null, '', searchUrl(query, languages));
     }, 300);
   }, [])();
 
@@ -170,11 +167,8 @@ export const SearchBox = forwardRef<SearchBoxRef, SearchBoxProps>(function Searc
   // 言語選択変更時のURL更新
   useEffect(() => {
     if (activeTab === 'search' && query.trim()) {
-      const params = new URLSearchParams();
-      params.set('q', query.trim());
-      // 言語を全部外したときも lang= を書く（lang が無いと全部の言語になる。docs/data-model.md 10章の 73.）
-      params.set('lang', selectedLanguages.join('-'));
-      window.history.replaceState(null, '', `/search?${params.toString()}`);
+      // 言語を全部外したときも lang= を書く（searchUrl()。lang が無いと全部の言語になる。docs/data-model.md 10章の 73.）
+      window.history.replaceState(null, '', searchUrl(query, selectedLanguages));
     }
   }, [selectedLanguages, activeTab, query]);
 

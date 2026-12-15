@@ -22,6 +22,7 @@ import {
   quizTable,
   rowTranslations,
   searchTable,
+  searchUrl,
   statsTable,
   toCard,
   wordAtOffsetTable,
@@ -539,6 +540,18 @@ describe("langsFromParam（検索ページの URL の lang。10章の 72.・73.�
     const got = searchTable(fx(), "bank", langsFromParam(""), 50);
     assert.deepEqual(ids(got.cards), ["bank#1", "banker#1"], "de の Bank（bench）では当たらない");
     assert.ok(got.cards.every((c) => c.translations.length === 0), "カードに訳を出さない");
+  });
+
+  it("IT-73b searchUrl は言語が空でも lang= を書き（全部の言語にしない）、langsFromParam で同じ言語に戻る", () => {
+    const back = (url: string) => langsFromParam(new URL(url, "https://example.invalid").searchParams.get("lang"));
+    assert.equal(searchUrl("bank", []), "/search?q=bank&lang=");
+    assert.ok(new URL(searchUrl("bank", []), "https://example.invalid").searchParams.has("lang"), "lang がある");
+    assert.deepEqual(back(searchUrl("bank", [])), [], "言語なしのまま（全部の言語に戻らない）");
+    assert.equal(searchUrl("  ", []), "/search?lang=", "q が空白だけなら q を書かず、lang= は書く");
+    assert.equal(searchUrl(" bank ", ["fr", "de"]), "/search?q=bank&lang=fr-de", "q は前後の空白を除く");
+    assert.deepEqual(back(searchUrl("bank", ["fr", "de"])), ["fr", "de"]);
+    assert.deepEqual(back(searchUrl("bank", [...CARD_LANGS])), [...CARD_LANGS]);
+    assert.equal(new URL(searchUrl("a&b=c", ["fr"]), "https://example.invalid").searchParams.get("q"), "a&b=c", "q はエスケープする");
   });
 });
 

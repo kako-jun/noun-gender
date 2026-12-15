@@ -57,6 +57,18 @@ export function langsFromParam(param: string | null): string[] {
   return CARD_LANGS.filter((l) => given.has(l));
 }
 
+/**
+ * 検索ページの URL（`/search?q=…&lang=…`）を作る（10章の 73.）。q は前後の空白を除いて空でなければ書く。
+ * lang はいつも書く: 言語が空なら `lang=`（書かないと langsFromParam() が全部の言語にし、ボタンは全部外れているのに8言語で検索するため）。
+ */
+export function searchUrl(query: string, langs: readonly string[]): string {
+  const params = new URLSearchParams();
+  const q = query.trim();
+  if (q) params.set("q", q);
+  params.set("lang", langs.join("-"));
+  return `/search?${params.toString()}`;
+}
+
 /** norm の欄の位置: 0 が英語の表記、1〜10 が INDEX_LANGS の順 */
 function normPos(lang: IndexLang): number {
   return 1 + INDEX_LANGS.indexOf(lang);

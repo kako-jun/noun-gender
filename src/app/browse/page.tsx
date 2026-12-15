@@ -15,7 +15,7 @@ import { useTranslations } from '@/hooks/useTranslations';
 import type { Card } from '@/types';
 import { SUPPORTED_LANGUAGES } from '@/types';
 import { Info } from 'lucide-react';
-import { browse } from '@/lib/search';
+import { browse, searchUrl } from '@/lib/search';
 
 function BrowseContent() {
   const [browseResults, setBrowseResults] = useState<Card[]>([]);
@@ -187,11 +187,8 @@ function BrowseContent() {
         <SearchBox 
           ref={searchBoxRef}
           onSearch={(query, selectedLanguages) => {
-            const params = new URLSearchParams();
-            if (query.trim()) params.set('q', query.trim());
-            // 言語を全部外したときも lang= を書く（lang が無いと全部の言語になる。docs/data-model.md 10章の 73.）
-            params.set('lang', selectedLanguages.join('-'));
-            router.push(`/search?${params.toString()}`);
+            // 言語を全部外したときも lang= を書く（searchUrl()。lang が無いと全部の言語になる。docs/data-model.md 10章の 73.）
+            router.push(searchUrl(query, selectedLanguages));
           }}
           onBrowse={(letter) => {
             if (letter) {
