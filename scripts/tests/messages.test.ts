@@ -118,6 +118,42 @@ test("MS-03c（設計に足した）文字列でない引数の t(…)・tr(…)
   assertInAllLocales(keys, "genderKey");
 });
 
+/** ソースの文字列リテラル（'…' か "…"）の中身を、JS と同じ値に戻す（\n・\'・\" など） */
+function unquote(body: string): string {
+  return JSON.parse(`"${body.replace(/\\.|"/g, (m) => (m === '"' ? '\\"' : m === "\\'" ? "'" : m))}"`) as string;
+}
+
+const LIT = String.raw`(['"])((?:(?!\1)[^\\]|\\.)*)\1`;
+const LIT2 = String.raw`(['"])((?:(?!\3)[^\\]|\\.)*)\3`;
+
+test("MS-03d（レビュー 2 の N2）文言を読む前の英語（tr('key', '英語')・genderKey() の2つ目・!isReady ? '英語' : t('key')）が en.json のそのキーの値と同じ", (t) => {
+  const en = messages("en");
+  const pairs: { where: string; key: string; fallback: string }[] = [];
+  let trWithFallback = 0;
+  for (const f of srcFiles()) {
+    const code = stripComments(readFileSync(f, "utf8"));
+    // 2つ目の引数のある tr('key', …) は、全部が文字列の英語で書いてある（拾い漏れが無いように数を比べる）
+    trWithFallback += [...code.matchAll(/\btr\(\s*(['"])[^'"]*\1\s*,/g)].length;
+    for (const m of code.matchAll(new RegExp(String.raw`\btr\(\s*${LIT}\s*,\s*${LIT2}\s*\)`, "g"))) {
+      pairs.push({ where: `${rel(f)} tr`, key: unquote(m[2]), fallback: unquote(m[4]) });
+    }
+    for (const m of code.matchAll(new RegExp(String.raw`!isReady\s*\?\s*${LIT}\s*:\s*t\(\s*${LIT2}\s*\)`, "g"))) {
+      pairs.push({ where: `${rel(f)} !isReady`, key: unquote(m[4]), fallback: unquote(m[2]) });
+    }
+  }
+  const nTr = pairs.filter((p) => p.where.endsWith(" tr")).length;
+  assert.equal(nTr, trWithFallback, "2つ目の引数が文字列でない tr('key', …) がある");
+  assert.ok(nTr >= 21, `拾った tr('key', '英語') の数 ${nTr}`);
+  const card = stripComments(readFileSync(join(SRC, "components", "TranslationCard.tsx"), "utf8"));
+  const body = card.slice(card.indexOf("function genderKey("), card.indexOf("export const TranslationCard"));
+  const gk = [...body.matchAll(new RegExp(String.raw`return \[\s*${LIT}\s*,\s*${LIT2}\s*\]`, "g"))];
+  assert.equal(gk.length, 4, "genderKey() の return ['key', '英語'] が4つ");
+  for (const m of gk) pairs.push({ where: "src/components/TranslationCard.tsx genderKey", key: unquote(m[2]), fallback: unquote(m[4]) });
+  const wrong = pairs.filter((p) => en.get(p.key) !== p.fallback).map((p) => `${p.where}('${p.key}'): ${JSON.stringify(p.fallback)} と en.json の ${JSON.stringify(en.get(p.key))}`);
+  assert.deepEqual(wrong, []);
+  t.diagnostic(`tr('key', '英語') ${nTr}、genderKey() ${gk.length}、!isReady ? '英語' : t('key') ${pairs.length - nTr - gk.length}`);
+});
+
 test("MS-04 PR 6 の10個のキーが11言語にあり、値がキーの文字列そのものでない。ja・zh・ar・hi・ru の値は英語のままでない", () => {
   const keys = [
     "common.back",
