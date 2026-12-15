@@ -302,10 +302,73 @@ test("AW-12 訳の見た目は TranslationCard.tsx の1か所: SearchResults.tsx
   assert.ok(!/\bconst TranslationCard\b/.test(read(P("components", "SearchResults.tsx"))));
 });
 
-test("AW-13 語ページの意味の場所は id=\"s{id}\" で、JS でスクロールしない", () => {
-  const code = stripComments(read(P("app", "word", "[slug]", "WordPageClient.tsx")));
-  assert.ok(code.includes("id={`s${"), "id={`s${…}`}");
+/** start の位置から、同じ名前の閉じタグ（入れ子を数える）までの JSX。見つからなければ null */
+function elementAt(code: string, start: number, tag: string): string | null {
+  const re = new RegExp(`<(/?)${tag}\\b[^>]*?(/?)>`, "g");
+  re.lastIndex = start;
+  let depth = 0;
+  for (let m = re.exec(code); m !== null; m = re.exec(code)) {
+    if (m[1] === "/") depth--;
+    else if (m[2] !== "/") depth++;
+    if (depth === 0) return code.slice(start, m.index + m[0].length);
+  }
+  return null;
+}
+
+/** `{ cond && (` で始まる JSX の塊（閉じかっこまで）。cond は正規表現の文字列。見つからなければ null */
+function condBlock(code: string, cond: string): string | null {
+  const m = new RegExp(`\\{\\s*${cond}\\s*&&\\s*\\(`).exec(code);
+  if (m === null) return null;
+  let depth = 0;
+  for (let i = m.index + m[0].length - 1; i < code.length; i++) {
+    if (code[i] === "(") depth++;
+    else if (code[i] === ")" && --depth === 0) return code.slice(m.index, i + 1);
+  }
+  return null;
+}
+
+const WORD_CLIENT = P("app", "word", "[slug]", "WordPageClient.tsx");
+
+/** 意味ごとの <section ...> の開きタグから閉じタグまで（senses.map( の中） */
+function senseSection(code: string): string | null {
+  const at = code.slice(code.indexOf("senses.map(")).search(/<section\b/);
+  return at < 0 || !code.includes("senses.map(") ? null : elementAt(code, code.indexOf("senses.map(") + at, "section");
+}
+
+test("AW-11b 検索結果のカード: リンクは wordHref(result.slug, result.id, result.rep)（別の意味は #s{id}。10章の 94.）、「別の意味」の印は !result.rep のときだけ（93.）", () => {
+  const code = stripComments(read(P("components", "SearchResults.tsx")));
+  assert.match(code, /<Link\s+href=\{wordHref\(\s*result\.slug\s*,\s*result\.id\s*,\s*result\.rep\s*\)\}/, "Link の href");
+  assert.equal(code.match(/\bwordHref\(/g)?.length, 1, "wordHref() を呼ぶのは1か所");
+  const mark = condBlock(code, "!result\\.rep");
+  assert.ok(mark !== null, "{!result.rep && ( … )} の塊");
+  assert.match(mark, /<span\b[\s\S]*\btr\(\s*'search\.otherSense'/, "塊の中に tr('search.otherSense'");
+  assert.equal(code.match(/search\.otherSense/g)?.length, 1, "印を出すのは1か所");
+});
+
+test("AW-13 語ページの意味の場所: 意味ごとの <section> が id=\"s{sense.id}\"、消した意味の <span id=\"s{id}\"> は一覧の先頭（anchors.top）と section の中（anchors.into[sense.id]）。JS でスクロールしない", () => {
+  const code = stripComments(read(WORD_CLIENT));
+  const section = senseSection(code);
+  assert.ok(section !== null, "senses.map( の中の <section>…</section>");
+  assert.match(section, /^<section\b[^>]*\bid=\{`s\$\{sense\.id\}`\}/, "<section … id={`s${sense.id}`}>");
+  assert.match(section, /\(anchors\.into\[sense\.id\]\s*\?\?\s*\[\]\)\.map\(\s*\(id\)\s*=>\s*\(\s*<span\b[^>]*\bid=\{`s\$\{id\}`\}/, "section の中に anchors.into[sense.id] の <span id>");
+  const top = code.search(/\banchors\.top\.map\(\s*\(id\)\s*=>\s*\(\s*<span\b[^>]*\bid=\{`s\$\{id\}`\}/);
+  assert.ok(top >= 0, "anchors.top.map( の <span id>");
+  assert.ok(top < code.indexOf("senses.map("), "anchors.top は意味の一覧より前");
+  assert.equal(code.match(/\bid=\{`s\$\{/g)?.length, 3, "id={`s${…}`} は section・top・into の3か所");
   for (const w of ["scrollIntoView", "location.hash", "window.location"]) assert.ok(!code.includes(w), w);
+});
+
+test("AW-16 語ページの★: repMark = showRepMark(word) で、★は repMark && sense.id === word.rep のときだけ（10章の 97.）", () => {
+  const code = stripComments(read(WORD_CLIENT));
+  assert.match(code, /const repMark = showRepMark\(word\);/);
+  const section = senseSection(code);
+  assert.ok(section !== null, "senses.map( の中の <section>");
+  const star = condBlock(section, "repMark\\s*&&\\s*sense\\.id\\s*===\\s*word\\.rep");
+  assert.ok(star !== null, "{repMark && sense.id === word.rep && ( … )} の塊");
+  assert.ok(star.includes("★"), "塊の中に★");
+  assert.equal(code.split("★").length - 1, 1, "★は1か所");
+  assert.equal(code.match(/word\.representative/g)?.length, 2, "word.representative は★の塊の中の2か所（title と sr-only）");
+  assert.equal(star.match(/word\.representative/g)?.length, 2, "word.representative は★の塊の中");
 });
 
 test("AW-14 クイズの画面は選択肢を並べ替えない（Math.random と options の .sort( が無い）", () => {
