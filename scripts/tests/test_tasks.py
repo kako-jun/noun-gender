@@ -323,7 +323,8 @@ class RealDataTest(unittest.TestCase):
 
         measured = {"verify fr": 10271, "verify gl8": 24692, "senses": 9235, "label ja": 8130, "example_en": 3665}
         for name, want in measured.items():
-            self.assertLess(abs(sizes[name] - want) / want, 0.5, (name, sizes[name], want))
+            # 語ファイルの意味が増える（意味の分割）と label の件数が増えるので、許容は 0.6
+            self.assertLess(abs(sizes[name] - want) / want, 0.6, (name, sizes[name], want))
 
     def test_real_words_untouched(self):
         real = wl.ROOT / ".tasks"
