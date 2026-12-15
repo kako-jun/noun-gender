@@ -13,21 +13,28 @@ html{margin:0;background-color:var(--paper);background-image:url("assets/paper.w
 @supports (background-blend-mode:soft-light){html{background-image:url("assets/paper-grain.webp"),url("assets/paper.webp");background-size:512px 512px,2048px 2048px;background-blend-mode:soft-light,normal}}
 body{margin:0;position:relative;color:var(--ink);font-family:var(--serif);line-height:1.6;text-shadow:0 0 .5px rgba(35,26,16,.7)}
 /* インクで刷った質感: 紙色の点を全面に重ねる（読みを損なわない薄さ。クリックは通す） */
-body::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background-image:url("assets/ink-grain.webp");background-size:384px 384px}
-header{padding:20px 16px 12px;border-bottom:3px double var(--ink);text-align:center}
+body::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background-image:url("assets/ink-grain.webp"),url("assets/ink-mottle.webp");background-size:384px 384px,1511px 1733px}
+/* 見出しの文字: インクの地に紙色の点を重ね、文字の形で切り抜く（本文より強い欠け） */
+h1,.title{color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;background:url(assets/ink-grain.webp) 13px 7px/211px 211px,url(assets/ink-grain.webp) 90px 40px/337px 337px,var(--ink);-webkit-background-clip:text;background-clip:text}
+.title .scaf,.title .fb{-webkit-text-fill-color:initial}
+.fold{position:absolute;left:0;right:0;height:96px;margin-top:-48px;z-index:-1;pointer-events:none;background:url(assets/paper-fold.webp) repeat-x center top/2048px 96px}
+header{padding:16px 16px 10px;border:solid transparent;border-width:5px 0 3px;border-image:url(assets/ink-rule-hl0.webp) 10 0 6 0/5px 0 3px 0/1px 0 repeat;text-align:center}
 h1{margin:0;font-size:1.6rem;letter-spacing:.15em;font-weight:700}
 header p{margin:4px 0 0;font-size:.85rem;font-style:italic}
 .bar{max-width:880px;margin:0 auto;padding:14px 16px 0}
-.search{display:flex;gap:8px}
-#q{flex:1;min-width:0;font:inherit;font-size:1.1rem;padding:8px 10px;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:0}
+.search{display:flex;gap:8px;align-items:center;padding:8px 10px;border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat}
+#q{flex:1;min-width:0;font:inherit;font-size:1.1rem;padding:6px 4px;border:0;outline-offset:2px;background:transparent;color:var(--ink);border-radius:0}
 #q::placeholder{color:var(--ink);opacity:.55}
 button{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--ink);border-radius:0;padding:3px 10px;cursor:pointer}
 button:disabled{opacity:.4;cursor:default}
-.views{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:.85rem}
+.views{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px;padding:6px 0;font-size:.85rem;border:solid transparent;border-width:3px 0;border-image:url(assets/ink-rule-ll0.webp) 6 0/3px 0 3px 0/0 repeat}
 .views button[aria-pressed="true"]{background:var(--ink);color:var(--paper);text-shadow:none}
 .status{margin:12px 0 4px;font-size:.9rem;font-style:italic}
 main{max-width:880px;margin:0 auto;padding:0 16px 40px}
-.card{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);margin:16px 0;padding:10px 2px 10px}
+.card{border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat;margin:22px 0;padding:0 12px 10px}
+.cardhead{padding:10px 0 8px;margin-bottom:6px;border:solid transparent;border-width:5px 0 3px;border-image:url(assets/ink-rule-hl0.webp) 10 0 6 0/5px 0 3px 0/1px 0 repeat}
+.card.v1 .cardhead{border-image-source:url(assets/ink-rule-hl1.webp)}
+.card.v2 .cardhead{border-image-source:url(assets/ink-rule-hl2.webp)}
 .cardhead{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
 .pic{width:72px;height:72px;flex:none;align-self:center;mix-blend-mode:multiply;border:0}
 .title{font-size:1.35rem;font-weight:900}
@@ -37,12 +44,15 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 .gloss{margin:6px 0 8px;font-size:.95rem}
 .gloss.sub{margin:2px 0 4px;font-size:.88rem}
 .fb{font-size:.72rem;color:var(--paper);background:var(--ink);padding:0 6px;margin-right:6px;white-space:nowrap;text-shadow:none}
-.rows{display:grid;gap:0;border-top:1px solid var(--ink)}
-.row{display:grid;grid-template-columns:5.2em 1fr;gap:6px;border-bottom:1px solid var(--ink);padding:3px 0}
-.row:last-child{border-bottom:0}
+.rows{display:grid;gap:0;margin-top:8px;border:solid transparent;border-width:3px 0 0;border-image:url(assets/ink-rule-ll1.webp) 6 0/3px 0 0 0/0 repeat}
+.card.v1 .rows{border-image-source:url(assets/ink-rule-ll2.webp)}.card.v2 .rows{border-image-source:url(assets/ink-rule-ll0.webp)}
+.row{display:grid;grid-template-columns:5.2em 1fr;gap:8px;padding:5px 0 6px;background:url(assets/ink-brule1-0.webp) repeat-x left bottom/1451px 3px}
+.row:nth-child(even){background-image:url(assets/ink-brule1-1.webp);background-position:-411px bottom}
+.card.v1 .row{background-position:-173px bottom}.card.v2 .row{background-position:-701px bottom}
+.row:last-child{background:none}
 .lang{font-size:.78rem}
 .lang b{font-variant:small-caps}
-.cells{display:flex;flex-direction:column;gap:4px;min-width:0}
+.cells{display:flex;flex-direction:column;gap:4px;min-width:0;padding-left:10px;border:solid transparent;border-width:0 0 0 3px;border-image:url(assets/ink-side.webp) 0 6/0 0 0 3px/0 1px repeat}
 .cell{display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:0}
 .w{display:inline-flex;flex-wrap:wrap;gap:2px 6px;align-items:baseline}
 .w.hit{background:var(--ink);color:var(--paper);padding:0 4px;text-shadow:none}
@@ -68,14 +78,14 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 .meter i.b-same{height:7px}.meter i.b-near{height:3px}.meter i.b-far{height:1px}.meter i.b-q{height:9px}
 .num{font-variant-numeric:tabular-nums;font-weight:700}
 .band.b-same{font-weight:900}.band.b-far{font-style:italic}
-.notice{border:1px solid var(--ink);border-style:double;border-width:3px;padding:6px 10px;font-size:.8rem;margin:10px 0 0}
+.notice{border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat;padding:6px 10px;font-size:.8rem;margin:14px 0 0}
 .pl{font-size:.82rem}
 .unv{font-size:.68rem;font-style:italic;text-decoration:underline}
 .none{font-style:italic;font-size:.85rem}
 .matched{font-size:.82rem;margin-top:6px;font-style:italic}
-.empty{text-align:center;padding:40px 10px;border:1px dashed var(--ink);margin-top:16px}
-.legend{font-size:.78rem;margin-top:16px;border-top:1px solid var(--ink);padding-top:6px}
-@media (max-width:520px){.row{grid-template-columns:1fr}h1{font-size:1.3rem}.title{font-size:1.15rem}}
+.empty{text-align:center;padding:40px 10px;border:3px solid transparent;border-image:url(assets/ink-frame.webp) 6/3px/1px repeat;margin-top:16px}
+.legend{font-size:.78rem;margin-top:16px;padding-top:8px;border:solid transparent;border-width:3px 0 0;border-image:url(assets/ink-rule-ll2.webp) 6 0/3px 0 0 0/0 repeat}
+@media (max-width:520px){.row{grid-template-columns:1fr;gap:0}.cells{padding-left:0;border:0;border-image:none}h1{font-size:1.3rem}.title{font-size:1.15rem}}
 </style>
 </head>
 <body>
@@ -84,6 +94,7 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
   <div class="search"><button id="back" type="button" disabled>← 戻る</button><input id="q" type="search" placeholder="どの言語の語でも（例: 喜び / joie / plaisir / braccia / agua / bank）" autocomplete="off" aria-label="検索"></div>
   <div class="views" id="views"><span>見る言語:</span></div>
 </div>
+<div class="fold" aria-hidden="true"></div>
 <main>
   <div class="notice" id="notice"></div>
   <div class="status" id="status"></div>
@@ -1398,7 +1409,7 @@ function cardHtml(m,hits,qsim){
   const ex=pick(m.examples&&Object.keys(m.examples).length?m.examples:null);
   const matched=hits.length?`<div class="matched">検索語に当たった語: ${[...new Set(hits.map(h=>h.c+' '+(h.kind==='plural'?'（複数形）':'')+m.words[h.c][h.i].w))].map(esc).join(' ・ ')} ／ 以下は、その語に近い順（近さ＝検索語の近さ × 各語の近さ。仮の値）</div>`:'';
   const order=[view,...D.langs.map(l=>l.c).filter(c=>c!==view)];
-  return `<article class="card" data-id="${m.id}">
+  return `<article class="card v${parseInt(m.id.slice(1),10)%3}" data-id="${m.id}">
    <div class="cardhead">${m.art?`<img class="pic" src="${esc(m.art)}" alt="${esc(gl?gl.t:'')}" width="72" height="72" onerror="this.remove()">`:''}<span class="title">${titleHtml(m)}</span>
     <span class="tag">${esc(dom?dom.t:'')}</span></div>
    <div class="hint">文脈: ${esc(hy?hy.t:'')}${hy&&hy.fb?` <span class="fb">en</span>`:''}</div>
