@@ -1,0 +1,22 @@
+{
+  "task_id": "20261215-093012-senses-en-1a2b",
+  "items": [
+    {
+      "key": "bank~1",
+      "action": "promote",
+      "gloss_en": "Sloping land beside a body of water"
+    },
+    {
+      "key": "bank~2",
+      "action": "promote"
+    },
+    {
+      "key": "boredom~1",
+      "action": "discard"
+    },
+    {
+      "key": "ash~1",
+      "skip": "候補が名詞か動詞か決められない"
+    }
+  ]
+}

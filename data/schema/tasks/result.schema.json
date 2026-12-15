@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "noun-gender #10 task result",
+  "description": "#10 のタスクの結果 .tasks/{task_id}.out.json の形（エージェントが書き、scripts/apply.py が読む）。仕様は docs/data-model.md 11章。根の schema は外側の形だけ（task_id と items の配列、各項目に文字列の key。apply.py の T03）。種類ごとの形は $defs の種類の名前（senses・verify・word_gender・label・example_en・gloss・example）で、scripts/tasklib.py の kind_schema() が種類ごとの schema を組み立てて in.json に入れる。文字列の中身（空・前後の空白・文字の種類・長さ）は schema でなく apply.py の R03〜R05 が分かりやすい理由で検査するので、ここでは型だけを決める。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["task_id", "items"],
+  "properties": {
+    "task_id": { "type": "string" },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key"],
+        "properties": { "key": { "$ref": "#/$defs/key" } }
+      }
+    }
+  },
+  "$defs": {
+    "taskId": {
+      "description": "{年月日}-{時分秒}-{種類}-{言語}-{16進4桁}。言語は訳の種類なら言語コード（verify を8言語まとめたときは gl8）、senses・example_en は en。",
+      "type": "string",
+      "pattern": "^[0-9]{8}-[0-9]{6}-(?:senses|verify|word_gender|label|example_en|gloss|example)-(?:[a-z]{2}|gl8)-[0-9a-f]{4}$"
+    },
+    "key": {
+      "description": "結果の1個が答えるキー（in.json の keys の1つ）。意味の候補は {slug}~{n}、意味は {slug}#{id}、訳は {slug}#{id}:{lang}。",
+      "type": "string"
+    },
+    "str": {
+      "description": "文字列。中身は apply.py が検査する（R03〜R05）。",
+      "type": "string"
+    },
+    "gender": {
+      "description": "性の値。word.schema.json の trMF・trMFN の値を合わせたもの。言語で使える値は apply.py が word.schema.json から引いて検査する（R02）。",
+      "enum": ["m", "f", "n", "mf"]
+    },
+    "skip": {
+      "description": "できない・分からない項目。何も書かず、次のタスクでまた選ばれる。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "skip"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "skip": { "$ref": "#/$defs/str" }
+      }
+    },
+    "senses": {
+      "description": "意味の候補（draft_senses の1個）を意味に昇格させる（promote）か捨てる（discard）。",
+      "oneOf": [{ "$ref": "#/$defs/senses_promote" }, { "$ref": "#/$defs/senses_discard" }]
+    },
+    "senses_promote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "action"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "action": { "const": "promote" },
+        "gloss_en": { "$ref": "#/$defs/str" }
+      }
+    },
+    "senses_discard": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "action"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "action": { "const": "discard" }
+      }
+    },
+    "newWord": {
+      "description": "訳語と性。de・ru の複数形だけの名詞は gender を省ける（どの言語でも gender か plural_only のどちらかは要る）。",
+      "type": "object",
+      "anyOf": [{ "required": ["gender"] }, { "required": ["plural_only"] }]
+    },
+    "word_gender": {
+      "description": "訳の無い意味と言語（性のある8言語）に、訳語と性を書く。",
+      "allOf": [{ "$ref": "#/$defs/newWord" }],
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "word"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "word": { "$ref": "#/$defs/str" },
+        "gender": { "$ref": "#/$defs/gender" },
+        "plural_only": { "const": true }
+      }
+    },
+    "label": {
+      "description": "ja・zh の見出し訳を書く。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "word"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "word": { "$ref": "#/$defs/str" }
+      }
+    },
+    "example_en": {
+      "description": "英語の例文の無い意味に example_en を書く。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "example_en"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "example_en": { "$ref": "#/$defs/str" }
+      }
+    },
+    "gloss": {
+      "description": "訳の言語の説明文（gloss_en の訳）を書く。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "gloss"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "gloss": { "$ref": "#/$defs/str" }
+      }
+    },
+    "example": {
+      "description": "訳の言語の例文（example_en の訳）を書く。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "example"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "example": { "$ref": "#/$defs/str" }
+      }
+    },
+    "verify": {
+      "description": "legacy の訳を確かめる。ok（正しい）・fix（訳語と性を直す）・sense_problem（意味が混ざっている。人が直す）。",
+      "oneOf": [
+        { "$ref": "#/$defs/verify_ok" },
+        { "$ref": "#/$defs/verify_fix" },
+        { "$ref": "#/$defs/verify_sense_problem" }
+      ]
+    },
+    "verify_ok": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "verdict"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "verdict": { "const": "ok" }
+      }
+    },
+    "verify_fix": {
+      "allOf": [{ "$ref": "#/$defs/newWord" }],
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "verdict", "word"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "verdict": { "const": "fix" },
+        "word": { "$ref": "#/$defs/str" },
+        "gender": { "$ref": "#/$defs/gender" },
+        "plural_only": { "const": true }
+      }
+    },
+    "verify_sense_problem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["key", "verdict", "note"],
+      "properties": {
+        "key": { "$ref": "#/$defs/key" },
+        "verdict": { "const": "sense_problem" },
+        "note": { "$ref": "#/$defs/str" }
+      }
+    }
+  }
+}
