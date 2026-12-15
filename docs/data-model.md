@@ -1165,7 +1165,7 @@ Node（22.23 の ICU は Unicode 17.0）と Python 3.13（`unicodedata` は Unic
 
 ### 8.3 検索のしかた（PR 5 の動き）
 
-- 索引を読むのは `src/lib/search.ts` だけ。画面は `search.ts` の7つの関数だけを呼ぶ: `search(query, langs, limit)`（検索）、`browse({prefix, offset, limit})`（一覧）、`letterCounts(prefix)`・`wordRange(prefix)`・`wordAtOffset(prefix, offset)`（一覧の文字の案内）、`quizQuestions(langs, count)`（クイズ）、`stats()`（統計）。どれも Promise を返す（あとで中身を Worker 側の検索に差し替えても画面を変えないため）。
+- 索引を読むのは `src/lib/search.ts` だけ。画面が索引を使うときは `search.ts` の7つの関数だけを呼ぶ: `search(query, langs, limit)`（検索）、`browse({prefix, offset, limit})`（一覧）、`letterCounts(prefix)`・`wordRange(prefix)`・`wordAtOffset(prefix, offset)`（一覧の文字の案内）、`quizQuestions(langs, count)`（クイズ）、`stats()`（統計）。どれも Promise を返す（あとで中身を Worker 側の検索に差し替えても画面を変えないため）。画面はほかに、検索ページの URL を読み書きする `langsFromParam(param)`・`searchUrl(query, langs)` も `search.ts` から import する（`index-table.ts` の関数を `search.ts` がそのまま出す。索引を読まない普通の関数で、Promise は返さない。下の `lang` の項と10章の 73.）。
 - `search.ts` は manifest の `INDEX_URL` を `fetch` して索引を1回だけ読み、表を作って覚えておく（読み込みが落ちたら覚えを消し、次の呼び出しでもう一度読む）。manifest の `MANIFEST_INDEX_VERSION` がコードの `INDEX_VERSION` と違えば `fetch` せずに止まる。この決めごとは `index-table.ts` の `createIndexLoader(fetchIndex, manifestVersion)` にあり、`search.ts` は `fetch` と manifest の値を渡すだけ（10章の 89.）。ネットワークを使わない部品（表を作る、読み込みの決めごと、検索、一覧、文字ごとの数、クイズ、統計）は `src/lib/index-table.ts` にあり、Node のテストが直接 import する。
 - 表を作る（`buildTable()`）: 索引の `version`、`langs`（`INDEX_LANGS` と同じ順・同じ数）と形（`norm` の欄は `0` か文字列）を確かめ、`norm` の `0` の欄を元の文字列の `toLowerCase()` で埋めて、1行ごとに11個の検索キーの表を作る（8.1）。`""` は `0` と `=== 0` で見分ける。
 - 検索語を 8.2 で正規化し、空なら何も返さない。各行の検索キーの、英語の表記（いつも調べる）と、`langs` の言語（10言語のうちのもの。ja・zh の見出し訳も）の欄について、完全一致・前方一致・部分一致を調べる。
