@@ -49,6 +49,8 @@ npm run gen-types  # schema から TS の型 src/types/word.ts を作り直す
 npm run test:data  # データのスクリプトの Node のテスト（scripts/tests/*.test.ts）
 ```
 
+#10 のデータ作業（タスクを作る・結果を書く）は `scripts/tasks.py` と `scripts/apply.py`（下の「データ更新手順」）。
+
 Python のスクリプトのテストは下の「データ更新手順」の unittest。
 
 ### 主要ディレクトリ
@@ -66,12 +68,15 @@ src/               # Next.js アプリ本体
 public/data/       # build-data.ts が作る検索索引 index.{hash}.json（git に入れない）
 data/
 ├── words/         # 語ファイル（正本。1語1ファイルの JSON、4,592ファイル）
-└── schema/        # 語ファイルの JSON Schema（word.schema.json）と例
+└── schema/        # 語ファイルの JSON Schema（word.schema.json）と例。tasks/ は #10 の結果の形（result.schema.json）と例
 
 scripts/
 ├── validate.py      # 語ファイルの検査（コミット前に必ず実行）
 ├── fmt.py           # 語ファイルを正規形に書き直す
 ├── wordlib.py       # 語ファイルの共通の部品（正規形・正規化・規則）
+├── tasks.py         # #10 のタスクを作る・一覧・取り消す（.tasks/ に書く。git に入れない）
+├── apply.py         # #10 のタスクの結果を検査して語ファイルに書く（語ファイルに書くのはこれだけ）
+├── tasklib.py       # tasks.py・apply.py の共通の部品（種類・キー・組・文字の検査）
 ├── check_schema_examples.py # schema・例・文書の突き合わせ
 ├── migrate_from_csv.py # 旧 CSV から data/words/ を作った1回だけの移行（記録として残す）
 ├── build-data.ts    # 語ファイルから検索索引を作る（npm run build の prebuild。部品は lib/build-index.ts・lib/build-files.ts）
@@ -108,7 +113,13 @@ PYTHONDONTWRITEBYTECODE=1 uv run --with jsonschema==4.26.0 python3 -m unittest d
 
 - `data/schema/word.schema.json` を変えたら `npm run gen-types` で型を作り直し、同じコミットに入れる（CI が `node scripts/gen-types.ts --check` で確かめる）。
 - 語ファイルの削除と名前の変更は、手順を決めるまで CI のエラー（D04）になる。意味の id は消さずに `retired` に記録する（[docs/data-model.md](docs/data-model.md) 3.7）。
-- データ作業の進め方（1回50語ずつ）は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10) で決める。
+- データ作業（1回50語ずつ）は、エージェントが語ファイルを直接書かず、`tasks.py` でタスクを作り、エージェントが JSON を返し、`apply.py` が検査して書く。手順は [docs/data-pipeline.md](docs/data-pipeline.md) の「#10 の作業の流れ」、規則は [docs/data-model.md](docs/data-model.md) 11章。
+
+```bash
+uv run --with jsonschema==4.26.0 python3 scripts/tasks.py make --kind verify --lang fr --limit 50  # タスクを作る
+uv run --with jsonschema==4.26.0 python3 scripts/tasks.py list                                    # 開いているタスクと保留
+uv run --with jsonschema==4.26.0 python3 scripts/apply.py .tasks/{id}.out.json                     # 結果を検査して書く（--dry-run で検査だけ）
+```
 - 語ファイルを直すと、次のビルドでアプリに届く（PR 5 から）。D1 は PR 5 から使っておらず、D1 の同期のスクリプトは旧 CSV を読むので使えない。
 
 PR では GitHub Actions（`.github/workflows/data.yml`）が、テスト・例の検査・語ファイルの整形の確認と、`--base` 付きの語ファイルの検査（E・W と D01〜D04。`data/words/` が無くても動かし、消えた語ファイルは D04 で落ちる）を動かす。Node（`.node-version` の 22）では、型の確認（`gen-types.ts --check`）・Node のテスト・検索索引のビルドを動かす（`npm ci` はしない）。CI は Python 3.13・jsonschema 4.26.0 に固定している（NFC と W04 は Python の版、`invalid/expected.tsv` は jsonschema の版で変わりうる）。リポジトリの根の `.python-version`（`3.13`）で手元の `uv run` も Python 3.13 になるので、上のコマンドのままで CI と同じ版で動く（jsonschema はコマンドの `--with jsonschema==4.26.0` で固定する）。

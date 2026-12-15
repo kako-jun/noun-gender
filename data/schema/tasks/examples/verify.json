@@ -1,0 +1,37 @@
+{
+  "task_id": "20261215-093012-verify-gl8-3fa9",
+  "items": [
+    {
+      "key": "bank#1:fr",
+      "verdict": "ok"
+    },
+    {
+      "key": "bank#1:it",
+      "verdict": "fix",
+      "word": "banca",
+      "gender": "f"
+    },
+    {
+      "key": "people#1:de",
+      "verdict": "fix",
+      "word": "Leute",
+      "plural_only": true
+    },
+    {
+      "key": "funeral#1:fr",
+      "verdict": "fix",
+      "word": "funérailles",
+      "gender": "f",
+      "plural_only": true
+    },
+    {
+      "key": "turkey#1:fr",
+      "verdict": "sense_problem",
+      "note": "gloss_en は鳥、form は国の表記で、意味が混ざっている"
+    },
+    {
+      "key": "bank#1:hi",
+      "skip": "性を決められない"
+    }
+  ]
+}

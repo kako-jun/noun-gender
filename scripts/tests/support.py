@@ -3,6 +3,7 @@
 import copy
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -45,6 +46,14 @@ def word(en: str, gloss: str = "A thing used in tests", tr: dict | None = None, 
 
 def sense(i: int, gloss: str = "A thing used in tests", **extra) -> dict:
     return wl._ordered({"id": i, "gloss_en": gloss, "tr": {}, **extra}, wl.SENSE_KEYS)
+
+
+def tr(word_: str, gender: str | None = "f", status: str = "legacy", **extra) -> dict:
+    """訳1つ（既定は legacy）。gender=None なら性を書かない（de・ru の plural_only 用）。"""
+    out = {"word": word_, "status": status, **extra}
+    if gender is not None:
+        out["gender"] = gender
+    return wl._ordered(out, wl.TR_KEYS)
 
 
 def run_cli(root: Path, script: str, *args: str) -> subprocess.CompletedProcess:
@@ -109,3 +118,48 @@ class RepoCase(unittest.TestCase):
         """
         self.git("add", "--all")
         self.git("commit", "--quiet", "--allow-empty", "-m", msg)
+
+
+class TaskCase(RepoCase):
+    """#10 のタスク（tasks.py make → out.json → apply.py）を一時のリポジトリで動かす部品。"""
+
+    def init_repo(self) -> None:
+        """一時のリポジトリを git 管理にして、いまの語ファイルをコミットする（apply.py は未コミットの変更で止まる）。"""
+        self.git("init", "--quiet")
+        (self.root / ".gitignore").write_text("/.tasks/\n", encoding="utf-8")
+        self.commit_data("init")
+
+    def make(self, kind: str, lang: str | None = None, *args: str) -> str:
+        """tasks.py make を動かしてタスクの id を返す。"""
+        extra = ["--lang", lang] if lang else []
+        r = self.cli("tasks.py", "make", "--kind", kind, *extra, *args)
+        self.assertEqual(r.returncode, 0, r.stdout + r.stderr)
+        m = re.search(r"タスク (\S+) を作った", r.stdout)
+        self.assertIsNotNone(m, r.stdout)
+        return m.group(1)
+
+    def tpath(self, task_id: str, suffix: str) -> Path:
+        return self.root / ".tasks" / f"{task_id}.{suffix}.json"
+
+    def task_in(self, task_id: str) -> dict:
+        return json.loads(self.tpath(task_id, "in").read_text(encoding="utf-8"))
+
+    def task_meta(self, task_id: str) -> dict:
+        return json.loads(self.tpath(task_id, "task").read_text(encoding="utf-8"))
+
+    def report(self, task_id: str) -> dict:
+        return json.loads(self.tpath(task_id, "report").read_text(encoding="utf-8"))
+
+    def write_out(self, task_id: str, items: list, **top) -> Path:
+        path = self.tpath(task_id, "out")
+        path.write_text(json.dumps({"task_id": task_id, "items": items, **top}, ensure_ascii=False), encoding="utf-8")
+        return path
+
+    def apply(self, out: Path, *args: str) -> subprocess.CompletedProcess:
+        return self.cli("apply.py", *args, str(out))
+
+    def word_bytes(self, slug: str) -> bytes:
+        return (self.words / slug[0] / f"{slug}.json").read_bytes()
+
+    def snapshot_words(self) -> dict[str, bytes]:
+        return {p.name: p.read_bytes() for p in sorted(self.words.glob("*/*.json"))}

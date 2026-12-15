@@ -20,7 +20,29 @@ noun-gender の正本データは `data/words/` の語ファイル（1語1ファ
 4. 語ファイルの削除と名前の変更（slug を変えること）は、手順を決めるまで CI のエラー（D04）になる。意味の id は消さずに `retired` に記録する（data-model.md 3.7）。
 5. `data/schema/word.schema.json` を変えたときは、TS の型を作り直して同じ PR に入れる: `npm run gen-types`（data-model.md 3章）。
 
-データ作業の進め方（意味を分ける・訳を埋める・legacy の訳を確かめる。1回50語ずつ）は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10) で決める。
+データ作業（意味を分ける・訳を埋める・legacy の訳を確かめる。1回50語ずつ）は、下の「#10 の作業の流れ」の道具で行う（[Issue #10](https://github.com/kako-jun/noun-gender/issues/10)）。
+
+## #10 の作業の流れ（PR 8 から）
+
+エージェントは語ファイルを直接書かない。`scripts/tasks.py` が「埋める語と欄」をタスクのファイルにし、エージェントは JSON を読んで JSON を返すだけで、語ファイルに書くのは `scripts/apply.py` の1本だけ。種類・キー・検査の番号・文字の規則は data-model.md 11章、決めたことは10章の 108. から。どちらのスクリプトもネットワークを使わない。
+
+1. タスクを作る: `uv run --with jsonschema==4.26.0 python3 scripts/tasks.py make --kind verify --lang fr --limit 50`
+   - 種類は senses・verify・word_gender・label・example_en・gloss・example。`--lang` は訳の種類でだけ書く（verify は `gl8` で性のある8言語まとめて）。`--limit` は語の数（既定 50）。`--slug a,b` で語を名指しできる。
+   - 語は組 A（W01 に関わる語・`form` を持つ語・W03・W04）→ 組 B（`draft_senses` がある語）→ 組 C（残り）の順に、今のデータで「まだ要るもの」だけを選ぶ。同じ種類の開いているタスクのキーと、保留のキーは選ばない。作るものが無ければ何も書かずに終了コード 0。
+   - `.tasks/{id}.task.json`（状態）と `.tasks/{id}.in.json`（エージェントが読む）ができる。`.tasks/` は git に入れない。
+2. エージェントが `.tasks/{id}.in.json` を読み、`.tasks/{id}.out.json` を書く。`in.json` には決まりの文（`rules`）・結果の schema（`result_schema`）・返すキーの全部（`keys`）・語と欄（`items`）がある。できない項目は `{"key": …, "skip": "理由"}` で返す。
+3. 書く: `uv run --with jsonschema==4.26.0 python3 scripts/apply.py .tasks/{id}.out.json`（`--dry-run` で検査だけ）
+   - 前に `validate.py` にエラーが無く、`data/words/` にコミットしていない変更が無いこと（`--allow-dirty` で外せる）。
+   - キーの集まりがタスクと違えば何も書かない（T01〜T04）。項目ごとの誤り（R01〜R07）は却下し、ほかの項目は書く。書いたあとに `validate.py` と同じ検査をし、エラーがあれば全部戻す。
+   - 結果は `.tasks/{id}.report.json`。verify の `sense_problem` は書かずに `.tasks/holds.jsonl` に保留として残す（人が語ファイルを直したら、その行を消す）。
+4. コミットする: 1つのタスクを1つのコミットにする（`apply.py` は文の案を出すだけで、コミットしない）。却下した項目と `skip` の項目は、次の `make` でまた選ばれる。
+
+| コマンド | 終了コード |
+|---|---|
+| `tasks.py make`・`list`・`drop` | 0 = できた（作るものが無いときも）、2 = できなかった（引数の誤り・語ファイルを読めない・タスクが無いなど） |
+| `apply.py` | 0 = 全部受け付けた（`skip` と保留は却下でない）、1 = タスク全体の誤り（T01〜T04）・却下した項目がある（受け付けた項目は書いた）・書いたあとの検査で戻した、2 = 前提が満たされない（`validate.py` のエラー・コミットしていない変更・ほかの `apply.py` が動いている） |
+
+`.tasks/` のファイル: `{id}.task.json`（状態 `open`・`applied`・`dropped` と、キーごとの作ったときの欄の値）、`{id}.in.json`、`{id}.out.json`、`{id}.report.json`、`holds.jsonl`、`.lock`（動いている `apply.py`）。開いているタスクと保留の一覧は `tasks.py list`、タスクの取り消しは `tasks.py drop {id}`（キーが次の `make` でまた選ばれる）。
 
 ## コマンド
 

@@ -4,9 +4,9 @@
 設計の経緯は [Issue #8](https://github.com/kako-jun/noun-gender/issues/8)（意味を単位にする再設計）にある。
 データ作業の進め方は [Issue #10](https://github.com/kako-jun/noun-gender/issues/10)、見た目は [Issue #9](https://github.com/kako-jun/noun-gender/issues/9) で扱う。
 
-**今の状態（PR 6 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
-入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）、検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts` と、索引と manifest を書いて古い索引を消す `scripts/lib/build-files.ts`。`npm run build` の前に prebuild で動く）・検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`・schema から作る型 `src/types/word.ts` とその生成器 `scripts/gen-types.ts`（PR 4）、索引を読む `src/lib/index-table.ts`・`src/lib/search.ts` と語ファイルを読む `src/lib/data.ts`、語ページの静的生成、CI `.github/workflows/app.yml`（PR 5）、語ページの組み立ての部品 `src/lib/word-view.ts` と訳の1行の部品 `src/components/TranslationCard.tsx`・静的な HTML の検査 `scripts/check-built-html.ts`（`npm run check-built-html`。CI の `app.yml` が `next build` のあとに動かす）（PR 6）。
-アプリは D1 を読まなくなり、検索・一覧・クイズ・統計はブラウザで索引を読み（8.3）、語ページ（`/word/[slug]`）はビルドのときに語ファイルから全部の語を静的に作る。HTTP の API（`/api/*`）と記憶術は PR 5 で消した。PR 6 から語ページは全部の意味（代表の意味が先）と意味の候補を出し、検索・一覧・クイズの結果から語ページへリンクする。カードと語ページは通性 `mf` と複数形だけの名詞の訳も出し、検索は ja・zh の見出し訳でも探せる。語ファイルを直すと、次のビルドでアプリに届く。D1 と KV の設定（`wrangler.jsonc`）は残っているが使っていない（外すのは PR 7）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。
+**今の状態（PR 8 の時点）**: 正本データは `data/words/` の語ファイル（4,592ファイル）。PR 3 で旧 CSV から移し（7章）、旧 CSV を消した。
+入っているもの: この文書と `data/schema/word.schema.json`（PR 1）、語ファイルの検査 `scripts/validate.py`・整形 `scripts/fmt.py`・共通の部品 `scripts/wordlib.py`・テスト `scripts/tests/`・CI `.github/workflows/data.yml`（PR 2）、移行のスクリプト `scripts/migrate_from_csv.py` と `data/words/`（PR 3）、検索索引を作る `scripts/build-data.ts`（部品は `scripts/lib/build-index.ts` と、索引と manifest を書いて古い索引を消す `scripts/lib/build-files.ts`。`npm run build` の前に prebuild で動く）・検索用の正規化 `src/lib/normalize.ts`・索引の形 `src/lib/search-index.ts`・schema から作る型 `src/types/word.ts` とその生成器 `scripts/gen-types.ts`（PR 4）、索引を読む `src/lib/index-table.ts`・`src/lib/search.ts` と語ファイルを読む `src/lib/data.ts`、語ページの静的生成、CI `.github/workflows/app.yml`（PR 5）、語ページの組み立ての部品 `src/lib/word-view.ts` と訳の1行の部品 `src/components/TranslationCard.tsx`・静的な HTML の検査 `scripts/check-built-html.ts`（`npm run check-built-html`。CI の `app.yml` が `next build` のあとに動かす）（PR 6）、#10 の作業の仕組み（タスクを作る `scripts/tasks.py`・結果を検査して語ファイルに書く `scripts/apply.py`・共通の部品 `scripts/tasklib.py`・結果の形 `data/schema/tasks/result.schema.json` と例。11章）（PR 8）。
+アプリは D1 を読まなくなり、検索・一覧・クイズ・統計はブラウザで索引を読み（8.3）、語ページ（`/word/[slug]`）はビルドのときに語ファイルから全部の語を静的に作る。HTTP の API（`/api/*`）と記憶術は PR 5 で消した。PR 6 から語ページは全部の意味（代表の意味が先）と意味の候補を出し、検索・一覧・クイズの結果から語ページへリンクする。カードと語ページは通性 `mf` と複数形だけの名詞の訳も出し、検索は ja・zh の見出し訳でも探せる。語ファイルを直すと、次のビルドでアプリに届く。D1 と KV の設定（`wrangler.jsonc`）は残っているが使っていない（外すのは PR 7）。今のデータの流れは [docs/data-pipeline.md](data-pipeline.md) にある。PR 8 は道具だけで、語ファイルは1つも変えていない（50語ずつの本番の作業は次の PR から）。
 
 この文書だけを読んで、PR 2 の検査スクリプト（`scripts/validate.py`・`scripts/fmt.py`）と PR 3 の移行スクリプト（`scripts/migrate_from_csv.py`）が書けるように書く。
 
@@ -22,6 +22,7 @@
 8. 検索索引
 9. 実装の順序
 10. この文書で決めたこと（設計第2版に書かれていなかったこと）
+11. #10 のタスクと apply.py
 
 ## 1. 用語
 
@@ -151,16 +152,19 @@ ja・zh の訳に `gender` と `plural_only` は置けない。
 | 値 | 意味 | 付ける場面 |
 |---|---|---|
 | `legacy` | 旧データから移しただけ。どの意味の訳かを確かめていない | 移行（7章）が付ける。性のある8言語だけ |
-| `filled` | 意味の id を見て記入した | #10 のタスク（word_gender・label など）で書いたとき |
-| `reviewed` | 人が確認した | #10 の verify タスクや人の確認のあと |
+| `filled` | 意味の id を見て記入した | #10 のタスクで書いたとき（word_gender・label の新しい訳、verify の `ok`・`fix`。11章。verify の `ok` は PR 8 の推奨で、PR 9 の前に kako-jun に再確認する） |
+| `reviewed` | 人が確認した | 人が確かめたときだけ（エージェントの verify では付けない） |
 
 移行で作る訳は、意味が1つしかない語の訳も含めて全部 `legacy`（意味が1つでも訳と意味が食い違う例がある。Polish は説明が磨き剤なのに訳はポーランド語）。
+
+#10 の verify タスク（11章）でエージェントが「正しい」（`ok`）と答えた訳も、直した訳（`fix`）も `filled` にする（PR 8 の推奨。PR 9 で語ファイルに書く前に kako-jun に再確認する）。エージェントの確認は人の確認ではないので `reviewed` にしない（`reviewed` を付けると、あとで人が確かめた訳と見分けられなくなる）。`reviewed` は人が語ファイルを確かめたときに手で付ける。`gloss`・`example` を書いても `status` は変えない（`status` は訳語と性の印）。
 
 ### 3.6 意味の候補（`draft_senses`）
 
 - 旧データの `meaning_en` を `; ` で割った2つ目以降の部分（7章）。まだ意味として認めていない英語の文字列。id を持たない。
 - 中身は、本物の別の意味（bank の the land alongside a river）、言い換え（boredom の tedium）、動詞（to …）が混ざっている。
 - #10 の `senses` タスクで、1つずつ「意味に昇格させる」か「捨てる」かを決める。昇格させるときは `next_id` の値を新しい意味の `id` にし、`next_id` を1増やし、昇格させた文字列を `draft_senses` から消す。捨てるときは `draft_senses` から消すだけ（id を持たないので `retired` には入れない）。
+- 昇格させた意味の `gloss_en` は、エージェントが書けばそれを使い、書かなければ候補の文字列の先頭を大文字にしたものにする（今の `gloss_en` は全部大文字で始まり、候補は 2,166個のうち 2,157個が小文字で始まるため）。どちらも大文字で始まり、見出し語を含まず（W03 を増やさない）、今ある意味の `gloss_en` と同じでないこと（11.4）。新しい意味の `tr` は空で、訳はあとの word_gender・label で埋める（`legacy` の訳は意味1に残す）。`rep` は変えない。1つの語で2つ以上を昇格させるときは、`draft_senses` の順に id を振る。
 - 画面には「意味の候補（未整理）」として小さく出す（設計第2版 6章）。
 
 ### 3.7 id・`next_id`・`retired`
@@ -178,6 +182,7 @@ ja・zh の訳に `gender` と `plural_only` は置けない。
 ### 3.8 呼び名と URL
 
 - 意味の呼び名は `{slug}#{id}`。例 `bank#1`、`turkey#2`。#10 のタスクのキーにも使う。
+- #10 のタスクのキー（11.1）: 意味は `{slug}#{id}`（example_en）、訳は `{slug}#{id}:{lang}`（例 `bank#2:fr`。word_gender・label・gloss・example・verify。8言語をまとめた verify でもキーが重ならないように言語を付ける）、意味の候補は `{slug}~{n}`（タスクを作ったときの `draft_senses` の n 番目。1から）。`~{n}` は id でなく、そのタスクの中だけの名前。中身（作ったときの文字列）はタスクのファイルに持ち、`apply.py` は位置でなく文字列で当てる。
 - 語ページの URL は `/word/{slug}`。意味の位置は `/word/{slug}#s{id}`（ページ内の位置。意味ごとのページは作らない）。
 - 呼び名や URL の id が `retired` にあるときは、`merged_into` があれば `merged_into` の意味、無ければ語ページの先頭を出す。
 
@@ -1301,7 +1306,7 @@ PR 6 の終わりのコードで、PR 5 と同じ条件で測った。「前」�
 5. アプリの配線（PR 5）: `src/lib/db.ts` と HTTP の API を消し、語ファイルを読む `src/lib/data.ts`（語ページの静的生成と sitemap）と、索引を読む `src/lib/index-table.ts`・`src/lib/search.ts`（検索・一覧・クイズ・統計）にした。記憶術と next-intl を消し、`npm ci` が通るようにした。CI `.github/workflows/app.yml`。アプリのビルドを測った（8.4）。決めたことは10章の 69. から
 6. 意味の表示（PR 6）: 語ページに全部の意味（代表の意味が先、番号と `id="s{id}"`）・意味ごとの訳と例文・意味の候補・`retired` の場所・`legacy` の注記を出し（`src/lib/word-view.ts`）、訳の1行を `src/components/TranslationCard.tsx` にまとめた。カードに `mf`・複数形だけの名詞・`rep`・見出し訳を持たせ、検索・一覧・クイズの結果から語ページへリンクする（`wordHref()`）。ja・zh の見出し訳で探すボタン（`SEARCH_LANGS`）を足し、クイズの選択肢を言語の性に合わせた（`QUIZ_GENDERS`）。抜けていた語ページの文言のキーを11言語に足した。索引の形は変えていない（ハッシュは `c7b27c48df` のまま）。実測は 8.4。決めたことは10章の 91. から
 7. デプロイと D1・KV の撤去（kako-jun の判断）
-8. #10: `tasks.py` と `apply.py`
+8. #10: `tasks.py` と `apply.py`（PR 8）: タスクを作る `scripts/tasks.py`・結果を検査して書く `scripts/apply.py`・共通の部品 `scripts/tasklib.py`・結果の形 `data/schema/tasks/result.schema.json` と例。語ファイルは変えていない。仕様は11章、決めたことは10章の 108. から
 9. 穴埋めと legacy の確認を50語ずつ
 
 ## 10. この文書で決めたこと（設計第2版に書かれていなかったこと）
@@ -1448,3 +1453,137 @@ PR 6（意味の表示）で決めた細部。
 105. フォントを自分で配ること（`next/font/local` では Google の文字の範囲ごとの分け方を写せない）は PR 6 に入れず、kako-jun の了承を取ってから別の小さな PR で行う。about の11言語の文章に残る記憶術の説明、見た目の作り込み（`mf` の色や画像、★の印、番号の見せ方、クイズの国旗と英語のままの「Select Language」）は #9、デプロイと D1・KV の撤去は PR 7。
 106. `.github/workflows/app.yml` は `next build` のあとに「静的な HTML の検査」の手順で `scripts/check-built-html.ts`（`npm run check-built-html`。npm の依存なし）を動かす。ソースの文字を見るテスト（`app-wiring.test.ts`）では分からない本物の出力を、`.next/server/app/` の全部の HTML で確かめる（104.・95.・97.・99. を守る）。(1) `public/messages/en.json` のキー（`a.b` の形）と同じ見える文字（タグの間の文字。`<script>`・`<style>` の中身は見える文字ではないので除く）や属性の値が無い。(2) 語ページ（`word/{slug}.html`）が語ファイルごとにあり、意味の `<section id="s{id}">` の id の集まりが語ファイルの意味の id と同じ。(3) 消した意味の `<span id="s{id}">` の集まりが `retired` のうち今の意味に無い id と同じ。(4) ★は意味が2つ以上の語だけで、代表の意味の `<section>` の中に1つ。終了コードは 0（問題なし）・1（問題がある。全部を出してから止める）・2（引数の誤り・ディレクトリが無い）。本物のデータには今、意味が2つ以上の語も `retired` も無いので、(3) と (4) の★の場所の検査は CI では動いていない（fixture のテスト CH-03・CH-04 とソースのテスト AW-13・AW-16 が守る。#10 で語が入ると動く）。
 107. 文言を読む前は英語を出す包み（`tr`。about は `enText`）は、`TranslationsContext` の `isReady` を見る。`isReady` は文言を一度でも読めたら `true` になり、そのあとは `false` に戻らない（最初の読み込みに失敗したときは `false` のままで、英語を出し続ける）。`isLoading` は言語を切り替えて読んでいるあいだも `true` になるので、`isLoading` を見ると切り替えのたびに「前の言語 → 英語 → 次の言語」と英語が一瞬出ていた。`isReady` なら切り替えのあいだは前の言語のまま。サーバーで作るときとブラウザの最初の描画では `isReady` は `false` なので、静的な HTML は英語のままで hydration のずれも無い。ヘッダーの副題と検索・一覧の文言の束（`translations`）も同じく `isReady` を見る。
+
+PR 8（#10 の作業の仕組み）で決めた細部。仕様は11章。
+
+108. verify でエージェントが `ok` と答えた訳は `filled` にする（`reviewed` にしない）。`fix` も `filled`。`reviewed` は人が確かめたときだけ（3.5）。`ok` を `filled` にするのは PR 8 の推奨で、kako-jun が決めたことではない。PR 9 で語ファイルに書く前に kako-jun に再確認する。エージェントの確認と人の確認を、あとで見分けられるようにするため。
+109. タスクのキーは、訳に `:{lang}` を付けた `{slug}#{id}:{lang}`、意味の候補に `{slug}~{n}` を使う（3.8・11.1）。設計第2版 7章の例 `bank#2` に言語を付けるのは、8言語をまとめた verify で1つの意味の8つの訳のキーが重ならないようにするため。`~{n}` は作ったときの位置で、`apply.py` は作ったときの文字列で当てる（同じ語の別の候補を先に昇格させて位置がずれても、正しい候補に当たる）。
+110. 結果の一部の項目を却下しても、ほかの項目は書く。全部を止めるのは、キーの集まりがタスクと違うとき（T04）と、外側の形・タスクの状態の誤り（T01〜T03）だけ。1つの誤りで50語の作業を無駄にしないため（設計第2版 7章）。却下した項目と `skip` の項目は書かず、次の `tasks.py make` でまた選ばれる。
+111. example（訳の言語の例文）は `legacy` でない訳にだけ書く。verify で訳語が変わると、`legacy` の訳語で書いた例文が合わなくなるため。gloss（訳の言語の説明文）は `gloss_en` の訳で訳語によらないので、`legacy` の訳にも書く。verify の `fix` は `gloss`・`example` を残す。
+112. `apply.py` はコミットしない（1つのタスクを1つのコミットにするのは人かエージェントの手順。コミットの文の案だけを出す）。`data/words/` にコミットしていない変更（追跡していないファイルを含む）があれば書かずに止める（終了コード 2。`--allow-dirty` で外せる）。git の状態を確かめられないとき（git のリポジトリでないなど）も止める。
+113. 保留（verify の `sense_problem`）は `.tasks/holds.jsonl` に1行ずつ置く（`key`・`task_id`・`note`・`at`）。保留のキーは、verify だけでなくどの種類の `make` でも選ばない（意味が混ざっている訳に説明文や例文を書かない）。人が語ファイルを直したら、その行を `holds.jsonl` から手で消す（消すための命令は作らない）。保留の一覧は PR の本文に書く。GitHub の Issue に書くのは kako-jun に言われたときだけ。
+114. 長さの上限は、訳語 40文字（今の最大は ru の 26）、見出し訳 12文字、訳の言語の文 300文字、英語の文 250文字（今の `gloss_en` の最大は 212、`example_en` は 159）。NFC にしてから数える。
+115. `tasks.py make` が選ばないのは、同じ種類の開いているタスクのキーと、保留のキー。違う種類の開いているタスクにある同じキーは選ぶ（例 gloss fr のタスクが開いていても、同じ `bank#1:fr` を verify fr で選ぶ）。書く欄が違い、作ったときの欄の値（120.）も互いの欄を見ないので、どちらを先に書いても古くならない。word_gender・label（訳が無い）と gloss・example（訳がある）、verify（`legacy`）と example（`legacy` でない）は、もともと対象が重ならない。senses は、同じ種類の開いているタスクにある「同じ語の同じ候補の文字列」を選ばない。
+116. `in.json` の `items` は、senses と example_en ではキーごとに1個、訳の種類（verify・word_gender・label・gloss・example）では意味ごとに1個にし、意味の欄（`sense`・`en`・`form`・`gloss_en`・`example_en`）を1回だけ書き、言語ごとの訳を `tr.{lang}` に置く（`tr.{lang}.key` が結果のキー）。8言語をまとめた verify で意味の欄を8回繰り返さないため。結果で返すキーの一覧は `keys` に別に持つ。verify には語の `draft_senses` も入れる（意味が混ざっているかを見るため）。`example_en` はある意味では全部の種類に入れる（意味を見分ける手がかりになるため。example_en は書く欄なので入れない）。組 A の先頭50語での `items` の大きさ（空白を詰めた UTF-8）は、senses 9,414 バイト（59個）、verify fr 12,644、verify gl8 33,913（400キー）、label ja 9,903、example_en 3,621、gloss fr 11,414。`in.json` のファイルは、これに決まりの文・結果の schema・`keys` を足して字下げした約2倍。
+117. タスクの id の言語の欄は、訳の種類では言語コード（verify の8言語まとめは `gl8`）、言語を持たない senses・example_en では `en`。
+118. 結果の schema（`data/schema/tasks/result.schema.json`）は文字列の型だけを決め、空・前後の空白・文字の種類・長さは `apply.py` の R03〜R05 が分かりやすい理由で出す。根の schema は外側の形だけ（T03）。種類ごとの形は `$defs` の種類の名前（senses と verify は `action`・`verdict` ごとの `$defs` の `oneOf`）で、`tasklib.kind_schema(kind, task_id)` が `$defs` のうち要るものだけを集めて種類ごとの schema を組み立て、`in.json` の `result_schema` に入れる。`gender` の値の集まりは `word.schema.json` の `trMF`・`trMFN` を合わせたもの（`m`・`f`・`n`・`mf`）で、言語ごとの値は R02 が `word.schema.json` から引く。
+119. `fix` と word_gender の `plural_only` は書いたとおりにする（書かなければ消す）。de・ru の `plural_only` で `gender` を書くと警告 W05 が増えるので R07 で却下する。
+120. 「作ったときの欄の値」（`{id}.task.json` の `snapshots`）は種類ごとに: senses は候補の文字列、example_en は `gloss_en` と `example_en`、word_gender・label は `gloss_en` と訳（無いこと）、gloss は `gloss_en` と `gloss`、example は `example_en`・訳語・性・`plural_only`・`legacy` かどうか・`example`、verify は `gloss_en`・訳語・性・`plural_only`・`status`。`apply.py` は今の値で同じものを作り、違えば R06（意味や訳が無くなったときも R06）。
+121. R07 は、項目を当てた語が `word.schema.json`・E06〜E14 に合わないとき、警告 W02〜W06 が増えるとき、senses の新しい `gloss_en` が今ある意味の `gloss_en` と同じとき。W01（全部の語を横断する同形異性語の疑い）は増えても却下せず注記にする。W07（`form` と `legacy`）は verify で減るだけなので見ない。
+122. 書いたあとの検査は、変えた語ごとに D01〜D03 と同じ規則をメモリの中で確かめてから（`--base` は浅い clone で動かないので使わない）、`validate.run()` で全部の語ファイルを検査する。エラー（E・D）が1つでもあれば書いた語を全部もとのバイト列に戻し、`report.json` に `outcome: rolled_back` を書き、タスクは `open` のまま残す（直してもう一度かけるか、`tasks.py drop` で取り消す）。語ファイルは同じディレクトリの一時ファイルに書いてから名前を変える。
+123. `--dry-run` は検査だけをして、語ファイル・タスクの状態・`report.json`・`holds.jsonl` のどれも書かない。ロックも取らない。書いたあとの `validate.run()` は動かさない（書いていないため）。
+124. コミットの文の案は `chore(data): {種類}（{言語}）を{語の数}語に書く（{task_id}）（#10）`。
+125. `tasks.py`・`apply.py` はネットワークを使わない。Anthropic の API を呼ぶ道具はリポジトリに入れない（エージェントの動かし方は freeza 側の noun-gender スキルで決める）。CI は足さない（新しいテストは今の `data.yml` の「検査スクリプトのテスト」で動く）。
+
+## 11. #10 のタスクと apply.py
+
+#10（データ作業）では、エージェントは語ファイルを直接書かない。`scripts/tasks.py` が「埋める語と欄」をタスクのファイルにし、エージェントは JSON を読んで JSON を返すだけにし、語ファイルに書くのは `scripts/apply.py` の1本だけにする（設計第2版 7章）。どちらも `wordlib`・`validate` を使うので `uv run --with jsonschema==4.26.0 python3 scripts/…` で動かす。共通の部品は `scripts/tasklib.py`。手順は [docs/data-pipeline.md](data-pipeline.md) の「#10 の作業の流れ」。
+
+### 11.1 キーとファイル
+
+- キー: 意味は `{slug}#{id}`、訳は `{slug}#{id}:{lang}`、意味の候補は `{slug}~{n}`（3.8）。
+- タスクの id: `{年月日}-{時分秒}-{種類}-{言語}-{16進4桁}`（UTC。例 `20261215-093012-verify-fr-3fa9`。言語の欄は 117.）。`{id}.task.json` を排他で作る（`O_EXCL`）ので、同じ id は2つできない。
+- `.tasks/` のファイル（git に入れない。`.gitignore` の `/.tasks/`）:
+
+| ファイル | 書く | 読む | 中身 |
+|---|---|---|---|
+| `{id}.task.json` | `tasks.py`・`apply.py` | `tasks.py`・`apply.py` | `task_id`・`kind`・`langs`・`created`・作ったときの `head`（`git rev-parse HEAD`）・`state`（`open`・`applied`・`dropped`）・`keys`（順）・`snapshots`（キーごとの作ったときの欄の値。120.） |
+| `{id}.in.json` | `tasks.py` | エージェント | `task_id`・`kind`・`langs`・`rules`（短い決まりの文。`tasklib.rules_text()`）・`result_schema`（種類ごとの結果の schema。118.）・`keys`（返すキーの全部）・`items`（116.） |
+| `{id}.out.json` | エージェント | `apply.py` | 結果（11.5） |
+| `{id}.report.json` | `apply.py` | 人・エージェント | `outcome`（`applied`・`rolled_back`）・受け付けたキー・却下（キー・番号・説明）・`skip`・保留・注記・変えた語ファイル・コミットの文の案 |
+| `holds.jsonl` | `apply.py` | `tasks.py`・人 | 保留（113.） |
+| `.lock` | `apply.py` | `apply.py` | 動いている `apply.py` のプロセス番号（終われば消す） |
+
+### 11.2 種類
+
+結果の1個はどれも `key` を持つ。どの種類でも `{"key": …, "skip": "理由"}` を返してよい（何も書かず、次の `make` でまた選ばれる）。`status` は結果に書けず、`apply.py` が決める。
+
+| 種類 | 言語 | 対象（今のデータで「まだ要る」もの） | エージェントが読むもの | 結果の欄 | 書く先と status |
+|---|---|---|---|---|---|
+| senses | なし | `draft_senses` の1個 | `en`・今の意味（`id`・`form`・`gloss_en`）・候補 `draft` | `action`（`promote`・`discard`）、`promote` のとき `gloss_en`（任意） | 3.6 |
+| verify | 性のある8言語の1つか `gl8` | `status: legacy` の訳 | `en`・`form`・`gloss_en`・`example_en`・`draft_senses`・今の訳語と性 | `verdict`（`ok`・`fix`・`sense_problem`）、`fix` のとき `word`・`gender`・`plural_only`、`sense_problem` のとき `note` | `ok`: status を `filled` に。`fix`: 訳語・性・`plural_only` を置き換えて `filled`。`sense_problem`: 書かずに保留（113.） |
+| word_gender | 性のある8言語の1つ | 訳の無い意味と言語 | `en`・`form`・`gloss_en`・`example_en` | `word`・`gender`・`plural_only`（任意） | 新しい `tr.{lang}`、`filled` |
+| label | ja・zh | 訳の無い意味と言語 | 同上 | `word` | 新しい `tr.{lang}`、`filled` |
+| example_en | なし | `example_en` の無い意味 | `en`・`form`・`gloss_en` | `example_en` | `senses[].example_en` |
+| gloss | 10言語の1つ | `tr.{lang}` があり `gloss` が無い | `en`・`form`・`gloss_en`・`example_en`・訳語と性 | `gloss` | `tr.{lang}.gloss`。status は変えない |
+| example | 10言語の1つ | `example_en` があり、`tr.{lang}` が `legacy` でなく、`example` が無い | `en`・`form`・`gloss_en`・`example_en`・訳語と性 | `example` | `tr.{lang}.example`。status は変えない |
+
+作業の順序（`tasks.py make` が語を選ぶ順。設計 9章）: 組 A → 組 B → 組 C、組の中は slug の順。組は `make` のたびに今のデータで決め直す（`tasklib.groups()`）。
+
+- 組 A: W01 の組に関わる語（判定は `validate.gender_conflicts()` と同じ）・`form` を持つ語・W03 の語・W04 の語。PR 8 の時点で 175語（先頭は america・american・april・ash・asia）。
+- 組 B: 組 A のほかで `draft_senses` がある語（1,942語）。
+- 組 C: 残り（2,475語）。
+
+1つの語の中の種類の順は senses → verify → word_gender → label → example_en → gloss → example を勧める。`tasks.py` が強制するのは「訳があってから gloss」「`legacy` でなくなってから example」だけ（対象の決め方による）。
+
+### 11.3 tasks.py
+
+```bash
+uv run --with jsonschema==4.26.0 python3 scripts/tasks.py make --kind verify --lang fr --limit 50
+uv run --with jsonschema==4.26.0 python3 scripts/tasks.py make --kind verify --lang gl8      # 性のある8言語まとめて
+uv run --with jsonschema==4.26.0 python3 scripts/tasks.py make --kind senses --slug bank,ash  # 語を名指し
+uv run --with jsonschema==4.26.0 python3 scripts/tasks.py list                               # 開いているタスクと保留
+uv run --with jsonschema==4.26.0 python3 scripts/tasks.py drop 20261215-093012-verify-fr-3fa9 # 取り消してキーを空ける
+```
+
+- `make`: `--limit` は語の数（既定 50。1つの語に対象のキーがいくつあっても1語と数える）。`--lang` は訳の種類でだけ書く（senses・example_en では書かない）。同じ種類の開いているタスクのキーと保留のキーは選ばない（115.）。作るものが0なら何も書かずに終了コード 0 でそう出す。
+- 終了コード: 0（できた・作るものが無い）、2（引数の誤り・語ファイルを読めない・タスクが無い・もう `open` でないタスクの `drop`）。
+- `--root` でリポジトリの根を変えられる（テスト用。`.tasks/` は根の下）。
+
+### 11.4 apply.py の検査
+
+```bash
+uv run --with jsonschema==4.26.0 python3 scripts/apply.py .tasks/{id}.out.json
+uv run --with jsonschema==4.26.0 python3 scripts/apply.py --dry-run .tasks/{id}.out.json   # 検査だけ（123.）
+```
+
+1. タスク全体の検査。当たれば何も書かずに終了コード 1。
+   - T03: 結果が JSON として読めない（読み方は語ファイルと同じ `wordlib.parse()`。同じキーが2回・NaN も止める）か、外側の形（`task_id` と `items` の配列、各項目に文字列の `key`）が違う（`result.schema.json` の根）。
+   - T01: `task_id` を発行していない（`.tasks/{task_id}.task.json` が無い）。
+   - T02: タスクがもう `applied` か `dropped`。
+   - T04: キーの集まりがタスクと完全に同じでない。足りない・余分・2回以上を全部出す。
+2. 前提の検査。当たれば何も書かずに終了コード 2。実装の順はロック→T の検査→前提（ロックを先に取るのは、T の検査と書き込みの間に別の `apply.py` が入らないようにするため）。強制終了で `.tasks/.lock` が残ったら手で消す。
+   - ほかの `apply.py` が動いている（`.tasks/.lock`）。
+   - `validate.py` にエラー（E・D）がある、`data/words/` にコミットしていない変更がある（112.）。
+3. 項目ごとの検査。`keys` の順に、メモリの中の語に1つずつ当てる。当たった項目だけを却下し、ほかは書く。
+   - R01: 項目が種類の結果の形（`result.schema.json` の種類ごとの `$defs`）に合わない。許されない欄がある・型が違う・`action`・`verdict` が無いか知らない値。
+   - R02: 性の値が訳の言語で使えない（`word.schema.json` の `trMF`・`trMFN` から引く）。`gender` が要るのに無い（`gender` を省けるのは de・ru の `plural_only` だけ）。
+   - R03: 空・前後の空白・改行・タブ・制御文字（`word.schema.json` の `text` と同じ。値は NFC に直してから見る）。
+   - R04: 文字の種類が言語に合わない・冠詞で始まる・de が小文字で始まる・senses の `gloss_en` が大文字で始まらない（11.5）。
+   - R05: 長さ（114.）。
+   - R06: 書く先がもう空でない・変わった（タスクを作ったあとで、同じ欄が埋まった・verify の訳が `legacy` でなくなった・senses の候補の文字列が無くなったなど。120.）。上書きしない。
+   - R07: 項目を当てた語が `word.schema.json`・E06〜E14 に合わない、警告 W02〜W06 が増える、senses の新しい `gloss_en` が今ある意味の `gloss_en` と同じ（121.）。
+4. 変わった語を `canonicalize()` で書く（122.）。
+5. 書いたあとの検査（122.）。エラーがあれば全部戻して終了コード 1。
+6. タスクを `applied` にし、`{id}.report.json` を書き、保留を `holds.jsonl` に足す。受け付けた数・却下の数（番号ごと）・`skip`・保留・W01 が増えた組（注記）とコミットの文の案を出す。
+
+- 却下の1行は `validate.py` と同じ形の `{キー}: {番号}: {説明}`（日本語）。
+- 終了コード: 0（全部受け付けた。`skip` と保留は却下でない）、1（T01〜T04・却下した項目がある（受け付けた項目は書いた）・書いたあとの検査で戻した）、2（前提が満たされない）。
+- 何度動かしても同じになる: `make` は今のデータで「まだ要るもの」だけを選ぶので、書いた項目は2度と出ない。同じ結果を2回かけると T02 で止まる。
+
+### 11.5 文字の規則
+
+`apply.py` ではエラー（R03〜R05）。規則は `tasklib.py` の `text_problem()`・`check_word()`・`check_label()`・`check_sentence()`・`check_english()` にあり、決まりの文（`rules_text()`）も同じ値から作る。
+
+- どの欄も: 空でない・前後に空白が無い・改行・タブ・制御文字・目に見えない文字が無い（R03）。
+- 訳語（word_gender・verify の `fix`）: 1文字ずつ `validate.char_ok()`（W04 の判定。半角空白・ハイフン・アポストロフィを許し、数字と記号を許さない）。de は大文字で始まる。fr・de・es・it・pt は冠詞（fr `le `・`la `・`les `・`l'`・`un `・`une `・`des `、de `der `・`die `・`das `・`den `・`dem `・`des `・`ein `・`eine `、es `el `・`la `・`los `・`las `・`un `・`una `・`unos `・`unas `、it `il `・`lo `・`la `・`i `・`gli `・`le `・`l'`・`un `・`uno `・`una `・`un'`、pt `o `・`a `・`os `・`as `・`um `・`uma `・`uns `・`umas `。大文字小文字を区別しない）で始まらない。ar の `ال` は止めない（冠詞を外せない語がある）。今の 36,736個の訳語でこの検査に落ちるのは bulgogi の ru（ラテン文字）の1つだけ。冠詞付きの固有名詞（es の El Salvador 等）は冠詞検査で却下されるので、skip にして人が直す。
+- 見出し訳（label）: ja・zh の `char_ok()`（ja は漢字・かな・ー・々・ヶ・中黒、zh は漢字・中黒）。
+- 訳の言語の文（gloss・example）: 訳の言語の文字（`char_ok()`）・ASCII の数字・言語ごとの句読点だけで、訳の言語の文字を1つ以上含む。句読点は、fr・de・it・pt・ru が `. , ; : ! ? ( ) " « » “ ” „ ‘ ’ – — …`、es はそれに `¿ ¡`、ar が `، ؛ ؟ . ! ( ) « »` とアラビア数字 U+0660〜U+0669、hi が `। ॥ , . ? ! ( ) "` とデーヴァナーガリーの数字 U+0966〜U+096F、ja が `。、「」『』（）！？…` と全角数字、zh が `。，、；：！？「」“”（）《》…` と全角数字。ru・ar・hi・ja・zh の文のラテン文字は却下する（試しの50語で却下の数を見て緩めるか決める）。
+- 英語の文（example_en・senses の `gloss_en`）: ASCII の英数字・半角空白・`. , ' - ( ) ? ! : ; "` と、アクセント付きのラテン文字（今の `é`・`œ` のため）。senses の `gloss_en` は大文字で始まる。`example_en` が見出し語を含まない（W02）と、`gloss_en` が見出し語を含む（W03）は R07。
+
+### 11.6 結果の形と例
+
+```json
+{
+  "task_id": "20261215-093012-verify-gl8-3fa9",
+  "items": [
+    { "key": "bank#1:fr", "verdict": "ok" },
+    { "key": "people#1:de", "verdict": "fix", "word": "Leute", "plural_only": true },
+    { "key": "turkey#1:fr", "verdict": "sense_problem", "note": "gloss_en は鳥、form は国の表記で、意味が混ざっている" },
+    { "key": "bank#1:hi", "skip": "性を決められない" }
+  ]
+}
+```
+
+- 形の定義は `data/schema/tasks/result.schema.json`（118.）。種類ごとの正しい例は `data/schema/tasks/examples/{種類}.json`、正しくない例は `data/schema/tasks/examples/invalid/{種類}-{何が違うか}.json`。どの例も `task_id` から種類が決まり、正しい例は `tasklib.kind_schema(種類)` に合い、正しくない例は合わない。
+- 語ファイルの例（`data/schema/examples/`）とは別のディレクトリに置く（`check_schema_examples.py` は語ファイルの例だけを読む）。

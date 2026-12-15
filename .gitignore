@@ -57,3 +57,6 @@ __pycache__/
 # scripts/build-data.ts が作るもの（npm run build の prebuild で毎回作る。docs/data-model.md 8.1）
 /public/data/
 /src/generated/
+
+# #10 のタスクのファイル（scripts/tasks.py と scripts/apply.py が作る。docs/data-model.md 11章）
+/.tasks/
