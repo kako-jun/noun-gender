@@ -354,6 +354,21 @@ export function wordAtOffsetTable(table: IndexTable, prefix: string, offset: num
   return i === undefined ? "" : table.rows[i][COL_EN];
 }
 
+/**
+ * クイズの選択肢（10章の 103.）: 言語の使える性（3.4。mf を除く）を m・f・n の順に。fr・es・it・pt・ar・hi は m・f、de・ru は m・f・n。
+ * 乱数で並べない（ボタンの場所が毎回同じ）。
+ */
+export const QUIZ_GENDERS: Readonly<Record<IndexGenderLang, readonly ("m" | "f" | "n")[]>> = {
+  fr: ["m", "f"],
+  de: ["m", "f", "n"],
+  es: ["m", "f"],
+  it: ["m", "f"],
+  pt: ["m", "f"],
+  ru: ["m", "f", "n"],
+  ar: ["m", "f"],
+  hi: ["m", "f"],
+};
+
 export type QuizQuestion = {
   id: number;
   /** 語の slug と意味の id（結果の一覧から語ページへリンクする。wordHref()） */
@@ -363,13 +378,14 @@ export type QuizQuestion = {
   translation: string;
   language: IndexGenderLang;
   correctGender: "m" | "f" | "n";
-  options: string[];
+  /** 選択肢（QUIZ_GENDERS の言語の性。m・f・n の順） */
+  options: ("m" | "f" | "n")[];
   explanation: string;
 };
 
 /**
- * クイズ: langs の言語で性の符号が m・f・n の代表の意味から count 個。
- * 選択肢の作り方は D1 の API のときと同じ（正解と、ほかの2つの性。PR 6 で直す）。rand は [0, 1) の乱数（既定 Math.random）。
+ * クイズ: langs の言語で性の符号が m・f・n の代表の意味から count 個（mf と複数形だけの名詞は問題にしない。3.4）。
+ * 選択肢はその言語の QUIZ_GENDERS（m・f・n の順。乱数で並べない）。rand は [0, 1) の乱数（既定 Math.random。問題を選ぶのにだけ使う）。
  */
 export function quizTable(
   table: IndexTable,
@@ -410,8 +426,7 @@ export function quizTable(
     [candidates[i], candidates[j]] = [candidates[j], candidates[i]];
   }
   return candidates.slice(0, Math.max(0, count)).map((c, index) => {
-    const incorrect = ["m", "f", "n"].filter((g) => g !== c.gender);
-    const options = [c.gender, ...incorrect.slice(0, 2)].sort(() => rand() - 0.5);
+    const options = [...QUIZ_GENDERS[c.language]];
     return {
       id: index + 1,
       slug: c.slug,

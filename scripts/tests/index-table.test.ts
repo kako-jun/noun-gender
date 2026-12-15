@@ -759,7 +759,7 @@ describe("quizTable", () => {
     assert.deepEqual(a, b);
   });
 
-  it("IT-61 各問の形: 代表の行の英語の表記と訳、正解は m・f・n、選択肢は m・f・n の並べ替え、id は 1 から", () => {
+  it("IT-61 各問の形: 代表の行の英語の表記と訳、正解は m・f・n、選択肢は fr の性 m・f（この順）、id は 1 から", () => {
     const t = fx();
     for (let seed = 1; seed <= 20; seed++) {
       const qs = quizTable(t, ["fr"], 10, rng(seed));
@@ -767,8 +767,8 @@ describe("quizTable", () => {
       qs.forEach((q, n) => {
         assert.equal(q.id, n + 1);
         assert.equal(q.language, "fr");
-        assert.ok(["m", "f", "n"].includes(q.correctGender));
-        assert.deepEqual([...q.options].sort(), ["f", "m", "n"], "選択肢は m・f・n（fr でも n が入る。PR 6 で直す）");
+        assert.ok(["m", "f"].includes(q.correctGender));
+        assert.deepEqual(q.options, ["m", "f"], "fr の選択肢は m・f（n は入らない。10章の 103.）");
         const rep = t.repRows.map((i) => t.rows[i]).find((r) => r[COL_EN] === q.english) as IndexRow;
         assert.ok(rep !== undefined, q.english);
         assert.equal(q.translation, rep[COL_WORD.fr]);
@@ -823,7 +823,7 @@ describe("quizTable", () => {
     });
     const qs = quizTable(fx(), ["fr"], 10, () => 0);
     assert.equal(qs.length, 10);
-    for (const q of qs) assert.deepEqual([...q.options].sort(), ["f", "m", "n"]);
+    for (const q of qs) assert.deepEqual(q.options, ["m", "f"]);
     assert.equal(new Set(qs.map((q) => q.english)).size, 10);
   });
 
