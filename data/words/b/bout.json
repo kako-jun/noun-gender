@@ -1,6 +1,6 @@
 {
   "en": "bout",
-  "rep": 1,
+  "rep": 2,
   "next_id": 3,
   "senses": [
     {
@@ -8,12 +8,12 @@
       "gloss_en": "A short spell of illness or intense activity",
       "tr": {
         "pt": {
-          "word": "período",
+          "word": "surto",
           "gender": "m",
           "status": "filled"
         },
         "ru": {
-          "word": "период",
+          "word": "приступ",
           "gender": "m",
           "status": "filled"
         },
@@ -23,8 +23,8 @@
           "status": "filled"
         },
         "hi": {
-          "word": "अवधि",
-          "gender": "f",
+          "word": "दौरा",
+          "gender": "m",
           "status": "filled"
         }
       }
