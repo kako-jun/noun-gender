@@ -15,13 +15,13 @@ import { useTranslations } from '@/hooks/useTranslations';
 import { getGenderStyle, getGenderSymbol } from '@/utils/genderStyles';
 import { HighlightedText } from '@/utils/textHighlight';
 
-/** 性の名前の文言のキー（gender: null は性の名前を出さない） */
-function genderKey(gender: CardTranslation['gender']): string | null {
+/** 性の名前の文言のキーと、文言を読む前の英語（gender: null は性の名前を出さない） */
+function genderKey(gender: CardTranslation['gender']): [key: string, fallback: string] | null {
   switch (gender) {
-    case 'm': return 'gender.masculine';
-    case 'f': return 'gender.feminine';
-    case 'n': return 'gender.neuter';
-    case 'mf': return 'gender.common';
+    case 'm': return ['gender.masculine', 'Masculine'];
+    case 'f': return ['gender.feminine', 'Feminine'];
+    case 'n': return ['gender.neuter', 'Neuter'];
+    case 'mf': return ['gender.common', 'Common'];
     default: return null;
   }
 }
@@ -37,7 +37,9 @@ export const TranslationCard = React.memo(function TranslationCard({
   /** 語ページの大きな文字 */
   large?: boolean;
 }) {
-  const { t } = useTranslations();
+  const { t, isLoading } = useTranslations();
+  // 文言を読むまでは英語（語ページの静的な HTML にキーの文字列が入らないように）
+  const tr = (key: string, fallback: string) => (isLoading ? fallback : t(key));
   const { gender, pluralOnly } = translation;
   const key = genderKey(gender);
   const hasImage = gender === 'm' || gender === 'f' || gender === 'n';
@@ -76,15 +78,15 @@ export const TranslationCard = React.memo(function TranslationCard({
             </span>
             {/* 通性と複数形だけは文字でも出す（ほかの性は背景と記号で分かる。読み上げには下の sr-only） */}
             {gender === 'mf' && (
-              <span className="text-xs text-solarized-base00 dark:text-solarized-base0 flex-shrink-0">{t('gender.common')}</span>
+              <span className="text-xs text-solarized-base00 dark:text-solarized-base0 flex-shrink-0">{tr('gender.common', 'Common')}</span>
             )}
             {pluralOnly && (
-              <span className="text-xs text-solarized-base00 dark:text-solarized-base0 flex-shrink-0">{t('gender.pluralOnly')}</span>
+              <span className="text-xs text-solarized-base00 dark:text-solarized-base0 flex-shrink-0">{tr('gender.pluralOnly', 'plural only')}</span>
             )}
           </div>
 
           {/* 読み上げ用の性 */}
-          {key && gender !== 'mf' && <span className="sr-only">{t(key)}</span>}
+          {key && gender !== 'mf' && <span className="sr-only">{tr(key[0], key[1])}</span>}
 
           <div
             className="flex items-center gap-2 flex-shrink-0 self-end sm:self-auto mr-16 sm:mr-16"
