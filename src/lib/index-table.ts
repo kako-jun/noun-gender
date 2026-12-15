@@ -81,16 +81,22 @@ export function wordHref(slug: string, id: number, rep: boolean): string {
 export const CARD_LANGS: readonly IndexGenderLang[] = ["ar", "fr", "de", "hi", "it", "pt", "ru", "es"];
 
 /**
- * 検索ページの URL の lang（言語を - でつないだもの）を言語の並びにする（10章の 72.・73.）。
- * lang が無い（null）ときは全部の言語（CARD_LANGS の順。画面の言語の選択の最初の状態と同じ）。
+ * 検索の言語のボタンの順（10章の 102.）: 性のある8言語（CARD_LANGS の順）のあとに、見出し訳の ja・zh。
+ * ja・zh は見出し訳を探すだけで、カードの訳には出ない（rowTranslations() は性のある8言語だけ）。
+ */
+export const SEARCH_LANGS: readonly IndexLang[] = [...CARD_LANGS, "ja", "zh"];
+
+/**
+ * 検索ページの URL の lang（言語を - でつないだもの）を言語の並びにする（10章の 72.・73.・102.）。
+ * lang が無い（null）ときは全部の言語（SEARCH_LANGS の10言語。画面の言語の選択の最初の状態と同じ）。
  * lang が空（`lang=`）なら言語なし（英語の表記だけで検索する）。searchParams.get() は `lang=` に "" を返すので、null だけを「無い」とする。
- * 画面にボタンの無い言語（CARD_LANGS に無いもの。ja・zh・知らない符号）は捨て、CARD_LANGS の順に並べ、同じ言語は1つにする
+ * 画面にボタンの無い言語（SEARCH_LANGS に無い知らない符号）は捨て、SEARCH_LANGS の順に並べ、同じ言語は1つにする
  * （残すと画面の選択に入り、言語を切り替えるたびに URL に書き戻されるため）。
  */
 export function langsFromParam(param: string | null): string[] {
-  if (param === null) return [...CARD_LANGS];
+  if (param === null) return [...SEARCH_LANGS];
   const given = new Set(param.split("-"));
-  return CARD_LANGS.filter((l) => given.has(l));
+  return SEARCH_LANGS.filter((l) => given.has(l));
 }
 
 /**

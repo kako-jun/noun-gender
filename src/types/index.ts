@@ -14,3 +14,11 @@ export const SUPPORTED_LANGUAGES: Record<LanguageCode, string> = {
   ru: 'Russian',
   es: 'Spanish',
 };
+
+/** 見出し訳だけを持つ言語（検索で見出し訳を探すボタンにだけ使う。カード・一覧・クイズには出ない。docs/data-model.md 10章の 102.） */
+export type LabelLanguageCode = 'ja' | 'zh';
+
+export const LABEL_LANGUAGES: Record<LabelLanguageCode, string> = {
+  ja: 'Japanese',
+  zh: 'Chinese',
+};

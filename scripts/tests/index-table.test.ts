@@ -13,6 +13,7 @@ import { join } from "node:path";
 import { pathToFileURL } from "node:url";
 import {
   CARD_LANGS,
+  SEARCH_LANGS,
   browseTable,
   buildTable,
   createIndexLoader,
@@ -526,17 +527,18 @@ describe("searchTable（本物のデータ）", () => {
 // ---- 検索ページの URL の lang ----
 
 describe("langsFromParam（検索ページの URL の lang。10章の 72.・73.）", () => {
-  it("IT-73 lang が無い（null）ときだけ全部の言語（CARD_LANGS の順）。`lang=`（\"\"）は言語なしで、英語の表記だけで当たる。ボタンの無い言語は捨てる", () => {
-    assert.deepEqual(langsFromParam(null), [...CARD_LANGS]);
-    assert.deepEqual(langsFromParam(new URLSearchParams("q=bank").get("lang")), [...CARD_LANGS], "lang が無い");
+  it("IT-73 lang が無い（null）ときだけ全部の言語（SEARCH_LANGS の10言語）。`lang=`（\"\"）は言語なしで、英語の表記だけで当たる。ボタンの無い言語は捨てる", () => {
+    assert.deepEqual(SEARCH_LANGS, [...CARD_LANGS, "ja", "zh"]);
+    assert.deepEqual(langsFromParam(null), [...SEARCH_LANGS]);
+    assert.deepEqual(langsFromParam(new URLSearchParams("q=bank").get("lang")), [...SEARCH_LANGS], "lang が無い");
     assert.deepEqual(langsFromParam(new URLSearchParams("q=bank&lang=").get("lang")), [], "lang= は空（全部の言語にしない）");
     assert.deepEqual(langsFromParam(""), []);
     assert.deepEqual(langsFromParam("fr-de"), ["fr", "de"]);
     assert.deepEqual(langsFromParam("-fr--de-"), ["fr", "de"], "空の言語は除く");
     assert.deepEqual(langsFromParam("fr-xx"), ["fr"], "ボタンの無い言語の符号は捨てる（URL に書き戻さない）");
     assert.deepEqual(langsFromParam(new URLSearchParams("lang=fr,xx").get("lang")), [], "区切りは - だけ（fr,xx は1つの知らない符号）");
-    assert.deepEqual(langsFromParam("ja-zh"), [], "ja・zh はボタンが無いので捨てる");
-    assert.deepEqual(langsFromParam("de-fr-de-es"), ["fr", "de", "es"], "CARD_LANGS の順に並べ、同じ言語は1つにする");
+    assert.deepEqual(langsFromParam("zh-ja"), ["ja", "zh"], "ja・zh も残す（10章の 102.）");
+    assert.deepEqual(langsFromParam("de-fr-de-es"), ["fr", "de", "es"], "SEARCH_LANGS の順に並べ、同じ言語は1つにする");
     const got = searchTable(fx(), "bank", langsFromParam(""), 50);
     assert.deepEqual(ids(got.cards), ["bank#1", "banker#1"], "de の Bank（bench）では当たらない");
     assert.ok(got.cards.every((c) => c.translations.length === 0), "カードに訳を出さない");

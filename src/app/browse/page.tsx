@@ -13,9 +13,8 @@ import { ScrollToTop } from '@/components/ScrollToTop';
 import { useKeyboardShortcuts } from '@/hooks/useKeyboardShortcuts';
 import { useTranslations } from '@/hooks/useTranslations';
 import type { Card } from '@/types';
-import { SUPPORTED_LANGUAGES } from '@/types';
 import { Info } from 'lucide-react';
-import { browse, searchUrl } from '@/lib/search';
+import { browse, SEARCH_LANGS, searchUrl } from '@/lib/search';
 
 function BrowseContent() {
   const [browseResults, setBrowseResults] = useState<Card[]>([]);
@@ -218,7 +217,7 @@ function BrowseContent() {
           }}
           isLoading={isLoading}
           initialQuery=""
-          initialLanguages={Object.keys(SUPPORTED_LANGUAGES)}
+          initialLanguages={[...SEARCH_LANGS]}
           currentMode="browse"
           initialLetter={searchParams.get('letter') || ''}
           translations={translationsLoading ? undefined : {

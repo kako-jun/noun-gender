@@ -2,10 +2,13 @@
 
 import { useState, useRef, forwardRef, useImperativeHandle, useEffect, useCallback } from 'react';
 import { Search, X } from 'lucide-react';
-import { SUPPORTED_LANGUAGES } from '@/types';
+import { LABEL_LANGUAGES, SUPPORTED_LANGUAGES } from '@/types';
 import { KeyboardShortcuts } from './KeyboardShortcuts';
 import { Button } from './ui/Button';
-import { letterCounts, searchUrl, wordAtOffset, wordRange as fetchWordRange } from '@/lib/search';
+import { letterCounts, SEARCH_LANGS, searchUrl, wordAtOffset, wordRange as fetchWordRange } from '@/lib/search';
+
+/** 検索の言語のボタンの名前（性のある8言語と、見出し訳の ja・zh） */
+const LANGUAGE_NAMES: Record<string, string> = { ...SUPPORTED_LANGUAGES, ...LABEL_LANGUAGES };
 
 interface SearchBoxProps {
   onSearch: (query: string, languages: string[]) => void;
@@ -55,7 +58,7 @@ export const SearchBox = forwardRef<SearchBoxRef, SearchBoxProps>(function Searc
   onTabChange,
   onSearchResultsClear,
   initialQuery = '', 
-  initialLanguages = Object.keys(SUPPORTED_LANGUAGES), 
+  initialLanguages = [...SEARCH_LANGS], 
   currentMode = 'search',
   initialLetter = '',
   translations 
@@ -362,7 +365,8 @@ export const SearchBox = forwardRef<SearchBoxRef, SearchBoxProps>(function Searc
                 {translations?.languagesOptional || "Languages"}
               </p>
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 max-w-md mx-auto">
-                {Object.entries(SUPPORTED_LANGUAGES).map(([code, name]) => (
+                {/* ボタンは SEARCH_LANGS の順（性のある8言語のあとに Japanese・Chinese。docs/data-model.md 10章の 102.） */}
+                {SEARCH_LANGS.map((code) => (
                   <Button
                     key={code}
                     type="button"
@@ -371,7 +375,7 @@ export const SearchBox = forwardRef<SearchBoxRef, SearchBoxProps>(function Searc
                     onClick={() => handleLanguageToggle(code)}
                     className="rounded-full shadow-sm text-xs px-2 py-1"
                   >
-                    {name}
+                    {LANGUAGE_NAMES[code]}
                   </Button>
                 ))}
               </div>
