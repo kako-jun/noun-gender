@@ -1278,7 +1278,7 @@ PR 6 の終わりのコードで、PR 5 と同じ条件で測った。「前」�
 | `opennextjs-cloudflare build` の時間 | | 約 51 秒（Next のビルドを含む） |
 | デプロイする静的なファイル（assets と cache） | | 4,686（assets 86、cache 4,600） |
 | `handler.mjs` | | 7,103,544 バイト（gzip 1,001,694） |
-| Node のテスト（`npm run test:data`） | 647件（646 成功、1 スキップ） | 716件（715 成功、1 スキップ） |
+| Node のテスト（`npm run test:data`） | 647件（646 成功、1 スキップ） | 720件（719 成功、1 スキップ） |
 | Python のテスト（unittest） | | 150件（全部成功） |
 
 - /search・/browse・/quiz の増え（5〜6 kB）は、カードとクイズの結果のリンクに使った `next/link` の分。語ページの増え（3 kB）は `word-view.ts` と `TranslationCard.tsx` の分。about の増え（2 kB）は、文言を読む前に出す英語として `public/messages/en.json` を読み込んだ分。
