@@ -5,69 +5,83 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>意味の辞典 — 試作</title>
 <style>
-:root{--paper:#f4ecd8;--card:#fbf6e8;--ink:#2b2118;--sub:#6b5a45;--rule:#c9b78f;--accent:#7a2e1d;--m:#2f4f7a;--f:#8a2f55;--n:#3f6b3f;--x:#6b6b6b}
+/* 紙とインクの2色だけ。書体はセリフ体1系統。色味は古い象牙色の本の紙（tools/gen_paper.py で生成） */
+:root{--paper:#e6d9b4;--ink:#231a10;--serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",Georgia,"Times New Roman",serif}
 *{box-sizing:border-box}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",Georgia,"Times New Roman",serif;line-height:1.6}
 [hidden]{display:none}
-header{padding:20px 16px 12px;border-bottom:3px double var(--rule);text-align:center}
+html{margin:0;background-color:var(--paper);background-image:url("assets/paper.webp");background-repeat:repeat;background-size:2048px 2048px}
+@supports (background-blend-mode:soft-light){html{background-image:url("assets/paper-grain.webp"),url("assets/paper.webp");background-size:512px 512px,2048px 2048px;background-blend-mode:soft-light,normal}}
+body{margin:0;position:relative;color:var(--ink);font-family:var(--serif);line-height:1.6;text-shadow:0 0 .5px rgba(35,26,16,.7)}
+/* インクで刷った質感: 紙色の点を全面に重ねる（読みを損なわない薄さ。クリックは通す） */
+body::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background-image:url("assets/ink-grain.webp");background-size:384px 384px}
+header{padding:20px 16px 12px;border-bottom:3px double var(--ink);text-align:center}
 h1{margin:0;font-size:1.6rem;letter-spacing:.15em;font-weight:700}
-header p{margin:4px 0 0;color:var(--sub);font-size:.85rem}
+header p{margin:4px 0 0;font-size:.85rem;font-style:italic}
 .bar{max-width:880px;margin:0 auto;padding:14px 16px 0}
 .search{display:flex;gap:8px}
-#q{flex:1;min-width:0;font:inherit;font-size:1.1rem;padding:10px 12px;border:1px solid var(--rule);background:var(--card);color:var(--ink);border-radius:2px}
-.views{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:.85rem;color:var(--sub)}
-.views button{font:inherit;padding:3px 10px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer;border-radius:2px}
-.views button[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
-.status{margin:12px 0 4px;font-size:.9rem;color:var(--sub)}
+#q{flex:1;min-width:0;font:inherit;font-size:1.1rem;padding:8px 10px;border:1px solid var(--ink);background:transparent;color:var(--ink);border-radius:0}
+#q::placeholder{color:var(--ink);opacity:.55}
+button{font:inherit;color:var(--ink);background:transparent;border:1px solid var(--ink);border-radius:0;padding:3px 10px;cursor:pointer}
+button:disabled{opacity:.4;cursor:default}
+.views{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:10px;font-size:.85rem}
+.views button[aria-pressed="true"]{background:var(--ink);color:var(--paper);text-shadow:none}
+.status{margin:12px 0 4px;font-size:.9rem;font-style:italic}
 main{max-width:880px;margin:0 auto;padding:0 16px 40px}
-.card{background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--accent);margin:12px 0;padding:12px 14px;cursor:pointer}
-.card:hover{background:#fffaf0}
+.card{border-top:3px solid var(--ink);border-bottom:1px solid var(--ink);margin:16px 0;padding:10px 2px 10px}
 .cardhead{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:baseline}
-.emoji{font-size:1.3rem}
-.title{font-size:1.35rem;font-weight:700}
-.title .scaf{color:var(--sub);font-weight:400;font-size:1rem}
-.tag{font-size:.72rem;border:1px solid var(--rule);padding:0 6px;color:var(--sub);border-radius:2px;white-space:nowrap}
-.hint{font-size:.82rem;color:var(--sub);margin:2px 0}
+.pic{width:72px;height:72px;flex:none;align-self:center;mix-blend-mode:multiply;border:0}
+.title{font-size:1.35rem;font-weight:900}
+.title .scaf{font-weight:400;font-size:1rem;font-style:italic}
+.tag{font-size:.72rem;border:1px solid var(--ink);padding:0 6px;white-space:nowrap}
+.hint{font-size:.82rem;margin:2px 0;font-style:italic}
 .gloss{margin:6px 0 8px;font-size:.95rem}
-.fb{font-size:.72rem;color:#fff;background:#9a7b2f;padding:0 6px;margin-right:6px;border-radius:2px;white-space:nowrap}
-.rows{display:grid;gap:3px}
-.row{display:grid;grid-template-columns:5.2em 1fr;gap:6px;border-top:1px dotted var(--rule);padding:3px 0}
-.lang{font-size:.78rem;color:var(--sub)}
-.lang b{font-variant:small-caps;color:var(--ink)}
+.gloss.sub{margin:2px 0 4px;font-size:.88rem}
+.fb{font-size:.72rem;color:var(--paper);background:var(--ink);padding:0 6px;margin-right:6px;white-space:nowrap;text-shadow:none}
+.rows{display:grid;gap:0;border-top:1px solid var(--ink)}
+.row{display:grid;grid-template-columns:5.2em 1fr;gap:6px;border-bottom:1px solid var(--ink);padding:3px 0}
+.row:last-child{border-bottom:0}
+.lang{font-size:.78rem}
+.lang b{font-variant:small-caps}
 .cells{display:flex;flex-direction:column;gap:4px;min-width:0}
 .cell{display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-width:0}
 .w{display:inline-flex;flex-wrap:wrap;gap:2px 6px;align-items:baseline}
-.w.hit{background:#f6dd8e;outline:2px solid #f6dd8e}
-.art{color:var(--sub)}
+.w.hit{background:var(--ink);color:var(--paper);padding:0 4px;text-shadow:none}
+.w.hit .word.link{color:var(--paper)}
+.w.hit .badge{color:var(--paper);border-color:var(--paper)}
+.w.hit .g-m{background:var(--paper);color:var(--ink)}
+.w.hit .g-x{border-bottom-color:var(--paper)}
+.art{font-style:italic}
 .word{font-size:1.1rem;font-weight:700}
-.badge{font-size:.7rem;font-weight:700;color:#fff;padding:0 6px;border-radius:9px}
-.g-m{background:var(--m)}.g-f{background:var(--f)}.g-n{background:var(--n)}.g-x{background:var(--x)}
+.word.link{cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
+.word.link:hover,.word.link:focus-visible{text-decoration-style:solid}
+#back{margin-left:0;white-space:nowrap}
+/* 性は色でなく字形と罫で表す: m=黒地の四角 / f=丸枠 / n=二重枠 / —=枠なし */
+.badge{font-size:.7rem;font-weight:700;padding:0 6px;text-shadow:none}
+.g-m{background:var(--ink);color:var(--paper)}
+.g-f{border:1px solid var(--ink);border-radius:9px;font-style:italic}
+.g-n{border:3px double var(--ink)}
+.g-x{border-bottom:1px solid var(--ink)}
+/* 近さはインクの太さと数: 同じ意味=太い棒 / 近い意味=中 / ゆるく関連=細い罫 */
 .sim{display:inline-flex;align-items:center;gap:4px;font-size:.72rem}
-.meter{display:inline-block;width:56px;height:7px;background:#e4d8b8;border:1px solid var(--rule)}
-.meter i{display:block;height:100%}
-.b-same{background:#2f6b3a}.b-near{background:#c0842a}.b-far{background:#a89f8a}.b-q{background:var(--accent)}
+.meter{display:inline-block;width:56px;height:9px;border-left:1px solid var(--ink);border-right:1px solid var(--ink);position:relative}
+.meter i{display:block;position:absolute;left:0;top:50%;transform:translateY(-50%);background:var(--ink)}
+.meter i.b-same{height:7px}.meter i.b-near{height:3px}.meter i.b-far{height:1px}.meter i.b-q{height:9px}
 .num{font-variant-numeric:tabular-nums;font-weight:700}
-.band{color:var(--sub)}.band.b-same{color:#2f6b3a;background:none}.band.b-near{color:#a3601a;background:none}.band.b-far{color:#7d7566;background:none}.band.b-q{color:var(--accent);background:none}
-.notice{background:#f3e0b0;border:1px solid #c9a24a;padding:6px 10px;font-size:.8rem;margin:10px 0 0}
-.pl{font-size:.82rem;color:var(--sub)}
-.unv{font-size:.68rem;color:#a33}
-.none{color:var(--sub);font-style:italic;font-size:.85rem}
-.matched{font-size:.82rem;color:var(--accent);margin-top:6px}
-.empty{text-align:center;padding:40px 10px;color:var(--sub);border:1px dashed var(--rule);margin-top:16px}
-#detail{position:fixed;inset:0;background:rgba(43,33,24,.55);display:flex;align-items:flex-start;justify-content:center;overflow:auto;padding:16px;z-index:5}
-#detail[hidden]{display:none}
-.sheet{background:var(--paper);max-width:760px;width:100%;padding:16px;border:1px solid var(--rule)}
-.sheet h2{margin:0 0 6px}
-.close{float:right;font:inherit;border:1px solid var(--rule);background:var(--card);padding:2px 12px;cursor:pointer}
-.sec{margin-top:12px}.sec h3{font-size:.95rem;border-bottom:1px solid var(--rule);margin:0 0 4px}
-.legend{font-size:.78rem;color:var(--sub);margin-top:16px}
+.band.b-same{font-weight:900}.band.b-far{font-style:italic}
+.notice{border:1px solid var(--ink);border-style:double;border-width:3px;padding:6px 10px;font-size:.8rem;margin:10px 0 0}
+.pl{font-size:.82rem}
+.unv{font-size:.68rem;font-style:italic;text-decoration:underline}
+.none{font-style:italic;font-size:.85rem}
+.matched{font-size:.82rem;margin-top:6px;font-style:italic}
+.empty{text-align:center;padding:40px 10px;border:1px dashed var(--ink);margin-top:16px}
+.legend{font-size:.78rem;margin-top:16px;border-top:1px solid var(--ink);padding-top:6px}
 @media (max-width:520px){.row{grid-template-columns:1fr}h1{font-size:1.3rem}.title{font-size:1.15rem}}
 </style>
 </head>
 <body>
 <header><h1>意味の辞典</h1><p>意味空間の「近さ」で、各言語の語を並べる ── 試作（名詞のみ・例データ）</p></header>
 <div class="bar">
-  <div class="search"><input id="q" type="search" placeholder="どの言語の語でも（例: 喜び / joie / plaisir / braccia / agua / bank）" autocomplete="off" aria-label="検索"></div>
+  <div class="search"><button id="back" type="button" disabled>← 戻る</button><input id="q" type="search" placeholder="どの言語の語でも（例: 喜び / joie / plaisir / braccia / agua / bank）" autocomplete="off" aria-label="検索"></div>
   <div class="views" id="views"><span>見る言語:</span></div>
 </div>
 <main>
@@ -77,11 +91,10 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
   <div class="empty" id="empty" hidden></div>
   <div class="legend">
     性: <span class="badge g-m">m</span> 男 <span class="badge g-f">f</span> 女 <span class="badge g-n">n</span> 中 <span class="badge g-x">—</span> 区別なし（複数形など）　
-    近さ: <span class="band b-same">同じ意味 0.85〜</span> / <span class="band b-near">近い意味 0.55〜</span> / <span class="band b-far">ゆるく関連</span>　
+    近さ: <span class="meter"><i class="b-same" style="width:100%"></i></span> <span class="band b-same">同じ意味 0.85〜</span> / <span class="meter"><i class="b-near" style="width:100%"></i></span> <span class="band b-near">近い意味 0.55〜</span> / <span class="meter"><i class="b-far" style="width:100%"></i></span> <span class="band b-far">ゆるく関連</span>　
     <span class="fb">他言語の定義</span> 見る言語に定義がないため英語を足場に表示
   </div>
 </main>
-<div id="detail" hidden><div class="sheet" id="sheet"></div></div>
 
 <script id="data" type="application/json">
 {
@@ -144,8 +157,7 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 ],
 "meanings": [
 {
-"id": "m01",
-"emoji": "😊",
+"id": "m01", "art": "assets/art/joy.webp",
 "domain": {
 "ja": "感情",
 "en": "emotion"
@@ -345,8 +357,7 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 }
 },
 {
-"id": "m02",
-"emoji": "💪",
+"id": "m02", "art": "assets/art/arm.webp",
 "domain": {
 "ja": "身体",
 "en": "body"
@@ -480,8 +491,7 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 }
 },
 {
-"id": "m03",
-"emoji": "💧",
+"id": "m03", "art": "assets/art/water.webp",
 "domain": {
 "ja": "自然・物質",
 "en": "nature / substance"
@@ -611,8 +621,7 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 }
 },
 {
-"id": "m04",
-"emoji": "🏦",
+"id": "m04", "art": "assets/art/bank-finance.webp",
 "domain": {
 "ja": "金融",
 "en": "finance"
@@ -743,8 +752,7 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 }
 },
 {
-"id": "m05",
-"emoji": "🌊",
+"id": "m05", "art": "assets/art/bank-river.webp",
 "domain": {
 "ja": "地理",
 "en": "geography"
@@ -894,8 +902,7 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 }
 },
 {
-"id": "m06",
-"emoji": "🔑",
+"id": "m06", "art": "assets/art/key.webp",
 "domain": {
 "ja": "道具",
 "en": "tools"
@@ -1041,8 +1048,7 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 }
 },
 {
-"id": "m07",
-"emoji": "🕊️",
+"id": "m07", "art": "assets/art/freedom.webp",
 "domain": {
 "ja": "抽象・社会",
 "en": "abstract / society"
@@ -1176,8 +1182,7 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 }
 },
 {
-"id": "m08",
-"emoji": "❤️",
+"id": "m08", "art": "assets/art/love.webp",
 "domain": {
 "ja": "感情",
 "en": "emotion"
@@ -1313,7 +1318,9 @@ main{max-width:880px;margin:0 auto;padding:0 16px 40px}
 }
 ]
 }
-}
+},
+{"id":"m09", "art": "assets/art/pleasure.webp","domain":{"ja":"感情","en":"emotion"},"hyper":{"ja":"心の状態","en":"state of mind"},"gloss":{"en":"physical or sensual enjoyment of the senses","ja":"五感で味わう心地よさ・快楽","fr":"sensation agréable que procurent les sens"},"examples":{"en":"He took pleasure in a good meal."},
+"words":{"ja":[{"w":"快楽","sim":0.95}],"en":[{"w":"pleasure","sim":0.95}],"zh":[{"w":"快乐","verified":false,"sim":0.7}],"fr":[{"w":"plaisir","art":"le","g":"m","verified":false,"pl":{"w":"plaisirs","art":"les","g":"m"},"sim":0.95}],"de":[{"w":"Vergnügen","art":"das","g":"n","verified":false,"pl":{"w":"Vergnügen","art":"die","g":null},"sim":0.8}],"it":[{"w":"piacere","art":"il","g":"m","verified":false,"pl":{"w":"piaceri","art":"i","g":"m"},"sim":0.95}]}}
 ],
 "meta": {
 "simIsPlaceholder": true,
@@ -1359,7 +1366,7 @@ function wordHtml(w,hit,sc){
   const g=w.g?`<span class="badge g-${w.g}">${w.g}</span>`:'';
   const [bl,bc]=hit?['検索語','b-q']:band(sc);
   const unv=w.verified===false?'<span class="unv" title="未検証">?未検証</span>':'';
-  return `<span class="w${hit?' hit':''}">${w.art?`<span class="art">${esc(w.art)}${w.art.endsWith("'")?'':' '}</span>`:''}<span class="word">${esc(w.w)}</span>${g}${unv}
+  return `<span class="w${hit?' hit':''}">${w.art?`<span class="art">${esc(w.art)}${w.art.endsWith("'")?'':' '}</span>`:''}<span class="word link" role="link" tabindex="0" data-w="${esc(w.w)}" title="この語で検索">${esc(w.w)}</span>${g}${unv}
    <span class="sim"><span class="meter" title="仮の値"><i class="${bc}" style="width:${Math.round(sc*100)}%"></i></span><span class="num">${sc.toFixed(2)}</span><span class="band ${bc}">${bl}</span></span></span>`;
 }
 function pluralHtml(w,c,hit){
@@ -1391,11 +1398,13 @@ function cardHtml(m,hits,qsim){
   const ex=pick(m.examples&&Object.keys(m.examples).length?m.examples:null);
   const matched=hits.length?`<div class="matched">検索語に当たった語: ${[...new Set(hits.map(h=>h.c+' '+(h.kind==='plural'?'（複数形）':'')+m.words[h.c][h.i].w))].map(esc).join(' ・ ')} ／ 以下は、その語に近い順（近さ＝検索語の近さ × 各語の近さ。仮の値）</div>`:'';
   const order=[view,...D.langs.map(l=>l.c).filter(c=>c!==view)];
-  return `<article class="card" data-id="${m.id}" tabindex="0">
-   <div class="cardhead"><span class="emoji">${m.emoji}</span><span class="title">${titleHtml(m)}</span>
+  return `<article class="card" data-id="${m.id}">
+   <div class="cardhead">${m.art?`<img class="pic" src="${esc(m.art)}" alt="${esc(gl?gl.t:'')}" width="72" height="72" onerror="this.remove()">`:''}<span class="title">${titleHtml(m)}</span>
     <span class="tag">${esc(dom?dom.t:'')}</span></div>
-   <div class="hint">文脈: ${esc(hy?hy.t:'')}${hy&&hy.fb?` <span class="fb">en</span>`:''}${ex?` ／ 例: <i>${esc(ex.t)}</i>`:''}</div>
+   <div class="hint">文脈: ${esc(hy?hy.t:'')}${hy&&hy.fb?` <span class="fb">en</span>`:''}</div>
    <div class="gloss">${fbBadge(gl)}${gl?esc(gl.t):'<span class="none">定義なし</span>'}</div>
+   ${gl&&!gl.fb&&view!=='en'&&m.gloss.en?`<div class="gloss sub"><span class="lang"><b>en</b></span> ${esc(m.gloss.en)}</div>`:''}
+   ${ex?`<div class="gloss sub"><span class="lang"><b>${ex.lang}</b>${ex.fb?' <span class="fb">他言語の例文</span>':''}</span> <i>${esc(ex.t)}</i></div>`:''}
    ${matched}<div class="rows">${order.map(c=>rowHtml(m,c,hits,qsim)).join('')}</div></article>`;
 }
 function render(){
@@ -1406,22 +1415,11 @@ function render(){
   else em.hidden=true;
   $('status').textContent=query?`「${query}」の近くにある語の塊: ${res.length} 件（文脈ごとに別の塊）`:`例の塊 ${res.length} 件 ── 見る言語: ${LN[view].n}`;
 }
-function openDetail(id){
-  const m=D.meanings.find(x=>x.id===id);
-  const glosses=Object.entries(m.gloss).map(([c,t])=>`<div><b>${c}</b> ${esc(t)}</div>`).join('');
-  const missing=D.langs.map(l=>l.c).filter(c=>m.gloss[c]==null);
-  const ex=Object.entries(m.examples||{}).map(([c,t])=>`<div><b>${c}</b> ${esc(t)}</div>`).join('')||'<span class="none">例文なし</span>';
-  $('sheet').innerHTML=`<button class="close" id="cl">閉じる</button>
-   <h2>${m.emoji} ${titleHtml(m)}</h2>
-   <div class="hint">${esc(pick(m.domain).t)} ／ ${esc(pick(m.hyper).t)}</div>
-   <div class="sec"><h3>定義（言語別）</h3>${glosses}<div class="pl">定義なし: ${missing.join(' ')}</div></div>
-   <div class="sec"><h3>例文</h3>${ex}</div>
-   <div class="sec"><h3>全言語の語</h3><div class="rows">${D.langs.map(l=>rowHtml(m,l.c,[],0)).join('')}</div></div>`;
-  $('detail').hidden=false; $('cl').onclick=()=>$('detail').hidden=true;
-}
-$('detail').addEventListener('click',e=>{if(e.target.id==='detail')$('detail').hidden=true});
-$('list').addEventListener('click',e=>{const c=e.target.closest('.card');if(c)openDetail(c.dataset.id)});
-$('list').addEventListener('keydown',e=>{if(e.key==='Enter'){const c=e.target.closest('.card');if(c)openDetail(c.dataset.id)}});
+const hist=[];
+function go(q,push){ if(push&&q!==query){hist.push(query)} query=q;$('q').value=q;$('back').disabled=!hist.length;render(); }
+$('list').addEventListener('click',e=>{const w=e.target.closest('.word.link');if(w)go(w.dataset.w,true)});
+$('list').addEventListener('keydown',e=>{if(e.key==='Enter'){const w=e.target.closest('.word.link');if(w)go(w.dataset.w,true)}});
+$('back').onclick=()=>{if(hist.length)go(hist.pop(),false)};
 $('q').addEventListener('input',e=>{query=e.target.value;render()});
 $('notice').textContent='【仮の値】'+D.meta.simNote;
 render();
