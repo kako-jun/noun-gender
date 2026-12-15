@@ -57,6 +57,7 @@ src/               # Next.js アプリ本体
 ├── lib/search.ts        # 索引を読み、画面に検索・一覧・クイズ・統計の関数を出す（docs/data-model.md 8.3）
 ├── lib/index-table.ts   # 索引の表と検索・一覧・クイズ・統計の部品（ネットワークを使わない。Node のテストが import する）
 ├── lib/data.ts          # 語ファイルを読む（ビルドのときだけ。語ページと sitemap）
+├── lib/word-view.ts     # 語ページの組み立ての部品（意味の順・見出し・訳・retired の場所。node: を使わない）
 ├── lib/normalize.ts     # 検索用の正規化（docs/data-model.md 8.2。ビルドとブラウザが使う）
 ├── lib/search-index.ts  # 検索索引の形の定数と型
 ├── types/word.ts        # schema から作った語ファイルの型（手で直さない。npm run gen-types）
