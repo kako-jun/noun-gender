@@ -2,7 +2,8 @@
   "common": {
     "close": "閉じる",
     "tryAgain": "もう一度",
-    "changeLanguage": "言語を変更"
+    "changeLanguage": "言語を変更",
+    "back": "戻る"
   },
   "header": {
     "subtitle": "世界の言語で名詞の性別を学ぼう"
@@ -16,7 +17,8 @@
     "resultsFound": "{count}件見つかりました",
     "showMore": "もっと見る",
     "networkError": "通信エラー",
-    "networkErrorMessage": "ネットワーク接続を確認してから再度お試しください"
+    "networkErrorMessage": "ネットワーク接続を確認してから再度お試しください",
+    "otherSense": "別の意味"
   },
   "tabs": {
     "search": "検索",
@@ -29,7 +31,9 @@
   "gender": {
     "masculine": "男性",
     "feminine": "女性",
-    "neuter": "中性"
+    "neuter": "中性",
+    "common": "通性",
+    "pluralOnly": "複数形のみ"
   },
   "languages": {
     "Arabic": "アラビア語",
@@ -67,6 +71,14 @@
     "question": "問題 {current} / {total}",
     "complete": "クイズ完了！",
     "loadingQuiz": "クイズを読み込み中..."
+  },
+  "word": {
+    "translations": "訳",
+    "example": "例文",
+    "representative": "代表の意味",
+    "senseCandidates": "意味の候補",
+    "unsorted": "未整理",
+    "legacyNote": "この語の訳は旧データから移したもので、まだ確かめていません。"
   },
   "about": {
     "subtitle": "このプロジェクトについて",

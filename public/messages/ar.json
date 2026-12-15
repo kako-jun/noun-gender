@@ -2,7 +2,8 @@
   "common": {
     "close": "إغلاق",
     "tryAgain": "حاول مرة أخرى",
-    "changeLanguage": "تغيير اللغة"
+    "changeLanguage": "تغيير اللغة",
+    "back": "رجوع"
   },
   "header": {
     "subtitle": "أتقن أجناس الأسماء في جميع اللغات"
@@ -16,7 +17,8 @@
     "resultsFound": "تم العثور على {count} نتائج",
     "showMore": "عرض المزيد",
     "networkError": "خطأ في الشبكة",
-    "networkErrorMessage": "يرجى فحص اتصالك بالإنترنت والمحاولة مرة أخرى"
+    "networkErrorMessage": "يرجى فحص اتصالك بالإنترنت والمحاولة مرة أخرى",
+    "otherSense": "معنى آخر"
   },
   "tabs": {
     "search": "بحث",
@@ -29,7 +31,9 @@
   "gender": {
     "masculine": "مذكر",
     "feminine": "مؤنث",
-    "neuter": "محايد"
+    "neuter": "محايد",
+    "common": "مشترك",
+    "pluralOnly": "جمع فقط"
   },
   "languages": {
     "Arabic": "عربي",
@@ -67,6 +71,14 @@
     "question": "سؤال {current} / {total}",
     "complete": "اكتمل الاختبار!",
     "loadingQuiz": "تحميل الاختبار..."
+  },
+  "word": {
+    "translations": "الترجمات",
+    "example": "مثال",
+    "representative": "المعنى الرئيسي",
+    "senseCandidates": "معانٍ مرشحة",
+    "unsorted": "غير مرتبة",
+    "legacyNote": "ترجمات هذه الكلمة منقولة من البيانات القديمة ولم يتم التحقق منها بعد."
   },
   "about": {
     "subtitle": "حول هذا المشروع",

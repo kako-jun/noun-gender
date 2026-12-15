@@ -2,7 +2,8 @@
   "common": {
     "close": "Fermer",
     "tryAgain": "Réessayer",
-    "changeLanguage": "Changer de langue"
+    "changeLanguage": "Changer de langue",
+    "back": "Retour"
   },
   "header": {
     "subtitle": "Maîtrisez les genres des noms dans toutes les langues"
@@ -16,7 +17,8 @@
     "resultsFound": "Trouvé {count} résultats",
     "showMore": "Afficher plus",
     "networkError": "Erreur de réseau",
-    "networkErrorMessage": "Veuillez vérifier votre connexion réseau et réessayer"
+    "networkErrorMessage": "Veuillez vérifier votre connexion réseau et réessayer",
+    "otherSense": "autre sens"
   },
   "tabs": {
     "search": "Rechercher",
@@ -29,7 +31,9 @@
   "gender": {
     "masculine": "Masculin",
     "feminine": "Féminin",
-    "neuter": "Neutre"
+    "neuter": "Neutre",
+    "common": "Épicène",
+    "pluralOnly": "pluriel uniquement"
   },
   "languages": {
     "Arabic": "Arabe",
@@ -67,6 +71,14 @@
     "question": "Question {current} / {total}",
     "complete": "Quiz Terminé !",
     "loadingQuiz": "Chargement du quiz..."
+  },
+  "word": {
+    "translations": "Traductions",
+    "example": "Exemple",
+    "representative": "Sens principal",
+    "senseCandidates": "Sens candidats",
+    "unsorted": "non triés",
+    "legacyNote": "Les traductions de ce mot proviennent des anciennes données et n'ont pas encore été vérifiées."
   },
   "about": {
     "subtitle": "À propos de ce projet",

@@ -2,7 +2,8 @@
   "common": {
     "close": "Chiudi",
     "tryAgain": "Riprova",
-    "changeLanguage": "Cambia lingua"
+    "changeLanguage": "Cambia lingua",
+    "back": "Indietro"
   },
   "header": {
     "subtitle": "Padroneggia i generi dei sostantivi in tutte le lingue"
@@ -16,7 +17,8 @@
     "resultsFound": "Trovati {count} risultati",
     "showMore": "Mostra altri",
     "networkError": "Errore di rete",
-    "networkErrorMessage": "Controlla la connessione di rete e riprova"
+    "networkErrorMessage": "Controlla la connessione di rete e riprova",
+    "otherSense": "altro significato"
   },
   "tabs": {
     "search": "Cerca",
@@ -29,7 +31,9 @@
   "gender": {
     "masculine": "Maschile",
     "feminine": "Femminile",
-    "neuter": "Neutro"
+    "neuter": "Neutro",
+    "common": "Comune",
+    "pluralOnly": "solo plurale"
   },
   "languages": {
     "Arabic": "Arabo",
@@ -67,6 +71,14 @@
     "question": "Domanda {current} / {total}",
     "complete": "Quiz Completato!",
     "loadingQuiz": "Caricamento quiz..."
+  },
+  "word": {
+    "translations": "Traduzioni",
+    "example": "Esempio",
+    "representative": "Significato principale",
+    "senseCandidates": "Significati candidati",
+    "unsorted": "non ordinati",
+    "legacyNote": "Le traduzioni di questa parola provengono dai vecchi dati e non sono ancora state verificate."
   },
   "about": {
     "subtitle": "Informazioni su questo progetto",

@@ -2,7 +2,8 @@
   "common": {
     "close": "Close",
     "tryAgain": "Try Again",
-    "changeLanguage": "Change language"
+    "changeLanguage": "Change language",
+    "back": "Back"
   },
   "header": {
     "subtitle": "Master noun genders across languages"
@@ -16,7 +17,8 @@
     "resultsFound": "Found {count} results",
     "showMore": "Show more",
     "networkError": "Network Error",
-    "networkErrorMessage": "Please check your network connection and try again"
+    "networkErrorMessage": "Please check your network connection and try again",
+    "otherSense": "other sense"
   },
   "tabs": {
     "search": "Search",
@@ -29,7 +31,9 @@
   "gender": {
     "masculine": "Masculine",
     "feminine": "Feminine",
-    "neuter": "Neuter"
+    "neuter": "Neuter",
+    "common": "Common",
+    "pluralOnly": "plural only"
   },
   "languages": {
     "Arabic": "Arabic",
@@ -67,6 +71,14 @@
     "question": "Question {current} / {total}",
     "complete": "Quiz Complete!",
     "loadingQuiz": "Loading quiz..."
+  },
+  "word": {
+    "translations": "Translations",
+    "example": "Example",
+    "representative": "Main sense",
+    "senseCandidates": "Sense candidates",
+    "unsorted": "unsorted",
+    "legacyNote": "The translations of this word were moved from the old data and have not been checked yet."
   },
   "about": {
     "subtitle": "About this project",

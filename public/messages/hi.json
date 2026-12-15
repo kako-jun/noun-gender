@@ -2,7 +2,8 @@
   "common": {
     "close": "बंद करें",
     "tryAgain": "फिर से कोशिश करें",
-    "changeLanguage": "भाषा बदलें"
+    "changeLanguage": "भाषा बदलें",
+    "back": "वापस"
   },
   "header": {
     "subtitle": "सभी भाषाओं में संज्ञा लिंगों में महारत हासिल करें"
@@ -16,7 +17,8 @@
     "resultsFound": "{count} परिणाम मिले",
     "showMore": "और दिखाएँ",
     "networkError": "नेटवर्क त्रुटि",
-    "networkErrorMessage": "कृपया अपना नेटवर्क कनेक्शन जांचें और पुनः प्रयास करें"
+    "networkErrorMessage": "कृपया अपना नेटवर्क कनेक्शन जांचें और पुनः प्रयास करें",
+    "otherSense": "अन्य अर्थ"
   },
   "tabs": {
     "search": "खोज",
@@ -29,7 +31,9 @@
   "gender": {
     "masculine": "पुल्लिंग",
     "feminine": "स्त्रीलिंग",
-    "neuter": "नपुंसकलिंग"
+    "neuter": "नपुंसकलिंग",
+    "common": "उभयलिंग",
+    "pluralOnly": "केवल बहुवचन"
   },
   "languages": {
     "Arabic": "अरबी",
@@ -67,6 +71,14 @@
     "question": "प्रश्न {current} / {total}",
     "complete": "क्विज़ पूरा हो गया!",
     "loadingQuiz": "क्विज़ लोड हो रहा है..."
+  },
+  "word": {
+    "translations": "अनुवाद",
+    "example": "उदाहरण",
+    "representative": "मुख्य अर्थ",
+    "senseCandidates": "संभावित अर्थ",
+    "unsorted": "अव्यवस्थित",
+    "legacyNote": "इस शब्द के अनुवाद पुराने डेटा से लिए गए हैं और अभी तक जाँचे नहीं गए हैं।"
   },
   "about": {
     "subtitle": "इस परियोजना के बारे में",
