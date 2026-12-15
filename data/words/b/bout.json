@@ -5,28 +5,8 @@
   "senses": [
     {
       "id": 1,
-      "gloss_en": "Short period",
+      "gloss_en": "A short spell of illness or intense activity",
       "tr": {
-        "fr": {
-          "word": "match",
-          "gender": "m",
-          "status": "legacy"
-        },
-        "de": {
-          "word": "Kampf",
-          "gender": "m",
-          "status": "legacy"
-        },
-        "es": {
-          "word": "combate",
-          "gender": "m",
-          "status": "legacy"
-        },
-        "it": {
-          "word": "incontro",
-          "gender": "m",
-          "status": "legacy"
-        },
         "pt": {
           "word": "período",
           "gender": "m",
@@ -52,7 +32,48 @@
     {
       "id": 2,
       "gloss_en": "A fighting match, especially in boxing or wrestling",
-      "tr": {}
+      "tr": {
+        "fr": {
+          "word": "match",
+          "gender": "m",
+          "status": "filled"
+        },
+        "de": {
+          "word": "Kampf",
+          "gender": "m",
+          "status": "filled"
+        },
+        "es": {
+          "word": "combate",
+          "gender": "m",
+          "status": "filled"
+        },
+        "it": {
+          "word": "incontro",
+          "gender": "m",
+          "status": "filled"
+        },
+        "pt": {
+          "word": "luta",
+          "gender": "f",
+          "status": "filled"
+        },
+        "ru": {
+          "word": "бой",
+          "gender": "m",
+          "status": "filled"
+        },
+        "ar": {
+          "word": "نزال",
+          "gender": "m",
+          "status": "filled"
+        },
+        "hi": {
+          "word": "मुकाबला",
+          "gender": "m",
+          "status": "filled"
+        }
+      }
     }
   ],
   "draft_senses": [],

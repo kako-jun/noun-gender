@@ -1,7 +1,7 @@
 {
   "en": "america",
   "rep": 1,
-  "next_id": 2,
+  "next_id": 3,
   "senses": [
     {
       "id": 1,
@@ -50,10 +50,14 @@
           "status": "filled"
         }
       }
+    },
+    {
+      "id": 2,
+      "form": "America",
+      "gloss_en": "The United States, as the country is commonly called",
+      "tr": {}
     }
   ],
-  "draft_senses": [
-    "commonly used to refer to the United States"
-  ],
+  "draft_senses": [],
   "retired": []
 }
