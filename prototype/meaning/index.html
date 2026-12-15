@@ -11,7 +11,7 @@
 [hidden]{display:none}
 html{margin:0;background-color:var(--paper);background-image:url("assets/paper.webp");background-repeat:repeat;background-size:2048px 2048px}
 @supports (background-blend-mode:soft-light){html{background-image:url("assets/paper-grain.webp"),url("assets/paper.webp");background-size:512px 512px,2048px 2048px;background-blend-mode:soft-light,normal}}
-body{margin:0;position:relative;color:var(--ink);font-family:var(--serif);line-height:1.6;text-shadow:0 0 .5px rgba(35,26,16,.7)}
+body{margin:0;position:relative;overflow-anchor:none;color:var(--ink);font-family:var(--serif);line-height:1.6;text-shadow:0 0 .5px rgba(35,26,16,.7)}
 /* インクで刷った質感: 紙色の点を全面に重ねる（読みを損なわない薄さ。クリックは通す） */
 body::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background-image:url("assets/ink-grain.webp"),url("assets/ink-mottle.webp");background-size:384px 384px,1511px 1733px}
 /* 見出しの文字: インクの地に紙色の点を重ね、文字の形で切り抜く（本文より強い欠け） */
@@ -101,6 +101,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .c-word.hit .word.link{color:var(--paper)}
 .pl.hit b{background:var(--solid);color:var(--paper);padding:0 3px;text-shadow:none}
 .art{font-style:italic}
+.jump{font-size:.66rem;font-weight:400;letter-spacing:.04em;align-self:flex-start;margin-top:.2em}
 .pl{font-size:.82rem;display:inline-flex;align-items:center;gap:.3em}
 .unv{font-size:.68rem;font-style:italic;text-decoration:underline;white-space:nowrap}
 .sim{display:inline-flex;align-items:center;font-size:.72rem;line-height:1}
@@ -1934,7 +1935,8 @@ function match(m,q){
 }
 const score=(w,hit,qsim)=>hit?1:(qsim?w.sim*qsim:w.sim);
 function barHtml(sc,bc){return `<span class="sim"><span class="meter" title="仮の値"><i class="${bc}" style="width:${Math.round(sc*100)}%"></i></span></span>`}
-function cellHtml(w,c,hit,plhit,sc,bl,bc){
+function jumpCount(m,w){return D.meanings.filter(x=>x.id!==m.id&&match(x,w.w).ok).length}
+function cellHtml(m,w,c,hit,plhit,sc,bl,bc){
   const g=LN[c].g?(w.g?`<span class="badge g-${w.g}">${w.g}</span>`:`<span class="badge g-x" title="性の区別なし">—</span>`):'';
   const unv=w.verified===false?'<span class="unv" title="未検証">?未検証</span>':'';
   let pl='';
@@ -1944,7 +1946,7 @@ function cellHtml(w,c,hit,plhit,sc,bl,bc){
     else{const pg=w.pl.g?`<span class="badge g-${w.pl.g}">${w.pl.g}</span>`:`<span class="badge g-x" title="複数では性の区別が出ない">—</span>`;
       pl=`<span class="pl${plhit?' hit':''}">複数: ${w.pl.art?esc(w.pl.art)+' ':''}<b>${esc(w.pl.w)}</b> ${pg}</span>`}}
   return `<span class="cell">
-   <span class="c-word${hit?' hit':''}">${w.art?`<span class="art">${esc(w.art)}${w.art.endsWith("'")?'':' '}</span>`:''}<span class="word link" role="link" tabindex="0" data-w="${esc(w.w)}" title="この語で検索">${esc(w.w)}</span></span>
+   <span class="c-word${hit?' hit':''}">${w.art?`<span class="art">${esc(w.art)}${w.art.endsWith("'")?'':' '}</span>`:''}${(()=>{const n=jumpCount(m,w);return n?`<span class="word link" role="link" tabindex="0" data-w="${esc(w.w)}" title="この語は他に ${n} つの意味に属する。押すとそれを出す">${esc(w.w)}</span><span class="jump" aria-hidden="true">+${n}</span>`:`<span class="word">${esc(w.w)}</span>`})()}</span>
    <span class="c-badge">${g}</span><span class="c-pl">${pl}</span>
    <span class="c-bar">${barHtml(sc,bc)}</span>
    <span class="c-num"><span class="num">${sc.toFixed(2)}</span> <span class="band ${bc}">${bl}</span></span>
@@ -1956,7 +1958,7 @@ function rowHtml(m,c,hits,qsim){
   if(ws===undefined) inner=`<span class="none">未収録</span>`;
   else if(ws.length===0) inner=`<span class="none">この意味にあたる語なし</span>`;
   else inner=ws.map((w,i)=>{const h=hits.find(x=>x.c===c&&x.i===i);const hw=h&&h.kind==='word';return {w,h,hw,sc:score(w,hw,qsim)}})
-    .sort((a,b)=>b.sc-a.sc).map(({w,h,hw,sc})=>{const [bl,bc]=hw?['検索語','b-q']:band(sc);return cellHtml(w,c,hw,h&&h.kind==='plural',sc,bl,bc)}).join('');
+    .sort((a,b)=>b.sc-a.sc).map(({w,h,hw,sc})=>{const [bl,bc]=hw?['検索語','b-q']:band(sc);return cellHtml(m,w,c,hw,h&&h.kind==='plural',sc,bl,bc)}).join('');
   return `<div class="row" data-lang="${c}"><div class="lang"><b class="lc">${c}</b><span class="ln">${esc(LN[c].n)}</span></div><div class="cells">${inner}</div></div>`;
 }
 function titleHtml(m,qsim=0,hits=[]){
@@ -1990,7 +1992,8 @@ function render(){
   $('status').textContent=query?`「${query}」の近くにある語の塊: ${res.length} 件（文脈ごとに別の塊）`:`例の塊 ${res.length} 件 ── 見る言語: ${LN[view].n}`;
 }
 const hist=[];
-function go(q,push){ if(push&&q!==query){hist.push(query)} query=q;$('q').value=q;$('back').disabled=!hist.length;render(); }
+function go(q,push){ if(push&&q!==query){hist.push(query)} query=q;$('q').value=q;$('back').disabled=!hist.length;render();
+  if(push!==undefined){const t=$('status').getBoundingClientRect().top+scrollY-16;window.scrollTo({top:Math.max(0,t),behavior:'instant'})} }
 $('list').addEventListener('click',e=>{const w=e.target.closest('.word.link');if(w)go(w.dataset.w,true)});
 $('list').addEventListener('keydown',e=>{if(e.key==='Enter'){const w=e.target.closest('.word.link');if(w)go(w.dataset.w,true)}});
 $('back').onclick=()=>{if(hist.length)go(hist.pop(),false)};
