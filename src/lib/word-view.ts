@@ -75,13 +75,15 @@ export function senseTranslations(sense: Sense): CardTranslation[] {
 /**
  * 消した意味の id の置き場所（10章の 99.。3.8）。merged_into がある id は、まとめ先の意味の場所（into[まとめ先の id]）に、
  * 無い id（とまとめ先が senses に無い id）は意味の一覧の先頭（top）に置く。語ページはそこに空の <span id="s{id}"> を置き、
- * 古いリンク /word/{slug}#s{id} が JS を使わずにその場所へ飛ぶ。
+ * 古いリンク /word/{slug}#s{id} が JS を使わずにその場所へ飛ぶ。どの置き場所も id の昇順（retired の並びに頼らない）。
+ * 今の意味の id と同じ id の記録は飛ばす（同じ id="s{n}" が2つできないように。validate.py は止めるが、この関数は壊れない）。
  */
 export function retiredAnchors(word: Word): { top: number[]; into: Record<number, number[]> } {
   const ids = new Set(word.senses.map((s) => s.id));
   const top: number[] = [];
   const into: Record<number, number[]> = {};
-  for (const r of word.retired) {
+  for (const r of [...word.retired].sort((a, b) => a.id - b.id)) {
+    if (ids.has(r.id)) continue;
     if (r.merged_into !== undefined && ids.has(r.merged_into)) (into[r.merged_into] ??= []).push(r.id);
     else top.push(r.id);
   }

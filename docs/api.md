@@ -21,7 +21,7 @@ manifest（`src/generated/data-manifest.ts` の `INDEX_URL`）の索引を最初
 | `letterCounts(prefix)` | `{ letter, count }[]`。`prefix` の次の文字が a〜z のそれぞれである語の数（いつも26個、`letter` は `prefix` + 文字） |
 | `wordRange(prefix)` | `{ firstWord, lastWord, totalCount }`。`prefix` で始まる語の最初と最後の英語の表記と数 |
 | `wordAtOffset(prefix, offset)` | `prefix` で始まる語の `offset` 番目（0から）の英語の表記。範囲の外なら `""` |
-| `quizQuestions(langs, count)` | `QuizQuestion[]`。選んだ言語の代表の意味の、性が `m`・`f`・`n` の訳（複数形だけの名詞を除く）から `count` 個。各問に `slug`・`senseId`（語ページへのリンク用）と、言語の性の選択肢 `options`（`QUIZ_GENDERS`。`m`・`f`・`n` の順） |
+| `quizQuestions(langs, count)` | `QuizQuestion[]`。選んだ言語の代表の意味の、性がその言語の `QUIZ_GENDERS` に入る訳（`mf`・複数形だけの名詞、その言語で使えない性の壊れた訳を除く。正解はいつも選択肢にある）から `count` 個。各問に `slug`・`senseId`（語ページへのリンク用）と、言語の性の選択肢 `options`（`QUIZ_GENDERS`。`m`・`f`・`n` の順） |
 | `stats()` | `{ totalWords, totalTranslations, languageStats }`。語の数、性のある8言語の訳語の数、言語ごとの数 |
 
 `langs` は言語コードの配列（`ar`・`fr`・`de`・`hi`・`it`・`pt`・`ru`・`es`、検索では `ja`・`zh` も。検索のボタンの順は `SEARCH_LANGS`）。英語の表記はいつも検索する。並べ方と同じ語の当たりのまとめ方は data-model.md の 8.3。
@@ -60,7 +60,7 @@ type Card = {
 - `langsFromParam(param)`: 検索ページの URL の `lang`（`searchParams.get('lang')`）を言語の配列にする。`null`（`lang` が無い）なら `SEARCH_LANGS` の10言語全部、`""`（`lang=`）なら `[]`（英語の表記だけで検索する）。それ以外は `-` で区切り、`SEARCH_LANGS` に無い符号を捨てて `SEARCH_LANGS` の順に並べる（`fr-xx` → `["fr"]`、`de-fr` → `["fr", "de"]`、`zh-ja` → `["ja", "zh"]`）。`search.ts` も同じものを出す（画面は `search.ts` から import する）。
 - `searchUrl(query, langs)`: 検索ページの URL `/search?q=…&lang=…` を作る。`q` は前後の空白を除いて空でなければ書く。`lang` はいつも書き、`langs` が空なら `lang=`（`searchUrl("bank", [])` → `/search?q=bank&lang=`）。検索ボックス（`SearchBox.tsx`）と一覧のページ（`browse/page.tsx`）は検索ページの URL をこれだけで作る。`search.ts` も同じものを出す。
 - `wordHref(slug, id, rep)`: 語ページへのリンク先。`rep` が真なら `/word/{slug}`、偽なら `/word/{slug}#s{id}`。画面は語ページへのリンクをこれだけで作る。`search.ts` も同じものを出す。
-- `parseGenderCode(code)`: 索引の性の符号を `{ gender, pluralOnly }` にする（`m` → `{ gender: "m", pluralOnly: false }`、`f+pl` → `{ gender: "f", pluralOnly: true }`、`pl` → `{ gender: null, pluralOnly: true }`。`""` と知らない符号は `null`）。
+- `parseGenderCode(code)`: 索引の性の符号を `{ gender, pluralOnly }` にする（`m` → `{ gender: "m", pluralOnly: false }`、`f+pl` → `{ gender: "f", pluralOnly: true }`、`pl` → `{ gender: null, pluralOnly: true }`。`""` と知らない符号、文字列でない値は投げずに `null`）。
 - `QUIZ_GENDERS`: クイズの選択肢。fr・es・it・pt・ar・hi は `["m", "f"]`、de・ru は `["m", "f", "n"]`。
 - `rowTranslations(row, langs)`（訳語のある訳を `langs` の順に。`mf`・複数形も）・`toCard(row, langs, rep)`・`queryLower`・`CARD_LANGS`。
 
@@ -91,7 +91,7 @@ type Card = {
 | `senseForm(word, sense)` | 意味の英語の表記（`form`、無ければ `en`）がページの見出しと違えばその表記、同じなら `null` |
 | `showRepMark(word)` | ★代表の意味の印を出すか（意味が2つ以上） |
 | `senseTranslations(sense)` | 意味の訳（`CardTranslation[]`）を `WORD_LANGS`（`CARD_LANGS` と同じ順の8言語）の順に。`mf`・複数形も。ja・zh は入れない |
-| `retiredAnchors(word)` | `{ top, into }`。消した意味の id のうち、まとめ先の無いものは `top`（一覧の先頭）、あるものは `into[まとめ先の id]` |
+| `retiredAnchors(word)` | `{ top, into }`。消した意味の id のうち、まとめ先の無いものは `top`（一覧の先頭）、あるものは `into[まとめ先の id]`。どれも id の昇順。今の意味と同じ id の記録は飛ばす |
 | `hasLegacy(word)` | 意味の訳に `status: legacy` が1つでもあるか（ページに1行だけ注記を出す） |
 
 ## 静的なファイル

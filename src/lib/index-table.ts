@@ -62,6 +62,8 @@ export type Card = {
  * 性の符号（8.1。m・f・n・mf、後ろに +pl、性の無い複数形は pl）を性と「複数形だけ」に分ける。"" と知らない符号は null。
  */
 export function parseGenderCode(code: string): { gender: TranslationGender; pluralOnly: boolean } | null {
+  // 壊れた索引で文字列でない値（数・null・undefined）が来ても投げずに null（訳なしと同じ）
+  if (typeof code !== "string") return null;
   if (code === "pl") return { gender: null, pluralOnly: true };
   const pluralOnly = code.endsWith("+pl");
   const g = pluralOnly ? code.slice(0, -"+pl".length) : code;
@@ -384,7 +386,7 @@ export type QuizQuestion = {
 };
 
 /**
- * クイズ: langs の言語で性の符号が m・f・n の代表の意味から count 個（mf と複数形だけの名詞は問題にしない。3.4）。
+ * クイズ: langs の言語で性の符号がその言語の QUIZ_GENDERS に入る代表の意味から count 個（mf と複数形だけの名詞は問題にしない。3.4）。
  * 選択肢はその言語の QUIZ_GENDERS（m・f・n の順。乱数で並べない）。rand は [0, 1) の乱数（既定 Math.random。問題を選ぶのにだけ使う）。
  */
 export function quizTable(
@@ -407,8 +409,10 @@ export function quizTable(
     seen.add(lang);
     for (const i of table.repRows) {
       for (const t of rowTranslations(table.rows[i], [lang])) {
-        // mf と複数形だけの名詞は問題にしない（3.4）
-        if (t.pluralOnly || (t.gender !== "m" && t.gender !== "f" && t.gender !== "n")) continue;
+        // mf と複数形だけの名詞は問題にしない（3.4）。その言語の選択肢（QUIZ_GENDERS）に無い性（fr の n など、壊れた行）も
+        // 問題にしない（正解がいつも選択肢にあるように）
+        if (t.pluralOnly || t.gender === null || t.gender === "mf") continue;
+        if (!QUIZ_GENDERS[t.language].includes(t.gender)) continue;
         const row = table.rows[i];
         candidates.push({
           slug: row[COL_SLUG],
