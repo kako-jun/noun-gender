@@ -1,5 +1,5 @@
 // src/lib/word-view.ts（語ページ /word/{slug} の組み立ての部品。docs/data-model.md 10章の 95.〜101.）と src/utils/genderStyles.ts のテスト。
-// 期待値は PR 6 のテスト設計（D6〜D9・G4・G8〜G10）から手で書いた。語は例の語（data/schema/examples/）、helpers.ts の
+// 期待値は PR 6 のテスト設計（D6〜D9・G4・G6・G8〜G10）から手で書いた。語は例の語（data/schema/examples/）、helpers.ts の
 // fixtureSenseWords()（seal・model・date）、fixtureExtraWords() の pitch、このファイルの中で作る小さな語。
 // 関数の名前と返す形は実装に合わせた（senseHeading の見出しは heading、retiredAnchors の意味ごとの置き場所は into）。
 
@@ -9,6 +9,7 @@ import {
   WORD_LANGS,
   hasLegacy,
   headingOf,
+  labelFor,
   orderedSenses,
   repSense,
   retiredAnchors,
@@ -18,18 +19,22 @@ import {
   showRepMark,
   slugOf,
 } from "../../src/lib/word-view.ts";
+import { readFileSync } from "node:fs";
+import { dirname, join } from "node:path";
 import * as data from "../../src/lib/data.ts";
-import { CARD_LANGS, buildTable, rowTranslations } from "../../src/lib/index-table.ts";
+import { CARD_LANGS, buildTable, rowTranslations, toCard } from "../../src/lib/index-table.ts";
 import { COL_ID, COL_SLUG } from "../../src/lib/search-index.ts";
 import { getGenderStyle, getGenderSymbol } from "../../src/utils/genderStyles.ts";
 import type { Sense, Word } from "../../src/types/word.ts";
 import {
   EXAMPLE_NAMES,
+  ROOT,
   exampleWord,
   fixtureExtraWords,
   fixtureSenseIndex,
   fixtureSenseWords,
   sense,
+  stripComments,
   tr,
   word,
 } from "./helpers.ts";
@@ -138,6 +143,65 @@ describe("senseHeading（意味の見出し。D6・G10）", () => {
     for (const l of ["ja-JP", "JA", "", "zh-TW"]) assert.deepEqual(senseHeading(t2, l), { heading: TURKEY2_GLOSS, gloss: null }, l);
     assert.equal(senseHeading(t2, "ja").gloss, TURKEY2_GLOSS);
     assert.notEqual(senseHeading(t2, "ja").gloss, "西アジアと南東ヨーロッパにまたがる国");
+  });
+});
+
+describe("labelFor（見出し訳を選ぶ規則。D6・G6）", () => {
+  it("WV-04 UI がちょうど ja なら ja、ちょうど zh なら zh の見出し訳。ほかの UI と空の見出し訳は \"\"", () => {
+    assert.equal(labelFor("ja", "トルコ", "土耳其"), "トルコ");
+    assert.equal(labelFor("zh", "トルコ", "土耳其"), "土耳其");
+    for (const l of ["en", "fr", "ar", "de", "hi", "it", "pt", "ru", "es"]) assert.equal(labelFor(l, "トルコ", "土耳其"), "", l);
+    // 見出し訳が空
+    assert.equal(labelFor("ja", "", "瓷器"), "", "ja が空なら zh に代えない");
+    assert.equal(labelFor("zh", "印章", ""), "", "zh が空なら ja に代えない");
+    assert.equal(labelFor("ja", "印章", ""), "印章", "ja の UI は zh が空でも ja");
+    assert.equal(labelFor("zh", "", "瓷器"), "瓷器", "zh の UI は ja が空でも zh");
+    for (const l of ["ja", "zh", "en"]) assert.equal(labelFor(l, "", ""), "", l);
+    // 大文字・地域つき・空白つき・空の UI はどれも ja・zh でない（G10）
+    for (const l of ["ja-JP", "JA", "Ja", "jp", "zh-TW", "zh-CN", "zh-Hans", "ZH", " ja", "ja ", "", "ja_JP"]) {
+      assert.equal(labelFor(l, "トルコ", "土耳其"), "", JSON.stringify(l));
+    }
+  });
+
+  it("WV-04b カードと語ページの規則が同じ: fs() の31行と en・ja・zh ほかの UI で、カードの見出し訳は senseHeading() が見出し訳を使ったときの heading、使わなかったときは \"\"", () => {
+    const table = buildTable(fixtureSenseIndex());
+    assert.equal(table.rows.length, 31);
+    const bySlug = new Map<string, Word>();
+    for (const n of EXAMPLE_NAMES) bySlug.set(slugOf(W(exampleWord(n))), W(exampleWord(n)));
+    for (const x of [...fixtureExtraWords(), ...fixtureSenseWords()]) bySlug.set(slugOf(W(x)), W(x));
+    const used: Record<string, number> = { ja: 0, zh: 0 };
+    for (const r of table.rows) {
+      const x = bySlug.get(r[COL_SLUG]) as Word;
+      const sn = s(x, r[COL_ID]);
+      const card = toCard(r, CARD_LANGS, sn.id === x.rep);
+      for (const l of ["en", "ja", "zh", "fr", "ja-JP", "JA", "zh-TW"]) {
+        const h = senseHeading(sn, l);
+        const page = h.gloss === null ? "" : h.heading;
+        // カード（SearchResults.tsx）は labelFor(locale, card.ja, card.zh) を英語の見出しの下に出す
+        assert.equal(labelFor(l, card.ja, card.zh), page, `${r[COL_SLUG]}#${r[COL_ID]} ${l}`);
+        if (page !== "") used[l]++;
+      }
+    }
+    // 見出し訳を出す行が ja・zh のどちらにもある（比べる値が全部 "" で通ってしまわないように）
+    assert.ok(used.ja > 0 && used.zh > 0, JSON.stringify(used));
+  });
+
+  it("WV-04b SearchResults.tsx はカードの見出し訳を labelFor() で選び、自分で locale を ja・zh と比べない", () => {
+    const file = join(ROOT, "src", "components", "SearchResults.tsx");
+    const code = stripComments(readFileSync(file, "utf8"));
+    const target = join(ROOT, "src", "lib", "word-view");
+    const specs = [...code.matchAll(/\bimport\s+(?!type\b)\{([^}]*)\}\s*from\s*(['"])([^'"\n]+)\2/g)]
+      .filter((m) => /\blabelFor\b/.test(m[1]))
+      .map((m) => m[3]);
+    const resolves = (spec: string) => {
+      const base = spec.startsWith("@/") ? join(ROOT, "src", spec.slice(2)) : spec.startsWith(".") ? join(dirname(file), spec) : null;
+      return base !== null && base.replace(/\.tsx?$/, "") === target;
+    };
+    assert.ok(specs.some(resolves), `labelFor を word-view から import する（${JSON.stringify(specs)}）`);
+    assert.match(code, /\blabelFor\(\s*locale\s*,/, "labelFor(locale, …) を呼ぶ");
+    assert.ok(!/\blocale\s*[!=]==?\s*['"`](ja|zh)/.test(code), "locale === 'ja' のような比べ方が無い");
+    assert.ok(!/['"`](ja|zh)['"`]\s*[!=]==?\s*locale\b/.test(code), "'ja' === locale のような比べ方が無い");
+    assert.ok(!/\bcase\s+['"`](ja|zh)['"`]/.test(code), "switch の case 'ja' が無い");
   });
 });
 
