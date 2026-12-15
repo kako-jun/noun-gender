@@ -10,9 +10,6 @@ import type { CardTranslation, TranslationGender } from "./index-table.ts";
 /** 語ページの訳の言語の順（一覧のカードの CARD_LANGS・画面の SUPPORTED_LANGUAGES と同じ。ja・zh は見出しにだけ使う） */
 export const WORD_LANGS = ["ar", "fr", "de", "hi", "it", "pt", "ru", "es"] as const;
 
-/** 意味の見出しを見出し訳にする UI の言語 */
-const LABEL_LOCALES = ["ja", "zh"] as const;
-
 /** 代表の意味 */
 export function repSense(word: Word): Sense {
   const s = word.senses.find((x) => x.id === word.rep);
@@ -38,14 +35,22 @@ export function orderedSenses(word: Word): Sense[] {
 }
 
 /**
- * 意味の見出し（10章の 96.）。UI の言語が ja・zh で、その言語の見出し訳（tr.ja.word・tr.zh.word）があれば見出し訳を見出しにし、
+ * 見出し訳を選ぶ規則（10章の 96.）。UI の言語が ja なら ja、zh なら zh の見出し訳を返す。ほかの UI（"ja-JP"・"JA" も）、
+ * または見出し訳が空なら ""。検索・一覧のカードの見出し訳（SearchResults）と語ページの意味の見出し（senseHeading()）の両方がこれを使う。
+ */
+export function labelFor(locale: string, ja: string, zh: string): string {
+  if (locale === "ja") return ja;
+  if (locale === "zh") return zh;
+  return "";
+}
+
+/**
+ * 意味の見出し（10章の 96.）。labelFor() で見出し訳（tr.ja.word・tr.zh.word）が選べれば見出し訳を見出しにし、
  * gloss に gloss_en を返す。無ければ gloss_en を見出しにし、gloss は null（同じ文を2回出さない）。
  */
 export function senseHeading(sense: Sense, locale: string): { heading: string; gloss: string | null } {
-  if ((LABEL_LOCALES as readonly string[]).includes(locale)) {
-    const label = sense.tr[locale as (typeof LABEL_LOCALES)[number]]?.word;
-    if (label) return { heading: label, gloss: sense.gloss_en };
-  }
+  const label = labelFor(locale, sense.tr.ja?.word ?? "", sense.tr.zh?.word ?? "");
+  if (label) return { heading: label, gloss: sense.gloss_en };
   return { heading: sense.gloss_en, gloss: null };
 }
 

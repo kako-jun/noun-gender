@@ -4,6 +4,7 @@ import React from 'react';
 import Link from 'next/link';
 import type { Card } from '@/types';
 import { wordHref } from '@/lib/search';
+import { labelFor } from '@/lib/word-view';
 import { AudioButton } from './AudioButton';
 import { TranslationCard } from './TranslationCard';
 import { useTranslations } from '@/hooks/useTranslations';
@@ -95,8 +96,8 @@ export const SearchResults = React.memo(function SearchResults({
       )}
       
       {results.map((result, index) => {
-        // UI の言語が ja・zh で行に見出し訳があれば、英語の見出しの下に出す（docs/data-model.md 10章の 96.）
-        const label = locale === 'ja' ? result.ja : locale === 'zh' ? result.zh : '';
+        // UI の言語が ja・zh で行に見出し訳があれば、英語の見出しの下に出す（語ページの意味の見出しと同じ規則 labelFor()。docs/data-model.md 10章の 96.）
+        const label = labelFor(locale, result.ja, result.zh);
         return (
         <div 
           key={`${result.slug}#${result.id}`} 

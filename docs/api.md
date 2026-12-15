@@ -87,7 +87,8 @@ type Card = {
 | `headingOf(word)` | 見出し（代表の意味の `form`、無ければ `en`） |
 | `slugOf(word)` | slug（`en` の空白を `_` にしたもの） |
 | `orderedSenses(word)` | 出す意味の並び（代表の意味が先、残りは id の昇順）。語ページの番号はこの順 |
-| `senseHeading(sense, locale)` | `{ heading, gloss }`。UI の言語が ja・zh で見出し訳があれば見出し訳と `gloss_en`、無ければ `gloss_en` と `null` |
+| `labelFor(locale, ja, zh)` | 見出し訳を選ぶ規則。UI の言語が `ja` なら `ja`、`zh` なら `zh`、ほか（`ja-JP`・`JA` も）は `""`。検索・一覧のカードの見出し訳と `senseHeading()` の両方が使う |
+| `senseHeading(sense, locale)` | `{ heading, gloss }`。`labelFor()` で見出し訳（`tr.ja.word`・`tr.zh.word`）が選べれば見出し訳と `gloss_en`、無ければ `gloss_en` と `null` |
 | `senseForm(word, sense)` | 意味の英語の表記（`form`、無ければ `en`）がページの見出しと違えばその表記、同じなら `null` |
 | `showRepMark(word)` | ★代表の意味の印を出すか（意味が2つ以上） |
 | `senseTranslations(sense)` | 意味の訳（`CardTranslation[]`）を `WORD_LANGS`（`CARD_LANGS` と同じ順の8言語）の順に。`mf`・複数形も。ja・zh は入れない |
