@@ -2,32 +2,35 @@
   "id": "m089",
   "art": "m089.webp",
   "domain": "animal",
-  "broader": null,
+  "broader": {
+    "ja": "動物",
+    "en": "animal"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "人に飼われ、番や狩り、愛玩などのために古くから人のそばで暮らしてきた、吠える四足の家畜動物。",
+    "en": "A domesticated four-legged animal kept by people as a pet or for guarding and hunting, known for barking.",
+    "zh": "被人饲养、会吠叫的四足家养动物，用来看家、打猎或作伴。",
+    "fr": "Animal domestique à quatre pattes qui aboie, élevé par l'homme pour la compagnie, la garde ou la chasse.",
+    "de": "Ein vierbeiniges Haustier, das bellt und vom Menschen zur Gesellschaft, zum Bewachen oder zur Jagd gehalten wird.",
+    "es": "Animal doméstico de cuatro patas que ladra y que las personas crían para compañía, guardia o caza.",
+    "it": "Animale domestico a quattro zampe che abbaia, allevato dall'uomo per compagnia, guardia o caccia.",
+    "pt": "Animal doméstico de quatro patas que late e que as pessoas criam para companhia, guarda ou caça.",
+    "ru": "Домашнее четвероногое животное, которое лает и которое люди держат для компании, охраны или охоты.",
+    "ar": "حيوان أليف رباعي القوائم ينبح، يربّيه الناس للأنس أو الحراسة أو الصيد.",
+    "hi": "चार पैरों वाला पालतू जानवर जो भौंकता है और जिसे लोग साथ, रखवाली या शिकार के लिए पालते हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "毎朝、**犬**を連れて公園を散歩している。",
+    "en": "Our **dog** barks whenever someone knocks on the door.",
+    "zh": "邻居家的**狗**每天晚上都会叫。",
+    "fr": "Mon **chien** m'attend toujours devant la porte.",
+    "de": "Unser **Hund** liegt gern in der Sonne.",
+    "es": "Mi **perro** me espera todas las tardes en la puerta.",
+    "it": "Il mio **cane** mi accompagna ogni mattina al parco.",
+    "pt": "O meu **cachorro** adora brincar no quintal.",
+    "ru": "Наша **собака** радуется каждый раз, когда мы возвращаемся домой.",
+    "ar": "يحب **كلب** جاري أن يركض في الحديقة كل صباح.",
+    "hi": "हमारा **कुत्ता** हर शाम दरवाज़े पर मेरा इंतज़ार करता है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "dog",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "dogs",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:dog#1"
       }
     ],
@@ -62,67 +73,109 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "chien",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "chiens",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:dog#1"
       }
     ],
     "de": [
       {
         "word": "Hund",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Hunde",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:dog#1"
       }
     ],
     "es": [
       {
         "word": "perro",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "perros",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:dog#1"
       }
     ],
     "it": [
       {
         "word": "cane",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cani",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:dog#1"
       }
     ],
     "pt": [
       {
-        "word": "cão",
-        "article": null,
+        "word": "cachorro",
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cachorros",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "cão",
+        "article": "o",
+        "gender": "m",
+        "plural": "cães",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:dog#1"
       }
     ],
@@ -131,22 +184,47 @@
         "word": "собака",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "собаки",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:dog#1"
+      },
+      {
+        "word": "пёс",
+        "article": null,
+        "gender": "m",
+        "plural": "псы",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "كلب",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "كلاب",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:dog#1"
       }
     ],
@@ -155,10 +233,15 @@
         "word": "कुत्ता",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "कुत्ते",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:dog#1"
       }
     ]

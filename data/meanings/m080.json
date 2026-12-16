@@ -2,32 +2,35 @@
   "id": "m080",
   "art": "m080.webp",
   "domain": "object",
-  "broader": null,
+  "broader": {
+    "ja": "家具",
+    "en": "furniture"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "一人が座るための、背もたれのある脚つきの家具。",
+    "en": "A piece of furniture with a back and legs, made for one person to sit on.",
+    "zh": "供一个人坐的、有靠背和腿的家具。",
+    "fr": "Meuble à pieds et à dossier sur lequel une seule personne s'assoit.",
+    "de": "Ein Möbelstück mit Lehne und Beinen, auf dem eine Person sitzt.",
+    "es": "Mueble con respaldo y patas en el que se sienta una sola persona.",
+    "it": "Mobile con schienale e gambe su cui siede una sola persona.",
+    "pt": "Móvel com encosto e pernas no qual se senta uma só pessoa.",
+    "ru": "Мебель на ножках со спинкой, на которой сидит один человек.",
+    "ar": "قطعة أثاث ذات ظهر وأرجل يجلس عليها شخص واحد.",
+    "hi": "पीठ और पायों वाला फ़र्नीचर, जिस पर एक व्यक्ति बैठता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "疲れたので、窓のそばの**椅子**に腰を下ろした。",
+    "en": "She pulled out a **chair** and sat down at the table.",
+    "zh": "请你坐在那把**椅子**上等一会儿。",
+    "fr": "Il a approché une **chaise** de la table pour s'asseoir.",
+    "de": "Kannst du mir bitte einen **Stuhl** bringen?",
+    "es": "Acerqué una **silla** a la ventana para leer.",
+    "it": "Ha spostato la **sedia** per far passare il vecchio signore.",
+    "pt": "Puxei uma **cadeira** e sentei perto da janela.",
+    "ru": "Он придвинул **стул** к столу и сел ужинать.",
+    "ar": "هذا **كرسي** قديم تحت الطاولة.",
+    "hi": "उसने मेज़ के पास **कुर्सी** खींची और बैठ गया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,11 +54,29 @@
         "word": "chair",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "chairs",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:chair#1"
+      },
+      {
+        "word": "armchair",
+        "article": null,
+        "gender": "—",
+        "plural": "armchairs",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,67 +87,156 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "chaise",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "chaises",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:chair#1"
+      },
+      {
+        "word": "fauteuil",
+        "article": "le",
+        "gender": "m",
+        "plural": "fauteuils",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Stuhl",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Stühle",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:chair#1"
+      },
+      {
+        "word": "Sessel",
+        "article": "der",
+        "gender": "m",
+        "plural": "Sessel",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "es": [
       {
         "word": "silla",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "sillas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:chair#1"
+      },
+      {
+        "word": "sillón",
+        "article": "el",
+        "gender": "m",
+        "plural": "sillones",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "it": [
       {
         "word": "sedia",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "sedie",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:chair#1"
+      },
+      {
+        "word": "poltrona",
+        "article": "la",
+        "gender": "f",
+        "plural": "poltrone",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "cadeira",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cadeiras",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:chair#1"
       }
     ],
@@ -131,22 +245,47 @@
         "word": "стул",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "стулья",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:chair#1"
+      },
+      {
+        "word": "кресло",
+        "article": null,
+        "gender": "n",
+        "plural": "кресла",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "كرسي",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "كراسي",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:chair#1"
       }
     ],
@@ -155,10 +294,15 @@
         "word": "कुर्सी",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "कुर्सियाँ",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:chair#1"
       }
     ]

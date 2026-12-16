@@ -2,35 +2,52 @@
   "id": "m078",
   "art": "m078.webp",
   "domain": "object",
-  "broader": null,
+  "broader": {
+    "ja": "刃物",
+    "en": "cutting tool"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "食べ物を切るために使う、柄のついた道具。",
+    "en": "A handheld tool with a sharp blade and a handle, used to cut food.",
+    "zh": "带柄的锋利工具，用来切食物。",
+    "fr": "Ustensile à manche muni d'une lame tranchante, servant à couper les aliments.",
+    "de": "Ein Werkzeug mit Griff und scharfer Klinge zum Schneiden von Essen.",
+    "es": "Utensilio con mango y hoja afilada que sirve para cortar alimentos.",
+    "it": "Utensile con manico e lama affilata, usato per tagliare i cibi.",
+    "pt": "Utensílio com cabo e lâmina afiada, usado para cortar alimentos.",
+    "ru": "Инструмент с ручкой и острым лезвием для нарезки еды.",
+    "ar": "أداة ذات مقبض وشفرة حادة تُستخدم لقطع الطعام.",
+    "hi": "हत्थे और तेज़ धार वाला औज़ार, जिससे खाने की चीज़ें काटी जाती हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "祖父は毎朝、よく研いだ**包丁**で野菜を刻んでいた。",
+    "en": "Be careful, that **knife** is very sharp.",
+    "zh": "他用**菜刀**把肉切成了薄片。",
+    "fr": "Passe-moi le **couteau**, je vais couper le pain.",
+    "de": "Ich brauche ein scharfes **Messer**, um die Tomaten zu schneiden.",
+    "es": "Con este **cuchillo** se corta la carne muy fácilmente.",
+    "it": "Mi passi il **coltello**? Devo tagliare il pane.",
+    "pt": "Ela cortou a cebola com uma **faca** bem afiada.",
+    "ru": "Осторожно, этот **нож** очень острый.",
+    "ar": "قطعتُ الخبز بواسطة **سكين** حادة.",
+    "hi": "उसने तेज़ **चाकू** से सब्ज़ियाँ काट दीं।"
   },
   "words": {
     "ja": [
+      {
+        "word": "包丁",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
       {
         "word": "ナイフ",
         "article": null,
@@ -38,7 +55,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,82 +68,127 @@
         "word": "knife",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "knives",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:knife#1"
       }
     ],
     "zh": [
+      {
+        "word": "菜刀",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
       {
         "word": "刀",
         "article": null,
         "gender": "—",
         "plural": null,
         "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "couteau",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "couteaux",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:knife#1"
       }
     ],
     "de": [
       {
         "word": "Messer",
-        "article": null,
+        "article": "das",
         "gender": "n",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Messer",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:knife#1"
       }
     ],
     "es": [
       {
         "word": "cuchillo",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cuchillos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:knife#1"
       }
     ],
     "it": [
       {
         "word": "coltello",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "coltelli",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:knife#1"
       }
     ],
     "pt": [
       {
         "word": "faca",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "facas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:knife#1"
       }
     ],
@@ -131,22 +197,32 @@
         "word": "нож",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "ножи",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:knife#1"
       }
     ],
     "ar": [
       {
         "word": "سكين",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "سكاكين",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:knife#1"
       }
     ],
@@ -155,10 +231,15 @@
         "word": "चाकू",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "चाकू",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:knife#1"
       }
     ]

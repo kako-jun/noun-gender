@@ -2,32 +2,35 @@
   "id": "m081",
   "art": "m081.webp",
   "domain": "object",
-  "broader": null,
+  "broader": {
+    "ja": "建具",
+    "en": "building fixture"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "部屋や建物の出入口を開けたり閉じたりするための、動く板状の仕切り。",
+    "en": "A hinged or sliding panel that is opened and closed to enter or leave a room or building.",
+    "zh": "装在房间或建筑出入口、可以开关的板状构件。",
+    "fr": "Panneau mobile qui s'ouvre et se ferme pour entrer dans une pièce ou un bâtiment ou en sortir.",
+    "de": "Eine bewegliche Platte, die man öffnet und schließt, um einen Raum oder ein Gebäude zu betreten oder zu verlassen.",
+    "es": "Panel móvil que se abre y se cierra para entrar a una habitación o a un edificio o salir de ellos.",
+    "it": "Pannello mobile che si apre e si chiude per entrare in una stanza o in un edificio o per uscirne.",
+    "pt": "Painel móvel que se abre e se fecha para entrar em um cômodo ou prédio ou sair dele.",
+    "ru": "Подвижная створка, которую открывают и закрывают, чтобы войти в комнату или здание или выйти из них.",
+    "ar": "لوح متحرك يُفتح ويُغلق للدخول إلى الغرفة أو المبنى والخروج منه.",
+    "hi": "कमरे या इमारत के प्रवेश-निकास पर लगा वह चलने वाला पट, जिसे खोला और बंद किया जाता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "部屋に入るとき、静かに**ドア**を閉めた。",
+    "en": "Please close the **door** quietly when you leave.",
+    "zh": "他轻轻推开**门**走了进来。",
+    "fr": "Elle a fermé la **porte** à clé avant de partir.",
+    "de": "Bitte schließ die **Tür**, es zieht.",
+    "es": "Alguien llamó a la **puerta** a medianoche.",
+    "it": "Ho dimenticato di chiudere la **porta** di casa.",
+    "pt": "Ele bateu a **porta** com força e saiu.",
+    "ru": "Он тихо закрыл за собой **дверь**.",
+    "ar": "أغلقتُ **باب** الغرفة قبل أن أنام.",
+    "hi": "उसने धीरे से **दरवाज़ा** खोला और अंदर आ गया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "扉",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "door",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "doors",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:door#1"
       }
     ],
@@ -62,67 +87,95 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "porte",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "portes",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:door#1"
       }
     ],
     "de": [
       {
         "word": "Tür",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Türen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:door#1"
       }
     ],
     "es": [
       {
         "word": "puerta",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "puertas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:door#1"
       }
     ],
     "it": [
       {
         "word": "porta",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "porte",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:door#1"
       }
     ],
     "pt": [
       {
         "word": "porta",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "portas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:door#1"
       }
     ],
@@ -131,22 +184,32 @@
         "word": "дверь",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "двери",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:door#1"
       }
     ],
     "ar": [
       {
         "word": "باب",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "أبواب",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:door#1"
       }
     ],
@@ -155,10 +218,15 @@
         "word": "दरवाज़ा",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "दरवाज़े",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:door#1"
       }
     ]

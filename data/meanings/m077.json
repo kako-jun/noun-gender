@@ -2,32 +2,35 @@
   "id": "m077",
   "art": "m077.webp",
   "domain": "place",
-  "broader": null,
+  "broader": {
+    "ja": "土地",
+    "en": "piece of land"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "家のそばにあり、草花や野菜などを育てる土地。",
+    "en": "A piece of land next to a house where flowers, plants or vegetables are grown.",
+    "zh": "房屋旁边种植花草或蔬菜的一块地。",
+    "fr": "Terrain près d'une maison où l'on cultive des fleurs, des plantes ou des légumes.",
+    "de": "Ein Stück Land neben dem Haus, auf dem Blumen, Pflanzen oder Gemüse wachsen.",
+    "es": "Terreno junto a una casa donde se cultivan flores, plantas u hortalizas.",
+    "it": "Terreno accanto a una casa dove si coltivano fiori, piante od ortaggi.",
+    "pt": "Terreno ao lado de uma casa onde se cultivam flores, plantas ou legumes.",
+    "ru": "Участок земли возле дома, где выращивают цветы, растения или овощи.",
+    "ar": "قطعة أرض بجانب البيت تُزرع فيها الأزهار والنباتات أو الخضروات.",
+    "hi": "घर के पास की ज़मीन का वह हिस्सा जहाँ फूल, पौधे या सब्ज़ियाँ उगाई जाती हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "祖母は毎朝、**庭**の花に水をやる。",
+    "en": "We eat lunch in the **garden** when the weather is nice.",
+    "zh": "奶奶在**花园**里种了很多月季。",
+    "fr": "Les enfants jouent dans le **jardin** après l'école.",
+    "de": "Im **Garten** blühen schon die ersten Tulpen.",
+    "es": "Hay un manzano en el **jardín** de mi casa.",
+    "it": "Sul retro della casa c'è un grande **giardino**.",
+    "pt": "Plantamos roseiras no **jardim** da casa nova.",
+    "ru": "За домом у нас небольшой **сад**.",
+    "ar": "زرعنا الورد في **حديقة** البيت.",
+    "hi": "दादी रोज़ सुबह **बगीचा** सींचती हैं।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "庭園",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "garden",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "gardens",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:garden#1"
       }
     ],
@@ -62,68 +87,155 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "庭院",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "jardin",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "jardins",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:garden#1"
       }
     ],
     "de": [
       {
         "word": "Garten",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Gärten",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:garden#1"
       }
     ],
     "es": [
       {
         "word": "jardín",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "jardines",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:garden#1"
+      },
+      {
+        "word": "huerto",
+        "article": "el",
+        "gender": "m",
+        "plural": "huertos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "it": [
       {
         "word": "giardino",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "giardini",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:garden#1"
+      },
+      {
+        "word": "orto",
+        "article": "l'",
+        "gender": "m",
+        "plural": "orti",
+        "pluralArticle": "gli",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "jardim",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "jardins",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:garden#1"
+      },
+      {
+        "word": "horta",
+        "article": "a",
+        "gender": "f",
+        "plural": "hortas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "ru": [
@@ -131,22 +243,32 @@
         "word": "сад",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "сады",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:garden#1"
       }
     ],
     "ar": [
       {
         "word": "حديقة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "حدائق",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:garden#1"
       }
     ],
@@ -155,11 +277,31 @@
         "word": "बगीचा",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "बगीचे",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:garden#1"
+      },
+      {
+        "word": "बाग़",
+        "article": null,
+        "gender": "m",
+        "plural": "बाग़",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },
