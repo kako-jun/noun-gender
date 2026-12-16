@@ -2,32 +2,35 @@
   "id": "m061",
   "art": "m061.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "植物",
+    "en": "plant"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "太い幹から枝が伸び、葉をつけて地面に立つ大きな植物。",
+    "en": "A tall plant with a woody trunk, branches and leaves.",
+    "zh": "有粗壮树干、枝条和叶子、直立生长的高大植物。",
+    "fr": "Grande plante dont le tronc ligneux porte des branches et des feuilles.",
+    "de": "Eine hohe Pflanze mit holzigem Stamm, Ästen und Blättern.",
+    "es": "Planta alta de tronco leñoso, con ramas y hojas.",
+    "it": "Pianta alta con un fusto legnoso, rami e foglie.",
+    "pt": "Planta alta de tronco lenhoso, com galhos e folhas.",
+    "ru": "Высокое растение с твёрдым стволом, ветвями и листьями.",
+    "ar": "نبات طويل له جذع خشبي وأغصان وأوراق.",
+    "hi": "तना, शाखाओं और पत्तियों वाला ऊँचा पौधा।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "庭の**木**の枝に小鳥がとまっていた。",
+    "en": "A bird sat on a branch of the **tree**.",
+    "zh": "小鸟停在院子里那棵**树**的枝头。",
+    "fr": "Un oiseau s'est posé sur une branche de l'**arbre**.",
+    "de": "Der **Baum** im Garten ist schon über hundert Jahre alt.",
+    "es": "Un pájaro se posó en una rama del **árbol**.",
+    "it": "Un uccellino si è posato su un ramo dell'**albero**.",
+    "pt": "Um passarinho pousou no galho da **árvore**.",
+    "ru": "Во дворе растёт очень старое **дерево**.",
+    "ar": "حطّ عصفور على غصن **شجرة** في الحديقة.",
+    "hi": "चिड़िया **पेड़** की डाल पर बैठी थी।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "tree",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "trees",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:tree#1"
       }
     ],
@@ -62,67 +73,95 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "arbre",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "arbres",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:tree#1"
       }
     ],
     "de": [
       {
         "word": "Baum",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Bäume",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:tree#1"
       }
     ],
     "es": [
       {
         "word": "árbol",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "árboles",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:tree#1"
       }
     ],
     "it": [
       {
         "word": "albero",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "alberi",
+        "pluralArticle": "gli",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:tree#1"
       }
     ],
     "pt": [
       {
         "word": "árvore",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "árvores",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:tree#1"
       }
     ],
@@ -131,34 +170,78 @@
         "word": "дерево",
         "article": null,
         "gender": "n",
-        "plural": null,
+        "plural": "деревья",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:tree#1"
       }
     ],
     "ar": [
       {
         "word": "شجرة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
+        "plural": "أشجار",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:tree#1"
+      },
+      {
+        "word": "شجر",
+        "article": "ال",
+        "gender": "m",
         "plural": null,
         "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
-        "source": "old-data:tree#1"
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
       {
+        "word": "पेड़",
+        "article": null,
+        "gender": "m",
+        "plural": "पेड़",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
         "word": "वृक्ष",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "वृक्ष",
         "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:tree#1"
       }
     ]
