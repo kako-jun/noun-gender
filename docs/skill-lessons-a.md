@@ -23,3 +23,10 @@ noun-gender-add-meaning スキルへの追記候補。書式: 手順番号／何
 - 手順3／finalize の CHECK 行は多くが「kaikki が複数項目（別の品詞・別の性）を返して曖昧だが claude と codex が一致」で、checked:true にできる。CHECK＝要確認ではない。「採用≠claude/codex 多数派」の行だけが本当の要確認。→ 手順の説明に書く。
 - 手順3／採用した性が3根拠の一致と食い違った語を patch の sonnet が出した（区切り3: ru врач を mf、it studente を mf と書いたが kaikki・claude・codex は全て m）。finalize は採用値に合う根拠しか evidence に入れないので、**CHECK 行で採用値と3者が違う行は data の gender を直してから --write を再実行**する。手順に明記すべき。
 - 手順5／挿絵は題材を TSV にして xargs -P で回すと楽。m025（句点）のような抽象記号は「大きな黒い丸＋手書きの波線」で通った。題材に「no people」を書けば人は出ない。
+
+## 区切り3（m034〜m042）の実績・気づき
+- 手順5／**挿絵の PNG が壊れて出ることがある**（m034 blood）。1回目は題材「血のしずくと包帯」で出力の安全検査が拒否→codex が自力で「非グラフィックなインク滴」に変えて保存し exit=0 になったが、PNG の caBX チャンクが壊れていて Pillow が開けない（postprocess が UnidentifiedImageError で全体停止）。**偽造・修復はせず、題材を変えて1回だけ再生成**（輸血バッグ＋試験管＋しずく）→成功。直すべき: postprocess.py を1枚の失敗で止めず、壊れた入力は名前を出してスキップする／gen_art.sh の後に Pillow で開けるか確認して status に書く。
+- 手順5／`cp raw/ID.png` が codex の書き込み完了前に走ると途中のファイルをコピーする（status.txt に exit=0 が出ても m034 は raw/ に無かった）。gen_art.sh の cp は codex 終了後なので通常は問題ないが、m034 は codex 内部で保存が遅れた。→ 画像は `gen/ID/raw/ID.png` を正とし、postprocess 前に raw/ をそこから取り直す。
+- 手順3／2社割れ 0件（区切り3）。ただし**採用した性が3根拠と違う語が3つ**（m040 ru врач・m041 fr professeur・m042 it studente を patch が mf にしていた）→ data を m に直して finalize を再実行。fr médecin は kaikki が曖昧（f,m）で claude m・codex mf と割れたため fr.wiktionary で「masculin et féminin identiques」を確認し mf、evidence に kaikki を足した。
+- 手順4／人を表す語の tier が多数 near（お母さん・mom・妈妈・maman・mamma は口語、友人は文語、student 系は高等教育偏り）。patch の sonnet は口語・文語・範囲違いを same にしがち。patch_rules.md に具体例つきで入れるべき。
+- 手順3／所要: patch 9並列 約1分、kaikki 82語 約2分、codex 82語 約80秒（失敗0）、レビュー 2並列 約45秒、挿絵は 3並列で 約3〜4分/枚（m034 は再生成で約5分）。
