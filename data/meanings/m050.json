@@ -2,32 +2,35 @@
   "id": "m050",
   "art": "m050.webp",
   "domain": "food",
-  "broader": null,
+  "broader": {
+    "ja": "飲み物",
+    "en": "drink"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "のどが渇いたときに飲む、色も味もにおいもない透明な液体。",
+    "en": "The clear, colourless, tasteless liquid that people drink when thirsty.",
+    "zh": "口渴时喝的、无色无味的透明液体。",
+    "fr": "Liquide transparent, sans couleur ni goût, que l'on boit quand on a soif.",
+    "de": "Die klare, farb- und geschmacklose Flüssigkeit, die man trinkt, wenn man Durst hat.",
+    "es": "Líquido transparente, sin color ni sabor, que se bebe cuando se tiene sed.",
+    "it": "Liquido trasparente, senza colore né sapore, che si beve quando si ha sete.",
+    "pt": "Líquido transparente, sem cor nem sabor, que se bebe quando se tem sede.",
+    "ru": "Прозрачная жидкость без цвета и вкуса, которую пьют, когда хочется пить.",
+    "ar": "سائل شفاف عديم اللون والطعم يشربه الناس عندما يعطشون.",
+    "hi": "वह साफ़, रंगहीन और स्वादहीन तरल जिसे प्यास लगने पर पिया जाता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "走ったあとで、冷たい**水**を一気に飲んだ。",
+    "en": "She poured a glass of cold **water** and drank it in one go.",
+    "zh": "跑完步以后，我喝了一大杯冷**水**。",
+    "fr": "Après la course, il a bu un grand verre d'**eau** fraîche.",
+    "de": "Nach dem Laufen trank er ein großes Glas kaltes **Wasser**.",
+    "es": "Después de correr, bebió un vaso de **agua** fría.",
+    "it": "Dopo la corsa ho bevuto un bicchiere di **acqua** fresca.",
+    "pt": "Depois da corrida, ele bebeu um copo de **água** gelada.",
+    "ru": "Холодная **вода** лучше всего утоляет жажду после бега.",
+    "ar": "بعد الركض شربتُ كأسًا من **ماء** بارد.",
+    "hi": "दौड़ने के बाद मैंने एक गिलास ठंडा **पानी** पिया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -50,7 +57,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:water#1"
       }
     ],
@@ -62,67 +73,95 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "eau",
-        "article": null,
+        "article": "l'",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:water#1"
       }
     ],
     "de": [
       {
         "word": "Wasser",
-        "article": null,
+        "article": "das",
         "gender": "n",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:water#1"
       }
     ],
     "es": [
       {
         "word": "agua",
-        "article": null,
+        "article": "el",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:water#1"
       }
     ],
     "it": [
       {
         "word": "acqua",
-        "article": null,
+        "article": "l'",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:water#1"
       }
     ],
     "pt": [
       {
         "word": "água",
-        "article": null,
+        "article": "a",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:water#1"
       }
     ],
@@ -134,19 +173,29 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:water#1"
       }
     ],
     "ar": [
       {
         "word": "ماء",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:water#1"
       }
     ],
@@ -158,7 +207,12 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:water#1"
       }
     ]
