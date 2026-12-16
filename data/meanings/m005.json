@@ -1,0 +1,167 @@
+{
+  "id": "m005",
+  "art": "m005.webp",
+  "domain": "time",
+  "broader": null,
+  "gloss": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "example": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "春",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "spring",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:spring#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "春天",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "printemps",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:spring#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Feder",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:spring#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "manantial",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:spring#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "primavera",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:spring#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "primavera",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:spring#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "родник",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:spring#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ينبوع",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:spring#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "वसंत",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:spring#1"
+      }
+    ]
+  },
+  "source": "spring#1"
+}

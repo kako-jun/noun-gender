@@ -1,0 +1,167 @@
+{
+  "id": "m061",
+  "art": "m061.webp",
+  "domain": "nature",
+  "broader": null,
+  "gloss": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "example": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "木",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "tree",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:tree#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "树",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "arbre",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:tree#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Baum",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:tree#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "árbol",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:tree#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "albero",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:tree#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "árvore",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:tree#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "дерево",
+        "article": null,
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:tree#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "شجرة",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:tree#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "वृक्ष",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:tree#1"
+      }
+    ]
+  },
+  "source": "tree#1"
+}

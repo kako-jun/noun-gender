@@ -1,0 +1,167 @@
+{
+  "id": "m096",
+  "art": "m096.webp",
+  "domain": "emotion",
+  "broader": null,
+  "gloss": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "example": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "希望",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "hope",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:hope#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "希望",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "espoir",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:hope#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Hoffnung",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:hope#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "esperanza",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:hope#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "speranza",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:hope#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "esperança",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:hope#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "надежда",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:hope#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "أمل",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:hope#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "आशा",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:hope#1"
+      }
+    ]
+  },
+  "source": "hope#1"
+}

@@ -1,0 +1,167 @@
+{
+  "id": "m024",
+  "art": "m024.webp",
+  "domain": "time",
+  "broader": null,
+  "gloss": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "example": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "期間",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "period",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:period#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "时期",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "période",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:period#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Zeitraum",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:period#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "período",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:period#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "periodo",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:period#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "período",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:period#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "период",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:period#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "فترة",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:period#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "अवधि",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:period#1"
+      }
+    ]
+  },
+  "source": "period#1"
+}

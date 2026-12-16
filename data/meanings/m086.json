@@ -1,0 +1,167 @@
+{
+  "id": "m086",
+  "art": "m086.webp",
+  "domain": "object",
+  "broader": null,
+  "gloss": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "example": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "自動車",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "car",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:car#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "汽车",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "voiture",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:car#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Auto",
+        "article": null,
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:car#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "coche",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:car#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "automobile",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:car#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "carro",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:car#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "автомобиль",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:car#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "سيارة",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:car#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "कार",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:car#1"
+      }
+    ]
+  },
+  "source": "car#1"
+}

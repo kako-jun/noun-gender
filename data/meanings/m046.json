@@ -1,0 +1,167 @@
+{
+  "id": "m046",
+  "art": "m046.webp",
+  "domain": "person",
+  "broader": null,
+  "gloss": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "example": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "日本人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "Japanese",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:japanese#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "日本人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "japonais",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Japaner",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "japonés",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "giapponese",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "japonês",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "японец",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ياباني",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "जापानी",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:japanese#1"
+      }
+    ]
+  },
+  "source": "japanese#1"
+}

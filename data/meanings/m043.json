@@ -1,0 +1,167 @@
+{
+  "id": "m043",
+  "art": "m043.webp",
+  "domain": "person",
+  "broader": null,
+  "gloss": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "example": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "隣人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "neighbor",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:neighbor#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "邻居",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "voisin",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:neighbor#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Nachbar",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:neighbor#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "vecino",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:neighbor#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "vicino",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:neighbor#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "vizinho",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:neighbor#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "сосед",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:neighbor#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "جار",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:neighbor#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "पड़ोसी",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:neighbor#1"
+      }
+    ]
+  },
+  "source": "neighbor#1"
+}

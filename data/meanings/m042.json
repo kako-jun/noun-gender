@@ -1,0 +1,167 @@
+{
+  "id": "m042",
+  "art": "m042.webp",
+  "domain": "person",
+  "broader": null,
+  "gloss": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "example": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "学生",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "student",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:student#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "学生",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "étudiant",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Student",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "estudiante",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "studente",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "estudante",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "студент",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "طالب",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "छात्र",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:student#1"
+      }
+    ]
+  },
+  "source": "student#1"
+}

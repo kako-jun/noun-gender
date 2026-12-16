@@ -1,0 +1,167 @@
+{
+  "id": "m038",
+  "art": "m038.webp",
+  "domain": "person",
+  "broader": null,
+  "gloss": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "example": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "友人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "friend",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:friend#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "朋友",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "ami",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:friend#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Freund",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:friend#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "amigo",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:friend#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "amico",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:friend#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "amigo",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:friend#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "друг",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:friend#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "صديق",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:friend#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "दोस्त",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:friend#1"
+      }
+    ]
+  },
+  "source": "friend#1"
+}

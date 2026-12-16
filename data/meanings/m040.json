@@ -1,0 +1,167 @@
+{
+  "id": "m040",
+  "art": "m040.webp",
+  "domain": "person",
+  "broader": null,
+  "gloss": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "example": {
+    "ja": null,
+    "en": null,
+    "zh": null,
+    "fr": null,
+    "de": null,
+    "es": null,
+    "it": null,
+    "pt": null,
+    "ru": null,
+    "ar": null,
+    "hi": null
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "医者",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "doctor",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data:doctor#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "医生",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "médecin",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:doctor#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Arzt",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:doctor#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "médico",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:doctor#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "medico",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:doctor#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "médico",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:doctor#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "врач",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:doctor#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "طبيب",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:doctor#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "डॉक्टर",
+        "article": null,
+        "gender": "mf",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": false,
+        "source": "old-data-person:doctor#1"
+      }
+    ]
+  },
+  "source": "doctor#1"
+}
