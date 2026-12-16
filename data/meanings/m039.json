@@ -2,32 +2,35 @@
   "id": "m039",
   "art": "m039.webp",
   "domain": "person",
-  "broader": null,
+  "broader": {
+    "ja": "親戚",
+    "en": "relative"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "親の兄弟姉妹の子ども。",
+    "en": "A child of one's parent's brother or sister.",
+    "zh": "父母的兄弟姐妹的孩子。",
+    "fr": "Enfant de l'oncle ou de la tante de quelqu'un.",
+    "de": "Das Kind eines Onkels oder einer Tante.",
+    "es": "Hijo de un tío o una tía de alguien.",
+    "it": "Figlio di uno zio o di una zia.",
+    "pt": "Filho de um tio ou de uma tia.",
+    "ru": "Сын или дочь дяди или тёти.",
+    "ar": "ولد أخ أحد الوالدين أو أخته.",
+    "hi": "माता-पिता के भाई या बहन की संतान।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "夏休みに、遠くに住む**いとこ**が遊びに来た。",
+    "en": "My **cousin** is staying with us for the summer.",
+    "zh": "过年的时候，我和**表亲**们一起放烟花。",
+    "fr": "Mon **cousin** habite à Lyon.",
+    "de": "Mein **Cousin** kommt am Wochenende zu Besuch.",
+    "es": "Mi **primo** vive en otra ciudad.",
+    "it": "Mio **cugino** gioca a calcio con me ogni domenica.",
+    "pt": "Meu **primo** mora perto da casa da minha avó.",
+    "ru": "Мой **двоюродный брат** живёт в другом городе.",
+    "ar": "ذهبت مع **ابن عم** لي إلى السوق.",
+    "hi": "मेरा **कज़िन** गर्मियों की छुट्टियों में हमारे घर आया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "cousin",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "cousins",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:cousin#1"
       }
     ],
@@ -62,67 +73,123 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "堂亲",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "cousin",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "le",
+        "gender": "m",
+        "plural": "cousins",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:cousin#1"
       }
     ],
     "de": [
       {
         "word": "Cousin",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "der",
+        "gender": "m",
+        "plural": "Cousins",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:cousin#1"
+      },
+      {
+        "word": "Vetter",
+        "article": "der",
+        "gender": "m",
+        "plural": "Vettern",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "es": [
       {
         "word": "primo",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "el",
+        "gender": "m",
+        "plural": "primos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:cousin#1"
       }
     ],
     "it": [
       {
         "word": "cugino",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "il",
+        "gender": "m",
+        "plural": "cugini",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:cousin#1"
       }
     ],
     "pt": [
       {
         "word": "primo",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "o",
+        "gender": "m",
+        "plural": "primos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:cousin#1"
       }
     ],
@@ -130,36 +197,65 @@
       {
         "word": "двоюродный брат",
         "article": null,
-        "gender": "mf",
-        "plural": null,
+        "gender": "m",
+        "plural": "двоюродные братья",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:cousin#1"
+      },
+      {
+        "word": "кузен",
+        "article": null,
+        "gender": "m",
+        "plural": "кузены",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "ابن عم",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
+        "article": "ال",
+        "gender": "m",
+        "plural": "أبناء عم",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:cousin#1"
       }
     ],
     "hi": [
       {
-        "word": "चचेरा भाई",
+        "word": "कज़िन",
         "article": null,
         "gender": "mf",
-        "plural": null,
+        "plural": "कज़िन",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
-        "source": "old-data-person:cousin#1"
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },
