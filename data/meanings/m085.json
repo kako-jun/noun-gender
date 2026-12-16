@@ -2,32 +2,35 @@
   "id": "m085",
   "art": "m085.webp",
   "domain": "object",
-  "broader": null,
+  "broader": {
+    "ja": "家具",
+    "en": "furniture"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "人が横になって眠るために使う、脚や枠のある家具。",
+    "en": "A piece of furniture with a frame and a mattress, used for lying down and sleeping.",
+    "zh": "人躺下睡觉时用的家具，有框架，上面铺着垫子。",
+    "fr": "Meuble muni d'un matelas sur lequel on se couche pour dormir.",
+    "de": "Ein Möbelstück mit Matratze, auf dem man schläft.",
+    "es": "Mueble con colchón sobre el que una persona se acuesta para dormir.",
+    "it": "Mobile con materasso su cui ci si sdraia per dormire.",
+    "pt": "Móvel com colchão em que uma pessoa se deita para dormir.",
+    "ru": "Предмет мебели с матрасом, на котором человек лежит и спит.",
+    "ar": "قطعة أثاث عليها فراش، يستلقي عليها الإنسان لينام.",
+    "hi": "वह फ़र्नीचर जिस पर गद्दा बिछा होता है और जिस पर लेटकर सोया जाता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "疲れたので、早めに**ベッド**に入った。",
+    "en": "The baby finally fell asleep in her **bed**.",
+    "zh": "他一躺到**床**上就睡着了。",
+    "fr": "Elle a changé les draps de son **lit** ce matin.",
+    "de": "Das **Bett** steht direkt unter dem Fenster.",
+    "es": "Mi hermano todavía está en la **cama** a estas horas.",
+    "it": "Ho comprato un nuovo **letto** per la camera degli ospiti.",
+    "pt": "Ela arrumou a **cama** antes de sair de casa.",
+    "ru": "Эта **кровать** слишком мягкая для моей спины.",
+    "ar": "وضعت الأم الطفل في **سرير** صغير بجانب نافذتها.",
+    "hi": "बच्चा थककर अपने **पलंग** पर सो गया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "寝台",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "bed",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "beds",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:bed#1"
       }
     ],
@@ -62,67 +87,95 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "lit",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "lits",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:bed#1"
       }
     ],
     "de": [
       {
         "word": "Bett",
-        "article": null,
+        "article": "das",
         "gender": "n",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Betten",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:bed#1"
       }
     ],
     "es": [
       {
         "word": "cama",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "camas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:bed#1"
       }
     ],
     "it": [
       {
         "word": "letto",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "letti",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:bed#1"
       }
     ],
     "pt": [
       {
         "word": "cama",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "camas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:bed#1"
       }
     ],
@@ -131,34 +184,64 @@
         "word": "кровать",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "кровати",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:bed#1"
       }
     ],
     "ar": [
       {
         "word": "سرير",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "أسرة",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:bed#1"
       }
     ],
     "hi": [
       {
+        "word": "पलंग",
+        "article": null,
+        "gender": "m",
+        "plural": "पलंग",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
         "word": "बिस्तर",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "बिस्तर",
         "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:bed#1"
       }
     ]
