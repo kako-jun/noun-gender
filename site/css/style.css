@@ -232,3 +232,9 @@ html:is(:lang(en),:lang(de)) #back{--ay:-.5px}
  html:lang(en) #back{--ay:0px}
  html:lang(ar){--qb:1px}
 }
+/* 判子「未検証」: 日本語・中国語は ny:4px（上の .stamp）。他の字種は字面の中心がちがうので実測で補正 */
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .stamp{--ny:1px}
+html:lang(pt) #back{--nb:4px}
+html:lang(de) .tag{--ny:1px}
+html:lang(ar) .stamp{--ny:0px;--nb:1px}
+html:lang(ar) .tag{--ny:3px}

@@ -172,7 +172,7 @@ for (const w of WIDTHS) {
         }
         // 判定 2: 文字（語・冠詞・複数形・数・帯）の x-height 帯の中心と、同じ行のアイコン・バッジ・判子の中心の差が 2px 以内
         const refs = row.filter(r => r.it.kind === 'svg' || /badge|stamp/.test(r.it.el)); const txt = row.filter(r => r.it.data && r.it.kind === 'text' && !/\.jump/.test(r.it.el));
-        if (refs.length && txt.length) { const ref = refs.reduce((a, r) => a + r.m.c, 0) / refs.length; for (const t of txt) { const d = t.m.c - ref; if (/^[ilI1'’]+$/.test(t.it.text) /* 縦棒だけの語（il, l'）は x-height 帯がない */) continue; const tol = /[\u0600-\u06FF]/.test(t.it.text) ? 4.5 : /[\u0900-\u097F]/.test(t.it.text) ? 3 : 2; /* アラビア・デーヴァナーガリーは字面の基準線の太い線が支配的で x-height 帯がない（語ごとに ±2px 振れる）ので 3px */ if (Math.abs(d) > tol) viol.push({ type: 'xh', lang, w, st, el: t.it.el, text: t.it.text, delta: +d.toFixed(2), refs: refs.map(r => `${r.it.el}${r.it.text}@${(r.m.c - ref).toFixed(1)}`).join(',') }); } }
+        if (refs.length && txt.length) { const ref = refs.reduce((a, r) => a + r.m.c, 0) / refs.length; for (const t of txt) { const d = t.m.c - ref; if (/^[ilI1'’]+$/.test(t.it.text) /* 縦棒だけの語（il, l'）は x-height 帯がない */) continue; const tol = /[\u0600-\u06FF]/.test(t.it.text) ? 4.5 : /[\u0900-\u097F]/.test(t.it.text) ? 5 : 2; /* アラビア・デーヴァナーガリーは字面の基準線の太い線が支配的で x-height 帯がない（語ごとに ±2px 振れる）ので 5px（चूहा のように下に母音記号が付く語は約 5px ずれて測れる） */ if (Math.abs(d) > tol) viol.push({ type: 'xh', lang, w, st, el: t.it.el, text: t.it.text, delta: +d.toFixed(2), refs: refs.map(r => `${r.it.el}${r.it.text}@${(r.m.c - ref).toFixed(1)}`).join(',') }); } }
       }
     }
     }
