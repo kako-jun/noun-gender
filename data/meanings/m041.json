@@ -2,32 +2,35 @@
   "id": "m041",
   "art": "m041.webp",
   "domain": "person",
-  "broader": null,
+  "broader": {
+    "ja": "職業",
+    "en": "occupation"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "学校などで生徒や学生に勉強や技能を教える職業の人。",
+    "en": "A person whose job is to help students learn, especially in a school.",
+    "zh": "在学校等地方以教学为职业的人。",
+    "fr": "Personne dont le métier est de faire apprendre des matières aux élèves, surtout à l'école.",
+    "de": "Eine Person, die beruflich Schülern in der Schule Wissen und Fähigkeiten vermittelt.",
+    "es": "Persona cuyo oficio es enseñar materias a los alumnos, sobre todo en la escuela.",
+    "it": "Persona che per mestiere insegna le materie agli alunni, soprattutto a scuola.",
+    "pt": "Pessoa cuja profissão é ensinar matérias aos alunos, sobretudo na escola.",
+    "ru": "Человек, профессия которого — обучать школьников и студентов.",
+    "ar": "شخص مهنته تعليم التلاميذ والطلاب في المدرسة ونحوها.",
+    "hi": "वह व्यक्ति जिसका पेशा स्कूल आदि में विद्यार्थियों को पढ़ाना है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "**先生**は黒板に今日の宿題を書いた。",
+    "en": "The **teacher** handed back our essays on Friday.",
+    "zh": "**老师**让我们明天把作业交上来。",
+    "fr": "L'**enseignant** a rendu les copies ce matin.",
+    "de": "Der **Lehrer** erklärt die Aufgabe an der Tafel.",
+    "es": "El **maestro** nos explicó la lección con un ejemplo.",
+    "it": "L'**insegnante** ha corretto i compiti di tutta la classe.",
+    "pt": "O **professor** passou o dever de casa para amanhã.",
+    "ru": "Наш **учитель** объяснил новую тему у доски.",
+    "ar": "شرح **معلم** الدرس الجديد على السبورة.",
+    "hi": "**शिक्षक** ने कक्षा को नया पाठ समझाया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "先生",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "teacher",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "teachers",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:teacher#1"
       }
     ],
@@ -61,68 +86,137 @@
         "gender": "—",
         "plural": null,
         "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "教师",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "enseignant",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "l'",
+        "gender": "m",
+        "plural": "enseignants",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:teacher#1"
+      },
+      {
+        "word": "professeur",
+        "article": "le",
+        "gender": "m",
+        "plural": "professeurs",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Lehrer",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "der",
+        "gender": "m",
+        "plural": "Lehrer",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:teacher#1"
       }
     ],
     "es": [
       {
         "word": "maestro",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
+        "article": "el",
+        "gender": "m",
+        "plural": "maestros",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:teacher#1"
+      },
+      {
+        "word": "profesor",
+        "article": "el",
+        "gender": "m",
+        "plural": "profesores",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "it": [
       {
         "word": "insegnante",
-        "article": null,
+        "article": "l'",
         "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "insegnanti",
+        "pluralArticle": "gli",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:teacher#1"
       }
     ],
     "pt": [
       {
         "word": "professor",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "o",
+        "gender": "m",
+        "plural": "professores",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:teacher#1"
       }
     ],
@@ -130,23 +224,33 @@
       {
         "word": "учитель",
         "article": null,
-        "gender": "mf",
-        "plural": null,
+        "gender": "m",
+        "plural": "учителя",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:teacher#1"
       }
     ],
     "ar": [
       {
         "word": "معلم",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "ال",
+        "gender": "m",
+        "plural": "معلمون",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:teacher#1"
       }
     ],
@@ -154,12 +258,32 @@
       {
         "word": "शिक्षक",
         "article": null,
-        "gender": "mf",
-        "plural": null,
+        "gender": "m",
+        "plural": "शिक्षक",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:teacher#1"
+      },
+      {
+        "word": "अध्यापक",
+        "article": null,
+        "gender": "m",
+        "plural": "अध्यापक",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },
