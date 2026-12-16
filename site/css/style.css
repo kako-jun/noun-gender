@@ -238,3 +238,10 @@ html:lang(pt) #back{--nb:4px}
 html:lang(de) .tag{--ny:1px}
 html:lang(ar) .stamp{--ny:0px;--nb:1px}
 html:lang(ar) .tag{--ny:3px}
+.sw .fb{--ny:1px}
+html:is(:lang(ja),:lang(zh)) #more{--ny:4px}
+html:lang(hi) #more{--ny:5px}
+html:lang(ar) .stamp{--nb:2px}
+html:lang(ar) .lang .ln{transform:translateY(-.45px)}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .legend .kbd{position:relative;top:-1.5px}
+@media (max-width:759px){html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .sw>span:last-child{top:-1px}}

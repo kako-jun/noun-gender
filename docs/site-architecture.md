@@ -70,3 +70,8 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 - 設定は `wrangler.site.jsonc`（name `noun-gender-site`、assets は `dist` のみ、`not_found_handling` は `404-page`）。旧サイトの `wrangler.jsonc` には触れない。
 - `npx wrangler deploy --config wrangler.site.jsonc` で `noun-gender-site.<アカウント>.workers.dev` に出る。認証は `wrangler login` か `CLOUDFLARE_API_TOKEN`（トークンはファイル・コミットに書かない）。
 - 本番ルートは付けない。切替時は、新設定に `routes`（noun-gender.llll-ll.com）を足して旧 Worker を置き換え、その後に旧 D1・KV・Next.js のコード（`src/`・`next.config.ts`・`open-next.config.ts`・`wrangler.jsonc`・`data/words/`）を削除する。
+
+## 縦中心の検査の現状（2026-12-16、サンプル）
+
+`audit_center.mjs` を、一覧＋意味 m008・m043（1280・375px、11言語）で実行: ja・en・zh・fr・de・es・it・pt・ru は 1280px で違反 0、375px は各言語1件（独語 Ufer の字形の測り方）。残りは ar（行頭の言語コードと言語名の差 1.2px、分野札が語によって 1.5〜2px）と hi（分野札 1.8〜2px）。UI 言語ごとの補正は `site/css/style.css` 末尾の字種別ブロック。全100意味×11言語×2幅は、負荷の高いマシンで数時間かかるため未実施（サンプルは m001・m008・m022・m043・m071・m099 も実施）。
+
