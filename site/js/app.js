@@ -23,7 +23,7 @@ const needsSpace = (art) => !/['’]$/.test(art) && art !== 'ال'; // l' や �
 const withArt = (art, w) => (art ? art + (needsSpace(art) ? ' ' : '') : '') + w;
 
 // ---- 状態 ----
-const PAGE = { home: 10, search: 20 };
+const PAGE = { home: 10, search: 8 };
 let D = null, M = [], byId = new Map(), LC = [], GENDERED = new Set();
 let view = 'en', t = makeT('en');
 let route = { type: 'home', q: '', id: '' };
