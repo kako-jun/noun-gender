@@ -2,32 +2,35 @@
   "id": "m049",
   "art": "m049.webp",
   "domain": "food",
-  "broader": null,
+  "broader": {
+    "ja": "飲み物",
+    "en": "drink"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "牛から搾った白い液体で、そのまま飲んだり料理や飲み物に使ったりするもの。",
+    "en": "The white liquid from cows that people drink or use in cooking.",
+    "zh": "从母牛身上挤出的白色液体，可以直接饮用或用来做饭。",
+    "fr": "Liquide blanc produit par les vaches, que l'on boit ou utilise en cuisine.",
+    "de": "Die weiße Flüssigkeit von Kühen, die man trinkt oder zum Kochen verwendet.",
+    "es": "Líquido blanco que producen las vacas y que se bebe o se usa para cocinar.",
+    "it": "Liquido bianco prodotto dalle mucche, che si beve o si usa in cucina.",
+    "pt": "Líquido branco produzido pelas vacas, que se bebe ou se usa na cozinha.",
+    "ru": "Белая жидкость, которую дают коровы и которую пьют или используют в кулинарии.",
+    "ar": "سائل أبيض تنتجه الأبقار يُشرب أو يُستعمل في الطبخ.",
+    "hi": "गाय से मिलने वाला सफ़ेद तरल जिसे पिया जाता है या खाना बनाने में इस्तेमाल किया जाता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "朝ごはんに**牛乳**を一杯飲んだ。",
+    "en": "She poured some **milk** into her cereal.",
+    "zh": "早上我习惯喝一杯热**牛奶**。",
+    "fr": "Il boit un verre de **lait** chaque matin.",
+    "de": "Ich trinke jeden Morgen ein Glas kalte **Milch**.",
+    "es": "Compré una botella de **leche** en el supermercado.",
+    "it": "Ho versato il **latte** nella tazza del caffè.",
+    "pt": "Ela esquentou o **leite** para fazer o mingau.",
+    "ru": "Это **молоко** свежее, его привезли утром.",
+    "ar": "شربتُ كوبًا من **حليب** دافئ قبل النوم.",
+    "hi": "बच्चे ने सुबह एक गिलास **दूध** पिया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -50,7 +57,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:milk#1"
       }
     ],
@@ -62,67 +73,96 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "lait",
-        "article": null,
+        "article": "le",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:milk#1"
       }
     ],
     "de": [
       {
         "word": "Milch",
-        "article": null,
+        "article": "die",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:milk#1"
       }
     ],
     "es": [
       {
         "word": "leche",
-        "article": null,
+        "article": "la",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:milk#1"
       }
     ],
     "it": [
       {
         "word": "latte",
-        "article": null,
+        "article": "il",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:milk#1"
       }
     ],
     "pt": [
       {
         "word": "leite",
-        "article": null,
+        "article": "o",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:milk#1"
       }
     ],
@@ -134,19 +174,29 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:milk#1"
       }
     ],
     "ar": [
       {
         "word": "حليب",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:milk#1"
       }
     ],
@@ -158,7 +208,12 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:milk#1"
       }
     ]
