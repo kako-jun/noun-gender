@@ -2,35 +2,66 @@
   "id": "m044",
   "art": "m044.webp",
   "domain": "person",
-  "broader": null,
+  "broader": {
+    "ja": "君主",
+    "en": "monarch"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "国を治める男性の君主。",
+    "en": "A man who rules a country as its monarch.",
+    "zh": "统治一个国家的男性君主。",
+    "fr": "Homme qui gouverne un pays en tant que souverain.",
+    "de": "Ein Mann, der als Herrscher ein Land regiert.",
+    "es": "Hombre que gobierna un país como soberano.",
+    "it": "Uomo che governa un paese come sovrano.",
+    "pt": "Homem que governa um país como soberano.",
+    "ru": "Мужчина, который правит страной как монарх.",
+    "ar": "رجل يحكم بلدًا بوصفه عاهلًا له.",
+    "hi": "वह पुरुष जो किसी देश पर शासक के रूप में राज करता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "その国の**王様**は、国民に慕われていた。",
+    "en": "The **king** waved to the crowd from the balcony.",
+    "zh": "**国王**在宫殿里接见了各国使节。",
+    "fr": "Le **roi** a salué la foule depuis le balcon du palais.",
+    "de": "Der **König** hielt eine Rede vor dem Volk.",
+    "es": "El **rey** saludó a la multitud desde el balcón.",
+    "it": "Il **re** ha ricevuto gli ambasciatori nel palazzo.",
+    "pt": "O **rei** acenou para a multidão da varanda do palácio.",
+    "ru": "На площади собрался народ, и **король** вышел к нему.",
+    "ar": "ألقى **ملك** البلاد كلمةً أمام الشعب.",
+    "hi": "**राजा** ने महल की बालकनी से जनता का अभिवादन किया।"
   },
   "words": {
     "ja": [
+      {
+        "word": "王様",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "国王",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
       {
         "word": "王",
         "article": null,
@@ -38,7 +69,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,11 +82,29 @@
         "word": "king",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "kings",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:king#1"
+      },
+      {
+        "word": "monarch",
+        "article": null,
+        "gender": "—",
+        "plural": "monarchs",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,67 +115,95 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "roi",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "rois",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:king#1"
       }
     ],
     "de": [
       {
         "word": "König",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Könige",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:king#1"
       }
     ],
     "es": [
       {
         "word": "rey",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "reyes",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:king#1"
       }
     ],
     "it": [
       {
         "word": "re",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "re",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:king#1"
       }
     ],
     "pt": [
       {
         "word": "rei",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "reis",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:king#1"
       }
     ],
@@ -131,22 +212,32 @@
         "word": "король",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "короли",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:king#1"
       }
     ],
     "ar": [
       {
         "word": "ملك",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ملوك",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:king#1"
       }
     ],
@@ -155,10 +246,15 @@
         "word": "राजा",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "राजा",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:king#1"
       }
     ]
