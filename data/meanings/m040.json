@@ -2,32 +2,35 @@
   "id": "m040",
   "art": "m040.webp",
   "domain": "person",
-  "broader": null,
+  "broader": {
+    "ja": "医療従事者",
+    "en": "health professional"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "病気やけがを診察し、治療する資格を持つ人。",
+    "en": "A person who is trained and licensed to examine and treat sick or injured people.",
+    "zh": "经过专业训练并取得资格、为病人诊断和治疗疾病的人。",
+    "fr": "Personne qualifiée qui examine et soigne les malades et les blessés.",
+    "de": "Eine ausgebildete Person, die kranke oder verletzte Menschen untersucht und behandelt.",
+    "es": "Persona titulada que examina y trata a los enfermos y heridos.",
+    "it": "Persona abilitata che visita e cura i malati e i feriti.",
+    "pt": "Pessoa habilitada que examina e trata doentes e feridos.",
+    "ru": "Специалист с медицинским образованием, который осматривает и лечит больных и раненых.",
+    "ar": "شخص مؤهل يفحص المرضى والمصابين ويعالجهم.",
+    "hi": "वह प्रशिक्षित व्यक्ति जो बीमार या घायल लोगों की जाँच करता और इलाज करता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "熱が下がらないので、**医者**に診てもらった。",
+    "en": "The **doctor** told me to rest for a week.",
+    "zh": "我发烧了，得去看**医生**。",
+    "fr": "Mon **médecin** m'a prescrit des antibiotiques.",
+    "de": "Der **Arzt** hat mir ein Rezept ausgestellt.",
+    "es": "El **médico** me recomendó descansar unos días.",
+    "it": "Il **medico** mi ha prescritto una cura per la tosse.",
+    "pt": "O **médico** pediu alguns exames de sangue.",
+    "ru": "Наш **врач** посоветовал мне больше отдыхать.",
+    "ar": "نصحني ال**طبيب** بالراحة لمدة أسبوع.",
+    "hi": "बुखार बढ़ने पर मैं **डॉक्टर** के पास गया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,11 +54,29 @@
         "word": "doctor",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "doctors",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:doctor#1"
+      },
+      {
+        "word": "physician",
+        "article": null,
+        "gender": "—",
+        "plural": "physicians",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,67 +87,108 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "大夫",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "médecin",
-        "article": null,
+        "article": "le",
         "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "médecins",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data-person:doctor#1"
       }
     ],
     "de": [
       {
         "word": "Arzt",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "der",
+        "gender": "m",
+        "plural": "Ärzte",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:doctor#1"
       }
     ],
     "es": [
       {
         "word": "médico",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "el",
+        "gender": "m",
+        "plural": "médicos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:doctor#1"
       }
     ],
     "it": [
       {
         "word": "medico",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "il",
+        "gender": "m",
+        "plural": "medici",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:doctor#1"
       }
     ],
     "pt": [
       {
         "word": "médico",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "o",
+        "gender": "m",
+        "plural": "médicos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:doctor#1"
       }
     ],
@@ -130,23 +196,33 @@
       {
         "word": "врач",
         "article": null,
-        "gender": "mf",
-        "plural": null,
+        "gender": "m",
+        "plural": "врачи",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:doctor#1"
       }
     ],
     "ar": [
       {
         "word": "طبيب",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "ال",
+        "gender": "m",
+        "plural": "أطباء",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:doctor#1"
       }
     ],
@@ -155,10 +231,14 @@
         "word": "डॉक्टर",
         "article": null,
         "gender": "mf",
-        "plural": null,
+        "plural": "डॉक्टर",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:doctor#1"
       }
     ]
