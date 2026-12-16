@@ -2,32 +2,35 @@
   "id": "m011",
   "art": "m011.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "植物の部位",
+    "en": "plant part"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "木の幹や枝を覆っている外側の硬い皮。",
+    "en": "The tough outer covering of the trunk and branches of a tree.",
+    "zh": "包在树干和树枝外面的坚硬外皮。",
+    "fr": "Enveloppe dure et rugueuse qui recouvre le tronc et les branches d'un arbre.",
+    "de": "Die harte äußere Schicht, die den Stamm und die Äste eines Baumes umgibt.",
+    "es": "Capa exterior dura que cubre el tronco y las ramas de un árbol.",
+    "it": "Rivestimento esterno duro che ricopre il tronco e i rami di un albero.",
+    "pt": "Camada externa dura que cobre o tronco e os galhos de uma árvore.",
+    "ru": "Твёрдый наружный покров ствола и ветвей дерева.",
+    "ar": "الغطاء الخارجي الصلب الذي يحيط بجذع الشجرة وأغصانها.",
+    "hi": "पेड़ के तने और शाखाओं को ढकने वाली बाहरी कठोर परत।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "リスが**樹皮**をはがして巣の材料にしていた。",
+    "en": "The **bark** of the old oak was deeply cracked.",
+    "zh": "这棵老松树的**树皮**非常粗糙。",
+    "fr": "Le lierre grimpait le long de l'**écorce** rugueuse du chêne.",
+    "de": "Der Specht klopfte an der **Rinde** der Buche.",
+    "es": "El niño arrancó un trozo de **corteza** del pino.",
+    "it": "Il picchio batteva sulla **corteccia** del vecchio castagno.",
+    "pt": "Os insetos viviam sob a **casca** da árvore velha.",
+    "ru": "У старой сосны очень толстая **кора**.",
+    "ar": "كان **لحاء** الشجرة القديمة خشنًا ومتشققًا.",
+    "hi": "बूढ़े पेड़ की **छाल** जगह-जगह से फट गई थी।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "bark",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "barks",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:bark#d1"
       }
     ],
@@ -62,67 +73,95 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "écorce",
-        "article": null,
+        "article": "l'",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "écorces",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Rinde",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Rinden",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "es": [
       {
         "word": "corteza",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cortezas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "it": [
       {
         "word": "corteccia",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cortecce",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "casca",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cascas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -131,22 +170,32 @@
         "word": "кора",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "коры",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "لحاء",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -155,10 +204,15 @@
         "word": "छाल",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "छालें",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ]
