@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noun Gender</title>
+<meta name="description" content="Noun Gender - a dictionary of noun gender, organized by meaning.">
+<meta property="og:title" content="Noun Gender">
+<meta property="og:description" content="A dictionary of noun gender, organized by meaning.">
+<meta name="ng-data" content="__DATA_VERSION__">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23e6d9b4'/%3E%3Ctext x='16' y='24' font-family='serif' font-size='22' font-weight='700' text-anchor='middle' fill='%23231a10'%3ENG%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<filter id="ink-rough" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" xChannelSelector="R" yChannelSelector="G"/></filter>
+<!-- 手描きのペンの矢印（右向き）。軸は始端が太く先へ細る塗り、矢じりは角を丸めた塗りの三角。向き違いは transform（.arr.l） -->
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" stroke-width=".9" stroke-linejoin="round" d="M2.4 10.4Q1.1 12 2.4 13.6L14 12.9V11.1ZM22 12 13.4 6.2Q12.1 5.6 12.2 7.1L13 12 12.2 16.9Q12.1 18.4 13.4 17.8Z"/></symbol>
+</defs></svg>
+<header><h1 id="brand" role="link" tabindex="0">Noun Gender</h1><p id="intro"></p></header>
+<div class="bar">
+  <div class="search"><button id="back" class="k2" type="button" disabled><svg class="arr l" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg><span id="backlbl"></span></button><input id="q" type="search" autocomplete="off" spellcheck="false"></div>
+  <div class="views" id="views"><span id="viewslbl"></span></div>
+</div>
+<main>
+  <div class="status" id="status" role="status"></div>
+  <div id="list"></div>
+  <div class="morewrap" id="morewrap" hidden><button id="more" type="button" class="k1"></button></div>
+  <div class="empty" id="empty" hidden></div>
+  <section class="legend" id="legend"></section>
+</main>
+<noscript><p style="text-align:center">Noun Gender needs JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

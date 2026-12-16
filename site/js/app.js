@@ -1,0 +1,358 @@
+// Noun Gender: 意味から引く名詞の性の辞典。静的サイトの本体。
+// データは meanings.json（scripts/build_site.py が data/meanings/*.json から生成）を fetch して描画する。
+// URL: #/（一覧）・#/m/m001（1つの意味）・#/q/検索語（検索）。戻る・進むは history で効く。
+import { UI_LANGS, BRAND, DOMAIN, BCP47, makeT } from './i18n.js';
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const rich = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+const stripMark = (t) => t.replace(/\*\*/g, '');
+const SAFE = (f) => { try { return f(); } catch { return undefined; } };
+
+// ---- 正規化（検索の足場）----
+// 大小・アクセント・母音記号・かな種（カタカナ→ひらがな）・全角半角・アポストロフィ・ß を畳む
+export function norm(s) {
+  return String(s)
+    .normalize('NFKC').toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g, '')
+    .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60))
+    .replace(/[’‘`´]/g, "'").replace(/ß/g, 'ss').replace(/ى/g, 'ي')
+    .replace(/\s+/g, ' ').trim();
+}
+const needsSpace = (art) => !/['’]$/.test(art) && art !== 'ال'; // l' や アラビア語の ال は語に直づけ
+const withArt = (art, w) => (art ? art + (needsSpace(art) ? ' ' : '') : '') + w;
+
+// ---- 状態 ----
+const PAGE = { home: 10, search: 20 };
+let D = null, M = [], byId = new Map(), LC = [], GENDERED = new Set();
+let view = 'en', t = makeT('en');
+let route = { type: 'home', q: '', id: '' };
+let shown = PAGE.home;
+let depth = 0;
+let entries = [], glossEntries = [], exactMap = new Map();
+
+// ---- 見る言語 ----
+function detectLang() {
+  const saved = SAFE(() => localStorage.getItem('ng.view'));
+  if (saved && UI_LANGS.includes(saved)) return saved;
+  for (const l of navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']) {
+    const base = String(l).toLowerCase().split('-')[0];
+    if (UI_LANGS.includes(base)) return base;
+  }
+  return 'en';
+}
+let dn = null;
+const langName = (c) => { try { return (dn && dn.of(c)) || c; } catch { return c; } };
+
+function applyStatic() {
+  const h = document.documentElement;
+  h.lang = view; h.dir = view === 'ar' ? 'rtl' : 'ltr';
+  dn = SAFE(() => new Intl.DisplayNames([view], { type: 'language' })) || null;
+  const p = $('intro'); p.textContent = t('intro');
+  $('q').placeholder = t('placeholder'); $('q').setAttribute('aria-label', t('search'));
+  $('backlbl').textContent = t('back'); $('viewslbl').textContent = t('views');
+  $('more').textContent = '';
+  const rnd = $('rnd'); if (rnd) rnd.textContent = t('random');
+  document.querySelectorAll('#views button[data-c]').forEach((b) => { b.title = langName(b.dataset.c); b.setAttribute('aria-pressed', b.dataset.c === view); });
+  const vg = document.querySelector('.vg');
+  if (vg) { vg.querySelector('.vgl').textContent = t('voice'); const f = vg.querySelector('[data-g=f]'), m = vg.querySelector('[data-g=m]'); f.textContent = t('voiceF'); f.title = t('voiceFTitle'); m.textContent = t('voiceM'); m.title = t('voiceMTitle'); }
+  renderLegend();
+}
+
+// ---- 音声（Web Speech API）・コピー ----
+const TTS = !!window.speechSynthesis && typeof SpeechSynthesisUtterance !== 'undefined';
+let vgender = 'f', speaking = null;
+const FEM = /female|woman|girl|zira|samantha|amelie|am[eé]lie|marie|julie|hortense|anna|helena|elsa|katja|paola|alice|luciana|francisca|joana|monica|m[oó]nica|paulina|yuri|kyoko|haruka|ayumi|nanami|mei-?jia|ting-?ting|xiaoxiao|yaoyao|huihui|milena|tatyana|irina|maged?a|zariyah|laila|hemant?i|kalpana|lekha/i;
+const MAL = /\bmale\b|\bman\b|david|mark|thomas|daniel|jorge|diego|luca|cosimo|stefan|hedda?n|ichiro|otoya|kangkang|yunyang|yunxi|pavel|maxim|naayf|hemant\b|ravi|rishi|henri|claude|google.*(uk|us) english/i;
+function pickVoice(lang) {
+  const vs = speechSynthesis.getVoices().filter((v) => v.lang && v.lang.toLowerCase().startsWith(lang.slice(0, 2).toLowerCase()));
+  if (!vs.length) return null;
+  const exact = vs.filter((v) => v.lang.replace('_', '-').toLowerCase() === lang.toLowerCase()), pool = exact.length ? exact : vs;
+  const want = vgender === 'f' ? FEM : MAL, avoid = vgender === 'f' ? MAL : FEM;
+  return pool.find((v) => want.test(v.name) && !avoid.test(v.name)) || pool.find((v) => !avoid.test(v.name)) || pool[0];
+}
+function clearPlaying() { document.querySelectorAll('.playing').forEach((e) => e.classList.remove('playing')); speaking = null; }
+function speak(text, lang, mark) {
+  if (!TTS) return;
+  speechSynthesis.cancel(); clearPlaying();
+  const u = new SpeechSynthesisUtterance(text); u.lang = BCP47[lang] || lang;
+  const v = pickVoice(u.lang); if (v) u.voice = v;
+  if (mark) { mark.classList.add('playing'); speaking = mark; }
+  u.onend = u.onerror = () => { if (speaking === mark) clearPlaying(); };
+  speechSynthesis.speak(u);
+}
+function flash(btn, txt) { const old = btn.innerHTML; btn.classList.add('flash'); btn.textContent = txt; setTimeout(() => { btn.innerHTML = old; btn.classList.remove('flash'); }, 900); }
+function copyText(btn, text) {
+  let p; try { p = navigator.clipboard.writeText(text); } catch (e) { p = Promise.reject(e); }
+  Promise.resolve(p).then(() => flash(btn, '✓'), () => flash(btn, '×'));
+}
+const ICON_SPK = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8v4h3l4 3.5v-11L6 8z"/><path d="M13 7.5c1.2 1.4 1.2 3.6 0 5"/><path d="M15.5 5.5c2.3 2.6 2.3 6.4 0 9"/></svg>';
+const ICON_CP = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="9" height="11" rx="1"/><path d="M4.5 13.5V3.5h8"/></svg>';
+const spkBtn = (text, lang) => `<button type="button" class="tool spk" data-say="${esc(text)}" data-lang="${lang}" title="${esc(t('speak'))}" aria-label="${esc(t('speak'))}"${TTS ? '' : ' hidden'}>${ICON_SPK}</button>`;
+
+// ---- 検索の索引 ----
+const TIER_RANK = { same: 3, near: 2, related: 1 };
+function buildIndex() {
+  entries = []; glossEntries = []; exactMap = new Map();
+  M.forEach((m, mi) => {
+    for (const c of LC) {
+      (m.words[c] || []).forEach((w, wi) => {
+        const keys = [norm(w.word)];
+        if (w.article) keys.push(norm(withArt(w.article, w.word)));
+        entries.push({ mi, c, wi, kind: 'word', keys, tr: TIER_RANK[w.tier] || 0 });
+        if (w.plural) {
+          const pk = [norm(w.plural)];
+          if (w.pluralArticle) pk.push(norm(withArt(w.pluralArticle, w.plural)));
+          entries.push({ mi, c, wi, kind: 'plural', keys: pk, tr: TIER_RANK[w.tier] || 0 });
+        }
+        const k = keys[0]; if (!exactMap.has(k)) exactMap.set(k, new Set()); exactMap.get(k).add(mi);
+      });
+      if (m.gloss[c]) glossEntries.push({ mi, c, k: norm(m.gloss[c]) });
+    }
+  });
+}
+export function search(q) {
+  const nq = norm(q); if (!nq) return [];
+  const per = new Map();
+  const slot = (mi) => { let r = per.get(mi); if (!r) { r = { mi, score: 0, hits: [], gl: [] }; per.set(mi, r); } return r; };
+  for (const e of entries) {
+    let best = 0;
+    for (const k of e.keys) { const r = k === nq ? 100 : k.startsWith(nq) ? 60 : k.includes(nq) ? 30 : 0; if (r > best) best = r; }
+    if (!best) continue;
+    if (e.kind === 'plural') best *= 0.8;
+    const r = slot(e.mi); r.hits.push({ c: e.c, i: e.wi, kind: e.kind }); r.score = Math.max(r.score, best + e.tr);
+  }
+  if ([...nq].length >= 2) {
+    for (const g of glossEntries) if (g.k.includes(nq)) { const r = slot(g.mi); r.gl.push(g.c); r.score = Math.max(r.score, 10); }
+  }
+  return [...per.values()].sort((a, b) => b.score - a.score || a.mi - b.mi);
+}
+const jumpCount = (mi, w) => { const s = exactMap.get(norm(w.word)); return s ? s.size - (s.has(mi) ? 1 : 0) : 0; };
+
+// ---- 描画の部品 ----
+function pick(obj) { // 見る言語を優先、無ければ en を足場に
+  if (!obj) return null;
+  if (obj[view] != null) return { t: obj[view], fb: false, lang: view };
+  if (obj.en != null) return { t: obj.en, fb: true, lang: 'en' };
+  return null;
+}
+const fb = (key, lang) => `<span class="fb">${esc(t(key, { lang: langName(lang) }))}</span>`;
+const unvStamp = () => `<span class="unv stamp" title="${esc(t('unverifiedTitle'))}">${esc(t('unverified'))}</span>`;
+const BAR = { same: 100, near: 66, related: 34 };
+const barHtml = (tier) => `<span class="sim"><span class="meter" title="${esc(t(tier))}"><i class="b-${tier === 'related' ? 'far' : tier}" style="width:${BAR[tier] || 34}%"></i></span></span>`;
+const badge = (g) => `<span class="badge g-${g === '—' ? 'x' : g}"${g === '—' ? ` title="${esc(t('noGenderTitle'))}"` : ''}>${g}</span>`;
+const PL_ART_GENDER = { es: { los: 'm', las: 'f' }, it: { i: 'm', gli: 'm', le: 'f' }, pt: { os: 'm', as: 'f' } };
+function pluralGender(c, w) {
+  if (c === 'de' || c === 'ru') return '—';
+  const byArt = PL_ART_GENDER[c] && w.pluralArticle && PL_ART_GENDER[c][w.pluralArticle.toLowerCase()];
+  return byArt || w.gender;
+}
+
+function cellHtml(mi, w, c, hit, plhit) {
+  const say = withArt(w.article, w.word);
+  const gendered = GENDERED.has(c);
+  const cpy = say + (gendered && w.gender && w.gender !== '—' ? ` (${w.gender})` : '');
+  let pl = '';
+  if (w.plural) {
+    const pg = gendered ? ' ' + badge(pluralGender(c, w)) : '';
+    pl = `<span class="pl${plhit ? ' hit' : ''}" dir="ltr">${esc(t('plural'))} ${c === 'ar' ? '<bdi dir="rtl">' : ''}${w.pluralArticle ? esc(w.pluralArticle) + (needsSpace(w.pluralArticle) ? ' ' : '') : ''}<b>${esc(w.plural)}</b>${c === 'ar' ? '</bdi>' : ''}${pg}</span>`;
+  }
+  const n = jumpCount(mi, w);
+  const wordHtml = n
+    ? `<span class="word link" lang="${c}" role="link" tabindex="0" data-w="${esc(w.word)}" title="${esc(t('jumpTitle', { n }))}">${esc(w.word)}</span><span class="jump" aria-hidden="true">+${n}</span>`
+    : `<span class="word" lang="${c}">${esc(w.word)}</span>`;
+  const art = w.article ? `<span class="art">${esc(w.article)}${needsSpace(w.article) ? ' ' : ''}</span>` : '';
+  return `<span class="cell">
+   <span class="c-word${hit ? ' hit' : ''}" dir="${c === 'ar' ? 'rtl' : 'ltr'}">${art}${wordHtml}</span>
+   <span class="c-badge">${gendered ? badge(w.gender) : ''}</span><span class="c-pl">${pl}</span>
+   <span class="c-tools">${spkBtn(say, c)}<button type="button" class="tool cp" data-copy="${esc(cpy)}" title="${esc(t('copy') + ': ' + cpy)}" aria-label="${esc(t('copy'))}">${ICON_CP}</button></span>
+   <span class="c-bar">${barHtml(w.tier)}</span>
+   <span class="c-num"><span class="band b-${w.tier === 'related' ? 'far' : w.tier}">${esc(t(w.tier))}</span></span>
+   <span class="c-unv">${w.checked ? '' : unvStamp()}</span></span>`;
+}
+function rowHtml(m, mi, c, hits) {
+  const ws = m.words[c] || [];
+  let inner;
+  if (!ws.length) inner = `<span class="none">${esc(t('noWord'))}</span>`;
+  else {
+    inner = ws.map((w, i) => {
+      const hw = hits.some((h) => h.c === c && h.i === i && h.kind === 'word');
+      const hp = hits.some((h) => h.c === c && h.i === i && h.kind === 'plural');
+      return { w, i, hw, hp, r: (hw ? 10 : 0) + (TIER_RANK[w.tier] || 0) };
+    }).sort((a, b) => b.r - a.r || a.i - b.i).map((x) => cellHtml(mi, x.w, c, x.hw, x.hp)).join('');
+  }
+  return `<div class="row" data-lang="${c}"><div class="lang"><b class="lc">${c}</b><span class="ln">${esc(langName(c))}</span></div><div class="cells">${inner}</div></div>`;
+}
+function titleHtml(m) {
+  const same = (c) => (m.words[c] || []).filter((w) => w.tier === 'same').map((w) => esc(w.word)).join(' / ');
+  const own = same(view);
+  if (own) return own;
+  let alt = same('en'), altLang = 'en';
+  if (!alt) for (const c of LC) { alt = same(c); if (alt) { altLang = c; break; } }
+  return `<span class="scaf">${esc(t('noSame', { lang: langName(view) }))}</span> ${alt}${alt ? fb('fbWord', altLang) : ''}`;
+}
+function cardHtml(r) {
+  const m = M[r.mi], hits = r.hits || [];
+  const gl = pick(m.gloss), ex = pick(m.example), hy = pick(m.broader);
+  const dom = DOMAIN[m.domain] ? (DOMAIN[m.domain][view] || DOMAIN[m.domain].en) : m.domain;
+  const matchedBits = [...new Set(hits.map((h) => `${h.c} ${m.words[h.c][h.i][h.kind === 'plural' ? 'plural' : 'word']}${h.kind === 'plural' ? ' ' + t('matchedPlural') : ''}`))];
+  (r.gl || []).forEach((c) => matchedBits.push(`${c} ${t('matchedGloss')}`));
+  const matched = matchedBits.length ? `<div class="matched">${esc(t('matched'))} ${matchedBits.map(esc).join(' ・ ')}</div>` : '';
+  const order = [view, ...LC.filter((c) => c !== view)];
+  const n = parseInt(m.id.slice(1), 10) || 0;
+  return `<article class="card v${n % 3}" data-id="${m.id}">
+   <div class="cardhead">${m.art ? `<img class="pic" src="${esc(m.art)}" alt="${esc(gl ? gl.t : '')}" width="72" height="72" onerror="this.remove()">` : ''}<span class="title">${titleHtml(m)}</span>
+    <span class="tag" lang="${view}">${esc(dom)}</span></div>
+   <div class="rows">
+    <div class="ib"><div class="ilw"><span class="il">${esc(t('ctx'))}</span></div><div class="ic">${esc(dom)}${hy ? ` ／ ${esc(hy.t)}` : ''}${hy && hy.fb ? ' <span class="fb fb-l">en</span>' : ''}</div></div>
+    <div class="ib"><div class="ilw"><span class="il">${esc(t('def'))}</span></div><div class="ic"><div class="gl" lang="${gl ? gl.lang : view}" dir="auto">${gl ? (gl.fb ? fb('fbGloss', gl.lang) : '') + esc(gl.t) : `<span class="none">${esc(t('noDef'))}</span>`}</div>
+     ${gl && !gl.fb && view !== 'en' && m.gloss.en ? `<div class="gl sub" lang="en">en: ${esc(m.gloss.en)}</div>` : ''}</div></div>
+    ${ex ? `<div class="ib"><div class="ilw"><span class="il">${esc(t('exl'))}</span></div><div class="ic ex" lang="${ex.lang}" dir="auto">${ex.fb ? fb('fbExample', ex.lang) : ''}<i>${rich(ex.t)}</i>${spkBtn(stripMark(ex.t), ex.lang)}</div></div>` : ''}
+   ${matched}<div class="rtop"></div>
+   ${order.map((c) => rowHtml(m, r.mi, c, hits)).join('')}</div></article>`;
+}
+
+function renderLegend() {
+  const sw = (marker, txt) => `<div class="sw"><span class="swm">${marker}</span><span>${esc(txt)}</span></div>`;
+  const bar = (tier, key) => sw(`<span class="meter"><i class="b-${tier === 'related' ? 'far' : tier}" style="width:100%"></i></span>`, t(key));
+  $('legend').setAttribute('aria-label', t('lgAbout'));
+  $('legend').innerHTML = `
+    <div class="lb"><span class="il">${esc(t('lgAbout'))}</span><div class="lcnt"><p>${esc(t('lgAbout1'))}</p><p>${esc(t('lgAbout2'))}</p></div></div>
+    <div class="lb"><span class="il">${esc(t('lgTier'))}</span><div class="lcnt">${bar('same', 'same')}${bar('near', 'near')}${bar('related', 'related')}<p>${esc(t('lgTierNote'))}</p></div></div>
+    <div class="lb"><span class="il">${esc(t('lgGender'))}</span><div class="lcnt">
+      ${sw('<span class="badge g-m">m</span>', t('gm'))}${sw('<span class="badge g-f">f</span>', t('gf'))}${sw('<span class="badge g-n">n</span>', t('gn'))}${sw('<span class="badge g-mf">mf</span>', t('gmf'))}${sw('<span class="badge g-x">—</span>', t('gx'))}</div></div>
+    <div class="lb"><span class="il">${esc(t('lgMarks'))}</span><div class="lcnt">
+      ${sw(`<span class="unv stamp">${esc(t('unverified'))}</span>`, t('lgMarkUnv'))}${sw('<span class="fb">en</span>', t('lgMarkFb'))}${sw('<span class="word link" style="cursor:auto">plaisir</span><span class="jump">+1</span>', t('lgMarkJump'))}</div></div>
+    <div class="lb"><span class="il">${esc(t('lgShortcuts'))}</span><div class="lcnt"><p class="kbd">${esc(t('lgKeys'))}</p></div></div>`;
+}
+
+// ---- ルーティング ----
+function parseHash(h) {
+  const s = (h || '').replace(/^#/, '');
+  let m;
+  if ((m = s.match(/^\/m\/([A-Za-z0-9_-]+)\/?$/))) return { type: 'meaning', id: m[1], q: '' };
+  if ((m = s.match(/^\/q\/(.*)$/))) { let q = m[1]; try { q = decodeURIComponent(q); } catch { /* そのまま */ } return { type: 'search', q, id: '' }; }
+  return { type: 'home', q: '', id: '' };
+}
+const hashFor = (type, v) => type === 'meaning' ? '#/m/' + v : type === 'search' ? '#/q/' + encodeURIComponent(v) : '#/';
+
+function nav(hash, replace) {
+  if (replace) history.replaceState({ d: depth }, '', hash);
+  else { depth++; history.pushState({ d: depth }, '', hash); }
+  applyRoute(!replace);
+}
+function applyRoute(scroll) {
+  route = parseHash(location.hash);
+  shown = route.type === 'search' ? PAGE.search : PAGE.home;
+  if ($('q').value !== route.q) $('q').value = route.q;
+  render();
+  if (scroll) window.scrollTo({ top: Math.max(0, $('status').getBoundingClientRect().top + scrollY - 16), behavior: 'instant' });
+}
+function render() {
+  const list = $('list'), em = $('empty'), more = $('morewrap');
+  $('back').disabled = depth === 0;
+  if (!D) { $('status').textContent = t('loading'); return; }
+  let rows, total;
+  if (route.type === 'meaning') {
+    const mi = M.findIndex((m) => m.id === route.id);
+    rows = mi >= 0 ? [{ mi, hits: [], gl: [] }] : []; total = rows.length;
+    $('status').textContent = mi >= 0 ? t('statusOne', { id: route.id, lang: langName(view) }) : '';
+    em.textContent = t('notFound');
+    document.title = mi >= 0 ? `${stripMark(titleText(M[mi]))} - ${BRAND}` : BRAND;
+  } else if (route.type === 'search' && route.q.trim()) {
+    const res = search(route.q); total = res.length; rows = res.slice(0, shown);
+    $('status').textContent = t('statusQuery', { q: route.q, n: total });
+    em.textContent = t('empty', { q: route.q });
+    document.title = `${route.q} - ${BRAND}`;
+  } else {
+    total = M.length; rows = M.slice(0, shown).map((_, mi) => ({ mi, hits: [], gl: [] }));
+    $('status').textContent = t('statusHome', { n: total, lang: langName(view) });
+    em.textContent = '';
+    document.title = BRAND;
+  }
+  list.innerHTML = rows.map(cardHtml).join('');
+  em.hidden = rows.length > 0;
+  const left = total - rows.length;
+  more.hidden = !(left > 0);
+  if (left > 0) $('more').textContent = t('more', { n: left });
+}
+function titleText(m) {
+  const own = (m.words[view] || []).filter((w) => w.tier === 'same').map((w) => w.word);
+  if (own.length) return own.join(' / ');
+  const en = (m.words.en || []).filter((w) => w.tier === 'same').map((w) => w.word);
+  return (en.length ? en : (LC.map((c) => (m.words[c] || [])[0]).filter(Boolean).map((w) => w.word).slice(0, 1))).join(' / ') || m.id;
+}
+
+function setView(c, persist) {
+  view = c; t = makeT(c);
+  if (persist) SAFE(() => localStorage.setItem('ng.view', c));
+  applyStatic(); render();
+}
+
+// ---- 起動 ----
+function initChrome() {
+  view = detectLang(); t = makeT(view);
+  UI_LANGS.forEach((c) => {
+    const b = document.createElement('button');
+    b.textContent = c; b.dataset.c = c; b.type = 'button';
+    b.className = 'k' + ((c.charCodeAt(0) + c.charCodeAt(1)) % 3);
+    b.onclick = () => setView(c, true);
+    $('views').appendChild(b);
+  });
+  const r = document.createElement('button'); r.id = 'rnd'; r.type = 'button'; r.className = 'rnd k1'; $('views').appendChild(r);
+  r.onclick = () => {
+    if (!M.length) return;
+    const cur = route.type === 'meaning' ? route.id : '';
+    const pool = M.filter((m) => m.id !== cur);
+    const m = pool[Math.floor(Math.random() * pool.length)] || M[0];
+    nav(hashFor('meaning', m.id));
+  };
+  const g = document.createElement('span'); g.className = 'vg'; g.hidden = !TTS;
+  g.innerHTML = '<span class="vgl"></span><button type="button" data-g="f" aria-pressed="true"></button><button type="button" data-g="m" aria-pressed="false"></button>';
+  g.addEventListener('click', (e) => { const b = e.target.closest('button[data-g]'); if (!b) return; vgender = b.dataset.g; g.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.g === vgender)); });
+  $('views').appendChild(g);
+  applyStatic();
+  depth = (history.state && history.state.d) || 0;
+}
+
+$('list').addEventListener('click', (e) => {
+  const sp = e.target.closest('.spk');
+  if (sp) { const cell = sp.closest('.cell'); speak(sp.dataset.say, sp.dataset.lang, cell ? cell.querySelector('.c-word') : sp.closest('.ic')); return; }
+  const cp = e.target.closest('.cp'); if (cp) { copyText(cp, cp.dataset.copy); return; }
+  const w = e.target.closest('.word.link'); if (w) nav(hashFor('search', w.dataset.w));
+});
+$('list').addEventListener('keydown', (e) => { if (e.key === 'Enter') { const w = e.target.closest('.word.link'); if (w) nav(hashFor('search', w.dataset.w)); } });
+$('more').onclick = () => { shown += PAGE.search; render(); };
+$('back').onclick = () => { if (depth > 0) history.back(); };
+$('brand').onclick = () => nav('#/');
+$('brand').addEventListener('keydown', (e) => { if (e.key === 'Enter') nav('#/'); });
+$('q').addEventListener('input', (e) => {
+  const v = e.target.value;
+  history.replaceState({ d: depth }, '', v.trim() ? hashFor('search', v) : '#/');
+  route = parseHash(location.hash); shown = PAGE.search; render();
+});
+window.addEventListener('popstate', (e) => { depth = (e.state && e.state.d) || 0; applyRoute(false); });
+document.addEventListener('keydown', (e) => {
+  const tg = e.target, typing = tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.isContentEditable);
+  if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); $('q').focus(); }
+  else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'meaning') nav('#/'); }
+});
+
+async function boot() {
+  initChrome();
+  render();
+  try {
+    const v = (document.querySelector('meta[name=ng-data]') || {}).content || '';
+    const res = await fetch('meanings.json' + (v && v !== '__DATA_VERSION__' ? '?v=' + encodeURIComponent(v) : ''));
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    D = await res.json();
+  } catch (err) {
+    $('status').textContent = t('loadError'); return;
+  }
+  M = D.meanings; LC = D.langs.map((l) => l.c); GENDERED = new Set(D.langs.filter((l) => l.g).map((l) => l.c));
+  byId = new Map(M.map((m, i) => [m.id, i]));
+  buildIndex();
+  applyRoute(false);
+  window.__ng = { ready: true, count: M.length };
+}
+boot();
