@@ -2,32 +2,35 @@
   "id": "m008",
   "art": "m008.webp",
   "domain": "animal",
-  "broader": null,
+  "broader": {
+    "ja": "げっ歯類",
+    "en": "rodent"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "家や野原にすむ、とがった鼻と長い尾をもつ小さなげっ歯類。",
+    "en": "A small rodent with a pointed nose and a long tail that lives in houses and fields.",
+    "zh": "生活在房屋和田野里、长着尖鼻子和长尾巴的小型啮齿动物。",
+    "fr": "Petit rongeur au museau pointu et à la longue queue, qui vit dans les maisons et les champs.",
+    "de": "Ein kleines Nagetier mit spitzer Schnauze und langem Schwanz, das in Häusern und auf Feldern lebt.",
+    "es": "Pequeño roedor de hocico puntiagudo y cola larga que vive en las casas y en el campo.",
+    "it": "Piccolo roditore dal muso appuntito e dalla coda lunga che vive nelle case e nei campi.",
+    "pt": "Pequeno roedor de focinho pontudo e cauda longa que vive em casas e campos.",
+    "ru": "Маленький грызун с острой мордочкой и длинным хвостом, живущий в домах и полях.",
+    "ar": "حيوان قارض صغير له أنف مدبب وذيل طويل يعيش في البيوت والحقول.",
+    "hi": "नुकीली थूथन और लंबी पूँछ वाला छोटा कुतरने वाला जानवर, जो घरों और खेतों में रहता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "台所の隅で小さな**ネズミ**が走り回っていた。",
+    "en": "A tiny **mouse** scurried across the kitchen floor.",
+    "zh": "一只**老鼠**从厨房的角落里窜了出来。",
+    "fr": "Une **souris** s'est glissée sous le placard de la cuisine.",
+    "de": "Nachts huschte eine **Maus** durch die Speisekammer.",
+    "es": "Un **ratón** se escondió detrás del armario.",
+    "it": "Un **topo** è scappato dietro il frigorifero.",
+    "pt": "Um **camundongo** correu para debaixo do fogão.",
+    "ru": "Ночью под шкафом шуршала **мышь**.",
+    "ar": "يوجد **فأر** صغير يركض في المطبخ.",
+    "hi": "रसोई में एक छोटा-सा **चूहा** भागता हुआ दिखा।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,10 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +53,14 @@
         "word": "mouse",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "mice",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:mouse#1"
       }
     ],
@@ -62,67 +72,110 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "souris",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "souris",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mouse#1"
       }
     ],
     "de": [
       {
         "word": "Maus",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Mäuse",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mouse#1"
       }
     ],
     "es": [
       {
         "word": "ratón",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ratones",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mouse#1"
       }
     ],
     "it": [
       {
         "word": "topo",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "topi",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mouse#1"
       }
     ],
     "pt": [
       {
-        "word": "rato",
-        "article": null,
+        "word": "camundongo",
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "camundongos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "rato",
+        "article": "o",
+        "gender": "m",
+        "plural": "ratos",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mouse#1"
       }
     ],
@@ -131,22 +184,31 @@
         "word": "мышь",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "мыши",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mouse#1"
       }
     ],
     "ar": [
       {
         "word": "فأر",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "فئران",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mouse#1"
       }
     ],
@@ -155,10 +217,15 @@
         "word": "चूहा",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "चूहे",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mouse#1"
       }
     ]
