@@ -7,7 +7,7 @@ A web app for learning grammatical gender in languages like French, German, Span
 
 ## About this site (このサイトについて)
 
-The new Noun Gender is a **meaning-centred dictionary**: one *meaning* (e.g. "bank, the financial institution") holds the word, article, gender and plural for each of 11 languages (ja en zh fr de es it pt ru ar hi). Search from a word in any language, then see every language's word side by side. Design and progress: [Issue #8](https://github.com/kako-jun/noun-gender/issues/8).
+The new Noun Gender is a **meaning-centred dictionary**: one *meaning* (e.g. "bank, the financial institution") holds the word, article, gender and plural for each of 11 languages (ja en zh fr de es it pt ru ar hi). Search from a word in any language, then see every language's word side by side. Design and progress: [Issue #8](https://github.com/kako-jun/noun-gender/issues/8). The site currently holds 100 meanings (1,332 words, 100 illustrations).
 
 - **Static site** — plain HTML/CSS/JS in `site/`, no framework, no database, no API. The build (`scripts/build_site.py`) validates `data/meanings/*.json` and writes `dist/` (with `meanings.json`); the browser fetches that one file and renders everything.
 - **Closeness in three steps** — each word is `same` / `near` / `related` to its meaning, shown by the bar's thickness, length and colour (no numbers). Words whose gender is not yet backed by independent sources carry an "unverified" stamp.
@@ -20,7 +20,7 @@ The new Noun Gender is a **meaning-centred dictionary**: one *meaning* (e.g. "ba
 uv run --with jsonschema==4.26.0 python3 scripts/build_site.py      # validate data, build dist/
 uv run --with jsonschema==4.26.0 --with pytest python3 -m pytest scripts/tests/test_build_site.py
 PW_FROM=<dir containing node_modules/playwright-core> node scripts/smoke_site.mjs   # real-browser golden path (1280px / 375px)
-PW_FROM=... node scripts/audit_center.mjs                           # pixel check of vertical centring (all meanings x 11 languages)
+PW_FROM=... node scripts/audit_center.mjs                           # pixel check of vertical centring (representative meanings x 11 languages; all 100 take hours)
 npx wrangler deploy --config wrangler.site.jsonc                    # static Workers deploy (workers.dev; no production route yet)
 ```
 
