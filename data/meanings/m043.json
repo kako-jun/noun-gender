@@ -2,32 +2,35 @@
   "id": "m043",
   "art": "m043.webp",
   "domain": "person",
-  "broader": null,
+  "broader": {
+    "ja": "人",
+    "en": "person"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "すぐ隣や近所の家に住んでいる人。",
+    "en": "A person who lives next door or near one's home.",
+    "zh": "住在自己家隔壁或附近的人。",
+    "fr": "Personne qui habite à côté de chez soi ou tout près.",
+    "de": "Eine Person, die nebenan oder in der Nähe der eigenen Wohnung lebt.",
+    "es": "Persona que vive al lado de nuestra casa o muy cerca de ella.",
+    "it": "Persona che abita accanto a casa nostra o nelle vicinanze.",
+    "pt": "Pessoa que mora ao lado da nossa casa ou perto dela.",
+    "ru": "Человек, который живёт рядом с нашим домом или поблизости.",
+    "ar": "شخص يسكن بجانب بيتنا أو بالقرب منه.",
+    "hi": "वह व्यक्ति जो हमारे घर के बगल में या आस-पास रहता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "**隣人**がおすそ分けに野菜を持ってきてくれた。",
+    "en": "Our **neighbor** waters the plants while we are away.",
+    "zh": "我的**邻居**每天早上都会跟我打招呼。",
+    "fr": "Mon **voisin** m'a prêté une échelle hier.",
+    "de": "Unser **Nachbar** grüßt jeden Morgen freundlich.",
+    "es": "Mi **vecino** me ayudó a subir la compra.",
+    "it": "Il mio **vicino** mi ha prestato una scala.",
+    "pt": "Meu **vizinho** cuidou do cachorro durante a viagem.",
+    "ru": "Наш **сосед** всегда здоровается по утрам.",
+    "ar": "ساعدني **جار** من الحي في حمل الأغراض إلى البيت.",
+    "hi": "मेरा **पड़ोसी** रोज़ सुबह मुझे नमस्ते कहता है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "neighbor",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "neighbors",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:neighbor#1"
       }
     ],
@@ -62,67 +73,95 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "voisin",
-        "article": null,
+        "article": "le",
         "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "voisins",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:neighbor#1"
       }
     ],
     "de": [
       {
         "word": "Nachbar",
-        "article": null,
+        "article": "der",
         "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Nachbarn",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:neighbor#1"
       }
     ],
     "es": [
       {
         "word": "vecino",
-        "article": null,
+        "article": "el",
         "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vecinos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:neighbor#1"
       }
     ],
     "it": [
       {
         "word": "vicino",
-        "article": null,
+        "article": "il",
         "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vicini",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:neighbor#1"
       }
     ],
     "pt": [
       {
         "word": "vizinho",
-        "article": null,
+        "article": "o",
         "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vizinhos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:neighbor#1"
       }
     ],
@@ -131,22 +170,32 @@
         "word": "сосед",
         "article": null,
         "gender": "mf",
-        "plural": null,
+        "plural": "соседи",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:neighbor#1"
       }
     ],
     "ar": [
       {
         "word": "جار",
-        "article": null,
+        "article": "ال",
         "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "جيران",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:neighbor#1"
       }
     ],
@@ -155,10 +204,15 @@
         "word": "पड़ोसी",
         "article": null,
         "gender": "mf",
-        "plural": null,
+        "plural": "पड़ोसी",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:neighbor#1"
       }
     ]
