@@ -2,32 +2,35 @@
   "id": "m069",
   "art": "m069.webp",
   "domain": "time",
-  "broader": null,
+  "broader": {
+    "ja": "期間",
+    "en": "period of time"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "暦で数える、12か月ぶんの長さの期間。",
+    "en": "A period of twelve months in the calendar.",
+    "zh": "历法中由十二个月组成的一段时间。",
+    "fr": "Période de douze mois dans le calendrier.",
+    "de": "Ein Zeitraum von zwölf Monaten im Kalender.",
+    "es": "Período de doce meses en el calendario.",
+    "it": "Periodo di dodici mesi nel calendario.",
+    "pt": "Período de doze meses no calendário.",
+    "ru": "Промежуток времени в двенадцать месяцев по календарю.",
+    "ar": "مدة زمنية في التقويم تساوي اثني عشر شهرًا.",
+    "hi": "कैलेंडर के अनुसार बारह महीनों की अवधि।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "この町に引っ越してから、もう三**年**がたった。",
+    "en": "She has lived in Osaka for a **year**.",
+    "zh": "我在这个城市已经住了三**年**。",
+    "fr": "Il a déménagé il y a un **an**.",
+    "de": "Wir wohnen seit einem **Jahr** in dieser Stadt.",
+    "es": "Mi hermana vive en Chile desde hace un **año**.",
+    "it": "Abbiamo comprato questa casa un **anno** fa.",
+    "pt": "Meu irmão mora em Lisboa há um **ano**.",
+    "ru": "Мы живём в этом городе уже один **год**.",
+    "ar": "عشتُ في هذه المدينة **سنة** كاملة.",
+    "hi": "मैं इस शहर में एक **साल** से रह रहा हूँ।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "year",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "years",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:year#1"
       }
     ],
@@ -62,67 +73,110 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
-        "word": "année",
-        "article": null,
-        "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "word": "an",
+        "article": "l'",
+        "gender": "m",
+        "plural": "ans",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "année",
+        "article": "l'",
+        "gender": "f",
+        "plural": "années",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:year#1"
       }
     ],
     "de": [
       {
         "word": "Jahr",
-        "article": null,
+        "article": "das",
         "gender": "n",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Jahre",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:year#1"
       }
     ],
     "es": [
       {
         "word": "año",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "años",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:year#1"
       }
     ],
     "it": [
       {
         "word": "anno",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "anni",
+        "pluralArticle": "gli",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:year#1"
       }
     ],
     "pt": [
       {
         "word": "ano",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "anos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:year#1"
       }
     ],
@@ -131,34 +185,78 @@
         "word": "год",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "годы",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:year#1"
       }
     ],
     "ar": [
       {
         "word": "سنة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "سنوات",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:year#1"
+      },
+      {
+        "word": "عام",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أعوام",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
       {
+        "word": "साल",
+        "article": null,
+        "gender": "m",
+        "plural": "साल",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
         "word": "वर्ष",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "वर्ष",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:year#1"
       }
     ]

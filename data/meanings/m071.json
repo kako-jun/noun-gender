@@ -2,32 +2,35 @@
   "id": "m071",
   "art": "m071.webp",
   "domain": "time",
-  "broader": null,
+  "broader": {
+    "ja": "時間帯",
+    "en": "time of day"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "夜が明けてから昼になるまでの時間帯。",
+    "en": "The part of the day from sunrise until noon.",
+    "zh": "从天亮到中午之前的这段时间。",
+    "fr": "Partie de la journée qui va du lever du soleil jusqu'à midi.",
+    "de": "Der Teil des Tages vom Sonnenaufgang bis zum Mittag.",
+    "es": "Parte del día que va desde que amanece hasta el mediodía.",
+    "it": "Parte della giornata che va dall'alba fino a mezzogiorno.",
+    "pt": "Parte do dia que vai do nascer do sol até o meio-dia.",
+    "ru": "Часть суток от восхода солнца до полудня.",
+    "ar": "الجزء من اليوم الذي يمتد من شروق الشمس حتى الظهر.",
+    "hi": "दिन का वह हिस्सा जो सूर्योदय से दोपहर तक रहता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "毎日、**朝**は六時に起きて散歩をする。",
+    "en": "I like to read the newspaper in the **morning**.",
+    "zh": "每天**早晨**我都会去公园跑步。",
+    "fr": "Je bois un café chaque **matin** avant de partir.",
+    "de": "Am **Morgen** war die Luft noch ganz kühl.",
+    "es": "Cada **mañana** desayuno en la terraza.",
+    "it": "Ogni **mattina** prendo il caffè al bar sotto casa.",
+    "pt": "Toda **manhã** eu levo o cachorro para passear.",
+    "ru": "Каждое **утро** я пью чай с лимоном.",
+    "ar": "أحب أن أمشي في **صباح** هادئ قبل العمل.",
+    "hi": "मैं हर **सुबह** जल्दी उठकर टहलने जाता हूँ।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "morning",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "mornings",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:morning#1"
       }
     ],
@@ -62,67 +73,167 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "早上",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "上午",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "matin",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "matins",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:morning#1"
+      },
+      {
+        "word": "matinée",
+        "article": "la",
+        "gender": "f",
+        "plural": "matinées",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Morgen",
-        "article": null,
+        "article": "der",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:morning#1"
+      },
+      {
+        "word": "Vormittag",
+        "article": "der",
+        "gender": "m",
+        "plural": "Vormittage",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "es": [
       {
         "word": "mañana",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mañanas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:morning#1"
       }
     ],
     "it": [
       {
         "word": "mattina",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mattine",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:morning#1"
+      },
+      {
+        "word": "mattino",
+        "article": "il",
+        "gender": "m",
+        "plural": "mattini",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "manhã",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "manhãs",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:morning#1"
       }
     ],
@@ -131,22 +242,32 @@
         "word": "утро",
         "article": null,
         "gender": "n",
-        "plural": null,
+        "plural": "утра",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:morning#1"
       }
     ],
     "ar": [
       {
         "word": "صباح",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:morning#1"
       }
     ],
@@ -155,11 +276,31 @@
         "word": "सुबह",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "सुबहें",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:morning#1"
+      },
+      {
+        "word": "सवेरा",
+        "article": null,
+        "gender": "m",
+        "plural": "सवेरे",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

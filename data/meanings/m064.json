@@ -2,32 +2,35 @@
   "id": "m064",
   "art": "m064.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "気象現象",
+    "en": "weather phenomenon"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "空気が水平方向に流れる自然現象。",
+    "en": "Natural horizontal movement of air that you can feel or see in its effects.",
+    "zh": "空气在水平方向上流动的自然现象。",
+    "fr": "Déplacement naturel de l'air dans l'atmosphère.",
+    "de": "Natürliche, spürbare Bewegung der Luft in der Atmosphäre.",
+    "es": "Movimiento natural del aire en la atmósfera que se puede sentir.",
+    "it": "Movimento naturale dell'aria nell'atmosfera che si può avvertire.",
+    "pt": "Movimento natural do ar na atmosfera que se pode sentir.",
+    "ru": "Естественное движение воздуха в атмосфере, которое можно почувствовать.",
+    "ar": "حركة طبيعية للهواء في الغلاف الجوي يمكن الشعور بها.",
+    "hi": "वायुमंडल में हवा के बहने की प्राकृतिक गति, जिसे महसूस किया जा सकता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "今日は**風**が強くて、傘がさせない。",
+    "en": "A cold **wind** blew across the field all afternoon.",
+    "zh": "今天**风**很大，伞都撑不开。",
+    "fr": "Un **vent** froid soufflait sur la plage ce matin.",
+    "de": "Heute weht ein kalter **Wind** aus dem Norden.",
+    "es": "Hoy hace mucho **viento** y las hojas vuelan por la calle.",
+    "it": "Oggi c'è un **vento** forte che muove tutti i rami.",
+    "pt": "Hoje o **vento** está tão forte que derrubou o varal.",
+    "ru": "Сегодня дует сильный **ветер**, и листья летят по двору.",
+    "ar": "هبت **ريح** باردة من الشمال طوال الليل.",
+    "hi": "आज बहुत तेज़ **हवा** चल रही है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "wind",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "winds",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:wind#1"
       }
     ],
@@ -62,67 +73,95 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "vent",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vents",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:wind#1"
       }
     ],
     "de": [
       {
         "word": "Wind",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Winde",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:wind#1"
       }
     ],
     "es": [
       {
         "word": "viento",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vientos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:wind#1"
       }
     ],
     "it": [
       {
         "word": "vento",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "venti",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:wind#1"
       }
     ],
     "pt": [
       {
         "word": "vento",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ventos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:wind#1"
       }
     ],
@@ -131,23 +170,33 @@
         "word": "ветер",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "ветры",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:wind#1"
       }
     ],
     "ar": [
       {
-        "word": "رياح",
-        "article": null,
+        "word": "ريح",
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "رياح",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
-        "source": "old-data:wind#1"
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
@@ -155,11 +204,31 @@
         "word": "हवा",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "हवाएँ",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:wind#1"
+      },
+      {
+        "word": "पवन",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

@@ -2,32 +2,35 @@
   "id": "m060",
   "art": "m060.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "地形",
+    "en": "landform"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "周囲の土地より高くそびえる、大きな地形。",
+    "en": "A very high, large natural rise of land that stands above its surroundings.",
+    "zh": "高出周围地面、规模很大的陡峭地形。",
+    "fr": "Très grande élévation naturelle du terrain qui domine les environs.",
+    "de": "Eine sehr hohe, große natürliche Erhebung des Geländes, die ihre Umgebung überragt.",
+    "es": "Gran elevación natural del terreno que se alza por encima de lo que la rodea.",
+    "it": "Grande rilievo naturale del terreno che si innalza sopra il paesaggio circostante.",
+    "pt": "Grande elevação natural do terreno que se ergue acima do que a cerca.",
+    "ru": "Очень высокая и крупная природная возвышенность, поднимающаяся над окружающей местностью.",
+    "ar": "ارتفاع طبيعي كبير في الأرض يعلو على ما حوله.",
+    "hi": "धरती का वह बहुत ऊँचा और विशाल प्राकृतिक उभार जो आसपास की ज़मीन से ऊपर उठा होता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "夏休みに家族で**山**に登って、頂上でお弁当を食べた。",
+    "en": "We could see snow on top of the **mountain** all summer.",
+    "zh": "我们周末打算去爬**山**。",
+    "fr": "Le sommet de la **montagne** était couvert de neige.",
+    "de": "Wir sind am Sonntag auf den höchsten **Berg** der Gegend gestiegen.",
+    "es": "Subimos a la **montaña** para ver el amanecer.",
+    "it": "Il rifugio si trova in cima alla **montagna**.",
+    "pt": "No inverno, a **montanha** fica coberta de neve.",
+    "ru": "Эта **гора** — самая высокая в нашем крае.",
+    "ar": "صعدنا إلى قمة **جبل** عالٍ في الصباح الباكر.",
+    "hi": "हम सुबह-सुबह **पहाड़** की चोटी पर पहुँच गए।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "mountain",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "mountains",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:mountain#1"
       }
     ],
@@ -62,67 +73,94 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "montagne",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "montagnes",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mountain#1"
       }
     ],
     "de": [
       {
         "word": "Berg",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Berge",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mountain#1"
       }
     ],
     "es": [
       {
         "word": "montaña",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "montañas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mountain#1"
       }
     ],
     "it": [
       {
         "word": "montagna",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "montagne",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mountain#1"
       }
     ],
     "pt": [
       {
         "word": "montanha",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "montanhas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:mountain#1"
       }
     ],
@@ -131,34 +169,64 @@
         "word": "гора",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "горы",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mountain#1"
       }
     ],
     "ar": [
       {
         "word": "جبل",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "جبال",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mountain#1"
       }
     ],
     "hi": [
       {
+        "word": "पहाड़",
+        "article": null,
+        "gender": "m",
+        "plural": "पहाड़",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
         "word": "पर्वत",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "पर्वत",
         "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:mountain#1"
       }
     ]

@@ -2,32 +2,35 @@
   "id": "m068",
   "art": "m068.webp",
   "domain": "time",
-  "broader": null,
+  "broader": {
+    "ja": "時間帯",
+    "en": "time of day"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "日没から日の出までの、暗い時間帯。",
+    "en": "The dark part of the day, from sunset until sunrise.",
+    "zh": "从日落到日出之间天色黑暗的时段。",
+    "fr": "Période sombre de la journée, entre le coucher et le lever du soleil.",
+    "de": "Die dunkle Zeit des Tages zwischen Sonnenuntergang und Sonnenaufgang.",
+    "es": "Parte oscura del día, entre la puesta y la salida del sol.",
+    "it": "Parte buia della giornata, tra il tramonto e l'alba.",
+    "pt": "Parte escura do dia, entre o pôr do sol e o nascer do sol.",
+    "ru": "Тёмная часть суток между закатом и восходом солнца.",
+    "ar": "الفترة المظلمة من اليوم بين غروب الشمس وشروقها.",
+    "hi": "दिन का वह अँधेरा भाग जो सूर्यास्त से सूर्योदय तक रहता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "**夜**になると、町は静かになる。",
+    "en": "The stars came out as **night** fell.",
+    "zh": "**夜晚**的街道安静极了。",
+    "fr": "Les étoiles brillent dans la **nuit**.",
+    "de": "In der **Nacht** war es sehr still im Dorf.",
+    "es": "Los gatos salen a cazar de **noche**, cuando todo está oscuro.",
+    "it": "Di **notte** si sentono solo i grilli.",
+    "pt": "A **noite** caiu e as luzes da rua se acenderam.",
+    "ru": "Когда наступила **ночь**, в городе стало тихо.",
+    "ar": "كان **ليل** المدينة هادئًا.",
+    "hi": "**रात** में आसमान तारों से भर जाता है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "night",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "nights",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:night#1"
       }
     ],
@@ -62,67 +73,96 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "nuit",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "nuits",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:night#1"
       }
     ],
     "de": [
       {
         "word": "Nacht",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Nächte",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:night#1"
       }
     ],
     "es": [
       {
         "word": "noche",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "noches",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:night#1"
       }
     ],
     "it": [
       {
         "word": "notte",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "notti",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:night#1"
       }
     ],
     "pt": [
       {
         "word": "noite",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "noites",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:night#1"
       }
     ],
@@ -131,23 +171,48 @@
         "word": "ночь",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "ночи",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:night#1"
       }
     ],
     "ar": [
       {
         "word": "ليل",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:night#1"
+      },
+      {
+        "word": "ليلة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "ليالي",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
@@ -155,10 +220,15 @@
         "word": "रात",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "रातें",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:night#1"
       }
     ]

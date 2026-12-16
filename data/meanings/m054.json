@@ -2,32 +2,35 @@
   "id": "m054",
   "art": "m054.webp",
   "domain": "food",
-  "broader": null,
+  "broader": {
+    "ja": "調味料",
+    "en": "seasoning"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "食べ物に味をつけるために使う、白くて粒状のしょっぱい調味料。",
+    "en": "A white crystalline seasoning that gives food a savoury taste.",
+    "zh": "用来给食物调味的白色颗粒状咸味调料。",
+    "fr": "Condiment blanc, en petits grains, qu'on ajoute aux aliments pour leur donner du goût.",
+    "de": "Ein weißes, körniges Gewürz, mit dem man Speisen würzt.",
+    "es": "Condimento blanco y granulado, de sabor intenso, que se echa a la comida para darle gusto.",
+    "it": "Condimento bianco e granuloso, dal sapore intenso, che si aggiunge ai cibi per insaporirli.",
+    "pt": "Tempero branco e granulado, de sabor forte, usado para dar gosto à comida.",
+    "ru": "Белая зернистая приправа, которую добавляют в еду для вкуса.",
+    "ar": "توابل بيضاء حبيبية تُضاف إلى الطعام لإعطائه نكهة.",
+    "hi": "खाने में स्वाद लाने के लिए डाला जाने वाला सफ़ेद, दानेदार, खारा मसाला।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "スープに**塩**をひとつまみ加えた。",
+    "en": "Could you pass me the **salt**, please?",
+    "zh": "汤里再放一点儿**盐**就好了。",
+    "fr": "Passe-moi le **sel**, s'il te plaît.",
+    "de": "Gib mir bitte das **Salz** rüber.",
+    "es": "Pásame la **sal**, por favor.",
+    "it": "Passami il **sale**, per favore.",
+    "pt": "Pode passar o **sal**, por favor?",
+    "ru": "Передай, пожалуйста, **соль**.",
+    "ar": "ناولني **ملح** الطعام من فضلك.",
+    "hi": "सब्ज़ी में थोड़ा और **नमक** डाल दो।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -50,7 +57,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:salt#1"
       }
     ],
@@ -62,67 +73,94 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "sel",
-        "article": null,
+        "article": "le",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:salt#1"
       }
     ],
     "de": [
       {
         "word": "Salz",
-        "article": null,
+        "article": "das",
         "gender": "n",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:salt#1"
       }
     ],
     "es": [
       {
         "word": "sal",
-        "article": null,
+        "article": "la",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:salt#1"
       }
     ],
     "it": [
       {
         "word": "sale",
-        "article": null,
+        "article": "il",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:salt#1"
       }
     ],
     "pt": [
       {
         "word": "sal",
-        "article": null,
+        "article": "o",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:salt#1"
       }
     ],
@@ -134,19 +172,28 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:salt#1"
       }
     ],
     "ar": [
       {
         "word": "ملح",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:salt#1"
       }
     ],
@@ -158,7 +205,12 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:salt#1"
       }
     ]

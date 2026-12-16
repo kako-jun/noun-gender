@@ -2,32 +2,35 @@
   "id": "m059",
   "art": "m059.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "水の流れ",
+    "en": "watercourse"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "高い所から低い所へ、陸地の上を流れていく自然の水の流れ。",
+    "en": "A natural stream of water that flows across the land from higher ground to lower ground.",
+    "zh": "从高处流向低处、在陆地上流淌的天然水流。",
+    "fr": "Cours d'eau naturel qui s'écoule sur la terre depuis les hauteurs vers les terres basses.",
+    "de": "Ein natürlicher Wasserlauf, der über das Land von höherem zu tieferem Gelände fließt.",
+    "es": "Corriente natural de agua que fluye sobre la tierra desde lo alto hacia lo bajo.",
+    "it": "Corso d'acqua naturale che scorre sulla terra dalle zone alte verso quelle basse.",
+    "pt": "Corrente natural de água que corre sobre a terra, das partes altas para as baixas.",
+    "ru": "Естественный поток воды, текущий по земле с возвышенности вниз.",
+    "ar": "مجرى مائي طبيعي يجري على اليابسة من الأعلى إلى الأسفل.",
+    "hi": "ज़मीन पर ऊँचाई से नीचे की ओर बहने वाली पानी की प्राकृतिक धारा।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "夏休みに、近くの**川**で魚を釣った。",
+    "en": "We walked along the **river** until we reached the bridge.",
+    "zh": "孩子们在村边的**河**里捉小鱼。",
+    "fr": "Nous avons pique-niqué au bord de la **rivière**.",
+    "de": "Der **Fluss** ist nach dem Regen stark angeschwollen.",
+    "es": "Cruzamos el **río** por un puente de madera.",
+    "it": "Il **fiume** attraversa la città da nord a sud.",
+    "pt": "O **rio** nasce nas montanhas e corre até o mar.",
+    "ru": "Эта **река** берёт начало в горах.",
+    "ar": "يمرّ **نهر** صغير بجانب قريتنا.",
+    "hi": "गाँव के पास से एक **नदी** बहती है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "河川",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "river",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "rivers",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:river#1"
       }
     ],
@@ -62,67 +87,151 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "河流",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "江",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "rivière",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "rivières",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:river#1"
+      },
+      {
+        "word": "fleuve",
+        "article": "le",
+        "gender": "m",
+        "plural": "fleuves",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Fluss",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Flüsse",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:river#1"
+      },
+      {
+        "word": "Strom",
+        "article": "der",
+        "gender": "m",
+        "plural": "Ströme",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "es": [
       {
         "word": "río",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ríos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:river#1"
       }
     ],
     "it": [
       {
         "word": "fiume",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "fiumi",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:river#1"
       }
     ],
     "pt": [
       {
         "word": "rio",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "rios",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:river#1"
       }
     ],
@@ -131,22 +240,30 @@
         "word": "река",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "реки",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:river#1"
       }
     ],
     "ar": [
       {
         "word": "نهر",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "أنهار",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:river#1"
       }
     ],
@@ -155,10 +272,14 @@
         "word": "नदी",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "नदियाँ",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:river#1"
       }
     ]
