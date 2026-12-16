@@ -17,3 +17,9 @@ noun-gender-add-meaning スキルへの追記候補。書式: 手順番号／何
 - 手順4／例文の `**語**` が語形一致必須のため、ru・ar・hi で例文が不自然になりやすい（ru は目的格を要する文になる）。レビューが「文頭でなく主格が自然に入る文にせよ」と直す。patch_rules.md に「ru は主格がそのまま入る文（主語・述語）にする、ar は所有接尾辞が要る語は避ける」を足す。
 - 手順5／挿絵の並列4で m022 のみ codex 内部で「Argument list too long」の再試行が起き 約3分（失敗にはならず完走）。偽造なし。
 - 手順7／nit の取捨: hi の आंख（標準は आँख）は許容表記として却下（kaikki 引きの evidence が語に紐づくため）。
+
+## 区切り2（m024〜m033）の実績・気づき
+- 2社が割れた語 0件、kaikki も全語取得（NONE は ja/zh の一部のみ）。区切り2はレビューの指摘 must 0 / should 8 / nit 8。should の大半は tier（near にすべき語）と、ar・ru の例文が語形一致のため不自然（ar は所有接尾辞が要る文、ru は目的格が要る文）。patch_rules.md に「ru・ar の例文は主格・不定形が自然に入る文にする」を足すとよい。
+- 手順3／finalize の CHECK 行は多くが「kaikki が複数項目（別の品詞・別の性）を返して曖昧だが claude と codex が一致」で、checked:true にできる。CHECK＝要確認ではない。「採用≠claude/codex 多数派」の行だけが本当の要確認。→ 手順の説明に書く。
+- 手順3／採用した性が3根拠の一致と食い違った語を patch の sonnet が出した（区切り3: ru врач を mf、it studente を mf と書いたが kaikki・claude・codex は全て m）。finalize は採用値に合う根拠しか evidence に入れないので、**CHECK 行で採用値と3者が違う行は data の gender を直してから --write を再実行**する。手順に明記すべき。
+- 手順5／挿絵は題材を TSV にして xargs -P で回すと楽。m025（句点）のような抽象記号は「大きな黒い丸＋手書きの波線」で通った。題材に「no people」を書けば人は出ない。
