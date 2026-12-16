@@ -247,7 +247,11 @@ def test_checked_true_needs_evidence_by_language():
     assert check(d)[0] == []
     d["words"]["fr"][0].update(checked=True, evidence=["claude"])
     assert any("evidence" in e for e in check(d)[0])
+    d["words"]["fr"][0]["evidence"] = ["codex"]
+    assert any("evidence" in e for e in check(d)[0])
     d["words"]["fr"][0]["evidence"] = ["claude", "codex"]
+    assert check(d)[0] == []
+    d["words"]["fr"][0]["evidence"] = ["kaikki"]
     assert check(d)[0] == []
     d["words"]["ja"][0].pop("evidence")
     assert any("evidence" in e for e in check(d)[0])

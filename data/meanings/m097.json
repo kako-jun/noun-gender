@@ -133,9 +133,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:death#1"
       }
@@ -150,9 +148,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:death#1"
       }
@@ -167,9 +163,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:death#1"
       }
@@ -184,9 +178,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:death#1"
       }
@@ -201,9 +193,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:death#1"
       }
@@ -219,7 +209,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "old-data:death#1"
@@ -236,7 +225,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "old-data:death#1"
@@ -251,7 +239,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "llm"

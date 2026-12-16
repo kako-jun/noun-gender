@@ -118,8 +118,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data-person:doctor#1"
       }
@@ -134,9 +133,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data-person:doctor#1"
       }
@@ -151,9 +148,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data-person:doctor#1"
       }
@@ -168,9 +163,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data-person:doctor#1"
       }
@@ -185,9 +178,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data-person:doctor#1"
       }
@@ -202,9 +193,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data-person:doctor#1"
       }
@@ -220,7 +209,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "old-data-person:doctor#1"
@@ -236,7 +224,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "claude",
+          "kaikki",
           "codex"
         ],
         "source": "old-data-person:doctor#1"

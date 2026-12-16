@@ -117,8 +117,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:period#1"
       }
@@ -133,9 +132,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:period#1"
       },
@@ -148,9 +145,7 @@
         "tier": "near",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "llm"
       },
@@ -163,9 +158,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "llm"
       }
@@ -180,9 +173,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:period#1"
       },
@@ -195,9 +186,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "llm"
       }
@@ -212,9 +201,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:period#1"
       }
@@ -229,9 +216,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:period#1"
       }
@@ -246,9 +231,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:period#1"
       }
@@ -264,7 +247,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "old-data:period#1"
@@ -279,7 +261,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "llm"
@@ -296,7 +277,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "old-data:period#1"
@@ -311,7 +291,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "llm"

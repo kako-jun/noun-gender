@@ -90,9 +90,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:hand#1"
       }
@@ -107,7 +105,6 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
           "claude",
           "codex"
         ],
@@ -140,9 +137,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:hand#1"
       }
@@ -157,9 +152,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:hand#1"
       }
@@ -174,9 +167,7 @@
         "tier": "near",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "llm"
       },
@@ -189,9 +180,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:hand#1"
       }
@@ -207,7 +196,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "old-data:hand#1"
@@ -224,7 +212,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "old-data:hand#1"

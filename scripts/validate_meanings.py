@@ -125,11 +125,15 @@ def check_meaning(data, filename, validator, complete=False, art_dir=None):
             if w["word"] in seen:
                 errors.append(f"{where}: 同じ言語に同じ語が重複")
             seen.add(w["word"])
-            # checked:true の条件。性のある言語は独立の根拠が2つ以上、性の無い言語（ja en zh）は1つ以上
+            # checked:true の条件。性の無い言語（ja en zh）は根拠1つ以上。性のある言語は、外部データ（kaikki）で取れた、
+            # または外部で取れなかった語の2社の判定（claude と codex の両方）が揃っていること
             if w["checked"]:
-                need = 1 if lang in ("ja", "en", "zh") else 2
-                if len(w.get("evidence", [])) < need:
-                    errors.append(f"{where}: checked:true には evidence が {need} つ以上要る")
+                ev = set(w.get("evidence", []))
+                if lang in ("ja", "en", "zh"):
+                    if not ev:
+                        errors.append(f"{where}: checked:true には evidence が1つ以上要る")
+                elif "kaikki" not in ev and not {"claude", "codex"} <= ev:
+                    errors.append(f"{where}: checked:true には evidence に kaikki（外部データ）か、claude と codex の両方が要る")
 
     ex = data["example"]
     for lang in LANGS:

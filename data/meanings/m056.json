@@ -90,9 +90,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:sun#1"
       }
@@ -107,9 +105,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:sun#1"
       }
@@ -124,9 +120,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:sun#1"
       }
@@ -141,8 +135,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:sun#1"
       }
@@ -157,8 +150,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:sun#1"
       }
@@ -173,8 +165,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "codex"
+          "kaikki"
         ],
         "source": "old-data:sun#1"
       }
@@ -189,8 +180,8 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "codex",
-          "kaikki"
+          "claude",
+          "codex"
         ],
         "source": "old-data:sun#1"
       }
@@ -219,7 +210,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "claude",
+          "kaikki",
           "codex"
         ],
         "source": "old-data:sun#1"
