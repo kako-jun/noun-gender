@@ -2,32 +2,35 @@
   "id": "m017",
   "art": "m017.webp",
   "domain": "body",
-  "broader": null,
+  "broader": {
+    "ja": "目の部位",
+    "en": "part of the eye"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "目の中央にある、光を通す黒い丸い部分。",
+    "en": "The small black round opening at the center of the eye that lets light in.",
+    "zh": "眼睛中央让光线进入的黑色圆孔。",
+    "fr": "Ouverture noire et ronde au centre de l'œil, par où entre la lumière.",
+    "de": "Die runde schwarze Öffnung in der Mitte des Auges, durch die Licht einfällt.",
+    "es": "Abertura redonda y negra en el centro del ojo por donde entra la luz.",
+    "it": "Apertura rotonda e nera al centro dell'occhio, da cui entra la luce.",
+    "pt": "Abertura redonda e preta no centro do olho por onde a luz entra.",
+    "ru": "Круглое чёрное отверстие в центре глаза, через которое проходит свет.",
+    "ar": "الفتحة السوداء المستديرة في وسط العين التي يدخل منها الضوء.",
+    "hi": "आँख के बीच का गोल काला छेद, जिससे होकर रोशनी अंदर जाती है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "暗い部屋に入ると、**瞳孔**が大きく開く。",
+    "en": "In dim light, the **pupil** gets larger.",
+    "zh": "光线变暗时，**瞳孔**会放大。",
+    "fr": "Le médecin a éclairé la **pupille** avec une petite lampe.",
+    "de": "Im Dunkeln wird die **Pupille** weit.",
+    "es": "La **pupila** se contrae cuando hay mucha luz.",
+    "it": "Con la luce forte la **pupilla** si restringe.",
+    "pt": "A **pupila** se dilata quando o ambiente fica escuro.",
+    "ru": "В темноте **зрачок** расширяется.",
+    "ar": "يتسع **بؤبؤ** العين في الظلام.",
+    "hi": "अँधेरे में **पुतली** फैल जाती है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "pupil",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "pupils",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:pupil#d1"
       }
     ],
@@ -62,67 +73,96 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "pupille",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "pupilles",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Pupille",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Pupillen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "es": [
       {
         "word": "pupila",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "pupilas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "it": [
       {
         "word": "pupilla",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "pupille",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "pupila",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "pupilas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -131,22 +171,31 @@
         "word": "зрачок",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "зрачки",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "بؤبؤ",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -155,10 +204,15 @@
         "word": "पुतली",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "पुतलियाँ",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ]
