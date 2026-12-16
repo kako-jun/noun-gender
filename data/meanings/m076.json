@@ -2,32 +2,35 @@
   "id": "m076",
   "art": "m076.webp",
   "domain": "place",
-  "broader": null,
+  "broader": {
+    "ja": "道",
+    "en": "road"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "町なかで、両側に建物が並び、人や車が行き来するところ。",
+    "en": "A public way in a town with buildings along its sides, used by people and vehicles.",
+    "zh": "城镇中两侧有建筑、供人和车辆通行的道路。",
+    "fr": "Voie publique d'une ville, bordée de bâtiments, où circulent piétons et véhicules.",
+    "de": "Ein öffentlicher Weg in einer Ortschaft mit Gebäuden an den Seiten, auf dem Menschen und Fahrzeuge unterwegs sind.",
+    "es": "Vía pública de una población, con edificios a los lados, por donde circulan personas y vehículos.",
+    "it": "Via pubblica di un centro abitato, con edifici ai lati, dove passano persone e veicoli.",
+    "pt": "Via pública de uma cidade, com prédios dos dois lados, por onde passam pessoas e veículos.",
+    "ru": "Дорога в городе или посёлке с домами по сторонам, по которой ходят люди и ездят машины.",
+    "ar": "طريق عام داخل المدينة تصطف المباني على جانبيه ويسير فيه الناس والسيارات.",
+    "hi": "शहर या कस्बे का वह सार्वजनिक रास्ता जिसके दोनों ओर इमारतें होती हैं और जिस पर लोग और गाड़ियाँ चलती हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "雨上がりの**通り**を、傘を持った人たちが急ぎ足で歩いていた。",
+    "en": "The children played on the **street** in front of our house.",
+    "zh": "这条**街道**两边开满了小商店。",
+    "fr": "Il y a une boulangerie au bout de la **rue**.",
+    "de": "Wir wohnen in einer ruhigen **Straße** nahe dem Stadtzentrum.",
+    "es": "Vivo en una **calle** tranquila del centro.",
+    "it": "Abito in una **via** tranquilla vicino alla piazza.",
+    "pt": "A **rua** onde moro fica cheia de gente aos domingos.",
+    "ru": "Вечером **улица** перед нашим домом почти пустая.",
+    "ar": "يقع المقهى في **شارع** هادئ قرب السوق.",
+    "hi": "हमारे घर के सामने की **सड़क** पर शाम को बहुत भीड़ रहती है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "街路",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "street",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "streets",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:street#1"
       }
     ],
@@ -62,67 +87,139 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "马路",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "rue",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "rues",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:street#1"
       }
     ],
     "de": [
       {
         "word": "Straße",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Straßen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:street#1"
+      },
+      {
+        "word": "Gasse",
+        "article": "die",
+        "gender": "f",
+        "plural": "Gassen",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "es": [
       {
         "word": "calle",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "calles",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:street#1"
       }
     ],
     "it": [
       {
-        "word": "strada",
-        "article": null,
+        "word": "via",
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vie",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "strada",
+        "article": "la",
+        "gender": "f",
+        "plural": "strade",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:street#1"
       }
     ],
     "pt": [
       {
         "word": "rua",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ruas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:street#1"
       }
     ],
@@ -131,22 +228,32 @@
         "word": "улица",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "улицы",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:street#1"
       }
     ],
     "ar": [
       {
         "word": "شارع",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "شوارع",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:street#1"
       }
     ],
@@ -155,11 +262,31 @@
         "word": "सड़क",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "सड़कें",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:street#1"
+      },
+      {
+        "word": "गली",
+        "article": null,
+        "gender": "f",
+        "plural": "गलियाँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },
