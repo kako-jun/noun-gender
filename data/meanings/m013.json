@@ -2,32 +2,35 @@
   "id": "m013",
   "art": "m013.webp",
   "domain": "body",
-  "broader": null,
+  "broader": {
+    "ja": "身体の部位",
+    "en": "body part"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "手や足の指の先をおおう、硬くて薄い板状のもの。",
+    "en": "The hard, thin plate that covers the tip of a finger or toe.",
+    "zh": "覆盖在手指或脚趾末端的坚硬薄片。",
+    "fr": "Plaque dure et fine qui recouvre le bout d'un doigt de la main ou du pied.",
+    "de": "Die harte, dünne Platte an der Spitze eines Fingers oder Zehs.",
+    "es": "Lámina dura y delgada que cubre la punta de un dedo de la mano o del pie.",
+    "it": "Lamina dura e sottile che ricopre la punta di un dito della mano o del piede.",
+    "pt": "Lâmina dura e fina que cobre a ponta de um dedo da mão ou do pé.",
+    "ru": "Твёрдая тонкая пластинка на кончике пальца руки или ноги.",
+    "ar": "صفيحة صلبة رقيقة تغطي طرف إصبع اليد أو القدم.",
+    "hi": "हाथ या पैर की उँगली के सिरे को ढकने वाली कड़ी, पतली परत।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "伸びた**爪**を切ったら、指先が軽くなった。",
+    "en": "She painted each **nail** bright red.",
+    "zh": "他的**指甲**太长了，该剪了。",
+    "fr": "Elle a verni chaque **ongle** en rouge.",
+    "de": "Beim Klettern habe ich mir einen **Nagel** abgebrochen.",
+    "es": "Se pintó cada **uña** de color rosa.",
+    "it": "Si è rotta una **unghia** mentre apriva la scatola.",
+    "pt": "Ela cortou a **unha** do dedão antes de calçar o sapato.",
+    "ru": "Он отрастил длинный **ноготь** на мизинце.",
+    "ar": "انكسر **ظفر** إصبعي أثناء العمل.",
+    "hi": "उसने अपना बढ़ा हुआ **नाखून** काट दिया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,11 +54,29 @@
         "word": "nail",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "nails",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:nail#d1"
+      },
+      {
+        "word": "fingernail",
+        "article": null,
+        "gender": "—",
+        "plural": "fingernails",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,67 +87,96 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "ongle",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ongles",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Nagel",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Nägel",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "es": [
       {
         "word": "uña",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "uñas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "it": [
       {
         "word": "unghia",
-        "article": null,
+        "article": "l'",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "unghie",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "unha",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "unhas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -131,22 +185,32 @@
         "word": "ноготь",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "ногти",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "ظفر",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "أظافر",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -155,10 +219,15 @@
         "word": "नाखून",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "नाखून",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ]
