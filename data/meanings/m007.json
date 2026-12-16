@@ -2,32 +2,35 @@
   "id": "m007",
   "art": "m007.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "水源",
+    "en": "water source"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "地面や岩の間から地下水が自然に湧き出ている場所。",
+    "en": "A place where water flows naturally out of the ground or from between rocks.",
+    "zh": "地下水从地面或岩石缝隙中自然涌出的地方。",
+    "fr": "Endroit où l'eau sort naturellement de terre ou d'entre les rochers.",
+    "de": "Eine Stelle, an der Wasser von selbst aus dem Boden oder zwischen Felsen austritt.",
+    "es": "Lugar donde el agua brota de forma natural de la tierra o entre las rocas.",
+    "it": "Luogo in cui l'acqua esce naturalmente dal terreno o tra le rocce.",
+    "pt": "Lugar onde a água brota naturalmente do solo ou entre as rochas.",
+    "ru": "Место, где вода сама выходит из земли или из-под камней.",
+    "ar": "مكان تخرج منه المياه الجوفية بشكل طبيعي من الأرض أو من بين الصخور.",
+    "hi": "वह जगह जहाँ ज़मीन या चट्टानों के बीच से पानी अपने आप निकलता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "山道の途中に、冷たい水が湧く**泉**があった。",
+    "en": "We filled our bottles at a **spring** halfway up the mountain.",
+    "zh": "石缝里有一个小小的**泉眼**，水不停地往外冒。",
+    "fr": "Le village s'est installé près d'une **source** d'eau fraîche.",
+    "de": "Am Waldrand gibt es eine **Quelle** mit klarem Wasser.",
+    "es": "Los excursionistas bebieron agua fresca de un **manantial**.",
+    "it": "Abbiamo riempito le borracce a una **sorgente** vicino al sentiero.",
+    "pt": "Enchemos as garrafas numa **nascente** no meio da trilha.",
+    "ru": "В лесу мы нашли **родник** с ледяной водой.",
+    "ar": "شربنا من **ينبوع** صافٍ عند سفح الجبل.",
+    "hi": "पहाड़ की तलहटी में एक **सोता** है, जहाँ से ठंडा पानी निकलता है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,82 +54,114 @@
         "word": "spring",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "springs",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:spring#d2"
       }
     ],
     "zh": [
       {
-        "word": "泉水",
+        "word": "泉眼",
         "article": null,
         "gender": "—",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "source",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "sources",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Quelle",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Quellen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "es": [
       {
         "word": "manantial",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "manantiales",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "it": [
       {
         "word": "sorgente",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "sorgenti",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "nascente",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "nascentes",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -131,34 +170,63 @@
         "word": "родник",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "родники",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "ينبوع",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ينابيع",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "عين",
+        "article": "ال",
+        "gender": "f",
+        "plural": "عيون",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "hi": [
       {
-        "word": "झरना",
+        "word": "सोता",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "सोते",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ]
