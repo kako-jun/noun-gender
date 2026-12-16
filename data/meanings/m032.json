@@ -2,32 +2,35 @@
   "id": "m032",
   "art": "m032.webp",
   "domain": "body",
-  "broader": null,
+  "broader": {
+    "ja": "器官",
+    "en": "organ"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "胸の中にあり、血液を全身に送り出す筋肉質の器官。",
+    "en": "The muscular organ in the chest that pumps blood through the body.",
+    "zh": "位于胸腔内、将血液输送到全身的肌肉器官。",
+    "fr": "Organe musculaire situé dans la poitrine qui propulse le sang dans tout le corps.",
+    "de": "Das muskulöse Organ in der Brust, das das Blut durch den Körper pumpt.",
+    "es": "Órgano muscular del pecho que bombea la sangre por todo el cuerpo.",
+    "it": "Organo muscolare del torace che pompa il sangue in tutto il corpo.",
+    "pt": "Órgão muscular do peito que bombeia o sangue para todo o corpo.",
+    "ru": "Мышечный орган в груди, который перекачивает кровь по всему телу.",
+    "ar": "عضو عضلي في الصدر يضخ الدم إلى أنحاء الجسم.",
+    "hi": "छाती में स्थित मांसपेशियों वाला अंग जो पूरे शरीर में खून पहुँचाता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "走ったあとは**心臓**がどきどきしている。",
+    "en": "The doctor listened to my **heart** with a stethoscope.",
+    "zh": "医生用听诊器听了听我的**心脏**。",
+    "fr": "Le médecin a écouté mon **cœur** avec un stéthoscope.",
+    "de": "Der Arzt hörte mein **Herz** mit dem Stethoskop ab.",
+    "es": "El médico escuchó mi **corazón** con el estetoscopio.",
+    "it": "Il medico ha ascoltato il mio **cuore** con lo stetoscopio.",
+    "pt": "O médico auscultou meu **coração** com o estetoscópio.",
+    "ru": "Врач послушал моё **сердце** стетоскопом.",
+    "ar": "استمع الطبيب إلى **قلب** المريض بالسماعة.",
+    "hi": "डॉक्टर ने स्टेथोस्कोप से मेरा **दिल** सुना।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "heart",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "hearts",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:heart#1"
       }
     ],
@@ -62,67 +73,93 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "cœur",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cœurs",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:heart#1"
       }
     ],
     "de": [
       {
         "word": "Herz",
-        "article": null,
+        "article": "das",
         "gender": "n",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Herzen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:heart#1"
       }
     ],
     "es": [
       {
         "word": "corazón",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "corazones",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:heart#1"
       }
     ],
     "it": [
       {
         "word": "cuore",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cuori",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:heart#1"
       }
     ],
     "pt": [
       {
         "word": "coração",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "corações",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:heart#1"
       }
     ],
@@ -131,22 +168,32 @@
         "word": "сердце",
         "article": null,
         "gender": "n",
-        "plural": null,
+        "plural": "сердца",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:heart#1"
       }
     ],
     "ar": [
       {
         "word": "قلب",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "قلوب",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:heart#1"
       }
     ],
@@ -155,10 +202,15 @@
         "word": "दिल",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "दिल",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:heart#1"
       }
     ]
