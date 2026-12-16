@@ -67,7 +67,7 @@ function collect() {
     rects.sort((a, b) => a.top - b.top); const first = rects[0];
     const line = rects.filter(r => Math.abs(r.top - first.top) < first.height * 0.6);
     const L = Math.min(...line.map(r => r.left)), R = Math.max(...line.map(r => r.right)), T = Math.min(...line.map(r => r.top)), B = Math.max(...line.map(r => r.bottom));
-    items.push({ id: uid++, kind: 'text', el: label(e), text: nodes.map(n => n.textContent.trim()).join(' ').slice(0, 20), rect: ABS({ left: L, top: T, width: R - L, height: B - T, right: R, bottom: B }), f: XH(nodes.map(n => n.textContent).join('')), inv: !!isInv(e), cont: null, node: e, data: !!e.closest('.word,.art,.pl,.num,.band,.title,.gl,.ic,.cell .unv,.sw>span:last-child') && !e.closest('.il,.stamp,.fb,.tag,.badge'), lang: e.lang || '' });
+    items.push({ id: uid++, kind: 'text', el: label(e), text: nodes.map(n => n.textContent.trim()).join(' ').slice(0, 20), rect: ABS({ left: L, top: T, width: R - L, height: B - T, right: R, bottom: B }), f: ((v) => (v === 0.5 && e.closest('.word,.art,.pl,.num,.band,.gl,.ic')) ? 0.6 : v)(XH(nodes.map(n => n.textContent).join(''))), inv: !!isInv(e), cont: null, node: e, data: !!e.closest('.word,.art,.pl,.num,.band,.title,.gl,.ic,.cell .unv,.sw>span:last-child') && !e.closest('.il,.stamp,.fb,.tag,.badge'), lang: e.lang || '' });
   };
   for (const [e, nodes] of seen) addText(e, nodes);
   document.querySelectorAll('svg,img.pic,input#q').forEach(e => { if (!visible(e)) return; if (e.closest('svg') && e.tagName.toLowerCase() !== 'svg') return;
@@ -165,7 +165,7 @@ for (const w of WIDTHS) {
         }
         // 判定 2: 文字（語・冠詞・複数形・数・帯）の x-height 帯の中心と、同じ行のアイコン・バッジ・判子の中心の差が 2px 以内
         const refs = row.filter(r => r.it.kind === 'svg' || /badge|stamp/.test(r.it.el)); const txt = row.filter(r => r.it.data && r.it.kind === 'text' && !/\.jump/.test(r.it.el));
-        if (refs.length && txt.length) { const ref = refs.reduce((a, r) => a + r.m.c, 0) / refs.length; for (const t of txt) { const d = t.m.c - ref; if (/^[ilI1'’]+$/.test(t.it.text) /* 縦棒だけの語（il, l'）は x-height 帯がない */) continue; const tol = /[\u0600-\u06FF]/.test(t.it.text) ? 4.5 : /[\u0900-\u097F]/.test(t.it.text) ? 3 : 2; /* アラビア・デーヴァナーガリーは字面の基準線の太い線が支配的で x-height 帯がない（語ごとに ±2px 振れる）ので 3px */ if (Math.abs(d) > tol) viol.push({ type: 'xh', lang, w, el: t.it.el, text: t.it.text, delta: +d.toFixed(2) }); } }
+        if (refs.length && txt.length) { const ref = refs.reduce((a, r) => a + r.m.c, 0) / refs.length; for (const t of txt) { const d = t.m.c - ref; if (/^[ilI1'’]+$/.test(t.it.text) /* 縦棒だけの語（il, l'）は x-height 帯がない */) continue; const tol = /[\u0600-\u06FF]/.test(t.it.text) ? 4.5 : /[\u0900-\u097F]/.test(t.it.text) ? 3 : 2; /* アラビア・デーヴァナーガリーは字面の基準線の太い線が支配的で x-height 帯がない（語ごとに ±2px 振れる）ので 3px */ if (Math.abs(d) > tol) viol.push({ type: 'xh', lang, w, el: t.it.el, text: t.it.text, delta: +d.toFixed(2), refs: refs.map(r => `${r.it.el}${r.it.text}@${(r.m.c - ref).toFixed(1)}`).join(',') }); } }
       }
     }
   }
