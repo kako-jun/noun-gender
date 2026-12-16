@@ -60,6 +60,13 @@ try {
       ok(new URL(page.url()).hash === h1, '進むが効く');
     }
 
+    // 冠詞つき・複数形・定義文でも引ける（データから例を探す）
+    const withPl = data.meanings.flatMap((m) => (m.words.fr || []).filter((w) => w.plural && w.pluralArticle).map((w) => ({ id: m.id, q: `${w.pluralArticle} ${w.plural}`.replace(/' /, "'") })))[0];
+    if (withPl) { await page.fill('#q', withPl.q); await page.waitForTimeout(100); ok((await page.locator(`#list .card[data-id=${withPl.id}]`).count()) === 1, `冠詞つきの複数形「${withPl.q}」で引ける`); }
+    const gl = data.meanings.find((m) => m.gloss.ja);
+    if (gl) { const gq = gl.gloss.ja.slice(0, 4); await page.fill('#q', gq); await page.waitForTimeout(100); ok((await page.locator(`#list .card[data-id=${gl.id}]`).count()) === 1, `定義文「${gq}」で引ける`); }
+    await page.fill('#q', q); await page.waitForTimeout(100);
+
     await page.click('#views button[data-c=fr]');
     ok((await page.evaluate(() => document.documentElement.lang)) === 'fr', '言語切替（fr）');
     ok((await page.evaluate(() => localStorage.getItem('ng.view'))) === 'fr', '選択が localStorage に保存される');

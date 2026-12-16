@@ -25,7 +25,7 @@ if (!process.argv.includes('--child')) {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'audit-')); const results = []; let next = 0;
   const worker = async () => { while (next < tasks.length) { const [w, l] = tasks[next++]; const out = path.join(tmp, `${w}-${l}.json`);
     await new Promise(r => spawn(process.execPath, [fileURLToPath(import.meta.url), '--child', '--widths', String(w), '--langs', l, '--base', srv.url, '--limit', String(LIMIT), '--ids', IDS, '--home', arg('home', '1'), '--json', out], { stdio: 'ignore', env: process.env }).on('close', r));
-    try { results.push({ w, l, ...JSON.parse(fs.readFileSync(out, 'utf8')) }); } catch { results.push({ w, l, error: true, violations: [], widths: {} }); } } };
+    try { const r0 = JSON.parse(fs.readFileSync(out, 'utf8')); results.push({ w, l, ...r0 }); console.error(`done w${w} ${l}: checked ${r0.widths[w].checked}, violations ${r0.violations.length} (${results.length}/${tasks.length})`); } catch { results.push({ w, l, error: true, violations: [], widths: {} }); } } };
   await Promise.all(Array.from({ length: jobs }, worker));
   let total = 0, all = [];
   for (const w of WIDTHS) { let chk = 0, vio = 0, mx = 0; const per = [];

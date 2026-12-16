@@ -211,7 +211,7 @@ html:lang(ar) #back .arr{top:1px}
 html:lang(ar) .views button[data-c]{position:relative;top:1px}
 html:lang(ar) .tag{--ny:4px}
 html:lang(ar) .lang .lc{top:-1px}
-html:lang(ar) .lang .ln{transform:translateY(-.5px)}
+html:lang(ar) .lang .ln{transform:translateY(-.6px)}
 html:lang(ar) .fb-l{top:-1px}
 /* ヒンディー語の UI */
 html:lang(hi){--qt:3px}
@@ -224,7 +224,8 @@ html:lang(hi) .lang .ln{transform:translateY(-.5px)}
 /* 戻るボタンの矢印と文字を、検索欄の字面の中心へサブピクセルで寄せる（--ay。transform は丸められない） */
 #backlbl{transform:translateY(var(--ay,0px))}
 html:is(:lang(es),:lang(it),:lang(ru)) #back{--ay:.6px}
-html:lang(pt) #backlbl{--ay:1px}
+html:lang(pt) #back{--ay:.8px}
+html:lang(pt) #backlbl{--ay:2.2px}
 html:is(:lang(en),:lang(de)) #back{--ay:-.5px}
 @media (max-width:759px){
  html:lang(fr) #back{--ay:.6px}
