@@ -2,32 +2,35 @@
   "id": "m073",
   "art": "m073.webp",
   "domain": "place",
-  "broader": null,
+  "broader": {
+    "ja": "居住地",
+    "en": "settlement"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "たくさんの人が住み、建物や店や仕事が集まっている大きな町。",
+    "en": "A large place where many people live and work, with many buildings, shops and streets.",
+    "zh": "很多人居住和工作、建筑与商店密集的大型聚居地。",
+    "fr": "Grande agglomération où vivent et travaillent de nombreuses personnes, avec beaucoup de bâtiments et de commerces.",
+    "de": "Ein großer Ort, an dem viele Menschen wohnen und arbeiten und der viele Gebäude, Geschäfte und Straßen hat.",
+    "es": "Lugar grande donde viven y trabajan muchas personas, con muchos edificios, tiendas y calles.",
+    "it": "Grande centro abitato dove vivono e lavorano molte persone, con molti edifici, negozi e strade.",
+    "pt": "Lugar grande onde vivem e trabalham muitas pessoas, com muitos prédios, lojas e ruas.",
+    "ru": "Большое поселение, где живут и работают многие люди и есть много зданий, магазинов и улиц.",
+    "ar": "مكان كبير يعيش ويعمل فيه كثير من الناس وفيه مبانٍ ومتاجر وشوارع كثيرة.",
+    "hi": "बड़ी बस्ती जहाँ बहुत-से लोग रहते और काम करते हैं और जहाँ बहुत इमारतें, दुकानें और सड़कें होती हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "大学を出てから、東京のような大きな**都市**で働きたいと思っている。",
+    "en": "Millions of people commute into the **city** every morning.",
+    "zh": "他大学毕业后搬到了一座大**城市**工作。",
+    "fr": "Elle a quitté son village pour vivre dans une grande **ville**.",
+    "de": "Nach dem Studium zog sie in eine große **Stadt**.",
+    "es": "Mi hermano se mudó a una **ciudad** enorme para trabajar.",
+    "it": "Vorrei vivere in una **città** con tanti musei e teatri.",
+    "pt": "Ela se mudou para uma **cidade** grande em busca de emprego.",
+    "ru": "После школы он уехал учиться в большой **город**.",
+    "ar": "انتقلت عائلتي من القرية إلى **مدينة** كبيرة بحثًا عن عمل.",
+    "hi": "वह नौकरी की तलाश में गाँव से एक बड़े **शहर** चला गया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "都会",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "city",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "cities",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:city#1"
       }
     ],
@@ -62,67 +87,110 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "都市",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "ville",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "villes",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:city#1"
       }
     ],
     "de": [
       {
         "word": "Stadt",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Städte",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:city#1"
       }
     ],
     "es": [
       {
         "word": "ciudad",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ciudades",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:city#1"
       }
     ],
     "it": [
       {
         "word": "città",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "città",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:city#1"
       }
     ],
     "pt": [
       {
         "word": "cidade",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cidades",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:city#1"
       }
     ],
@@ -131,22 +199,32 @@
         "word": "город",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "города",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:city#1"
       }
     ],
     "ar": [
       {
         "word": "مدينة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "مدن",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:city#1"
       }
     ],
@@ -155,10 +233,15 @@
         "word": "शहर",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "शहर",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:city#1"
       }
     ]
