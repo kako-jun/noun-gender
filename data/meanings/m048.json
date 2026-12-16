@@ -2,32 +2,35 @@
   "id": "m048",
   "art": "m048.webp",
   "domain": "food",
-  "broader": null,
+  "broader": {
+    "ja": "食べ物",
+    "en": "food"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "小麦粉などの生地を発酵させて焼いた、主食になる食べ物。",
+    "en": "A staple food made by baking dough of flour and water, usually risen with yeast.",
+    "zh": "用面粉等做成面团，经发酵后烤制而成的主食。",
+    "fr": "Aliment de base fait de pâte de farine levée et cuite au four.",
+    "de": "Ein Grundnahrungsmittel aus gebackenem Teig aus Mehl und Wasser.",
+    "es": "Alimento básico hecho con masa de harina fermentada y cocida al horno.",
+    "it": "Alimento di base fatto con un impasto di farina lievitato e cotto al forno.",
+    "pt": "Alimento básico feito de massa de farinha fermentada e assada no forno.",
+    "ru": "Основной продукт питания, который пекут из теста на муке.",
+    "ar": "طعام أساسي يُصنع من عجين الدقيق المخمّر ويُخبز في الفرن.",
+    "hi": "आटे या मैदे को गूँधकर और ख़मीर उठाकर सेंकने से बना मुख्य भोजन।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "朝ごはんに**パン**とコーヒーをいただいた。",
+    "en": "I bought some fresh **bread** at the bakery.",
+    "zh": "早饭我吃了两片**面包**和一个鸡蛋。",
+    "fr": "Je vais acheter du **pain** à la boulangerie.",
+    "de": "Zum Frühstück esse ich gern frisches **Brot** mit Butter.",
+    "es": "Compré **pan** recién hecho en la panadería.",
+    "it": "A colazione mangio sempre il **pane** con la marmellata.",
+    "pt": "Comprei **pão** quentinho na padaria hoje de manhã.",
+    "ru": "Я зашёл в магазин и купил свежий **хлеб**.",
+    "ar": "اشتريتُ **خبز** طازجًا من المخبز القريب.",
+    "hi": "मैंने नाश्ते में मक्खन के साथ **ब्रेड** खाई।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -50,7 +57,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:bread#1"
       }
     ],
@@ -62,67 +73,86 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "pain",
-        "article": null,
+        "article": "le",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:bread#1"
       }
     ],
     "de": [
       {
         "word": "Brot",
-        "article": null,
+        "article": "das",
         "gender": "n",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:bread#1"
       }
     ],
     "es": [
       {
         "word": "pan",
-        "article": null,
+        "article": "el",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:bread#1"
       }
     ],
     "it": [
       {
         "word": "pane",
-        "article": null,
+        "article": "il",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:bread#1"
       }
     ],
     "pt": [
       {
         "word": "pão",
-        "article": null,
+        "article": "o",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:bread#1"
       }
     ],
@@ -134,31 +164,56 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:bread#1"
       }
     ],
     "ar": [
       {
         "word": "خبز",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:bread#1"
       }
     ],
     "hi": [
       {
-        "word": "रोटी",
+        "word": "ब्रेड",
         "article": null,
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "रोटी",
+        "article": null,
+        "gender": "f",
+        "plural": "रोटियाँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:bread#1"
       }
     ]

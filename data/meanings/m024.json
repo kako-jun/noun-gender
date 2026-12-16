@@ -2,32 +2,35 @@
   "id": "m024",
   "art": "m024.webp",
   "domain": "time",
-  "broader": null,
+  "broader": {
+    "ja": "時間の単位",
+    "en": "span of time"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "始まりと終わりで区切られた、ひとまとまりの時間。",
+    "en": "A stretch of time with a beginning and an end.",
+    "zh": "有起点和终点的一段时间。",
+    "fr": "Laps de temps délimité par un début et une fin.",
+    "de": "Ein durch Anfang und Ende begrenzter Abschnitt der Zeit.",
+    "es": "Tramo de tiempo delimitado por un comienzo y un final.",
+    "it": "Tratto di tempo delimitato da un inizio e da una fine.",
+    "pt": "Trecho de tempo delimitado por um começo e um fim.",
+    "ru": "Отрезок времени, ограниченный началом и концом.",
+    "ar": "مقطع من الزمن له بداية ونهاية.",
+    "hi": "समय का वह हिस्सा जिसकी शुरुआत और अंत तय हो।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "試験の**期間**中は、図書館が夜遅くまで開いている。",
+    "en": "The store is closed for a short **period** each winter.",
+    "zh": "那个**时期**，人们的生活还很艰苦。",
+    "fr": "Pendant cette **période**, le musée reste fermé le lundi.",
+    "de": "In diesem **Zeitraum** bleibt das Schwimmbad geschlossen.",
+    "es": "Durante ese **período** hubo muchas lluvias en la región.",
+    "it": "In quel **periodo** la città era molto tranquilla.",
+    "pt": "Naquele **período**, a família morava no interior.",
+    "ru": "В этот **период** магазин работает до девяти вечера.",
+    "ar": "خلال **فترة** الامتحانات تبقى المكتبة مفتوحة حتى وقت متأخر.",
+    "hi": "परीक्षा की **अवधि** में पुस्तकालय देर तक खुला रहता है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "時期",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "period",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "periods",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:period#1"
       }
     ],
@@ -62,67 +87,137 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "期间",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "période",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "périodes",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:period#1"
       }
     ],
     "de": [
       {
         "word": "Zeitraum",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Zeiträume",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:period#1"
+      },
+      {
+        "word": "Periode",
+        "article": "die",
+        "gender": "f",
+        "plural": "Perioden",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Zeitabschnitt",
+        "article": "der",
+        "gender": "m",
+        "plural": "Zeitabschnitte",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "es": [
       {
         "word": "período",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "períodos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:period#1"
+      },
+      {
+        "word": "periodo",
+        "article": "el",
+        "gender": "m",
+        "plural": "periodos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "it": [
       {
         "word": "periodo",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "periodi",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:period#1"
       }
     ],
     "pt": [
       {
         "word": "período",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "períodos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:period#1"
       }
     ],
@@ -131,23 +226,44 @@
         "word": "период",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "периоды",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:period#1"
       }
     ],
     "ar": [
       {
         "word": "فترة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "فترات",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:period#1"
+      },
+      {
+        "word": "مدة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "مدد",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
@@ -155,11 +271,29 @@
         "word": "अवधि",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "अवधियाँ",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:period#1"
+      },
+      {
+        "word": "दौर",
+        "article": null,
+        "gender": "m",
+        "plural": "दौर",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

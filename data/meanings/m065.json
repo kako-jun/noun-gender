@@ -2,32 +2,35 @@
   "id": "m065",
   "art": "m065.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "降水",
+    "en": "precipitation"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "冷たい空から降ってくる、白くて軽い氷の結晶。",
+    "en": "White, soft flakes of frozen water that fall from the cold sky.",
+    "zh": "从寒冷的天空飘落的白色轻软的冰晶。",
+    "fr": "Flocons blancs et légers d'eau gelée qui tombent du ciel par temps froid.",
+    "de": "Weiße, leichte Flocken aus gefrorenem Wasser, die bei Kälte vom Himmel fallen.",
+    "es": "Copos blancos y ligeros de agua helada que caen del cielo cuando hace frío.",
+    "it": "Fiocchi bianchi e leggeri di acqua ghiacciata che cadono dal cielo quando fa freddo.",
+    "pt": "Flocos brancos e leves de água congelada que caem do céu quando faz frio.",
+    "ru": "Белые лёгкие хлопья замёрзшей воды, которые падают с неба в холодную погоду.",
+    "ar": "رقائق بيضاء خفيفة من الماء المتجمد تسقط من السماء في الطقس البارد.",
+    "hi": "जमे हुए पानी के सफ़ेद, हल्के कण जो ठंड में आसमान से गिरते हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "朝起きると、庭いちめんに**雪**が積もっていた。",
+    "en": "We woke up to a foot of fresh **snow**.",
+    "zh": "昨晚下了一场大**雪**，整个村子都白了。",
+    "fr": "La **neige** est tombée toute la nuit sur le village.",
+    "de": "Über Nacht ist viel **Schnee** gefallen.",
+    "es": "Los niños salieron a jugar con la **nieve**.",
+    "it": "Sulle montagne è caduta molta **neve** durante la notte.",
+    "pt": "As crianças fizeram um boneco com a **neve** do quintal.",
+    "ru": "Ночью выпал глубокий **снег**, и двор стал белым.",
+    "ar": "تساقط **ثلج** كثيف على الجبال طوال الليل.",
+    "hi": "सुबह उठकर देखा तो पहाड़ों पर **बर्फ** गिर चुकी थी।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -50,7 +57,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:snow#1"
       }
     ],
@@ -62,67 +73,85 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "neige",
-        "article": null,
+        "article": "la",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:snow#1"
       }
     ],
     "de": [
       {
         "word": "Schnee",
-        "article": null,
+        "article": "der",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:snow#1"
       }
     ],
     "es": [
       {
         "word": "nieve",
-        "article": null,
+        "article": "la",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:snow#1"
       }
     ],
     "it": [
       {
         "word": "neve",
-        "article": null,
+        "article": "la",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:snow#1"
       }
     ],
     "pt": [
       {
         "word": "neve",
-        "article": null,
+        "article": "a",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:snow#1"
       }
     ],
@@ -134,19 +163,26 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:snow#1"
       }
     ],
     "ar": [
       {
         "word": "ثلج",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ثلوج",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:snow#1"
       }
     ],
@@ -158,7 +194,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:snow#1"
       }
     ]

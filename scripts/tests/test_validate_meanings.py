@@ -179,3 +179,85 @@ def test_strict_turns_warning_into_failure(tmp_path):
 
 def test_main_missing_path_returns_2(tmp_path):
     assert vm.main([str(tmp_path / "nope")]) == 2
+
+
+def full():
+    d = base()
+    for l in vm.LANGS:
+        d["gloss"][l] = "g"
+        d["example"][l] = f"**{d['words'][l][0]['word']}**"
+    return d
+
+
+def _art(tmp, size=100, name="m001.webp"):
+    (tmp / name).write_bytes(b"x" * size)
+
+
+def cc(d, tmp):
+    return vm.check_meaning(d, "m001.json", VALIDATOR, complete=True, art_dir=tmp)[0]
+
+
+def test_es_el_feminine_a_initial_allowed_but_not_others():
+    d = base(); d["words"]["es"][0].update(word="agua", article="el")
+    assert check(d)[0] == []
+    d["words"]["es"][0].update(word="águila", article="el")
+    assert check(d)[0] == []
+    d["words"]["es"][0].update(word="mesa", article="el")
+    assert any("冠詞" in e for e in check(d)[0])
+
+
+def test_complete_ok(tmp_path):
+    _art(tmp_path)
+    assert cc(full(), tmp_path) == []
+
+
+def test_complete_article_null_is_error_and_plural_only_exception(tmp_path):
+    _art(tmp_path)
+    d = full(); d["words"]["fr"][0]["article"] = None
+    assert any("冠詞が要る" in e for e in cc(d, tmp_path))
+    d["words"]["fr"][0]["pluralArticle"] = "les"  # 複数専用語
+    assert cc(d, tmp_path) == []
+
+
+def test_complete_article_null_ignored_in_skeleton():
+    d = base(); d["words"]["fr"][0]["article"] = None
+    assert check(d)[0] == []
+
+
+def test_complete_null_gloss_and_example(tmp_path):
+    _art(tmp_path)
+    d = full(); d["gloss"]["ar"] = None; d["example"]["hi"] = None
+    errs = cc(d, tmp_path)
+    assert any("gloss.ar" in e for e in errs) and any("example.hi" in e for e in errs)
+
+
+def test_complete_art_missing_empty_big(tmp_path):
+    assert any("挿絵" in e for e in cc(full(), tmp_path))
+    _art(tmp_path, 0)
+    assert any("範囲外" in e for e in cc(full(), tmp_path))
+    _art(tmp_path, 10 * 1024 + 1)
+    assert any("範囲外" in e for e in cc(full(), tmp_path))
+    _art(tmp_path, 10 * 1024)
+    assert cc(full(), tmp_path) == []
+
+
+def test_checked_true_needs_evidence_by_language():
+    d = base()
+    d["words"]["ja"][0].update(checked=True, evidence=["claude"])
+    assert check(d)[0] == []
+    d["words"]["fr"][0].update(checked=True, evidence=["claude"])
+    assert any("evidence" in e for e in check(d)[0])
+    d["words"]["fr"][0]["evidence"] = ["codex"]
+    assert any("evidence" in e for e in check(d)[0])
+    d["words"]["fr"][0]["evidence"] = ["claude", "codex"]
+    assert check(d)[0] == []
+    d["words"]["fr"][0]["evidence"] = ["kaikki"]
+    assert check(d)[0] == []
+    d["words"]["ja"][0].pop("evidence")
+    assert any("evidence" in e for e in check(d)[0])
+
+
+def test_main_skeleton_flag_relaxes(tmp_path):
+    d = base(); _write(tmp_path, d)
+    assert vm.main([str(tmp_path), "--skeleton"]) == 0
+    assert vm.main([str(tmp_path)]) == 1

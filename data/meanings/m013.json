@@ -3,7 +3,7 @@
   "art": "m013.webp",
   "domain": "body",
   "broader": {
-    "ja": "身体の部位",
+    "ja": "体の部位",
     "en": "body part"
   },
   "gloss": {
@@ -105,9 +105,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "llm"
       }
@@ -122,9 +120,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "llm"
       }
@@ -139,9 +135,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "llm"
       }
@@ -156,9 +150,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "llm"
       }
@@ -173,9 +165,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "llm"
       }
@@ -190,9 +180,7 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki",
-          "claude",
-          "codex"
+          "kaikki"
         ],
         "source": "llm"
       }
@@ -208,7 +196,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "llm"
@@ -225,7 +212,6 @@
         "checked": true,
         "evidence": [
           "kaikki",
-          "claude",
           "codex"
         ],
         "source": "llm"

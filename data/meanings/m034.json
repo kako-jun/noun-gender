@@ -2,32 +2,35 @@
   "id": "m034",
   "art": "m034.webp",
   "domain": "body",
-  "broader": null,
+  "broader": {
+    "ja": "体液",
+    "en": "body fluid"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "体の中を巡り、傷つくと赤く流れ出る液体。",
+    "en": "The red fluid that circulates in the body and flows out when the skin is cut.",
+    "zh": "在体内循环、受伤时会流出的红色液体。",
+    "fr": "Liquide rouge qui circule dans le corps et s'écoule quand on se blesse.",
+    "de": "Die rote Flüssigkeit, die durch den Körper fließt und bei einer Verletzung austritt.",
+    "es": "Líquido rojo que circula por el cuerpo y sale cuando uno se hiere.",
+    "it": "Liquido rosso che circola nel corpo e fuoriesce quando ci si ferisce.",
+    "pt": "Líquido vermelho que circula pelo corpo e sai quando a pessoa se fere.",
+    "ru": "Красная жидкость, которая течёт по телу и вытекает при ранении.",
+    "ar": "سائل أحمر يجري في الجسم ويسيل عند الإصابة بجرح.",
+    "hi": "शरीर में बहने वाला लाल तरल, जो चोट लगने पर बाहर निकलता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "転んで膝をすりむき、**血**が出てきた。",
+    "en": "There was **blood** on his knee after the fall.",
+    "zh": "他的手指被割破了，流了很多**血**。",
+    "fr": "Il y avait du **sang** sur le mouchoir.",
+    "de": "Nach dem Sturz war **Blut** an seinem Knie.",
+    "es": "Le salió **sangre** de la nariz.",
+    "it": "Aveva del **sangue** sulla camicia.",
+    "pt": "Saiu muito **sangue** do corte no dedo.",
+    "ru": "Из ранки на пальце потекла **кровь**.",
+    "ar": "سال **دم** كثير من جرح في يده.",
+    "hi": "गिरने से उसके घुटने से **खून** निकलने लगा।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -50,7 +57,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:blood#1"
       }
     ],
@@ -62,67 +73,85 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "sang",
-        "article": null,
+        "article": "le",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:blood#1"
       }
     ],
     "de": [
       {
         "word": "Blut",
-        "article": null,
+        "article": "das",
         "gender": "n",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:blood#1"
       }
     ],
     "es": [
       {
         "word": "sangre",
-        "article": null,
+        "article": "la",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:blood#1"
       }
     ],
     "it": [
       {
         "word": "sangue",
-        "article": null,
+        "article": "il",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:blood#1"
       }
     ],
     "pt": [
       {
         "word": "sangue",
-        "article": null,
+        "article": "o",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:blood#1"
       }
     ],
@@ -134,19 +163,26 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:blood#1"
       }
     ],
     "ar": [
       {
         "word": "دم",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "دماء",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:blood#1"
       }
     ],
@@ -155,10 +191,14 @@
         "word": "खून",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "खून",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:blood#1"
       }
     ]

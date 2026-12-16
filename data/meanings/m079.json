@@ -2,32 +2,35 @@
   "id": "m079",
   "art": "m079.webp",
   "domain": "object",
-  "broader": null,
+  "broader": {
+    "ja": "家具",
+    "en": "furniture"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "平らな天板を脚で支えた、物をのせたり食事や作業をしたりするための家具。",
+    "en": "A piece of furniture with a flat top held up by legs, used for eating, working or putting things on.",
+    "zh": "有平整台面、由桌腿支撑，用来放东西、吃饭或工作的家具。",
+    "fr": "Meuble composé d'un plateau horizontal posé sur des pieds, où l'on mange, travaille ou pose des objets.",
+    "de": "Ein Möbelstück mit ebener Platte auf Beinen, an dem man isst, arbeitet oder Dinge abstellt.",
+    "es": "Mueble con una superficie plana sostenida por patas, donde se come, se trabaja o se colocan cosas.",
+    "it": "Mobile con un piano orizzontale sostenuto da gambe, su cui si mangia, si lavora o si appoggiano oggetti.",
+    "pt": "Móvel com um tampo plano apoiado em pés, onde se come, se trabalha ou se colocam objetos.",
+    "ru": "Предмет мебели с плоской столешницей на ножках, за которым едят, работают или на который кладут вещи.",
+    "ar": "قطعة أثاث ذات سطح مستو تحمله قوائم، يُؤكل عليها ويُعمل وتوضع عليها الأشياء.",
+    "hi": "समतल सतह और पायों वाला फ़र्नीचर, जिस पर खाना खाया जाता है, काम किया जाता है या सामान रखा जाता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "家族みんなで**テーブル**を囲んで夕食を食べた。",
+    "en": "We all sat around the **table** for dinner.",
+    "zh": "孩子们坐在**桌子**旁写作业。",
+    "fr": "Nous avons mis le couvert sur la **table** de la cuisine.",
+    "de": "Wir saßen alle um den **Tisch** und aßen zu Abend.",
+    "es": "Puso los platos sobre la **mesa** y llamó a todos.",
+    "it": "Abbiamo prenotato un **tavolo** per quattro persone.",
+    "pt": "Ela colocou os pratos na **mesa** e chamou a família.",
+    "ru": "Новый **стол** стоит посреди кухни.",
+    "ar": "جلسنا جميعًا حول **طاولة** الطعام.",
+    "hi": "हम सब खाने के लिए **मेज़** के चारों ओर बैठ गए।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "机",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "table",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "tables",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:table#1"
       }
     ],
@@ -62,67 +87,86 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "table",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "tables",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:table#1"
       }
     ],
     "de": [
       {
         "word": "Tisch",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Tische",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:table#1"
       }
     ],
     "es": [
       {
         "word": "mesa",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mesas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:table#1"
       }
     ],
     "it": [
       {
         "word": "tavolo",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "tavoli",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:table#1"
       }
     ],
     "pt": [
       {
         "word": "mesa",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mesas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:table#1"
       }
     ],
@@ -131,35 +175,46 @@
         "word": "стол",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "столы",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:table#1"
       }
     ],
     "ar": [
       {
         "word": "طاولة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "طاولات",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:table#1"
       }
     ],
     "hi": [
       {
-        "word": "मेज",
+        "word": "मेज़",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "मेज़ें",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
-        "source": "old-data:table#1"
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

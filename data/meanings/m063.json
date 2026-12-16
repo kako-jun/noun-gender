@@ -2,32 +2,35 @@
   "id": "m063",
   "art": "m063.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "燃焼現象",
+    "en": "combustion"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "ものが燃えるときに出る、熱と光を放つもの。",
+    "en": "The heat and light that appear when something burns.",
+    "zh": "物体燃烧时产生的发热发光的东西。",
+    "fr": "Chaleur et lumière qui se dégagent quand une matière brûle.",
+    "de": "Die Hitze und das Licht, die entstehen, wenn etwas brennt.",
+    "es": "Calor y luz que se producen cuando algo arde.",
+    "it": "Calore e luce che si producono quando qualcosa brucia.",
+    "pt": "Calor e luz que surgem quando algo queima.",
+    "ru": "Тепло и свет, которые возникают, когда что-то горит.",
+    "ar": "الحرارة والضوء الناتجان عن احتراق شيء ما.",
+    "hi": "वह गर्मी और रोशनी जो किसी चीज़ के जलने पर पैदा होती है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "たき火の**火**が弱まってきた。",
+    "en": "We warmed our hands by the **fire**.",
+    "zh": "我们围在篝火旁，靠**火**取暖。",
+    "fr": "Nous nous sommes réchauffés près du **feu**.",
+    "de": "Wir wärmten uns am **Feuer** die Hände.",
+    "es": "Nos calentamos las manos junto al **fuego**.",
+    "it": "Ci siamo scaldati le mani vicino al **fuoco**.",
+    "pt": "Aquecemos as mãos perto do **fogo**.",
+    "ru": "В камине горел яркий **огонь**.",
+    "ar": "دفّأنا أيدينا قرب **نار** المخيّم.",
+    "hi": "हमने **आग** के पास हाथ सेंके।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "炎",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,11 +68,29 @@
         "word": "fire",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "fires",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:fire#1"
+      },
+      {
+        "word": "flame",
+        "article": null,
+        "gender": "—",
+        "plural": "flames",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,68 +101,166 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "火焰",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "feu",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "feux",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fire#1"
+      },
+      {
+        "word": "flamme",
+        "article": "la",
+        "gender": "f",
+        "plural": "flammes",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Feuer",
-        "article": null,
+        "article": "das",
         "gender": "n",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Feuer",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fire#1"
+      },
+      {
+        "word": "Flamme",
+        "article": "die",
+        "gender": "f",
+        "plural": "Flammen",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "es": [
       {
         "word": "fuego",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "fuegos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fire#1"
+      },
+      {
+        "word": "llama",
+        "article": "la",
+        "gender": "f",
+        "plural": "llamas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "it": [
       {
         "word": "fuoco",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "fuochi",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fire#1"
+      },
+      {
+        "word": "fiamma",
+        "article": "la",
+        "gender": "f",
+        "plural": "fiamme",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "fogo",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "fogos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fire#1"
+      },
+      {
+        "word": "chama",
+        "article": "a",
+        "gender": "f",
+        "plural": "chamas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "ru": [
@@ -131,23 +268,57 @@
         "word": "огонь",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "огни",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fire#1"
+      },
+      {
+        "word": "пламя",
+        "article": null,
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "نار",
-        "article": null,
+        "article": "ال",
         "gender": "f",
+        "plural": "نيران",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:fire#1"
+      },
+      {
+        "word": "لهب",
+        "article": "ال",
+        "gender": "m",
         "plural": null,
         "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
-        "source": "old-data:fire#1"
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
@@ -158,8 +329,26 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:fire#1"
+      },
+      {
+        "word": "लौ",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

@@ -2,32 +2,35 @@
   "id": "m088",
   "art": "m088.webp",
   "domain": "object",
-  "broader": null,
+  "broader": {
+    "ja": "日用品",
+    "en": "household object"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "自分の姿や周りのものを映して見るための、光を反射する面を持つ道具。",
+    "en": "A surface that reflects light so that a person can see their own image.",
+    "zh": "能反射光线、让人看见自己影像的器具。",
+    "fr": "Surface qui réfléchit la lumière et permet de voir sa propre image.",
+    "de": "Eine glatte Fläche, die Licht zurückwirft und in der man sich selbst sehen kann.",
+    "es": "Superficie que refleja la luz y permite ver la propia imagen.",
+    "it": "Superficie che riflette la luce e permette di vedere la propria immagine.",
+    "pt": "Superfície que reflete a luz e permite ver a própria imagem.",
+    "ru": "Гладкая поверхность, отражающая свет, в которой человек видит своё изображение.",
+    "ar": "سطح عاكس للضوء يرى فيه الإنسان صورته.",
+    "hi": "वह चिकनी सतह जो रोशनी को लौटाती है और जिसमें इंसान अपनी छवि देख सकता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "出かける前に、玄関の**鏡**で髪を直した。",
+    "en": "She checked her hair in the **mirror** before leaving.",
+    "zh": "出门前，她对着**镜子**整理了一下头发。",
+    "fr": "Il s'est regardé dans le **miroir** avant de sortir.",
+    "de": "Er kämmte sich vor dem **Spiegel** die Haare.",
+    "es": "Se peinó frente al **espejo** antes de salir.",
+    "it": "Si è sistemata i capelli davanti allo **specchio**.",
+    "pt": "Ela se olhou no **espelho** antes de sair.",
+    "ru": "На стене прихожей висит большое **зеркало**.",
+    "ar": "نظرت إلى نفسها في **مرآة** الغرفة قبل أن تخرج.",
+    "hi": "बाहर जाने से पहले उसने **आईना** देखकर बाल ठीक किए।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "mirror",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "mirrors",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:mirror#1"
       }
     ],
@@ -62,67 +73,85 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "miroir",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "miroirs",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:mirror#1"
       }
     ],
     "de": [
       {
         "word": "Spiegel",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Spiegel",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:mirror#1"
       }
     ],
     "es": [
       {
         "word": "espejo",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "espejos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:mirror#1"
       }
     ],
     "it": [
       {
         "word": "specchio",
-        "article": null,
+        "article": "lo",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "specchi",
+        "pluralArticle": "gli",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:mirror#1"
       }
     ],
     "pt": [
       {
         "word": "espelho",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "espelhos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:mirror#1"
       }
     ],
@@ -131,22 +160,29 @@
         "word": "зеркало",
         "article": null,
         "gender": "n",
-        "plural": null,
+        "plural": "зеркала",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:mirror#1"
       }
     ],
     "ar": [
       {
         "word": "مرآة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "مرايا",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:mirror#1"
       }
     ],
@@ -155,11 +191,29 @@
         "word": "दर्पण",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "दर्पण",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:mirror#1"
+      },
+      {
+        "word": "आईना",
+        "article": null,
+        "gender": "m",
+        "plural": "आईने",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

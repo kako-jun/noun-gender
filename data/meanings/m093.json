@@ -2,32 +2,35 @@
   "id": "m093",
   "art": "m093.webp",
   "domain": "emotion",
-  "broader": null,
+  "broader": {
+    "ja": "感情",
+    "en": "emotion"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "危険や脅威が迫っていると感じたときに起こる、不安で落ち着かない気持ち。",
+    "en": "The unpleasant feeling caused by sensing danger or a threat.",
+    "zh": "感到危险或威胁时产生的不安和惊慌的情绪。",
+    "fr": "Sentiment pénible qu'on éprouve quand on se sent en danger ou menacé.",
+    "de": "Das unangenehme Gefühl, das entsteht, wenn man Gefahr oder Bedrohung spürt.",
+    "es": "Sensación desagradable que se siente ante un peligro o una amenaza.",
+    "it": "Sensazione spiacevole che si prova davanti a un pericolo o a una minaccia.",
+    "pt": "Sensação desagradável que se tem diante de um perigo ou de uma ameaça.",
+    "ru": "Тягостное чувство, возникающее, когда человек ощущает опасность или угрозу.",
+    "ar": "شعور مزعج ينتاب الإنسان عندما يحس بخطر أو تهديد.",
+    "hi": "खतरे या धमकी का आभास होने पर मन में उठने वाली बेचैन करने वाली भावना।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "暗い夜道を一人で歩くと、**恐怖**で足がすくんだ。",
+    "en": "She couldn't hide her **fear** as the storm got closer.",
+    "zh": "黑暗中传来脚步声，他心里充满了**恐惧**。",
+    "fr": "Il tremblait de **peur** dans le noir.",
+    "de": "Seine **Angst** vor dem Zahnarzt wurde jedes Jahr größer.",
+    "es": "Sintió un **miedo** enorme al oír ruidos en la casa vacía.",
+    "it": "Ha urlato dalla **paura** quando si è spenta la luce.",
+    "pt": "O **medo** de errar o deixava paralisado diante da plateia.",
+    "ru": "Он не мог скрыть **страх**, когда услышал шаги за спиной.",
+    "ar": "ارتجف الطفل من **خوف** شديد عند سماع الرعد.",
+    "hi": "अँधेरे कमरे में अकेले रहने पर उसे बहुत **डर** लगा।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "fear",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "fears",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:fear#1"
       }
     ],
@@ -62,67 +73,111 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "peur",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "peurs",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fear#1"
+      },
+      {
+        "word": "crainte",
+        "article": "la",
+        "gender": "f",
+        "plural": "craintes",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Angst",
-        "article": null,
+        "article": "die",
+        "gender": "f",
+        "plural": "Ängste",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:fear#1"
+      },
+      {
+        "word": "Furcht",
+        "article": "die",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
-        "source": "old-data:fear#1"
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "es": [
       {
         "word": "miedo",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "miedos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fear#1"
       }
     ],
     "it": [
       {
         "word": "paura",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "paure",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fear#1"
       }
     ],
     "pt": [
       {
         "word": "medo",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "medos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fear#1"
       }
     ],
@@ -131,34 +186,59 @@
         "word": "страх",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "страхи",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:fear#1"
       }
     ],
     "ar": [
       {
         "word": "خوف",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "مخاوف",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:fear#1"
       }
     ],
     "hi": [
       {
+        "word": "डर",
+        "article": null,
+        "gender": "m",
+        "plural": "डर",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
         "word": "भय",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "भय",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:fear#1"
       }
     ]

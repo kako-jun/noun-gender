@@ -2,43 +2,64 @@
   "id": "m038",
   "art": "m038.webp",
   "domain": "person",
-  "broader": null,
+  "broader": {
+    "ja": "人",
+    "en": "person"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "親しく付き合い、互いに信頼し合っている人。",
+    "en": "A person you know well and like, and who is not a family member.",
+    "zh": "彼此熟悉、互相信任、关系亲近的人。",
+    "fr": "Personne que l'on connaît bien, que l'on apprécie et avec qui on a des liens d'affection, sans être de la famille.",
+    "de": "Eine Person, die man gut kennt, mag und der man vertraut, ohne mit ihr verwandt zu sein.",
+    "es": "Persona a la que se conoce bien, se aprecia y con la que se tiene un vínculo de confianza, sin ser familiar.",
+    "it": "Persona che si conosce bene, a cui si vuole bene e di cui ci si fida, senza essere parenti.",
+    "pt": "Pessoa que se conhece bem, de quem se gosta e em quem se confia, sem ser da família.",
+    "ru": "Человек, которого хорошо знаешь, которому доверяешь и с которым тебя связывает привязанность, но который не является родственником.",
+    "ar": "شخص تعرفه جيدًا وتحبه وتثق به وليس من أفراد عائلتك.",
+    "hi": "ऐसा व्यक्ति जिसे आप अच्छी तरह जानते हैं, पसंद करते हैं और जिस पर भरोसा करते हैं, पर जो परिवार का सदस्य नहीं होता।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "昨日は久しぶりに**友達**と食事に行った。",
+    "en": "I went to the cinema with a **friend** yesterday.",
+    "zh": "周末我和一个**朋友**一起去爬山。",
+    "fr": "J'ai passé la soirée chez un **ami**.",
+    "de": "Gestern habe ich einen alten **Freund** vom Bahnhof abgeholt.",
+    "es": "Mi **amigo** me ayudó a mudarme el sábado.",
+    "it": "Ho incontrato un **amico** al mercato.",
+    "pt": "Meu **amigo** me ligou ontem à noite.",
+    "ru": "Мой **друг** живёт в соседнем доме.",
+    "ar": "ذهبت مع **صديق** إلى السوق أمس.",
+    "hi": "कल मैं अपने **दोस्त** के साथ फिल्म देखने गया।"
   },
   "words": {
     "ja": [
+      {
+        "word": "友達",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
       {
         "word": "友人",
         "article": null,
         "gender": "—",
         "plural": null,
         "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "friend",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "friends",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:friend#1"
       }
     ],
@@ -62,67 +87,86 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "ami",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "l'",
+        "gender": "m",
+        "plural": "amis",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data-person:friend#1"
       }
     ],
     "de": [
       {
         "word": "Freund",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "der",
+        "gender": "m",
+        "plural": "Freunde",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data-person:friend#1"
       }
     ],
     "es": [
       {
         "word": "amigo",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "el",
+        "gender": "m",
+        "plural": "amigos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data-person:friend#1"
       }
     ],
     "it": [
       {
         "word": "amico",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "l'",
+        "gender": "m",
+        "plural": "amici",
+        "pluralArticle": "gli",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data-person:friend#1"
       }
     ],
     "pt": [
       {
         "word": "amigo",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "o",
+        "gender": "m",
+        "plural": "amigos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data-person:friend#1"
       }
     ],
@@ -130,23 +174,30 @@
       {
         "word": "друг",
         "article": null,
-        "gender": "mf",
-        "plural": null,
+        "gender": "m",
+        "plural": "друзья",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data-person:friend#1"
       }
     ],
     "ar": [
       {
         "word": "صديق",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "ال",
+        "gender": "m",
+        "plural": "أصدقاء",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data-person:friend#1"
       }
     ],
@@ -155,10 +206,14 @@
         "word": "दोस्त",
         "article": null,
         "gender": "mf",
-        "plural": null,
+        "plural": "दोस्त",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data-person:friend#1"
       }
     ]

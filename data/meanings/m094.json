@@ -2,32 +2,35 @@
   "id": "m094",
   "art": "m094.webp",
   "domain": "emotion",
-  "broader": null,
+  "broader": {
+    "ja": "感情",
+    "en": "emotion"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "人や物を強く大切に思い、慈しむ気持ち。",
+    "en": "A deep feeling of caring for and being devoted to a person or thing.",
+    "zh": "对人或事物深深珍视、关怀和眷恋的感情。",
+    "fr": "Sentiment profond d'attachement et de tendresse envers une personne ou une chose.",
+    "de": "Ein tiefes Gefühl der Zuneigung und Hingabe für einen Menschen oder eine Sache.",
+    "es": "Sentimiento profundo de apego y ternura hacia una persona o una cosa.",
+    "it": "Sentimento profondo di attaccamento e tenerezza verso una persona o una cosa.",
+    "pt": "Sentimento profundo de apego e ternura por uma pessoa ou coisa.",
+    "ru": "Глубокое чувство привязанности и нежности к человеку или предмету.",
+    "ar": "شعور عميق بالتعلق والحنان تجاه شخص أو شيء.",
+    "hi": "किसी व्यक्ति या वस्तु के प्रति गहरे लगाव और अपनापन का भाव।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "母の**愛**に支えられて、私は大きくなった。",
+    "en": "Her **love** for her children never faded.",
+    "zh": "母亲的**爱**一直陪伴着我成长。",
+    "fr": "Son **amour** pour ses enfants est sans limites.",
+    "de": "Ihre **Liebe** zu den Kindern war grenzenlos.",
+    "es": "Su **amor** por sus hijos no tiene límites.",
+    "it": "Il suo **amore** per i figli non ha confini.",
+    "pt": "O **amor** dela pelos filhos não tem limites.",
+    "ru": "Её **любовь** к детям не знала границ.",
+    "ar": "لم يكن لـ**حب** الأم لأبنائها حدود.",
+    "hi": "माँ का **प्रेम** अपने बच्चों के लिए असीम था।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "愛情",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,11 +68,29 @@
         "word": "love",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "loves",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:love#1"
+      },
+      {
+        "word": "affection",
+        "article": null,
+        "gender": "—",
+        "plural": "affections",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,68 +101,125 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "爱情",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "amour",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "amours",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:love#1"
       }
     ],
     "de": [
       {
         "word": "Liebe",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Lieben",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:love#1"
       }
     ],
     "es": [
       {
         "word": "amor",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "amores",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:love#1"
+      },
+      {
+        "word": "cariño",
+        "article": "el",
+        "gender": "m",
+        "plural": "cariños",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "it": [
       {
         "word": "amore",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "amori",
+        "pluralArticle": "gli",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:love#1"
       }
     ],
     "pt": [
       {
         "word": "amor",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "amores",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:love#1"
+      },
+      {
+        "word": "carinho",
+        "article": "o",
+        "gender": "m",
+        "plural": "carinhos",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "ru": [
@@ -131,23 +227,44 @@
         "word": "любовь",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "любови",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:love#1"
       }
     ],
     "ar": [
       {
         "word": "حب",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:love#1"
+      },
+      {
+        "word": "محبة",
+        "article": "ال",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
@@ -155,11 +272,29 @@
         "word": "प्रेम",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "प्रेम",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:love#1"
+      },
+      {
+        "word": "प्यार",
+        "article": null,
+        "gender": "m",
+        "plural": "प्यार",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

@@ -2,32 +2,35 @@
   "id": "m020",
   "art": "m020.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "自然現象",
+    "en": "natural phenomenon"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "川や海などで水や空気が一方向に動いていくこと、またその動き。",
+    "en": "The steady movement of water or air in one direction.",
+    "zh": "水或空气朝一个方向持续移动的现象。",
+    "fr": "Mouvement continu de l'eau ou de l'air dans une direction.",
+    "de": "Die stetige Bewegung von Wasser oder Luft in eine Richtung.",
+    "es": "Movimiento continuo del agua o del aire en una dirección.",
+    "it": "Movimento continuo dell'acqua o dell'aria in una direzione.",
+    "pt": "Movimento contínuo da água ou do ar em uma direção.",
+    "ru": "Непрерывное движение воды или воздуха в одном направлении.",
+    "ar": "حركة الماء أو الهواء المستمرة في اتجاه واحد.",
+    "hi": "पानी या हवा का एक दिशा में लगातार बहना।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "この川は**流れ**が速いので、泳ぐのは危険だ。",
+    "en": "The swimmer was pulled out to sea by a strong **current**.",
+    "zh": "这条河的**水流**很急。",
+    "fr": "Le nageur a été emporté par un fort **courant**.",
+    "de": "Die starke **Strömung** trug das Boot flussabwärts.",
+    "es": "La **corriente** del río era demasiado fuerte para cruzar.",
+    "it": "La **corrente** del fiume trascinò la barca a valle.",
+    "pt": "A **correnteza** do rio era forte demais para atravessar a nado.",
+    "ru": "Сильное **течение** сносило лодку вниз по реке.",
+    "ar": "كان **تيار** النهر قويا جدا.",
+    "hi": "नदी की **धारा** बहुत तेज़ थी।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "水流",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,11 +68,29 @@
         "word": "current",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "currents",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:current#1"
+      },
+      {
+        "word": "flow",
+        "article": null,
+        "gender": "—",
+        "plural": "flows",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,68 +101,101 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "courant",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "courants",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:current#1"
       }
     ],
     "de": [
       {
         "word": "Strömung",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Strömungen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:current#1"
       }
     ],
     "es": [
       {
         "word": "corriente",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "corrientes",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:current#1"
       }
     ],
     "it": [
       {
         "word": "corrente",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "correnti",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:current#1"
       }
     ],
     "pt": [
       {
         "word": "corrente",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "correntes",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:current#1"
+      },
+      {
+        "word": "correnteza",
+        "article": "a",
+        "gender": "f",
+        "plural": "correntezas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "ru": [
@@ -131,22 +203,29 @@
         "word": "течение",
         "article": null,
         "gender": "n",
-        "plural": null,
+        "plural": "течения",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:current#1"
       }
     ],
     "ar": [
       {
         "word": "تيار",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "تيارات",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:current#1"
       }
     ],
@@ -155,10 +234,14 @@
         "word": "धारा",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "धाराएँ",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:current#1"
       }
     ]

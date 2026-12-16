@@ -2,32 +2,35 @@
   "id": "m023",
   "art": "m023.webp",
   "domain": "culture",
-  "broader": null,
+  "broader": {
+    "ja": "社交行事",
+    "en": "social event"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "正装した人々が音楽に合わせて踊る、格式のある社交の集まり。",
+    "en": "A formal social gathering at which guests in elegant dress dance to music.",
+    "zh": "人们身着正装、随着音乐跳舞的正式社交聚会。",
+    "fr": "Réunion mondaine où des invités en tenue élégante dansent au son d'un orchestre.",
+    "de": "Eine festliche Veranstaltung, bei der Gäste in eleganter Kleidung zu Musik tanzen.",
+    "es": "Reunión social formal en la que los invitados, vestidos con elegancia, bailan al son de la música.",
+    "it": "Festa elegante in cui gli invitati, in abito di gala, danzano al ritmo della musica.",
+    "pt": "Reunião social formal em que os convidados, bem vestidos, dançam ao som de música.",
+    "ru": "Торжественный вечер, на котором гости в нарядной одежде танцуют под музыку.",
+    "ar": "مناسبة اجتماعية رسمية يرقص فيها المدعوون بملابس أنيقة على الموسيقى.",
+    "hi": "एक औपचारिक सामाजिक आयोजन जिसमें सजे-धजे मेहमान संगीत पर नाचते हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "王子はお城の**舞踏会**でシンデレラと踊った。",
+    "en": "They danced all night at the charity **ball**.",
+    "zh": "她穿着长裙去参加学校的**舞会**。",
+    "fr": "Ils se sont rencontrés lors d'un **bal** au château.",
+    "de": "Auf dem **Ball** tanzten sie bis Mitternacht Walzer.",
+    "es": "Fuimos al **baile** de gala y bailamos toda la noche.",
+    "it": "Alla fine dell'anno ci sarà un **ballo** in maschera.",
+    "pt": "Ela usou um vestido longo no **baile** de formatura.",
+    "ru": "На выпускном **бал** начался с вальса.",
+    "ar": "حضرنا **حفلة رقص** أنيقة في القصر.",
+    "hi": "स्कूल के वार्षिक उत्सव में एक **नृत्य समारोह** आयोजित हुआ।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "ball",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "balls",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:ball#d1"
       }
     ],
@@ -62,67 +73,85 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "bal",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "bals",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Ball",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Bälle",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "es": [
       {
         "word": "baile",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "bailes",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "it": [
       {
         "word": "ballo",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "balli",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "baile",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "bailes",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
@@ -131,34 +160,45 @@
         "word": "бал",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "балы",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "ar": [
       {
-        "word": "حفل",
-        "article": null,
-        "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "word": "حفلة رقص",
+        "article": "ال",
+        "gender": "f",
+        "plural": "حفلات رقص",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "hi": [
       {
-        "word": "समारोह",
+        "word": "नृत्य समारोह",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "नृत्य समारोह",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ]

@@ -2,32 +2,35 @@
   "id": "m019",
   "art": "m019.webp",
   "domain": "person",
-  "broader": null,
+  "broader": {
+    "ja": "人物",
+    "en": "person"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "人気があり、広く世間に知られている芸能人や歌手、運動選手など。",
+    "en": "A famous and popular person, especially a performer, admired by many people.",
+    "zh": "广受欢迎、为大众所熟知的演艺人员、歌手或运动员等。",
+    "fr": "Personne célèbre et très admirée du public, surtout dans le spectacle ou le sport.",
+    "de": "Eine berühmte, beim Publikum sehr beliebte Person, besonders aus Film, Musik oder Sport.",
+    "es": "Persona famosa y muy admirada por el público, sobre todo del espectáculo o el deporte.",
+    "it": "Persona famosa e molto ammirata dal pubblico, soprattutto nello spettacolo o nello sport.",
+    "pt": "Pessoa famosa e muito admirada pelo público, sobretudo do espetáculo ou do esporte.",
+    "ru": "Известный и очень популярный у публики человек, особенно из мира кино, музыки или спорта.",
+    "ar": "شخص مشهور ومحبوب لدى الجمهور، خاصة في عالم الفن أو الرياضة.",
+    "hi": "प्रसिद्ध और लोकप्रिय व्यक्ति, ख़ासकर फ़िल्म, संगीत या खेल जगत का, जिसे बहुत लोग पसंद करते हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "あの**スター**が来ると聞いて、会場の前に大勢のファンが集まった。",
+    "en": "The **star** signed autographs for an hour after the premiere.",
+    "zh": "这位**明星**一出现，粉丝们就尖叫起来。",
+    "fr": "Cette **star** a été accueillie par une foule de fans à l'aéroport.",
+    "de": "Der **Star** gab nach dem Konzert noch Autogramme.",
+    "es": "La **estrella** del cine saludó a sus admiradores en la alfombra roja.",
+    "it": "La **star** è arrivata al festival tra gli applausi dei fan.",
+    "pt": "A **estrela** da novela foi cercada por fãs na saída do teatro.",
+    "ru": "Эта **звезда** кино собрала у входа сотни поклонников.",
+    "ar": "استقبل الجمهور **نجم** السينما بالتصفيق عند وصوله إلى المهرجان.",
+    "hi": "प्रीमियर पर फ़िल्म का **सितारा** आया तो प्रशंसकों की भीड़ लग गई।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "有名人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,11 +68,29 @@
         "word": "star",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "stars",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:star#d1"
+      },
+      {
+        "word": "celebrity",
+        "article": null,
+        "gender": "—",
+        "plural": "celebrities",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,67 +101,164 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "star",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "stars",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "célébrité",
+        "article": "la",
+        "gender": "f",
+        "plural": "célébrités",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "vedette",
+        "article": "la",
+        "gender": "f",
+        "plural": "vedettes",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Star",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Stars",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "es": [
       {
         "word": "estrella",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "estrellas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "celebridad",
+        "article": "la",
+        "gender": "f",
+        "plural": "celebridades",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "it": [
       {
-        "word": "stella",
-        "article": null,
+        "word": "star",
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "star",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "celebrità",
+        "article": "la",
+        "gender": "f",
+        "plural": "celebrità",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "divo",
+        "article": "il",
+        "gender": "m",
+        "plural": "divi",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "estrela",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "estrelas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "celebridade",
+        "article": "a",
+        "gender": "f",
+        "plural": "celebridades",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
@@ -131,22 +267,42 @@
         "word": "звезда",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "звёзды",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "знаменитость",
+        "article": null,
+        "gender": "f",
+        "plural": "знаменитости",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "نجم",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "نجوم",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -155,10 +311,27 @@
         "word": "सितारा",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "सितारे",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "स्टार",
+        "article": null,
+        "gender": "m",
+        "plural": "स्टार",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ]

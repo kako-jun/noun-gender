@@ -2,32 +2,35 @@
   "id": "m053",
   "art": "m053.webp",
   "domain": "food",
-  "broader": null,
+  "broader": {
+    "ja": "食材",
+    "en": "food ingredient"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "鶏などの鳥が産む、殻に包まれた食べ物。",
+    "en": "A food with a shell, laid by a hen or other bird.",
+    "zh": "母鸡等鸟类产下的带壳的食物。",
+    "fr": "Aliment à coquille pondu par la poule ou un autre oiseau.",
+    "de": "Ein Nahrungsmittel mit Schale, das von Hühnern oder anderen Vögeln gelegt wird.",
+    "es": "Alimento con cáscara que ponen las gallinas y otras aves.",
+    "it": "Alimento con guscio deposto dalla gallina o da altri uccelli.",
+    "pt": "Alimento com casca posto pela galinha ou por outras aves.",
+    "ru": "Пищевой продукт в скорлупе, который откладывают куры и другие птицы.",
+    "ar": "غذاء ذو قشرة تضعه الدجاجة أو غيرها من الطيور.",
+    "hi": "मुर्गी या अन्य पक्षी द्वारा दिया गया खोल वाला खाद्य पदार्थ।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "朝ごはんに**卵**を焼いて食べた。",
+    "en": "I boiled an **egg** for breakfast.",
+    "zh": "早饭我煮了一个**鸡蛋**。",
+    "fr": "Elle a cassé un **œuf** dans la poêle.",
+    "de": "Zum Frühstück esse ich ein gekochtes **Ei**.",
+    "es": "Para la tortilla necesito un **huevo** más.",
+    "it": "Per la torta serve un **uovo** fresco.",
+    "pt": "Quebrei um **ovo** para fazer o bolo.",
+    "ru": "На завтрак я сварил **яйцо**.",
+    "ar": "كسرتُ **بيضة** في المقلاة وقليتها.",
+    "hi": "मैंने नाश्ते में एक उबला **अंडा** खाया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,14 +54,31 @@
         "word": "egg",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "eggs",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:egg#1"
       }
     ],
     "zh": [
+      {
+        "word": "鸡蛋",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
       {
         "word": "蛋",
         "article": null,
@@ -62,67 +86,85 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "œuf",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "œufs",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:egg#1"
       }
     ],
     "de": [
       {
         "word": "Ei",
-        "article": null,
+        "article": "das",
         "gender": "n",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Eier",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:egg#1"
       }
     ],
     "es": [
       {
         "word": "huevo",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "huevos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:egg#1"
       }
     ],
     "it": [
       {
         "word": "uovo",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "uova",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:egg#1"
       }
     ],
     "pt": [
       {
         "word": "ovo",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ovos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:egg#1"
       }
     ],
@@ -131,22 +173,29 @@
         "word": "яйцо",
         "article": null,
         "gender": "n",
-        "plural": null,
+        "plural": "яйца",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:egg#1"
       }
     ],
     "ar": [
       {
         "word": "بيضة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "بيض",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:egg#1"
       }
     ],
@@ -155,10 +204,14 @@
         "word": "अंडा",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "अंडे",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:egg#1"
       }
     ]

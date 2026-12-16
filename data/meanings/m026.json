@@ -2,32 +2,35 @@
   "id": "m026",
   "art": "m026.webp",
   "domain": "place",
-  "broader": null,
+  "broader": {
+    "ja": "宗教施設",
+    "en": "religious building"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "神や仏をまつり、人々が祈りを捧げる建物。",
+    "en": "A building where gods or a deity are worshipped and people come to pray.",
+    "zh": "供奉神明或佛，供人们祈祷礼拜的建筑。",
+    "fr": "Édifice consacré au culte d'une ou de plusieurs divinités, où l'on vient prier.",
+    "de": "Ein Gebäude, in dem eine Gottheit oder mehrere Götter verehrt werden und Menschen beten.",
+    "es": "Edificio dedicado al culto de una divinidad, donde la gente acude a rezar.",
+    "it": "Edificio dedicato al culto di una divinità, dove si va a pregare.",
+    "pt": "Edifício dedicado ao culto de uma divindade, onde as pessoas vão rezar.",
+    "ru": "Здание, где поклоняются божеству или богам и где люди молятся.",
+    "ar": "بناء مخصص لعبادة إله أو آلهة يقصده الناس للصلاة.",
+    "hi": "वह इमारत जहाँ देवी-देवताओं की पूजा होती है और लोग प्रार्थना करने जाते हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "古い**寺院**の鐘が朝霧の中で静かに鳴った。",
+    "en": "We took off our shoes before entering the **temple**.",
+    "zh": "清晨，老人沿着石阶走向山上的**寺庙**。",
+    "fr": "Les pèlerins ont gravi la colline jusqu'au **temple**.",
+    "de": "Die Touristen besichtigten den alten **Tempel**.",
+    "es": "Los peregrinos subieron hasta el **templo** al amanecer.",
+    "it": "Abbiamo visitato un antico **tempio** sulla collina.",
+    "pt": "Os peregrinos subiram a colina até o **templo**.",
+    "ru": "Паломники поднялись на холм, где стоит древний **храм**.",
+    "ar": "زرنا **معبد** المدينة القديم عند الفجر.",
+    "hi": "सुबह हम पहाड़ी पर बने **मंदिर** गए।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "神社",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,11 +68,29 @@
         "word": "temple",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "temples",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:temple#1"
+      },
+      {
+        "word": "shrine",
+        "article": null,
+        "gender": "—",
+        "plural": "shrines",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,67 +101,98 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "庙宇",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "temple",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "temples",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:temple#1"
       }
     ],
     "de": [
       {
         "word": "Tempel",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Tempel",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:temple#1"
       }
     ],
     "es": [
       {
         "word": "templo",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "templos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:temple#1"
       }
     ],
     "it": [
       {
         "word": "tempio",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "templi",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:temple#1"
       }
     ],
     "pt": [
       {
         "word": "templo",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "templos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:temple#1"
       }
     ],
@@ -131,22 +201,29 @@
         "word": "храм",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "храмы",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:temple#1"
       }
     ],
     "ar": [
       {
         "word": "معبد",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "معابد",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:temple#1"
       }
     ],
@@ -155,10 +232,14 @@
         "word": "मंदिर",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "मंदिर",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:temple#1"
       }
     ]

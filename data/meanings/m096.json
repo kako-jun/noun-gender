@@ -2,32 +2,35 @@
   "id": "m096",
   "art": "m096.webp",
   "domain": "emotion",
-  "broader": null,
+  "broader": {
+    "ja": "感情",
+    "en": "emotion"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "良いことが起こるだろうと期待する気持ち。",
+    "en": "The feeling that something good will happen.",
+    "zh": "期待好事发生的心情。",
+    "fr": "Sentiment d'attendre que quelque chose de bon arrive.",
+    "de": "Das Gefühl, dass etwas Gutes geschehen wird.",
+    "es": "Sentimiento de que algo bueno va a suceder.",
+    "it": "Sentimento di attendere che accada qualcosa di buono.",
+    "pt": "Sentimento de que algo bom vai acontecer.",
+    "ru": "Чувство ожидания, что случится что-то хорошее.",
+    "ar": "شعور بتوقع حدوث أمر جيد.",
+    "hi": "यह भाव कि कुछ अच्छा होने वाला है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "試験に落ちても、まだ**希望**は捨てていない。",
+    "en": "Even after the long winter, she held on to a little **hope** that spring would come soon.",
+    "zh": "尽管遇到了困难，他心中依然充满**希望**。",
+    "fr": "Malgré la maladie, il garde l'**espoir** de guérir un jour.",
+    "de": "Trotz allem verlor sie nie die **Hoffnung**, ihren Bruder wiederzufinden.",
+    "es": "Aún queda una **esperanza** de que lleguen a tiempo.",
+    "it": "Nonostante tutto, ho ancora una **speranza** di vincere.",
+    "pt": "Mesmo cansado, ele não perdeu a **esperança** de encontrar emprego.",
+    "ru": "Даже в самые тёмные дни у неё оставалась **надежда**.",
+    "ar": "رغم كل الصعوبات، بقي عندهم **أمل** كبير في النجاح.",
+    "hi": "कठिन समय में भी उसने **आशा** नहीं छोड़ी।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "hope",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "hopes",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:hope#1"
       }
     ],
@@ -62,67 +73,86 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "espoir",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "espoirs",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:hope#1"
       }
     ],
     "de": [
       {
         "word": "Hoffnung",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Hoffnungen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:hope#1"
       }
     ],
     "es": [
       {
         "word": "esperanza",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "esperanzas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:hope#1"
       }
     ],
     "it": [
       {
         "word": "speranza",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "speranze",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:hope#1"
       }
     ],
     "pt": [
       {
         "word": "esperança",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "esperanças",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:hope#1"
       }
     ],
@@ -131,22 +161,29 @@
         "word": "надежда",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "надежды",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:hope#1"
       }
     ],
     "ar": [
       {
         "word": "أمل",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "آمال",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:hope#1"
       }
     ],
@@ -155,10 +192,14 @@
         "word": "आशा",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "आशाएँ",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:hope#1"
       }
     ]

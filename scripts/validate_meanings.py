@@ -14,6 +14,10 @@
     - 同じ意味・同じ言語での語の重複なし
     - 文字種（ja・zh・ru・ar・hi は各自の文字だけ。en fr de es it pt はラテン文字）
     - example が非 null なら見出し語を ** で囲む
+完成検査（既定。骨組みの段階は --skeleton で外す）:
+    - 性のある言語（fr de es it pt）の語は article が null でない（複数専用語は plural=null かつ pluralArticle 非 null なら可）
+    - gloss・example が11言語とも非 null
+    - public/meaning-art/{id}.webp が存在し 1 バイト以上 10KB 以下
 警告:
     - 語が1つも無い言語がある（語が無い言語は空のままでよい）
 
@@ -30,6 +34,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = ROOT / "data" / "schema" / "meaning.schema.json"
 MEANINGS_DIR = ROOT / "data" / "meanings"
+ART_DIR = ROOT / "public" / "meaning-art"
+ART_MAX_BYTES = 10 * 1024
+ARTICLE_LANGS = ("fr", "de", "es", "it", "pt")  # 冠詞が必須の言語（完成検査）
 
 LANGS = ["ja", "en", "zh", "fr", "de", "es", "it", "pt", "ru", "ar", "hi"]
 
@@ -71,7 +78,7 @@ def load_schema():
     return json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
 
 
-def check_meaning(data, filename, validator):
+def check_meaning(data, filename, validator, complete=False, art_dir=None):
     """1意味のエラー（文字列の一覧）と警告を返す。"""
     errors, warnings = [], []
     for e in sorted(validator.iter_errors(data), key=lambda x: list(x.absolute_path)):
@@ -99,8 +106,18 @@ def check_meaning(data, filename, validator):
             art = w["article"]
             if art is not None and lang in ARTICLE_GENDER and g != "mf":
                 allowed = ARTICLE_GENDER[lang].get(art.lower())
-                if allowed is not None and g not in allowed:
+                # 例外: es は語頭アクセントのある a-/ha- で始まる女性名詞が el を取る（el agua・el águila・el hacha）。
+                # アクセント位置は機械で判定できないので、a・á・ha・há で始まる語に限り el+f を許す。
+                es_el_f = (
+                    lang == "es" and art.lower() == "el" and g == "f"
+                    and re.match(r"^(?:h?[aá])", unicodedata.normalize("NFC", w["word"]).lower())
+                )
+                if allowed is not None and g not in allowed and not es_el_f:
                     errors.append(f"{where}: 冠詞 {art!r} と gender {g!r} が合わない")
+            if complete and art is None and lang in ARTICLE_LANGS:
+                # 複数専用語（ciseaux・Eltern 等）は plural=null で pluralArticle だけを持つ形を許す
+                if not (w["plural"] is None and w["pluralArticle"] is not None):
+                    errors.append(f"{where}: {lang} は冠詞が要る（article が null）")
             if art is not None and lang in ("ja", "en", "zh", "ru", "ar", "hi") and lang != "ar":
                 errors.append(f"{where}: {lang} に冠詞は付けない")
             if not CHAR_RE[lang].match(unicodedata.normalize("NFC", w["word"])):
@@ -108,11 +125,15 @@ def check_meaning(data, filename, validator):
             if w["word"] in seen:
                 errors.append(f"{where}: 同じ言語に同じ語が重複")
             seen.add(w["word"])
-            # checked:true の条件。性のある言語は独立の根拠が2つ以上、性の無い言語（ja en zh）は1つ以上
+            # checked:true の条件。性の無い言語（ja en zh）は根拠1つ以上。性のある言語は、外部データ（kaikki）で取れた、
+            # または外部で取れなかった語の2社の判定（claude と codex の両方）が揃っていること
             if w["checked"]:
-                need = 1 if lang in ("ja", "en", "zh") else 2
-                if len(w.get("evidence", [])) < need:
-                    errors.append(f"{where}: checked:true には evidence が {need} つ以上要る")
+                ev = set(w.get("evidence", []))
+                if lang in ("ja", "en", "zh"):
+                    if not ev:
+                        errors.append(f"{where}: checked:true には evidence が1つ以上要る")
+                elif "kaikki" not in ev and not {"claude", "codex"} <= ev:
+                    errors.append(f"{where}: checked:true には evidence に kaikki（外部データ）か、claude と codex の両方が要る")
 
     ex = data["example"]
     for lang in LANGS:
@@ -122,6 +143,19 @@ def check_meaning(data, filename, validator):
                 errors.append(f"example.{lang}: 見出し語が ** で囲まれていない")
             elif data["words"][lang] and not any(m in {w["word"] for w in data["words"][lang]} for m in marked):
                 errors.append(f"example.{lang}: ** の中が words のどの語とも一致しない")
+    if complete:
+        for lang in LANGS:
+            if data["gloss"][lang] is None:
+                errors.append(f"gloss.{lang}: null（完成検査では11言語とも要る）")
+            if ex[lang] is None:
+                errors.append(f"example.{lang}: null（完成検査では11言語とも要る）")
+        art_path = Path(art_dir or ART_DIR) / data["art"]
+        if not art_path.is_file():
+            errors.append(f"挿絵 {art_path.name} が無い")
+        else:
+            size = art_path.stat().st_size
+            if size < 1 or size > ART_MAX_BYTES:
+                errors.append(f"挿絵 {art_path.name} のサイズ {size} バイトが範囲外（1〜{ART_MAX_BYTES}）")
     return errors, warnings
 
 
@@ -136,7 +170,7 @@ def collect_files(paths):
     return files
 
 
-def run(paths, strict=False, out=print):
+def run(paths, strict=False, out=print, complete=False, art_dir=None):
     from jsonschema import Draft202012Validator
 
     validator = Draft202012Validator(load_schema())
@@ -150,7 +184,7 @@ def run(paths, strict=False, out=print):
             out(f"ERROR {f.name}: 読めない: {e}")
             n_err += 1
             continue
-        errors, warnings = check_meaning(data, f.name, validator)
+        errors, warnings = check_meaning(data, f.name, validator, complete=complete, art_dir=art_dir)
         if not errors:
             mid, src = data["id"], data["source"]
             if mid in ids:
@@ -172,6 +206,7 @@ def run(paths, strict=False, out=print):
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("paths", nargs="*", help="ファイルかディレクトリ（既定 data/meanings/）")
+    ap.add_argument("--skeleton", action="store_true", help="骨組み段階用。完成検査（article・gloss・example・挿絵）を外す")
     ap.add_argument("--strict", action="store_true", help="警告があれば終了コード 1")
     args = ap.parse_args(argv)
     paths = args.paths or [MEANINGS_DIR]
@@ -179,7 +214,7 @@ def main(argv=None):
         if not Path(p).exists():
             print(f"パスが無い: {p}", file=sys.stderr)
             return 2
-    return run(paths, strict=args.strict)
+    return run(paths, strict=args.strict, complete=not args.skeleton)
 
 
 if __name__ == "__main__":

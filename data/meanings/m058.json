@@ -2,32 +2,35 @@
   "id": "m058",
   "art": "m058.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "水域",
+    "en": "body of water"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "陸地に囲まれ、または陸地に接して広がる、塩水をたたえた広大な水域。",
+    "en": "A vast body of salt water that covers much of the Earth and borders the land.",
+    "zh": "覆盖地球大部分表面、含盐分的广阔水域。",
+    "fr": "Vaste étendue d'eau salée qui borde les terres.",
+    "de": "Eine große Fläche salzigen Wassers, die an das Land grenzt.",
+    "es": "Gran extensión de agua salada que bordea las tierras.",
+    "it": "Vasta distesa di acqua salata che bagna le terre emerse.",
+    "pt": "Grande extensão de água salgada que banha as terras.",
+    "ru": "Обширное пространство солёной воды, омывающее сушу.",
+    "ar": "مسطح واسع من الماء المالح يحيط باليابسة.",
+    "hi": "खारे पानी का विशाल विस्तार जो धरती के किनारों को छूता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "夏休みに家族で**海**へ泳ぎに行った。",
+    "en": "We watched the sun set over the **sea**.",
+    "zh": "夏天我们全家去**海**边游泳。",
+    "fr": "Nous passons nos vacances au bord de la **mer**.",
+    "de": "Im Sommer fahren wir ans **Meer**.",
+    "es": "Los niños juegan en la arena junto al **mar**.",
+    "it": "D'estate andiamo al **mare** tutti i giorni.",
+    "pt": "No verão, a gente passa o dia inteiro na praia olhando o **mar**.",
+    "ru": "Летом мы поехали отдыхать на **море**.",
+    "ar": "قضينا العطلة نسبح في **بحر** هادئ.",
+    "hi": "गर्मियों में हम परिवार के साथ **समुद्र** देखने गए।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "sea",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "seas",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:sea#1"
       }
     ],
@@ -62,67 +73,86 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "mer",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mers",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:sea#1"
       }
     ],
     "de": [
       {
         "word": "Meer",
-        "article": null,
+        "article": "das",
         "gender": "n",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Meere",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:sea#1"
       }
     ],
     "es": [
       {
         "word": "mar",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mares",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:sea#1"
       }
     ],
     "it": [
       {
         "word": "mare",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mari",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:sea#1"
       }
     ],
     "pt": [
       {
         "word": "mar",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mares",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:sea#1"
       }
     ],
@@ -131,22 +161,30 @@
         "word": "море",
         "article": null,
         "gender": "n",
-        "plural": null,
+        "plural": "моря",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:sea#1"
       }
     ],
     "ar": [
       {
         "word": "بحر",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "بحار",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:sea#1"
       }
     ],
@@ -155,10 +193,14 @@
         "word": "समुद्र",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "समुद्र",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:sea#1"
       }
     ]

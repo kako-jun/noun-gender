@@ -2,32 +2,35 @@
   "id": "m052",
   "art": "m052.webp",
   "domain": "food",
-  "broader": null,
+  "broader": {
+    "ja": "酒",
+    "en": "alcoholic drink"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "ぶどうの果汁を発酵させて作る酒。",
+    "en": "An alcoholic drink made by fermenting grape juice.",
+    "zh": "用葡萄汁发酵酿成的酒。",
+    "fr": "Boisson alcoolisée obtenue par la fermentation du jus de raisin.",
+    "de": "Ein alkoholisches Getränk, das aus vergorenem Traubensaft hergestellt wird.",
+    "es": "Bebida alcohólica que se obtiene fermentando el zumo de uva.",
+    "it": "Bevanda alcolica ottenuta dalla fermentazione del succo d'uva.",
+    "pt": "Bebida alcoólica feita da fermentação do suco de uva.",
+    "ru": "Алкогольный напиток, получаемый брожением виноградного сока.",
+    "ar": "مشروب كحولي يُصنع من تخمير عصير العنب.",
+    "hi": "अंगूर के रस को किण्वित करके बनाया जाने वाला मादक पेय।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "夕食には、赤い**ワイン**を一杯だけ飲んだ。",
+    "en": "We ordered a bottle of red **wine** with dinner.",
+    "zh": "晚饭时我们开了一瓶**葡萄酒**。",
+    "fr": "Nous avons bu un verre de **vin** rouge avec le fromage.",
+    "de": "Zum Essen gab es ein Glas **Wein**.",
+    "es": "Pedimos una botella de **vino** tinto para la cena.",
+    "it": "Ho portato una bottiglia di **vino** bianco a cena.",
+    "pt": "Servimos um **vinho** tinto com o jantar.",
+    "ru": "Мы заказали к ужину красное **вино**.",
+    "ar": "شربنا كأسًا من **نبيذ** أحمر مع العشاء.",
+    "hi": "खाने के साथ हमने लाल **वाइन** का एक गिलास पिया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "wine",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "wines",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:wine#1"
       }
     ],
@@ -62,67 +73,86 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "vin",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vins",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:wine#1"
       }
     ],
     "de": [
       {
         "word": "Wein",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Weine",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:wine#1"
       }
     ],
     "es": [
       {
         "word": "vino",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vinos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:wine#1"
       }
     ],
     "it": [
       {
         "word": "vino",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vini",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:wine#1"
       }
     ],
     "pt": [
       {
         "word": "vinho",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vinhos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:wine#1"
       }
     ],
@@ -131,34 +161,59 @@
         "word": "вино",
         "article": null,
         "gender": "n",
-        "plural": null,
+        "plural": "вина",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:wine#1"
       }
     ],
     "ar": [
       {
         "word": "نبيذ",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:wine#1"
       }
     ],
     "hi": [
       {
+        "word": "वाइन",
+        "article": null,
+        "gender": "f",
+        "plural": "वाइन",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
         "word": "शराब",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "शराबें",
         "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:wine#1"
       }
     ]

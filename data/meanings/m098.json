@@ -2,32 +2,35 @@
   "id": "m098",
   "art": "m098.webp",
   "domain": "abstract",
-  "broader": null,
+  "broader": {
+    "ja": "状態",
+    "en": "state"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "生き物が生きているという状態、またはその生きている間。",
+    "en": "The state of being alive, or the time during which a living being is alive.",
+    "zh": "生物活着的状态，或活着的这段时间。",
+    "fr": "État d'un être qui est vivant, ou durée pendant laquelle il l'est.",
+    "de": "Der Zustand, lebendig zu sein, oder die Zeit, in der ein Wesen lebt.",
+    "es": "Estado de un ser que está vivo, o el tiempo durante el cual lo está.",
+    "it": "Condizione di chi è vivo, o il tempo in cui si vive.",
+    "pt": "Estado de um ser que está vivo, ou o tempo durante o qual ele o está.",
+    "ru": "Состояние живого существа, пока оно живо, или время, в течение которого оно живёт.",
+    "ar": "حالة الكائن الذي يعيش، أو المدة التي يظل فيها على قيد الوجود.",
+    "hi": "किसी प्राणी के जीवित होने की अवस्था, या वह समय जब तक वह जीवित रहता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "彼は川に落ちた子どもの**命**を救った。",
+    "en": "The doctors fought to save her **life**.",
+    "zh": "每一个**生命**都值得被尊重。",
+    "fr": "Il a passé toute sa **vie** dans le même village.",
+    "de": "Das **Leben** ist manchmal ganz schön kurz.",
+    "es": "Mi abuelo tuvo una **vida** larga y feliz.",
+    "it": "I soccorritori hanno salvato la **vita** a due escursionisti.",
+    "pt": "Ela dedicou a **vida** inteira à música.",
+    "ru": "Врачи сделали всё, чтобы спасти ему **жизнь**.",
+    "ar": "أنقذ رجل الإطفاء **حياة** الطفل.",
+    "hi": "डॉक्टरों ने बच्चे का **जीवन** बचा लिया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,39 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "生命",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "人生",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +82,14 @@
         "word": "life",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "lives",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:life#1"
       }
     ],
@@ -62,67 +101,100 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "人生",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "vie",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vies",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:life#1"
       }
     ],
     "de": [
       {
         "word": "Leben",
-        "article": null,
+        "article": "das",
         "gender": "n",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Leben",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:life#1"
       }
     ],
     "es": [
       {
         "word": "vida",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vidas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:life#1"
       }
     ],
     "it": [
       {
         "word": "vita",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vite",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:life#1"
       }
     ],
     "pt": [
       {
         "word": "vida",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "vidas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:life#1"
       }
     ],
@@ -131,22 +203,29 @@
         "word": "жизнь",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "жизни",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:life#1"
       }
     ],
     "ar": [
       {
         "word": "حياة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:life#1"
       }
     ],
@@ -154,12 +233,30 @@
       {
         "word": "जीवन",
         "article": null,
-        "gender": "f",
-        "plural": null,
+        "gender": "m",
+        "plural": "जीवन",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:life#1"
+      },
+      {
+        "word": "ज़िंदगी",
+        "article": null,
+        "gender": "f",
+        "plural": "ज़िंदगियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

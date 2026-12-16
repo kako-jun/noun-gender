@@ -2,32 +2,35 @@
   "id": "m070",
   "art": "m070.webp",
   "domain": "time",
-  "broader": null,
+  "broader": {
+    "ja": "期間",
+    "en": "period of time"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "月曜から日曜までなど、7日間続くひとまとまりの期間。",
+    "en": "A period of seven days, usually counted from Monday or Sunday.",
+    "zh": "由七天组成的一段时间。",
+    "fr": "Période de sept jours consécutifs.",
+    "de": "Ein Zeitraum von sieben aufeinanderfolgenden Tagen.",
+    "es": "Período de siete días seguidos.",
+    "it": "Periodo di sette giorni consecutivi.",
+    "pt": "Período de sete dias seguidos.",
+    "ru": "Промежуток времени из семи дней подряд.",
+    "ar": "فترة زمنية مدتها سبعة أيام متتالية.",
+    "hi": "लगातार सात दिनों की अवधि।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "今**週**は仕事が忙しくて、ほとんど家に帰れなかった。",
+    "en": "I'll finish the report by the end of next **week**.",
+    "zh": "这个**星期**我每天都要加班。",
+    "fr": "Nous partons en vacances la **semaine** prochaine.",
+    "de": "Nächste **Woche** habe ich Urlaub.",
+    "es": "Voy al gimnasio tres veces por **semana**.",
+    "it": "La **settimana** scorsa ho visto i miei nonni.",
+    "pt": "Na próxima **semana** vou viajar para o Rio.",
+    "ru": "Эта **неделя** была очень тяжёлой.",
+    "ar": "سأسافر إلى القاهرة بعد **أسبوع** من الآن.",
+    "hi": "मैं अगले **सप्ताह** दिल्ली जा रहा हूँ।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "week",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "weeks",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:week#1"
       }
     ],
@@ -62,67 +73,99 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "周",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "semaine",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "semaines",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:week#1"
       }
     ],
     "de": [
       {
         "word": "Woche",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Wochen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:week#1"
       }
     ],
     "es": [
       {
         "word": "semana",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "semanas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:week#1"
       }
     ],
     "it": [
       {
         "word": "settimana",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "settimane",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:week#1"
       }
     ],
     "pt": [
       {
         "word": "semana",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "semanas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:week#1"
       }
     ],
@@ -131,22 +174,29 @@
         "word": "неделя",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "недели",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:week#1"
       }
     ],
     "ar": [
       {
         "word": "أسبوع",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "أسابيع",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:week#1"
       }
     ],
@@ -155,11 +205,29 @@
         "word": "सप्ताह",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "सप्ताह",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:week#1"
+      },
+      {
+        "word": "हफ़्ता",
+        "article": null,
+        "gender": "m",
+        "plural": "हफ़्ते",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

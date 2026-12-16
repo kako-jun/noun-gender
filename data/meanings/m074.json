@@ -2,32 +2,35 @@
   "id": "m074",
   "art": "m074.webp",
   "domain": "place",
-  "broader": null,
+  "broader": {
+    "ja": "教育機関",
+    "en": "educational institution"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "子どもたちが先生から勉強を教わる施設。",
+    "en": "A place where children go to be taught by teachers.",
+    "zh": "孩子们跟着老师学习知识的场所。",
+    "fr": "Établissement où les enfants vont pour apprendre avec des enseignants.",
+    "de": "Eine Einrichtung, in der Kinder von Lehrern unterrichtet werden.",
+    "es": "Lugar al que acuden los niños para recibir clases de sus maestros.",
+    "it": "Istituzione in cui i bambini vanno per essere istruiti dagli insegnanti.",
+    "pt": "Lugar aonde as crianças vão para aprender com os professores.",
+    "ru": "Учреждение, где дети учатся под руководством учителей.",
+    "ar": "مؤسسة يذهب إليها الأطفال ليتعلموا على يد المعلمين.",
+    "hi": "वह संस्था जहाँ बच्चे शिक्षकों से पढ़ने के लिए जाते हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "弟は毎朝歩いて**学校**に通っている。",
+    "en": "My daughter walks to **school** every morning.",
+    "zh": "我弟弟每天早上走路去**学校**。",
+    "fr": "Les enfants rentrent de l'**école** à quatre heures.",
+    "de": "Meine Tochter geht jeden Morgen zu Fuß zur **Schule**.",
+    "es": "Mi hijo empieza la **escuela** en septiembre.",
+    "it": "Mio figlio va a **scuola** in bicicletta.",
+    "pt": "Minha filha vai a pé para a **escola** todas as manhãs.",
+    "ru": "Эта **школа** стоит рядом с нашим домом.",
+    "ar": "تذهب أختي الصغيرة إلى **مدرسة** قريبة من بيتنا.",
+    "hi": "मेरी बेटी रोज़ सुबह **स्कूल** जाती है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "school",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "schools",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:school#1"
       }
     ],
@@ -62,67 +73,98 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "école",
-        "article": null,
+        "article": "l'",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "écoles",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:school#1"
       }
     ],
     "de": [
       {
         "word": "Schule",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Schulen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:school#1"
       }
     ],
     "es": [
       {
         "word": "escuela",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "escuelas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:school#1"
+      },
+      {
+        "word": "colegio",
+        "article": "el",
+        "gender": "m",
+        "plural": "colegios",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "it": [
       {
         "word": "scuola",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "scuole",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:school#1"
       }
     ],
     "pt": [
       {
         "word": "escola",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "escolas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:school#1"
       }
     ],
@@ -131,22 +173,29 @@
         "word": "школа",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "школы",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:school#1"
       }
     ],
     "ar": [
       {
         "word": "مدرسة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "مدارس",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:school#1"
       }
     ],
@@ -155,11 +204,29 @@
         "word": "स्कूल",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "स्कूल",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:school#1"
+      },
+      {
+        "word": "विद्यालय",
+        "article": null,
+        "gender": "m",
+        "plural": "विद्यालय",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

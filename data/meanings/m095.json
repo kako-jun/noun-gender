@@ -2,32 +2,35 @@
   "id": "m095",
   "art": "m095.webp",
   "domain": "emotion",
-  "broader": null,
+  "broader": {
+    "ja": "感情",
+    "en": "emotion"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "ひどい仕打ちや不満に対して、腹を立てて激しく感じる気持ち。",
+    "en": "A strong feeling of displeasure and hostility aroused by something felt as wrong or unfair.",
+    "zh": "因遭受不公或冒犯而产生的强烈不满和敌意的情绪。",
+    "fr": "Sentiment violent d'hostilité et de mécontentement provoqué par ce qu'on juge injuste ou offensant.",
+    "de": "Ein starkes Gefühl von Unmut und Feindseligkeit gegenüber etwas, das man als ungerecht empfindet.",
+    "es": "Sentimiento fuerte de enojo y hostilidad ante algo que se considera injusto u ofensivo.",
+    "it": "Sentimento forte di sdegno e ostilità verso ciò che si ritiene ingiusto o offensivo.",
+    "pt": "Sentimento forte de descontentamento e hostilidade diante de algo considerado injusto ou ofensivo.",
+    "ru": "Сильное чувство недовольства и враждебности из-за того, что кажется несправедливым или оскорбительным.",
+    "ar": "شعور قوي بالاستياء والعداء تجاه ما يُعدّ ظلمًا أو إهانة.",
+    "hi": "किसी अन्याय या अपमान के कारण मन में उठने वाली तीव्र नाराज़गी और शत्रुता की भावना।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "彼は約束を破られて、**怒り**を抑えきれなかった。",
+    "en": "Her **anger** grew as the delay dragged on.",
+    "zh": "听到这个消息，他满心**愤怒**。",
+    "fr": "Sa **colère** a éclaté quand il a appris la nouvelle.",
+    "de": "Sein **Zorn** verflog erst nach Stunden.",
+    "es": "Le temblaba la voz de **ira** al contar lo ocurrido.",
+    "it": "Non riusciva a nascondere la **rabbia** per l'ingiustizia subita.",
+    "pt": "Ele não conseguiu esconder a **raiva** depois da discussão.",
+    "ru": "Он не смог скрыть **гнев**, когда услышал это.",
+    "ar": "لم يستطع إخفاء **غضب**ه عندما سمع الخبر.",
+    "hi": "खबर सुनते ही उसके मन में **क्रोध** भर गया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -50,8 +57,40 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:anger#1"
+      },
+      {
+        "word": "rage",
+        "article": null,
+        "gender": "—",
+        "plural": "rages",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "wrath",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,68 +101,165 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "怒火",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "colère",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "colères",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:anger#1"
       }
     ],
     "de": [
       {
         "word": "Zorn",
-        "article": null,
+        "article": "der",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:anger#1"
+      },
+      {
+        "word": "Wut",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "es": [
       {
         "word": "ira",
-        "article": null,
+        "article": "la",
+        "gender": "f",
+        "plural": "iras",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:anger#1"
+      },
+      {
+        "word": "rabia",
+        "article": "la",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
-        "source": "old-data:anger#1"
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "enfado",
+        "article": "el",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "it": [
       {
         "word": "rabbia",
-        "article": null,
+        "article": "la",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:anger#1"
+      },
+      {
+        "word": "collera",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "raiva",
-        "article": null,
+        "article": "a",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:anger#1"
+      },
+      {
+        "word": "ira",
+        "article": "a",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "ru": [
@@ -134,20 +270,54 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:anger#1"
+      },
+      {
+        "word": "злость",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "غضب",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:anger#1"
+      },
+      {
+        "word": "غيظ",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
@@ -158,8 +328,26 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:anger#1"
+      },
+      {
+        "word": "गुस्सा",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },

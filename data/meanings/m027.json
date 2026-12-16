@@ -2,32 +2,35 @@
   "id": "m027",
   "art": "m027.webp",
   "domain": "body",
-  "broader": null,
+  "broader": {
+    "ja": "頭の部位",
+    "en": "part of the head"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "頭の側面で、目と耳の間にある部分。",
+    "en": "The flat part on the side of the head between the eye and the ear.",
+    "zh": "头部侧面，位于眼睛和耳朵之间的部位。",
+    "fr": "Partie plate sur le côté de la tête, entre l'œil et l'oreille.",
+    "de": "Der flache Bereich seitlich am Kopf zwischen Auge und Ohr.",
+    "es": "Parte plana en el lado de la cabeza, entre el ojo y la oreja.",
+    "it": "Parte piatta sul lato della testa, tra l'occhio e l'orecchio.",
+    "pt": "Parte plana na lateral da cabeça, entre o olho e a orelha.",
+    "ru": "Плоская часть головы сбоку, между глазом и ухом.",
+    "ar": "الجزء المسطح في جانب الرأس بين العين والأذن.",
+    "hi": "सिर के बगल का वह समतल हिस्सा जो आँख और कान के बीच होता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "頭痛がひどくて、**こめかみ**を指で押さえた。",
+    "en": "He pressed his fingers against his **temple** to ease the headache.",
+    "zh": "他头疼得厉害，用手指按住了**太阳穴**。",
+    "fr": "Il s'est massé la **tempe** pour calmer sa migraine.",
+    "de": "Sie rieb sich die **Schläfe**, weil der Kopf schmerzte.",
+    "es": "Se masajeó la **sien** para aliviar el dolor de cabeza.",
+    "it": "Si è premuto la **tempia** con le dita per il mal di testa.",
+    "pt": "Ele massageou a **têmpora** para aliviar a dor de cabeça.",
+    "ru": "У него болела голова, и он потёр **висок**.",
+    "ar": "وضع الطبيب إصبعه على **صدغ** المريض.",
+    "hi": "सिरदर्द में उसने उँगलियों से **कनपटी** दबाई।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,10 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +53,14 @@
         "word": "temple",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "temples",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:temple#d1"
       }
     ],
@@ -62,67 +72,85 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "tempe",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "tempes",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Schläfe",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Schläfen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "es": [
       {
         "word": "sien",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "sienes",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "it": [
       {
         "word": "tempia",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "tempie",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "têmpora",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "têmporas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
@@ -131,22 +159,29 @@
         "word": "висок",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "виски",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "صدغ",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "أصداغ",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -155,10 +190,14 @@
         "word": "कनपटी",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "कनपटियाँ",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "llm"
       }
     ]

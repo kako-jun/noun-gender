@@ -2,32 +2,35 @@
   "id": "m056",
   "art": "m056.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "恒星",
+    "en": "star"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "地球に光と熱を与える、空で最も明るい天体。",
+    "en": "The star that gives the Earth its light and heat.",
+    "zh": "给地球带来光和热的那颗恒星。",
+    "fr": "L'astre qui donne à la Terre sa lumière et sa chaleur.",
+    "de": "Der Stern, der der Erde Licht und Wärme gibt.",
+    "es": "El astro que da luz y calor a la Tierra.",
+    "it": "L'astro che dà luce e calore alla Terra.",
+    "pt": "O astro que dá luz e calor à Terra.",
+    "ru": "Звезда, которая даёт Земле свет и тепло.",
+    "ar": "النجم الذي يمنح الأرض الضوء والحرارة.",
+    "hi": "वह तारा जो पृथ्वी को रोशनी और गर्मी देता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "朝早く、東の空に**太陽**が昇った。",
+    "en": "The **sun** rose over the hills at six.",
+    "zh": "早晨，**太阳**从海面上升起来了。",
+    "fr": "Le **soleil** se couche tard en été.",
+    "de": "Die **Sonne** scheint heute den ganzen Tag.",
+    "es": "El **sol** calienta mucho al mediodía.",
+    "it": "Il **sole** tramonta dietro le montagne.",
+    "pt": "O **sol** nasce cedo no verão.",
+    "ru": "Утром над лесом поднялось **солнце**.",
+    "ar": "أشرقت **شمس** الصباح فوق الجبال.",
+    "hi": "सुबह **सूरज** पहाड़ के पीछे से निकला।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -50,7 +57,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:sun#1"
       }
     ],
@@ -62,67 +73,85 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "soleil",
-        "article": null,
+        "article": "le",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:sun#1"
       }
     ],
     "de": [
       {
         "word": "Sonne",
-        "article": null,
+        "article": "die",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:sun#1"
       }
     ],
     "es": [
       {
         "word": "sol",
-        "article": null,
+        "article": "el",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:sun#1"
       }
     ],
     "it": [
       {
         "word": "sole",
-        "article": null,
+        "article": "il",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:sun#1"
       }
     ],
     "pt": [
       {
         "word": "sol",
-        "article": null,
+        "article": "o",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:sun#1"
       }
     ],
@@ -134,23 +163,44 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:sun#1"
       }
     ],
     "ar": [
       {
         "word": "شمس",
-        "article": null,
+        "article": "ال",
         "gender": "f",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:sun#1"
       }
     ],
     "hi": [
+      {
+        "word": "सूरज",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
       {
         "word": "सूर्य",
         "article": null,
@@ -158,7 +208,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:sun#1"
       }
     ]

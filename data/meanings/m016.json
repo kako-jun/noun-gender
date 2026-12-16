@@ -2,32 +2,35 @@
   "id": "m016",
   "art": "m016.webp",
   "domain": "person",
-  "broader": null,
+  "broader": {
+    "ja": "人",
+    "en": "person"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "学校に通って授業を受け、学んでいる子ども。",
+    "en": "A child or young person who attends a school and is taught there.",
+    "zh": "在学校上课、接受教育的孩子或青少年。",
+    "fr": "Enfant ou jeune qui va à l'école et y reçoit un enseignement.",
+    "de": "Ein Kind oder Jugendlicher, der zur Schule geht und dort unterrichtet wird.",
+    "es": "Niño o joven que asiste a una escuela y recibe clases allí.",
+    "it": "Bambino o ragazzo che frequenta la scuola e vi riceve le lezioni.",
+    "pt": "Criança ou jovem que frequenta a escola e recebe aulas nela.",
+    "ru": "Ребёнок или подросток, который ходит в школу и получает там образование.",
+    "ar": "طفل أو شاب يذهب إلى المدرسة ويتلقى فيها الدروس.",
+    "hi": "वह बच्चा या किशोर जो स्कूल जाकर पढ़ाई करता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "その**生徒**は毎朝、友達と一緒に学校へ歩いて行く。",
+    "en": "The **pupil** raised her hand to answer the teacher's question.",
+    "zh": "这个**学生**每天早上都和朋友一起走路去学校。",
+    "fr": "L'**élève** a levé la main pour répondre à la question du professeur.",
+    "de": "Der **Schüler** meldete sich, um die Frage der Lehrerin zu beantworten.",
+    "es": "El **alumno** levantó la mano para responder a la pregunta de la profesora.",
+    "it": "L'**alunno** ha alzato la mano per rispondere alla domanda dell'insegnante.",
+    "pt": "O **aluno** levantou a mão para responder à pergunta da professora.",
+    "ru": "На уроке один **ученик** поднял руку, чтобы ответить на вопрос учителя.",
+    "ar": "رفع **تلميذ** يده ليجيب عن سؤال المعلمة.",
+    "hi": "**छात्र** ने शिक्षक के सवाल का जवाब देने के लिए हाथ उठाया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "pupil",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "pupils",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:pupil#1"
       }
     ],
@@ -62,67 +73,85 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "élève",
-        "article": null,
-        "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "l'",
+        "gender": "mf",
+        "plural": "élèves",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:pupil#1"
       }
     ],
     "de": [
       {
         "word": "Schüler",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Schüler",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:pupil#1"
       }
     ],
     "es": [
       {
         "word": "alumno",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "alumnos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:pupil#1"
       }
     ],
     "it": [
       {
         "word": "alunno",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "alunni",
+        "pluralArticle": "gli",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:pupil#1"
       }
     ],
     "pt": [
       {
         "word": "aluno",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "alunos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:pupil#1"
       }
     ],
@@ -131,22 +160,29 @@
         "word": "ученик",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "ученики",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:pupil#1"
       }
     ],
     "ar": [
       {
         "word": "تلميذ",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "تلاميذ",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:pupil#1"
       }
     ],
@@ -155,10 +191,14 @@
         "word": "छात्र",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "छात्र",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:pupil#1"
       }
     ]

@@ -2,32 +2,35 @@
   "id": "m018",
   "art": "m018.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "天体",
+    "en": "celestial body"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "夜空に小さな光の点として見える、遠くで自ら輝く天体。",
+    "en": "A distant, self-luminous body that appears as a small point of light in the night sky.",
+    "zh": "夜空中看起来像一个小光点、自身发光的遥远天体。",
+    "fr": "Corps céleste lointain qui brille de sa propre lumière et paraît comme un petit point lumineux dans le ciel nocturne.",
+    "de": "Ein weit entfernter, selbst leuchtender Himmelskörper, der am Nachthimmel als kleiner Lichtpunkt erscheint.",
+    "es": "Cuerpo celeste lejano que brilla con luz propia y se ve como un pequeño punto luminoso en el cielo nocturno.",
+    "it": "Corpo celeste lontano che brilla di luce propria e appare come un piccolo punto luminoso nel cielo notturno.",
+    "pt": "Corpo celeste distante que brilha com luz própria e aparece como um pequeno ponto de luz no céu noturno.",
+    "ru": "Далёкое небесное тело, которое светит само и выглядит ночью на небе как маленькая светящаяся точка.",
+    "ar": "جرم سماوي بعيد يضيء بنفسه ويظهر في سماء الليل كنقطة ضوء صغيرة.",
+    "hi": "रात के आकाश में छोटे चमकते बिंदु जैसा दिखने वाला दूर का स्वयं प्रकाशित खगोलीय पिंड।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "空が晴れていたので、たくさんの**星**が見えた。",
+    "en": "We lay on the grass and counted every **star** we could see.",
+    "zh": "今晚天很晴，能看到满天的**星星**。",
+    "fr": "Ce soir, une **étoile** brille au-dessus de la maison.",
+    "de": "Auf dem Land sieht man nachts jeden **Stern**.",
+    "es": "Esta noche brilla una **estrella** sobre la casa.",
+    "it": "Dalla montagna si vede ogni **stella** del cielo.",
+    "pt": "Naquela noite, vimos cada **estrela** brilhar no céu.",
+    "ru": "Ночью за городом видна каждая **звезда**.",
+    "ar": "في الصحراء يظهر كل **نجم** في السماء بوضوح.",
+    "hi": "गाँव की साफ़ रात में हर **तारा** दिखाई देता है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "star",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "stars",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:star#1"
       }
     ],
@@ -62,67 +73,86 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "étoile",
-        "article": null,
+        "article": "l'",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "étoiles",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:star#1"
       }
     ],
     "de": [
       {
         "word": "Stern",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Sterne",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:star#1"
       }
     ],
     "es": [
       {
         "word": "estrella",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "estrellas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:star#1"
       }
     ],
     "it": [
       {
         "word": "stella",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "stelle",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:star#1"
       }
     ],
     "pt": [
       {
         "word": "estrela",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "estrelas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:star#1"
       }
     ],
@@ -131,22 +161,29 @@
         "word": "звезда",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "звёзды",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:star#1"
       }
     ],
     "ar": [
       {
         "word": "نجم",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "نجوم",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:star#1"
       }
     ],
@@ -155,10 +192,14 @@
         "word": "तारा",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "तारे",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:star#1"
       }
     ]

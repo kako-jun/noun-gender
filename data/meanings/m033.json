@@ -2,32 +2,35 @@
   "id": "m033",
   "art": "m033.webp",
   "domain": "body",
-  "broader": null,
+  "broader": {
+    "ja": "体の部位",
+    "en": "body part"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "首の上にあり、脳や目、口などがある体の部分。",
+    "en": "The part of the body above the neck that contains the brain, eyes and mouth.",
+    "zh": "身体上位于脖子以上、包含大脑、眼睛和嘴的部分。",
+    "fr": "Partie du corps située au-dessus du cou, qui contient le cerveau, les yeux et la bouche.",
+    "de": "Der Teil des Körpers oberhalb des Halses, in dem sich Gehirn, Augen und Mund befinden.",
+    "es": "Parte del cuerpo situada sobre el cuello, que contiene el cerebro, los ojos y la boca.",
+    "it": "Parte del corpo situata sopra il collo, che contiene il cervello, gli occhi e la bocca.",
+    "pt": "Parte do corpo situada acima do pescoço, que contém o cérebro, os olhos e a boca.",
+    "ru": "Часть тела выше шеи, в которой находятся мозг, глаза и рот.",
+    "ar": "الجزء من الجسم الذي يقع فوق العنق ويحتوي على الدماغ والعينين والفم.",
+    "hi": "शरीर का वह भाग जो गर्दन के ऊपर होता है और जिसमें मस्तिष्क, आँखें और मुँह होते हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "ドアにぶつけて**頭**を打ってしまった。",
+    "en": "He bumped his **head** on the low doorway.",
+    "zh": "我从早上起，**头**就一直很疼。",
+    "fr": "Elle a mal à la **tête** depuis ce matin.",
+    "de": "Er hat sich den **Kopf** an der Tür gestoßen.",
+    "es": "Me duele la **cabeza** desde esta mañana.",
+    "it": "Si è fatto male alla **testa** cadendo dalla bici.",
+    "pt": "Bati a **cabeça** na porta do armário.",
+    "ru": "У меня сильно болит **голова** с самого утра.",
+    "ar": "ضمد الطبيب **رأس** المريض.",
+    "hi": "दरवाज़े से टकराकर मेरे **सिर** में चोट लग गई।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "head",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "heads",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:head#1"
       }
     ],
@@ -62,67 +73,99 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "脑袋",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "tête",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "têtes",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:head#1"
       }
     ],
     "de": [
       {
         "word": "Kopf",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Köpfe",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:head#1"
       }
     ],
     "es": [
       {
         "word": "cabeza",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cabezas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:head#1"
       }
     ],
     "it": [
       {
         "word": "testa",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "teste",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:head#1"
       }
     ],
     "pt": [
       {
         "word": "cabeça",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cabeças",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:head#1"
       }
     ],
@@ -131,22 +174,30 @@
         "word": "голова",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "головы",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:head#1"
       }
     ],
     "ar": [
       {
         "word": "رأس",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "رؤوس",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:head#1"
       }
     ],
@@ -155,10 +206,14 @@
         "word": "सिर",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "सिर",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:head#1"
       }
     ]

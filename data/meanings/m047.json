@@ -2,32 +2,35 @@
   "id": "m047",
   "art": "m047.webp",
   "domain": "person",
-  "broader": null,
+  "broader": {
+    "ja": "人",
+    "en": "person"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "すでに亡くなった人。",
+    "en": "A person who is no longer alive.",
+    "zh": "已经去世的人。",
+    "fr": "Personne qui a cessé de vivre.",
+    "de": "Ein Mensch, der nicht mehr lebt.",
+    "es": "Persona que ya no vive.",
+    "it": "Persona che non è più in vita.",
+    "pt": "Pessoa que já não vive.",
+    "ru": "Человек, которого уже нет в живых.",
+    "ar": "إنسان فارق الحياة.",
+    "hi": "वह व्यक्ति जिसका निधन हो चुका हो।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "警察は**死者**の身元を調べている。",
+    "en": "The **deceased** was buried beside his wife.",
+    "zh": "警方正在核实**死者**的身份。",
+    "fr": "La famille a rendu hommage au **défunt** pendant la cérémonie.",
+    "de": "Der **Verstorbene** wurde neben seiner Frau beigesetzt.",
+    "es": "La familia lloró al **difunto** en el funeral.",
+    "it": "Il **defunto** è stato sepolto accanto alla moglie.",
+    "pt": "A família se despediu do **defunto** com flores.",
+    "ru": "В доме тихо: **покойник** лежал в гробу.",
+    "ar": "قرأ الأهل الدعاء على **ميت** قبل الدفن.",
+    "hi": "परिवार ने **मृतक** को श्रद्धांजलि दी।"
   },
   "words": {
     "ja": [
@@ -38,20 +41,42 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "故人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "en": [
       {
-        "word": "dead",
+        "word": "deceased",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "deceased",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
-        "source": "old-data:dead#1"
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,103 +87,241 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "逝者",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
-        "word": "morts",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "word": "défunt",
+        "article": "le",
+        "gender": "m",
+        "plural": "défunts",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
-        "source": "old-data-person:dead#1"
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "mort",
+        "article": "le",
+        "gender": "m",
+        "plural": "morts",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "de": [
       {
-        "word": "Tote",
-        "article": null,
+        "word": "Verstorbene",
+        "article": "der",
         "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Verstorbene",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Tote",
+        "article": "der",
+        "gender": "mf",
+        "plural": "Tote",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:dead#1"
       }
     ],
     "es": [
       {
         "word": "difunto",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "article": "el",
+        "gender": "m",
+        "plural": "difuntos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data-person:dead#1"
+      },
+      {
+        "word": "muerto",
+        "article": "el",
+        "gender": "m",
+        "plural": "muertos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "it": [
       {
-        "word": "morti",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "word": "defunto",
+        "article": "il",
+        "gender": "m",
+        "plural": "defunti",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
-        "source": "old-data-person:dead#1"
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "morto",
+        "article": "il",
+        "gender": "m",
+        "plural": "morti",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "pt": [
       {
-        "word": "mortos",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "word": "defunto",
+        "article": "o",
+        "gender": "m",
+        "plural": "defuntos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
-        "source": "old-data-person:dead#1"
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "morto",
+        "article": "o",
+        "gender": "m",
+        "plural": "mortos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "ru": [
       {
-        "word": "мёртвые",
+        "word": "покойник",
         "article": null,
-        "gender": "mf",
-        "plural": null,
+        "gender": "m",
+        "plural": "покойники",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
-        "source": "old-data-person:dead#1"
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "умерший",
+        "article": null,
+        "gender": "m",
+        "plural": "умершие",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "ar": [
       {
-        "word": "موتى",
-        "article": null,
-        "gender": "mf",
-        "plural": null,
-        "pluralArticle": null,
+        "word": "ميت",
+        "article": "ال",
+        "gender": "m",
+        "plural": "موتى",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
-        "source": "old-data-person:dead#1"
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "متوفى",
+        "article": "ال",
+        "gender": "m",
+        "plural": "متوفون",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
       {
         "word": "मृतक",
         "article": null,
-        "gender": "mf",
-        "plural": null,
+        "gender": "m",
+        "plural": "मृतक",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data-person:dead#1"
       }
     ]

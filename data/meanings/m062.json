@@ -2,32 +2,35 @@
   "id": "m062",
   "art": "m062.webp",
   "domain": "nature",
-  "broader": null,
+  "broader": {
+    "ja": "植物の部位",
+    "en": "plant part"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "植物の先に咲く、色づいた弁をもつ部分。",
+    "en": "The colorful part of a plant that opens up, often with petals and a pleasant scent.",
+    "zh": "植物上开放的、有鲜艳色彩和瓣片的部分。",
+    "fr": "Partie colorée d'une plante, faite de pétales, qui s'ouvre au printemps ou en été.",
+    "de": "Der farbige, oft duftende Teil einer Pflanze, der sich mit Blütenblättern öffnet.",
+    "es": "Parte colorida de una planta, formada por pétalos, que se abre y suele tener aroma.",
+    "it": "Parte colorata di una pianta, fatta di petali, che si schiude e spesso profuma.",
+    "pt": "Parte colorida de uma planta, formada por pétalas, que se abre e costuma ter perfume.",
+    "ru": "Яркая часть растения с лепестками, которая раскрывается и часто пахнет.",
+    "ar": "الجزء الملوّن من النبات ذو البتلات الذي يتفتّح وغالبًا ما يكون عطِرًا.",
+    "hi": "पौधे का रंगीन भाग, जिसमें पंखुड़ियाँ होती हैं और जो खिलता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "庭の**花**が朝日を浴びて一斉に咲いた。",
+    "en": "She picked a **flower** from the garden and put it in a glass.",
+    "zh": "春天一到，院子里的**花**都开了。",
+    "fr": "Elle a cueilli une **fleur** dans le jardin pour sa mère.",
+    "de": "Auf der Wiese blüht jetzt jede **Blume** in einer anderen Farbe.",
+    "es": "Cada primavera, la **flor** del almendro llena el campo de blanco.",
+    "it": "Ha raccolto un **fiore** lungo il sentiero di montagna.",
+    "pt": "A **flor** do ipê amarelo apareceu logo depois da chuva.",
+    "ru": "На подоконнике распустился красный **цветок**.",
+    "ar": "قطفتُ **زهرة** حمراء من حديقة جدّتي.",
+    "hi": "बगीचे में सुबह एक सुंदर **फूल** खिला।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "flower",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "flowers",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:flower#1"
       }
     ],
@@ -62,67 +73,98 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "fleur",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "fleurs",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:flower#1"
       }
     ],
     "de": [
       {
         "word": "Blume",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Blumen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:flower#1"
+      },
+      {
+        "word": "Blüte",
+        "article": "die",
+        "gender": "f",
+        "plural": "Blüten",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "es": [
       {
         "word": "flor",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "flores",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:flower#1"
       }
     ],
     "it": [
       {
         "word": "fiore",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "fiori",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:flower#1"
       }
     ],
     "pt": [
       {
         "word": "flor",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "flores",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:flower#1"
       }
     ],
@@ -131,23 +173,44 @@
         "word": "цветок",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "цветы",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:flower#1"
       }
     ],
     "ar": [
       {
         "word": "زهرة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "زهور",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:flower#1"
+      },
+      {
+        "word": "وردة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "ورود",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
@@ -155,10 +218,14 @@
         "word": "फूल",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "फूल",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:flower#1"
       }
     ]

@@ -130,7 +130,7 @@
           "type": "boolean"
         },
         "evidence": {
-          "description": "性（性の無い言語は語）が最終値と一致した独立の根拠。kaikki=Wiktionary、claude=Claude の独立判定、codex=codex の独立判定。省略可（骨組みの段階では無い）。checked:true にできる条件は validate_meanings.py。",
+          "description": "性（性の無い言語は語）が最終値と一致した根拠。kaikki=外部データ（Wiktionary）で取れた性（一次資料で決めた語にも付ける）、claude・codex=外部で取れなかった語の2社の独立判定（外部で取れた hi・ar は codex の確認が付くことがある）。省略可（骨組みの段階では無い）。checked:true にできる条件は validate_meanings.py。",
           "type": "array",
           "uniqueItems": true,
           "items": { "enum": ["kaikki", "claude", "codex"] }

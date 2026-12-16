@@ -2,32 +2,35 @@
   "id": "m075",
   "art": "m075.webp",
   "domain": "place",
-  "broader": null,
+  "broader": {
+    "ja": "空間",
+    "en": "space"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "建物の中を壁や仕切りで区切った、人が過ごしたり使ったりする一つ一つの空間。",
+    "en": "A part of a building that is enclosed by walls, a floor and a ceiling.",
+    "zh": "建筑物内用墙壁隔开、供人居住或使用的一个空间。",
+    "fr": "Espace fermé par des murs à l'intérieur d'un logement ou d'un bâtiment.",
+    "de": "Ein durch Wände abgeschlossener Teil eines Gebäudes oder einer Wohnung.",
+    "es": "Espacio cerrado por paredes dentro de una vivienda o un edificio.",
+    "it": "Spazio chiuso da pareti all'interno di un'abitazione o di un edificio.",
+    "pt": "Espaço fechado por paredes dentro de uma casa ou de um edifício.",
+    "ru": "Помещение внутри здания или квартиры, отделённое стенами.",
+    "ar": "جزء من المبنى أو البيت تحيط به الجدران.",
+    "hi": "इमारत या घर के भीतर दीवारों से घिरा हुआ हिस्सा।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "この家には**部屋**が四つある。",
+    "en": "The apartment has two bedrooms and one small **room** for storage.",
+    "zh": "我们家的每个**房间**都很明亮。",
+    "fr": "Cette **pièce** donne sur le jardin.",
+    "de": "Mein **Zimmer** liegt im ersten Stock.",
+    "es": "Mi **habitación** está al final del pasillo.",
+    "it": "Questa **stanza** è piena di luce al mattino.",
+    "pt": "Esse **cômodo** da casa é o mais claro.",
+    "ru": "Эта **комната** выходит окнами во двор.",
+    "ar": "في بيتنا **غرفة** واسعة تطل على الحديقة.",
+    "hi": "हमारे घर का हर **कमरा** हवादार है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "room",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "rooms",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:room#1"
       }
     ],
@@ -62,68 +73,165 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "屋子",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "pièce",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "pièces",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:room#1"
+      },
+      {
+        "word": "chambre",
+        "article": "la",
+        "gender": "f",
+        "plural": "chambres",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "de": [
       {
-        "word": "Raum",
-        "article": null,
-        "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "word": "Zimmer",
+        "article": "das",
+        "gender": "n",
+        "plural": "Zimmer",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Raum",
+        "article": "der",
+        "gender": "m",
+        "plural": "Räume",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:room#1"
       }
     ],
     "es": [
       {
         "word": "habitación",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "habitaciones",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:room#1"
+      },
+      {
+        "word": "cuarto",
+        "article": "el",
+        "gender": "m",
+        "plural": "cuartos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "it": [
       {
         "word": "stanza",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "stanze",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:room#1"
+      },
+      {
+        "word": "camera",
+        "article": "la",
+        "gender": "f",
+        "plural": "camere",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "pt": [
       {
-        "word": "sala",
-        "article": null,
-        "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "word": "cômodo",
+        "article": "o",
+        "gender": "m",
+        "plural": "cômodos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
-        "source": "old-data:room#1"
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "quarto",
+        "article": "o",
+        "gender": "m",
+        "plural": "quartos",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
       }
     ],
     "ru": [
@@ -131,22 +239,29 @@
         "word": "комната",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "комнаты",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:room#1"
       }
     ],
     "ar": [
       {
         "word": "غرفة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "غرف",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:room#1"
       }
     ],
@@ -155,10 +270,14 @@
         "word": "कमरा",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "कमरे",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:room#1"
       }
     ]

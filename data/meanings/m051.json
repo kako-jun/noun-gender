@@ -2,32 +2,35 @@
   "id": "m051",
   "art": "m051.webp",
   "domain": "food",
-  "broader": null,
+  "broader": {
+    "ja": "果物",
+    "en": "fruit"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "木になる、丸くて赤や緑の皮をもち、シャキッとした果肉の果物。",
+    "en": "A round fruit with red, green or yellow skin and crisp white flesh, grown on a tree.",
+    "zh": "圆形的水果，皮多为红色或绿色，果肉脆而多汁。",
+    "fr": "Fruit rond à la peau rouge, verte ou jaune et à la chair croquante, qui pousse sur un arbre.",
+    "de": "Eine runde Frucht mit roter, grüner oder gelber Schale und knackigem, hellem Fruchtfleisch.",
+    "es": "Fruta redonda de piel roja, verde o amarilla y pulpa crujiente, que crece en un árbol.",
+    "it": "Frutto tondo dalla buccia rossa, verde o gialla e dalla polpa croccante, che cresce su un albero.",
+    "pt": "Fruta redonda de casca vermelha, verde ou amarela e polpa crocante, que cresce numa árvore.",
+    "ru": "Круглый плод с красной, зелёной или жёлтой кожурой и хрустящей мякотью, растущий на дереве.",
+    "ar": "ثمرة مستديرة ذات قشرة حمراء أو خضراء أو صفراء ولبّ مقرمش، تنمو على شجرة.",
+    "hi": "पेड़ पर उगने वाला गोल फल, जिसका छिलका लाल, हरा या पीला और गूदा कुरकुरा होता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "おやつに**りんご**を一つ剥いて食べた。",
+    "en": "She packed an **apple** and a sandwich for lunch.",
+    "zh": "妈妈给我洗了一个**苹果**。",
+    "fr": "J'ai croqué une **pomme** en attendant le bus.",
+    "de": "Zum Frühstück esse ich einen **Apfel**.",
+    "es": "Me comí una **manzana** de postre.",
+    "it": "Ho mangiato una **mela** a merenda.",
+    "pt": "Comi uma **maçã** no lanche da tarde.",
+    "ru": "На завтрак я съел **яблоко**.",
+    "ar": "أكلتُ **تفاحة** حمراء بعد الغداء.",
+    "hi": "मैंने नाश्ते में एक **सेब** खाया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,10 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +53,14 @@
         "word": "apple",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "apples",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:apple#1"
       }
     ],
@@ -62,67 +72,85 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "pomme",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "pommes",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:apple#1"
       }
     ],
     "de": [
       {
         "word": "Apfel",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Äpfel",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:apple#1"
       }
     ],
     "es": [
       {
         "word": "manzana",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "manzanas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:apple#1"
       }
     ],
     "it": [
       {
         "word": "mela",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mele",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:apple#1"
       }
     ],
     "pt": [
       {
         "word": "maçã",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "maçãs",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:apple#1"
       }
     ],
@@ -131,23 +159,44 @@
         "word": "яблоко",
         "article": null,
         "gender": "n",
-        "plural": null,
+        "plural": "яблоки",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:apple#1"
       }
     ],
     "ar": [
       {
         "word": "تفاحة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
+        "plural": "تفاحات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:apple#1"
+      },
+      {
+        "word": "تفاح",
+        "article": "ال",
+        "gender": "m",
         "plural": null,
         "pluralArticle": null,
-        "tier": "same",
-        "checked": false,
-        "source": "old-data:apple#1"
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ],
     "hi": [
@@ -155,10 +204,14 @@
         "word": "सेब",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "सेब",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:apple#1"
       }
     ]

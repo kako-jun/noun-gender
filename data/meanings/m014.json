@@ -2,32 +2,35 @@
   "id": "m014",
   "art": "m014.webp",
   "domain": "body",
-  "broader": null,
+  "broader": {
+    "ja": "体の部位",
+    "en": "body part"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "手の内側の、指のつけ根から手首までの平らな部分。",
+    "en": "The inner, flat surface of the hand between the wrist and the fingers.",
+    "zh": "手的内侧，从手腕到手指根部的平坦部分。",
+    "fr": "Face intérieure de la main, entre le poignet et les doigts.",
+    "de": "Die innere, flache Seite der Hand zwischen Handgelenk und Fingern.",
+    "es": "Cara interior de la mano, entre la muñeca y los dedos.",
+    "it": "Parte interna e piatta della mano, tra il polso e le dita.",
+    "pt": "Parte interna e plana da mão, entre o pulso e os dedos.",
+    "ru": "Внутренняя плоская сторона кисти между запястьем и пальцами.",
+    "ar": "الجزء الداخلي المسطح من اليد بين المعصم والأصابع.",
+    "hi": "कलाई और उँगलियों के बीच हाथ का भीतरी समतल भाग।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "赤ちゃんの小さな**手のひら**が私の指をぎゅっと握った。",
+    "en": "She held out her open **palm** to catch the snowflakes.",
+    "zh": "他把一颗糖放在我的**手掌**上。",
+    "fr": "Il a posé la pièce dans la **paume** de ma main.",
+    "de": "Sie legte die Münze in seine **Handfläche**.",
+    "es": "Me puso la llave en la **palma** de la mano.",
+    "it": "Mi ha messo una caramella sul **palmo** della mano.",
+    "pt": "Ele colocou a moeda na **palma** da minha mão.",
+    "ru": "Его **ладонь** была тёплой и шершавой.",
+    "ar": "وضع الطفل حبة التمر على **كف** أمه.",
+    "hi": "बच्चे ने तितली को अपनी **हथेली** पर बैठने दिया।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,10 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +53,14 @@
         "word": "palm",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "palms",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:palm#1"
       }
     ],
@@ -62,67 +72,100 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "手心",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "paume",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "paumes",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:palm#1"
       }
     ],
     "de": [
       {
         "word": "Handfläche",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Handflächen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:palm#1"
       }
     ],
     "es": [
       {
         "word": "palma",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "palmas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:palm#1"
       }
     ],
     "it": [
       {
         "word": "palmo",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "palmi",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:palm#1"
       }
     ],
     "pt": [
       {
         "word": "palma",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "palmas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:palm#1"
       }
     ],
@@ -131,22 +174,43 @@
         "word": "ладонь",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "ладони",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:palm#1"
       }
     ],
     "ar": [
       {
-        "word": "راحة",
-        "article": null,
+        "word": "كف",
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "أكف",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "راحة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "راحات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:palm#1"
       }
     ],
@@ -155,10 +219,14 @@
         "word": "हथेली",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "हथेलियाँ",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:palm#1"
       }
     ]

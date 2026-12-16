@@ -2,32 +2,35 @@
   "id": "m031",
   "art": "m031.webp",
   "domain": "body",
-  "broader": null,
+  "broader": {
+    "ja": "感覚器官",
+    "en": "sense organ"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "物を見るための、顔にある一対の器官。",
+    "en": "The organ in the face that people and animals use to see.",
+    "zh": "人和动物用来看东西的、位于脸上的器官。",
+    "fr": "Organe du visage qui permet de voir.",
+    "de": "Das Organ im Gesicht, mit dem man sieht.",
+    "es": "Órgano de la cara con el que se ve.",
+    "it": "Organo del viso con cui si vede.",
+    "pt": "Órgão do rosto com o qual se vê.",
+    "ru": "Орган на лице, с помощью которого человек и животные видят.",
+    "ar": "عضو في الوجه يُستخدم للرؤية.",
+    "hi": "चेहरे का वह अंग जिससे देखा जाता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "ほこりが入って**目**が痛い。",
+    "en": "Something got into my **eye** and it hurts.",
+    "zh": "沙子进了**眼睛**，很难受。",
+    "fr": "Il s'est frotté l'**œil** toute la matinée.",
+    "de": "Mir ist etwas ins **Auge** geflogen.",
+    "es": "Me duele el **ojo** izquierdo desde ayer.",
+    "it": "Mi è entrato qualcosa nell'**occhio**.",
+    "pt": "Entrou poeira no meu **olho** e ele está ardendo.",
+    "ru": "Мне в **глаз** попала соринка.",
+    "ar": "دخل الغبار في **عين** الطفل.",
+    "hi": "मेरी **आंख** में धूल चली गई।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "eye",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "eyes",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:eye#1"
       }
     ],
@@ -62,67 +73,86 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "œil",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "yeux",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:eye#1"
       }
     ],
     "de": [
       {
         "word": "Auge",
-        "article": null,
+        "article": "das",
         "gender": "n",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Augen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:eye#1"
       }
     ],
     "es": [
       {
         "word": "ojo",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ojos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:eye#1"
       }
     ],
     "it": [
       {
         "word": "occhio",
-        "article": null,
+        "article": "l'",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "occhi",
+        "pluralArticle": "gli",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:eye#1"
       }
     ],
     "pt": [
       {
         "word": "olho",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "olhos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:eye#1"
       }
     ],
@@ -131,22 +161,29 @@
         "word": "глаз",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "глаза",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:eye#1"
       }
     ],
     "ar": [
       {
         "word": "عين",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "عيون",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:eye#1"
       }
     ],
@@ -155,10 +192,14 @@
         "word": "आंख",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "आंखें",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:eye#1"
       }
     ]

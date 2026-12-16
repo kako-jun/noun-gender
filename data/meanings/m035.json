@@ -2,32 +2,35 @@
   "id": "m035",
   "art": "m035.webp",
   "domain": "body",
-  "broader": null,
+  "broader": {
+    "ja": "器官",
+    "en": "organ"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "口の中にあって、味を感じたり食べ物を動かしたりする、やわらかい筋肉の器官。",
+    "en": "The soft, movable organ in the mouth used for tasting, swallowing and, in people, speaking.",
+    "zh": "位于口腔内、能感知味道并搅动食物的柔软肌肉器官。",
+    "fr": "Organe mou et mobile situé dans la bouche, qui sert à goûter et à avaler.",
+    "de": "Das weiche, bewegliche Organ im Mund, mit dem man schmeckt und Essen bewegt.",
+    "es": "Órgano blando y móvil de la boca que sirve para percibir sabores y tragar.",
+    "it": "Organo molle e mobile della bocca che serve a sentire i sapori e a deglutire.",
+    "pt": "Órgão mole e móvel da boca que serve para sentir os sabores e engolir.",
+    "ru": "Мягкий подвижный орган во рту, которым чувствуют вкус и перемещают пищу.",
+    "ar": "عضو لين متحرك داخل الفم يُستخدم في تذوّق الطعام وبلعه.",
+    "hi": "मुँह के भीतर का नरम, हिलने वाला अंग, जिससे स्वाद मिलता है और खाना निगला जाता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "熱いスープで**舌**をやけどしてしまった。",
+    "en": "I burned my **tongue** on the hot soup.",
+    "zh": "我不小心咬到了**舌头**。",
+    "fr": "Je me suis mordu la **langue** en mangeant.",
+    "de": "Der Arzt bat mich, die **Zunge** herauszustrecken.",
+    "es": "Me quemé la **lengua** con el café.",
+    "it": "Mi sono morso la **lingua** mentre parlavo.",
+    "pt": "Queimei a **língua** na sopa quente.",
+    "ru": "Врач попросил меня показать **язык**.",
+    "ar": "فحص الطبيب **لسان** المريض.",
+    "hi": "गरम चाय से मेरी **जीभ** जल गई।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "tongue",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "tongues",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:tongue#1"
       }
     ],
@@ -62,67 +73,86 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "langue",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "langues",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:tongue#1"
       }
     ],
     "de": [
       {
         "word": "Zunge",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Zungen",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:tongue#1"
       }
     ],
     "es": [
       {
         "word": "lengua",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "lenguas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:tongue#1"
       }
     ],
     "it": [
       {
         "word": "lingua",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "lingue",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:tongue#1"
       }
     ],
     "pt": [
       {
         "word": "língua",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "línguas",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:tongue#1"
       }
     ],
@@ -131,22 +161,29 @@
         "word": "язык",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "языки",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:tongue#1"
       }
     ],
     "ar": [
       {
         "word": "لسان",
-        "article": null,
+        "article": "ال",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ألسنة",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:tongue#1"
       }
     ],
@@ -155,10 +192,14 @@
         "word": "जीभ",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "जीभें",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:tongue#1"
       }
     ]

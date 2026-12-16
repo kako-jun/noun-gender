@@ -2,32 +2,35 @@
   "id": "m087",
   "art": "m087.webp",
   "domain": "object",
-  "broader": null,
+  "broader": {
+    "ja": "食器",
+    "en": "eating utensil"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "汁物や食べ物をすくって口に運ぶための、柄の先にくぼみのある小さな食器。",
+    "en": "A small eating utensil with a shallow bowl on a handle, used to scoop up soup or soft food.",
+    "zh": "一端有浅凹、用来舀汤或食物送入口中的小餐具。",
+    "fr": "Petit couvert à manche terminé par une partie creuse, qui sert à prendre la soupe ou les aliments mous.",
+    "de": "Ein kleines Essgerät mit einer Mulde am Stiel, mit dem man Suppe oder weiche Speisen zum Mund führt.",
+    "es": "Cubierto pequeño con un mango y una parte hueca que se usa para tomar sopa o comida blanda.",
+    "it": "Posata con un manico e una parte concava, usata per prendere la minestra o i cibi morbidi.",
+    "pt": "Talher pequeno com cabo e uma parte côncava, usado para tomar sopa ou comida mole.",
+    "ru": "Столовый прибор с ручкой и углублением на конце, которым едят суп и другую жидкую или мягкую еду.",
+    "ar": "أداة طعام صغيرة بمقبض وجزء مقعر تُستخدم لتناول الحساء والأطعمة اللينة.",
+    "hi": "डंडी के सिरे पर गड्ढेदार हिस्से वाला छोटा बर्तन, जिससे सूप या नरम खाना उठाकर खाया जाता है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "赤ちゃんに**スプーン**でおかゆを食べさせた。",
+    "en": "She stirred her tea with a small **spoon**.",
+    "zh": "他用**勺子**舀了一口汤。",
+    "fr": "Il a pris une **cuillère** pour goûter la soupe.",
+    "de": "Er rührt den Tee mit einem kleinen **Löffel** um.",
+    "es": "Me dio una **cuchara** para probar el caldo.",
+    "it": "Il bambino mangia lo yogurt con un **cucchiaio**.",
+    "pt": "Ela mexeu o café com uma **colher** pequena.",
+    "ru": "На столе лежит чистая **ложка**.",
+    "ar": "أكلتُ الشوربة بـ**ملعقة** كبيرة.",
+    "hi": "बच्चा **चम्मच** से दलिया खा रहा है।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "さじ",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "spoon",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "spoons",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:spoon#1"
       }
     ],
@@ -62,67 +87,112 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "汤匙",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "调羹",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "cuillère",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cuillères",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:spoon#1"
       }
     ],
     "de": [
       {
         "word": "Löffel",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Löffel",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:spoon#1"
       }
     ],
     "es": [
       {
         "word": "cuchara",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cucharas",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:spoon#1"
       }
     ],
     "it": [
       {
         "word": "cucchiaio",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "cucchiai",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:spoon#1"
       }
     ],
     "pt": [
       {
         "word": "colher",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "colheres",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
         "source": "old-data:spoon#1"
       }
     ],
@@ -131,22 +201,30 @@
         "word": "ложка",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "ложки",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:spoon#1"
       }
     ],
     "ar": [
       {
         "word": "ملعقة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "ملاعق",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:spoon#1"
       }
     ],
@@ -154,11 +232,15 @@
       {
         "word": "चम्मच",
         "article": null,
-        "gender": "f",
-        "plural": null,
+        "gender": "m",
+        "plural": "चम्मच",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
         "source": "old-data:spoon#1"
       }
     ]
