@@ -2,32 +2,35 @@
   "id": "m097",
   "art": "m097.webp",
   "domain": "abstract",
-  "broader": null,
+  "broader": {
+    "ja": "状態",
+    "en": "state"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "生き物の命が尽き、生命活動が完全に止まること。",
+    "en": "The end of life, when a living being stops living for good.",
+    "zh": "生物生命终止、一切生命活动永久停止的状态。",
+    "fr": "Fin de la vie d'un être vivant, quand ses fonctions vitales s'arrêtent pour toujours.",
+    "de": "Das endgültige Ende des Lebens eines Lebewesens.",
+    "es": "Fin de la vida de un ser vivo, cuando sus funciones vitales se detienen para siempre.",
+    "it": "La fine della vita di un essere vivente, quando le sue funzioni vitali cessano per sempre.",
+    "pt": "Fim da vida de um ser vivo, quando suas funções vitais param para sempre.",
+    "ru": "Окончание жизни живого существа, когда его жизненные функции прекращаются навсегда.",
+    "ar": "نهاية حياة الكائن الحي حين تتوقف وظائفه الحيوية إلى الأبد.",
+    "hi": "किसी जीव के जीवन का अंत, जब उसकी जीवन-क्रियाएँ हमेशा के लिए रुक जाती हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "祖父の**死**を知らされ、私は急いで故郷へ帰った。",
+    "en": "The news of her grandfather's **death** reached us late at night.",
+    "zh": "得知外公的**死亡**消息，她连夜赶回了老家。",
+    "fr": "La **mort** de son chat a beaucoup attristé la petite fille.",
+    "de": "Der **Tod** seines Großvaters traf ihn schwer.",
+    "es": "La **muerte** del abuelo entristeció a toda la familia.",
+    "it": "La **morte** del nonno ha addolorato tutta la famiglia.",
+    "pt": "A **morte** do avô deixou toda a família muito triste.",
+    "ru": "Вся семья тяжело пережила **смерть** деда.",
+    "ar": "حزنت العائلة كلها بعد **موت** الجد.",
+    "hi": "दादाजी की **मृत्यु** की खबर रात को आई।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,25 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "死亡",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +68,14 @@
         "word": "death",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "deaths",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:death#1"
       }
     ],
@@ -62,67 +87,107 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "死",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "mort",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "morts",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:death#1"
       }
     ],
     "de": [
       {
         "word": "Tod",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Tode",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:death#1"
       }
     ],
     "es": [
       {
         "word": "muerte",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "muertes",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:death#1"
       }
     ],
     "it": [
       {
         "word": "morte",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "morti",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:death#1"
       }
     ],
     "pt": [
       {
         "word": "morte",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mortes",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:death#1"
       }
     ],
@@ -131,22 +196,32 @@
         "word": "смерть",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "смерти",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:death#1"
       }
     ],
     "ar": [
       {
         "word": "موت",
-        "article": null,
+        "article": "ال",
         "gender": "m",
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:death#1"
       }
     ],
@@ -158,8 +233,28 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:death#1"
+      },
+      {
+        "word": "मौत",
+        "article": null,
+        "gender": "f",
+        "plural": "मौतें",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
       }
     ]
   },
