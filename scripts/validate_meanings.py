@@ -108,11 +108,20 @@ def check_meaning(data, filename, validator):
             if w["word"] in seen:
                 errors.append(f"{where}: 同じ言語に同じ語が重複")
             seen.add(w["word"])
+            # checked:true の条件。性のある言語は独立の根拠が2つ以上、性の無い言語（ja en zh）は1つ以上
+            if w["checked"]:
+                need = 1 if lang in ("ja", "en", "zh") else 2
+                if len(w.get("evidence", [])) < need:
+                    errors.append(f"{where}: checked:true には evidence が {need} つ以上要る")
 
     ex = data["example"]
     for lang in LANGS:
-        if ex[lang] is not None and not re.search(r"\*\*.+?\*\*", ex[lang]):
-            errors.append(f"example.{lang}: 見出し語が ** で囲まれていない")
+        if ex[lang] is not None:
+            marked = re.findall(r"\*\*(.+?)\*\*", ex[lang])
+            if not marked:
+                errors.append(f"example.{lang}: 見出し語が ** で囲まれていない")
+            elif data["words"][lang] and not any(m in {w["word"] for w in data["words"][lang]} for m in marked):
+                errors.append(f"example.{lang}: ** の中が words のどの語とも一致しない")
     return errors, warnings
 
 
