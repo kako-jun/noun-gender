@@ -2,32 +2,35 @@
   "id": "m030",
   "art": "m030.webp",
   "domain": "body",
-  "broader": null,
+  "broader": {
+    "ja": "体の部位",
+    "en": "body part"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "腕の先にあり、掌と五本の指を持つ、物をつかんだり触れたりする体の部分。",
+    "en": "The part of the body at the end of the arm, with a palm and five fingers, used for grasping and touching.",
+    "zh": "长在手臂末端、有掌和五指、用来抓握和触摸的身体部分。",
+    "fr": "Partie du corps au bout du bras, avec une paume et cinq doigts, qui sert à saisir et à toucher.",
+    "de": "Der Teil des Körpers am Ende des Arms mit Handfläche und fünf Fingern, mit dem man greift und berührt.",
+    "es": "Parte del cuerpo situada al final del brazo, con palma y cinco dedos, que sirve para agarrar y tocar.",
+    "it": "Parte del corpo all'estremità del braccio, con palmo e cinque dita, che serve per afferrare e toccare.",
+    "pt": "Parte do corpo na ponta do braço, com palma e cinco dedos, usada para agarrar e tocar.",
+    "ru": "Часть тела с ладонью и пятью пальцами на конце верхней конечности, которой берут и трогают предметы.",
+    "ar": "جزء من الجسم في نهاية الذراع فيه كف وخمسة أصابع، نمسك به الأشياء ونلمسها.",
+    "hi": "शरीर का वह हिस्सा जो बाँह के सिरे पर होता है, जिसमें हथेली और पाँच उँगलियाँ होती हैं और जिससे चीज़ें पकड़ी या छुई जाती हैं।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "食事の前に、**手**をきれいに洗いましょう。",
+    "en": "She raised her **hand** to ask a question.",
+    "zh": "吃饭前要把**手**洗干净。",
+    "fr": "Il m'a tendu la **main** pour m'aider à monter.",
+    "de": "Sie hielt die kleine **Hand** ihres Kindes fest.",
+    "es": "Levanté la **mano** para pedir la palabra.",
+    "it": "Ha stretto la **mano** al nuovo collega.",
+    "pt": "Ela levantou a **mão** para fazer uma pergunta.",
+    "ru": "Его **рука** дрожала от холода.",
+    "ar": "غسلت أمي **يد** الطفل بالماء.",
+    "hi": "खाने से पहले अपने **हाथ** अच्छी तरह धो लो।"
   },
   "words": {
     "ja": [
@@ -38,7 +41,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,10 +54,14 @@
         "word": "hand",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "hands",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:hand#1"
       }
     ],
@@ -62,91 +73,143 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "main",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mains",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:hand#1"
       }
     ],
     "de": [
       {
         "word": "Hand",
-        "article": null,
+        "article": "die",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Hände",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:hand#1"
       }
     ],
     "es": [
       {
         "word": "mano",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "manos",
+        "pluralArticle": "las",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "old-data:hand#1"
       }
     ],
     "it": [
       {
         "word": "mano",
-        "article": null,
+        "article": "la",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mani",
+        "pluralArticle": "le",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:hand#1"
       }
     ],
     "pt": [
       {
         "word": "mão",
-        "article": null,
+        "article": "a",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "mãos",
+        "pluralArticle": "as",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:hand#1"
       }
     ],
     "ru": [
       {
+        "word": "кисть",
+        "article": null,
+        "gender": "f",
+        "plural": "кисти",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
         "word": "рука",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "руки",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:hand#1"
       }
     ],
     "ar": [
       {
         "word": "يد",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "أيدي",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:hand#1"
       }
     ],
@@ -155,10 +218,15 @@
         "word": "हाथ",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "हाथ",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "old-data:hand#1"
       }
     ]
