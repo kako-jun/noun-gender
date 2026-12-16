@@ -2,35 +2,52 @@
   "id": "m025",
   "art": "m025.webp",
   "domain": "culture",
-  "broader": null,
+  "broader": {
+    "ja": "句読点",
+    "en": "punctuation mark"
+  },
   "gloss": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "文が終わるところに打つ、小さな丸や点の記号。",
+    "en": "A small mark written at the end of a sentence to show that it is finished.",
+    "zh": "写在句子末尾、表示一句话结束的标点符号。",
+    "fr": "Petit signe écrit à la fin d'une phrase pour indiquer qu'elle est terminée.",
+    "de": "Ein kleines Zeichen am Ende eines Satzes, das anzeigt, dass er zu Ende ist.",
+    "es": "Signo pequeño que se escribe al final de una oración para indicar que ha terminado.",
+    "it": "Piccolo segno che si scrive alla fine di una frase per indicare che è conclusa.",
+    "pt": "Pequeno sinal escrito no fim de uma frase para indicar que ela terminou.",
+    "ru": "Небольшой знак, который ставят в конце предложения, показывая, что оно закончено.",
+    "ar": "علامة صغيرة تُكتب في نهاية الجملة للدلالة على انتهائها.",
+    "hi": "वाक्य के अंत में लगाया जाने वाला छोटा चिह्न जो बताता है कि वाक्य पूरा हो गया है।"
   },
   "example": {
-    "ja": null,
-    "en": null,
-    "zh": null,
-    "fr": null,
-    "de": null,
-    "es": null,
-    "it": null,
-    "pt": null,
-    "ru": null,
-    "ar": null,
-    "hi": null
+    "ja": "文の最後に**句点**を打つのを忘れないでください。",
+    "en": "Don't forget to put a **period** at the end of the sentence.",
+    "zh": "请别忘了在句子末尾加上**句号**。",
+    "fr": "N'oublie pas de mettre un **point** à la fin de la phrase.",
+    "de": "Vergiss nicht, am Satzende einen **Punkt** zu setzen.",
+    "es": "No olvides poner un **punto** al final de la oración.",
+    "it": "Non dimenticare di mettere un **punto** alla fine della frase.",
+    "pt": "Não se esqueça de colocar um **ponto** no final da frase.",
+    "ru": "В конце предложения должна стоять **точка**.",
+    "ar": "لا تنسَ أن تضع **نقطة** في نهاية الجملة.",
+    "hi": "वाक्य के अंत में **पूर्ण विराम** लगाना मत भूलना।"
   },
   "words": {
     "ja": [
+      {
+        "word": "句点",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
       {
         "word": "ピリオド",
         "article": null,
@@ -38,7 +55,11 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "llm"
       }
     ],
@@ -47,11 +68,29 @@
         "word": "period",
         "article": null,
         "gender": "—",
-        "plural": null,
+        "plural": "periods",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
         "source": "old-data:period#2"
+      },
+      {
+        "word": "full stop",
+        "article": null,
+        "gender": "—",
+        "plural": "full stops",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
       }
     ],
     "zh": [
@@ -62,67 +101,95 @@
         "plural": null,
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
         "source": "llm"
       }
     ],
     "fr": [
       {
         "word": "point",
-        "article": null,
+        "article": "le",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "points",
+        "pluralArticle": "les",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "de": [
       {
         "word": "Punkt",
-        "article": null,
+        "article": "der",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "Punkte",
+        "pluralArticle": "die",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "es": [
       {
         "word": "punto",
-        "article": null,
+        "article": "el",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "puntos",
+        "pluralArticle": "los",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "it": [
       {
         "word": "punto",
-        "article": null,
+        "article": "il",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "punti",
+        "pluralArticle": "i",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "pt": [
       {
         "word": "ponto",
-        "article": null,
+        "article": "o",
         "gender": "m",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "pontos",
+        "pluralArticle": "os",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -131,22 +198,32 @@
         "word": "точка",
         "article": null,
         "gender": "f",
-        "plural": null,
+        "plural": "точки",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
     "ar": [
       {
         "word": "نقطة",
-        "article": null,
+        "article": "ال",
         "gender": "f",
-        "plural": null,
-        "pluralArticle": null,
+        "plural": "نقاط",
+        "pluralArticle": "ال",
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ],
@@ -155,10 +232,14 @@
         "word": "पूर्ण विराम",
         "article": null,
         "gender": "m",
-        "plural": null,
+        "plural": "पूर्ण विराम",
         "pluralArticle": null,
         "tier": "same",
-        "checked": false,
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
         "source": "llm"
       }
     ]
