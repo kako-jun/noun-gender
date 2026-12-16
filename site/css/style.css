@@ -245,3 +245,13 @@ html:lang(ar) .stamp{--nb:2px}
 html:lang(ar) .lang .ln{transform:translateY(-.45px)}
 html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .legend .kbd{position:relative;top:-1.5px}
 @media (max-width:759px){html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .sw>span:last-child{top:-1px}}
+/* 100意味の全体検査で出た字形依存のずれの補正（分野札は分野ごとに字形が決まるので data-dom で個別に。凡例の見出しは 2 列の時だけ） */
+html:lang(ar) .tag[data-dom=animal]{--ny:0px;--nb:1px}
+html:lang(ar) .tag[data-dom=time]{--ny:0px;--nb:0px}
+html:lang(hi) .tag[data-dom=nature],html:lang(hi) .tag[data-dom=culture]{--ny:6px}
+html:lang(ar) .row:is([data-lang=fr],[data-lang=zh]) .lang .ln{transform:translateY(-1.6px)}
+@media (min-width:760px){
+ html:lang(ar) .lb:first-child .il{--ily:.2px}
+ html:lang(ar) .lb:last-child .il{--ily:1.3px}
+ html:lang(hi) .lb:last-child .il{--ily:.3px}
+}

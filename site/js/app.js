@@ -202,7 +202,7 @@ function cardHtml(r) {
   const n = parseInt(m.id.slice(1), 10) || 0;
   return `<article class="card v${n % 3}" data-id="${m.id}">
    <div class="cardhead">${m.art ? `<img class="pic" src="${esc(m.art)}" alt="${esc(gl ? gl.t : '')}" width="72" height="72" onerror="this.remove()">` : ''}<span class="title">${titleHtml(m)}</span>
-    <span class="tag" lang="${view}">${esc(dom)}</span></div>
+    <span class="tag" data-dom="${esc(m.domain)}" lang="${view}">${esc(dom)}</span></div>
    <div class="rows">
     <div class="ib"><div class="ilw"><span class="il">${esc(t('ctx'))}</span></div><div class="ic">${esc(dom)}${hy ? ` ／ ${esc(hy.t)}` : ''}${hy && hy.fb ? ' <span class="fb fb-l">en</span>' : ''}</div></div>
     <div class="ib"><div class="ilw"><span class="il">${esc(t('def'))}</span></div><div class="ic"><div class="gl" lang="${gl ? gl.lang : view}" dir="auto">${gl ? (gl.fb ? fb('fbGloss', gl.lang) : '') + esc(gl.t) : `<span class="none">${esc(t('noDef'))}</span>`}</div>
