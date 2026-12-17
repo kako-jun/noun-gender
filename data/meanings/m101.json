@@ -1,0 +1,284 @@
+{
+  "id": "m101",
+  "art": "m101.webp",
+  "domain": "time",
+  "broader": {
+    "ja": "期間",
+    "en": "period of time"
+  },
+  "gloss": {
+    "ja": "人が朝から晩まで、ひとまとまりのものとして過ごす時間。",
+    "en": "The whole stretch of time from morning until night, thought of as a period that people spend or live through.",
+    "zh": "指人从早到晚度过的整段时间。",
+    "fr": "Période qui va du matin jusqu'au soir, vue comme un tout que l'on passe à faire quelque chose.",
+    "de": "Der Zeitraum vom Morgen bis zum Abend, den man als Ganzes verbringt.",
+    "es": "Periodo que va desde la mañana hasta la noche, visto como un todo en el que se hace algo.",
+    "it": "Periodo che va dalla mattina alla sera, visto come un tutto in cui si fa qualcosa.",
+    "pt": "Período que vai da manhã até a noite, visto como um todo em que se faz alguma coisa.",
+    "ru": "Промежуток времени от утра до вечера, рассматриваемый как единое целое, в течение которого что-то делают.",
+    "ar": "الوقت من الصباح حتى المساء بوصفه وحدة كاملة يقضيها الإنسان.",
+    "hi": "सुबह से रात तक का पूरा समय, जिसे एक पूरे अंतराल के रूप में बिताया जाता है।"
+  },
+  "example": {
+    "ja": "子どもたちは海辺で**一日**を過ごした。",
+    "en": "She spent the whole **day** reading by the window.",
+    "zh": "我们在海边玩了**一天**。",
+    "fr": "Nous avons passé la **journée** à la plage.",
+    "de": "Wir verbrachten den ganzen **Tag** am Strand.",
+    "es": "Pasamos todo el **día** en la playa.",
+    "it": "Abbiamo passato l'intera **giornata** al mare.",
+    "pt": "Passamos o **dia** inteiro na praia.",
+    "ru": "Мы провели на море целый **день**.",
+    "ar": "بعد **يوم** طويل على الشاطئ نام الأطفال مبكرا.",
+    "hi": "हमारा पूरा **दिन** समुद्र के किनारे बीता।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "一日",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "丸一日",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "day",
+        "article": null,
+        "gender": "—",
+        "plural": "days",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "一天",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "一整天",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "journée",
+        "article": "la",
+        "gender": "f",
+        "plural": "journées",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "jour",
+        "article": "le",
+        "gender": "m",
+        "plural": "jours",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Tag",
+        "article": "der",
+        "gender": "m",
+        "plural": "Tage",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "día",
+        "article": "el",
+        "gender": "m",
+        "plural": "días",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      },
+      {
+        "word": "jornada",
+        "article": "la",
+        "gender": "f",
+        "plural": "jornadas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "giornata",
+        "article": "la",
+        "gender": "f",
+        "plural": "giornate",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "giorno",
+        "article": "il",
+        "gender": "m",
+        "plural": "giorni",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "dia",
+        "article": "o",
+        "gender": "m",
+        "plural": "dias",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "день",
+        "article": null,
+        "gender": "m",
+        "plural": "дни",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      },
+      {
+        "word": "сутки",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "يوم",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أيام",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "दिन",
+        "article": null,
+        "gender": "m",
+        "plural": "दिन",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      }
+    ]
+  },
+  "source": "day#2"
+}
