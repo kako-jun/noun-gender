@@ -1,0 +1,222 @@
+{
+  "id": "m013",
+  "art": "m013.webp",
+  "domain": "body",
+  "broader": {
+    "ja": "体の部位",
+    "en": "body part"
+  },
+  "gloss": {
+    "ja": "手や足の指の先をおおう、硬くて薄い板状のもの。",
+    "en": "The hard, thin plate that covers the tip of a finger or toe.",
+    "zh": "覆盖在手指或脚趾末端的坚硬薄片。",
+    "fr": "Plaque dure et fine qui recouvre le bout d'un doigt de la main ou du pied.",
+    "de": "Die harte, dünne Platte an der Spitze eines Fingers oder Zehs.",
+    "es": "Lámina dura y delgada que cubre la punta de un dedo de la mano o del pie.",
+    "it": "Lamina dura e sottile che ricopre la punta di un dito della mano o del piede.",
+    "pt": "Lâmina dura e fina que cobre a ponta de um dedo da mão ou do pé.",
+    "ru": "Твёрдая тонкая пластинка на кончике пальца руки или ноги.",
+    "ar": "صفيحة صلبة رقيقة تغطي طرف إصبع اليد أو القدم.",
+    "hi": "हाथ या पैर की उँगली के सिरे को ढकने वाली कड़ी, पतली परत।"
+  },
+  "example": {
+    "ja": "伸びた**爪**を切ったら、指先が軽くなった。",
+    "en": "She painted each **nail** bright red.",
+    "zh": "他的**指甲**太长了，该剪了。",
+    "fr": "Elle a verni chaque **ongle** en rouge.",
+    "de": "Beim Klettern habe ich mir einen **Nagel** abgebrochen.",
+    "es": "Se pintó cada **uña** de color rosa.",
+    "it": "Si è rotta una **unghia** mentre apriva la scatola.",
+    "pt": "Ela cortou a **unha** do dedão antes de calçar o sapato.",
+    "ru": "Он отрастил длинный **ноготь** на мизинце.",
+    "ar": "انكسر **ظفر** إصبعي أثناء العمل.",
+    "hi": "उसने अपना बढ़ा हुआ **नाखून** काट दिया।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "爪",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "nail",
+        "article": null,
+        "gender": "—",
+        "plural": "nails",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:nail#d1"
+      },
+      {
+        "word": "fingernail",
+        "article": null,
+        "gender": "—",
+        "plural": "fingernails",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "指甲",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "ongle",
+        "article": "l'",
+        "gender": "m",
+        "plural": "ongles",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Nagel",
+        "article": "der",
+        "gender": "m",
+        "plural": "Nägel",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "uña",
+        "article": "la",
+        "gender": "f",
+        "plural": "uñas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "unghia",
+        "article": "l'",
+        "gender": "f",
+        "plural": "unghie",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "unha",
+        "article": "a",
+        "gender": "f",
+        "plural": "unhas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "ноготь",
+        "article": null,
+        "gender": "m",
+        "plural": "ногти",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ظفر",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أظافر",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "नाखून",
+        "article": null,
+        "gender": "m",
+        "plural": "नाखून",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "nail#d1"
+}

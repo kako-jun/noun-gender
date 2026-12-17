@@ -1,0 +1,235 @@
+{
+  "id": "m066",
+  "art": "m066.webp",
+  "domain": "nature",
+  "broader": {
+    "ja": "自然の空間",
+    "en": "natural expanse"
+  },
+  "gloss": {
+    "ja": "地上から見上げたときに頭の上に広がる、雲や星が見える空間。",
+    "en": "The wide space above the ground where clouds, the sun, the moon and stars appear.",
+    "zh": "从地面仰望时头顶上方广阔的空间，云、日月和星星都出现在其中。",
+    "fr": "Vaste étendue au-dessus de la terre où l'on voit les nuages, le soleil et les étoiles.",
+    "de": "Der weite Raum über der Erde, in dem man Wolken, Sonne, Mond und Sterne sieht.",
+    "es": "Espacio amplio sobre la tierra donde se ven las nubes, el sol y las estrellas.",
+    "it": "Ampio spazio sopra la terra in cui si vedono le nuvole, il sole e le stelle.",
+    "pt": "Vasto espaço acima da terra onde se veem as nuvens, o sol e as estrelas.",
+    "ru": "Огромное пространство над землёй, где видны облака, солнце и звёзды.",
+    "ar": "الفضاء الواسع فوق الأرض الذي نرى فيه الغيوم والشمس والنجوم.",
+    "hi": "धरती के ऊपर फैला वह विशाल विस्तार जिसमें बादल, सूरज और तारे दिखाई देते हैं।"
+  },
+  "example": {
+    "ja": "雨がやんで、**空**に大きな虹がかかった。",
+    "en": "The **sky** turned pink at sunset.",
+    "zh": "雨停了，**天空**中出现了一道彩虹。",
+    "fr": "Le **ciel** était sans nuages ce matin.",
+    "de": "Der **Himmel** war heute Nacht voller Sterne.",
+    "es": "El **cielo** está muy azul hoy.",
+    "it": "Il **cielo** si è coperto di nuvole all'improvviso.",
+    "pt": "O **céu** ficou alaranjado no fim da tarde.",
+    "ru": "Вечером **небо** покрылось тёмными тучами.",
+    "ar": "كانت **سماء** الليل صافية وملأتها النجوم.",
+    "hi": "बारिश के बाद **आसमान** साफ़ हो गया।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "空",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "sky",
+        "article": null,
+        "gender": "—",
+        "plural": "skies",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:sky#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "天空",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "天",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "ciel",
+        "article": "le",
+        "gender": "m",
+        "plural": "ciels",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:sky#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Himmel",
+        "article": "der",
+        "gender": "m",
+        "plural": "Himmel",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:sky#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "cielo",
+        "article": "el",
+        "gender": "m",
+        "plural": "cielos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:sky#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "cielo",
+        "article": "il",
+        "gender": "m",
+        "plural": "cieli",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:sky#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "céu",
+        "article": "o",
+        "gender": "m",
+        "plural": "céus",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:sky#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "небо",
+        "article": null,
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:sky#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "سماء",
+        "article": "ال",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:sky#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "आसमान",
+        "article": null,
+        "gender": "m",
+        "plural": "आसमान",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "आकाश",
+        "article": null,
+        "gender": "m",
+        "plural": "आकाश",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:sky#1"
+      }
+    ]
+  },
+  "source": "sky#1"
+}

@@ -1,0 +1,222 @@
+{
+  "id": "m021",
+  "art": "m021.webp",
+  "domain": "tech",
+  "broader": {
+    "ja": "電気現象",
+    "en": "electrical phenomenon"
+  },
+  "gloss": {
+    "ja": "導体の中を電荷が流れる現象、またはその流れの量。",
+    "en": "The flow of electric charge through a conductor.",
+    "zh": "电荷在导体中流动的现象。",
+    "fr": "Déplacement de charges électriques à l'intérieur d'un conducteur.",
+    "de": "Das Fließen elektrischer Ladung durch einen Leiter.",
+    "es": "Movimiento de cargas eléctricas a través de un conductor.",
+    "it": "Movimento di cariche elettriche all'interno di un conduttore.",
+    "pt": "Movimento de cargas elétricas através de um condutor.",
+    "ru": "Движение электрических зарядов по проводнику.",
+    "ar": "حركة الشحنات الكهربائية داخل موصل.",
+    "hi": "किसी चालक में विद्युत आवेश के बहने की क्रिया।"
+  },
+  "example": {
+    "ja": "導線に**電流**が流れると、豆電球が光った。",
+    "en": "When the switch was closed, an electric **current** flowed through the wire.",
+    "zh": "闭合开关后，**电流**通过导线，小灯泡亮了。",
+    "fr": "Le **courant** passe dès qu'on ferme le circuit.",
+    "de": "Beim Schließen des Schalters fließt **Strom** durch den Draht.",
+    "es": "Al cerrar el interruptor, la **corriente** pasa por el cable.",
+    "it": "Quando chiudi l'interruttore, la **corrente** scorre nel filo.",
+    "pt": "Quando fechamos o interruptor, a **corrente** passa pelo fio.",
+    "ru": "Когда замкнули выключатель, по проводу пошёл **ток**.",
+    "ar": "عندما أغلقنا المفتاح مرّ **تيار** في السلك.",
+    "hi": "स्विच दबाते ही तार में **धारा** बहने लगी।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "電流",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "current",
+        "article": null,
+        "gender": "—",
+        "plural": "currents",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:current#d1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "电流",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "courant",
+        "article": "le",
+        "gender": "m",
+        "plural": "courants",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Strom",
+        "article": "der",
+        "gender": "m",
+        "plural": "Ströme",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "corriente",
+        "article": "la",
+        "gender": "f",
+        "plural": "corrientes",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "corrente",
+        "article": "la",
+        "gender": "f",
+        "plural": "correnti",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "corrente",
+        "article": "a",
+        "gender": "f",
+        "plural": "correntes",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "ток",
+        "article": null,
+        "gender": "m",
+        "plural": "токи",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "تيار",
+        "article": "ال",
+        "gender": "m",
+        "plural": "تيارات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "धारा",
+        "article": null,
+        "gender": "f",
+        "plural": "धाराएँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "करंट",
+        "article": null,
+        "gender": "m",
+        "plural": "करंट",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "current#d1"
+}

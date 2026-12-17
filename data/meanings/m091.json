@@ -1,0 +1,208 @@
+{
+  "id": "m091",
+  "art": "m091.webp",
+  "domain": "animal",
+  "broader": {
+    "ja": "クモ形類",
+    "en": "arachnid"
+  },
+  "gloss": {
+    "ja": "糸を出して巣を張り、虫を捕らえて食べる八本脚の小さな動物。",
+    "en": "A small eight-legged animal that spins silk, often into a web, to catch insects.",
+    "zh": "一种有八条腿的小动物，会吐丝结网来捕捉昆虫。",
+    "fr": "Petit animal à huit pattes qui produit de la soie et tisse souvent une toile pour piéger les insectes.",
+    "de": "Ein kleines achtbeiniges Tier, das Seidenfäden spinnt und damit oft ein Netz zum Fangen von Insekten baut.",
+    "es": "Animal pequeño de ocho patas que produce seda y suele tejer una tela para atrapar insectos.",
+    "it": "Piccolo animale a otto zampe che produce seta e spesso tesse una tela per catturare gli insetti.",
+    "pt": "Pequeno animal de oito patas que produz seda e costuma tecer uma teia para capturar insetos.",
+    "ru": "Маленькое восьминогое животное, которое выпускает шелковистую нить и часто плетёт паутину для ловли насекомых.",
+    "ar": "حيوان صغير له ثماني أرجل ينسج خيوطًا حريرية ويبني بها غالبًا شبكة لاصطياد الحشرات.",
+    "hi": "आठ टाँगों वाला छोटा जीव जो रेशमी धागा बनाकर अक्सर जाल बुनता है और कीड़ों को पकड़ता है।"
+  },
+  "example": {
+    "ja": "軒下の**蜘蛛**が、朝露のついた巣をゆっくり直していた。",
+    "en": "A **spider** had spun a web across the open window.",
+    "zh": "墙角的**蜘蛛**在晨光里慢慢织着网。",
+    "fr": "Une **araignée** avait tissé sa toile entre deux branches.",
+    "de": "Eine **Spinne** hing an einem dünnen Faden von der Decke.",
+    "es": "Una **araña** tejía su tela entre las ramas del jardín.",
+    "it": "Un **ragno** aveva teso la sua tela tra due rami.",
+    "pt": "Uma **aranha** tecia sua teia no canto da janela.",
+    "ru": "В углу комнаты **паук** плёл свою паутину.",
+    "ar": "رأيتُ في زاوية النافذة **عنكبوت** كبير ينسج شبكته.",
+    "hi": "कोने में एक **मकड़ी** धीरे-धीरे अपना जाल बुन रही थी।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "蜘蛛",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "spider",
+        "article": null,
+        "gender": "—",
+        "plural": "spiders",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:spider#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "蜘蛛",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "araignée",
+        "article": "l'",
+        "gender": "f",
+        "plural": "araignées",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spider#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Spinne",
+        "article": "die",
+        "gender": "f",
+        "plural": "Spinnen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spider#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "araña",
+        "article": "la",
+        "gender": "f",
+        "plural": "arañas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spider#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "ragno",
+        "article": "il",
+        "gender": "m",
+        "plural": "ragni",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spider#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "aranha",
+        "article": "a",
+        "gender": "f",
+        "plural": "aranhas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spider#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "паук",
+        "article": null,
+        "gender": "m",
+        "plural": "пауки",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spider#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "عنكبوت",
+        "article": "ال",
+        "gender": "f",
+        "plural": "عناكب",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:spider#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "मकड़ी",
+        "article": null,
+        "gender": "f",
+        "plural": "मकड़ियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:spider#1"
+      }
+    ]
+  },
+  "source": "spider#1"
+}

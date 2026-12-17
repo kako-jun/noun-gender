@@ -1,0 +1,222 @@
+{
+  "id": "m004",
+  "art": "m004.webp",
+  "domain": "culture",
+  "broader": {
+    "ja": "スポーツ用具",
+    "en": "sports equipment"
+  },
+  "gloss": {
+    "ja": "野球などで、投げられた球を打つための細長い棒。",
+    "en": "A long rounded stick used to hit a ball in baseball and similar games.",
+    "zh": "棒球等运动中用来击打球的长圆棒。",
+    "fr": "Long bâton arrondi qui sert à frapper la balle au baseball.",
+    "de": "Ein langer, runder Stock, mit dem man beim Baseball den Ball schlägt.",
+    "es": "Palo largo y redondeado con el que se golpea la pelota en el béisbol.",
+    "it": "Lungo bastone rotondo con cui si colpisce la palla nel baseball.",
+    "pt": "Bastão longo e arredondado usado para rebater a bola no beisebol.",
+    "ru": "Длинная круглая палка, которой в бейсболе отбивают мяч.",
+    "ar": "عصا طويلة مستديرة تُستخدم لضرب الكرة في لعبة البيسبول.",
+    "hi": "लंबी गोल छड़ी जिससे बेसबॉल जैसे खेलों में गेंद को मारा जाता है।"
+  },
+  "example": {
+    "ja": "彼は**バット**を強く振って、ボールを外野まで飛ばした。",
+    "en": "He swung the **bat** and sent the ball over the fence.",
+    "zh": "他挥动**球棒**，把球打出了场外。",
+    "fr": "Il a serré sa **batte** et attendu le lancer.",
+    "de": "Er nahm seinen **Baseballschläger** und stellte sich an die Schlagposition.",
+    "es": "El bateador levantó el **bate** y esperó el lanzamiento.",
+    "it": "Il battitore ha stretto la **mazza** e ha aspettato il lancio.",
+    "pt": "O rebatedor segurou o **taco** com força e esperou o arremesso.",
+    "ru": "У игрока в руках тяжёлая **бита**, и он ждёт подачи.",
+    "ar": "رفع اللاعب **مضرب البيسبول** وانتظر الكرة.",
+    "hi": "खिलाड़ी ने **बल्ला** कसकर पकड़ा और गेंद का इंतज़ार किया।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "バット",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "bat",
+        "article": null,
+        "gender": "—",
+        "plural": "bats",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:bat#d1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "球棒",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "batte",
+        "article": "la",
+        "gender": "f",
+        "plural": "battes",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Baseballschläger",
+        "article": "der",
+        "gender": "m",
+        "plural": "Baseballschläger",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Schläger",
+        "article": "der",
+        "gender": "m",
+        "plural": "Schläger",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "bate",
+        "article": "el",
+        "gender": "m",
+        "plural": "bates",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "mazza",
+        "article": "la",
+        "gender": "f",
+        "plural": "mazze",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "taco",
+        "article": "o",
+        "gender": "m",
+        "plural": "tacos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "бита",
+        "article": null,
+        "gender": "f",
+        "plural": "биты",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "مضرب البيسبول",
+        "article": "ال",
+        "gender": "m",
+        "plural": "مضارب البيسبول",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "बल्ला",
+        "article": null,
+        "gender": "m",
+        "plural": "बल्ले",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "bat#d1"
+}

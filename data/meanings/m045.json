@@ -1,0 +1,250 @@
+{
+  "id": "m045",
+  "art": "m045.webp",
+  "domain": "person",
+  "broader": {
+    "ja": "君主",
+    "en": "monarch"
+  },
+  "gloss": {
+    "ja": "国を治める女性の君主。",
+    "en": "A woman who rules a country as its monarch.",
+    "zh": "统治国家的女性君主。",
+    "fr": "Femme qui gouverne un pays en tant que souveraine.",
+    "de": "Eine Frau, die ein Land als Monarchin regiert.",
+    "es": "Mujer que gobierna un país como soberana.",
+    "it": "Donna che governa un paese come sovrana.",
+    "pt": "Mulher que governa um país como soberana.",
+    "ru": "Женщина, которая правит страной как монарх.",
+    "ar": "امرأة تحكم بلدًا بصفتها حاكمة ملكية.",
+    "hi": "वह स्त्री जो किसी देश पर शासक के रूप में राज करती है।"
+  },
+  "example": {
+    "ja": "その国では**女王**が四十年にわたって国を治めた。",
+    "en": "The **queen** ruled the country for forty years.",
+    "zh": "这位**女王**统治国家四十年。",
+    "fr": "La **reine** a gouverné le pays pendant quarante ans.",
+    "de": "Die **Königin** regierte das Land vierzig Jahre lang.",
+    "es": "La **reina** gobernó el país durante cuarenta años.",
+    "it": "La **regina** governò il paese per quarant'anni.",
+    "pt": "A **rainha** governou o país por quarenta anos.",
+    "ru": "Страной сорок лет правила **королева**.",
+    "ar": "حكمت **ملكة** البلاد أربعين عامًا.",
+    "hi": "**रानी** ने चालीस साल तक देश पर राज किया।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "女王",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "女帝",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "queen",
+        "article": null,
+        "gender": "—",
+        "plural": "queens",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:queen#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "女王",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "女皇",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "reine",
+        "article": "la",
+        "gender": "f",
+        "plural": "reines",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:queen#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Königin",
+        "article": "die",
+        "gender": "f",
+        "plural": "Königinnen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:queen#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "reina",
+        "article": "la",
+        "gender": "f",
+        "plural": "reinas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:queen#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "regina",
+        "article": "la",
+        "gender": "f",
+        "plural": "regine",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:queen#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "rainha",
+        "article": "a",
+        "gender": "f",
+        "plural": "rainhas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:queen#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "королева",
+        "article": null,
+        "gender": "f",
+        "plural": "королевы",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:queen#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ملكة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "ملكات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:queen#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "रानी",
+        "article": null,
+        "gender": "f",
+        "plural": "रानियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:queen#1"
+      },
+      {
+        "word": "महारानी",
+        "article": null,
+        "gender": "f",
+        "plural": "महारानियाँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "queen#1"
+}

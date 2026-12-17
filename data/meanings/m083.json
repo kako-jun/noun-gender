@@ -1,0 +1,236 @@
+{
+  "id": "m083",
+  "art": "m083.webp",
+  "domain": "object",
+  "broader": {
+    "ja": "出版物",
+    "en": "publication"
+  },
+  "gloss": {
+    "ja": "文字や絵を印刷した紙を束ねて綴じた、読むためのもの。",
+    "en": "A set of printed pages bound together along one edge, made to be read.",
+    "zh": "把印有文字或图画的纸张装订在一起、供人阅读的东西。",
+    "fr": "Ensemble de pages imprimées reliées ensemble, destiné à être lu.",
+    "de": "Eine Sammlung bedruckter Seiten, die zum Lesen an einer Kante zusammengebunden sind.",
+    "es": "Conjunto de hojas impresas unidas por un lado, hecho para ser leído.",
+    "it": "Insieme di fogli stampati rilegati insieme, fatto per essere letto.",
+    "pt": "Conjunto de folhas impressas encadernadas juntas, feito para ser lido.",
+    "ru": "Переплетённые вместе печатные листы, предназначенные для чтения.",
+    "ar": "مجموعة من الأوراق المطبوعة المجلدة معًا لتُقرأ.",
+    "hi": "छपे हुए पन्नों का वह संग्रह जो एक साथ जिल्द में बँधा हो और पढ़ने के लिए बना हो।"
+  },
+  "example": {
+    "ja": "図書館で**本**を三冊借りて、週末に読んだ。",
+    "en": "She left the **book** on the train.",
+    "zh": "这本**书**我昨晚一口气读完了。",
+    "fr": "Il lit un **livre** avant de dormir.",
+    "de": "Ich habe mir ein neues **Buch** gekauft.",
+    "es": "Me prestaron un **libro** muy interesante.",
+    "it": "Ho dimenticato il **libro** sul tavolo.",
+    "pt": "Ela guardou o **livro** na estante.",
+    "ru": "Эта **книга** мне очень понравилась.",
+    "ar": "هذا **كتاب** جديد عن تاريخ المدينة.",
+    "hi": "मैंने कल बाज़ार से एक नई **किताब** खरीदी।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "本",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "書物",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "book",
+        "article": null,
+        "gender": "—",
+        "plural": "books",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:book#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "书",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "livre",
+        "article": "le",
+        "gender": "m",
+        "plural": "livres",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:book#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Buch",
+        "article": "das",
+        "gender": "n",
+        "plural": "Bücher",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:book#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "libro",
+        "article": "el",
+        "gender": "m",
+        "plural": "libros",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:book#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "libro",
+        "article": "il",
+        "gender": "m",
+        "plural": "libri",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:book#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "livro",
+        "article": "o",
+        "gender": "m",
+        "plural": "livros",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:book#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "книга",
+        "article": null,
+        "gender": "f",
+        "plural": "книги",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:book#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "كتاب",
+        "article": "ال",
+        "gender": "m",
+        "plural": "كتب",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:book#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "किताब",
+        "article": null,
+        "gender": "f",
+        "plural": "किताबें",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "पुस्तक",
+        "article": null,
+        "gender": "f",
+        "plural": "पुस्तकें",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:book#1"
+      }
+    ]
+  },
+  "source": "book#1"
+}

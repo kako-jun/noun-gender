@@ -1,0 +1,206 @@
+{
+  "id": "m027",
+  "art": "m027.webp",
+  "domain": "body",
+  "broader": {
+    "ja": "頭の部位",
+    "en": "part of the head"
+  },
+  "gloss": {
+    "ja": "頭の側面で、目と耳の間にある部分。",
+    "en": "The flat part on the side of the head between the eye and the ear.",
+    "zh": "头部侧面，位于眼睛和耳朵之间的部位。",
+    "fr": "Partie plate sur le côté de la tête, entre l'œil et l'oreille.",
+    "de": "Der flache Bereich seitlich am Kopf zwischen Auge und Ohr.",
+    "es": "Parte plana en el lado de la cabeza, entre el ojo y la oreja.",
+    "it": "Parte piatta sul lato della testa, tra l'occhio e l'orecchio.",
+    "pt": "Parte plana na lateral da cabeça, entre o olho e a orelha.",
+    "ru": "Плоская часть головы сбоку, между глазом и ухом.",
+    "ar": "الجزء المسطح في جانب الرأس بين العين والأذن.",
+    "hi": "सिर के बगल का वह समतल हिस्सा जो आँख और कान के बीच होता है।"
+  },
+  "example": {
+    "ja": "頭痛がひどくて、**こめかみ**を指で押さえた。",
+    "en": "He pressed his fingers against his **temple** to ease the headache.",
+    "zh": "他头疼得厉害，用手指按住了**太阳穴**。",
+    "fr": "Il s'est massé la **tempe** pour calmer sa migraine.",
+    "de": "Sie rieb sich die **Schläfe**, weil der Kopf schmerzte.",
+    "es": "Se masajeó la **sien** para aliviar el dolor de cabeza.",
+    "it": "Si è premuto la **tempia** con le dita per il mal di testa.",
+    "pt": "Ele massageou a **têmpora** para aliviar a dor de cabeça.",
+    "ru": "У него болела голова, и он потёр **висок**.",
+    "ar": "وضع الطبيب إصبعه على **صدغ** المريض.",
+    "hi": "सिरदर्द में उसने उँगलियों से **कनपटी** दबाई।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "こめかみ",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "temple",
+        "article": null,
+        "gender": "—",
+        "plural": "temples",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:temple#d1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "太阳穴",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "tempe",
+        "article": "la",
+        "gender": "f",
+        "plural": "tempes",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Schläfe",
+        "article": "die",
+        "gender": "f",
+        "plural": "Schläfen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "sien",
+        "article": "la",
+        "gender": "f",
+        "plural": "sienes",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "tempia",
+        "article": "la",
+        "gender": "f",
+        "plural": "tempie",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "têmpora",
+        "article": "a",
+        "gender": "f",
+        "plural": "têmporas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "висок",
+        "article": null,
+        "gender": "m",
+        "plural": "виски",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "صدغ",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أصداغ",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "कनपटी",
+        "article": null,
+        "gender": "f",
+        "plural": "कनपटियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "temple#d1"
+}

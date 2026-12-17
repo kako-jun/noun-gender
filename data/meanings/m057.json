@@ -1,0 +1,235 @@
+{
+  "id": "m057",
+  "art": "m057.webp",
+  "domain": "nature",
+  "broader": {
+    "ja": "天体",
+    "en": "celestial body"
+  },
+  "gloss": {
+    "ja": "地球のまわりを回り、夜空に満ち欠けして見える天体。",
+    "en": "The natural body that orbits the Earth and shines in the night sky.",
+    "zh": "绕着地球运行、夜晚在天空中发光的天体。",
+    "fr": "Corps céleste qui tourne autour de la Terre et brille dans le ciel nocturne.",
+    "de": "Der Himmelskörper, der die Erde umkreist und nachts am Himmel leuchtet.",
+    "es": "Cuerpo celeste que gira alrededor de la Tierra y brilla en el cielo nocturno.",
+    "it": "Corpo celeste che gira intorno alla Terra e brilla nel cielo notturno.",
+    "pt": "Corpo celeste que gira em torno da Terra e brilha no céu noturno.",
+    "ru": "Небесное тело, которое обращается вокруг Земли и светит на ночном небе.",
+    "ar": "جرم سماوي يدور حول الأرض ويضيء في سماء الليل.",
+    "hi": "वह खगोलीय पिंड जो पृथ्वी के चारों ओर घूमता है और रात के आकाश में चमकता है।"
+  },
+  "example": {
+    "ja": "今夜は雲がなくて、**月**がとてもきれいに見える。",
+    "en": "The **moon** was so bright that we could see the path in the dark.",
+    "zh": "今晚的**月亮**又大又圆。",
+    "fr": "Ce soir, la **lune** est pleine et très brillante.",
+    "de": "Heute Nacht steht der **Mond** hell über dem See.",
+    "es": "Esta noche la **luna** brilla mucho sobre el mar.",
+    "it": "Stasera la **luna** è piena e illumina tutta la strada.",
+    "pt": "Hoje à noite a **lua** está enorme e muito clara.",
+    "ru": "Сегодня ночью **луна** светит так ярко, что видно всю дорогу.",
+    "ar": "كان **قمر** الليلة مكتملًا ومضيئًا فوق البحر.",
+    "hi": "आज रात **चाँद** बहुत सुंदर दिख रहा है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "月",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "moon",
+        "article": null,
+        "gender": "—",
+        "plural": "moons",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:moon#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "月亮",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "月球",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "lune",
+        "article": "la",
+        "gender": "f",
+        "plural": "lunes",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:moon#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Mond",
+        "article": "der",
+        "gender": "m",
+        "plural": "Monde",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:moon#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "luna",
+        "article": "la",
+        "gender": "f",
+        "plural": "lunas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:moon#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "luna",
+        "article": "la",
+        "gender": "f",
+        "plural": "lune",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:moon#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "lua",
+        "article": "a",
+        "gender": "f",
+        "plural": "luas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:moon#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "луна",
+        "article": null,
+        "gender": "f",
+        "plural": "луны",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:moon#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "قمر",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أقمار",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:moon#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "चाँद",
+        "article": null,
+        "gender": "m",
+        "plural": "चाँद",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "चंद्रमा",
+        "article": null,
+        "gender": "m",
+        "plural": "चंद्रमा",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:moon#1"
+      }
+    ]
+  },
+  "source": "moon#1"
+}

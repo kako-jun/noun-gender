@@ -1,0 +1,220 @@
+{
+  "id": "m001",
+  "art": "m001.webp",
+  "domain": "economy",
+  "broader": {
+    "ja": "金融機関",
+    "en": "financial institution"
+  },
+  "gloss": {
+    "ja": "お金を預かったり貸したりする金融機関。",
+    "en": "An institution where people deposit money and take out loans.",
+    "zh": "接受存款、发放贷款的金融机构。",
+    "fr": "Établissement qui garde l'argent des clients et leur accorde des prêts.",
+    "de": "Ein Unternehmen, das Geld verwahrt und Kredite vergibt.",
+    "es": "Entidad que guarda el dinero de los clientes y les concede préstamos.",
+    "it": "Istituto che custodisce il denaro dei clienti e concede prestiti.",
+    "pt": "Instituição que guarda o dinheiro dos clientes e concede empréstimos.",
+    "ru": "Организация, которая хранит деньги клиентов и выдаёт кредиты.",
+    "ar": "مؤسسة مالية تحفظ أموال الناس وتمنحهم القروض.",
+    "hi": "वह संस्था जो लोगों का पैसा जमा रखती है और कर्ज़ देती है।"
+  },
+  "example": {
+    "ja": "給料が出たので、**銀行**に行って口座に入れた。",
+    "en": "She opened an account at the **bank** on Monday.",
+    "zh": "我下午要去**银行**取钱。",
+    "fr": "Elle a ouvert un compte à la **banque** ce matin.",
+    "de": "Meine **Bank** schließt um vier Uhr.",
+    "es": "Necesito pasar por el **banco** antes de que cierre.",
+    "it": "Domani devo andare in **banca** per chiedere un mutuo.",
+    "pt": "Fui ao **banco** pagar a conta de luz.",
+    "ru": "Мне нужно зайти в **банк** до обеда.",
+    "ar": "ذهبتُ إلى **بنك** قريب من البيت لأفتح حسابًا جديدًا.",
+    "hi": "मैं कल **बैंक** जाकर खाता खुलवाऊँगा।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "銀行",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "bank",
+        "article": null,
+        "gender": "—",
+        "plural": "banks",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:bank#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "银行",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "banque",
+        "article": "la",
+        "gender": "f",
+        "plural": "banques",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bank#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Bank",
+        "article": "die",
+        "gender": "f",
+        "plural": "Banken",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bank#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "banco",
+        "article": "el",
+        "gender": "m",
+        "plural": "bancos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bank#1"
+      },
+      {
+        "word": "banca",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "banca",
+        "article": "la",
+        "gender": "f",
+        "plural": "banche",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bank#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "banco",
+        "article": "o",
+        "gender": "m",
+        "plural": "bancos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bank#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "банк",
+        "article": null,
+        "gender": "m",
+        "plural": "банки",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bank#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "بنك",
+        "article": "ال",
+        "gender": "m",
+        "plural": "بنوك",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:bank#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "बैंक",
+        "article": null,
+        "gender": "m",
+        "plural": "बैंक",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:bank#1"
+      }
+    ]
+  },
+  "source": "bank#1"
+}

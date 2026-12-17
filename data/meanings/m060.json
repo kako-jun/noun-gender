@@ -1,0 +1,221 @@
+{
+  "id": "m060",
+  "art": "m060.webp",
+  "domain": "nature",
+  "broader": {
+    "ja": "地形",
+    "en": "landform"
+  },
+  "gloss": {
+    "ja": "周囲の土地より高くそびえる、大きな地形。",
+    "en": "A very high, large natural rise of land that stands above its surroundings.",
+    "zh": "高出周围地面、规模很大的陡峭地形。",
+    "fr": "Très grande élévation naturelle du terrain qui domine les environs.",
+    "de": "Eine sehr hohe, große natürliche Erhebung des Geländes, die ihre Umgebung überragt.",
+    "es": "Gran elevación natural del terreno que se alza por encima de lo que la rodea.",
+    "it": "Grande rilievo naturale del terreno che si innalza sopra il paesaggio circostante.",
+    "pt": "Grande elevação natural do terreno que se ergue acima do que a cerca.",
+    "ru": "Очень высокая и крупная природная возвышенность, поднимающаяся над окружающей местностью.",
+    "ar": "ارتفاع طبيعي كبير في الأرض يعلو على ما حوله.",
+    "hi": "धरती का वह बहुत ऊँचा और विशाल प्राकृतिक उभार जो आसपास की ज़मीन से ऊपर उठा होता है।"
+  },
+  "example": {
+    "ja": "夏休みに家族で**山**に登って、頂上でお弁当を食べた。",
+    "en": "We could see snow on top of the **mountain** all summer.",
+    "zh": "我们周末打算去爬**山**。",
+    "fr": "Le sommet de la **montagne** était couvert de neige.",
+    "de": "Wir sind am Sonntag auf den höchsten **Berg** der Gegend gestiegen.",
+    "es": "Subimos a la **montaña** para ver el amanecer.",
+    "it": "Il rifugio si trova in cima alla **montagna**.",
+    "pt": "No inverno, a **montanha** fica coberta de neve.",
+    "ru": "Эта **гора** — самая высокая в нашем крае.",
+    "ar": "صعدنا إلى قمة **جبل** عالٍ في الصباح الباكر.",
+    "hi": "हम सुबह-सुबह **पहाड़** की चोटी पर पहुँच गए।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "山",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "mountain",
+        "article": null,
+        "gender": "—",
+        "plural": "mountains",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:mountain#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "山",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "montagne",
+        "article": "la",
+        "gender": "f",
+        "plural": "montagnes",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mountain#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Berg",
+        "article": "der",
+        "gender": "m",
+        "plural": "Berge",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mountain#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "montaña",
+        "article": "la",
+        "gender": "f",
+        "plural": "montañas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mountain#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "montagna",
+        "article": "la",
+        "gender": "f",
+        "plural": "montagne",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mountain#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "montanha",
+        "article": "a",
+        "gender": "f",
+        "plural": "montanhas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mountain#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "гора",
+        "article": null,
+        "gender": "f",
+        "plural": "горы",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mountain#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "جبل",
+        "article": "ال",
+        "gender": "m",
+        "plural": "جبال",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:mountain#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "पहाड़",
+        "article": null,
+        "gender": "m",
+        "plural": "पहाड़",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "पर्वत",
+        "article": null,
+        "gender": "m",
+        "plural": "पर्वत",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:mountain#1"
+      }
+    ]
+  },
+  "source": "mountain#1"
+}

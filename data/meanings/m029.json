@@ -1,0 +1,207 @@
+{
+  "id": "m029",
+  "art": "m029.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "要因",
+    "en": "factor"
+  },
+  "gloss": {
+    "ja": "物事が成功したり解決したりするための、いちばん大切な手がかり。",
+    "en": "The most important factor that makes a success or a solution possible.",
+    "zh": "能使事情成功或问题得到解决的最重要的因素。",
+    "fr": "Élément essentiel qui permet de réussir ou de résoudre un problème.",
+    "de": "Das Entscheidende, womit eine Sache gelingt oder ein Problem gelöst wird.",
+    "es": "Elemento esencial que permite lograr un éxito o resolver un problema.",
+    "it": "Elemento essenziale che permette di riuscire o di risolvere un problema.",
+    "pt": "Elemento essencial que permite alcançar o sucesso ou resolver um problema.",
+    "ru": "Самое важное условие, благодаря которому дело удаётся или проблема решается.",
+    "ar": "العنصر الأهم الذي يجعل النجاح أو حل المشكلة ممكنًا.",
+    "hi": "वह सबसे ज़रूरी बात जिससे किसी काम में सफलता मिलती है या समस्या हल होती है।"
+  },
+  "example": {
+    "ja": "粘り強く続けたことが、成功の**鍵**だった。",
+    "en": "Careful planning was the **key** to their success.",
+    "zh": "团队合作是成功的**关键**。",
+    "fr": "La patience est la **clé** de la réussite.",
+    "de": "Gute Vorbereitung ist der **Schlüssel** zum Erfolg.",
+    "es": "La constancia es la **clave** del éxito.",
+    "it": "La pazienza è la **chiave** del successo.",
+    "pt": "A paciência é a **chave** do sucesso.",
+    "ru": "Терпение — это **ключ** к успеху.",
+    "ar": "الصبر هو **مفتاح** النجاح.",
+    "hi": "धैर्य सफलता की **कुंजी** है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "鍵",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "key",
+        "article": null,
+        "gender": "—",
+        "plural": "keys",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:key#d1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "关键",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "clé",
+        "article": "la",
+        "gender": "f",
+        "plural": "clés",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Schlüssel",
+        "article": "der",
+        "gender": "m",
+        "plural": "Schlüssel",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "clave",
+        "article": "la",
+        "gender": "f",
+        "plural": "claves",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "chiave",
+        "article": "la",
+        "gender": "f",
+        "plural": "chiavi",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "chave",
+        "article": "a",
+        "gender": "f",
+        "plural": "chaves",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "ключ",
+        "article": null,
+        "gender": "m",
+        "plural": "ключи",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "مفتاح",
+        "article": "ال",
+        "gender": "m",
+        "plural": "مفاتيح",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "कुंजी",
+        "article": null,
+        "gender": "f",
+        "plural": "कुंजियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "key#d1"
+}

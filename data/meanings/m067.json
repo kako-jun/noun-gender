@@ -1,0 +1,233 @@
+{
+  "id": "m067",
+  "art": "m067.webp",
+  "domain": "time",
+  "broader": {
+    "ja": "時間の単位",
+    "en": "unit of time"
+  },
+  "gloss": {
+    "ja": "約24時間にあたる、暦や時間の単位。",
+    "en": "A unit of time equal to about twenty-four hours.",
+    "zh": "时间或历法的单位，约等于二十四小时。",
+    "fr": "Unité de temps d'environ vingt-quatre heures.",
+    "de": "Eine Zeiteinheit von etwa vierundzwanzig Stunden.",
+    "es": "Unidad de tiempo de unas veinticuatro horas.",
+    "it": "Unità di tempo di circa ventiquattro ore.",
+    "pt": "Unidade de tempo de cerca de vinte e quatro horas.",
+    "ru": "Единица времени, равная примерно двадцати четырём часам.",
+    "ar": "وحدة زمنية تساوي نحو أربع وعشرين ساعة.",
+    "hi": "समय की इकाई जो लगभग चौबीस घंटे की होती है।"
+  },
+  "example": {
+    "ja": "一**日**は二十四時間ある。",
+    "en": "A **day** has twenty-four hours.",
+    "zh": "一**天**有二十四个小时。",
+    "fr": "Un **jour** dure vingt-quatre heures.",
+    "de": "Ein **Tag** hat vierundzwanzig Stunden.",
+    "es": "Un **día** tiene veinticuatro horas.",
+    "it": "Un **giorno** ha ventiquattro ore.",
+    "pt": "Um **dia** tem vinte e quatro horas.",
+    "ru": "Двадцать четыре часа составляют один **день**.",
+    "ar": "في **يوم** واحد أربع وعشرون ساعة.",
+    "hi": "एक **दिन** में चौबीस घंटे होते हैं।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "日",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "day",
+        "article": null,
+        "gender": "—",
+        "plural": "days",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "天",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "jour",
+        "article": "le",
+        "gender": "m",
+        "plural": "jours",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      },
+      {
+        "word": "journée",
+        "article": "la",
+        "gender": "f",
+        "plural": "journées",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Tag",
+        "article": "der",
+        "gender": "m",
+        "plural": "Tage",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "día",
+        "article": "el",
+        "gender": "m",
+        "plural": "días",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "giorno",
+        "article": "il",
+        "gender": "m",
+        "plural": "giorni",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      },
+      {
+        "word": "giornata",
+        "article": "la",
+        "gender": "f",
+        "plural": "giornate",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "dia",
+        "article": "o",
+        "gender": "m",
+        "plural": "dias",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "день",
+        "article": null,
+        "gender": "m",
+        "plural": "дни",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "يوم",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أيام",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:day#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "दिन",
+        "article": null,
+        "gender": "m",
+        "plural": "दिन",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:day#1"
+      }
+    ]
+  },
+  "source": "day#1"
+}

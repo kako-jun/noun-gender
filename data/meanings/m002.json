@@ -1,0 +1,314 @@
+{
+  "id": "m002",
+  "art": "m002.webp",
+  "domain": "nature",
+  "broader": {
+    "ja": "水辺の地形",
+    "en": "waterside landform"
+  },
+  "gloss": {
+    "ja": "川や湖の水際に沿った陸地の部分。",
+    "en": "The land along the edge of a river or a lake.",
+    "zh": "河流或湖泊边上的陆地。",
+    "fr": "Bande de terre qui borde un cours d'eau ou un lac.",
+    "de": "Der Landstreifen am Rand eines Flusses oder Sees.",
+    "es": "Franja de tierra junto al borde de un río o un lago.",
+    "it": "Striscia di terra lungo il bordo di un fiume o di un lago.",
+    "pt": "Faixa de terra ao longo da beira de um rio ou lago.",
+    "ru": "Полоса земли вдоль реки или озера у самой воды.",
+    "ar": "الأرض الممتدة على جانب النهر أو البحيرة.",
+    "hi": "नदी या झील के पानी के साथ-साथ फैली ज़मीन।"
+  },
+  "example": {
+    "ja": "私たちは**川岸**に座って釣りをした。",
+    "en": "We sat on the **bank** and watched the boats go by.",
+    "zh": "孩子们在**河岸**上放风筝。",
+    "fr": "Nous avons pique-niqué sur la **rive** du lac.",
+    "de": "Wir haben am **Ufer** gepicknickt.",
+    "es": "Los niños jugaban en la **orilla** del río.",
+    "it": "Ci siamo seduti sulla **riva** del fiume a guardare il tramonto.",
+    "pt": "Sentamos na **margem** do rio para pescar.",
+    "ru": "Дальний **берег** реки был покрыт лесом.",
+    "ar": "جلسنا على **ضفة** النهر نراقب الغروب.",
+    "hi": "नदी का **किनारा** बहुत शांत था।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "川岸",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "土手",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "bank",
+        "article": null,
+        "gender": "—",
+        "plural": "banks",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:bank#d1"
+      },
+      {
+        "word": "riverbank",
+        "article": null,
+        "gender": "—",
+        "plural": "riverbanks",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "河岸",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "岸",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "rive",
+        "article": "la",
+        "gender": "f",
+        "plural": "rives",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "berge",
+        "article": "la",
+        "gender": "f",
+        "plural": "berges",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Ufer",
+        "article": "das",
+        "gender": "n",
+        "plural": "Ufer",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "orilla",
+        "article": "la",
+        "gender": "f",
+        "plural": "orillas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "ribera",
+        "article": "la",
+        "gender": "f",
+        "plural": "riberas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "riva",
+        "article": "la",
+        "gender": "f",
+        "plural": "rive",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "sponda",
+        "article": "la",
+        "gender": "f",
+        "plural": "sponde",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "margem",
+        "article": "a",
+        "gender": "f",
+        "plural": "margens",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "ribanceira",
+        "article": "a",
+        "gender": "f",
+        "plural": "ribanceiras",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "берег",
+        "article": null,
+        "gender": "m",
+        "plural": "берега",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ضفة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "ضفاف",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "किनारा",
+        "article": null,
+        "gender": "m",
+        "plural": "किनारे",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "तट",
+        "article": null,
+        "gender": "m",
+        "plural": "तट",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "bank#d1"
+}

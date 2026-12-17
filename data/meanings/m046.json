@@ -1,0 +1,208 @@
+{
+  "id": "m046",
+  "art": "m046.webp",
+  "domain": "person",
+  "broader": {
+    "ja": "国籍を持つ人",
+    "en": "national"
+  },
+  "gloss": {
+    "ja": "日本の国籍を持つ人、または日本の民族に属する人。",
+    "en": "A person who is a citizen of Japan or belongs to its people.",
+    "zh": "拥有日本国籍或属于日本民族的人。",
+    "fr": "Personne qui a la nationalité du Japon ou qui appartient à son peuple.",
+    "de": "Eine Person, die die Staatsangehörigkeit Japans besitzt oder zu seinem Volk gehört.",
+    "es": "Persona que tiene la nacionalidad de Japón o que pertenece a su pueblo.",
+    "it": "Persona che ha la cittadinanza del Giappone o appartiene al suo popolo.",
+    "pt": "Pessoa que tem a nacionalidade do Japão ou pertence ao seu povo.",
+    "ru": "Человек, имеющий гражданство Японии или принадлежащий к её народу.",
+    "ar": "شخص يحمل جنسية اليابان أو ينتمي إلى شعبها.",
+    "hi": "वह व्यक्ति जिसके पास जापान की नागरिकता है या जो वहाँ के लोगों से संबंध रखता है।"
+  },
+  "example": {
+    "ja": "隣の席に座っていた**日本人**の観光客が道を教えてくれた。",
+    "en": "Many **Japanese** live in São Paulo.",
+    "zh": "我的邻居是一位**日本人**。",
+    "fr": "Un **Japonais** m'a indiqué le chemin de la gare.",
+    "de": "Der **Japaner** neben mir sprach fließend Deutsch.",
+    "es": "Un **japonés** me ayudó a encontrar el hotel.",
+    "it": "Un **giapponese** mi ha indicato la strada per la stazione.",
+    "pt": "Um **japonês** me ajudou a achar o hotel.",
+    "ru": "Один **японец** помог мне найти дорогу к вокзалу.",
+    "ar": "ساعدني **ياباني** في العثور على الفندق.",
+    "hi": "एक **जापानी** ने मुझे स्टेशन का रास्ता बताया।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "日本人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "Japanese",
+        "article": null,
+        "gender": "—",
+        "plural": "Japanese",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:japanese#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "日本人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "Japonais",
+        "article": "le",
+        "gender": "m",
+        "plural": "japonais",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Japaner",
+        "article": "der",
+        "gender": "m",
+        "plural": "Japaner",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "japonés",
+        "article": "el",
+        "gender": "m",
+        "plural": "japoneses",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "giapponese",
+        "article": "il",
+        "gender": "mf",
+        "plural": "giapponesi",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "japonês",
+        "article": "o",
+        "gender": "m",
+        "plural": "japoneses",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "японец",
+        "article": null,
+        "gender": "m",
+        "plural": "японцы",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ياباني",
+        "article": "ال",
+        "gender": "m",
+        "plural": "يابانيون",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data-person:japanese#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "जापानी",
+        "article": null,
+        "gender": "mf",
+        "plural": "जापानी",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data-person:japanese#1"
+      }
+    ]
+  },
+  "source": "japanese#1"
+}

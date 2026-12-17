@@ -1,0 +1,263 @@
+{
+  "id": "m100",
+  "art": "m100.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "概念",
+    "en": "concept"
+  },
+  "gloss": {
+    "ja": "事実に合っていること。また、偽りのない本当のこと。",
+    "en": "The quality of being in accordance with fact; what is actually the case.",
+    "zh": "与事实相符的情况；不虚假的实际情况。",
+    "fr": "Ce qui est conforme aux faits et qui n'est pas faux.",
+    "de": "Das, was mit den Tatsachen übereinstimmt und nicht falsch ist.",
+    "es": "Aquello que concuerda con los hechos y no es falso.",
+    "it": "Ciò che corrisponde ai fatti e non è falso.",
+    "pt": "Aquilo que corresponde aos fatos e não é falso.",
+    "ru": "То, что соответствует действительности и не является ложью.",
+    "ar": "ما يطابق الواقع ولا يكون كذبًا.",
+    "hi": "जो बात तथ्यों के अनुसार हो और झूठ न हो।"
+  },
+  "example": {
+    "ja": "警察は事件の**真実**を明らかにしようとしている。",
+    "en": "She finally told him the **truth** about what happened.",
+    "zh": "我想知道事情的**真相**。",
+    "fr": "Il a fini par dire la **vérité** à ses parents.",
+    "de": "Ich möchte endlich die **Wahrheit** erfahren.",
+    "es": "Dime la **verdad**, por favor.",
+    "it": "Alla fine ha scoperto la **verità** sull'incidente.",
+    "pt": "Ela sempre diz a **verdade**, mesmo quando é difícil.",
+    "ru": "Рано или поздно вся **правда** выходит наружу.",
+    "ar": "لا أحد يعرف **حقيقة** ما جرى في تلك الليلة.",
+    "hi": "उसने आखिर मुझे पूरा **सच** बता दिया।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "真実",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "真理",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "truth",
+        "article": null,
+        "gender": "—",
+        "plural": "truths",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:truth#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "真相",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "真理",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "vérité",
+        "article": "la",
+        "gender": "f",
+        "plural": "vérités",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:truth#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Wahrheit",
+        "article": "die",
+        "gender": "f",
+        "plural": "Wahrheiten",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:truth#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "verdad",
+        "article": "la",
+        "gender": "f",
+        "plural": "verdades",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:truth#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "verità",
+        "article": "la",
+        "gender": "f",
+        "plural": "verità",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:truth#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "verdade",
+        "article": "a",
+        "gender": "f",
+        "plural": "verdades",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:truth#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "правда",
+        "article": null,
+        "gender": "f",
+        "plural": "правды",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:truth#1"
+      },
+      {
+        "word": "истина",
+        "article": null,
+        "gender": "f",
+        "plural": "истины",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "حقيقة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "حقائق",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:truth#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "सच",
+        "article": null,
+        "gender": "m",
+        "plural": "सच",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "सत्य",
+        "article": null,
+        "gender": "m",
+        "plural": "सत्य",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:truth#1"
+      }
+    ]
+  },
+  "source": "truth#1"
+}

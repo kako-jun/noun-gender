@@ -1,0 +1,208 @@
+{
+  "id": "m055",
+  "art": "m055.webp",
+  "domain": "animal",
+  "broader": {
+    "ja": "動物",
+    "en": "animal"
+  },
+  "gloss": {
+    "ja": "水中にすみ、えらで呼吸し、ひれで泳ぐ脊椎動物。",
+    "en": "A cold-blooded animal that lives in water, breathes with gills and swims with fins.",
+    "zh": "生活在水中、用鳃呼吸、靠鳍游动的脊椎动物。",
+    "fr": "Animal vertébré qui vit dans l'eau, respire par des branchies et nage grâce à ses nageoires.",
+    "de": "Ein im Wasser lebendes Wirbeltier, das mit Kiemen atmet und mit Flossen schwimmt.",
+    "es": "Animal vertebrado que vive en el agua, respira por branquias y nada con aletas.",
+    "it": "Animale vertebrato che vive nell'acqua, respira con le branchie e nuota con le pinne.",
+    "pt": "Animal vertebrado que vive na água, respira por brânquias e nada com nadadeiras.",
+    "ru": "Позвоночное животное, которое живёт в воде, дышит жабрами и плавает с помощью плавников.",
+    "ar": "حيوان فقاري يعيش في الماء ويتنفس بالخياشيم ويسبح بالزعانف.",
+    "hi": "पानी में रहने वाला रीढ़दार जीव जो गलफड़ों से साँस लेता है और पंखों से तैरता है।"
+  },
+  "example": {
+    "ja": "池の中を大きな**魚**がゆっくり泳いでいた。",
+    "en": "A big **fish** was swimming slowly in the pond.",
+    "zh": "池塘里有一条大**鱼**在慢慢游动。",
+    "fr": "Un gros **poisson** nageait lentement dans l'étang.",
+    "de": "Im Teich schwamm ein großer **Fisch** langsam hin und her.",
+    "es": "En el estanque nadaba despacio un **pez** de colores.",
+    "it": "Nello stagno nuotava lentamente un grosso **pesce**.",
+    "pt": "Um **peixe** grande nadava devagar no lago.",
+    "ru": "В пруду медленно плыла большая **рыба**.",
+    "ar": "كانت **سمكة** كبيرة تسبح ببطء في البركة.",
+    "hi": "तालाब में एक बड़ी **मछली** धीरे-धीरे तैर रही थी।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "魚",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "fish",
+        "article": null,
+        "gender": "—",
+        "plural": "fish",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:fish#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "鱼",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "poisson",
+        "article": "le",
+        "gender": "m",
+        "plural": "poissons",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:fish#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Fisch",
+        "article": "der",
+        "gender": "m",
+        "plural": "Fische",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:fish#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "pez",
+        "article": "el",
+        "gender": "m",
+        "plural": "peces",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:fish#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "pesce",
+        "article": "il",
+        "gender": "m",
+        "plural": "pesci",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:fish#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "peixe",
+        "article": "o",
+        "gender": "m",
+        "plural": "peixes",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:fish#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "рыба",
+        "article": null,
+        "gender": "f",
+        "plural": "рыбы",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:fish#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "سمكة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "أسماك",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "मछली",
+        "article": null,
+        "gender": "f",
+        "plural": "मछलियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:fish#1"
+      }
+    ]
+  },
+  "source": "fish#1"
+}

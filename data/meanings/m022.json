@@ -1,0 +1,246 @@
+{
+  "id": "m022",
+  "art": "m022.webp",
+  "domain": "object",
+  "broader": {
+    "ja": "遊具",
+    "en": "toy or piece of sports equipment"
+  },
+  "gloss": {
+    "ja": "投げたり蹴ったり打ったりして遊ぶ、丸い道具。",
+    "en": "A round object that is thrown, kicked or hit in games and sports.",
+    "zh": "用来抛、踢或打的圆形玩具或运动器具。",
+    "fr": "Objet rond que l'on lance, frappe ou envoie du pied dans les jeux et les sports.",
+    "de": "Ein runder Gegenstand, den man bei Spielen und Sportarten wirft, tritt oder schlägt.",
+    "es": "Objeto redondo que se lanza, se patea o se golpea en juegos y deportes.",
+    "it": "Oggetto rotondo che si lancia, si calcia o si colpisce nei giochi e negli sport.",
+    "pt": "Objeto redondo que se arremessa, chuta ou rebate em jogos e esportes.",
+    "ru": "Круглый предмет, который бросают, пинают или бьют в играх и спорте.",
+    "ar": "جسم مستدير يُرمى أو يُركل أو يُضرب في الألعاب والرياضات.",
+    "hi": "गोल वस्तु जिसे खेलों में फेंका, लात मारी या मारा जाता है।"
+  },
+  "example": {
+    "ja": "子どもたちは公園で**ボール**を蹴って遊んでいる。",
+    "en": "The dog ran across the yard to fetch the **ball**.",
+    "zh": "孩子们在操场上追着一个**球**跑。",
+    "fr": "L'enfant a lancé la **balle** par-dessus le mur.",
+    "de": "Der **Ball** rollte über die Straße.",
+    "es": "El niño pateó la **pelota** hasta el otro lado del patio.",
+    "it": "I bambini giocano a calcio con un **pallone** nuovo.",
+    "pt": "As crianças brincam de chutar a **bola** na rua.",
+    "ru": "Мальчик бросил **мяч** через забор.",
+    "ar": "ركض الطفل خلف **كرة** تدحرجت إلى الشارع.",
+    "hi": "बच्चे मैदान में **गेंद** से खेल रहे हैं।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "ボール",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "ball",
+        "article": null,
+        "gender": "—",
+        "plural": "balls",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:ball#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "球",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "balle",
+        "article": "la",
+        "gender": "f",
+        "plural": "balles",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:ball#1"
+      },
+      {
+        "word": "ballon",
+        "article": "le",
+        "gender": "m",
+        "plural": "ballons",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Ball",
+        "article": "der",
+        "gender": "m",
+        "plural": "Bälle",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:ball#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "pelota",
+        "article": "la",
+        "gender": "f",
+        "plural": "pelotas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:ball#1"
+      },
+      {
+        "word": "balón",
+        "article": "el",
+        "gender": "m",
+        "plural": "balones",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "palla",
+        "article": "la",
+        "gender": "f",
+        "plural": "palle",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:ball#1"
+      },
+      {
+        "word": "pallone",
+        "article": "il",
+        "gender": "m",
+        "plural": "palloni",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "bola",
+        "article": "a",
+        "gender": "f",
+        "plural": "bolas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:ball#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "мяч",
+        "article": null,
+        "gender": "m",
+        "plural": "мячи",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:ball#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "كرة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "كرات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:ball#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "गेंद",
+        "article": null,
+        "gender": "f",
+        "plural": "गेंदें",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:ball#1"
+      }
+    ]
+  },
+  "source": "ball#1"
+}

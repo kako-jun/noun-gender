@@ -1,0 +1,249 @@
+{
+  "id": "m005",
+  "art": "m005.webp",
+  "domain": "time",
+  "broader": {
+    "ja": "季節",
+    "en": "season"
+  },
+  "gloss": {
+    "ja": "冬のあとに来る、気温が上がって草木が芽吹く季節。",
+    "en": "The season after winter when the weather warms and plants begin to grow.",
+    "zh": "冬季之后、气温回升、草木发芽的季节。",
+    "fr": "Saison qui suit l'hiver, quand il fait plus doux et que les plantes renaissent.",
+    "de": "Die Jahreszeit nach dem Winter, in der es wärmer wird und die Pflanzen austreiben.",
+    "es": "Estación que sigue al invierno, cuando sube la temperatura y las plantas brotan.",
+    "it": "Stagione che segue l'inverno, quando il clima si addolcisce e le piante rifioriscono.",
+    "pt": "Estação que vem depois do inverno, quando o tempo esquenta e as plantas brotam.",
+    "ru": "Время года после зимы, когда теплеет и растения начинают расти.",
+    "ar": "فصل يأتي بعد الشتاء ويصير فيه الجو دافئًا وتنبت فيه النباتات.",
+    "hi": "सर्दी के बाद आने वाला मौसम, जब गर्मी बढ़ती है और पौधों में नई कोंपलें फूटती हैं।"
+  },
+  "example": {
+    "ja": "**春**になると、公園の桜が一斉に咲く。",
+    "en": "The cherry trees bloom every **spring**.",
+    "zh": "**春天**到了，公园里的花都开了。",
+    "fr": "Au **printemps**, les cerisiers sont en fleurs.",
+    "de": "Im **Frühling** kommen die Zugvögel zurück.",
+    "es": "En **primavera** los campos se llenan de flores.",
+    "it": "In **primavera** vado spesso a camminare in collina.",
+    "pt": "Na **primavera**, o jardim fica cheio de flores.",
+    "ru": "Эта **весна** выдалась тёплой и дождливой.",
+    "ar": "تتفتح الأزهار في **ربيع** كل عام.",
+    "hi": "**वसंत** में बाग़ फूलों से भर जाता है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "春",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "spring",
+        "article": null,
+        "gender": "—",
+        "plural": "springs",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:spring#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "春天",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "春季",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "printemps",
+        "article": "le",
+        "gender": "m",
+        "plural": "printemps",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spring#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Frühling",
+        "article": "der",
+        "gender": "m",
+        "plural": "Frühlinge",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Frühjahr",
+        "article": "das",
+        "gender": "n",
+        "plural": "Frühjahre",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "primavera",
+        "article": "la",
+        "gender": "f",
+        "plural": "primaveras",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "primavera",
+        "article": "la",
+        "gender": "f",
+        "plural": "primavere",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spring#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "primavera",
+        "article": "a",
+        "gender": "f",
+        "plural": "primaveras",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spring#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "весна",
+        "article": null,
+        "gender": "f",
+        "plural": "весны",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ربيع",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "वसंत",
+        "article": null,
+        "gender": "m",
+        "plural": "वसंत",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:spring#1"
+      },
+      {
+        "word": "बसंत",
+        "article": null,
+        "gender": "m",
+        "plural": "बसंत",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "spring#1"
+}

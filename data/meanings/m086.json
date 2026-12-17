@@ -1,0 +1,340 @@
+{
+  "id": "m086",
+  "art": "m086.webp",
+  "domain": "object",
+  "broader": {
+    "ja": "乗り物",
+    "en": "vehicle"
+  },
+  "gloss": {
+    "ja": "エンジンやモーターで走り、人を乗せて道路を行く四つの車輪の乗り物。",
+    "en": "A road vehicle with four wheels and a motor that carries a few people.",
+    "zh": "靠发动机或电机驱动、在道路上载人行驶的四轮交通工具。",
+    "fr": "Véhicule à moteur à quatre roues qui transporte quelques personnes sur la route.",
+    "de": "Ein vierrädriges Fahrzeug mit Motor, das auf der Straße einige Personen befördert.",
+    "es": "Vehículo de cuatro ruedas con motor que transporta a unas pocas personas por carretera.",
+    "it": "Veicolo a motore con quattro ruote che trasporta poche persone su strada.",
+    "pt": "Veículo de quatro rodas com motor que transporta algumas pessoas pela estrada.",
+    "ru": "Дорожное транспортное средство с мотором и четырьмя колёсами для перевозки нескольких людей.",
+    "ar": "مركبة بمحرك وأربع عجلات تنقل بضعة أشخاص على الطريق.",
+    "hi": "इंजन से चलने वाला चार पहियों का वाहन जो सड़क पर कुछ लोगों को ले जाता है।"
+  },
+  "example": {
+    "ja": "週末は家族を**自動車**に乗せて海へ出かけた。",
+    "en": "We drove to the coast in my uncle's **car**.",
+    "zh": "我爸爸每天开**汽车**去上班。",
+    "fr": "Nous sommes partis en vacances dans la **voiture** de mes parents.",
+    "de": "Ich fahre jeden Morgen mit dem **Auto** zur Arbeit.",
+    "es": "Aparcó el **coche** delante de la panadería.",
+    "it": "Abbiamo caricato le valigie nella **macchina** e siamo partiti.",
+    "pt": "Meu pai comprou um **carro** novo no mês passado.",
+    "ru": "Эта **машина** принадлежит моему отцу.",
+    "ar": "ركبنا **سيارة** أخي وذهبنا إلى الشاطئ.",
+    "hi": "पिताजी ने पिछले महीने एक नई **गाड़ी** खरीदी।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "自動車",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "car",
+        "article": null,
+        "gender": "—",
+        "plural": "cars",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:car#1"
+      },
+      {
+        "word": "automobile",
+        "article": null,
+        "gender": "—",
+        "plural": "automobiles",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "汽车",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "voiture",
+        "article": "la",
+        "gender": "f",
+        "plural": "voitures",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:car#1"
+      },
+      {
+        "word": "automobile",
+        "article": "l'",
+        "gender": "f",
+        "plural": "automobiles",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Auto",
+        "article": "das",
+        "gender": "n",
+        "plural": "Autos",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:car#1"
+      },
+      {
+        "word": "Wagen",
+        "article": "der",
+        "gender": "m",
+        "plural": "Wagen",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "coche",
+        "article": "el",
+        "gender": "m",
+        "plural": "coches",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:car#1"
+      },
+      {
+        "word": "automóvil",
+        "article": "el",
+        "gender": "m",
+        "plural": "automóviles",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "carro",
+        "article": "el",
+        "gender": "m",
+        "plural": "carros",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "macchina",
+        "article": "la",
+        "gender": "f",
+        "plural": "macchine",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "automobile",
+        "article": "l'",
+        "gender": "f",
+        "plural": "automobili",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:car#1"
+      },
+      {
+        "word": "auto",
+        "article": "l'",
+        "gender": "f",
+        "plural": "auto",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "carro",
+        "article": "o",
+        "gender": "m",
+        "plural": "carros",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:car#1"
+      },
+      {
+        "word": "automóvel",
+        "article": "o",
+        "gender": "m",
+        "plural": "automóveis",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "автомобиль",
+        "article": null,
+        "gender": "m",
+        "plural": "автомобили",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:car#1"
+      },
+      {
+        "word": "машина",
+        "article": null,
+        "gender": "f",
+        "plural": "машины",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "سيارة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "سيارات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:car#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "गाड़ी",
+        "article": null,
+        "gender": "f",
+        "plural": "गाड़ियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "कार",
+        "article": null,
+        "gender": "f",
+        "plural": "कारें",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:car#1"
+      }
+    ]
+  },
+  "source": "car#1"
+}

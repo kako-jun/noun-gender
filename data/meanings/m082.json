@@ -1,0 +1,234 @@
+{
+  "id": "m082",
+  "art": "m082.webp",
+  "domain": "object",
+  "broader": {
+    "ja": "建物の開口部",
+    "en": "opening"
+  },
+  "gloss": {
+    "ja": "壁に作られた、光や空気を通すための開口部。",
+    "en": "An opening in a wall that lets in light and air, usually fitted with glass.",
+    "zh": "墙上用来透光通风的开口，通常装有玻璃。",
+    "fr": "Ouverture dans un mur qui laisse entrer la lumière et l'air, souvent garnie de verre.",
+    "de": "Eine Öffnung in der Wand, durch die Licht und Luft hereinkommen, meist mit Glas.",
+    "es": "Abertura en una pared que deja pasar la luz y el aire, normalmente con cristal.",
+    "it": "Apertura in una parete che lascia entrare luce e aria, di solito con un vetro.",
+    "pt": "Abertura numa parede que deixa entrar luz e ar, geralmente com vidro.",
+    "ru": "Проём в стене, через который проходят свет и воздух, обычно со стеклом.",
+    "ar": "فتحة في الجدار تدخل منها الإضاءة والهواء، وعادة يكون فيها زجاج.",
+    "hi": "दीवार में बना वह खुला हिस्सा जिससे रोशनी और हवा अंदर आती है, आमतौर पर शीशे के साथ।"
+  },
+  "example": {
+    "ja": "朝になったので、**窓**を開けて空気を入れ替えた。",
+    "en": "She opened the **window** to let in some fresh air.",
+    "zh": "他打开**窗户**，让新鲜空气进来。",
+    "fr": "Il a ouvert la **fenêtre** pour aérer la chambre.",
+    "de": "Sie öffnete das **Fenster**, damit frische Luft hereinkam.",
+    "es": "Abrí la **ventana** para que entrara el aire.",
+    "it": "Ho aperto la **finestra** per cambiare l'aria.",
+    "pt": "Abri a **janela** para o ar fresco entrar.",
+    "ru": "Я открыл **окно**, чтобы в комнату попал свежий воздух.",
+    "ar": "فتحتُ **نافذة** الغرفة ليدخل الهواء النقي.",
+    "hi": "मैंने कमरे की **खिड़की** खोल दी ताकि ताज़ी हवा आए।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "窓",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "window",
+        "article": null,
+        "gender": "—",
+        "plural": "windows",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:window#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "窗户",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "窗",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "fenêtre",
+        "article": "la",
+        "gender": "f",
+        "plural": "fenêtres",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:window#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Fenster",
+        "article": "das",
+        "gender": "n",
+        "plural": "Fenster",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:window#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "ventana",
+        "article": "la",
+        "gender": "f",
+        "plural": "ventanas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:window#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "finestra",
+        "article": "la",
+        "gender": "f",
+        "plural": "finestre",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:window#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "janela",
+        "article": "a",
+        "gender": "f",
+        "plural": "janelas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:window#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "окно",
+        "article": null,
+        "gender": "n",
+        "plural": "окна",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:window#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "نافذة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "نوافذ",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:window#1"
+      },
+      {
+        "word": "شباك",
+        "article": "ال",
+        "gender": "m",
+        "plural": "شبابيك",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "खिड़की",
+        "article": null,
+        "gender": "f",
+        "plural": "खिड़कियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:window#1"
+      }
+    ]
+  },
+  "source": "window#1"
+}

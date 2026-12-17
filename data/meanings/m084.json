@@ -1,0 +1,234 @@
+{
+  "id": "m084",
+  "art": "m084.webp",
+  "domain": "object",
+  "broader": {
+    "ja": "計時器",
+    "en": "timekeeping device"
+  },
+  "gloss": {
+    "ja": "壁や机などに置いて、今の時刻を示す道具。",
+    "en": "A device kept on a wall or surface that shows the current time.",
+    "zh": "放在桌上或挂在墙上、用来显示当前时间的器具。",
+    "fr": "Appareil posé ou accroché au mur qui indique l'heure qu'il est.",
+    "de": "Ein Gerät an der Wand oder auf dem Tisch, das die aktuelle Tageszeit anzeigt.",
+    "es": "Aparato que se coloca en la pared o sobre un mueble y marca la hora actual.",
+    "it": "Apparecchio appeso al muro o appoggiato su un mobile che indica l'ora attuale.",
+    "pt": "Aparelho colocado na parede ou sobre um móvel que mostra a hora atual.",
+    "ru": "Прибор на стене или на столе, который показывает текущее время.",
+    "ar": "جهاز يوضع على الجدار أو الطاولة ويُظهر الوقت الحالي.",
+    "hi": "दीवार पर टँगा या मेज़ पर रखा वह उपकरण जो अभी का समय दिखाता है।"
+  },
+  "example": {
+    "ja": "壁の**時計**が七時を指している。",
+    "en": "The **clock** on the kitchen wall stopped at noon.",
+    "zh": "墙上的**钟**已经指向七点了。",
+    "fr": "L'**horloge** de la gare indique huit heures.",
+    "de": "Die **Uhr** an der Wand geht fünf Minuten vor.",
+    "es": "El **reloj** de la sala se quedó sin pilas.",
+    "it": "L'**orologio** della cucina segna le sette.",
+    "pt": "O **relógio** da sala está atrasado dez minutos.",
+    "ru": "Настенные **часы** показывают семь вечера.",
+    "ar": "تشير **ساعة** الحائط إلى السابعة مساءً.",
+    "hi": "दीवार की **घड़ी** में सात बज रहे हैं।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "時計",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "clock",
+        "article": null,
+        "gender": "—",
+        "plural": "clocks",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:clock#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "钟",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "时钟",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "horloge",
+        "article": "l'",
+        "gender": "f",
+        "plural": "horloges",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:clock#1"
+      },
+      {
+        "word": "pendule",
+        "article": "la",
+        "gender": "f",
+        "plural": "pendules",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Uhr",
+        "article": "die",
+        "gender": "f",
+        "plural": "Uhren",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:clock#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "reloj",
+        "article": "el",
+        "gender": "m",
+        "plural": "relojes",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:clock#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "orologio",
+        "article": "l'",
+        "gender": "m",
+        "plural": "orologi",
+        "pluralArticle": "gli",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:clock#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "relógio",
+        "article": "o",
+        "gender": "m",
+        "plural": "relógios",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:clock#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "часы",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:clock#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ساعة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "ساعات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:clock#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "घड़ी",
+        "article": null,
+        "gender": "f",
+        "plural": "घड़ियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:clock#1"
+      }
+    ]
+  },
+  "source": "clock#1"
+}

@@ -1,0 +1,207 @@
+{
+  "id": "m028",
+  "art": "m028.webp",
+  "domain": "object",
+  "broader": {
+    "ja": "道具",
+    "en": "tool"
+  },
+  "gloss": {
+    "ja": "錠に差し込んで回し、扉や箱などを開け閉めするための金属の道具。",
+    "en": "A small metal tool that you put in a lock and turn to open or close it.",
+    "zh": "插进锁里转动，用来开锁或锁上的小金属器具。",
+    "fr": "Petit objet métallique que l'on introduit dans une serrure et que l'on tourne pour l'ouvrir ou la fermer.",
+    "de": "Ein kleiner Gegenstand aus Metall, den man ins Schloss steckt und dreht, um es zu öffnen oder zu schließen.",
+    "es": "Pequeño objeto metálico que se introduce en una cerradura y se gira para abrirla o cerrarla.",
+    "it": "Piccolo oggetto di metallo che si infila nella serratura e si gira per aprirla o chiuderla.",
+    "pt": "Pequeno objeto de metal que se coloca na fechadura e se gira para abri-la ou fechá-la.",
+    "ru": "Небольшой металлический предмет, который вставляют в замок и поворачивают, чтобы открыть или запереть его.",
+    "ar": "أداة معدنية صغيرة تُدخَل في القفل وتُدار لفتحه أو إغلاقه.",
+    "hi": "धातु की छोटी वस्तु जिसे ताले में डालकर घुमाने से वह खुलता या बंद होता है।"
+  },
+  "example": {
+    "ja": "出かけてから**鍵**を持ったか不安になって引き返した。",
+    "en": "I left my **key** on the kitchen table again.",
+    "zh": "我出门时忘了带**钥匙**，只好在门口等家人回来。",
+    "fr": "J'ai perdu ma **clé** et j'ai dû appeler un serrurier.",
+    "de": "Ich finde meinen **Schlüssel** nirgends, obwohl ich ihn eben noch hatte.",
+    "es": "Dejé la **llave** dentro del coche y ahora no puedo abrir la puerta.",
+    "it": "Ho dimenticato la **chiave** di casa e ho dovuto aspettare mia sorella.",
+    "pt": "Esqueci a **chave** em casa e fiquei esperando na porta.",
+    "ru": "Я весь вечер искал **ключ** от квартиры и нашёл его в кармане куртки.",
+    "ar": "أضعتُ **مفتاح** البيت، فاضطررتُ إلى انتظار أخي أمام الباب.",
+    "hi": "मैं घर की **चाबी** मेज़ पर ही भूल आया।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "鍵",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "key",
+        "article": null,
+        "gender": "—",
+        "plural": "keys",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:key#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "钥匙",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "clé",
+        "article": "la",
+        "gender": "f",
+        "plural": "clés",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:key#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Schlüssel",
+        "article": "der",
+        "gender": "m",
+        "plural": "Schlüssel",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:key#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "llave",
+        "article": "la",
+        "gender": "f",
+        "plural": "llaves",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:key#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "chiave",
+        "article": "la",
+        "gender": "f",
+        "plural": "chiavi",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:key#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "chave",
+        "article": "a",
+        "gender": "f",
+        "plural": "chaves",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:key#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "ключ",
+        "article": null,
+        "gender": "m",
+        "plural": "ключи",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:key#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "مفتاح",
+        "article": "ال",
+        "gender": "m",
+        "plural": "مفاتيح",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:key#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "चाबी",
+        "article": null,
+        "gender": "f",
+        "plural": "चाबियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:key#1"
+      }
+    ]
+  },
+  "source": "key#1"
+}

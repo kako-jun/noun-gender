@@ -1,0 +1,207 @@
+{
+  "id": "m092",
+  "art": "m092.webp",
+  "domain": "emotion",
+  "broader": {
+    "ja": "感情",
+    "en": "emotion"
+  },
+  "gloss": {
+    "ja": "うれしくて楽しい気持ちが心にあふれる感情。",
+    "en": "A feeling of great happiness and delight.",
+    "zh": "内心充满高兴和愉快的感情。",
+    "fr": "Sentiment de grand bonheur et de plaisir intense.",
+    "de": "Ein Gefühl von großem Glück und Vergnügen.",
+    "es": "Sentimiento de gran felicidad y placer.",
+    "it": "Sentimento di grande felicità e di piacere intenso.",
+    "pt": "Sentimento de grande felicidade e prazer.",
+    "ru": "Чувство большого счастья и радостного удовольствия.",
+    "ar": "شعور بسعادة كبيرة وسرور عميق.",
+    "hi": "बहुत अधिक सुख और आनंद का भाव।"
+  },
+  "example": {
+    "ja": "合格の知らせを聞いて、**喜び**で胸がいっぱいになった。",
+    "en": "She jumped up and down with **joy** when she heard the news.",
+    "zh": "听到好消息，她心里充满了**喜悦**。",
+    "fr": "Les enfants criaient de **joie** en voyant la neige.",
+    "de": "Sie weinte vor **Freude**, als sie ihn sah.",
+    "es": "Saltó de **alegría** cuando le dieron la noticia.",
+    "it": "Ha pianto di **gioia** quando è nata sua figlia.",
+    "pt": "Ela chorou de **alegria** ao rever os pais.",
+    "ru": "Её переполняла **радость**, когда она увидела сына.",
+    "ar": "غمرني **فرح** كبير عندما رأيت هديتي.",
+    "hi": "बच्चे को उपहार मिला तो उसकी **खुशी** का ठिकाना न रहा।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "喜び",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "joy",
+        "article": null,
+        "gender": "—",
+        "plural": "joys",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:joy#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "喜悦",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "joie",
+        "article": "la",
+        "gender": "f",
+        "plural": "joies",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:joy#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Freude",
+        "article": "die",
+        "gender": "f",
+        "plural": "Freuden",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:joy#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "alegría",
+        "article": "la",
+        "gender": "f",
+        "plural": "alegrías",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:joy#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "gioia",
+        "article": "la",
+        "gender": "f",
+        "plural": "gioie",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:joy#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "alegria",
+        "article": "a",
+        "gender": "f",
+        "plural": "alegrias",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:joy#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "радость",
+        "article": null,
+        "gender": "f",
+        "plural": "радости",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:joy#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "فرح",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أفراح",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:joy#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "खुशी",
+        "article": null,
+        "gender": "f",
+        "plural": "खुशियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "joy#1"
+}

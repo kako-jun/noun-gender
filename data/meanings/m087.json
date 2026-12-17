@@ -1,0 +1,249 @@
+{
+  "id": "m087",
+  "art": "m087.webp",
+  "domain": "object",
+  "broader": {
+    "ja": "食器",
+    "en": "eating utensil"
+  },
+  "gloss": {
+    "ja": "汁物や食べ物をすくって口に運ぶための、柄の先にくぼみのある小さな食器。",
+    "en": "A small eating utensil with a shallow bowl on a handle, used to scoop up soup or soft food.",
+    "zh": "一端有浅凹、用来舀汤或食物送入口中的小餐具。",
+    "fr": "Petit couvert à manche terminé par une partie creuse, qui sert à prendre la soupe ou les aliments mous.",
+    "de": "Ein kleines Essgerät mit einer Mulde am Stiel, mit dem man Suppe oder weiche Speisen zum Mund führt.",
+    "es": "Cubierto pequeño con un mango y una parte hueca que se usa para tomar sopa o comida blanda.",
+    "it": "Posata con un manico e una parte concava, usata per prendere la minestra o i cibi morbidi.",
+    "pt": "Talher pequeno com cabo e uma parte côncava, usado para tomar sopa ou comida mole.",
+    "ru": "Столовый прибор с ручкой и углублением на конце, которым едят суп и другую жидкую или мягкую еду.",
+    "ar": "أداة طعام صغيرة بمقبض وجزء مقعر تُستخدم لتناول الحساء والأطعمة اللينة.",
+    "hi": "डंडी के सिरे पर गड्ढेदार हिस्से वाला छोटा बर्तन, जिससे सूप या नरम खाना उठाकर खाया जाता है।"
+  },
+  "example": {
+    "ja": "赤ちゃんに**スプーン**でおかゆを食べさせた。",
+    "en": "She stirred her tea with a small **spoon**.",
+    "zh": "他用**勺子**舀了一口汤。",
+    "fr": "Il a pris une **cuillère** pour goûter la soupe.",
+    "de": "Er rührt den Tee mit einem kleinen **Löffel** um.",
+    "es": "Me dio una **cuchara** para probar el caldo.",
+    "it": "Il bambino mangia lo yogurt con un **cucchiaio**.",
+    "pt": "Ela mexeu o café com uma **colher** pequena.",
+    "ru": "На столе лежит чистая **ложка**.",
+    "ar": "أكلتُ الشوربة بـ**ملعقة** كبيرة.",
+    "hi": "बच्चा **चम्मच** से दलिया खा रहा है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "スプーン",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "さじ",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "spoon",
+        "article": null,
+        "gender": "—",
+        "plural": "spoons",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:spoon#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "勺子",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "汤匙",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "调羹",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "cuillère",
+        "article": "la",
+        "gender": "f",
+        "plural": "cuillères",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spoon#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Löffel",
+        "article": "der",
+        "gender": "m",
+        "plural": "Löffel",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spoon#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "cuchara",
+        "article": "la",
+        "gender": "f",
+        "plural": "cucharas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spoon#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "cucchiaio",
+        "article": "il",
+        "gender": "m",
+        "plural": "cucchiai",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spoon#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "colher",
+        "article": "a",
+        "gender": "f",
+        "plural": "colheres",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:spoon#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "ложка",
+        "article": null,
+        "gender": "f",
+        "plural": "ложки",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:spoon#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ملعقة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "ملاعق",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:spoon#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "चम्मच",
+        "article": null,
+        "gender": "m",
+        "plural": "चम्मच",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:spoon#1"
+      }
+    ]
+  },
+  "source": "spoon#1"
+}

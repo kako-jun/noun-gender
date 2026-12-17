@@ -1,0 +1,222 @@
+{
+  "id": "m007",
+  "art": "m007.webp",
+  "domain": "nature",
+  "broader": {
+    "ja": "水源",
+    "en": "water source"
+  },
+  "gloss": {
+    "ja": "地面や岩の間から地下水が自然に湧き出ている場所。",
+    "en": "A place where water flows naturally out of the ground or from between rocks.",
+    "zh": "地下水从地面或岩石缝隙中自然涌出的地方。",
+    "fr": "Endroit où l'eau sort naturellement de terre ou d'entre les rochers.",
+    "de": "Eine Stelle, an der Wasser von selbst aus dem Boden oder zwischen Felsen austritt.",
+    "es": "Lugar donde el agua brota de forma natural de la tierra o entre las rocas.",
+    "it": "Luogo in cui l'acqua esce naturalmente dal terreno o tra le rocce.",
+    "pt": "Lugar onde a água brota naturalmente do solo ou entre as rochas.",
+    "ru": "Место, где вода сама выходит из земли или из-под камней.",
+    "ar": "مكان تخرج منه المياه الجوفية بشكل طبيعي من الأرض أو من بين الصخور.",
+    "hi": "वह जगह जहाँ ज़मीन या चट्टानों के बीच से पानी अपने आप निकलता है।"
+  },
+  "example": {
+    "ja": "山道の途中に、冷たい水が湧く**泉**があった。",
+    "en": "We filled our bottles at a **spring** halfway up the mountain.",
+    "zh": "石缝里有一个小小的**泉眼**，水不停地往外冒。",
+    "fr": "Le village s'est installé près d'une **source** d'eau fraîche.",
+    "de": "Am Waldrand gibt es eine **Quelle** mit klarem Wasser.",
+    "es": "Los excursionistas bebieron agua fresca de un **manantial**.",
+    "it": "Abbiamo riempito le borracce a una **sorgente** vicino al sentiero.",
+    "pt": "Enchemos as garrafas numa **nascente** no meio da trilha.",
+    "ru": "В лесу мы нашли **родник** с ледяной водой.",
+    "ar": "شربنا من **ينبوع** صافٍ عند سفح الجبل.",
+    "hi": "पहाड़ की तलहटी में एक **सोता** है, जहाँ से ठंडा पानी निकलता है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "泉",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "spring",
+        "article": null,
+        "gender": "—",
+        "plural": "springs",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:spring#d2"
+      }
+    ],
+    "zh": [
+      {
+        "word": "泉眼",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "source",
+        "article": "la",
+        "gender": "f",
+        "plural": "sources",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Quelle",
+        "article": "die",
+        "gender": "f",
+        "plural": "Quellen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "manantial",
+        "article": "el",
+        "gender": "m",
+        "plural": "manantiales",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "sorgente",
+        "article": "la",
+        "gender": "f",
+        "plural": "sorgenti",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "nascente",
+        "article": "a",
+        "gender": "f",
+        "plural": "nascentes",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "родник",
+        "article": null,
+        "gender": "m",
+        "plural": "родники",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ينبوع",
+        "article": "ال",
+        "gender": "m",
+        "plural": "ينابيع",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "عين",
+        "article": "ال",
+        "gender": "f",
+        "plural": "عيون",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "सोता",
+        "article": null,
+        "gender": "m",
+        "plural": "सोते",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "spring#d2"
+}

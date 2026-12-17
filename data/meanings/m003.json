@@ -1,0 +1,207 @@
+{
+  "id": "m003",
+  "art": "m003.webp",
+  "domain": "animal",
+  "broader": {
+    "ja": "哺乳類",
+    "en": "mammal"
+  },
+  "gloss": {
+    "ja": "夜に活動し、翼で空を飛ぶ小型の哺乳類。",
+    "en": "A small flying mammal that is active at night.",
+    "zh": "夜间活动、能用翅膀飞行的小型哺乳动物。",
+    "fr": "Petit mammifère volant qui sort surtout la nuit.",
+    "de": "Ein kleines Säugetier, das nachts fliegt.",
+    "es": "Pequeño mamífero volador que sale sobre todo de noche.",
+    "it": "Piccolo mammifero volante che esce soprattutto di notte.",
+    "pt": "Pequeno mamífero voador que sai principalmente à noite.",
+    "ru": "Небольшое летающее млекопитающее, активное по ночам.",
+    "ar": "حيوان ثديي صغير يطير ليلًا بجناحيه.",
+    "hi": "छोटा उड़ने वाला स्तनधारी जानवर जो रात में सक्रिय रहता है।"
+  },
+  "example": {
+    "ja": "夕暮れの空を**コウモリ**が飛んでいた。",
+    "en": "A **bat** flew out of the cave at dusk.",
+    "zh": "傍晚，一只**蝙蝠**从山洞里飞了出来。",
+    "fr": "Une **chauve-souris** a traversé le jardin à la tombée de la nuit.",
+    "de": "Abends flog eine **Fledermaus** durch den Garten.",
+    "es": "Un **murciélago** salió de la cueva al anochecer.",
+    "it": "Un **pipistrello** è entrato in casa dalla finestra.",
+    "pt": "Um **morcego** passou voando perto do poste de luz.",
+    "ru": "Ночью над двором пролетела **летучая мышь**.",
+    "ar": "خرج **خفاش** من الكهف عند الغروب.",
+    "hi": "शाम होते ही एक **चमगादड़** गुफा से निकला।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "コウモリ",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "bat",
+        "article": null,
+        "gender": "—",
+        "plural": "bats",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:bat#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "蝙蝠",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "chauve-souris",
+        "article": "la",
+        "gender": "f",
+        "plural": "chauves-souris",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bat#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Fledermaus",
+        "article": "die",
+        "gender": "f",
+        "plural": "Fledermäuse",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bat#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "murciélago",
+        "article": "el",
+        "gender": "m",
+        "plural": "murciélagos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bat#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "pipistrello",
+        "article": "il",
+        "gender": "m",
+        "plural": "pipistrelli",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bat#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "morcego",
+        "article": "o",
+        "gender": "m",
+        "plural": "morcegos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bat#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "летучая мышь",
+        "article": null,
+        "gender": "f",
+        "plural": "летучие мыши",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bat#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "خفاش",
+        "article": "ال",
+        "gender": "m",
+        "plural": "خفافيش",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:bat#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "चमगादड़",
+        "article": null,
+        "gender": "m",
+        "plural": "चमगादड़",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:bat#1"
+      }
+    ]
+  },
+  "source": "bat#1"
+}

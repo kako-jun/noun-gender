@@ -1,0 +1,221 @@
+{
+  "id": "m099",
+  "art": "m099.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "心象",
+    "en": "mental experience"
+  },
+  "gloss": {
+    "ja": "眠っている間に、見たり聞いたりしているように感じる一連の場面や出来事。",
+    "en": "A series of images and events that a person seems to experience while asleep.",
+    "zh": "人在睡眠时感觉自己看到、经历的一连串画面和事件。",
+    "fr": "Suite d'images et d'événements que l'on croit vivre pendant que l'on dort.",
+    "de": "Eine Folge von Bildern und Ereignissen, die man im Schlaf zu erleben glaubt.",
+    "es": "Serie de imágenes y sucesos que una persona cree vivir mientras duerme.",
+    "it": "Serie di immagini e di eventi che si crede di vivere mentre si dorme.",
+    "pt": "Série de imagens e acontecimentos que uma pessoa acredita viver enquanto dorme.",
+    "ru": "Череда образов и событий, которые человек как будто переживает во время сна.",
+    "ar": "سلسلة من الصور والأحداث يشعر الإنسان أنه يعيشها أثناء نومه.",
+    "hi": "नींद के दौरान दिखाई देने वाले दृश्यों और घटनाओं का क्रम।"
+  },
+  "example": {
+    "ja": "昨夜は空を飛ぶ**夢**を見て、目が覚めてもしばらくどきどきしていた。",
+    "en": "I had a strange **dream** last night about a house made of glass.",
+    "zh": "我昨晚做了一个很奇怪的**梦**。",
+    "fr": "Cette nuit, j'ai fait un **rêve** étrange où je volais au-dessus de la mer.",
+    "de": "Heute Nacht hatte ich einen seltsamen **Traum** von einem Haus aus Glas.",
+    "es": "Anoche tuve un **sueño** muy raro y me desperté asustado.",
+    "it": "Stanotte ho fatto un **sogno** strano e mi sono svegliato di colpo.",
+    "pt": "Ontem à noite tive um **sonho** estranho com a minha avó.",
+    "ru": "Прошлой ночью мне приснился странный **сон** про море.",
+    "ar": "رأيتُ البارحة **حلم** غريبًا عن بيت قديم.",
+    "hi": "कल रात मैंने एक अजीब **सपना** देखा।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "夢",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "dream",
+        "article": null,
+        "gender": "—",
+        "plural": "dreams",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:dream#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "梦",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "rêve",
+        "article": "le",
+        "gender": "m",
+        "plural": "rêves",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:dream#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Traum",
+        "article": "der",
+        "gender": "m",
+        "plural": "Träume",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:dream#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "sueño",
+        "article": "el",
+        "gender": "m",
+        "plural": "sueños",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:dream#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "sogno",
+        "article": "il",
+        "gender": "m",
+        "plural": "sogni",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:dream#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "sonho",
+        "article": "o",
+        "gender": "m",
+        "plural": "sonhos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:dream#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "сон",
+        "article": null,
+        "gender": "m",
+        "plural": "сны",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "حلم",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أحلام",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:dream#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "सपना",
+        "article": null,
+        "gender": "m",
+        "plural": "सपने",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:dream#1"
+      },
+      {
+        "word": "ख़्वाब",
+        "article": null,
+        "gender": "m",
+        "plural": "ख़्वाब",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "dream#1"
+}

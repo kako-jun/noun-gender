@@ -1,0 +1,207 @@
+{
+  "id": "m009",
+  "art": "m009.webp",
+  "domain": "tech",
+  "broader": {
+    "ja": "入力装置",
+    "en": "input device"
+  },
+  "gloss": {
+    "ja": "手で動かして画面上の矢印を操作する、パソコンの小型の入力機器。",
+    "en": "A small handheld device that you move to control the pointer on a computer screen.",
+    "zh": "用手移动来控制电脑屏幕上指针的小型输入设备。",
+    "fr": "Petit appareil que l'on déplace à la main pour commander le curseur sur l'écran d'un ordinateur.",
+    "de": "Ein kleines Eingabegerät, das man mit der Hand bewegt, um den Zeiger auf dem Bildschirm zu steuern.",
+    "es": "Pequeño dispositivo de entrada que se mueve con la mano para controlar el puntero en la pantalla de un ordenador.",
+    "it": "Piccolo dispositivo di input che si muove con la mano per controllare il puntatore sullo schermo del computer.",
+    "pt": "Pequeno dispositivo de entrada que se move com a mão para controlar o ponteiro na tela do computador.",
+    "ru": "Небольшое устройство ввода, которое двигают рукой, чтобы управлять указателем на экране компьютера.",
+    "ar": "جهاز إدخال صغير يُحرَّك باليد للتحكم بمؤشر شاشة الحاسوب.",
+    "hi": "कंप्यूटर की स्क्रीन पर पॉइंटर को चलाने के लिए हाथ से हिलाया जाने वाला छोटा इनपुट उपकरण।"
+  },
+  "example": {
+    "ja": "ノートパソコンのタッチパッドより、**マウス**のほうが作業しやすい。",
+    "en": "My **mouse** stopped working, so I changed its batteries.",
+    "zh": "我的**鼠标**没电了，得换电池。",
+    "fr": "Ma **souris** ne répond plus, je dois changer les piles.",
+    "de": "Meine **Maus** hakt, ich muss sie reinigen.",
+    "es": "Se me ha estropeado el **ratón**, así que usaré el teclado.",
+    "it": "Ho collegato un **mouse** senza fili al portatile.",
+    "pt": "Comprei um **mouse** novo porque o antigo parou de funcionar.",
+    "ru": "Курсор не двигается: наверное, **мышь** сломалась.",
+    "ar": "توقفت **فأرة** الحاسوب عن العمل فاشتريت واحدة جديدة.",
+    "hi": "मैंने लैपटॉप में एक वायरलेस **माउस** लगा लिया।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "マウス",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "mouse",
+        "article": null,
+        "gender": "—",
+        "plural": "mice",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:mouse#d1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "鼠标",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "souris",
+        "article": "la",
+        "gender": "f",
+        "plural": "souris",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Maus",
+        "article": "die",
+        "gender": "f",
+        "plural": "Mäuse",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "ratón",
+        "article": "el",
+        "gender": "m",
+        "plural": "ratones",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "mouse",
+        "article": "il",
+        "gender": "m",
+        "plural": "mouse",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "mouse",
+        "article": "o",
+        "gender": "m",
+        "plural": "mouses",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "мышь",
+        "article": null,
+        "gender": "f",
+        "plural": "мыши",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "فأرة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "فأرات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "माउस",
+        "article": null,
+        "gender": "m",
+        "plural": "माउस",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "mouse#d1"
+}

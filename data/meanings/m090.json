@@ -1,0 +1,299 @@
+{
+  "id": "m090",
+  "art": "m090.webp",
+  "domain": "animal",
+  "broader": {
+    "ja": "家畜・ペット",
+    "en": "domestic animal"
+  },
+  "gloss": {
+    "ja": "人に飼われ、ネズミを捕ることでも知られる小型の毛深い動物。",
+    "en": "A small furry animal kept by people as a pet and known for catching mice.",
+    "zh": "被人饲养的小型毛茸茸的动物，也以捕捉老鼠闻名。",
+    "fr": "Petit animal à fourrure que l'on garde chez soi et qui attrape les souris.",
+    "de": "Ein kleines, felliges Tier, das Menschen als Haustier halten und das Mäuse fängt.",
+    "es": "Animal pequeño y peludo que la gente cría en casa y que caza ratones.",
+    "it": "Piccolo animale peloso che le persone tengono in casa e che dà la caccia ai topi.",
+    "pt": "Pequeno animal peludo criado em casa pelas pessoas e conhecido por caçar ratos.",
+    "ru": "Небольшое пушистое домашнее животное, которое ловит мышей.",
+    "ar": "حيوان أليف صغير مكسو بالفرو يربّيه الناس في البيوت ويصطاد الفئران.",
+    "hi": "छोटा रोएँदार पालतू जानवर जो चूहे पकड़ने के लिए भी जाना जाता है।"
+  },
+  "example": {
+    "ja": "うちの**猫**は日なたで昼寝するのが好きだ。",
+    "en": "The **cat** curled up on the sofa and fell asleep.",
+    "zh": "我家的**猫**喜欢趴在窗台上晒太阳。",
+    "fr": "Mon **chat** dort toute la journée sur le canapé.",
+    "de": "Unsere **Katze** schläft am liebsten auf der Heizung.",
+    "es": "Mi **gato** se sube a la mesa cada mañana.",
+    "it": "Il mio **gatto** aspetta la colazione davanti alla porta.",
+    "pt": "O meu **gato** adora dormir no sofá.",
+    "ru": "Наша **кошка** любит греться на подоконнике.",
+    "ar": "تنام **قطة** صغيرة عند باب بيتنا كل مساء.",
+    "hi": "मेरी **बिल्ली** दिन भर खिड़की के पास सोती रहती है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "猫",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "cat",
+        "article": null,
+        "gender": "—",
+        "plural": "cats",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:cat#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "猫",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "chat",
+        "article": "le",
+        "gender": "m",
+        "plural": "chats",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:cat#1"
+      },
+      {
+        "word": "chatte",
+        "article": "la",
+        "gender": "f",
+        "plural": "chattes",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Katze",
+        "article": "die",
+        "gender": "f",
+        "plural": "Katzen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:cat#1"
+      },
+      {
+        "word": "Kater",
+        "article": "der",
+        "gender": "m",
+        "plural": "Kater",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "gato",
+        "article": "el",
+        "gender": "m",
+        "plural": "gatos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:cat#1"
+      },
+      {
+        "word": "gata",
+        "article": "la",
+        "gender": "f",
+        "plural": "gatas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "gatto",
+        "article": "il",
+        "gender": "m",
+        "plural": "gatti",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:cat#1"
+      },
+      {
+        "word": "gatta",
+        "article": "la",
+        "gender": "f",
+        "plural": "gatte",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "gato",
+        "article": "o",
+        "gender": "m",
+        "plural": "gatos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:cat#1"
+      },
+      {
+        "word": "gata",
+        "article": "a",
+        "gender": "f",
+        "plural": "gatas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "кошка",
+        "article": null,
+        "gender": "f",
+        "plural": "кошки",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "кот",
+        "article": null,
+        "gender": "m",
+        "plural": "коты",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:cat#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "قطة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "قطط",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:cat#1"
+      },
+      {
+        "word": "قط",
+        "article": "ال",
+        "gender": "m",
+        "plural": "قطط",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "बिल्ली",
+        "article": null,
+        "gender": "f",
+        "plural": "बिल्लियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:cat#1"
+      }
+    ]
+  },
+  "source": "cat#1"
+}

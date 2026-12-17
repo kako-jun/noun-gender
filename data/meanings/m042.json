@@ -1,0 +1,207 @@
+{
+  "id": "m042",
+  "art": "m042.webp",
+  "domain": "person",
+  "broader": {
+    "ja": "人",
+    "en": "person"
+  },
+  "gloss": {
+    "ja": "大学などの学校で学んでいる人。",
+    "en": "A person who is enrolled at a school or university to learn.",
+    "zh": "在学校或大学里学习的人。",
+    "fr": "Personne inscrite dans une école ou une université pour y apprendre.",
+    "de": "Eine Person, die an einer Universität oder Hochschule studiert.",
+    "es": "Persona que cursa estudios en una escuela o universidad.",
+    "it": "Persona che frequenta una scuola o un'università per imparare.",
+    "pt": "Pessoa que frequenta uma escola ou universidade para aprender.",
+    "ru": "Человек, который учится в вузе или другом учебном заведении.",
+    "ar": "شخص يدرس في مدرسة أو جامعة.",
+    "hi": "वह व्यक्ति जो किसी स्कूल या विश्वविद्यालय में पढ़ाई करता है।"
+  },
+  "example": {
+    "ja": "彼は**学生**で、図書館でよく勉強している。",
+    "en": "The **student** studied in the library until closing time.",
+    "zh": "这个**学生**每天都去图书馆自习。",
+    "fr": "L'**étudiant** révise à la bibliothèque tous les soirs.",
+    "de": "Der **Student** schreibt gerade seine Abschlussarbeit.",
+    "es": "La **estudiante** llegó temprano a la clase de química.",
+    "it": "Lo **studente** ha chiesto un chiarimento al professore.",
+    "pt": "O **estudante** passou a tarde na biblioteca da universidade.",
+    "ru": "Каждый **студент** сдаёт экзамен в конце семестра.",
+    "ar": "ذهب **طالب** إلى المكتبة ليدرس قبل الامتحان.",
+    "hi": "हर **छात्र** को परीक्षा से पहले किताबें पढ़नी होती हैं।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "学生",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "student",
+        "article": null,
+        "gender": "—",
+        "plural": "students",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:student#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "学生",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "étudiant",
+        "article": "l'",
+        "gender": "m",
+        "plural": "étudiants",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Student",
+        "article": "der",
+        "gender": "m",
+        "plural": "Studenten",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "estudiante",
+        "article": "el",
+        "gender": "mf",
+        "plural": "estudiantes",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "studente",
+        "article": "lo",
+        "gender": "m",
+        "plural": "studenti",
+        "pluralArticle": "gli",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "estudante",
+        "article": "o",
+        "gender": "mf",
+        "plural": "estudantes",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "студент",
+        "article": null,
+        "gender": "m",
+        "plural": "студенты",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "طالب",
+        "article": "ال",
+        "gender": "m",
+        "plural": "طلاب",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data-person:student#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "छात्र",
+        "article": null,
+        "gender": "m",
+        "plural": "छात्र",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data-person:student#1"
+      }
+    ]
+  },
+  "source": "student#1"
+}

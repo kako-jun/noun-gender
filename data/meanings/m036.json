@@ -1,0 +1,315 @@
+{
+  "id": "m036",
+  "art": "m036.webp",
+  "domain": "person",
+  "broader": {
+    "ja": "親",
+    "en": "parent"
+  },
+  "gloss": {
+    "ja": "自分を産んだ、または育ててくれた女性の親。",
+    "en": "A woman who has given birth to a child or raised one as her own.",
+    "zh": "生下或抚养自己的女性家长。",
+    "fr": "Femme qui a donné naissance à un enfant ou qui l'élève comme le sien.",
+    "de": "Eine Frau, die ein Kind geboren hat oder es als ihr eigenes aufzieht.",
+    "es": "Mujer que ha dado a luz a un hijo o lo cría como propio.",
+    "it": "Donna che ha messo al mondo un figlio o lo cresce come proprio.",
+    "pt": "Mulher que deu à luz um filho ou que o cria como seu.",
+    "ru": "Женщина, родившая ребёнка или воспитывающая его как своего.",
+    "ar": "المرأة التي أنجبت طفلا أو ربّته كأنه طفلها.",
+    "hi": "वह स्त्री जिसने किसी बच्चे को जन्म दिया हो या उसे अपना मानकर पाला हो।"
+  },
+  "example": {
+    "ja": "**母**は毎朝、私のために弁当を作ってくれた。",
+    "en": "My **mother** always reads to me before bed.",
+    "zh": "我的**母亲**每天早上都给我做早饭。",
+    "fr": "Ma **mère** m'a appris à faire du vélo.",
+    "de": "Meine **Mutter** backt jeden Sonntag einen Kuchen.",
+    "es": "Mi **madre** me llama todos los domingos.",
+    "it": "La mia **madre** lavora in ospedale.",
+    "pt": "A minha **mãe** faz o melhor bolo da cidade.",
+    "ru": "Моя **мать** работает учительницей.",
+    "ar": "ساعدتني **أم** صديقي في الدراسة.",
+    "hi": "मेरी **माँ** हर सुबह जल्दी उठती हैं।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "母",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "お母さん",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "mother",
+        "article": null,
+        "gender": "—",
+        "plural": "mothers",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:mother#1"
+      },
+      {
+        "word": "mom",
+        "article": null,
+        "gender": "—",
+        "plural": "moms",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "母亲",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "妈妈",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "mère",
+        "article": "la",
+        "gender": "f",
+        "plural": "mères",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mother#1"
+      },
+      {
+        "word": "maman",
+        "article": "la",
+        "gender": "f",
+        "plural": "mamans",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Mutter",
+        "article": "die",
+        "gender": "f",
+        "plural": "Mütter",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mother#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "madre",
+        "article": "la",
+        "gender": "f",
+        "plural": "madres",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mother#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "madre",
+        "article": "la",
+        "gender": "f",
+        "plural": "madri",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mother#1"
+      },
+      {
+        "word": "mamma",
+        "article": "la",
+        "gender": "f",
+        "plural": "mamme",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "mãe",
+        "article": "a",
+        "gender": "f",
+        "plural": "mães",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mother#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "мать",
+        "article": null,
+        "gender": "f",
+        "plural": "матери",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mother#1"
+      },
+      {
+        "word": "мама",
+        "article": null,
+        "gender": "f",
+        "plural": "мамы",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "أم",
+        "article": "ال",
+        "gender": "f",
+        "plural": "أمهات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:mother#1"
+      },
+      {
+        "word": "والدة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "والدات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "माँ",
+        "article": null,
+        "gender": "f",
+        "plural": "माएँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "माता",
+        "article": null,
+        "gender": "f",
+        "plural": "माताएँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:mother#1"
+      }
+    ]
+  },
+  "source": "mother#1"
+}

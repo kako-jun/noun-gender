@@ -1,0 +1,264 @@
+{
+  "id": "m072",
+  "art": "m072.webp",
+  "domain": "place",
+  "broader": {
+    "ja": "建物",
+    "en": "building"
+  },
+  "gloss": {
+    "ja": "人が住むための建物。",
+    "en": "A building where people live.",
+    "zh": "供人居住的建筑物。",
+    "fr": "Bâtiment dans lequel des gens habitent.",
+    "de": "Ein Gebäude, in dem Menschen wohnen.",
+    "es": "Edificio construido para que vivan personas.",
+    "it": "Edificio in cui abitano delle persone.",
+    "pt": "Construção onde as pessoas moram.",
+    "ru": "Здание, в котором живут люди.",
+    "ar": "بناء يسكن فيه الناس.",
+    "hi": "वह इमारत जिसमें लोग रहते हैं।"
+  },
+  "example": {
+    "ja": "駅の近くに小さな**家**を買った。",
+    "en": "They bought a small **house** near the station.",
+    "zh": "他们在车站附近买了一套**房子**。",
+    "fr": "Ils ont acheté une petite **maison** près de la gare.",
+    "de": "Sie haben ein kleines **Haus** am Stadtrand gekauft.",
+    "es": "Compraron una **casa** pequeña cerca de la estación.",
+    "it": "Hanno comprato una **casa** piccola vicino alla stazione.",
+    "pt": "Eles compraram uma **casa** pequena perto da estação.",
+    "ru": "Они купили маленький **дом** рядом со станцией.",
+    "ar": "هذا **بيت** صغير قرب المحطة.",
+    "hi": "उन्होंने स्टेशन के पास एक छोटा **मकान** खरीदा।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "家",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "住宅",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "house",
+        "article": null,
+        "gender": "—",
+        "plural": "houses",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:house#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "房子",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "住宅",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "maison",
+        "article": "la",
+        "gender": "f",
+        "plural": "maisons",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:house#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Haus",
+        "article": "das",
+        "gender": "n",
+        "plural": "Häuser",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:house#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "casa",
+        "article": "la",
+        "gender": "f",
+        "plural": "casas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:house#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "casa",
+        "article": "la",
+        "gender": "f",
+        "plural": "case",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:house#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "casa",
+        "article": "a",
+        "gender": "f",
+        "plural": "casas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:house#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "дом",
+        "article": null,
+        "gender": "m",
+        "plural": "дома",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:house#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "بيت",
+        "article": "ال",
+        "gender": "m",
+        "plural": "بيوت",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:house#1"
+      },
+      {
+        "word": "منزل",
+        "article": "ال",
+        "gender": "m",
+        "plural": "منازل",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "मकान",
+        "article": null,
+        "gender": "m",
+        "plural": "मकान",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:house#1"
+      },
+      {
+        "word": "घर",
+        "article": null,
+        "gender": "m",
+        "plural": "घर",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "house#1"
+}

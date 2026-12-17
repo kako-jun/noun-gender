@@ -1,0 +1,207 @@
+{
+  "id": "m012",
+  "art": "m012.webp",
+  "domain": "object",
+  "broader": {
+    "ja": "留め具",
+    "en": "fastener"
+  },
+  "gloss": {
+    "ja": "金づちで打ち込んで物を留める、先の尖った細い金属の棒。",
+    "en": "A thin, pointed metal pin that is hammered in to hold things together.",
+    "zh": "用锤子敲入物体、用来固定东西的细长尖头金属杆。",
+    "fr": "Petite tige métallique pointue qu'on enfonce à coups de marteau pour fixer des pièces.",
+    "de": "Ein dünner, spitzer Metallstift, der mit einem Hammer eingeschlagen wird, um Dinge zu befestigen.",
+    "es": "Varilla metálica fina y puntiaguda que se clava con un martillo para sujetar cosas.",
+    "it": "Sottile asticella metallica appuntita che si conficca col martello per fissare i pezzi.",
+    "pt": "Haste de metal fina e pontiaguda que se crava com um martelo para prender coisas.",
+    "ru": "Тонкий заострённый металлический стержень, который забивают молотком, чтобы скрепить детали.",
+    "ar": "قضيب معدني رفيع مدبب يُدق بالمطرقة لتثبيت الأشياء.",
+    "hi": "पतली नुकीली धातु की छड़ जिसे हथौड़े से ठोककर चीज़ें जोड़ी जाती हैं।"
+  },
+  "example": {
+    "ja": "壁に絵を掛けるために、**釘**を一本打った。",
+    "en": "He hammered a **nail** into the wall to hang the picture.",
+    "zh": "他往墙上敲了一颗**钉子**来挂画。",
+    "fr": "Il a planté un **clou** dans le mur pour accrocher le tableau.",
+    "de": "Er schlug einen **Nagel** in die Wand, um das Bild aufzuhängen.",
+    "es": "Clavó un **clavo** en la pared para colgar el cuadro.",
+    "it": "Ha piantato un **chiodo** nel muro per appendere il quadro.",
+    "pt": "Ele cravou um **prego** na parede para pendurar o quadro.",
+    "ru": "Он забил в стену **гвоздь**, чтобы повесить картину.",
+    "ar": "سقط **مسمار** من الصندوق على الأرض.",
+    "hi": "उसने तस्वीर टाँगने के लिए दीवार में एक **कील** ठोंकी।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "釘",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "nail",
+        "article": null,
+        "gender": "—",
+        "plural": "nails",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:nail#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "钉子",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "clou",
+        "article": "le",
+        "gender": "m",
+        "plural": "clous",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:nail#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Nagel",
+        "article": "der",
+        "gender": "m",
+        "plural": "Nägel",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:nail#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "clavo",
+        "article": "el",
+        "gender": "m",
+        "plural": "clavos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:nail#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "chiodo",
+        "article": "il",
+        "gender": "m",
+        "plural": "chiodi",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:nail#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "prego",
+        "article": "o",
+        "gender": "m",
+        "plural": "pregos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:nail#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "гвоздь",
+        "article": null,
+        "gender": "m",
+        "plural": "гвозди",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:nail#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "مسمار",
+        "article": "ال",
+        "gender": "m",
+        "plural": "مسامير",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:nail#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "कील",
+        "article": null,
+        "gender": "f",
+        "plural": "कीलें",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:nail#1"
+      }
+    ]
+  },
+  "source": "nail#1"
+}

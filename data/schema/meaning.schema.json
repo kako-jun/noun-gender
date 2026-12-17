@@ -1,0 +1,146 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "noun-gender meaning file",
+  "description": "意味中心の新設計（Issue #8）の1意味1ファイル data/meanings/mNNN.json の形。暫定（設計第3版の合意前）。schema で書けない検査（ファイル名と id の一致、id・source の重複、性の許容値の言語別の差、冠詞と性の整合、文字種）は scripts/validate_meanings.py が行う。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "art", "domain", "broader", "gloss", "example", "words", "source"],
+  "properties": {
+    "id": {
+      "description": "言語を持たない意味の ID。m001 から。",
+      "type": "string",
+      "pattern": "^m[0-9]{3}$"
+    },
+    "art": {
+      "description": "挿絵のファイル名（id と同じ名前の webp）。ファイルの有無はこの段階では検査しない。",
+      "type": "string",
+      "pattern": "^m[0-9]{3}\\.webp$"
+    },
+    "domain": {
+      "description": "分野（閉じた一覧）。",
+      "enum": ["body", "person", "food", "nature", "time", "place", "object", "animal", "emotion", "abstract", "culture", "tech", "economy"]
+    },
+    "broader": {
+      "description": "上位概念。後工程で埋めるので null を許す。",
+      "oneOf": [
+        { "type": "null" },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["ja", "en"],
+          "properties": {
+            "ja": { "$ref": "#/$defs/text" },
+            "en": { "$ref": "#/$defs/text" }
+          }
+        }
+      ]
+    },
+    "gloss": {
+      "description": "言語別の定義文。後工程で埋めるので、各言語 null を許す。キーは11言語すべて必須。",
+      "$ref": "#/$defs/perLangTextOrNull"
+    },
+    "example": {
+      "description": "言語別の例文（見出し語を ** で囲む）。後工程で埋めるので、各言語 null を許す。キーは11言語すべて必須。",
+      "$ref": "#/$defs/perLangTextOrNull"
+    },
+    "words": {
+      "description": "言語別の語の配列。キーは11言語すべて必須。語が無い言語は空配列。",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ja", "en", "zh", "fr", "de", "es", "it", "pt", "ru", "ar", "hi"],
+      "properties": {
+        "ja": { "$ref": "#/$defs/words" },
+        "en": { "$ref": "#/$defs/words" },
+        "zh": { "$ref": "#/$defs/words" },
+        "fr": { "$ref": "#/$defs/words" },
+        "de": { "$ref": "#/$defs/words" },
+        "es": { "$ref": "#/$defs/words" },
+        "it": { "$ref": "#/$defs/words" },
+        "pt": { "$ref": "#/$defs/words" },
+        "ru": { "$ref": "#/$defs/words" },
+        "ar": { "$ref": "#/$defs/words" },
+        "hi": { "$ref": "#/$defs/words" }
+      }
+    },
+    "source": {
+      "description": "旧データ（data/words/）の出所＝作業用の英語キー。{slug}#{意味 id}。draft_senses（番号の無い意味）は {slug}#d{1始まりの番号}。画面には出さない。",
+      "type": "string",
+      "pattern": "^[a-z0-9_]+#(?:[0-9]+|d[0-9]+)$"
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\S(?:.*\\S)?$"
+    },
+    "perLangTextOrNull": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["ja", "en", "zh", "fr", "de", "es", "it", "pt", "ru", "ar", "hi"],
+      "properties": {
+        "ja": { "$ref": "#/$defs/textOrNull" },
+        "en": { "$ref": "#/$defs/textOrNull" },
+        "zh": { "$ref": "#/$defs/textOrNull" },
+        "fr": { "$ref": "#/$defs/textOrNull" },
+        "de": { "$ref": "#/$defs/textOrNull" },
+        "es": { "$ref": "#/$defs/textOrNull" },
+        "it": { "$ref": "#/$defs/textOrNull" },
+        "pt": { "$ref": "#/$defs/textOrNull" },
+        "ru": { "$ref": "#/$defs/textOrNull" },
+        "ar": { "$ref": "#/$defs/textOrNull" },
+        "hi": { "$ref": "#/$defs/textOrNull" }
+      }
+    },
+    "textOrNull": {
+      "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/text" }]
+    },
+    "words": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/word" }
+    },
+    "word": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["word", "article", "gender", "plural", "pluralArticle", "tier", "checked", "source"],
+      "properties": {
+        "word": { "$ref": "#/$defs/text" },
+        "article": {
+          "description": "冠詞（無い言語・未記入は null）。",
+          "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/text" }]
+        },
+        "gender": {
+          "description": "m 男性 / f 女性 / n 中性（de・ru のみ）/ mf 通性（国籍・人を表す名詞など）/ — 性なし（ja・en・zh）。言語別の許容値は validate_meanings.py。",
+          "enum": ["m", "f", "n", "mf", "—"]
+        },
+        "plural": {
+          "description": "複数形（未記入は null）。",
+          "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/text" }]
+        },
+        "pluralArticle": {
+          "description": "複数形の冠詞（未記入は null）。",
+          "oneOf": [{ "type": "null" }, { "$ref": "#/$defs/text" }]
+        },
+        "tier": {
+          "description": "意味との近さの3段階。same 同じ意味 / near 近い意味 / related ゆるく関連。数値にしない。",
+          "enum": ["same", "near", "related"]
+        },
+        "checked": {
+          "description": "確認済みか。外部データの一致・2社の判定の一致など、根拠が付いたものだけ true。",
+          "type": "boolean"
+        },
+        "evidence": {
+          "description": "性（性の無い言語は語）が最終値と一致した根拠。kaikki=外部データ（Wiktionary）で取れた性（一次資料で決めた語にも付ける）、claude・codex=外部で取れなかった語の2社の独立判定（外部で取れた hi・ar は codex の確認が付くことがある）。省略可（骨組みの段階では無い）。checked:true にできる条件は validate_meanings.py。",
+          "type": "array",
+          "uniqueItems": true,
+          "items": { "enum": ["kaikki", "claude", "codex"] }
+        },
+        "source": {
+          "description": "この語・性の出所（確かさの根拠）。old-data:{key} 旧データから引いた / old-data-person:{key} 旧データの語で、人を表す名詞なので性を mf にした / llm 初稿を LLM が付けた。",
+          "type": "string",
+          "pattern": "^(?:old-data:[a-z0-9_]+#(?:[0-9]+|d[0-9]+)|old-data-person:[a-z0-9_]+#[0-9]+|llm)$"
+        }
+      }
+    }
+  }
+}

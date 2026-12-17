@@ -1,0 +1,233 @@
+{
+  "id": "m010",
+  "art": "m010.webp",
+  "domain": "animal",
+  "broader": {
+    "ja": "動物の声",
+    "en": "animal sound"
+  },
+  "gloss": {
+    "ja": "犬が口から出す、短く鋭い声。",
+    "en": "The short, sharp sound a dog makes with its voice.",
+    "zh": "狗发出的短促而响亮的叫声。",
+    "fr": "Cri bref et sonore que pousse un chien.",
+    "de": "Der laute Ton, den ein Hund mit seiner Stimme von sich gibt.",
+    "es": "Sonido corto y fuerte que emite un perro.",
+    "it": "Il verso breve e forte che emette un cane.",
+    "pt": "Som curto e forte que o cão emite.",
+    "ru": "Короткий резкий звук, который издаёт собака.",
+    "ar": "الصوت القصير العالي الذي يصدره الكلب.",
+    "hi": "कुत्ते के मुँह से निकलने वाली छोटी और तेज़ आवाज़।"
+  },
+  "example": {
+    "ja": "夜中に隣の犬の**吠え声**で目が覚めた。",
+    "en": "The **bark** of a dog woke me up in the middle of the night.",
+    "zh": "半夜里远处传来一阵**狗叫声**。",
+    "fr": "Un **aboiement** a retenti dans la cour.",
+    "de": "Das **Gebell** des Hundes weckte die ganze Straße.",
+    "es": "Un **ladrido** me despertó a media noche.",
+    "it": "Dal giardino arrivava l'**abbaio** del vicino.",
+    "pt": "O **latido** do cachorro me acordou de madrugada.",
+    "ru": "Среди ночи во дворе раздался громкий **лай**.",
+    "ar": "أيقظني **نباح** الكلب في منتصف الليل.",
+    "hi": "रात में पड़ोस के कुत्ते की **भौंक** से मेरी नींद खुल गई।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "吠え声",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "bark",
+        "article": null,
+        "gender": "—",
+        "plural": "barks",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:bark#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "吠声",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "狗叫声",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "aboiement",
+        "article": "l'",
+        "gender": "m",
+        "plural": "aboiements",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bark#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Gebell",
+        "article": "das",
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "ladrido",
+        "article": "el",
+        "gender": "m",
+        "plural": "ladridos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bark#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "abbaio",
+        "article": "l'",
+        "gender": "m",
+        "plural": "abbai",
+        "pluralArticle": "gli",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bark#1"
+      },
+      {
+        "word": "latrato",
+        "article": "il",
+        "gender": "m",
+        "plural": "latrati",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "latido",
+        "article": "o",
+        "gender": "m",
+        "plural": "latidos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bark#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "лай",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:bark#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "نباح",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:bark#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "भौंक",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:bark#1"
+      }
+    ]
+  },
+  "source": "bark#1"
+}

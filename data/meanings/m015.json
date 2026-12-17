@@ -1,0 +1,206 @@
+{
+  "id": "m015",
+  "art": "m015.webp",
+  "domain": "nature",
+  "broader": {
+    "ja": "木",
+    "en": "tree"
+  },
+  "gloss": {
+    "ja": "幹がまっすぐ伸び、てっぺんに大きな葉が集まってつく、暖かい地域の木。",
+    "en": "A tropical or warm-climate tree with a tall, unbranched trunk and a crown of large leaves at the top.",
+    "zh": "生长在温暖地区、树干笔直、顶端长着大叶片的树。",
+    "fr": "Arbre des régions chaudes, au tronc droit surmonté d'une couronne de grandes feuilles.",
+    "de": "Ein Baum warmer Regionen mit geradem Stamm und einer Krone aus großen Blättern an der Spitze.",
+    "es": "Árbol de zonas cálidas, de tronco recto y con una corona de grandes hojas en la parte alta.",
+    "it": "Albero delle regioni calde con il tronco dritto e un ciuffo di grandi foglie in cima.",
+    "pt": "Árvore de regiões quentes, de tronco reto e com um conjunto de folhas grandes no topo.",
+    "ru": "Дерево тёплых краёв с прямым стволом и пучком больших листьев на вершине.",
+    "ar": "شجرة تنمو في المناطق الدافئة، لها جذع مستقيم وتاج من الأوراق الكبيرة في أعلاها.",
+    "hi": "गर्म इलाकों का पेड़, जिसका तना सीधा होता है और ऊपर बड़े पत्तों का गुच्छा होता है।"
+  },
+  "example": {
+    "ja": "浜辺に**ヤシ**が一本だけ立っていた。",
+    "en": "A single **palm** stood on the beach.",
+    "zh": "海滩上孤零零地立着一棵**棕榈**。",
+    "fr": "Un grand **palmier** donnait de l'ombre à la terrasse.",
+    "de": "Am Strand stand eine hohe **Palme**.",
+    "es": "Una **palmera** daba sombra a la plaza del pueblo.",
+    "it": "Sulla spiaggia c'era una sola **palma**.",
+    "pt": "Uma **palmeira** balançava ao vento na praia.",
+    "ru": "На берегу росла высокая **пальма**.",
+    "ar": "وقفت **نخلة** وحيدة على الشاطئ.",
+    "hi": "समुद्र किनारे एक **ताड़** खड़ा था।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "ヤシ",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "palm",
+        "article": null,
+        "gender": "—",
+        "plural": "palms",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "claude"
+        ],
+        "source": "old-data:palm#d1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "棕榈",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "palmier",
+        "article": "le",
+        "gender": "m",
+        "plural": "palmiers",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Palme",
+        "article": "die",
+        "gender": "f",
+        "plural": "Palmen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "palmera",
+        "article": "la",
+        "gender": "f",
+        "plural": "palmeras",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "palma",
+        "article": "la",
+        "gender": "f",
+        "plural": "palme",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "palmeira",
+        "article": "a",
+        "gender": "f",
+        "plural": "palmeiras",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "пальма",
+        "article": null,
+        "gender": "f",
+        "plural": "пальмы",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "نخلة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "نخلات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "ताड़",
+        "article": null,
+        "gender": "m",
+        "plural": "ताड़",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "palm#d1"
+}
