@@ -588,6 +588,128 @@ try {
     }
     await ctx.close();
   }
+  // ---- ダークテーマ: OS 設定への自動追従・手動トグル（ライト／自動／ダーク）・保存 ng.theme（触るまで書かない）・UI言語/辞書言語と直交 ----
+  {
+    const ctx = await browser.newContext({ viewport: { width: 1280, height: 900 }, locale: 'ja-JP', colorScheme: 'light' });
+    await ctx.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '4321' }));
+    const page = await ctx.newPage(); await page.goto(ENTRY); await page.waitForFunction(() => window.__ng && window.__ng.ready);
+    const th = () => page.evaluate(() => ({ t: document.documentElement.dataset.theme, s: localStorage.getItem('ng.theme'), pr: [...document.querySelectorAll('#themesw button[aria-pressed=true]')].map((b) => b.dataset.t).join(), f: getComputedStyle(document.body).filter }));
+    let st = await th();
+    ok(st.t === 'light' && st.s === null && st.pr === 'auto' && st.f === 'none', `テーマ: 触るまで localStorage に書かず、OS がライトならライト・自動が押下 (${JSON.stringify(st)})`);
+    await page.emulateMedia({ colorScheme: 'dark' }); await page.waitForFunction(() => document.documentElement.dataset.theme === 'dark', null, { timeout: 5000 }).catch(() => {}); st = await th();
+    ok(st.t === 'dark' && st.s === null && st.pr === 'auto', 'テーマ: 自動のまま OS をダークにすると追従する（保存は書かない）');
+    await page.locator('#themesw button[data-t=light]').click(); st = await th();
+    ok(st.t === 'light' && st.s === 'light' && st.pr === 'light', 'テーマ: OS がダークでも「ライト」で上書きでき、ng.theme=light に保存');
+    await page.emulateMedia({ colorScheme: 'light' }); await page.locator('#themesw button[data-t=dark]').click(); st = await th();
+    ok(st.t === 'dark' && st.s === 'dark' && st.pr === 'dark' && st.f !== 'none', 'テーマ: OS がライトでも「ダーク」で上書きでき、ng.theme=dark に保存');
+    await page.reload(); await page.waitForFunction(() => window.__ng && window.__ng.ready); st = await th();
+    ok(st.t === 'dark' && st.pr === 'dark', 'テーマ: 再読み込み後も保存した選択が効く');
+    const early = await (async () => { const p = await ctx.newPage(); await p.addInitScript(() => { document.addEventListener('DOMContentLoaded', () => { window.__early = document.documentElement.dataset.theme; }); }); await p.goto(ENTRY); const v = await p.evaluate(() => window.__early); await p.close(); return v; })();
+    ok(early === 'dark', 'テーマ: 初回描画前（DOMContentLoaded 時点）にすでにダーク（白いちらつきなし）');
+    // 直交: UI言語・辞書言語を変えてもテーマは変わらず、テーマを変えても ng.ui・ng.dict は変わらない
+    const before = await page.evaluate(() => ({ ui: localStorage.getItem('ng.ui'), dict: localStorage.getItem('ng.dict') }));
+    await setUi(page, 'en'); st = await th();
+    ok(st.t === 'dark' && st.s === 'dark', 'テーマ: UI言語を切り替えてもテーマは変わらない');
+    await page.locator('#themesw button[data-t=auto]').click(); st = await th();
+    const after = await page.evaluate(() => ({ ui: localStorage.getItem('ng.ui'), dict: localStorage.getItem('ng.dict') }));
+    ok(st.s === 'auto' && st.t === 'light' && after.ui === 'en' && after.dict === before.dict, 'テーマ: 「自動」に戻すと OS（ライト）に従い、ng.ui・ng.dict には触らない');
+    ok((await page.locator('#themesw button[data-t=dark]').getAttribute('aria-label')) === 'Dark' && (await page.locator('#themesw').getAttribute('aria-label')) === 'Theme', 'テーマ: ボタンに名前（UI言語に追従）');
+    await ctx.close();
+  }
+  // ダーク: 1280/768/375px × ja・en × 5 画面。横はみ出し0・コンソールエラー0・文字コントラスト（反転後の色を計算）・性の色（m 青・f マゼンタ・n 緑）・挿絵が見える・新しい画像を読まない
+  {
+    // filter（invert(1) hue-rotate(180deg) brightness(.93)）を通した後の色を計算する（CSS フィルタ仕様の行列）
+    const FN = () => {
+      const hr = (d) => { const a = d * Math.PI / 180, c = Math.cos(a), s = Math.sin(a); return [[.213 + c * .787 - s * .213, .715 - c * .715 - s * .715, .072 - c * .072 + s * .928], [.213 - c * .213 + s * .143, .715 + c * .285 + s * .140, .072 - c * .072 - s * .283], [.213 - c * .213 - s * .787, .715 - c * .715 + s * .715, .072 + c * .928 + s * .072]]; };
+      const H = hr(180);
+      window.__F = (rgb) => { let x = rgb.map((v) => 1 - v / 255); x = H.map((r) => Math.min(1, Math.max(0, r[0] * x[0] + r[1] * x[1] + r[2] * x[2]))); return x.map((v) => Math.round(v * .93 * 255)); };
+      window.__lum = (v) => { const f = (c) => { c /= 255; return c <= .03928 ? c / 12.92 : ((c + .055) / 1.055) ** 2.4; }; return .2126 * f(v[0]) + .7152 * f(v[1]) + .0722 * f(v[2]); };
+      window.__cr = (a, b) => { let x = window.__lum(a), y = window.__lum(b); if (x < y) [x, y] = [y, x]; return (x + .05) / (y + .05); };
+      window.__rgb = (c) => (c.match(/[\d.]+/g) || []).slice(0, 3).map(Number);
+      window.__hue = (v) => { const [r, g, b] = v.map((x) => x / 255), mx = Math.max(r, g, b), mn = Math.min(r, g, b), d = mx - mn; if (!d) return -1; const h = mx === r ? ((g - b) / d) % 6 : mx === g ? (b - r) / d + 2 : (r - g) / d + 4; return (h * 60 + 360) % 360; };
+    };
+    const BG = [0x1c, 0x18, 0x13]; // html の地（フィルタの外）
+    for (const width of [1280, 768, 375]) {
+      for (const lg of ['ja', 'en']) {
+        const ctx = await browser.newContext({ viewport: { width, height: 900 }, locale: lg === 'ja' ? 'ja-JP' : 'en-US', colorScheme: 'dark' });
+        await ctx.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '4321' }));
+        const page = await ctx.newPage(); const errs = [], imgs = new Set();
+        page.on('console', (m) => { if (m.type() === 'error') errs.push(m.text()); }); page.on('pageerror', (e) => errs.push(String(e)));
+        page.on('request', (r) => { if (r.resourceType() === 'image') imgs.add(new URL(r.url()).pathname); });
+        await page.goto(ENTRY); await page.waitForFunction(() => window.__ng && window.__ng.ready); await page.evaluate(FN); await setUi(page, lg);
+        await page.evaluate(() => { try { localStorage.setItem('ng.fav', JSON.stringify([])); } catch {} });
+        for (const h of ['#/', `#/m/${first.id}`, '#/quiz', '#/about', '#/fav']) {
+          await page.evaluate((h) => { location.hash = h; }, h); await page.waitForTimeout(200);
+          const tag = `dark ${width}px ${lg} ${h}`;
+          const m = await page.evaluate(([BG]) => {
+            const root = document.documentElement, body = document.body;
+            const low = []; let n = 0;
+            for (const e of document.querySelectorAll('body *')) {
+              if (!e.childNodes.length || ![...e.childNodes].some((c) => c.nodeType === 3 && c.textContent.trim())) continue;
+              if (e.closest('script,style,svg,option,.sr,[hidden]')) continue;
+              const cs = getComputedStyle(e), r = e.getBoundingClientRect(); if (r.width < 1 || r.height < 1 || cs.visibility === 'hidden' || cs.display === 'none') continue;
+              if (e.closest('button:disabled,[aria-disabled=true],.chip[aria-pressed=false],[aria-pressed=true],.fb,.g-m,.hit,.playing,.stamp,.tag,.g-n,.g-mf,.g-f,.stat')) continue; // 塗り・枠つき・薄くする部品は別に測る
+              let op = 1; for (let a = e; a; a = a.parentElement) op *= parseFloat(getComputedStyle(a).opacity);
+              if (op < .99) continue;
+              // 「—」(.nm) と未検証の判子と近さの数値は装飾的な記号なので対象外にしない（同じ墨色）。全部 墨色か性の色
+              const fg = window.__F(window.__rgb(cs.color)); n++;
+              const c = window.__cr(fg, BG); if (c < 4.5) low.push(`${e.className || e.tagName}:${(e.textContent || '').trim().slice(0, 8)}:${c.toFixed(2)}`);
+            }
+            const art = document.querySelector('img.pic'); let artOk = null;
+            if (art) artOk = art.complete && art.naturalWidth > 0;
+            return { sw: root.scrollWidth, iw: innerWidth, th: root.dataset.theme, filt: getComputedStyle(body).filter, low, n, artOk, bg: getComputedStyle(root).backgroundColor };
+          }, [BG]);
+          ok(m.th === 'dark' && m.filt !== 'none', `${tag}: ダークが効いている`);
+          if (h === '#/') { const pl = await page.evaluate(() => { const R = (q) => document.querySelector(q).getBoundingClientRect(), g = document.createRange(); g.selectNodeContents(document.querySelector('h1')); const hr = g.getBoundingClientRect(), th = R('#themesw'), ul = R('#uilang'), o = (a, b) => !(a.right <= b.left || b.right <= a.left || a.bottom <= b.top || b.bottom <= a.top); return { left: th.right <= ul.left + 1, gap: R('.vg').right <= th.left - 8 || R('.vg').left >= th.right + 8, o: o(th, hr) || o(th, R('#stats')) || o(th, R('#intro')) || o(th, R('.vg')) }; });
+            ok(pl.left && pl.gap && !pl.o, `${tag}: テーマ切替は言語切替の左隣で、声・タイトル・説明・統計札と重ならない`); }
+          ok(m.sw <= m.iw, `${tag}: 横はみ出し 0 (${m.sw}/${m.iw})`);
+          ok(m.low.length === 0, `${tag}: 文字コントラスト 4.5:1 以上（${m.n} 要素）${m.low.length ? ': ' + m.low.slice(0, 4).join(' | ') : ''}`);
+          if (h.startsWith('#/m/')) ok(m.artOk === true, `${tag}: 挿絵が読み込まれている（既存の art のまま）`);
+        }
+        ok(errs.length === 0, `dark ${width}px ${lg}: コンソールエラー無し${errs.length ? ': ' + errs.slice(0, 2).join(' | ') : ''}`);
+        ok([...imgs].every((u) => !/dark|night/i.test(u)), `dark ${width}px ${lg}: ダーク用の新しい画像を読んでいない`);
+        // 性の札: About の凡例（m f n mf）で、反転後の色・コントラスト・色相
+        await page.evaluate(() => { location.hash = '#/about'; }); await page.waitForTimeout(200);
+        const sx = await page.evaluate(([BG]) => {
+          const out = {}; const PAPER = window.__F(window.__rgb(getComputedStyle(document.documentElement).getPropertyValue('--paper') ? (() => { const d = document.createElement('i'); d.style.color = getComputedStyle(document.documentElement).getPropertyValue('--paper'); document.body.appendChild(d); const c = getComputedStyle(d).color; d.remove(); return c; })() : 'rgb(0,0,0)'));
+          for (const g of ['m', 'f', 'n', 'mf']) {
+            const e = document.querySelector('.legend .badge.g-' + g); if (!e) { out[g] = null; continue; }
+            const cs = getComputedStyle(e), gt = window.__F(window.__rgb(cs.getPropertyValue('--gt').trim().startsWith('#') ? (() => { const d = document.createElement('i'); d.style.color = cs.getPropertyValue('--gt'); document.body.appendChild(d); const c = getComputedStyle(d).color; d.remove(); return c; })() : cs.color));
+            const stops = (cs.getPropertyValue('--gc').match(/#[0-9a-f]{6}/gi) || []).map((hx) => window.__F([1, 3, 5].map((i) => parseInt(hx.slice(i, i + 2), 16))));
+            out[g] = { gt, hue: window.__hue(gt), crText: window.__cr(gt, BG), crFill: stops.length ? Math.min(...stops.map((s) => window.__cr(PAPER, s))) : null };
+          }
+          return out;
+        }, [BG]);
+        const T = `dark ${width}px ${lg}`;
+        ok(sx.m && sx.f && sx.n && sx.mf, `${T}: 性の札 m・f・n・mf が About の凡例にある`);
+        if (sx.m && sx.f && sx.n && sx.mf) {
+          ok(sx.m.crText >= 4.5 && sx.f.crText >= 4.5 && sx.n.crText >= 4.5 && sx.mf.crText >= 4.5, `${T}: 性の色の文字（暗い地に対して）4.5:1 以上 (m ${sx.m.crText.toFixed(1)} f ${sx.f.crText.toFixed(1)} n ${sx.n.crText.toFixed(1)} mf ${sx.mf.crText.toFixed(1)})`);
+          ok(sx.m.crFill >= 4.5, `${T}: m の塗り札: 塗りに対する文字（紙色）が 4.5:1 以上 (${sx.m.crFill.toFixed(1)})`);
+          ok(sx.m.hue >= 190 && sx.m.hue <= 250, `${T}: m は青系 (hue ${Math.round(sx.m.hue)})`);
+          ok(sx.f.hue >= 300 && sx.f.hue <= 345, `${T}: f はマゼンタ系 (hue ${Math.round(sx.f.hue)})`);
+          ok(sx.n.hue >= 100 && sx.n.hue <= 140 && Math.max(...sx.n.gt) - Math.min(...sx.n.gt) >= 50 && sx.n.gt[1] >= 150, `${T}: n は本当の緑（オリーブではない。rgb ${sx.n.gt.join(',')}, hue ${Math.round(sx.n.hue)}）`);
+          ok(Math.max(...sx.mf.gt) - Math.min(...sx.mf.gt) <= 12, `${T}: mf は無彩色 (${sx.mf.gt.join(',')})`);
+        }
+        await ctx.close();
+      }
+    }
+  }
+  // 右上の操作群（テーマ＋UI言語）: 言語が増えても崩れない。テスト内だけで UI言語の札を11個（ダミー名）に差し替え、折り返しても重ならない・はみ出さない・押せる大きさ（設定の PUBLIC_UI_LANGS は2言語のまま）
+  {
+    const NAMES = ['日本語', 'English', 'Deutsch', 'Français', 'Español', 'Italiano', 'Português', 'Русский', 'العربية', 'हिन्दी', '中文'];
+    for (const scheme of ['light', 'dark']) for (const width of [1280, 768, 701, 600, 375]) {
+      const ctx = await browser.newContext({ viewport: { width, height: 800 }, colorScheme: scheme });
+      await ctx.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '4321' }));
+      const page = await ctx.newPage(); await page.goto(ENTRY); await page.waitForFunction(() => window.__ng && window.__ng.ready);
+      await page.evaluate((N) => { const u = document.getElementById('uilang'); u.innerHTML = ''; N.forEach((n, i) => { const x = document.createElement('button'); x.type = 'button'; x.dataset.c = 'x' + i; x.textContent = n; x.className = 'k' + (i % 3); u.appendChild(x); }); }, NAMES);
+      await page.waitForTimeout(300);
+      const r = await page.evaluate(() => { const R = (q) => document.querySelector(q).getBoundingClientRect(), o = (a, b) => !(a.right <= b.left + .5 || b.right <= a.left + .5 || a.bottom <= b.top + .5 || b.bottom <= a.top + .5), g = document.createRange(); g.selectNodeContents(document.querySelector('h1'));
+        const hr = R('.hdr-r'), bt = [...document.querySelectorAll('#themesw button,#uilang button')].map((e) => e.getBoundingClientRect());
+        return { sw: document.documentElement.scrollWidth <= innerWidth, ov: [g.getBoundingClientRect(), R('#stats'), R('#intro'), R('.search'), R('.vg')].some((x) => o(hr, x)), inV: hr.left >= 0 && hr.right <= innerWidth, minH: Math.min(...bt.map((x) => x.height)), minW: Math.min(...bt.map((x) => x.width)) }; });
+      ok(r.sw && !r.ov && r.inV && r.minH >= 28 && r.minW >= 28, `右上に11言語（ダミー）: ${scheme} ${width}px 横はみ出し0・タイトル/統計札/説明/検索バー/声と重ならない・札 28px 以上 ${JSON.stringify(r)}`);
+      await ctx.close();
+    }
+  }
   // サイトアイコン: 全部 200・画像で返り、index.html に旧「NG」の data URI が残っていない
   {
     const html = await (await fetch(base)).text();

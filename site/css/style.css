@@ -33,11 +33,22 @@ button:focus-visible{outline:0;filter:drop-shadow(0 0 .6px var(--ink)) drop-shad
 #back{--ny:3px;gap:5px;grid-auto-flow:column;padding:var(--ny,0px) 11px var(--nb,0px) 9px}
 button:disabled{opacity:.4;cursor:default;filter:none}
 header{position:relative}
-.uilang{position:absolute;top:10px;inset-inline-end:12px;display:flex;gap:0;align-items:center;font-size:.85rem;line-height:20px}
+/* 右上: テーマ（3択・固定の幅）と UI言語（公開言語の数だけ。幅は決め打ちしない）を1つの容器に。右寄せの flex-wrap で、言語が増えて入りきらなければ言語群が下の段へ折り返す。
+   折り返して伸びた分は app.js の fitHeader が --hpt（ヘッダーの上の余白）に反映してタイトル・統計札を押し下げる（2言語の今は 1 段で、従来と同じ配置） */
+.hdr-r{position:absolute;top:10px;inset-inline-end:12px;max-width:calc(100% - 126px);display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px 8px;align-items:center}
+.uilang,.thm{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0;align-items:center;font-size:.85rem;line-height:20px}
+.uilang{row-gap:6px}
+header{padding-top:var(--hpt,14px)}
+/* 701px 以上はタイトルが中央に来るので、右上の容器はタイトルの右端（中央＋約 112px）より右の領域に収める。それより下の幅では操作群が1行目、タイトルが2行目（h1 の margin-top:30px） */
+@media (min-width:701px){.hdr-r{max-width:calc(50% - 112px)}}
+.thm button{height:28px;padding:0 6px;--ny:0px}
+.thm button+button{margin-inline-start:-3px}
+.thm button[aria-pressed=true]{background:var(--solid);color:var(--paper);text-shadow:none}
+.thm svg{display:block;width:16px;height:16px}.thm .s{filter:url(#ink-rough)}
 .uilang button[data-c]{height:28px;font-size:.8rem;--ny:0px}
 .uilang button+button{margin-inline-start:-3px}
 .uilang select{font:inherit;font-size:.8rem;height:28px;color:var(--ink);background:var(--paper);border:3px solid transparent;border-image:url(../assets/ink-btn-0.webp) 6/3px/0 repeat;border-radius:0;padding:0 6px}
-@media (max-width:560px){header h1{margin-top:30px}}
+@media (max-width:700px){header h1{margin-top:30px}}
 .uilang button[aria-pressed="true"]{background:var(--solid);color:var(--paper);text-shadow:none}
 .status{margin:12px 0 4px;line-height:22px;font-size:.9rem}
 main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
@@ -425,3 +436,19 @@ html:is(:lang(ja),:lang(zh)) .qz-ch .g-n{top:-2px}
  html:is(:lang(ja),:lang(zh)) .qz-line .il{--ily:2px}
 }
 @media (min-width:760px){html:lang(ja) #favlist .star{top:-2px}}
+
+/* ---- ダークテーマ（html[data-theme=dark]。切替は app.js の setTheme、初回描画前は index.html の head のインライン）----
+   新しい画像は作らない。紙と墨の2色だけで組んである（墨のラスタ枠・粒・紙の質感はすべて単色の墨＋アルファ）ので、body ごと色を反転して使う:
+   filter: invert(1) hue-rotate(180deg) brightness(.93)。墨 #231a10 は #dbd3c9（暖かい白）、紙は暗い地に、挿絵（白地を紙に multiply）は screen になって線が明るくなる。
+   反転後の色は F(c) = brightness(.93)·hue-rotate(180)·invert(c)。色の付く部分は、反転後に狙った色になる逆像 F⁻¹(狙い) をここに書く（範囲外は 0/255 に丸めた値。丸め後の実測も併記）:
+   紙の地 #1c1813 ← #e8e4df ／ 性 m #6aaeed ← #1059a0 ／ f #ed7ab8 ← #bb3c7f ／ n #66c466（緑）← #006600 ／ mf #a8aeb0 ← #404648 ／ 近さ 同じ #7aa0e8・近い #ed826a・ゆるい #68bf9f
+   html の背景は filter の外（反転済みの #1c1813 をそのまま）。紙の質感は body の背景（反転される側）に、逆像の紙色を 85% 重ねて凹凸を弱めて敷く。 */
+html[data-theme=dark]{color-scheme:dark;background:#1c1813;--paper:#e8e4df;--sp-same:#3564bf;--sp-near:#cd4d31;--sp-far:#006945}
+html[data-theme=dark] body{filter:invert(1) hue-rotate(180deg) brightness(.93);min-height:100vh;min-height:100dvh;background-color:var(--paper);background-image:url("../assets/paper-grain.webp"),linear-gradient(rgba(232,228,223,.85),rgba(232,228,223,.85)),url("../assets/paper.webp");background-size:512px 512px,auto,2048px 2048px;background-repeat:repeat;background-blend-mode:soft-light,normal,normal}
+/* 全面の粒（ink-grain は紙色 #e6d9b4 の点）は、反転後に地と同じ色になるよう、逆像の紙色 #e6e4df へ彩度を落とす（粒が地から浮かないように） */
+html[data-theme=dark] body::after{filter:saturate(.14) brightness(1.05)}
+html[data-theme=dark] .g-m{--gc:linear-gradient(135deg,#1059a0,#005d58);--gt:#1059a0}
+html[data-theme=dark] .g-f{--gc:linear-gradient(135deg,#bb3c7f,#c7463d);--gt:#bb3c7f}
+html[data-theme=dark] .g-n{--gc:linear-gradient(135deg,#006600,#005b00);--gt:#006600}
+html[data-theme=dark] .g-mf{--gc:#404648;--gt:#404648}
+html[data-theme=dark] option{background:#1c1813;color:#dbd3c9}

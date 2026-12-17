@@ -116,6 +116,7 @@ function applyStatic() {
   const vg = document.querySelector('.vg');
   if (vg) { vg.querySelector('.vgl').textContent = t('voice'); const f = vg.querySelector('[data-g=f]'), m = vg.querySelector('[data-g=m]'); f.textContent = t('voiceF'); f.title = t('voiceFTitle'); m.textContent = t('voiceM'); m.title = t('voiceMTitle'); }
   if ($('dictchips').children.length) applyDictBar();
+  if ($('themesw').children.length) applyTheme();
   renderLegend(); renderStats(); renderVisits(); renderBuild(); syncFavUi();
 }
 
@@ -539,6 +540,34 @@ function setUiLang(c, persist) {
   applyStatic(); render();
 }
 
+// ---- テーマ（ライト・自動・ダーク）: 保存キー ng.theme（'light'|'auto'|'dark'）。触るまで何も書かない。UI言語・辞書言語とは別物。
+// 実際の切替は html[data-theme=light|dark]（index.html の head のインラインで初回描画前に付け、ここで以後を引き継ぐ）。自動は OS の prefers-color-scheme に追従 ----
+const THEMES = ['light', 'auto', 'dark'];
+const ICON_THEME = {
+  light: '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><circle cx="10" cy="10" r="3.4"/><path class="s" d="M10 2.2v2M10 15.8v2M2.2 10h2M15.8 10h2M4.5 4.5l1.4 1.4M14.1 14.1l1.4 1.4M4.5 15.5l1.4-1.4M14.1 5.9l1.4-1.4"/></svg>',
+  auto: '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><circle class="s" cx="10" cy="10" r="6.6"/><path d="M10 3.4a6.6 6.6 0 0 1 0 13.2z" fill="currentColor" stroke="none"/></svg>',
+  dark: '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path class="s" d="M16.2 12.3A6.8 6.8 0 0 1 7.7 3.8a6.8 6.8 0 1 0 8.5 8.5z"/></svg>',
+};
+const themeMQ = SAFE(() => matchMedia('(prefers-color-scheme: dark)'));
+let themePref = 'auto';
+function loadTheme() { const s = SAFE(() => localStorage.getItem('ng.theme')); themePref = THEMES.includes(s) ? s : 'auto'; }
+function applyTheme() {
+  const dark = themePref === 'dark' || (themePref === 'auto' && !!(themeMQ && themeMQ.matches));
+  document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  document.querySelectorAll('#themesw button[data-t]').forEach((b) => { b.setAttribute('aria-pressed', b.dataset.t === themePref); const n = t('theme' + b.dataset.t[0].toUpperCase() + b.dataset.t.slice(1)); b.title = n; b.setAttribute('aria-label', n); });
+  $('themesw').setAttribute('aria-label', t('themeLbl'));
+}
+function setTheme(p) { themePref = p; SAFE(() => localStorage.setItem('ng.theme', p)); applyTheme(); }
+function buildTheme() {
+  const box = $('themesw');
+  THEMES.forEach((p, i) => {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.t = p; b.className = 'k' + i; b.innerHTML = ICON_THEME[p];
+    b.onclick = () => setTheme(p);
+    box.appendChild(b);
+  });
+  if (themeMQ) { const f = () => { if (themePref === 'auto') applyTheme(); }; if (themeMQ.addEventListener) themeMQ.addEventListener('change', f); else if (themeMQ.addListener) themeMQ.addListener(f); }
+}
+
 // ---- 右上の言語切替: 2言語ならセグメント（1タップ）、3言語以上はプルダウン ----
 function buildUiLang() {
   const box = $('uilang');
@@ -558,11 +587,25 @@ function buildUiLang() {
   }
 }
 
+// 右上の操作群（.hdr-r）が折り返して2段以上になったら、その分だけヘッダーの上の余白を足してタイトル・統計札と重ならないようにする（1 段のうちは従来の配置のまま）
+function fitHeader() {
+  const hr = document.querySelector('.hdr-r'), hd = document.querySelector('header'); if (!hr || !hd) return;
+  const h = hr.getBoundingClientRect().height, narrow = matchMedia('(max-width:700px)').matches;
+  hd.style.removeProperty('--hpt');
+  if (h > 34) hd.style.setProperty('--hpt', Math.round(10 + h + 8 - (narrow ? 30 : 0)) + 'px');
+}
+function watchHeader() {
+  const hr = document.querySelector('.hdr-r'); if (!hr) return;
+  if (window.ResizeObserver) new ResizeObserver(fitHeader).observe(hr); else addEventListener('resize', fitHeader);
+  addEventListener('resize', fitHeader); fitHeader();
+}
+
 // ---- 起動 ----
 function initChrome() {
   loadFavs();
   uiLang = detectUiLang(); t = makeT(uiLang);
   buildUiLang();
+  loadTheme(); buildTheme(); applyTheme(); watchHeader();
   const r = document.createElement('button'); r.id = 'rnd'; r.type = 'button'; r.className = 'rnd k1'; r.innerHTML = ICON_DICE + '<span class="rl"></span>'; $('q').closest('.search').appendChild(r);
   r.onclick = () => {
     if (!M.length) return;
