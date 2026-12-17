@@ -34,6 +34,8 @@ try {
   for (const width of [1280, 375]) {
     console.log(`--- width ${width}`);
     const ctx = await browser.newContext({ viewport: { width, height: 900 }, locale: 'ja-JP' });
+    // 本番のカウンターを叩かない: nostalgic の API は全部スタブ（累計を増やさない）
+    let visitHits = 0; await ctx.route(/api\.nostalgic\.llll-ll\.com/, (r) => { visitHits++; r.fulfill({ status: 200, contentType: 'text/plain', body: '4321' }); });
     const page = await ctx.newPage();
     const errors = [];
     page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
@@ -149,15 +151,81 @@ try {
           const w = (e) => Math.round(e.getBoundingClientRect().width * 10) / 10 + '/' + Math.round(e.parentNode.getBoundingClientRect().width);
           out.push([`bar ${k}`, w(li) + ' ' + sty(li, ['backgroundColor', 'height']), w(ri) + ' ' + sty(ri, ['backgroundColor', 'height'])]);
         }
-        for (const g of ['m', 'f', 'n']) {
+        for (const g of ['m', 'f', 'n', 'mf', 'x']) {
           const li = document.querySelector(`.legend .badge.g-${g}`), ri = document.querySelector(`#list .badge.g-${g}`);
-          if (li && ri) out.push([`badge ${g}`, sty(li, ['color', 'backgroundColor', 'fontSize', 'width', 'height']), sty(ri, ['color', 'backgroundColor', 'fontSize', 'width', 'height'])]);
+          const ps = ['color', 'backgroundColor', 'backgroundImage', 'fontSize', 'width', 'height'];
+          const pb = (e) => getComputedStyle(e, '::before').backgroundImage + '|' + getComputedStyle(e, '::before').content; // n・mf の罫の色（型抜きの ::before）
+          if (li && ri) out.push([`badge ${g}（色つき）`, sty(li, ps) + '|' + pb(li), sty(ri, ps) + '|' + pb(ri)]);
+          else if (li && !ri && !['x', 'mf'].includes(g)) out.push([`badge ${g}`, 0, 0, '語の行に無い']);
         }
         const lu = document.querySelector('.legend .unv'), ru = document.querySelector('#list .unv');
         if (lu && ru) out.push(['stamp', sty(lu, ['color', 'fontSize', 'transform', 'borderImageSource']), sty(ru, ['color', 'fontSize', 'transform', 'borderImageSource'])]);
         return out;
       });
       for (const [name, a, b, miss] of r) ok(!miss && a === b, `凡例の${name}が語の行と一致 (${a} / ${b})`);
+    }
+
+    // ヘッダーの統計の札: 数は meanings.json から数えた値と一致し、UI言語で切り替わる
+    {
+      await page.goto(ENTRY + '#/'); await ready(); await setUi(page, 'ja');
+      const words = data.meanings.reduce((a, m) => a + Object.values(m.words).reduce((b, ws) => b + ws.length, 0), 0);
+      const txt = await page.evaluate(() => ['st-m', 'st-w', 'st-l'].map((i) => document.getElementById(i).textContent));
+      ok(txt[0] === `意味 ${data.meanings.length}` && txt[1] === '語 ' + words.toLocaleString('ja-JP'), `統計の札が実数と一致 (${txt.join(' / ')})`);
+      await setUi(page, 'en'); const en = await page.evaluate(() => document.getElementById('st-m').textContent);
+      ok(en === `${data.meanings.length} meanings`, `統計の札が UI 言語で切り替わる (${en})`);
+      await setUi(page, 'ja');
+    }
+
+    // フッター: 左=訪問カウンター（取得できたときだけ）、右=ビルド版。取得できなくても版は右に固定。本番の API は叩かない（スタブ）
+    {
+      await page.goto(ENTRY + '#/'); await ready(); await page.waitForTimeout(300);
+      const f = await page.evaluate(() => { const c = document.getElementById('visit-counter'), v = document.querySelector('.build-version'), foot = document.querySelector('.site-foot'); return { cd: getComputedStyle(c).display, ct: c.textContent, vr: v.getBoundingClientRect().right, fr: foot.getBoundingClientRect().right - parseFloat(getComputedStyle(foot).paddingRight), cl: c.getBoundingClientRect().left, vl: v.getBoundingClientRect().left, vt: v.textContent }; });
+      ok(f.cd !== 'none' && /4,?321/.test(f.ct) && f.cl < f.vl, `カウンターが左に出る（${f.ct}）`);
+      ok(/^[0-9a-f]{7,}\+? · \d{4}-\d\d-\d\d \d\d:\d\d UTC$/.test(f.vt) && Math.abs(f.vr - f.fr) < 1, `ビルド版（${f.vt}）が右端`);
+      const c2 = await browser.newContext({ viewport: { width, height: 900 }, locale: 'ja-JP' }); await c2.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.abort());
+      const p2f = await c2.newPage(); await p2f.goto(ENTRY + '#/'); await p2f.waitForFunction(() => window.__ng && window.__ng.ready); await p2f.waitForTimeout(300);
+      const g = await p2f.evaluate(() => { const c = document.getElementById('visit-counter'), v = document.querySelector('.build-version'), foot = document.querySelector('.site-foot'); return { cd: getComputedStyle(c).display, vr: v.getBoundingClientRect().right, fr: foot.getBoundingClientRect().right - parseFloat(getComputedStyle(foot).paddingRight) }; });
+      ok(g.cd === 'none' && Math.abs(g.vr - g.fr) < 1, `カウンターが取れないと何も出さず、版は右に固定 (display ${g.cd}, 右端差 ${(g.vr - g.fr).toFixed(1)}px)`);
+      await c2.close();
+      ok(visitHits >= 1, `カウンターの API はスタブに向いた（${visitHits} 回。本番は叩いていない）`);
+    }
+
+    // 声の性別トグル: 左上（右上の UI 言語切替と重ならない）、押すと切り替わり、UI 言語を変えても保たれる。音声が使えない環境では出ない
+    {
+      await page.goto(ENTRY + '#/'); await ready(); await setUi(page, 'ja');
+      const tts = await page.evaluate(() => !!window.speechSynthesis && typeof SpeechSynthesisUtterance !== 'undefined');
+      const vis = await page.evaluate(() => getComputedStyle(document.querySelector('.vg')).display !== 'none');
+      ok(vis === tts, `声のトグルは音声が使えるときだけ出る (tts ${tts}, 表示 ${vis})`);
+      if (tts) {
+        const pos = await page.evaluate(() => { const v = document.querySelector('header .vg').getBoundingClientRect(), u = document.getElementById('uilang').getBoundingClientRect(); return { vl: v.left, vr: v.right, vt: v.top, ul: u.left, ut: u.top }; });
+        ok(pos.vl < 20 && pos.vt < 20 && pos.vr < pos.ul && Math.abs(pos.vt - pos.ut) < 3, `声のトグルが左上で UI 言語の切替と重ならない (left ${pos.vl.toFixed(0)}, top ${pos.vt.toFixed(0)}, 右端 ${pos.vr.toFixed(0)} < ${pos.ul.toFixed(0)})`);
+        await page.locator('.vg button[data-g=m]').click();
+        await setUi(page, 'en'); await page.goto(ENTRY + '#/m/m001'); await ready();
+        const st = await page.evaluate(() => ['f', 'm'].map((g) => document.querySelector(`.vg button[data-g=${g}]`).getAttribute('aria-pressed')).join());
+        ok(st === 'false,true', `男声に切り替わり、UI 言語を変えても保たれる (${st})`);
+        await page.locator('.vg button[data-g=f]').click(); await setUi(page, 'ja');
+      }
+    }
+
+    // 検索の「一致」の添え書き: 表示中の辞書言語で一致したら出さない（語の行の反転で足りる）。非表示の言語の語・定義に一致したときだけ言語名つきで出す
+    {
+      const m1 = data.meanings.find((m) => m.id === 'm001'), itw = ((m1 && m1.words.it) || [])[0], itg = m1 && m1.gloss && m1.gloss.it;
+      if (itw && itg) {
+        await page.goto(ENTRY + '#/'); await ready(); await setUi(page, 'ja');
+        await page.evaluate(() => localStorage.removeItem('ng.dict'));
+        await page.goto(ENTRY + '#/q/' + encodeURIComponent(itw.word)); await page.reload(); await ready(); await page.waitForTimeout(250);
+        const vis = await page.locator('article[data-id=m001] .matched').count();
+        ok(vis === 0, `辞書言語に出ている語で一致したら添え書きを出さない (${vis})`);
+        await page.evaluate(() => localStorage.setItem('ng.dict', JSON.stringify(['ja', 'en'])));
+        await page.reload(); await ready(); await page.waitForTimeout(250);
+        const hid = await page.locator('article[data-id=m001] .matched').allTextContents();
+        ok(hid.length === 1 && hid[0].includes('イタリア語') && hid[0].includes(itw.word) && !/\bit\b/.test(hid[0]), `非表示の言語の語に一致 → 言語名つきで出る (${hid.join('|')})`);
+        const gw = itg.split(/[ ,.]/).filter((x) => x.length >= 6)[0];
+        await page.goto(ENTRY + '#/q/' + encodeURIComponent(gw)); await page.reload(); await ready(); await page.waitForTimeout(250);
+        const gt = await page.locator('article[data-id=m001] .matched').allTextContents();
+        ok(gt.length === 1 && gt[0].includes('定義に一致'), `定義に一致 → 「定義に一致」(${gt.join('|')})`);
+        await page.evaluate(() => localStorage.removeItem('ng.dict')); await page.goto(ENTRY + '#/'); await page.reload(); await ready();
+      }
     }
 
     // UI言語と辞書言語は独立: 辞書言語の選択だけが語の行に出る

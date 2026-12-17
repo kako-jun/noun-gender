@@ -83,7 +83,7 @@ function applyStatic() {
   const vg = document.querySelector('.vg');
   if (vg) { vg.querySelector('.vgl').textContent = t('voice'); const f = vg.querySelector('[data-g=f]'), m = vg.querySelector('[data-g=m]'); f.textContent = t('voiceF'); f.title = t('voiceFTitle'); m.textContent = t('voiceM'); m.title = t('voiceMTitle'); }
   if ($('dictchips').children.length) applyDictBar();
-  renderLegend();
+  renderLegend(); renderStats(); renderVisits();
 }
 
 // ---- 音声（Web Speech API）・コピー ----
@@ -224,9 +224,10 @@ function cardHtml(r) {
   const m = M[r.mi], hits = r.hits || [];
   const gl = pick(m.gloss), ex = pick(m.example), hy = pick(m.broader);
   const dp = pick(DOMAIN[m.domain]), dom = dp ? dp.t : m.domain;
-  const matchedBits = [...new Set(hits.map((h) => `${h.c} ${m.words[h.c][h.i][h.kind === 'plural' ? 'plural' : 'word']}${h.kind === 'plural' ? ' ' + t('matchedPlural') : ''}${dictLangs.has(h.c) ? '' : ' (' + t('matchedOther') + ')'}`))];
-  (r.gl || []).forEach((c) => matchedBits.push(`${c} ${t('matchedGloss')}`));
-  const matched = matchedBits.length ? `<div class="matched">${esc(t('matched'))} ${matchedBits.map(esc).join(' ・ ')}</div>` : '';
+  // 一致の添え書きは「語の行の強調で見えない一致」だけ: 辞書言語に出していない言語の語、定義の文。表示中の語・複数形は行の反転で足りるので出さない
+  const matchedBits = [...new Set(hits.filter((h) => !dictLangs.has(h.c)).map((h) => t('matchedWord', { lang: langName(h.c), w: m.words[h.c][h.i][h.kind === 'plural' ? 'plural' : 'word'] })))];
+  if ((r.gl || []).length) matchedBits.push(t('matchedGlossLine'));
+  const matched = matchedBits.length ? `<div class="matched">${matchedBits.map(esc).join(' ・ ')}</div>` : '';
   const order = dictList();
   const n = parseInt(m.id.slice(1), 10) || 0;
   return `<article class="card v${n % 3}" data-id="${m.id}">
@@ -295,7 +296,7 @@ function render() {
     document.title = `${route.q} - ${BRAND}`;
   } else {
     total = M.length; rows = M.slice(0, shown).map((_, mi) => ({ mi, hits: [], gl: [] }));
-    $('status').textContent = t('statusHome', { n: total });
+    $('status').textContent = '';
     em.textContent = '';
     document.title = BRAND;
   }
@@ -353,7 +354,7 @@ function initChrome() {
   const g = document.createElement('span'); g.className = 'vg'; g.hidden = !TTS;
   g.innerHTML = '<span class="vgl"></span><button type="button" data-g="f" aria-pressed="true"></button><button type="button" data-g="m" aria-pressed="false"></button>';
   g.addEventListener('click', (e) => { const b = e.target.closest('button[data-g]'); if (!b) return; vgender = b.dataset.g; g.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.g === vgender)); });
-  $('settings').appendChild(g);
+  document.querySelector('header').appendChild(g);
   applyStatic();
   depth = (history.state && history.state.d) || 0;
 }
@@ -384,6 +385,25 @@ document.addEventListener('keydown', (e) => {
   else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'meaning') nav('#/'); }
 });
 
+// ヘッダーの統計の札（数は meanings.json から実行時に数える。読み込み前は「…」で幅を固定してある）
+const fmt = (n) => n.toLocaleString(BCP47[uiLang] || uiLang);
+function renderStats() {
+  const v = D ? { m: M.length, w: M.reduce((a, m) => a + Object.values(m.words).reduce((b, ws) => b + ws.length, 0), 0), l: LC.filter((c) => M.some((m) => (m.words[c] || []).length)).length } : null;
+  for (const [id, key, k] of [['st-m', 'statM', 'm'], ['st-w', 'statW', 'w'], ['st-l', 'statL', 'l']]) { const e = $(id); if (e) e.textContent = t(key, { n: v ? fmt(v[k]) : '…' }); }
+}
+// 訪問カウンター（任意表示: 失敗・オフライン・異常値では何も出さない。累計は旧サイトの id を引き継ぐ。参照: omaha-iwaku の counter.js）
+let visitCount = null;
+function renderVisits() { const e = $('visit-counter'); if (!e || visitCount === null) return; e.textContent = t('visits', { n: fmt(visitCount) }); e.hidden = false; }
+async function loadVisits() {
+  try {
+    const r = await fetch('https://api.nostalgic.llll-ll.com/visit?action=increment&id=noun-gender-639f7fa2&format=text', { cache: 'no-store' });
+    if (!r.ok) return;
+    const s = (await r.text()).trim();
+    if (!/^\d+$/.test(s)) return;
+    visitCount = Number(s); renderVisits();
+  } catch { /* カウンターなし */ }
+}
+
 async function boot() {
   initChrome();
   render();
@@ -399,7 +419,7 @@ async function boot() {
   loadDictLangs(); buildDictBar();
   byId = new Map(M.map((m, i) => [m.id, i]));
   buildIndex();
-  applyRoute(false);
+  applyRoute(false); renderStats(); loadVisits();
   window.__ng = { ready: true, count: M.length };
 }
 boot();

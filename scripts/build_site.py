@@ -108,7 +108,7 @@ def build(data_dir: Path, site_dir: Path, art_dir: Path, out_dir: Path, validate
     shutil.copytree(site_dir, out_dir)
     (out_dir / "meanings.json").write_text(body, encoding="utf-8")
     index = out_dir / "index.html"
-    index.write_text(index.read_text(encoding="utf-8").replace("__DATA_VERSION__", version), encoding="utf-8")
+    index.write_text(index.read_text(encoding="utf-8").replace("__DATA_VERSION__", version).replace("__BUILD__", build_label()), encoding="utf-8")
     if arts:
         (out_dir / "meaning-art").mkdir()
         for a in arts:
@@ -119,6 +119,20 @@ def build(data_dir: Path, site_dir: Path, art_dir: Path, out_dir: Path, validate
             "art": len(arts), "version": version, "bytes": len(body.encode("utf-8"))}
     log(f"dist: {info['meanings']} meanings, {info['words']} words, {info['art']} art, meanings.json {info['bytes']} bytes, v={version}")
     return info
+
+
+def build_label() -> str:
+    """フッター右の版表示: git の短縮コミットハッシュ（未コミットの変更があれば末尾に +）とビルド日時（UTC）。git が無ければ dev。"""
+    import datetime
+    import subprocess
+    root = Path(__file__).resolve().parent.parent
+    try:
+        h = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=root, capture_output=True, text=True, check=True).stdout.strip()
+        dirty = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no"], cwd=root, capture_output=True, text=True, check=True).stdout.strip()
+        h += "+" if dirty else ""
+    except Exception:
+        h = "dev"
+    return f"{h} · {datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M')} UTC"
 
 
 def main(argv=None) -> int:
