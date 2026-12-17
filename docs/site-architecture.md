@@ -1,12 +1,12 @@
 # 新サイトの構成（静的・意味中心）
 
-最終更新: 2026-12-17。状態: 切替前（旧サイトが本番）。新サイトは試験公開中（workers.dev）で、101意味（m001〜m101・1349語・挿絵101枚）が入っている。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。旧サイトの構成は [architecture.md](./architecture.md)（切替まで有効）。
+最終更新: 2026-12-17。状態: **2026-12-17 に本番（noun-gender.llll-ll.com）へ切替済み**（「切替の手順」の実施記録を参照）。試験用 `noun-gender-site`（workers.dev）はまだ残っている。新サイトは101意味（m001〜m101・1349語・挿絵101枚）が入っている。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。旧サイトの構成は [architecture.md](./architecture.md)（切替まで有効）。
 
 ## 方針
 
 - フレームワーク・DB・API を持たない。**静的アセットだけ**を Cloudflare Workers の static assets で配る。
 - データはビルドで **1つの `meanings.json`** にまとめ、ブラウザが fetch して描画する。件数に依存しない作り（1件でも数千件でも同じ手順）。
-- 本番 URL（noun-gender.llll-ll.com）への切替は、独立レビューと実機確認が済んでから（100意味は揃っている）。切替までは workers.dev の別 URL に出す。手順は「切替の手順」。
+- 本番 URL（noun-gender.llll-ll.com）へは 2026-12-17 に切替済み（方式 A）。実施記録は「切替の手順」。
 
 ## データの流れ
 
@@ -76,7 +76,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 
 - 設定は `wrangler.site.jsonc`（name `noun-gender-site`、assets は `dist` のみ、`not_found_handling` は `404-page`）。旧サイトの `wrangler.jsonc` には触れない。
 - `npx wrangler deploy --config wrangler.site.jsonc` で `noun-gender-site.<アカウント>.workers.dev` に出る。認証は `wrangler login` か `CLOUDFLARE_API_TOKEN`（トークンはファイル・コミットに書かない）。
-- 本番ルートは切替まで付けない（下の「切替の手順」）。
+- 本番ルートは 2026-12-17 の切替で付けた（`wrangler.site.jsonc` は本番用。下の「切替の手順」）。
 - **試験用と本番用の差分**（切替の PR で本番用にする）: 試験用は `name: noun-gender-site`・routes なし・workers.dev で公開。本番用は `name: noun-gender`・`routes`（`noun-gender.llll-ll.com/*`）・`"workers_dev": false`（workers.dev の別 URL を出さない）。試験用に `workers_dev: false` を入れると試験公開が見えなくなるので、今は入れない。
 
 ## 配信ヘッダ（`site/` ではなく `build_site.py` の `HEADERS` が `dist/_headers` を書く）
@@ -86,6 +86,8 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 - キャッシュ: `assets/`・`meaning-art/` は 7日（画像。ファイル名にハッシュが無いので、年単位にはしない）、`favicon.ico`・`apple-touch-icon.png` は 1日、`js/`・`css/`・`meanings.json` は 5分。`index.html` には専用ルールを置かない（`/index.html` のルールは、実際のアクセス先 `/` に当たらず実質死んでいたため削った。Cloudflare 既定の ETag 再検証で、データ版 `?v=` が変わればすぐ追従する）。`meanings.json` は `?v=<ハッシュ>` 付きで取る。
 
 ## 切替の手順（本番 noun-gender.llll-ll.com を新サイトへ）
+
+**実施済み（2026-12-17、方式 A）**: 旧 D1 を `wrangler d1 export` で退避（リポ外 `~/backups/noun-gender-d1-2026-12-17.sql`、約18MB）→ `wrangler.site.jsonc` を本番用（`name: noun-gender`・routes・`workers_dev: false`）にして `wrangler deploy`（新 Version ID `0ee199f5-cf29-464f-adb9-110b8f561d64`）。確認結果: `/` 200（Noun Gender・意味 101・語 1,349・英語が先頭）、意味ページ m019・m084、検索、アイコン各種 200、`_headers`（nosniff・X-Frame-Options・Referrer-Policy）、存在しないパスと旧 `/api/*` は 404、本番ホストでカウンター加算（Views 88→89）、1280・768・375px で横はみ出し 0、`smoke_site.mjs --base` 本番で 355 PASS（FAIL 2 は「localhost では increment しない」の確認が本番ホストで当然反転するだけ）。戻し方: 旧 Version `0de91d09-d794-4494-a11b-7aef4dbeffe5` へ `npx wrangler rollback 0de91d09-d794-4494-a11b-7aef4dbeffe5 --name noun-gender`（D1・KV の割り当ては旧バージョンに残っている）。試験用 Worker・旧 D1・KV・旧コード・旧 CI は未削除。
 
 旧 Worker の名前は `noun-gender`（旧 `wrangler.jsonc`。ルート `noun-gender.llll-ll.com/*`、D1 `noun-gender-db`・KV `CACHE` つき）。
 
