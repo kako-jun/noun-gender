@@ -1,41 +1,48 @@
 #!/usr/bin/env python3
 """サイトアイコンの出力サイズを site/assets/icon-source.png から作る（決定論）。
-実行: uv run --with pillow python3 scripts/gen_icons.py
-- 大きいサイズ（180・192・512）: 角丸の外の白を避けて 50/1254 だけ内側を正方形に切り抜く（紙色が角まで届く）
-- 小さいサイズ（16・32・48）: 絵の周りの余白を詰める（本と二人が大きく見える範囲）
-縮小は Lanczos ＋ ごく弱いアンシャープ。出力は site/assets/（favicon-16/32/48・icon-192/512）と site/ 直下（favicon.ico・apple-touch-icon.png。ブラウザがルート直下の既定パスで取りに来る）。
+実行: uv run --with pillow --with numpy python3 scripts/gen_icons.py
+元画像は 1024px の角丸の正方形で、四隅（辺から約 60px 内側まで）が白。角丸を一切出さないため、白の外を避けて
+内側を正方形に切り抜き（CROP=64..960。絵は切れない）、周りに紙の質感（絵の無い紙の領域の鏡像タイル）を80pxずつ足して、絵が四隅に触れない真四角にする。ベタ色で塗り潰さない。
+- 全サイズ（16/32/48・180/192/512）: この切り抜きを Lanczos ＋ ごく弱いアンシャープで縮める
+- maskable: 紙色の余白に絵を 62% で置く
+出力は site/assets/（favicon-16/32/48・icon-192/512・icon-maskable-192/512）と site/ 直下（favicon.ico・apple-touch-icon.png）。
+検査: scripts/tests/test_icons.py が全出力の四隅を見る。
 """
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFilter, ImageChops
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "site" / "assets" / "icon-source.png"
 im = Image.open(SRC).convert("RGB")
-W = im.width
-k = W / 1254  # 元は 1254px 基準の座標
+CROP = (64, 64, 960, 960)  # 元画像の四隅の白（角丸の外）を含まない正方形（絵はこの中にほぼいっぱい）
+PAD = 80  # 絵が四隅に触れないよう、周りに紙の質感を PAD px ずつ足す（色の塗り潰しではなく質感の延長）
+PATCH = (70, 70, 215, 560)  # 元画像の左上にある絵の無い紙だけの領域（質感の種）
 
 
-def crop(box):
-    return im.crop(tuple(round(v * k) for v in box))
+def extend_with_paper(src, pad=PAD):
+    """src の周りに、紙だけの領域を鏡像タイルで敷いた下地を足して正方形を大きくする。つなぎ目は縁をぼかして貼る。"""
+    w = src.width + 2 * pad
+    patch = np.asarray(im.crop(PATCH))
+    ph, pw = patch.shape[:2]
+
+    def reflect(i, n):
+        i = i % (2 * n)
+        return np.where(i < n, i, 2 * n - 1 - i)
+
+    ys, xs = reflect(np.arange(w), ph), reflect(np.arange(w), pw)
+    base = Image.fromarray(patch[ys][:, xs])
+    mask = Image.new("L", (w, w), 0)
+    ImageDraw.Draw(mask).rectangle((pad + 24, pad + 24, w - pad - 25, w - pad - 25), fill=255)
+    mask = mask.filter(ImageFilter.GaussianBlur(12))
+    # 絵の縁（src の外周 24px）は下地に溶かすので、src 自体は縁も含めて貼り、下地との合成は mask で行う
+    over = base.copy()
+    over.paste(src, (pad, pad))
+    return Image.composite(over, base, mask)
 
 
-def fill_corners(img):
-    """角丸の外（白）を紙色で埋める。四隅から min(R,G,B)>215 でつながる範囲を塗り、縁の半端な画素のぶん 3px 広げる。"""
-    paper = tuple(round(sum(img.getpixel((x, y))[c] for x, y in ((img.width // 2, 6), (6, img.height // 2), (img.width - 7, img.height // 2))) / 3) for c in range(3))
-    m = img.point(lambda v: 255 if v > 215 else 0).split()
-    m = ImageChops.darker(ImageChops.darker(m[0], m[1]), m[2])
-    for pt in ((0, 0), (m.width - 1, 0), (0, m.height - 1), (m.width - 1, m.height - 1)):
-        ImageDraw.floodfill(m, pt, 128, thresh=0)
-    out = m.point(lambda v: 255 if v == 128 else 0).filter(ImageFilter.MaxFilter(7))
-    img = img.copy()
-    img.paste(Image.new("RGB", img.size, paper), mask=out)
-    return img
-
-
-filled = fill_corners(im)  # 全体の角の白を先に埋めてから切り抜く
-im = filled
-big = crop((20, 20, 1234, 1234))
-small = crop((60, 85, 1200, 1225))
+big = extend_with_paper(im.crop(CROP))
+small = big
 
 
 def shrink(img, n, strong=False):
@@ -52,15 +59,10 @@ shrink(big, 180).save(ROOT / "site" / "apple-touch-icon.png", optimize=True)
 ico = [shrink(small, n) for n in (16, 32, 48)]
 ico[2].save(ROOT / "site" / "favicon.ico", format="ICO", sizes=[(16, 16), (32, 32), (48, 48)], append_images=ico[:2])
 
-# PWA の maskable アイコン: 紙色の余白に絵を 62% で置く（OS が円・角丸に切っても安全領域＝中央 80% 円に収まる）
-# 縁の色は絵の外周の平均、貼り付けは縁をぼかして段差を消す
-ring = [big.getpixel((x, y)) for x in range(0, big.width, 8) for y in (30, big.height - 30)] + [big.getpixel((x, y)) for y in range(0, big.height, 8) for x in (30, big.width - 30)]
-paper = tuple(round(sum(c[i] for c in ring) / len(ring)) for i in range(3))
+# PWA の maskable アイコン: 紙の質感の余白に絵を 62% で置く（OS が円・角丸に切っても安全領域＝中央 80% 円に収まる）
+# 余白も通常アイコンと同じ紙の質感の延長（ベタ色にすると貼り付けた絵の四角が浮く）
+crop = im.crop(CROP)
+mask_pad = round((crop.width / 0.62 - crop.width) / 2)
+mk = extend_with_paper(crop, mask_pad)
 for n in (192, 512):
-    canvas = Image.new("RGB", (n, n), paper)
-    inner = round(n * 0.62)
-    mask = Image.new("L", (inner, inner), 0)
-    ImageDraw.Draw(mask).rectangle((inner // 40,) * 2 + (inner - inner // 40,) * 2, fill=255)
-    mask = mask.filter(ImageFilter.GaussianBlur(inner / 60))
-    canvas.paste(shrink(big, inner), ((n - inner) // 2, (n - inner) // 2), mask)
-    canvas.save(a / f"icon-maskable-{n}.png", optimize=True)
+    shrink(mk, n).save(a / f"icon-maskable-{n}.png", optimize=True)

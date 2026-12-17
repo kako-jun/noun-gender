@@ -42,7 +42,7 @@ jobs:
         run: uv run --with jsonschema==4.26.0 python3 scripts/validate_meanings.py
 
       - name: pytest
-        run: uv run --with jsonschema==4.26.0 --with pytest python3 -m pytest scripts/tests -q
+        run: uv run --with jsonschema==4.26.0 --with pillow --with pytest python3 -m pytest scripts/tests -q
 
       - name: dist のビルド
         run: uv run --with jsonschema==4.26.0 python3 scripts/build_site.py
