@@ -336,6 +336,7 @@ html:lang(en) .rnd .dice{top:1px}
 .about{margin-top:12px}
 .about>h2{margin:6px 0 14px;font-size:1.35rem;line-height:28px}
 .about h3.il{margin:0;font-weight:400;--ily:0px}
+@media (min-width:760px){.about .lb{grid-template-columns:10em 1fr}} /* 見出し札の最長（英語の「How the data is made」127px）が既定の 8.6em（113px）に収まらず、本文に触れていた */
 .about .lcnt p{margin:0 0 6px;font-size:.92rem;line-height:22px}
 .about .lcnt p b{font-weight:900}
 .about a{color:inherit;text-decoration:underline;text-underline-offset:2px}
