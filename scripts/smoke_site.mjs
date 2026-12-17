@@ -141,6 +141,29 @@ try {
       await page.keyboard.press('Escape'); await page.waitForTimeout(150);
       ok(new URL(page.url()).hash === '#/' && (await page.evaluate(() => history.length)) === len0, '意味ページで Esc → 一覧（履歴に積まない）');
     }
+    // About（#/about）: フッターのリンクで開く・戻る／Esc で一覧に戻る・直アクセス・ja/en の本文・横はみ出しなし・外部リンク
+    {
+      await page.goto(ENTRY + '#/'); await ready(); await setUi(page, 'ja');
+      await page.click('#aboutlink'); await page.waitForTimeout(150);
+      const ab = () => page.evaluate(() => ({ h: location.hash, secs: document.querySelectorAll('#list .about .lb').length, h2: (document.querySelector('#list .about h2') || {}).textContent, lg: getComputedStyle(document.getElementById('legend')).display, dict: getComputedStyle(document.getElementById('dictbar')).display, back: document.getElementById('back').disabled, links: [...document.querySelectorAll('#list .about a')].map((a) => a.href), cards: document.querySelectorAll('#list .card').length, title: document.title, nm: document.querySelector('#list .about').textContent.includes('{n') }));
+      let r = await ab();
+      ok(r.h === '#/about' && r.secs === 7 && r.cards === 0 && r.lg === 'none' && r.dict === 'none' && !r.back && !r.nm, `フッターの「このサイトについて」で About が開く（7節・凡例と辞書言語の帯は隠れ、戻るが有効）(${r.h} ${r.secs})`);
+      ok(r.h2 === 'このサイトについて' && /このサイトについて - Noun Gender/.test(r.title), `ja の見出しとタイトル (${r.title})`);
+      ok(r.links.some((u) => u.includes('github.com/kako-jun/noun-gender')) && r.links.some((u) => u.includes('wiktionary.org')) && r.links.some((u) => u.includes('llll-ll.com')), 'リポジトリ・Wiktionary・作者サイトへのリンクがある');
+      ok(!(await overflow()), `About: 横はみ出しなし (${width}px)`);
+      await setUi(page, 'en'); await page.waitForTimeout(100);
+      r = await ab(); ok(r.h2 === 'About this site' && r.h === '#/about', 'en に切り替えると本文が英語（URL は #/about のまま）');
+      await page.click('#back'); await page.waitForTimeout(150);
+      ok(new URL(page.url()).hash === '#/' && (await cards()) >= 1, 'About →「戻る」で一覧');
+      await page.goto(ENTRY + '#/about'); await ready();
+      r = await ab(); ok(r.secs === 7 && !r.back, '#/about に直アクセスしても開き、戻るが有効');
+      const len0 = await page.evaluate(() => history.length);
+      await page.keyboard.press('Escape'); await page.waitForTimeout(150);
+      ok(new URL(page.url()).hash === '#/' && (await page.evaluate(() => history.length)) === len0 && (await cards()) >= 1, 'About で Esc → 一覧（履歴に積まない）');
+      await page.goto(ENTRY + '#/about'); await ready(); await page.click('#back'); await page.waitForTimeout(150);
+      ok(new URL(page.url()).hash === '#/' && (await cards()) >= 1, '直アクセスした About の「戻る」→ 一覧');
+      await page.goto(ENTRY + '#/'); await ready(); await setUi(page, 'ja');
+    }
     // 画面の状態は URL に従う: 戻った先で入力欄・件数・×が URL と一致する
     {
       const qv = () => page.inputValue('#q'), hash = () => decodeURIComponent(new URL(page.url()).hash);
@@ -346,7 +369,7 @@ try {
     const page = await ctx.newPage(); await page.goto(ENTRY); await page.waitForFunction(() => window.__ng && window.__ng.ready);
     for (const lg of ALL ? ['ja', 'en', 'zh', 'fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi'] : ['ja', 'en']) {
       await setUi(page, lg);
-      for (const h of ['#/', `#/m/${first.id}`]) {
+      for (const h of ['#/', `#/m/${first.id}`, '#/about']) {
         await page.evaluate((h) => { location.hash = h; }, h); await page.waitForTimeout(150);
         const m = await page.evaluate(() => {
           const q = document.getElementById('q'), cs = getComputedStyle(q), c = document.createElement('canvas').getContext('2d'); c.font = cs.fontSize + ' ' + cs.fontFamily;

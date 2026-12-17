@@ -12,7 +12,7 @@ The new Noun Gender is a **meaning-centred dictionary**: one *meaning* (e.g. "ba
 - **Static site** — plain HTML/CSS/JS in `site/`, no framework, no database, no API. The build (`scripts/build_site.py`) validates `data/meanings/*.json` and writes `dist/` (with `meanings.json`); the browser fetches that one file and renders everything.
 - **Closeness in three steps** — each word is `same` / `near` / `related` to its meaning, shown by the bar's thickness, length and colour (no numbers). Words whose gender is not yet backed by independent sources carry an "unverified" stamp.
 - **Search** — every language's word, with or without its article or plural, and the definitions. Pressing a word that belongs to several meanings (`+N`) shows the others. `/` focuses the search box, `Esc` clears it.
-- **Shareable URLs** — `#/m/m001` (one meaning), `#/q/bank` (search); Back/Forward work. A *Random* button jumps to a random meaning.
+- **Shareable URLs** — `#/m/m001` (one meaning), `#/q/bank` (search); Back/Forward work. `#/about` is the About page (what the site is, how to use it, gender colours and marks, how the data is made and how far to trust it, limits, sources, author), linked from the footer. A *Random* button jumps to a random meaning.
 - **UI language and dictionary languages are separate settings** — the UI language (top-right switch; for now en and ja are published, English on the left, the other nine are prepared; English is the fallback) is remembered in `ng.ui`; the dictionary languages (which words to show in each card) are independent chips remembered in `ng.dict`, always in the order en ja zh fr de es it pt ru ar hi, with “All on” / “Reset to English” buttons.
 - **Read aloud and copy** — Web Speech API for words and examples.
 
