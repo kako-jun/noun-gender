@@ -277,6 +277,28 @@ try {
     ok(errors.length === 0, `コンソールエラー無し${errors.length ? ': ' + errors.slice(0, 3).join(' | ') : ''}`);
     await ctx.close();
   }
+  // スマホ〜タブレット幅（320〜759px）の配置: 横スクロールなし、検索入力が十分な幅で1行目、戻る・ランダムは入力の下、プレースホルダが欠けない
+  for (const width of [320, 375, 414, 600, 759]) {
+    const ctx = await browser.newContext({ viewport: { width, height: 900 }, locale: 'ja-JP' });
+    await ctx.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '4321' }));
+    const page = await ctx.newPage(); await page.goto(ENTRY); await page.waitForFunction(() => window.__ng && window.__ng.ready);
+    for (const lg of ALL ? ['ja', 'en', 'zh', 'fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi'] : ['ja', 'en']) {
+      await setUi(page, lg);
+      for (const h of ['#/', `#/m/${first.id}`]) {
+        await page.evaluate((h) => { location.hash = h; }, h); await page.waitForTimeout(150);
+        const m = await page.evaluate(() => {
+          const q = document.getElementById('q'), cs = getComputedStyle(q), c = document.createElement('canvas').getContext('2d'); c.font = cs.fontSize + ' ' + cs.fontFamily;
+          const qr = q.getBoundingClientRect(), br = document.getElementById('back').getBoundingClientRect(), rr = document.getElementById('rnd').getBoundingClientRect();
+          return { sw: document.documentElement.scrollWidth, iw: innerWidth, qw: qr.width, ph: c.measureText(q.placeholder).width, avail: qr.width - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), stack: br.top >= qr.bottom - 1 && rr.top >= qr.bottom - 1, bh: br.height, rh: rr.height };
+        });
+        const tag = `${width}px ${lg} ${h}`;
+        ok(m.sw <= m.iw, `${tag}: 横スクロールなし (${m.sw}/${m.iw})`);
+        if (width < 760) { ok(m.qw >= 200, `${tag}: 検索入力が十分な幅 (${Math.round(m.qw)}px)`); ok(m.stack, `${tag}: 戻る・ランダムは検索入力の下の行`); ok(m.bh >= 44 && m.rh >= 44, `${tag}: 戻る・ランダムのタップ領域 44px 以上`); }
+        ok(m.ph <= m.avail, `${tag}: プレースホルダが欠けない (${Math.round(m.ph)}/${Math.round(m.avail)})`);
+      }
+    }
+    await ctx.close();
+  }
 } finally {
   await browser.close();
   if (srv) await srv.close();

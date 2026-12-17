@@ -19,6 +19,10 @@ header p{line-height:22px;margin:4px 0 0;font-size:.85rem;font-style:italic}
 #q:focus-visible{outline:2px solid var(--ink)}
 #q::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
 #q::placeholder{color:var(--ink);opacity:.55}
+/* 空のときは × が無いので右の余白を詰め、狭い画面では文字を小さくして、プレースホルダ（11言語）が欠けないようにする */
+#q:placeholder-shown{padding-inline-end:4px}
+@media (max-width:400px){html:not(:lang(ja)):not(:lang(zh)) #q{font-size:1rem}}
+@media (max-width:340px){html:not(:lang(xx)):not(:lang(yy)) #q{font-size:.8rem}}
 /* ボタン・札・バッジの枠は CSS の実線でなく、omaha の枠から切り出した ink-btn-0..2 を敷く（言語コードから決定的に割り当て） */
 button{font:inherit;color:var(--ink);background:transparent;border:3px solid transparent;border-image:url(../assets/ink-btn-0.webp) 6/3px/0 repeat;border-radius:0;padding:var(--ny,0px) 9px var(--nb,0px);height:32px;box-sizing:border-box;display:inline-grid;place-items:center;line-height:1;cursor:pointer;white-space:nowrap}
 button.k1{border-image-source:url(../assets/ink-btn-1.webp)}button.k2{border-image-source:url(../assets/ink-btn-2.webp)}
@@ -129,8 +133,9 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .qx[hidden]{display:none}
 .qx .s{filter:url(#ink-rough)}
 .qw{flex:1 1 0}
-@media (max-width:520px){.search{flex-wrap:wrap}.rnd{order:3;flex:1 1 100%;height:44px;font-size:1rem}}
 .rnd{grid-auto-flow:column;gap:5px;flex:none}
+/* スマホ幅（〜759px）: 検索入力は1行目に全幅、戻る（左）とランダム（右）は下の行。rtl は flex が自動で左右反転する */
+@media (max-width:759px){.search{flex-wrap:wrap;row-gap:6px}.qw{order:1;flex:1 1 100%}#back{order:2;height:44px}.rnd{order:3;margin-inline-start:auto;height:44px}}
 .rnd .dice{position:relative;top:-1px}
 header .vg{position:absolute;top:10px;inset-inline-start:12px;display:flex;align-items:center;gap:6px;font-size:.78rem;line-height:20px}
 .vg button+button{margin-inline-start:-3px}
@@ -306,3 +311,5 @@ html:lang(en) .rnd .dice{top:1px}
 .tag{position:relative}
 html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .tag{top:2px}
 @media (min-width:760px){html:is(:lang(ja),:lang(zh)) .tag{top:-1px}}
+/* 欧文・アラビア文字の長い「同じ意味」の札（独語 gleiche Bedeutung 等）は、320px で近さのバー・札・ボタンが1行に入らないので、札の列を縮めて札だけ折り返す（日中は字単位で折れて崩れるので折り返さない） */
+@media (max-width:759px){html:not(:lang(ja)):not(:lang(zh)) .cell{grid-template-columns:minmax(max-content,1fr) minmax(0,max-content) max-content max-content}html:not(:lang(ja)):not(:lang(zh)) .c-num{white-space:normal}}
