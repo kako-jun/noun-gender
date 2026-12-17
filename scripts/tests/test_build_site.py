@@ -75,7 +75,18 @@ def test_meanings_json_is_valid(tree):
     w = ms[0]["words"]["fr"][0]
     assert set(w) == set(bs.WORD_KEYS) and w["article"] == "le" and w["gender"] == "m"
     assert "source" not in ms[0] and "source" not in w  # 作業用の出所は出さない
+    assert w["evidence"] == []  # 無ければ空配列（クイズの根拠表示用に、あれば出す）
     assert ms[0]["gloss"]["ja"] == "机の定義。" and ms[0]["example"]["zh"] is None
+
+
+def test_evidence_is_passed_to_meanings_json(tree):
+    data, site, art, out = tree
+    m = json.loads((data / "m001.json").read_text(encoding="utf-8"))
+    m["words"]["fr"][0]["evidence"] = ["kaikki", "claude"]
+    (data / "m001.json").write_text(json.dumps(m, ensure_ascii=False), encoding="utf-8")
+    bs.build(data, site, art, out, log=lambda *_: None)
+    d = json.loads((out / "meanings.json").read_text(encoding="utf-8"))
+    assert d["meanings"][0]["words"]["fr"][0]["evidence"] == ["kaikki", "claude"]
 
 
 def test_build_fails_on_invalid_data(tree):

@@ -1,7 +1,8 @@
 // Noun Gender: 意味から引く名詞の性の辞典。静的サイトの本体。
 // データは meanings.json（scripts/build_site.py が data/meanings/*.json から生成）を fetch して描画する。
-// URL: #/（一覧）・#/m/m001（1つの意味）・#/q/検索語（検索）・#/fav（覚えたい）・#/about（このサイトについて）。戻る・進むは history で効く。
+// URL: #/（一覧）・#/m/m001（1つの意味）・#/q/検索語（検索）・#/fav（覚えたい）・#/quiz（性当てクイズ）・#/about（このサイトについて）。戻る・進むは history で効く。
 import { UI_LANGS, PUBLIC_UI_LANGS, DICT_LANG_ORDER, LANG_NAMES, FALLBACK_LANG, BRAND, DOMAIN, BCP47, makeT } from './i18n.js';
+import { SET_SIZE, LANG_GENDERS, buildPool, pickItem, recentLimit, toggleLang, resetLangs, loadStore, saveStore } from './quiz.js';
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -106,9 +107,10 @@ function applyStatic() {
   dn = SAFE(() => new Intl.DisplayNames([uiLang], { type: 'language' })) || null;
   const p = $('intro'); p.textContent = t('intro');
   $('q').placeholder = t('placeholder'); $('q').setAttribute('aria-label', t('search')); $('qx').setAttribute('aria-label', t('clear')); $('qx').title = t('clear');
-  $('backlbl').textContent = t('back'); $('aboutlink').textContent = t('aboutLink'); $('uilang').setAttribute('aria-label', t('uiLangLbl'));
+  $('backlbl').textContent = t('back'); $('aboutlink').textContent = t('aboutLink'); $('quizlink').textContent = t('quizLink'); $('uilang').setAttribute('aria-label', t('uiLangLbl'));
   $('more').textContent = '';
   const rnd = $('rnd'); if (rnd) { rnd.querySelector('.rl').textContent = t('random'); rnd.title = t('random'); }
+  const qb = $('quizbtn'); if (qb) { qb.querySelector('.rl').textContent = t('quizLink'); qb.title = t('quizTitle'); qb.setAttribute('aria-label', t('quizTitle')); }
   document.querySelectorAll('#uilang button[data-c]').forEach((b) => { b.setAttribute('aria-pressed', b.dataset.c === uiLang); });
   const sel = $('uilangsel'); if (sel) { sel.value = uiLang; sel.setAttribute('aria-label', t('uiLangLbl')); }
   const vg = document.querySelector('.vg');
@@ -146,8 +148,138 @@ function copyText(btn, text) {
 }
 const ICON_SPK = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8v4h3l4 3.5v-11L6 8z"/><path d="M13 7.5c1.2 1.4 1.2 3.6 0 5"/><path d="M15.5 5.5c2.3 2.6 2.3 6.4 0 9"/></svg>';
 const ICON_DICE = '<svg class="dice" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="14" height="14" rx="2.5"/><circle cx="7" cy="7" r=".6"/><circle cx="10" cy="10" r=".6"/><circle cx="13" cy="13" r=".6"/><circle cx="13" cy="7" r=".6"/><circle cx="7" cy="13" r=".6"/></svg>';
+const ICON_QUIZ = '<svg class="dice qzi" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.2"/><path d="M7.6 7.8c.2-1.3 1.2-2 2.4-2 1.3 0 2.3.8 2.3 1.9 0 1.7-2.3 1.7-2.3 3.4"/><circle cx="10" cy="13.9" r=".5"/></svg>';
 const ICON_CP = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="9" height="11" rx="1"/><path d="M4.5 13.5V3.5h8"/></svg>';
 const spkBtn = (text, lang) => `<button type="button" class="tool spk" data-say="${esc(text)}" data-lang="${lang}" title="${esc(t('speak'))}" aria-label="${esc(t('speak'))}"${TTS ? '' : ' hidden'}>${ICON_SPK}</button>`;
+
+// ---- クイズ（#/quiz）: 1問ごとに、答えた直後にその場で正誤と正解を見せる。出題ロジックは quiz.js（画面に依存しない）。
+// 保存キーは ng.quiz（出題言語と自己ベスト）。辞書言語 ng.dict・UI言語 ng.ui とは別物。保存できない環境でも動く（保存だけ無効）
+let QL = [], QPOOL = [], Q = null, qstore = { langs: [], best: 0, ok: false };
+const EV_KEY = { kaikki: 'evKaikki', claude: 'evClaude', codex: 'evCodex' };
+function initQuiz() {
+  QL = LC.filter((c) => (D.langs.find((l) => l.c === c) || {}).g && LANG_GENDERS[c]); // 性のある言語（辞書言語と同じ並び）
+  QPOOL = buildPool(M, QL);
+}
+let qloaded = false;
+function loadQuizStore() { if (qloaded) return; qloaded = true; qstore = loadStore(SAFE(() => localStorage), QL); } // 保存は最初にクイズを開いたときに読む（開かない人の localStorage には何も書かない）
+const qSave = () => saveStore(SAFE(() => localStorage), qstore);
+function quizStart() { Q = { streak: 0, recent: [], idx: 0, right: 0, missed: [], cur: null, over: false }; quizAsk(); }
+function quizAgain() { Q.idx = 0; Q.right = 0; Q.missed = []; Q.over = false; quizAsk(); } // 連続正解は引き継ぐ
+function quizAsk() {
+  const it = pickItem(QPOOL, qstore.langs, Q.recent);
+  if (!it) { Q.cur = null; return; }
+  Q.cur = { ...it, ans: null };
+  Q.recent.push(it.key);
+  const lim = recentLimit(QPOOL, qstore.langs); while (Q.recent.length > lim) Q.recent.shift();
+}
+const ICON_OK = '<svg class="qi" viewBox="0 0 20 20" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5l4.2 4.2L16.5 5.5"/></svg>';
+const ICON_NG = '<svg class="qi" viewBox="0 0 20 20" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 5l10 10M15 5L5 15"/></svg>';
+const gName = (g) => t('g' + g);
+const quizWord = (c, w) => `<span class="mk${w.article && !needsSpace(w.article) ? ' nsp' : ''}" lang="${c}" dir="${c === 'ar' ? 'rtl' : 'ltr'}">${w.article ? `<span class="art">${esc(w.article)}</span>` : ''}<span class="word">${esc(w.word)}</span></span>`;
+function quizShell() {
+  const on = new Set(qstore.langs);
+  const chips = QL.map((c) => `<button type="button" class="chip k${(c.charCodeAt(0) + c.charCodeAt(1)) % 3}" data-w="${c}" data-qlang="${c}" lang="${uiLang}" aria-pressed="${on.has(c)}">${esc(langName(c))}</button>`).join('');
+  const isAll = on.size === QL.length, isReset = on.size === 1 && on.has(QL[0]);
+  return `<section class="quiz" aria-labelledby="quiz-h"><h2 class="title" id="quiz-h">${esc(t('quizTitle'))}</h2>
+   <p class="qz-lead">${esc(t('quizLead'))}</p>
+   <div class="dictbar qz-langs"><span>${esc(t('quizLangs'))}</span>${chips}<span class="dictacts"><button type="button" class="chip all qz-all" data-qall${isAll ? ' disabled aria-disabled="true"' : ''}>${esc(t('quizLangsAll'))}</button><button type="button" class="chip all qz-rst" data-qreset${isReset ? ' disabled aria-disabled="true"' : ''}>${esc(t('quizLangsReset'))}</button></span></div>
+   ${qstore.ok ? '' : `<p class="qz-note">${esc(t('quizSaveOff'))}</p>`}
+   <div id="qz-body"></div><p class="sr" id="qz-live" role="status" aria-live="polite" aria-atomic="true"></p></section>`;
+}
+function quizStats() {
+  const n = Q.idx + (Q.cur && !Q.cur.ans ? 1 : 0);
+  return `<div class="stats qz-stats"><span class="tag stat main">${esc(t('quizProgress', { n: Math.min(n, SET_SIZE), total: SET_SIZE }))}</span><span class="tag stat">${esc(t('quizStreak', { n: Q.streak }))}</span><span class="tag stat">${esc(t('quizBest', { n: qstore.best }))}</span></div>`;
+}
+function quizResultHtml() {
+  const it = Q.cur, m = M[it.mi], w = m.words[it.c][it.wi], right = it.ans === it.g;
+  const ev = (w.evidence || []).map((e) => t(EV_KEY[e] || e)).join(' ・ ');
+  return `<div class="qz-res ${right ? 'ok' : 'ng'}">
+   <p class="qz-verdict">${right ? ICON_OK : ICON_NG}<b>${esc(t(right ? 'quizRight' : 'quizWrong'))}</b></p>
+   <p class="qz-line"><span class="il">${esc(t('quizAnswer'))}</span>${quizWord(it.c, w)}${badge(it.g)}<span class="qz-gn">${esc(gName(it.g))}</span>${spkBtn(withArt(w.article, w.word), it.c)}${favBtn(m.id)}</p>
+   ${right ? '' : `<p class="qz-line"><span class="il">${esc(t('quizYours'))}</span>${badge(it.ans)}<span class="qz-gn">${esc(gName(it.ans))}</span></p>`}
+   ${ev ? `<p class="qz-line qz-ev"><span class="il">${esc(t('quizEvidence'))}</span><span>${esc(ev)}</span></p>` : ''}
+   <p class="qz-line"><a class="qz-link" href="#/m/${m.id}" data-nav>${esc(t('quizCard'))}</a></p></div>`;
+}
+function quizOverHtml() {
+  const miss = Q.missed.map((x) => {
+    const m = M[x.mi], w = m.words[x.c][x.wi], gl = pick(m.gloss);
+    return `<li class="qz-miss"><span class="qz-line">${quizWord(x.c, w)}${badge(x.g)}<span class="qz-gn">${esc(gName(x.g))}</span><span class="qz-lg" lang="${uiLang}">${esc(langName(x.c))}</span>${favBtn(m.id)}</span>
+     <a class="qz-link qz-mg" href="#/m/${m.id}" data-nav lang="${gl ? gl.lang : uiLang}">${esc(gl ? gl.t : m.id)}</a></li>`;
+  }).join('');
+  return `${quizStats()}<article class="card qz-card"><div class="cardhead"><span class="title" id="qz-over" tabindex="-1">${esc(t('quizOver'))}</span></div>
+   <p class="qz-score">${esc(t('quizScore', { n: Q.right, total: SET_SIZE }))}</p>
+   ${Q.missed.length ? `<h3 class="il qz-h">${esc(t('quizReview'))}</h3><ul class="qz-missl">${miss}</ul>` : `<p>${esc(t('quizPerfect'))}</p>`}
+   <div class="qz-acts"><button type="button" class="k1" data-qagain>${esc(t('quizAgain'))}</button><button type="button" class="k2" data-qquit>${esc(t('quizQuit'))}</button></div></article>`;
+}
+function quizBodyHtml() {
+  if (Q.over) return quizOverHtml();
+  const it = Q.cur;
+  if (!it) return `<p class="empty">${esc(t('quizNone'))}</p>`;
+  const m = M[it.mi], w = m.words[it.c][it.wi], gl = pick(m.gloss), n = parseInt(m.id.slice(1), 10) || 0;
+  const ask = t('quizAsk', { lang: langName(it.c) });
+  const btns = LANG_GENDERS[it.c].map((g) => {
+    const cls = it.ans ? (g === it.g ? ' right' : g === it.ans ? ' miss' : ' dim') : '';
+    const mark = it.ans ? (g === it.g ? '<span class="qz-mk ok"></span>' : g === it.ans ? '<span class="qz-mk ng"></span>' : '') : '';
+    const lab = gName(g) + (it.ans ? `（${t(g === it.g ? 'quizRight' : 'quizWrong')}）` : '');
+    return `<button type="button" class="qz-ch${cls}" data-g="${g}" aria-keyshortcuts="${g}" aria-label="${esc(lab)} (${g})"${it.ans ? ' aria-disabled="true"' : ''}>${badge(g)}<span class="qz-gn">${esc(gName(g))}</span>${mark}</button>`;
+  }).join('');
+  const last = Q.idx >= SET_SIZE;
+  return `${quizStats()}<article class="card qz-card v${n % 3}" data-id="${m.id}">
+   <div class="cardhead">${m.art ? `<img class="pic" src="${esc(m.art)}" alt="" width="72" height="72" onerror="this.remove()">` : ''}<span class="title qz-q" id="qz-q" tabindex="-1" lang="${it.c}" dir="${it.c === 'ar' ? 'rtl' : 'ltr'}">${esc(w.word)}</span></div>
+   <p class="qz-def"><span class="il">${esc(t('def'))}</span><span class="gl" lang="${gl ? gl.lang : uiLang}" dir="auto">${gl ? (gl.fb ? fb('fbGloss', gl.lang) : '') + esc(gl.t) : esc(t('noDef'))}</span></p>
+   <p class="qz-ask" id="qz-ask">${esc(ask)}</p>
+   <div class="qz-choices" role="group" aria-labelledby="qz-ask">${btns}</div>
+   ${it.ans ? quizResultHtml() + `<div class="qz-nextw"><button type="button" class="k1 qz-next" data-qnext>${esc(t(last ? 'quizFinish' : 'quizNext'))}</button></div>` : ''}
+   <p class="qz-keys">${esc(t('quizKeys'))}</p></article>`;
+}
+function quizBody(focus) {
+  const b = $('qz-body'); if (!b) return;
+  b.innerHTML = quizBodyHtml(); syncFavUi();
+  if (focus === 'next') { const x = b.querySelector('.qz-next'); if (x) x.focus(); }
+  else if (focus === 'q') { const x = b.querySelector('#qz-q') || b.querySelector('#qz-over'); if (x) x.focus({ preventScroll: false }); }
+}
+function quizAnswer(g) {
+  const it = Q && Q.cur; if (!it || it.ans || Q.over || !LANG_GENDERS[it.c].includes(g)) return;
+  it.ans = g; Q.idx++;
+  const right = g === it.g, w = M[it.mi].words[it.c][it.wi];
+  if (right) { Q.right++; Q.streak++; if (Q.streak > qstore.best) { qstore.best = Q.streak; qSave(); } }
+  else { Q.streak = 0; Q.missed.push({ mi: it.mi, c: it.c, wi: it.wi, g: it.g, yours: g }); }
+  quizBody('next');
+  const live = $('qz-live'); if (live) live.textContent = `${t(right ? 'quizRight' : 'quizWrong')}。${t('quizAnswer')}: ${withArt(w.article, w.word)}、${gName(it.g)}（${it.g}）`;
+}
+function quizNext() {
+  if (!Q || Q.over || !Q.cur || !Q.cur.ans) return;
+  if (Q.idx >= SET_SIZE) Q.over = true; else quizAsk();
+  const live = $('qz-live'); if (live) live.textContent = '';
+  quizBody('q');
+}
+function quizSetLangs(next) {
+  qstore.langs = next; qSave();
+  if (Q && Q.cur && !Q.cur.ans && !next.includes(Q.cur.c)) quizAsk(); // 答える前の問題の言語が外れたら、数えずに出し直す
+  render();
+}
+function quizQuit() { Q = null; nav('#/', true); }
+function openQuiz() { if (route.type === 'quiz') return; Q = null; nav(hashFor('quiz')); }
+function onQuizClick(e) {
+  const a = e.target.closest('a[data-nav]'); if (a) { e.preventDefault(); nav(a.getAttribute('href')); return true; }
+  const cl = e.target.closest('[data-qlang]'); if (cl) { const c = cl.dataset.qlang; quizSetLangs(toggleLang(qstore.langs, c, QL)); const b = document.querySelector(`#list [data-qlang="${c}"]`); if (b) b.focus(); return true; }
+  if (e.target.closest('[data-qall]')) { quizSetLangs([...QL]); return true; }
+  if (e.target.closest('[data-qreset]')) { quizSetLangs(resetLangs(QL)); return true; }
+  const ch = e.target.closest('.qz-ch'); if (ch) { quizAnswer(ch.dataset.g); return true; }
+  if (e.target.closest('[data-qnext]')) { quizNext(); return true; }
+  if (e.target.closest('[data-qagain]')) { quizAgain(); render(); quizBody('q'); return true; }
+  if (e.target.closest('[data-qquit]')) { quizQuit(); return true; }
+  return false;
+}
+function onQuizKey(e) {
+  if (e.ctrlKey || e.metaKey || e.altKey || !Q) return false;
+  const tg = e.target, typing = tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.tagName === 'SELECT' || tg.isContentEditable);
+  if (typing) return false;
+  const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+  if (['m', 'f', 'n'].includes(k)) { if (Q.cur && !Q.cur.ans && !Q.over) { e.preventDefault(); quizAnswer(k); } return true; }
+  if (k === 'Enter' && !(tg && tg.closest && tg.closest('button, a'))) { if (Q.cur && Q.cur.ans && !Q.over) { e.preventDefault(); quizNext(); return true; } }
+  return false;
+}
 
 // ---- 検索の索引 ----
 const TIER_RANK = { same: 3, near: 2, related: 1 };
@@ -309,10 +441,11 @@ function parseHash(h) {
   if ((m = s.match(/^\/m\/([A-Za-z0-9_-]+)\/?$/))) return { type: 'meaning', id: m[1], q: '' };
   if (/^\/fav\/?$/.test(s)) return { type: 'fav', q: '', id: '' };
   if (/^\/about\/?$/.test(s)) return { type: 'about', q: '', id: '' };
+  if (/^\/quiz\/?$/.test(s)) return { type: 'quiz', q: '', id: '' };
   if ((m = s.match(/^\/q\/(.*)$/))) { let q = m[1]; try { q = decodeURIComponent(q); } catch { /* そのまま */ } return { type: 'search', q, id: '' }; }
   return { type: 'home', q: '', id: '' };
 }
-const hashFor = (type, v) => type === 'about' ? '#/about' : type === 'fav' ? '#/fav' : type === 'meaning' ? '#/m/' + v : type === 'search' ? '#/q/' + encodeURIComponent(v) : '#/';
+const hashFor = (type, v) => type === 'about' ? '#/about' : type === 'quiz' ? '#/quiz' : type === 'fav' ? '#/fav' : type === 'meaning' ? '#/m/' + v : type === 'search' ? '#/q/' + encodeURIComponent(v) : '#/';
 
 function nav(hash, replace) {
   if (replace) history.replaceState({ d: depth }, '', hash);
@@ -329,11 +462,19 @@ function applyRoute(scroll) {
 }
 function render() {
   const list = $('list'), em = $('empty'), more = $('morewrap');
-  const isAbout = route.type === 'about';
-  $('back').disabled = depth === 0 && !isAbout;
-  $('legend').hidden = isAbout; $('dictbar').hidden = isAbout;
+  const isAbout = route.type === 'about', isQuiz = route.type === 'quiz';
+  $('back').disabled = depth === 0 && !isAbout && !isQuiz;
+  $('legend').hidden = isAbout || isQuiz; $('dictbar').hidden = isAbout || isQuiz;
+  $('quizbtn') && $('quizbtn').setAttribute('aria-current', isQuiz ? 'page' : 'false');
   if (!D) { $('status').textContent = t('loading'); return; }
   let rows, total;
+  if (isQuiz) {
+    $('status').textContent = ''; em.hidden = true; more.hidden = true;
+    document.title = `${t('quizTitle')} - ${BRAND}`;
+    loadQuizStore(); if (!Q) quizStart();
+    list.innerHTML = quizShell(); quizBody();
+    return;
+  }
   if (isAbout) {
     $('status').textContent = ''; em.hidden = true; more.hidden = true;
     document.title = `${t('aboutTitle')} - ${BRAND}`;
@@ -432,6 +573,8 @@ function initChrome() {
   };
   const f = document.createElement('button'); f.id = 'favlist'; f.type = 'button'; f.className = 'rnd k0'; f.hidden = true; f.innerHTML = ICON_STAR + '<span class="rl"></span>'; $('q').closest('.search').appendChild(f);
   f.onclick = () => { if (route.type !== 'fav') nav(hashFor('fav')); };
+  const qz = document.createElement('button'); qz.id = 'quizbtn'; qz.type = 'button'; qz.className = 'rnd k2'; qz.innerHTML = ICON_QUIZ + '<span class="rl"></span>'; $('q').closest('.search').appendChild(qz);
+  qz.onclick = openQuiz;
   const g = document.createElement('span'); g.className = 'vg'; g.hidden = !TTS;
   g.innerHTML = '<span class="vgl"></span><button type="button" data-g="f" aria-pressed="true"></button><button type="button" data-g="m" aria-pressed="false"></button>';
   g.addEventListener('click', (e) => { const b = e.target.closest('button[data-g]'); if (!b) return; vgender = b.dataset.g; g.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.g === vgender)); });
@@ -446,16 +589,18 @@ document.addEventListener('click', (e) => {
   if (nm) nm.classList.toggle('open');
 });
 $('list').addEventListener('click', (e) => {
+  if (route.type === 'quiz' && onQuizClick(e)) return;
   const sp = e.target.closest('.spk');
-  if (sp) { const cell = sp.closest('.cell'); speak(sp.dataset.say, sp.dataset.lang, cell ? cell.querySelector('.c-word') : sp.closest('.ic').querySelector('i')); return; }
+  if (sp) { const cell = sp.closest('.cell'), ex = sp.closest('.ic'), ql = sp.closest('.qz-line'); speak(sp.dataset.say, sp.dataset.lang, cell ? cell.querySelector('.c-word') : ex ? ex.querySelector('i') : ql && ql.querySelector('.mk')); return; }
   const fv = e.target.closest('.fav'); if (fv) { toggleFav(fv.dataset.fav); return; }
   const cp = e.target.closest('.cp'); if (cp) { copyText(cp, cp.dataset.copy); return; }
   const w = e.target.closest('.word.link'); if (w) nav(hashFor('search', w.dataset.w));
 });
 $('list').addEventListener('keydown', (e) => { if (e.key === 'Enter') { const w = e.target.closest('.word.link'); if (w) nav(hashFor('search', w.dataset.w)); } });
 $('more').onclick = () => { shown += PAGE.search; render(); };
-$('back').onclick = () => { if (depth > 0) history.back(); else if (route.type === 'about') nav('#/', true); };
+$('back').onclick = () => { if (depth > 0) history.back(); else if (route.type === 'about' || route.type === 'quiz') nav('#/', true); };
 $('aboutlink').onclick = (e) => { e.preventDefault(); if (route.type !== 'about') nav('#/about'); };
+$('quizlink').onclick = (e) => { e.preventDefault(); openQuiz(); };
 $('brand').onclick = () => nav('#/');
 $('brand').addEventListener('keydown', (e) => { if (e.key === 'Enter') nav('#/'); });
 function syncX() { $('qx').hidden = !$('q').value; }
@@ -468,9 +613,10 @@ $('q').addEventListener('input', (e) => {
 });
 window.addEventListener('popstate', (e) => { depth = (e.state && e.state.d) || 0; applyRoute(false); });
 document.addEventListener('keydown', (e) => {
+  if (route.type === 'quiz' && e.key !== 'Escape' && onQuizKey(e)) return;
   const tg = e.target, typing = tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.isContentEditable);
   if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); $('q').focus(); }
-  else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'meaning' || route.type === 'about' || route.type === 'fav') nav('#/', true); }
+  else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'quiz') quizQuit(); else if (route.type === 'meaning' || route.type === 'about' || route.type === 'fav') nav('#/', true); }
 });
 
 // ヘッダーの統計の札（数は meanings.json から実行時に数える。読み込み前は「…」で幅を固定してある）
@@ -511,7 +657,7 @@ async function boot() {
   M = D.meanings; LC = D.langs.map((l) => l.c).sort((a, b) => ((i) => (i < 0 ? 99 : i))(DICT_LANG_ORDER.indexOf(a)) - ((i) => (i < 0 ? 99 : i))(DICT_LANG_ORDER.indexOf(b)));
   loadDictLangs(); buildDictBar();
   byId = new Map(M.map((m, i) => [m.id, i]));
-  buildIndex();
+  buildIndex(); initQuiz();
   applyRoute(false); renderStats(); loadVisits();
   window.__ng = { ready: true, count: M.length };
 }

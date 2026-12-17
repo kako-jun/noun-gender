@@ -30,7 +30,7 @@ if (!process.argv.includes('--child')) {
   const srv = await startServer(DIST); const jobs = Number(arg('jobs', 6)); const tasks = []; for (const w of WIDTHS) for (const l of LANGS) tasks.push([w, l]);
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'audit-')); const results = []; let next = 0;
   const worker = async () => { while (next < tasks.length) { const [w, l] = tasks[next++]; const out = path.join(tmp, `${w}-${l}.json`);
-    await new Promise(r => spawn(process.execPath, [fileURLToPath(import.meta.url), '--child', ...(ALLL ? ['--all-langs'] : []), ...(STRICT ? ['--strict'] : []), '--widths', String(w), '--langs', l, '--base', srv.url, '--limit', String(LIMIT), '--ids', IDS, '--home', arg('home', '1'), '--json', out], { stdio: ['ignore', 'ignore', process.env.AUDIT_DEBUG ? 'inherit' : 'ignore'], env: process.env }).on('close', r));
+    await new Promise(r => spawn(process.execPath, [fileURLToPath(import.meta.url), '--child', ...(ALLL ? ['--all-langs'] : []), ...(STRICT ? ['--strict'] : []), '--widths', String(w), '--langs', l, '--base', srv.url, '--limit', String(LIMIT), '--ids', IDS, '--home', arg('home', '1'), '--only', arg('only', ''), '--seed', arg('seed', '20261217'), '--css', arg('css', ''), '--json', out], { stdio: ['ignore', 'ignore', process.env.AUDIT_DEBUG ? 'inherit' : 'ignore'], env: process.env }).on('close', r));
     try { const r0 = JSON.parse(fs.readFileSync(out, 'utf8')); results.push({ w, l, ...r0 }); console.error(`done w${w} ${l}: checked ${r0.widths[w].checked}, violations ${r0.violations.length} (${results.length}/${tasks.length})`); } catch { results.push({ w, l, error: true, violations: [], widths: {} }); } } };
   await Promise.all(Array.from({ length: jobs }, worker));
   let total = 0, all = [];
@@ -55,13 +55,13 @@ const BASE = arg('base', '') + (process.argv.includes('--all-langs') ? '?ui=all'
 function collect() {
   const items = []; let uid = 0; const XH = t => /^[^A-Za-z\u00C0-\u024F\u0400-\u04FF]*[A-Za-z\u00C0-\u024F\u0400-\u04FF]/.test(t.trim()) ? 0.5 : /[\u3040-\u9FFF]/.test(t) ? 0.1 : 0.2; // 欧文・キリル文字は x-height 帯（インク量が多い帯）の中心、それ以外は字面全体
   const ABS = r => ({ x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height });
-  const label = e => (e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).join('.') : '')).slice(0, 48);
-  const visible = e => { const r = e.getBoundingClientRect(); const cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none'; };
+  const label = e => (e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).join('.') : '') + (e.tagName.toLowerCase() === 'svg' && e.closest('[id]') ? '@' + e.closest('[id]').id : '')).slice(0, 48); // svg は祖先の id も出す（どのアイコンか分かるように）
+  const visible = e => { if (e.closest('.sr')) return false; const r = e.getBoundingClientRect(); const cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none'; };
   const isInv = e => { // 反転（インク地に紙色の字）
     const cs = getComputedStyle(e);
     return /url|gradient/.test(cs.backgroundImage) && (e.matches('.hit,.playing,.fb,.g-m,[aria-pressed="true"],.c-word.hit,.pl.hit b') || e.closest('[aria-pressed="true"],.c-word.hit,.c-word.playing,.ic.ex.playing,.fb,.g-m,.pl.hit b'));
   };
-  const containerSel = '.stats,.site-foot,.cardhead,.cell,.row>.lang,.search,.uilang,.dictbar,.ib,.lb,.sw,header,.status,.notice,.matched,.vg';
+  const containerSel = '.stats,.site-foot,.cardhead,.cell,.row>.lang,.search,.uilang,.dictbar,.ib,.lb,.sw,header,.status,.notice,.matched,.vg,.qz-line,.qz-verdict';
   // 文字を直接持つ要素
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   const seen = new Map();
@@ -126,18 +126,28 @@ const THR = { ink: 150, inv: 170 };
 const summary = { widths: {}, violations: [], total: 0 };
 for (const w of WIDTHS) {
   const page = await browser.newPage({ viewport: { width: w, height: 900 }, deviceScaleFactor: DPR });
+  await page.addInitScript((seed) => { let x = seed; Math.random = () => { x = (x * 1664525 + 1013904223) % 4294967296; return x / 4294967296; }; }, Number(arg('seed', 20261217))); // クイズの出題を毎回同じにする（再現できる検査）
   await page.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '12345' })); // 本番のカウンターを増やさない（フッターのカウンターも測る）
   await page.goto(BASE);
   await page.waitForFunction(() => window.__ng && window.__ng.ready);
   let ids = await page.evaluate(() => fetch('meanings.json').then((r) => r.json()).then((d) => d.meanings.map((m) => m.id)));
   if (IDS) ids = ids.filter((i) => IDS.split(',').includes(i));
   if (LIMIT) ids = ids.slice(0, LIMIT);
+  if (arg('css', '')) await page.addStyleTag({ content: arg('css', '') }); // 実験用: 追加の CSS を重ねて測る（調整値の探索）
   await page.addStyleTag({ content: '*{text-decoration:none!important}body::after{display:none!important}*{caret-color:transparent!important}' });
   let checked = 0, viol = [];
   for (const lang of LANGS) {
     { const b = page.locator(`#uilang button[data-c=${lang}]`); if (await b.count()) await b.click(); else await page.selectOption('#uilangsel', lang); }
-    for (const st of [...(arg('home', '1') === '0' ? [] : ['#/']), ...ids.map((i) => '#/m/' + i)]) {
-    await page.evaluate((h) => { location.hash = h; document.getElementById('legend').hidden = h !== '#/'; scrollTo(0, 0); }, st);
+    // クイズ（#/quiz）は、答える前（#/quiz）と答えた後（#/quiz!）の2状態を測る
+    for (const st of arg('only', '') ? arg('only', '').split(',') : [...(arg('home', '1') === '0' ? [] : ['#/', '#/quiz', '#/quiz!']), ...ids.map((i) => '#/m/' + i)]) {
+    await page.evaluate((h) => { location.hash = h.replace('!', ''); document.getElementById('legend').hidden = h !== '#/'; scrollTo(0, 0); }, st);
+    if (st.startsWith('#/quiz')) {
+      await page.evaluate(() => document.activeElement && document.activeElement.blur());
+      const answered = await page.evaluate(() => !!document.querySelector('.qz-res'));
+      if (st.endsWith('!') && !answered) await page.keyboard.press('m');
+      if (!st.endsWith('!') && answered) await page.keyboard.press('Enter');
+      await page.waitForTimeout(60);
+    }
     await page.waitForFunction(() => [...document.images].every((i) => i.complete));
     const { items, frames } = await page.evaluate(collect);
     const H = await page.evaluate(() => document.documentElement.scrollHeight);
