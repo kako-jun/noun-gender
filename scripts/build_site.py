@@ -10,6 +10,7 @@
     css/ js/ assets/ site/ をそのまま
     meanings.json   意味の全データ（画面に要る項目だけ。source・evidence は落とす）
     meaning-art/    挿絵（meanings.json の art が指す、実在するファイルだけ）
+    robots.txt  sitemap.xml（トップのみ）  manifest.webmanifest  og-image.png（site/ から）
     404.html  _headers  favicon.ico  apple-touch-icon.png（ルート直下）
 
 データの件数に依存しない（1件でも数千件でも同じ手順）。検査が通らなければ dist は作らない（終了コード 1）。
@@ -54,6 +55,15 @@ HEADERS = """# 静的アセットの配信ヘッダ（Cloudflare Workers static 
   Cache-Control: public, max-age=300
 /meanings.json
   Cache-Control: public, max-age=300
+"""
+
+ROBOTS = "User-agent: *\nAllow: /\n\nSitemap: https://noun-gender.llll-ll.com/sitemap.xml\n"
+
+# まずトップだけ。意味ごとの個別 URL は、意味ごとの静的ページを作る次の作業で足す。
+SITEMAP = """<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://noun-gender.llll-ll.com/</loc><lastmod>{lastmod}</lastmod></url>
+</urlset>
 """
 
 ROOT_ICONS = ["favicon.ico", "apple-touch-icon.png"]  # ブラウザがルート直下の既定パスで取りに来る（scripts/gen_icons.py が site/ に作る）
@@ -122,7 +132,12 @@ def build(data_dir: Path, site_dir: Path, art_dir: Path, out_dir: Path, validate
     shutil.copytree(site_dir, out_dir)
     (out_dir / "meanings.json").write_text(body, encoding="utf-8")
     index = out_dir / "index.html"
-    index.write_text(index.read_text(encoding="utf-8").replace("__DATA_VERSION__", version).replace("__BUILD__", build_label()), encoding="utf-8")
+    html = index.read_text(encoding="utf-8").replace("__DATA_VERSION__", version).replace("__BUILD__", build_label())
+    html = html.replace("__N_MEANINGS__", str(len(meanings))).replace("__N_LANGS__", str(len(vm.LANGS)))
+    html = html.replace("__LANGS_JSON__", json.dumps(vm.LANGS))
+    index.write_text(html, encoding="utf-8")
+    (out_dir / "robots.txt").write_text(ROBOTS, encoding="utf-8")
+    (out_dir / "sitemap.xml").write_text(SITEMAP.format(lastmod=build_label()), encoding="utf-8")
     if arts:
         (out_dir / "meaning-art").mkdir()
         for a in arts:
@@ -150,7 +165,7 @@ def build_label() -> str:
 
 
 def check_icons(out_dir: Path) -> None:
-    for f in ROOT_ICONS + [f"assets/{n}" for n in ("favicon-16.png", "favicon-32.png", "favicon-48.png", "icon-192.png", "icon-512.png")]:
+    for f in ROOT_ICONS + [f"assets/{n}" for n in ("favicon-16.png", "favicon-32.png", "favicon-48.png", "icon-192.png", "icon-512.png", "icon-maskable-192.png", "icon-maskable-512.png")] + ["manifest.webmanifest", "og-image.png"]:
         if not (Path(out_dir) / f).is_file():
             raise SystemExit(f"アイコン {f} が無い（uv run --with pillow python3 scripts/gen_icons.py）")
 

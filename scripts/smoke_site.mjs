@@ -368,6 +368,27 @@ try {
     for (const [u, re] of [['assets/favicon-16.png', /image\/png/], ['assets/favicon-32.png', /image\/png/], ['assets/favicon-48.png', /image\/png/], ['apple-touch-icon.png', /image\/png/], ['assets/icon-192.png', /image\/png/], ['assets/icon-512.png', /image\/png/], ['favicon.ico', /image\/(x-icon|vnd\.microsoft\.icon)/]]) {
       const r = await fetch(base + u); ok(r.status === 200 && re.test(r.headers.get('content-type') || ''), `アイコン ${u} が 200 (${r.headers.get('content-type')})`);
     }
+    for (const u of ['assets/icon-maskable-192.png', 'assets/icon-maskable-512.png']) { const r = await fetch(base + u); ok(r.status === 200 && /image\/png/.test(r.headers.get('content-type') || ''), `アイコン ${u} が 200`); }
+    // PWA manifest・共有カード・SEO
+    const mr = await fetch(base + 'manifest.webmanifest'); const mf = await mr.json().catch(() => null);
+    ok(mr.status === 200 && mf && mf.name === 'Noun Gender' && mf.display === 'standalone' && mf.start_url && mf.background_color === '#e6d9b4', 'manifest.webmanifest が 200・JSON として妥当');
+    const pngSize = async (u) => { const b = Buffer.from(await (await fetch(base + u)).arrayBuffer()); return b.readUInt32BE(16) + 'x' + b.readUInt32BE(20); };
+    for (const ic of (mf?.icons || [])) { const r = await fetch(base + ic.src); ok(r.status === 200 && (await pngSize(ic.src)) === ic.sizes && ['any', 'maskable'].includes(ic.purpose), `manifest のアイコン ${ic.src} が ${ic.sizes}（${ic.purpose}）`); }
+    ok((mf?.icons || []).some((i) => i.purpose === 'maskable') && (mf?.icons || []).some((i) => i.sizes === '512x512' && i.purpose === 'any'), 'manifest に any 512 と maskable がある');
+    const og = await fetch(base + 'og-image.png'); ok(og.status === 200 && /image\/png/.test(og.headers.get('content-type') || '') && (await pngSize('og-image.png')) === '1200x630', 'og-image.png が 200 で 1200x630');
+    const meta = (re) => (html.match(re) || [])[1];
+    ok(meta(/<link rel="canonical" href="([^"]+)"/) === 'https://noun-gender.llll-ll.com/', 'canonical が本番トップ');
+    ok(meta(/<link rel="manifest" href="([^"]+)"/) === 'manifest.webmanifest', 'index.html が manifest を指す');
+    ok(meta(/<meta property="og:image" content="([^"]+)"/) === 'https://noun-gender.llll-ll.com/og-image.png' && meta(/og:image:width" content="(\d+)"/) === '1200' && meta(/og:image:height" content="(\d+)"/) === '630', 'og:image・width・height');
+    ok(meta(/<meta property="og:url" content="([^"]+)"/) === 'https://noun-gender.llll-ll.com/' && meta(/<meta property="og:type" content="([^"]+)"/) === 'website' && !!meta(/<meta property="og:site_name" content="([^"]+)"/) && !!meta(/<meta property="og:locale" content="([^"]+)"/), 'og:url・type・site_name・locale');
+    ok(meta(/<meta name="twitter:card" content="([^"]+)"/) === 'summary_large_image' && !!meta(/twitter:title" content="([^"]+)"/) && !!meta(/twitter:description" content="([^"]+)"/) && meta(/twitter:image" content="([^"]+)"/) === 'https://noun-gender.llll-ll.com/og-image.png', 'twitter:card・title・description・image');
+    const desc = meta(/<meta name="description" content="([^"]+)"/) || '';
+    ok(!/__[A-Z_]+__/.test(html) && new RegExp(`${data.langs.length} languages, ${data.meanings.length} meanings`).test(desc), `description の数字がデータと一致（${data.langs.length}言語・${data.meanings.length}意味）`);
+    try { const ld = JSON.parse(meta(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)); const t = ld['@graph'].map((x) => x['@type']); ok(t.includes('WebSite') && t.includes('DefinedTermSet') && ld['@graph'][0].inLanguage.length === data.langs.length, 'JSON-LD（WebSite・DefinedTermSet）が妥当'); } catch (e) { ok(false, 'JSON-LD が JSON として読めない: ' + e.message); }
+    const rb = await fetch(base + 'robots.txt'); const rt = await rb.text();
+    ok(rb.status === 200 && /User-agent: \*/.test(rt) && /Allow: \//.test(rt) && /Sitemap: https:\/\/noun-gender\.llll-ll\.com\/sitemap\.xml/.test(rt), 'robots.txt が 200・Allow・Sitemap');
+    const sm = await fetch(base + 'sitemap.xml'); const st = await sm.text();
+    ok(sm.status === 200 && /<urlset/.test(st) && /<loc>https:\/\/noun-gender\.llll-ll\.com\/<\/loc>/.test(st), 'sitemap.xml が 200・トップを含む');
     const hs = await fetch(base); ok((hs.headers.get('x-content-type-options') || '') === 'nosniff' || /localhost|127\.0\.0\.1/.test(base), 'X-Content-Type-Options: nosniff（ローカルの簡易サーバーは対象外）');
   }
 } finally {

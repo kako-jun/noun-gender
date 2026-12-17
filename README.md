@@ -21,7 +21,8 @@ uv run --with jsonschema==4.26.0 python3 scripts/build_site.py      # validate d
 uv run --with jsonschema==4.26.0 --with pytest python3 -m pytest scripts/tests/test_build_site.py
 PW_FROM=<dir containing node_modules/playwright-core> node scripts/smoke_site.mjs   # real-browser golden path (1280px / 375px)
 PW_FROM=... node scripts/audit_center.mjs                           # pixel check of vertical centring (representative meanings x published languages; add --all-langs for all 11; all 100 take hours)
-npx wrangler deploy --config wrangler.site.jsonc                    # static Workers deploy (workers.dev; no production route yet)
+uv run --with pillow python3 scripts/gen_og.py                       # regenerate the share card site/og-image.png
+npx wrangler deploy --config wrangler.site.jsonc                    # static Workers deploy (production: noun-gender.llll-ll.com)
 ```
 
 Build, deploy and the data flow: [docs/site-architecture.md](docs/site-architecture.md) (Japanese). The meaning data format: `data/schema/meaning.schema.json`.

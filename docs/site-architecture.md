@@ -1,6 +1,6 @@
 # 新サイトの構成（静的・意味中心）
 
-最終更新: 2026-12-17。状態: **2026-12-17 に本番（noun-gender.llll-ll.com）へ切替済み**（「切替の手順」の実施記録を参照）。試験用 `noun-gender-site`（workers.dev）はまだ残っている。新サイトは101意味（m001〜m101・1349語・挿絵101枚）が入っている。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。旧サイトの構成は [architecture.md](./architecture.md)（切替まで有効）。
+最終更新: 2026-12-17。状態: **2026-12-17 に本番（noun-gender.llll-ll.com）へ切替済み**（「切替の手順」の実施記録を参照）。試験用 `noun-gender-site`（workers.dev）は 2026-12-17 に削除済み。新サイトは101意味（m001〜m101・1349語・挿絵101枚）が入っている。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。旧サイトの構成は [architecture.md](./architecture.md)（切替まで有効）。
 
 ## 方針
 
@@ -87,7 +87,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 
 ## 切替の手順（本番 noun-gender.llll-ll.com を新サイトへ）
 
-**実施済み（2026-12-17、方式 A）**: 旧 D1 を `wrangler d1 export` で退避（リポ外 `~/backups/noun-gender-d1-2026-12-17.sql`、約18MB）→ `wrangler.site.jsonc` を本番用（`name: noun-gender`・routes・`workers_dev: false`）にして `wrangler deploy`（新 Version ID `0ee199f5-cf29-464f-adb9-110b8f561d64`）。確認結果: `/` 200（Noun Gender・意味 101・語 1,349・英語が先頭）、意味ページ m019・m084、検索、アイコン各種 200、`_headers`（nosniff・X-Frame-Options・Referrer-Policy）、存在しないパスと旧 `/api/*` は 404、本番ホストでカウンター加算（Views 88→89）、1280・768・375px で横はみ出し 0、`smoke_site.mjs --base` 本番で 355 PASS（FAIL 2 は「localhost では increment しない」の確認が本番ホストで当然反転するだけ）。戻し方: 旧 Version `0de91d09-d794-4494-a11b-7aef4dbeffe5` へ `npx wrangler rollback 0de91d09-d794-4494-a11b-7aef4dbeffe5 --name noun-gender`（D1・KV の割り当ては旧バージョンに残っている）。試験用 Worker・旧 D1・KV・旧コード・旧 CI は未削除。
+**実施済み（2026-12-17、方式 A）**: 旧 D1 を `wrangler d1 export` で退避（リポ外 `~/backups/noun-gender-d1-2026-12-17.sql`、約18MB）→ `wrangler.site.jsonc` を本番用（`name: noun-gender`・routes・`workers_dev: false`）にして `wrangler deploy`（新 Version ID `0ee199f5-cf29-464f-adb9-110b8f561d64`）。確認結果: `/` 200（Noun Gender・意味 101・語 1,349・英語が先頭）、意味ページ m019・m084、検索、アイコン各種 200、`_headers`（nosniff・X-Frame-Options・Referrer-Policy）、存在しないパスと旧 `/api/*` は 404、本番ホストでカウンター加算（Views 88→89）、1280・768・375px で横はみ出し 0、`smoke_site.mjs --base` 本番で 355 PASS（FAIL 2 は「localhost では increment しない」の確認が本番ホストで当然反転するだけ）。戻し方: 旧 Version `0de91d09-d794-4494-a11b-7aef4dbeffe5` へ `npx wrangler rollback 0de91d09-d794-4494-a11b-7aef4dbeffe5 --name noun-gender`（D1・KV の割り当ては旧バージョンに残っている）。試験用 Worker は同日削除済み（`wrangler delete --name noun-gender-site`、workers.dev の試験 URL は 404、本番は 200 のまま）。旧 D1・KV・旧コード・旧 CI は未削除。
 
 旧 Worker の名前は `noun-gender`（旧 `wrangler.jsonc`。ルート `noun-gender.llll-ll.com/*`、D1 `noun-gender-db`・KV `CACHE` つき）。
 
@@ -101,7 +101,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 1. 新設定を用意する（`wrangler.site.jsonc` の `name` を `noun-gender` に、`routes` と `"workers_dev": false` を足す。コミットは切替の PR で）。
 2. `uv run --with jsonschema==4.26.0 python3 scripts/build_site.py` → `npx wrangler deploy --config wrangler.site.jsonc`。
 3. `https://noun-gender.llll-ll.com/` で、一覧・検索・意味ページ・`/favicon.ico`・404 を確認し、`smoke_site.mjs --base https://noun-gender.llll-ll.com`（カウンターは `increment` になるので、検査時は API をスタブにする）。
-4. 問題なければ、次の表のとおり旧コードを削除する PR を出す。試験用 Worker は切替後に `npx wrangler delete --name noun-gender-site` で消す（workers.dev の試験 URL が無くなる）。D1・KV の実体は、新サイトが落ち着いてから `wrangler d1 delete`・`wrangler kv namespace delete` で消す（先に消さない）。
+4. 問題なければ、次の表のとおり旧コードを削除する PR を出す。試験用 Worker は削除済み（手順: `npx wrangler delete --name noun-gender-site`。本番の `noun-gender` と取り違えない）。D1・KV の実体は、新サイトが落ち着いてから `wrangler d1 delete`・`wrangler kv namespace delete` で消す（先に消さない）。
 
 ### 旧コード削除の範囲（切替の後に行う）
 
@@ -193,3 +193,11 @@ kako-jun 決定 2026-12-17: 「なし」を表す記号を空白・横棒・そ�
 - 切替の後に入れるもの: About・クイズ・ダークテーマ・意味ごとの個別 URL（共有）・sitemap。
 - Wiktionary のライセンス表示は切替の条件にしない（kako-jun 決定 2026-12-17）。
 - 旧 URL の転送は不要（旧サイトを見ている人はいない。後方互換性は持たない）。
+
+
+## PWA・共有カード・SEO（トップページ分）
+
+- `site/manifest.webmanifest`（name・short_name「Noun Gender」、standalone、背景・テーマ色 #e6d9b4）。アイコンは通常 192/512 と maskable 192/512（紙色の余白に絵を 62% で置く。`scripts/gen_icons.py`）。Service Worker は入れない（manifest のみ）。
+- 共有カード `site/og-image.png`（1200x630）は `uv run --with pillow python3 scripts/gen_og.py` で再生成。数字は画像に入れない。
+- `index.html` の description・og・twitter・JSON-LD（WebSite・DefinedTermSet）の「N 言語・M 意味」は `build_site.py` がデータから埋める（`__N_LANGS__`・`__N_MEANINGS__`・`__LANGS_JSON__`）。`robots.txt`・`sitemap.xml`（トップのみ）も `build_site.py` が dist に出す。smoke が全部の 200・寸法・内容を検査する。
+- **次の作業**: URL が `#/m/m019` のハッシュ方式のままでは意味ごとの共有カード・検索流入が効かない。意味ごとの静的ページ＋個別 OG 画像＋sitemap 拡張を作る。
