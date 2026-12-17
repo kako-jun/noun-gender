@@ -51,3 +51,16 @@ for name, (src, n) in outs.items():
 shrink(big, 180).save(ROOT / "site" / "apple-touch-icon.png", optimize=True)
 ico = [shrink(small, n) for n in (16, 32, 48)]
 ico[2].save(ROOT / "site" / "favicon.ico", format="ICO", sizes=[(16, 16), (32, 32), (48, 48)], append_images=ico[:2])
+
+# PWA の maskable アイコン: 紙色の余白に絵を 62% で置く（OS が円・角丸に切っても安全領域＝中央 80% 円に収まる）
+# 縁の色は絵の外周の平均、貼り付けは縁をぼかして段差を消す
+ring = [big.getpixel((x, y)) for x in range(0, big.width, 8) for y in (30, big.height - 30)] + [big.getpixel((x, y)) for y in range(0, big.height, 8) for x in (30, big.width - 30)]
+paper = tuple(round(sum(c[i] for c in ring) / len(ring)) for i in range(3))
+for n in (192, 512):
+    canvas = Image.new("RGB", (n, n), paper)
+    inner = round(n * 0.62)
+    mask = Image.new("L", (inner, inner), 0)
+    ImageDraw.Draw(mask).rectangle((inner // 40,) * 2 + (inner - inner // 40,) * 2, fill=255)
+    mask = mask.filter(ImageFilter.GaussianBlur(inner / 60))
+    canvas.paste(shrink(big, inner), ((n - inner) // 2, (n - inner) // 2), mask)
+    canvas.save(a / f"icon-maskable-{n}.png", optimize=True)
