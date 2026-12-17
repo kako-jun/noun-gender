@@ -12,7 +12,11 @@ const pw = loadPlaywright();
 let base = arg('base', ''), srv = null;
 if (!base) { srv = await startServer(path.resolve(here, '..', 'dist')); base = srv.url; }
 if (!base.endsWith('/')) base += '/';
+const ALL = process.argv.includes('--all-langs'); // 非公開の言語も確認する（?ui=all で全言語を選べる）
+const ENTRY = ALL ? base + '?ui=all' : base;
 
+// UI言語の切替（2言語はセグメントのボタン、3言語以上はプルダウン）
+const setUi = async (page, c) => { const b = page.locator(`#uilang button[data-c=${c}]`); if (await b.count()) await b.click(); else await page.selectOption('#uilangsel', c); };
 let fails = 0;
 const ok = (cond, msg) => { console.log(`${cond ? 'PASS' : 'FAIL'} ${msg}`); if (!cond) fails++; };
 const browser = await launch(pw);
@@ -38,7 +42,7 @@ try {
     const cards = () => page.locator('#list .card').count();
     const overflow = () => page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
 
-    await page.goto(base); await ready();
+    await page.goto(ENTRY); await ready();
     ok((await page.evaluate(() => document.documentElement.lang)) === 'ja', 'ブラウザの言語(ja)が既定の見る言語');
     ok((await cards()) >= 1, '一覧にカードが出る');
     ok((await page.locator('h1').innerText()) === 'Noun Gender', 'ブランド名は Noun Gender');
@@ -67,28 +71,136 @@ try {
     if (gl) { const gq = gl.gloss.ja.slice(0, 4); await page.fill('#q', gq); await page.waitForTimeout(100); ok((await page.locator(`#list .card[data-id=${gl.id}]`).count()) === 1, `定義文「${gq}」で引ける`); }
     await page.fill('#q', q); await page.waitForTimeout(100);
 
-    await page.click('#views button[data-c=fr]');
-    ok((await page.evaluate(() => document.documentElement.lang)) === 'fr', '言語切替（fr）');
-    ok((await page.evaluate(() => localStorage.getItem('ng.view'))) === 'fr', '選択が localStorage に保存される');
+    await setUi(page, 'en');
+    ok((await page.evaluate(() => document.documentElement.lang)) === 'en', '言語切替（en）');
+    ok((await page.evaluate(() => localStorage.getItem('ng.ui'))) === 'en', '選択が localStorage に保存される');
     await page.reload(); await ready();
-    ok((await page.evaluate(() => document.documentElement.lang)) === 'fr', '再読み込み後も fr');
-    await page.click('#views button[data-c=ar]');
-    ok((await page.evaluate(() => document.documentElement.dir)) === 'rtl', 'ar は dir=rtl');
-    ok(!(await overflow()), 'ar で横にはみ出さない');
-    await page.click('#views button[data-c=ja]');
+    ok((await page.evaluate(() => document.documentElement.lang)) === 'en', '再読み込み後も en');
+    ok((await page.locator(ALL ? '#uilangsel option' : '#uilang button[data-c]').count()) === (ALL ? 11 : 2), `切替に並ぶ言語の数（${ALL ? 11 : 2}）`);
+    const vb = await page.locator('#uilang').boundingBox(), hb = await page.evaluate(() => { const r = document.createRange(); r.selectNodeContents(document.querySelector('h1')); const b = r.getBoundingClientRect(); return { x: b.x, y: b.y, width: b.width }; });
+    ok(vb.x + vb.width <= width && vb.x >= 0 && (vb.y + vb.height <= hb.y + 1 || vb.x >= hb.x + hb.width || vb.x + vb.width <= hb.x), '右上の言語切替がロゴと重ならず画面内');
+    // 非公開の言語は保存値でも選べない
+    await page.evaluate(() => localStorage.setItem('ng.ui', 'fr')); await page.reload(); await ready();
+    ok(!ALL ? ['ja', 'en'].includes(await page.evaluate(() => document.documentElement.lang)) : true, '保存値が非公開の言語なら ja/en に落ちる');
+    await page.evaluate(() => localStorage.setItem('ng.ui', 'en'));
+    if (ALL) {
+      await setUi(page, 'ar');
+      ok((await page.evaluate(() => document.documentElement.dir)) === 'rtl', 'ar は dir=rtl');
+      ok(!(await overflow()), 'ar で横にはみ出さない');
+    }
+    await setUi(page, 'ja');
 
     ok((await page.locator('#list .spk').count()) >= 1, '音声ボタンが DOM にある');
     ok((await page.locator('#list .cp').count()) >= 1, 'コピーボタンがある');
 
     await page.fill('#q', ''); await page.waitForTimeout(100);
     ok(new URL(page.url()).hash === '#/', '検索を空にすると一覧に戻る');
+    const xShown = () => page.evaluate(() => getComputedStyle(document.getElementById('qx')).display !== 'none');
+    ok(!(await xShown()), '入力が空なら×は出ない');
+    await page.fill('#q', q); await page.waitForTimeout(100);
+    ok(await xShown(), '入力があると×が出る');
+    const xb = await page.locator('#qx').boundingBox(), qb = await page.locator('#q').boundingBox();
+    ok(xb.width >= 40 && xb.height >= 40, '×のタップ領域が約44px');
+    await page.click('#qx'); await page.waitForTimeout(100);
+    ok((await page.inputValue('#q')) === '' && new URL(page.url()).hash === '#/' && !(await xShown()), '×で入力が空になり検索が解除される');
+    ok(await page.evaluate(() => document.activeElement && document.activeElement.id === 'q'), '×の後フォーカスは入力欄');
     await page.click('#rnd'); await page.waitForTimeout(100);
     ok(/^#\/m\/m\d+$/.test(new URL(page.url()).hash) && (await cards()) === 1, 'ランダムで1つの意味へ');
+
+    // 画面の状態は URL に従う: 戻った先で入力欄・件数・×が URL と一致する
+    {
+      const qv = () => page.inputValue('#q'), hash = () => decodeURIComponent(new URL(page.url()).hash);
+      const xs = () => page.evaluate(() => getComputedStyle(document.getElementById('qx')).display !== 'none');
+      const home = async (label) => { await page.waitForTimeout(150); ok(hash() === '#/' && (await qv()) === '' && !(await xs()) && (await cards()) === homeN, `${label}: トップは入力欄が空・×なし・最初の件数`); };
+      await page.goto(ENTRY + '#/'); await ready();
+      const homeN = await cards();
+      // 検索へは語リンク（pushState）で入る。入力欄の打鍵は replaceState なので戻る対象にならない
+      const toSearch = async () => { await page.goto(ENTRY + '#/'); await ready(); await page.locator('#list .word.link').first().click(); await page.waitForTimeout(150); };
+      await toSearch();
+      ok((await qv()) !== '' && (await xs()), '語リンクで検索へ: 入力欄に語・×あり');
+      await page.click('#back'); await home('検索→アプリの戻る');
+      await toSearch(); await page.goBack(); await home('検索→ブラウザの戻る');
+      await toSearch(); await page.click('#qx'); await home('検索→×');
+      await toSearch(); await page.keyboard.press('Escape'); await home('検索→Esc');
+      await toSearch(); const q1 = await qv();
+      await page.click('#rnd'); await page.waitForTimeout(150);
+      await page.click('#back'); await page.waitForTimeout(150);
+      ok((await qv()) === q1 && hash() === '#/q/' + q1 && (await xs()), '検索→意味カード→戻る: 入力欄が検索語に戻り×あり');
+      await page.click('#back'); await home('その先の戻る');
+      await page.goto(ENTRY + '#/q/' + encodeURIComponent(q)); await ready();
+      ok((await qv()) === q && (await xs()), '#/q/… 直アクセスで入力欄に語が入る');
+      await page.goto(ENTRY + '#/'); await page.waitForTimeout(150);
+      await page.goBack(); await page.waitForTimeout(150);
+      await page.goForward(); await home('直アクセス→トップ→戻る→進む');
+      await toSearch(); await setUi(page, 'en'); await page.waitForTimeout(100); await page.click('#back'); await home('検索→言語切替→戻る');
+      await setUi(page, 'ja');
+      ok((await cards()) === homeN, 'トップのカード数が最初と同じ');
+    }
+
+    // 凡例の記号が語の行の実物と同じ幅・色・見た目か（getComputedStyle）
+    {
+      await page.goto(ENTRY + '#/'); await ready();
+      const r = await page.evaluate(() => {
+        const sty = (e, ps) => { const c = getComputedStyle(e); return ps.map((p) => c[p]).join('|'); };
+        const out = [];
+        for (const k of ['same', 'near', 'far']) {
+          const li = document.querySelector(`.legend .meter i.b-${k}`), ri = document.querySelector(`#list .c-bar .meter i.b-${k}`);
+          if (!li) { out.push([`bar ${k}`, 0, 0, 'missing']); continue; } if (!ri) continue;
+          const w = (e) => Math.round(e.getBoundingClientRect().width * 10) / 10 + '/' + Math.round(e.parentNode.getBoundingClientRect().width);
+          out.push([`bar ${k}`, w(li) + ' ' + sty(li, ['backgroundColor', 'height']), w(ri) + ' ' + sty(ri, ['backgroundColor', 'height'])]);
+        }
+        for (const g of ['m', 'f', 'n']) {
+          const li = document.querySelector(`.legend .badge.g-${g}`), ri = document.querySelector(`#list .badge.g-${g}`);
+          if (li && ri) out.push([`badge ${g}`, sty(li, ['color', 'backgroundColor', 'fontSize', 'width', 'height']), sty(ri, ['color', 'backgroundColor', 'fontSize', 'width', 'height'])]);
+        }
+        const lu = document.querySelector('.legend .unv'), ru = document.querySelector('#list .unv');
+        if (lu && ru) out.push(['stamp', sty(lu, ['color', 'fontSize', 'transform', 'borderImageSource']), sty(ru, ['color', 'fontSize', 'transform', 'borderImageSource'])]);
+        return out;
+      });
+      for (const [name, a, b, miss] of r) ok(!miss && a === b, `凡例の${name}が語の行と一致 (${a} / ${b})`);
+    }
+
+    // UI言語と辞書言語は独立: 辞書言語の選択だけが語の行に出る
+    {
+      await page.goto(ENTRY + '#/'); await ready();
+      const rows = () => page.evaluate(() => [...document.querySelectorAll('#list .card:first-child .row')].map((r) => r.dataset.lang).join(','));
+      const ui = () => page.evaluate(() => document.documentElement.lang);
+      const all = (await rows()).split(',').length;
+      ok(all >= 8, `辞書言語の初期は全言語（${all} 行）`);
+      const ui0 = await ui();
+      await page.click('#dictchips button[data-w=de]'); await page.waitForTimeout(100);
+      const r1 = await rows();
+      ok(!r1.split(',').includes('de') && r1.split(',').length === all - 1 && (await ui()) === ui0, '辞書言語を外すと語の行から消え、UI言語は変わらない');
+      ok((await page.evaluate(() => localStorage.getItem('ng.dict'))).indexOf('de') < 0 && (await page.evaluate(() => localStorage.getItem('ng.ui'))) !== (await page.evaluate(() => localStorage.getItem('ng.dict'))), '保存キーが別（ng.dict / ng.ui）');
+      await setUi(page, ui0 === 'ja' ? 'en' : 'ja'); await page.waitForTimeout(100);
+      ok((await rows()) === r1 && (await ui()) !== ui0, 'UI言語を変えても辞書言語の選択は変わらない');
+      await page.reload(); await ready();
+      ok((await rows()) === r1, '辞書言語の選択が再読み込み後も残る');
+      // 最低1言語は残る
+      for (const c of r1.split(',')) { await page.evaluate((c) => { const b = document.querySelector(`#dictchips button[data-w=${c}]`); if (b.getAttribute('aria-pressed') === 'true') b.click(); }, c); }
+      ok((await rows()).split(',').filter(Boolean).length === 1, '辞書言語は全部オフにならない（1言語は残る）');
+      await page.click('#dictall'); await page.waitForTimeout(100);
+      ok((await rows()).split(',').length === all, '「すべて」で全言語に戻る');
+      // 非表示の言語の語にだけ一致 → 他の言語で一致と出る
+      await page.evaluate(() => document.querySelector('#dictchips button[data-w=fr]').click());
+      await page.fill('#q', q); await page.waitForTimeout(100);
+      ok((await page.locator('#list .card').count()) >= 1, '辞書言語に関係なく全言語の語が検索に当たる');
+      await page.click('#dictall');
+      await setUi(page, 'ja'); await page.fill('#q', ''); await page.waitForTimeout(100);
+    }
+
+    // 定義の領域に表示言語以外（英語併記）が出ない
+    for (const lg of ALL ? ['ja', 'en', 'ar'] : ['ja', 'en']) {
+      await page.goto(ENTRY + '#/'); await ready(); await setUi(page, lg); await page.waitForTimeout(100);
+      const gl = await page.evaluate(() => [...document.querySelectorAll('#list .card .ib')].filter((b) => b.querySelector('.gl')).map((b) => ({ n: b.querySelectorAll('.gl').length, subs: b.querySelectorAll('.gl.sub').length, langs: [...b.querySelectorAll('.gl')].map((g) => g.lang), txt: b.innerText })));
+      ok(gl.length > 0 && gl.every((g) => g.n === 1 && g.subs === 0 && g.langs.every((l) => l === lg)) && !gl.some((g) => /(^|\n)en: /.test(g.txt)), `${lg} 表示: 定義は表示言語のみ（英語併記なし）`);
+    }
+    await setUi(page, 'ja');
 
     // 共有 URL を新しいタブで直に開く
     for (const hash of [`#/m/${first.id}`, '#/q/' + encodeURIComponent(q)]) {
       const p2 = await ctx.newPage(); p2.on('pageerror', (e) => errors.push(String(e)));
-      await p2.goto(base + hash); await p2.waitForFunction(() => window.__ng && window.__ng.ready);
+      await p2.goto(ENTRY + hash); await p2.waitForFunction(() => window.__ng && window.__ng.ready);
       ok((await p2.locator('#list .card').count()) >= 1, `共有 URL を直に開ける ${decodeURIComponent(hash)}`);
       await p2.close();
     }

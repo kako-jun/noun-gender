@@ -13,14 +13,14 @@ The new Noun Gender is a **meaning-centred dictionary**: one *meaning* (e.g. "ba
 - **Closeness in three steps** — each word is `same` / `near` / `related` to its meaning, shown by the bar's thickness, length and colour (no numbers). Words whose gender is not yet backed by independent sources carry an "unverified" stamp.
 - **Search** — every language's word, with or without its article or plural, and the definitions. Pressing a word that belongs to several meanings (`+N`) shows the others. `/` focuses the search box, `Esc` clears it.
 - **Shareable URLs** — `#/m/m001` (one meaning), `#/q/bank` (search); Back/Forward work. A *Random* button jumps to a random meaning.
-- **UI in 11 languages** — follows the browser language (default English), remembered in `localStorage`; Arabic switches the layout to right-to-left.
+- **UI language and dictionary languages are separate settings** — the UI language (top-right switch; for now ja and en are published, the other nine are prepared; English is the fallback) is remembered in `ng.ui`; the dictionary languages (which words to show in each card) are independent chips remembered in `ng.dict`.
 - **Read aloud and copy** — Web Speech API for words and examples.
 
 ```bash
 uv run --with jsonschema==4.26.0 python3 scripts/build_site.py      # validate data, build dist/
 uv run --with jsonschema==4.26.0 --with pytest python3 -m pytest scripts/tests/test_build_site.py
 PW_FROM=<dir containing node_modules/playwright-core> node scripts/smoke_site.mjs   # real-browser golden path (1280px / 375px)
-PW_FROM=... node scripts/audit_center.mjs                           # pixel check of vertical centring (representative meanings x 11 languages; all 100 take hours)
+PW_FROM=... node scripts/audit_center.mjs                           # pixel check of vertical centring (representative meanings x published languages; add --all-langs for all 11; all 100 take hours)
 npx wrangler deploy --config wrangler.site.jsonc                    # static Workers deploy (workers.dev; no production route yet)
 ```
 

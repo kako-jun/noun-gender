@@ -33,10 +33,15 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 | `site/index.html` | 殻だけ。中身は JS が描く |
 | `site/css/style.css` | 紙とインクの2色の見た目。試作（proto-meaning）から。アラビア語の `dir=rtl` の鏡像指定を末尾に持つ |
 | `site/js/app.js` | 取得・検索の索引・描画・ルーティング・音声・コピー |
-| `site/js/i18n.js` | UI の文言と分野名（11言語）。ブランド名 `Noun Gender` は全言語で同じ |
+| `site/js/i18n.js` | UI の文言と分野名（11言語分を準備済み。公開は `PUBLIC_UI_LANGS`＝当面 ja・en）・言語の自称表 `LANG_NAMES`・フォールバック言語 `FALLBACK_LANG`。ブランド名 `Noun Gender` は全言語で同じ |
 | `site/assets/` | 紙・罫・かすれなどのインク素材（webp、計約 110KB） |
 
-- **見る言語**: 既定はブラウザの言語（11言語に無ければ en）。ボタンで切替え、`localStorage` の `ng.view` に保存。`ar` は `<html dir="rtl">`。見る言語に定義・例文が無ければ英語で代用し、「他言語の…」札を付ける。
+- **2つの設定は別物（互いに影響しない）**:
+  - **UI言語**（右上の切替）: 画面の文言・定義・例文・上位概念・分野札を何語で出すか。保存キー `localStorage['ng.ui']`（旧 `ng.view` は読み込み時に一度だけ拾う）。`ar` のときだけ `<html dir="rtl">`。コードでは `uiLang`。
+  - **辞書言語**（検索ボックスの下のチップ）: 語の行に出す語の言語（複数選択、初期は全言語オン、最低1言語は残る、「すべて」で全オン）。保存キー `ng.dict`（言語コードの配列）。コードでは `dictLangs`。行の並びは言語の固定順（UI言語で並べ替えない＝UI言語と完全に独立）。見出し語は、UI言語が辞書言語に含まれればその言語の same 語、含まれなければ辞書言語の最初の言語の same 語。**検索は辞書言語に関係なく全言語の語に当たり**、非表示の言語にだけ一致したときは「辞書言語に出ていない言語で一致」と添える。
+- **言語の追加手順**: (1) `i18n.js` の `T`・`DOMAIN`・`BCP47`・`LANG_NAMES` にその言語を揃える（欠けは `scripts/tests/test_i18n_complete.py` が公開言語について失敗させ、非公開言語は一覧を出す） (2) データ（gloss・example・broader）がその言語で揃っているか確認 (3) `PUBLIC_UI_LANGS` に足す（切替・初期言語・保存値の判定が追従。3言語以上になると右上の切替は自動でプルダウンになる） (4) `smoke_site.mjs --all-langs` と `audit_center.mjs --all-langs`（`?ui=all` で非公開も選べる検査用の入口）を通す。
+- **UI言語の決め方**: 保存値（公開言語のみ有効）→ ブラウザの第1言語が公開言語ならそれ → 無ければ en。URL・保存値・ブラウザ言語から非公開の言語は選ばれない。
+- **フォールバック規則**（`pick()` に集約）: 選択したUI言語 → `FALLBACK_LANG`（en）→ 無し。gloss・example・broader・分野札で同じ規則。フォールバックを使った箇所には `.fb` の「en」の印が出る。英語はこのとき以外は出さない（英語併記はしない）。UI文言（`t()`）の欠けは黙って en で埋めるので、開発時に `test_i18n_complete.py` で見つける。現状 broader は ja・en のみ（他9言語は en で代用＋印）。語の行の「同じ意味の語が無い」代替は、辞書言語の並び順で最初に見つかった言語（英語優先なし）。
 - **近さ**: 語ごとの `tier`（same / near / related）を、棒の太さ・長さ（100 / 66 / 34%）・色（藍 / 朱赤 / 緑青）と言葉で出す。数値は出さない。`checked: false` の語には判子「未検証」。
 - **検索**: 起動時に全語（冠詞つき・複数形・複数形の冠詞つきを含む）と定義文から索引を作り、入力のたびに線形に走査する（数千語でも即座）。正規化は NFKC・小文字・アクセントと母音記号の除去・カタカナ→ひらがな・`’`→`'`・`ß`→`ss`。順位は完全一致 > 前方一致 > 部分一致、複数形は 0.8 倍、定義文だけの一致は最下位、同点は近さ（tier）の高い語を優先。定義文の検索は2文字以上。
 - **多義語リンク（+N）**: 同じ綴り（正規化後）の語が他の意味にもあれば `+N` を付け、押すとその語の検索へ。
@@ -60,8 +65,8 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 | 道具 | 内容 |
 |---|---|
 | `scripts/tests/test_build_site.py` | ダミーの2意味で dist と meanings.json が妥当、検査落ちで dist を作らない |
-| `scripts/smoke_site.mjs` | 実ブラウザ（1280・375px）で golden path（検索→結果→多義語リンク→戻る→言語切替→音声ボタン→ランダム→共有 URL） |
-| `scripts/audit_center.mjs` | 1280・900・375px × 11言語 × 全意味（重いので代表を選んでよい。`--ids`）で、文字・アイコン・枠の縦中心を画素で測る（違反は1px超）。dist を自前の静的サーバーで配る。`--widths` `--langs` `--ids` `--limit` `--home 0` |
+| `scripts/smoke_site.mjs` | 実ブラウザ（1280・375px）で golden path（検索→結果→多義語リンク→戻る→UI言語切替・辞書言語・×・戻る→音声ボタン→ランダム→共有 URL。`--all-langs` で非公開の言語も） |
+| `scripts/audit_center.mjs` | 1280・900・375px × 公開言語（`--all-langs` で11言語）× 全意味（重いので代表を選んでよい。`--ids`）で、文字・アイコン・枠の縦中心を画素で測る（違反は1px超）。dist を自前の静的サーバーで配る。`--widths` `--langs` `--ids` `--limit` `--home 0` |
 
 実行に playwright が要る（`PW_FROM=<node_modules を含むディレクトリ>`）。ブラウザは `CHROME_EXE` か、`~/.cache/ms-playwright` の chrome-headless-shell を使う。
 

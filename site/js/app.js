@@ -1,7 +1,7 @@
 // Noun Gender: 意味から引く名詞の性の辞典。静的サイトの本体。
 // データは meanings.json（scripts/build_site.py が data/meanings/*.json から生成）を fetch して描画する。
 // URL: #/（一覧）・#/m/m001（1つの意味）・#/q/検索語（検索）。戻る・進むは history で効く。
-import { UI_LANGS, BRAND, DOMAIN, BCP47, makeT } from './i18n.js';
+import { UI_LANGS, PUBLIC_UI_LANGS, LANG_NAMES, FALLBACK_LANG, BRAND, DOMAIN, BCP47, makeT } from './i18n.js';
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -25,37 +25,64 @@ const withArt = (art, w) => (art ? art + (needsSpace(art) ? ' ' : '') : '') + w;
 // ---- 状態 ----
 const PAGE = { home: 10, search: 8 };
 let D = null, M = [], byId = new Map(), LC = [], GENDERED = new Set();
-let view = 'en', t = makeT('en');
+let uiLang = 'en', t = makeT('en');
 let route = { type: 'home', q: '', id: '' };
 let shown = PAGE.home;
 let depth = 0;
+// 辞書言語: 語の行に出す語の言語（UI言語とは独立。保存キー ng.dict）。検索は辞書言語に関係なく全言語の語に当たる
+let dictLangs = new Set();
+const dictList = () => LC.filter((c) => dictLangs.has(c));
+function loadDictLangs() {
+  let a = SAFE(() => JSON.parse(localStorage.getItem('ng.dict') || 'null'));
+  a = Array.isArray(a) ? a.filter((c) => LC.includes(c)) : [];
+  dictLangs = new Set(a.length ? a : LC);
+}
+function setDictLangs(set) { dictLangs = set; SAFE(() => localStorage.setItem('ng.dict', JSON.stringify(dictList()))); applyDictBar(); render(); }
+function applyDictBar() {
+  $('dictlbl').textContent = t('dictLbl');
+  $('dictall').textContent = t('dictAll');
+  document.querySelectorAll('#dictbar button[data-w]').forEach((b) => { b.textContent = langName(b.dataset.w); b.setAttribute('aria-pressed', dictLangs.has(b.dataset.w)); b.lang = uiLang; });
+  $('dictall').setAttribute('aria-pressed', dictLangs.size === LC.length);
+}
+function buildDictBar() {
+  const bar = $('dictchips');
+  LC.forEach((c) => {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.w = c; b.className = 'chip k' + ((c.charCodeAt(0) + c.charCodeAt(1)) % 3);
+    b.onclick = () => { const n = new Set(dictLangs); if (n.has(c)) { if (n.size > 1) n.delete(c); } else n.add(c); setDictLangs(n); };
+    bar.appendChild(b);
+  });
+  $('dictall').onclick = () => setDictLangs(new Set(LC));
+  applyDictBar();
+}
 let entries = [], glossEntries = [], exactMap = new Map();
 
 // ---- 見る言語 ----
-function detectLang() {
-  const saved = SAFE(() => localStorage.getItem('ng.view'));
-  if (saved && UI_LANGS.includes(saved)) return saved;
-  for (const l of navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'en']) {
-    const base = String(l).toLowerCase().split('-')[0];
-    if (UI_LANGS.includes(base)) return base;
-  }
-  return 'en';
+// 選べる言語: 公開する言語だけ。URL に ?ui=all を付けたときだけ準備済みの全言語（検査用）。URL・保存値・ブラウザ言語はここに無い言語を選べない
+const ALL_UI = SAFE(() => new URLSearchParams(location.search).get('ui') === 'all');
+const CHOICES = ALL_UI ? UI_LANGS : PUBLIC_UI_LANGS;
+function detectUiLang() {
+  const saved = SAFE(() => localStorage.getItem('ng.ui') || localStorage.getItem('ng.view'));
+  if (saved && CHOICES.includes(saved)) return saved;
+  const first = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase().split('-')[0];
+  return CHOICES.includes(first) ? first : (CHOICES.includes(FALLBACK_LANG) ? FALLBACK_LANG : CHOICES[0]);
 }
 let dn = null;
 const langName = (c) => { try { return (dn && dn.of(c)) || c; } catch { return c; } };
 
 function applyStatic() {
   const h = document.documentElement;
-  h.lang = view; h.dir = view === 'ar' ? 'rtl' : 'ltr';
-  dn = SAFE(() => new Intl.DisplayNames([view], { type: 'language' })) || null;
+  h.lang = uiLang; h.dir = uiLang === 'ar' ? 'rtl' : 'ltr';
+  dn = SAFE(() => new Intl.DisplayNames([uiLang], { type: 'language' })) || null;
   const p = $('intro'); p.textContent = t('intro');
-  $('q').placeholder = t('placeholder'); $('q').setAttribute('aria-label', t('search'));
-  $('backlbl').textContent = t('back'); $('viewslbl').textContent = t('views');
+  $('q').placeholder = t('placeholder'); $('q').setAttribute('aria-label', t('search')); $('qx').setAttribute('aria-label', t('clear')); $('qx').title = t('clear');
+  $('backlbl').textContent = t('back'); $('uilang').setAttribute('aria-label', t('uiLangLbl'));
   $('more').textContent = '';
-  const rnd = $('rnd'); if (rnd) rnd.textContent = t('random');
-  document.querySelectorAll('#views button[data-c]').forEach((b) => { b.title = langName(b.dataset.c); b.setAttribute('aria-pressed', b.dataset.c === view); });
+  const rnd = $('rnd'); if (rnd) { rnd.querySelector('.rl').textContent = t('random'); rnd.title = t('random'); }
+  document.querySelectorAll('#uilang button[data-c]').forEach((b) => { b.setAttribute('aria-pressed', b.dataset.c === uiLang); });
+  const sel = $('uilangsel'); if (sel) { sel.value = uiLang; sel.setAttribute('aria-label', t('uiLangLbl')); }
   const vg = document.querySelector('.vg');
   if (vg) { vg.querySelector('.vgl').textContent = t('voice'); const f = vg.querySelector('[data-g=f]'), m = vg.querySelector('[data-g=m]'); f.textContent = t('voiceF'); f.title = t('voiceFTitle'); m.textContent = t('voiceM'); m.title = t('voiceMTitle'); }
+  if ($('dictchips').children.length) applyDictBar();
   renderLegend();
 }
 
@@ -87,6 +114,7 @@ function copyText(btn, text) {
   Promise.resolve(p).then(() => flash(btn, '✓'), () => flash(btn, '×'));
 }
 const ICON_SPK = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8v4h3l4 3.5v-11L6 8z"/><path d="M13 7.5c1.2 1.4 1.2 3.6 0 5"/><path d="M15.5 5.5c2.3 2.6 2.3 6.4 0 9"/></svg>';
+const ICON_DICE = '<svg class="dice" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="14" height="14" rx="2.5"/><circle cx="7" cy="7" r=".6"/><circle cx="10" cy="10" r=".6"/><circle cx="13" cy="13" r=".6"/><circle cx="13" cy="7" r=".6"/><circle cx="7" cy="13" r=".6"/></svg>';
 const ICON_CP = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="9" height="11" rx="1"/><path d="M4.5 13.5V3.5h8"/></svg>';
 const spkBtn = (text, lang) => `<button type="button" class="tool spk" data-say="${esc(text)}" data-lang="${lang}" title="${esc(t('speak'))}" aria-label="${esc(t('speak'))}"${TTS ? '' : ' hidden'}>${ICON_SPK}</button>`;
 
@@ -130,10 +158,10 @@ export function search(q) {
 const jumpCount = (mi, w) => { const s = exactMap.get(norm(w.word)); return s ? s.size - (s.has(mi) ? 1 : 0) : 0; };
 
 // ---- 描画の部品 ----
-function pick(obj) { // 見る言語を優先、無ければ en を足場に
+function pick(obj) { // 規則は1つ: 選択言語 → 足場（en）→ 無し。足場を使ったら fb: true（呼び出し側が .fb の印を付ける）
   if (!obj) return null;
-  if (obj[view] != null) return { t: obj[view], fb: false, lang: view };
-  if (obj.en != null) return { t: obj.en, fb: true, lang: 'en' };
+  if (obj[uiLang] != null) return { t: obj[uiLang], fb: false, lang: uiLang };
+  if (obj[FALLBACK_LANG] != null) return { t: obj[FALLBACK_LANG], fb: true, lang: FALLBACK_LANG };
   return null;
 }
 const fb = (key, lang) => `<span class="fb">${esc(t(key, { lang: langName(lang) }))}</span>`;
@@ -185,28 +213,28 @@ function rowHtml(m, mi, c, hits) {
 }
 function titleHtml(m) {
   const same = (c) => (m.words[c] || []).filter((w) => w.tier === 'same').map((w) => esc(w.word)).join(' / ');
-  const own = same(view);
+  const dl = dictList(), hl = dl.includes(uiLang) ? uiLang : dl[0];
+  const own = same(hl);
   if (own) return own;
-  let alt = same('en'), altLang = 'en';
-  if (!alt) for (const c of LC) { alt = same(c); if (alt) { altLang = c; break; } }
-  return `<span class="scaf">${esc(t('noSame', { lang: langName(view) }))}</span> ${alt}${alt ? fb('fbWord', altLang) : ''}`;
+  let alt = '', altLang = '';
+  for (const c of dl) { alt = same(c); if (alt) { altLang = c; break; } }
+  return `<span class="scaf">${esc(t('noSame', { lang: langName(hl) }))}</span> ${alt}${alt ? fb('fbWord', altLang) : ''}`;
 }
 function cardHtml(r) {
   const m = M[r.mi], hits = r.hits || [];
   const gl = pick(m.gloss), ex = pick(m.example), hy = pick(m.broader);
-  const dom = DOMAIN[m.domain] ? (DOMAIN[m.domain][view] || DOMAIN[m.domain].en) : m.domain;
-  const matchedBits = [...new Set(hits.map((h) => `${h.c} ${m.words[h.c][h.i][h.kind === 'plural' ? 'plural' : 'word']}${h.kind === 'plural' ? ' ' + t('matchedPlural') : ''}`))];
+  const dp = pick(DOMAIN[m.domain]), dom = dp ? dp.t : m.domain;
+  const matchedBits = [...new Set(hits.map((h) => `${h.c} ${m.words[h.c][h.i][h.kind === 'plural' ? 'plural' : 'word']}${h.kind === 'plural' ? ' ' + t('matchedPlural') : ''}${dictLangs.has(h.c) ? '' : ' (' + t('matchedOther') + ')'}`))];
   (r.gl || []).forEach((c) => matchedBits.push(`${c} ${t('matchedGloss')}`));
   const matched = matchedBits.length ? `<div class="matched">${esc(t('matched'))} ${matchedBits.map(esc).join(' ・ ')}</div>` : '';
-  const order = [view, ...LC.filter((c) => c !== view)];
+  const order = dictList();
   const n = parseInt(m.id.slice(1), 10) || 0;
   return `<article class="card v${n % 3}" data-id="${m.id}">
    <div class="cardhead">${m.art ? `<img class="pic" src="${esc(m.art)}" alt="${esc(gl ? gl.t : '')}" width="72" height="72" onerror="this.remove()">` : ''}<span class="title">${titleHtml(m)}</span>
-    <span class="tag" data-dom="${esc(m.domain)}" lang="${view}">${esc(dom)}</span></div>
+    <span class="tag" data-dom="${esc(m.domain)}" lang="${dp ? dp.lang : uiLang}">${esc(dom)}</span>${dp && dp.fb ? '<span class="fb">' + esc(FALLBACK_LANG) + '</span>' : ''}</div>
    <div class="rows">
-    <div class="ib"><div class="ilw"><span class="il">${esc(t('ctx'))}</span></div><div class="ic">${esc(dom)}${hy ? ` ／ ${esc(hy.t)}` : ''}${hy && hy.fb ? ' <span class="fb fb-l">en</span>' : ''}</div></div>
-    <div class="ib"><div class="ilw"><span class="il">${esc(t('def'))}</span></div><div class="ic"><div class="gl" lang="${gl ? gl.lang : view}" dir="auto">${gl ? (gl.fb ? fb('fbGloss', gl.lang) : '') + esc(gl.t) : `<span class="none">${esc(t('noDef'))}</span>`}</div>
-     ${gl && !gl.fb && view !== 'en' && m.gloss.en ? `<div class="gl sub" lang="en">en: ${esc(m.gloss.en)}</div>` : ''}</div></div>
+    ${hy ? `<div class="ib"><div class="ilw"><span class="il">${esc(t('kindOf'))}</span></div><div class="ic">${esc(hy.t)}${hy.fb ? ' <span class="fb fb-l">en</span>' : ''}</div></div>` : ''}
+    <div class="ib"><div class="ilw"><span class="il">${esc(t('def'))}</span></div><div class="ic"><div class="gl" lang="${gl ? gl.lang : uiLang}" dir="auto">${gl ? (gl.fb ? fb('fbGloss', gl.lang) : '') + esc(gl.t) : `<span class="none">${esc(t('noDef'))}</span>`}</div></div></div>
     ${ex ? `<div class="ib"><div class="ilw"><span class="il">${esc(t('exl'))}</span></div><div class="ic ex" lang="${ex.lang}" dir="auto">${ex.fb ? fb('fbExample', ex.lang) : ''}<i>${rich(ex.t)}</i>${spkBtn(stripMark(ex.t), ex.lang)}</div></div>` : ''}
    ${matched}<div class="rtop"></div>
    ${order.map((c) => rowHtml(m, r.mi, c, hits)).join('')}</div></article>`;
@@ -214,15 +242,15 @@ function cardHtml(r) {
 
 function renderLegend() {
   const sw = (marker, txt) => `<div class="sw"><span class="swm">${marker}</span><span>${esc(txt)}</span></div>`;
-  const bar = (tier, key) => sw(`<span class="meter"><i class="b-${tier === 'related' ? 'far' : tier}" style="width:100%"></i></span>`, t(key));
+  const bar = (tier, key) => sw(barHtml(tier), t(key));
   $('legend').setAttribute('aria-label', t('lgAbout'));
   $('legend').innerHTML = `
     <div class="lb"><span class="il">${esc(t('lgAbout'))}</span><div class="lcnt"><p>${esc(t('lgAbout1'))}</p><p>${esc(t('lgAbout2'))}</p></div></div>
     <div class="lb"><span class="il">${esc(t('lgTier'))}</span><div class="lcnt">${bar('same', 'same')}${bar('near', 'near')}${bar('related', 'related')}<p>${esc(t('lgTierNote'))}</p></div></div>
     <div class="lb"><span class="il">${esc(t('lgGender'))}</span><div class="lcnt">
-      ${sw('<span class="badge g-m">m</span>', t('gm'))}${sw('<span class="badge g-f">f</span>', t('gf'))}${sw('<span class="badge g-n">n</span>', t('gn'))}${sw('<span class="badge g-mf">mf</span>', t('gmf'))}${sw('<span class="badge g-x">—</span>', t('gx'))}</div></div>
+      ${sw(badge('m'), t('gm'))}${sw(badge('f'), t('gf'))}${sw(badge('n'), t('gn'))}${sw(badge('mf'), t('gmf'))}${sw(badge('—'), t('gx'))}</div></div>
     <div class="lb"><span class="il">${esc(t('lgMarks'))}</span><div class="lcnt">
-      ${sw(`<span class="unv stamp">${esc(t('unverified'))}</span>`, t('lgMarkUnv'))}${sw('<span class="fb">en</span>', t('lgMarkFb'))}${sw('<span class="word link" style="cursor:auto">plaisir</span><span class="jump">+1</span>', t('lgMarkJump'))}</div></div>
+      ${sw(unvStamp(), t('lgMarkUnv'))}${sw('<span class="fb">en</span>', t('lgMarkFb'))}${sw('<span class="word link" style="cursor:auto">plaisir</span><span class="jump">+1</span>', t('lgMarkJump'))}</div></div>
     <div class="lb"><span class="il">${esc(t('lgShortcuts'))}</span><div class="lcnt"><p class="kbd">${esc(t('lgKeys'))}</p></div></div>`;
 }
 
@@ -245,6 +273,7 @@ function applyRoute(scroll) {
   route = parseHash(location.hash);
   shown = route.type === 'search' ? PAGE.search : PAGE.home;
   if ($('q').value !== route.q) $('q').value = route.q;
+  syncX();
   render();
   if (scroll) window.scrollTo({ top: Math.max(0, $('status').getBoundingClientRect().top + scrollY - 16), behavior: 'instant' });
 }
@@ -256,7 +285,7 @@ function render() {
   if (route.type === 'meaning') {
     const mi = M.findIndex((m) => m.id === route.id);
     rows = mi >= 0 ? [{ mi, hits: [], gl: [] }] : []; total = rows.length;
-    $('status').textContent = mi >= 0 ? t('statusOne', { id: route.id, lang: langName(view) }) : '';
+    $('status').textContent = mi >= 0 ? t('statusOne', { id: route.id }) : '';
     em.textContent = t('notFound');
     document.title = mi >= 0 ? `${stripMark(titleText(M[mi]))} - ${BRAND}` : BRAND;
   } else if (route.type === 'search' && route.q.trim()) {
@@ -266,7 +295,7 @@ function render() {
     document.title = `${route.q} - ${BRAND}`;
   } else {
     total = M.length; rows = M.slice(0, shown).map((_, mi) => ({ mi, hits: [], gl: [] }));
-    $('status').textContent = t('statusHome', { n: total, lang: langName(view) });
+    $('status').textContent = t('statusHome', { n: total });
     em.textContent = '';
     document.title = BRAND;
   }
@@ -277,29 +306,43 @@ function render() {
   if (left > 0) $('more').textContent = t('more', { n: left });
 }
 function titleText(m) {
-  const own = (m.words[view] || []).filter((w) => w.tier === 'same').map((w) => w.word);
+  const dl = dictList(), hl = dl.includes(uiLang) ? uiLang : dl[0];
+  const own = (m.words[hl] || []).filter((w) => w.tier === 'same').map((w) => w.word);
   if (own.length) return own.join(' / ');
-  const en = (m.words.en || []).filter((w) => w.tier === 'same').map((w) => w.word);
-  return (en.length ? en : (LC.map((c) => (m.words[c] || [])[0]).filter(Boolean).map((w) => w.word).slice(0, 1))).join(' / ') || m.id;
+  const o = dl.map((c) => (m.words[c] || []).filter((w) => w.tier === 'same').map((w) => w.word)).find((a) => a.length);
+  return (o || dl.map((c) => (m.words[c] || [])[0]).filter(Boolean).map((w) => w.word).slice(0, 1)).join(' / ') || m.id;
 }
 
-function setView(c, persist) {
-  view = c; t = makeT(c);
-  if (persist) SAFE(() => localStorage.setItem('ng.view', c));
+function setUiLang(c, persist) {
+  uiLang = c; t = makeT(c);
+  if (persist) SAFE(() => localStorage.setItem('ng.ui', c));
   applyStatic(); render();
+}
+
+// ---- 右上の言語切替: 2言語ならセグメント（1タップ）、3言語以上はプルダウン ----
+function buildUiLang() {
+  const box = $('uilang');
+  if (CHOICES.length <= 2) {
+    CHOICES.forEach((c) => {
+      const b = document.createElement('button');
+      b.textContent = LANG_NAMES[c] || c; b.dataset.c = c; b.type = 'button'; b.lang = c;
+      b.className = 'k' + ((c.charCodeAt(0) + c.charCodeAt(1)) % 3);
+      b.onclick = () => setUiLang(c, true);
+      box.appendChild(b);
+    });
+  } else {
+    const sel = document.createElement('select'); sel.id = 'uilangsel';
+    CHOICES.forEach((c) => { const o = document.createElement('option'); o.value = c; o.textContent = LANG_NAMES[c] || c; o.lang = c; sel.appendChild(o); });
+    sel.onchange = () => setUiLang(sel.value, true);
+    box.appendChild(sel);
+  }
 }
 
 // ---- 起動 ----
 function initChrome() {
-  view = detectLang(); t = makeT(view);
-  UI_LANGS.forEach((c) => {
-    const b = document.createElement('button');
-    b.textContent = c; b.dataset.c = c; b.type = 'button';
-    b.className = 'k' + ((c.charCodeAt(0) + c.charCodeAt(1)) % 3);
-    b.onclick = () => setView(c, true);
-    $('views').appendChild(b);
-  });
-  const r = document.createElement('button'); r.id = 'rnd'; r.type = 'button'; r.className = 'rnd k1'; $('views').appendChild(r);
+  uiLang = detectUiLang(); t = makeT(uiLang);
+  buildUiLang();
+  const r = document.createElement('button'); r.id = 'rnd'; r.type = 'button'; r.className = 'rnd k1'; r.innerHTML = ICON_DICE + '<span class="rl"></span>'; $('q').closest('.search').appendChild(r);
   r.onclick = () => {
     if (!M.length) return;
     const cur = route.type === 'meaning' ? route.id : '';
@@ -310,14 +353,14 @@ function initChrome() {
   const g = document.createElement('span'); g.className = 'vg'; g.hidden = !TTS;
   g.innerHTML = '<span class="vgl"></span><button type="button" data-g="f" aria-pressed="true"></button><button type="button" data-g="m" aria-pressed="false"></button>';
   g.addEventListener('click', (e) => { const b = e.target.closest('button[data-g]'); if (!b) return; vgender = b.dataset.g; g.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.g === vgender)); });
-  $('views').appendChild(g);
+  $('settings').appendChild(g);
   applyStatic();
   depth = (history.state && history.state.d) || 0;
 }
 
 $('list').addEventListener('click', (e) => {
   const sp = e.target.closest('.spk');
-  if (sp) { const cell = sp.closest('.cell'); speak(sp.dataset.say, sp.dataset.lang, cell ? cell.querySelector('.c-word') : sp.closest('.ic')); return; }
+  if (sp) { const cell = sp.closest('.cell'); speak(sp.dataset.say, sp.dataset.lang, cell ? cell.querySelector('.c-word') : sp.closest('.ic').querySelector('i')); return; }
   const cp = e.target.closest('.cp'); if (cp) { copyText(cp, cp.dataset.copy); return; }
   const w = e.target.closest('.word.link'); if (w) nav(hashFor('search', w.dataset.w));
 });
@@ -326,10 +369,13 @@ $('more').onclick = () => { shown += PAGE.search; render(); };
 $('back').onclick = () => { if (depth > 0) history.back(); };
 $('brand').onclick = () => nav('#/');
 $('brand').addEventListener('keydown', (e) => { if (e.key === 'Enter') nav('#/'); });
+function syncX() { $('qx').hidden = !$('q').value; }
+$('qx').addEventListener('mousedown', (e) => e.preventDefault());
+$('qx').onclick = () => { $('q').value = ''; $('q').dispatchEvent(new Event('input')); $('q').focus(); };
 $('q').addEventListener('input', (e) => {
-  const v = e.target.value;
+  const v = e.target.value; syncX();
   history.replaceState({ d: depth }, '', v.trim() ? hashFor('search', v) : '#/');
-  route = parseHash(location.hash); shown = PAGE.search; render();
+  route = parseHash(location.hash); shown = route.type === 'search' ? PAGE.search : PAGE.home; render();
 });
 window.addEventListener('popstate', (e) => { depth = (e.state && e.state.d) || 0; applyRoute(false); });
 document.addEventListener('keydown', (e) => {
@@ -350,6 +396,7 @@ async function boot() {
     $('status').textContent = t('loadError'); return;
   }
   M = D.meanings; LC = D.langs.map((l) => l.c); GENDERED = new Set(D.langs.filter((l) => l.g).map((l) => l.c));
+  loadDictLangs(); buildDictBar();
   byId = new Map(M.map((m, i) => [m.id, i]));
   buildIndex();
   applyRoute(false);

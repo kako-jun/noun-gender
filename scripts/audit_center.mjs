@@ -14,7 +14,8 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const pw = loadPlaywright();
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const WIDTHS = arg('widths', '1280,900,375').split(',').map(Number);
-const LANGS = arg('langs', 'ja,en,zh,fr,de,es,it,pt,ru,ar,hi').split(',');
+const ALLL = process.argv.includes('--all-langs'); // 非公開の言語も検査する（?ui=all）
+const LANGS = arg('langs', ALLL ? 'ja,en,zh,fr,de,es,it,pt,ru,ar,hi' : 'ja,en').split(',');
 const DPR = 3, TOL = 1.0;
 const DIST = path.resolve(here, '..', 'dist');
 const LIMIT = Number(arg('limit', 0)), IDS = arg('ids', '');
@@ -24,7 +25,7 @@ if (!process.argv.includes('--child')) {
   const srv = await startServer(DIST); const jobs = Number(arg('jobs', 6)); const tasks = []; for (const w of WIDTHS) for (const l of LANGS) tasks.push([w, l]);
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'audit-')); const results = []; let next = 0;
   const worker = async () => { while (next < tasks.length) { const [w, l] = tasks[next++]; const out = path.join(tmp, `${w}-${l}.json`);
-    await new Promise(r => spawn(process.execPath, [fileURLToPath(import.meta.url), '--child', '--widths', String(w), '--langs', l, '--base', srv.url, '--limit', String(LIMIT), '--ids', IDS, '--home', arg('home', '1'), '--json', out], { stdio: 'ignore', env: process.env }).on('close', r));
+    await new Promise(r => spawn(process.execPath, [fileURLToPath(import.meta.url), '--child', ...(ALLL ? ['--all-langs'] : []), '--widths', String(w), '--langs', l, '--base', srv.url, '--limit', String(LIMIT), '--ids', IDS, '--home', arg('home', '1'), '--json', out], { stdio: ['ignore', 'ignore', process.env.AUDIT_DEBUG ? 'inherit' : 'ignore'], env: process.env }).on('close', r));
     try { const r0 = JSON.parse(fs.readFileSync(out, 'utf8')); results.push({ w, l, ...r0 }); console.error(`done w${w} ${l}: checked ${r0.widths[w].checked}, violations ${r0.violations.length} (${results.length}/${tasks.length})`); } catch { results.push({ w, l, error: true, violations: [], widths: {} }); } } };
   await Promise.all(Array.from({ length: jobs }, worker));
   let total = 0, all = [];
@@ -40,7 +41,7 @@ if (!process.argv.includes('--child')) {
   process.exit(total ? 1 : 0);
 }
 const browser = await launch(pw);
-const BASE = arg('base', '');
+const BASE = arg('base', '') + (process.argv.includes('--all-langs') ? '?ui=all' : '');
 
 // ---- ページ内: 測る要素と行のグループを集める ----
 function collect() {
@@ -52,7 +53,7 @@ function collect() {
     const cs = getComputedStyle(e);
     return /url|gradient/.test(cs.backgroundImage) && (e.matches('.hit,.playing,.fb,.g-m,[aria-pressed="true"],.c-word.hit,.pl.hit b') || e.closest('[aria-pressed="true"],.c-word.hit,.c-word.playing,.ic.ex.playing,.fb,.g-m,.pl.hit b'));
   };
-  const containerSel = '.cardhead,.cell,.row>.lang,.search,.views,.ib,.lb,.sw,header,.status,.notice,.matched,.vg';
+  const containerSel = '.cardhead,.cell,.row>.lang,.search,.uilang,.dictbar,.ib,.lb,.sw,header,.status,.notice,.matched,.vg';
   // 文字を直接持つ要素
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   const seen = new Map();
@@ -125,7 +126,7 @@ for (const w of WIDTHS) {
   await page.addStyleTag({ content: '*{text-decoration:none!important}body::after{display:none!important}*{caret-color:transparent!important}' });
   let checked = 0, viol = [];
   for (const lang of LANGS) {
-    await page.click(`#views button[data-c=${lang}]`);
+    { const b = page.locator(`#uilang button[data-c=${lang}]`); if (await b.count()) await b.click(); else await page.selectOption('#uilangsel', lang); }
     for (const st of [...(arg('home', '1') === '0' ? [] : ['#/']), ...ids.map((i) => '#/m/' + i)]) {
     await page.evaluate((h) => { location.hash = h; document.getElementById('legend').hidden = h !== '#/'; scrollTo(0, 0); }, st);
     await page.waitForFunction(() => [...document.images].every((i) => i.complete));

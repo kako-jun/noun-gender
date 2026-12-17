@@ -15,7 +15,7 @@ h1{cursor:pointer;margin:0;font-size:1.7rem;letter-spacing:.03em;font-weight:700
 header p{line-height:22px;margin:4px 0 0;font-size:.85rem;font-style:italic}
 .bar{max-width:1100px;margin:0 auto;padding:14px 16px 0}
 .search{display:flex;gap:8px;align-items:center;padding:8px 10px;border:3px solid transparent;border-image:url(../assets/ink-frame.webp) 6/3px/1px repeat}
-#q{flex:1;min-width:0;font:inherit;font-size:1.1rem;line-height:24px;height:34px;padding:var(--qt,0px) 4px var(--qb,0px);border:0;outline-offset:2px;background:transparent;color:var(--ink);border-radius:0}
+#q{width:100%;box-sizing:border-box;padding-inline-end:40px;min-width:0;font:inherit;font-size:1.1rem;line-height:24px;height:34px;padding-block:var(--qt,0px) var(--qb,0px);padding-inline-start:4px;border:0;outline-offset:2px;background:transparent;color:var(--ink);border-radius:0}
 #q:focus-visible{outline:2px solid var(--ink)}
 #q::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
 #q::placeholder{color:var(--ink);opacity:.55}
@@ -28,9 +28,13 @@ button:focus-visible{outline:0;filter:drop-shadow(0 0 .6px var(--ink)) drop-shad
 #back .arr{position:relative;top:-2px}
 #back{--ny:3px;gap:5px;grid-auto-flow:column;padding:var(--ny,0px) 11px var(--nb,0px) 9px}
 button:disabled{opacity:.4;cursor:default;filter:none}
-.views{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:12px;padding:4px 0;font-size:.85rem;line-height:20px}
-.views button[data-c]{text-transform:uppercase;letter-spacing:.06em;font-size:.8rem}
-.views button[aria-pressed="true"]{background:var(--solid);color:var(--paper);text-shadow:none}
+header{position:relative}
+.uilang{position:absolute;top:10px;inset-inline-end:12px;display:flex;gap:0;align-items:center;font-size:.85rem;line-height:20px}
+.uilang button[data-c]{height:28px;font-size:.8rem;--ny:0px}
+.uilang button+button{margin-inline-start:-3px}
+.uilang select{font:inherit;font-size:.8rem;height:28px;color:var(--ink);background:var(--paper);border:3px solid transparent;border-image:url(../assets/ink-btn-0.webp) 6/3px/0 repeat;border-radius:0;padding:0 6px}
+@media (max-width:560px){header h1{margin-top:30px}}
+.uilang button[aria-pressed="true"]{background:var(--solid);color:var(--paper);text-shadow:none}
 .status{margin:12px 0 4px;line-height:22px;font-size:.9rem;font-style:italic}
 main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .card{border:3px solid transparent;border-image:url(../assets/ink-frame.webp) 6/3px/1px repeat;margin:22px 0;padding:0 12px 10px}
@@ -47,7 +51,6 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .card.v1 .rtop{border-image-source:url(../assets/ink-rule-ll2.webp)}.card.v2 .rtop{border-image-source:url(../assets/ink-rule-ll0.webp)}
 .il{position:relative;top:var(--ily,1px);display:flex;align-items:center;height:23px;font-size:.72rem;letter-spacing:.12em;line-height:1}
 .ic{font-size:.95rem;line-height:24px;text-align:start}
-.ic .gl.sub{font-size:.82rem;margin-top:3px;line-height:20px}
 .ic.ex i b{font-weight:900;font-style:normal}
 .fb{--ny:3px;font-size:.72rem;color:var(--paper);background:var(--solid);display:inline-grid;place-items:center;box-sizing:border-box;height:20px;line-height:1;padding:var(--ny,0px) 6px var(--nb,0px);margin-right:6px;white-space:nowrap;text-shadow:none}
 .rows{display:grid;gap:0;margin-top:8px}
@@ -107,13 +110,23 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .art{font-style:italic}
 .tool{border:0;border-image:none;padding:0;min-height:0;width:26px;height:26px;display:inline-grid;place-items:center;background:transparent;color:var(--ink);font-size:.78rem;font-weight:700;line-height:1}
 .tool.cp.flash{font-size:.8rem}
-.c-word.playing,.ic.ex.playing{background:var(--solid);color:var(--paper);text-shadow:none}
+.c-word.playing,.ic.ex i.playing{background:var(--solid);color:var(--paper);text-shadow:none}
 .c-word.playing .word,.c-word.playing .jump{color:var(--paper)}
 .ic.ex{line-height:26px}
+.ic.ex i.playing{padding:2px 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .ib:has(.ex) .il{--ily:2px}
 .ic.ex .spk{margin-inline-start:8px;vertical-align:top;position:relative;top:-1px}
 .vgl{position:relative;top:1px}
-.vg{margin-inline-start:auto;display:inline-flex;align-items:center;gap:6px;font-size:.78rem}
+.qw{position:relative;flex:1;min-width:0;display:block}
+.qx{position:absolute;inset-inline-end:-6px;top:50%;transform:translateY(-50%);width:44px;height:44px;padding:0;border:0;border-image:none;display:grid;place-items:center;background:transparent}
+.qx[hidden]{display:none}
+.qx .s{filter:url(#ink-rough)}
+.qw{flex:1 1 0}
+@media (max-width:520px){.search{flex-wrap:wrap}.rnd{order:3;flex:1 1 100%;height:44px;font-size:1rem}}
+.rnd{grid-auto-flow:column;gap:5px;flex:none}
+.rnd .dice{position:relative;top:-1px}
+.settings{margin-top:18px;padding:8px 15px 0;display:flex;justify-content:flex-start}
+.vg{display:inline-flex;align-items:center;gap:6px;font-size:.78rem}
 .vg button[data-g=f]{--ny:0px}
 .vg button[data-g=m]{--ny:4px}
 .vg button{--ny:1px;height:28px;padding:var(--ny,0px) 7px var(--nb,0px)}
@@ -146,7 +159,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
  .ilw{grid-column:1}
  .ic{grid-column:2/-1;margin-left:-8px;padding-left:15px}
  .rows{grid-template-columns:6em max-content max-content max-content max-content minmax(8px,1fr) 84px max-content max-content;column-gap:clamp(10px,1.6vw,24px)}
- .c-bar .meter{width:84px}.c-bar{padding:0}.c-num{margin-left:-8px}.c-pl{margin-left:clamp(0px,1.2vw,16px)}.c-unv{justify-content:flex-end;min-width:4.6em}
+ .c-bar .meter,.legend .meter{width:84px}.c-bar{padding:0}.c-num{margin-left:-8px}.c-pl{margin-left:clamp(0px,1.2vw,16px)}.c-unv{justify-content:flex-end;min-width:4.6em}
  .cell>*{min-height:42px}.row>.lang{min-height:42px}
  .word{font-size:clamp(1.45rem,2vw,1.55rem);line-height:30px}.art{font-size:clamp(.95rem,1.4vw,1.05rem)}
  .pl{font-size:clamp(.95rem,1.4vw,1.1rem)}.pl b{font-weight:700}
@@ -163,7 +176,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 
 /* ---- 本実装で足した部品 ---- */
 .morewrap{text-align:center;margin:18px 0 8px}
-.morewrap button{min-width:12em}
+.morewrap button{width:100%;height:48px;font-size:1.05rem;font-weight:700}
 .status{min-height:22px}
 .legend .kbd{font-style:italic}
 /* ---- アラビア語（dir=rtl）: 物理方向で書いた箇所を鏡像にする ---- */
@@ -201,14 +214,13 @@ html:is(:lang(en),:lang(fr),:lang(de)){--qb:2px}
 html:lang(pt) #back{--ny:0px;--nb:2px}
 html:is(:lang(en),:lang(fr),:lang(de)) #back{--nb:1px}
 html:lang(ar) .vgl{top:-2px}
-html:lang(ar) #viewslbl{position:relative;top:2px}
 html:lang(ar) .ib:has(.ex) .il{--ily:1px}
 html:lang(ar) #back{--ny:0px;--nb:4px}
 html:lang(ar) .vg button[data-g=f]{--ny:0px;--nb:3px}
 html:lang(ar) .vg button[data-g=m]{--ny:0px;--nb:0px}
 html:lang(ar) .rnd{--nb:3px}
 html:lang(ar) #back .arr{top:1px}
-html:lang(ar) .views button[data-c]{position:relative;top:1px}
+html:lang(ar) .uilang button[data-c]{position:relative;top:1px}
 html:lang(ar) .tag{--ny:4px}
 html:lang(ar) .lang .lc{top:-1px}
 html:lang(ar) .lang .ln{transform:translateY(-.6px)}
@@ -255,3 +267,17 @@ html:lang(ar) .row:is([data-lang=fr],[data-lang=zh]) .lang .ln{transform:transla
  html:lang(ar) .lb:last-child .il{--ily:1.3px}
  html:lang(hi) .lb:last-child .il{--ily:.3px}
 }
+
+.dictbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:.8rem;line-height:20px}
+.dictchips{display:contents}
+.chip{height:28px;font-size:.78rem;--ny:0px}
+.chip[aria-pressed="true"]{font-weight:700}
+.chip[aria-pressed="false"]{opacity:.42}
+.chip.all[aria-pressed]{opacity:1;font-weight:400}
+.chip.all{margin-inline-start:2px}
+/* 縦中心の微調整（audit_center の実測） */
+.uilang button[lang=en]{--nb:3px}
+html:lang(en) .chip.all{--nb:3px}
+html:lang(en) #more{--nb:2px}
+html:lang(en) .rnd{--nb:2px}
+html:lang(en) .rnd .dice{top:0}

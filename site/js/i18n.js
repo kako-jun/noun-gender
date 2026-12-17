@@ -1,6 +1,14 @@
 // UI の文言（11言語）。ブランド名 "Noun Gender" は全言語で同じ。
 // 語・定義・例文などの「データ」はここに置かない（meanings.json が持つ）。ここは画面の部品の文言だけ。
-export const UI_LANGS = ['ja', 'en', 'zh', 'fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi'];
+// 言語の自称（言語切替の表示名）。言語を足すときはここと T・DOMAIN・BCP47 に足す。並びが切替の並びになる。
+export const LANG_NAMES = { ja: '日本語', en: 'English', zh: '中文', fr: 'Français', de: 'Deutsch', es: 'Español', it: 'Italiano', pt: 'Português', ru: 'Русский', ar: 'العربية', hi: 'हिन्दी' };
+// 文言・データが準備済みの全言語
+export const UI_LANGS = Object.keys(LANG_NAMES);
+// 実際に選べる（公開する）言語。ここに足すだけで、切替・初期言語・保存値の判定が追従する。
+// 他の言語は準備済みのまま非公開（?ui=all を付けた URL でだけ全言語が選べる。検査用）。
+export const PUBLIC_UI_LANGS = ['ja', 'en'];
+// 足場（フォールバック）の言語。選んだ言語のデータが欠けているときだけ使い、使った箇所には .fb の印を付ける。
+export const FALLBACK_LANG = 'en';
 export const BRAND = 'Noun Gender';
 
 // {n} {q} {lang} {id} は呼び出し側が置き換える
@@ -25,23 +33,27 @@ export const T = {
     ar: 'اكتب كلمة (مثال: فرح / joie / bank)', hi: 'शब्द लिखें (जैसे खुशी / joie / bank)',
   },
   search: { ja: '検索', en: 'Search', zh: '搜索', fr: 'Rechercher', de: 'Suchen', es: 'Buscar', it: 'Cerca', pt: 'Pesquisar', ru: 'Поиск', ar: 'بحث', hi: 'खोज' },
+  uiLangLbl: { ja: 'UI言語', en: 'UI language', zh: '界面语言', fr: 'Langue de l’interface', de: 'Sprache der Oberfläche', es: 'Idioma de la interfaz', it: 'Lingua dell’interfaccia', pt: 'Idioma da interface', ru: 'Язык интерфейса', ar: 'لغة الواجهة', hi: 'इंटरफ़ेस की भाषा' },
+  dictLbl: { ja: '辞書言語:', en: 'Dictionary languages:', zh: '词典语言：', fr: 'Langues du dictionnaire :', de: 'Wörterbuchsprachen:', es: 'Idiomas del diccionario:', it: 'Lingue del dizionario:', pt: 'Idiomas do dicionário:', ru: 'Языки словаря:', ar: 'لغات القاموس:', hi: 'शब्दकोश की भाषाएँ:' },
+  dictAll: { ja: 'すべて', en: 'All', zh: '全部', fr: 'Tous', de: 'Alle', es: 'Todos', it: 'Tutti', pt: 'Todos', ru: 'Все', ar: 'الكل', hi: 'सभी' },
+  matchedOther: { ja: '辞書言語に出ていない言語で一致', en: 'matched in a hidden dictionary language', zh: '在未显示的词典语言中匹配', fr: 'trouvé dans une langue masquée', de: 'in ausgeblendeter Sprache gefunden', es: 'coincide en un idioma oculto', it: 'trovato in una lingua nascosta', pt: 'encontrado num idioma oculto', ru: 'найдено в скрытом языке', ar: 'وُجدت في لغة مخفية', hi: 'छिपी भाषा में मिला' },
+  clear: { ja: '入力を消す', en: 'Clear search', zh: '清除输入', fr: 'Effacer la recherche', de: 'Eingabe löschen', es: 'Borrar búsqueda', it: 'Cancella ricerca', pt: 'Limpar pesquisa', ru: 'Очистить поиск', ar: 'مسح البحث', hi: 'खोज मिटाएँ' },
   back: { ja: '戻る', en: 'Back', zh: '返回', fr: 'Retour', de: 'Zurück', es: 'Atrás', it: 'Indietro', pt: 'Voltar', ru: 'Назад', ar: 'رجوع', hi: 'वापस' },
   random: { ja: 'ランダム', en: 'Random', zh: '随机', fr: 'Au hasard', de: 'Zufall', es: 'Al azar', it: 'A caso', pt: 'Aleatório', ru: 'Случайно', ar: 'عشوائي', hi: 'यादृच्छिक' },
-  views: { ja: '見る言語:', en: 'View in:', zh: '显示语言：', fr: 'Langue :', de: 'Sprache:', es: 'Idioma:', it: 'Lingua:', pt: 'Idioma:', ru: 'Язык:', ar: 'اللغة:', hi: 'भाषा:' },
   voice: { ja: '声:', en: 'Voice:', zh: '声音：', fr: 'Voix :', de: 'Stimme:', es: 'Voz:', it: 'Voce:', pt: 'Voz:', ru: 'Голос:', ar: 'الصوت:', hi: 'आवाज़:' },
   voiceF: { ja: '女', en: 'F', zh: '女', fr: 'F', de: 'F', es: 'F', it: 'F', pt: 'F', ru: 'Ж', ar: 'أنثى', hi: 'स्त्री' },
   voiceM: { ja: '男', en: 'M', zh: '男', fr: 'H', de: 'M', es: 'M', it: 'M', pt: 'M', ru: 'М', ar: 'ذكر', hi: 'पुरुष' },
   voiceFTitle: { ja: '女性の声を優先', en: 'Prefer a female voice', zh: '优先女声', fr: 'Voix féminine de préférence', de: 'Weibliche Stimme bevorzugen', es: 'Preferir voz femenina', it: 'Preferisci voce femminile', pt: 'Preferir voz feminina', ru: 'Предпочитать женский голос', ar: 'تفضيل صوت أنثوي', hi: 'स्त्री की आवाज़ को प्राथमिकता' },
   voiceMTitle: { ja: '男性の声を優先', en: 'Prefer a male voice', zh: '优先男声', fr: 'Voix masculine de préférence', de: 'Männliche Stimme bevorzugen', es: 'Preferir voz masculina', it: 'Preferisci voce maschile', pt: 'Preferir voz masculina', ru: 'Предпочитать мужской голос', ar: 'تفضيل صوت ذكوري', hi: 'पुरुष की आवाज़ को प्राथमिकता' },
-  statusHome: { ja: '意味 {n} 件 ── 見る言語: {lang}', en: '{n} meanings — viewing in {lang}', zh: '共 {n} 个意义 ── 显示语言：{lang}', fr: '{n} sens — langue : {lang}', de: '{n} Bedeutungen — Sprache: {lang}', es: '{n} significados — idioma: {lang}', it: '{n} significati — lingua: {lang}', pt: '{n} significados — idioma: {lang}', ru: 'Значений: {n} — язык: {lang}', ar: '{n} معنى — اللغة: {lang}', hi: '{n} अर्थ ── भाषा: {lang}' },
+  statusHome: { ja: '意味 {n} 件', en: '{n} meanings', zh: '共 {n} 个意义', fr: '{n} sens', de: '{n} Bedeutungen', es: '{n} significados', it: '{n} significati', pt: '{n} significados', ru: 'Значений: {n}', ar: '{n} معنى', hi: '{n} अर्थ' },
   statusQuery: { ja: '「{q}」に近い意味: {n} 件', en: 'Meanings matching “{q}”: {n}', zh: '与“{q}”相关的意义：{n} 个', fr: 'Sens liés à « {q} » : {n}', de: 'Bedeutungen zu „{q}“: {n}', es: 'Significados para «{q}»: {n}', it: 'Significati per «{q}»: {n}', pt: 'Significados para «{q}»: {n}', ru: 'Значения для «{q}»: {n}', ar: 'المعاني المطابقة لـ «{q}»: {n}', hi: '“{q}” से जुड़े अर्थ: {n}' },
-  statusOne: { ja: '意味 {id} ── 見る言語: {lang}', en: 'Meaning {id} — viewing in {lang}', zh: '意义 {id} ── 显示语言：{lang}', fr: 'Sens {id} — langue : {lang}', de: 'Bedeutung {id} — Sprache: {lang}', es: 'Significado {id} — idioma: {lang}', it: 'Significato {id} — lingua: {lang}', pt: 'Significado {id} — idioma: {lang}', ru: 'Значение {id} — язык: {lang}', ar: 'المعنى {id} — اللغة: {lang}', hi: 'अर्थ {id} ── भाषा: {lang}' },
+  statusOne: { ja: '意味 {id}', en: 'Meaning {id}', zh: '意义 {id}', fr: 'Sens {id}', de: 'Bedeutung {id}', es: 'Significado {id}', it: 'Significato {id}', pt: 'Significado {id}', ru: 'Значение {id}', ar: 'المعنى {id}', hi: 'अर्थ {id}' },
   empty: { ja: '「{q}」に近い語は見つかりませんでした。', en: 'No words found for “{q}”.', zh: '没有找到与“{q}”相关的词。', fr: 'Aucun mot trouvé pour « {q} ».', de: 'Keine Wörter zu „{q}“ gefunden.', es: 'No se encontraron palabras para «{q}».', it: 'Nessuna parola trovata per «{q}».', pt: 'Nenhuma palavra encontrada para «{q}».', ru: 'По запросу «{q}» ничего не найдено.', ar: 'لم يُعثر على كلمات مطابقة لـ «{q}».', hi: '“{q}” के लिए कोई शब्द नहीं मिला।' },
   notFound: { ja: 'その意味は見つかりませんでした。', en: 'That meaning was not found.', zh: '没有找到该意义。', fr: 'Ce sens est introuvable.', de: 'Diese Bedeutung wurde nicht gefunden.', es: 'No se encontró ese significado.', it: 'Significato non trovato.', pt: 'Esse significado não foi encontrado.', ru: 'Такое значение не найдено.', ar: 'لم يُعثر على هذا المعنى.', hi: 'यह अर्थ नहीं मिला।' },
   loading: { ja: '読み込み中…', en: 'Loading…', zh: '加载中…', fr: 'Chargement…', de: 'Wird geladen…', es: 'Cargando…', it: 'Caricamento…', pt: 'A carregar…', ru: 'Загрузка…', ar: 'جارٍ التحميل…', hi: 'लोड हो रहा है…' },
   loadError: { ja: 'データを読み込めませんでした。再読み込みしてください。', en: 'Could not load the data. Please reload.', zh: '无法加载数据，请刷新页面。', fr: 'Impossible de charger les données. Rechargez la page.', de: 'Die Daten konnten nicht geladen werden. Bitte neu laden.', es: 'No se pudieron cargar los datos. Recarga la página.', it: 'Impossibile caricare i dati. Ricarica la pagina.', pt: 'Não foi possível carregar os dados. Recarregue a página.', ru: 'Не удалось загрузить данные. Обновите страницу.', ar: 'تعذّر تحميل البيانات. أعد تحميل الصفحة.', hi: 'डेटा लोड नहीं हो सका। पेज दोबारा लोड करें।' },
   more: { ja: 'もっと見る（残り {n}）', en: 'Show more ({n} left)', zh: '显示更多（还有 {n}）', fr: 'Voir plus ({n} restants)', de: 'Mehr anzeigen ({n} übrig)', es: 'Ver más (quedan {n})', it: 'Mostra altro (altri {n})', pt: 'Ver mais (faltam {n})', ru: 'Показать ещё (осталось {n})', ar: 'عرض المزيد (المتبقي {n})', hi: 'और दिखाएँ ({n} शेष)' },
-  ctx: { ja: '文脈', en: 'context', zh: '语境', fr: 'contexte', de: 'Kontext', es: 'contexto', it: 'contesto', pt: 'contexto', ru: 'контекст', ar: 'السياق', hi: 'संदर्भ' },
+  kindOf: { ja: '上位概念', en: 'kind of', zh: '上位概念', fr: 'sorte de', de: 'Art von', es: 'tipo de', it: 'tipo di', pt: 'tipo de', ru: 'вид', ar: 'نوع من', hi: 'प्रकार' },
   def: { ja: '定義', en: 'definition', zh: '定义', fr: 'définition', de: 'Definition', es: 'definición', it: 'definizione', pt: 'definição', ru: 'определение', ar: 'التعريف', hi: 'परिभाषा' },
   exl: { ja: '例文', en: 'example', zh: '例句', fr: 'exemple', de: 'Beispiel', es: 'ejemplo', it: 'esempio', pt: 'exemplo', ru: 'пример', ar: 'مثال', hi: 'उदाहरण' },
   noDef: { ja: '定義なし', en: 'no definition yet', zh: '暂无定义', fr: 'pas encore de définition', de: 'noch keine Definition', es: 'aún sin definición', it: 'ancora nessuna definizione', pt: 'ainda sem definição', ru: 'определения пока нет', ar: 'لا يوجد تعريف بعد', hi: 'अभी परिभाषा नहीं' },
@@ -105,7 +117,7 @@ export const BCP47 = { en: 'en-US', ja: 'ja-JP', zh: 'zh-CN', fr: 'fr-FR', de: '
 export function makeT(lang) {
   return (key, vars) => {
     const row = T[key];
-    let s = (row && (row[lang] ?? row.en)) || key;
+    let s = (row && (row[lang] ?? row[FALLBACK_LANG])) || key;
     if (vars) for (const [k, v] of Object.entries(vars)) s = s.split('{' + k + '}').join(v);
     return s;
   };
