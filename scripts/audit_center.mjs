@@ -1,5 +1,6 @@
 // 縦中心の総点検（画素で測る）。使い方: node scripts/audit_center.mjs [--widths 1280,900,375] [--langs ja,fr] [--limit N] [--ids m001,m002] [--json out.json]
 // 先に scripts/build_site.py で dist/ を作っておく。dist/ を自前の静的サーバーで配って、11言語×全意味（#/m/ID）と一覧（#/）を測る。
+// --theme dark でダークテーマを測る（既定 light）。
 // 依存: playwright（PW_FROM=<node_modules の親>）。ブラウザは CHROME_EXE で指定できる（lib/browser.mjs）。
 // 方法: ページを deviceScaleFactor 3 で撮り、文字・SVG・img・入力欄・バッジ・ボタン・タグ・ラベルのインク（暗い画素、反転要素は明るい画素）の
 //   縦中心を求める。(b) 同じ行の要素どうしのインク中心の差、(c) 枠つき要素の「枠の内側の中心」と中身のインク中心の差、を出し、1px 超を違反とする。
@@ -16,7 +17,7 @@ const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ?
 const WIDTHS = arg('widths', '1280,900,375').split(',').map(Number);
 const ALLL = process.argv.includes('--all-langs'); // 非公開の言語も検査する（?ui=all）
 const LANGS = arg('langs', ALLL ? 'ja,en,zh,fr,de,es,it,pt,ru,ar,hi' : 'ja,en').split(',');
-const DPR = 3, TOL = 1.0;
+const DPR = 3, TOL = arg('theme', 'light') === 'dark' ? 1.3 : 1.0; // ダークは明るい字を暗い地に撮るので縁のにじみ方が違い、半サブピクセル余分に振れる（ライトは 1.0 のまま）
 const STRICT = process.argv.includes('--strict'); // 許容を全部外し、許容に当たる項目の「インクの差」と「CSS の枠の中心の差」を両方出す（--strict-out で JSON）
 const boxc = (r) => r.y + r.h / 2;
 // 字形の測り方の限界（配置のずれではない）: 字の高さが偏る語（x-height の字が少ない・大文字や縦棒が支配的・アラビア文字）は、x-height 帯の測り方が語ごとに最大 2〜5px 振れる。違反に数えず「許容」として件数を出す
@@ -30,7 +31,7 @@ if (!process.argv.includes('--child')) {
   const srv = await startServer(DIST); const jobs = Number(arg('jobs', 6)); const tasks = []; for (const w of WIDTHS) for (const l of LANGS) tasks.push([w, l]);
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'audit-')); const results = []; let next = 0;
   const worker = async () => { while (next < tasks.length) { const [w, l] = tasks[next++]; const out = path.join(tmp, `${w}-${l}.json`);
-    await new Promise(r => spawn(process.execPath, [fileURLToPath(import.meta.url), '--child', ...(ALLL ? ['--all-langs'] : []), ...(STRICT ? ['--strict'] : []), '--widths', String(w), '--langs', l, '--base', srv.url, '--limit', String(LIMIT), '--ids', IDS, '--home', arg('home', '1'), '--only', arg('only', ''), '--seed', arg('seed', '20261217'), '--css', arg('css', ''), '--json', out], { stdio: ['ignore', 'ignore', process.env.AUDIT_DEBUG ? 'inherit' : 'ignore'], env: process.env }).on('close', r));
+    await new Promise(r => spawn(process.execPath, [fileURLToPath(import.meta.url), '--child', ...(ALLL ? ['--all-langs'] : []), ...(STRICT ? ['--strict'] : []), '--widths', String(w), '--langs', l, '--base', srv.url, '--limit', String(LIMIT), '--ids', IDS, '--home', arg('home', '1'), '--only', arg('only', ''), '--seed', arg('seed', '20261217'), '--css', arg('css', ''), '--theme', arg('theme', 'light'), '--json', out], { stdio: ['ignore', 'ignore', process.env.AUDIT_DEBUG ? 'inherit' : 'ignore'], env: process.env }).on('close', r));
     try { const r0 = JSON.parse(fs.readFileSync(out, 'utf8')); results.push({ w, l, ...r0 }); console.error(`done w${w} ${l}: checked ${r0.widths[w].checked}, violations ${r0.violations.length} (${results.length}/${tasks.length})`); } catch { results.push({ w, l, error: true, violations: [], widths: {} }); } } };
   await Promise.all(Array.from({ length: jobs }, worker));
   let total = 0, all = [];
@@ -56,12 +57,12 @@ function collect() {
   const items = []; let uid = 0; const XH = t => /^[^A-Za-z\u00C0-\u024F\u0400-\u04FF]*[A-Za-z\u00C0-\u024F\u0400-\u04FF]/.test(t.trim()) ? 0.5 : /[\u3040-\u9FFF]/.test(t) ? 0.1 : 0.2; // 欧文・キリル文字は x-height 帯（インク量が多い帯）の中心、それ以外は字面全体
   const ABS = r => ({ x: r.left + scrollX, y: r.top + scrollY, w: r.width, h: r.height });
   const label = e => (e.tagName.toLowerCase() + (e.className && typeof e.className === 'string' ? '.' + e.className.trim().split(/\s+/).join('.') : '') + (e.tagName.toLowerCase() === 'svg' && e.closest('[id]') ? '@' + e.closest('[id]').id : '')).slice(0, 48); // svg は祖先の id も出す（どのアイコンか分かるように）
-  const visible = e => { if (e.closest('.sr')) return false; const r = e.getBoundingClientRect(); const cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none'; };
+  const visible = e => { if (e.closest('.sr')) return false; if (window.__DARK) { for (let a = e; a; a = a.parentElement) if (parseFloat(getComputedStyle(a).opacity) < 0.99) return false; } /* ダーク: opacity で薄くした部品（無効ボタン・オフのチップ）は、薄い明るい字が閾値に掛からず測れないので対象外（CSS はライトと同一でライトで測っている） */ const r = e.getBoundingClientRect(); const cs = getComputedStyle(e); return r.width > 0 && r.height > 0 && cs.visibility !== 'hidden' && cs.display !== 'none'; };
   const isInv = e => { // 反転（インク地に紙色の字）
     const cs = getComputedStyle(e);
     return /url|gradient/.test(cs.backgroundImage) && (e.matches('.hit,.playing,.fb,.g-m,[aria-pressed="true"],.c-word.hit,.pl.hit b') || e.closest('[aria-pressed="true"],.c-word.hit,.c-word.playing,.ic.ex.playing,.fb,.g-m,.pl.hit b'));
   };
-  const containerSel = '.stats,.site-foot,.cardhead,.cell,.row>.lang,.search,.uilang,.dictbar,.ib,.lb,.sw,header,.status,.notice,.matched,.vg,.qz-line,.qz-verdict';
+  const containerSel = '.stats,.site-foot,.cardhead,.cell,.row>.lang,.search,.uilang,.thm,.dictbar,.ib,.lb,.sw,header,.status,.notice,.matched,.vg,.qz-line,.qz-verdict';
   // 文字を直接持つ要素
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   const seen = new Map();
@@ -107,7 +108,7 @@ const analyze = (b64, clip, thr, specs) => decodePage.evaluate(async ([b64, clip
   const img = new Image(); img.src = 'data:image/png;base64,' + b64; await img.decode();
   const c = document.getElementById('c'); c.width = img.width; c.height = img.height; const g = c.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0);
   const D = g.getImageData(0, 0, img.width, img.height).data;
-  const lum = (x, y) => { const i = (y * img.width + x) * 4; return 0.299 * D[i] + 0.587 * D[i + 1] + 0.114 * D[i + 2]; };
+  const lum = (x, y) => { const i = (y * img.width + x) * 4, v = 0.299 * D[i] + 0.587 * D[i + 1] + 0.114 * D[i + 2]; return thr.flip ? 255 - v : v; }; // flip: ダークテーマは地が暗く墨が明るいので、明暗を反転してライトと同じ閾値で測る
   const out = [];
   for (const s of specs) {
     const x0 = Math.max(0, Math.round((s.x - clip.x) * DPR)), x1 = Math.min(img.width, Math.round((s.x + s.w - clip.x) * DPR));
@@ -122,10 +123,12 @@ const analyze = (b64, clip, thr, specs) => decodePage.evaluate(async ([b64, clip
   return out;
 }, [b64, clip, DPR, thr, specs]);
 
-const THR = { ink: 150, inv: 170 };
+const THEME = arg('theme', 'light'); // light | dark（ダークは OS 設定 prefers-color-scheme: dark で開き、画素の明暗を反転して測る）
+const THR = { ink: 150, inv: 170, flip: THEME === 'dark' };
 const summary = { widths: {}, violations: [], total: 0 };
 for (const w of WIDTHS) {
-  const page = await browser.newPage({ viewport: { width: w, height: 900 }, deviceScaleFactor: DPR });
+  const page = await browser.newPage({ viewport: { width: w, height: 900 }, deviceScaleFactor: DPR, colorScheme: THEME });
+  if (THEME === 'dark') await page.addInitScript(() => { window.__DARK = true; });
   await page.addInitScript((seed) => { let x = seed; Math.random = () => { x = (x * 1664525 + 1013904223) % 4294967296; return x / 4294967296; }; }, Number(arg('seed', 20261217))); // クイズの出題を毎回同じにする（再現できる検査）
   await page.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '12345' })); // 本番のカウンターを増やさない（フッターのカウンターも測る）
   await page.goto(BASE);
