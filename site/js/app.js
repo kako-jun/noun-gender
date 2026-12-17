@@ -1,6 +1,6 @@
 // Noun Gender: 意味から引く名詞の性の辞典。静的サイトの本体。
 // データは meanings.json（scripts/build_site.py が data/meanings/*.json から生成）を fetch して描画する。
-// URL: #/（一覧）・#/m/m001（1つの意味）・#/q/検索語（検索）。戻る・進むは history で効く。
+// URL: #/（一覧）・#/m/m001（1つの意味）・#/q/検索語（検索）・#/about（このサイトについて）。戻る・進むは history で効く。
 import { UI_LANGS, PUBLIC_UI_LANGS, DICT_LANG_ORDER, LANG_NAMES, FALLBACK_LANG, BRAND, DOMAIN, BCP47, makeT } from './i18n.js';
 
 const $ = (id) => document.getElementById(id);
@@ -77,7 +77,7 @@ function applyStatic() {
   dn = SAFE(() => new Intl.DisplayNames([uiLang], { type: 'language' })) || null;
   const p = $('intro'); p.textContent = t('intro');
   $('q').placeholder = t('placeholder'); $('q').setAttribute('aria-label', t('search')); $('qx').setAttribute('aria-label', t('clear')); $('qx').title = t('clear');
-  $('backlbl').textContent = t('back'); $('uilang').setAttribute('aria-label', t('uiLangLbl'));
+  $('backlbl').textContent = t('back'); $('aboutlink').textContent = t('aboutLink'); $('uilang').setAttribute('aria-label', t('uiLangLbl'));
   $('more').textContent = '';
   const rnd = $('rnd'); if (rnd) { rnd.querySelector('.rl').textContent = t('random'); rnd.title = t('random'); }
   document.querySelectorAll('#uilang button[data-c]').forEach((b) => { b.setAttribute('aria-pressed', b.dataset.c === uiLang); });
@@ -278,10 +278,11 @@ function parseHash(h) {
   const s = (h || '').replace(/^#/, '');
   let m;
   if ((m = s.match(/^\/m\/([A-Za-z0-9_-]+)\/?$/))) return { type: 'meaning', id: m[1], q: '' };
+  if (/^\/about\/?$/.test(s)) return { type: 'about', q: '', id: '' };
   if ((m = s.match(/^\/q\/(.*)$/))) { let q = m[1]; try { q = decodeURIComponent(q); } catch { /* そのまま */ } return { type: 'search', q, id: '' }; }
   return { type: 'home', q: '', id: '' };
 }
-const hashFor = (type, v) => type === 'meaning' ? '#/m/' + v : type === 'search' ? '#/q/' + encodeURIComponent(v) : '#/';
+const hashFor = (type, v) => type === 'about' ? '#/about' : type === 'meaning' ? '#/m/' + v : type === 'search' ? '#/q/' + encodeURIComponent(v) : '#/';
 
 function nav(hash, replace) {
   if (replace) history.replaceState({ d: depth }, '', hash);
@@ -298,9 +299,17 @@ function applyRoute(scroll) {
 }
 function render() {
   const list = $('list'), em = $('empty'), more = $('morewrap');
-  $('back').disabled = depth === 0;
+  const isAbout = route.type === 'about';
+  $('back').disabled = depth === 0 && !isAbout;
+  $('legend').hidden = isAbout; $('dictbar').hidden = isAbout;
   if (!D) { $('status').textContent = t('loading'); return; }
   let rows, total;
+  if (isAbout) {
+    $('status').textContent = ''; em.hidden = true; more.hidden = true;
+    document.title = `${t('aboutTitle')} - ${BRAND}`;
+    list.innerHTML = aboutHtml();
+    return;
+  }
   if (route.type === 'meaning') {
     const mi = M.findIndex((m) => m.id === route.id);
     rows = mi >= 0 ? [{ mi, hits: [], gl: [] }] : []; total = rows.length;
@@ -323,6 +332,20 @@ function render() {
   const left = total - rows.length;
   more.hidden = !(left > 0);
   if (left > 0) $('more').textContent = t('more', { n: left });
+}
+// ---- About（#/about）: 紙とインクの凡例ブロック（.lb）を節として並べる。数は meanings.json から実行時に数える ----
+function aboutHtml() {
+  const v = { nl: LC.length, nm: fmt(M.length) };
+  const paras = (key) => t(key, v).split('\n').map((x) => `<p>${rich(x)}</p>`).join('');
+  const blk = (hk, inner) => `<div class="lb"><h3 class="il">${esc(t(hk))}</h3><div class="lcnt">${inner}</div></div>`;
+  const sw = (marker, txt) => `<div class="sw"><span class="swm">${marker}</span><span>${esc(txt)}</span></div>`;
+  const colors = `${sw(badge('m'), t('gm'))}${sw(badge('f'), t('gf'))}${sw(badge('n'), t('gn'))}${sw(badge('mf'), t('gmf'))}`;
+  const link = (href, key) => `<a href="${href}" target="_blank" rel="noopener">${esc(t(key))}</a>`;
+  return `<section class="legend about" aria-labelledby="about-h"><h2 class="title" id="about-h">${esc(t('aboutTitle'))}</h2>
+   ${blk('aboutWhatH', paras('aboutWhat'))}${blk('aboutUseH', paras('aboutUse'))}
+   ${blk('aboutColorH', colors + paras('aboutColor'))}${blk('aboutDataH', paras('aboutData'))}
+   ${blk('aboutLimitH', paras('aboutLimit'))}${blk('aboutSrcH', `<p>${esc(t('aboutSrc'))}</p>`.replace('Wiktionary', '<a href="https://www.wiktionary.org/" target="_blank" rel="noopener">Wiktionary</a>'))}
+   ${blk('aboutAuthH', `<p>${esc(t('aboutAuth'))}</p><p class="links">${link('https://github.com/kako-jun/noun-gender', 'aboutRepo')} ・ ${link('https://llll-ll.com/', 'aboutSite')} ・ ${link('https://github.com/sponsors/kako-jun', 'aboutSponsor')}</p>`)}</section>`;
 }
 function titleText(m) {
   const dl = dictList(), hl = dl.includes(uiLang) ? uiLang : dl[0];
@@ -390,7 +413,8 @@ $('list').addEventListener('click', (e) => {
 });
 $('list').addEventListener('keydown', (e) => { if (e.key === 'Enter') { const w = e.target.closest('.word.link'); if (w) nav(hashFor('search', w.dataset.w)); } });
 $('more').onclick = () => { shown += PAGE.search; render(); };
-$('back').onclick = () => { if (depth > 0) history.back(); };
+$('back').onclick = () => { if (depth > 0) history.back(); else if (route.type === 'about') nav('#/', true); };
+$('aboutlink').onclick = (e) => { e.preventDefault(); if (route.type !== 'about') nav('#/about'); };
 $('brand').onclick = () => nav('#/');
 $('brand').addEventListener('keydown', (e) => { if (e.key === 'Enter') nav('#/'); });
 function syncX() { $('qx').hidden = !$('q').value; }
@@ -405,7 +429,7 @@ window.addEventListener('popstate', (e) => { depth = (e.state && e.state.d) || 0
 document.addEventListener('keydown', (e) => {
   const tg = e.target, typing = tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.isContentEditable);
   if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); $('q').focus(); }
-  else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'meaning') nav('#/', true); }
+  else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'meaning' || route.type === 'about') nav('#/', true); }
 });
 
 // ヘッダーの統計の札（数は meanings.json から実行時に数える。読み込み前は「…」で幅を固定してある）

@@ -99,6 +99,44 @@ export const T = {
   lgMarkJump: { ja: '押すと、その語が属する他の意味を出す。', en: 'Click to show the other meanings that word belongs to.', zh: '点击可查看该词所属的其他意义。', fr: 'Cliquez pour voir les autres sens de ce mot.', de: 'Klicken, um die anderen Bedeutungen dieses Wortes zu sehen.', es: 'Haz clic para ver los demás significados de esa palabra.', it: 'Clicca per vedere gli altri significati di quella parola.', pt: 'Clique para ver os outros significados dessa palavra.', ru: 'Нажмите, чтобы увидеть другие значения этого слова.', ar: 'اضغط لعرض المعاني الأخرى لتلك الكلمة.', hi: 'दबाने पर उस शब्द के अन्य अर्थ दिखते हैं।' },
   lgKeys: { ja: '/ で検索、Esc で消す', en: 'Press / to search, Esc to clear', zh: '按 / 搜索，按 Esc 清除', fr: '/ pour chercher, Échap pour effacer', de: '/ zum Suchen, Esc zum Löschen', es: '/ para buscar, Esc para borrar', it: '/ per cercare, Esc per cancellare', pt: '/ para pesquisar, Esc para limpar', ru: '/ — поиск, Esc — очистить', ar: '/ للبحث، Esc للمسح', hi: '/ से खोजें, Esc से मिटाएँ' },
   lgShortcuts: { ja: '操作', en: 'Keys', zh: '操作', fr: 'Touches', de: 'Tasten', es: 'Teclas', it: 'Tasti', pt: 'Teclas', ru: 'Клавиши', ar: 'المفاتيح', hi: 'कुंजियाँ' },
+  // About ページ（ja・en。他の言語は en に落ちる）。{nl}=言語数 {nm}=意味数。段落は \n 区切り、**太字** 可
+  aboutLink: { ja: 'このサイトについて', en: 'About' },
+  aboutTitle: { ja: 'このサイトについて', en: 'About this site' },
+  aboutWhatH: { ja: 'なんのサイト', en: 'What this is' },
+  aboutWhat: {
+    ja: '意味から引く、名詞の性の辞典。ひとつの意味（たとえば「喜び」）に対して、{nl}言語それぞれの語・冠詞・性を並べて見せる。\n名詞に性のあるフランス語・ドイツ語・スペイン語などで、同じ意味の語の性が言語ごとにどう違うかを、ひと目で比べられる。',
+    en: 'A dictionary of noun gender, organized by meaning. For each meaning (say, “joy”) it lines up the word, article and gender in {nl} languages.\nIn French, German, Spanish and other languages with grammatical gender, you can see at a glance how the gender of words with the same meaning differs from language to language.',
+  },
+  aboutUseH: { ja: '使い方', en: 'How to use' },
+  aboutUse: {
+    ja: '**検索**: 上の欄に語を入れる。どの言語の語でも、定義の文でも当たる。「/」キーで検索欄に移れる。\n**辞書言語**: 検索欄の下のチップで、語の行に出す言語を選ぶ（UI言語とは別。検索はどの言語の語にも当たる）。\n**近さ**: 語ごとの棒と札が、その意味との近さを示す。太く長い棒ほど近い（同じ意味・近い意味・ゆるく関連）。\n**音声とコピー**: スピーカーのボタンで読み上げ（端末の音声を使う。女・男の声の優先も選べる）。コピーのボタンは語を冠詞つきで写す。\n**ランダム**: 適当な意味をひとつ開く。語の右の「+N」は、その語が他の N 個の意味にも属する印で、押すとそれらを出す。\n**戻る**: 左上の「戻る」か Esc キー。',
+    en: '**Search**: type a word in the box above. Words in any language match, and so do definitions. Press “/” to jump to the box.\n**Dictionary languages**: the chips under the box choose which languages appear in each card’s rows (separate from the UI language; search matches words in every language).\n**Closeness**: the bar and tag next to each word show how close it is to the meaning. A thicker, longer bar is closer (same meaning, near meaning, loosely related).\n**Audio and copy**: the speaker button reads a word aloud (using your device’s voices; you can prefer a female or male voice). The copy button copies the word with its article.\n**Random**: opens a meaning at random. The “+N” after a word means it belongs to N other meanings; click it to see them.\n**Back**: the Back button at the top left, or the Esc key.',
+  },
+  aboutColorH: { ja: '性の色と記号', en: 'Gender colours and marks' },
+  aboutColor: {
+    ja: '男性は青、女性はマゼンタ、中性は緑。通性（mf）と「—」は色をつけず墨のまま。\n**空白**は、その言語にそもそもその概念（性・冠詞・複数形）が無いこと。「**—**」は概念はあるが、この語には値が無い・当てはまらないこと（複数形のみの語、複数形では性の区別が無い、など。タップで理由が出る）。',
+    en: 'Masculine is blue, feminine is magenta, neuter is green. Common gender (mf) and “—” have no colour and stay plain ink.\n**Blank** means the language has no such concept at all (gender, article or plural). “**—**” means the concept exists but this word has no value for it or it does not apply (plural-only words, no gender distinction in the plural, and so on; tap for the reason).',
+  },
+  aboutDataH: { ja: 'データと確かさ', en: 'How the data is made' },
+  aboutData: {
+    ja: '語と性は、まず外部の辞書データ（Wiktionary）から取る。取れなかった語だけ、別の確認（AI の判定を、別会社のモデルでも行って突き合わせる）で補う。\n根拠が十分にそろわない語には「未検証」の判子がつく。判子のない語も、誤りがゼロとは言い切れない。\n定義・例文・挿絵は、AI の助けを借りて作っている。',
+    en: 'Words and genders come first from external dictionary data (Wiktionary). Only the words it could not provide are filled in by a separate check (an AI judgement, cross-checked with a model from another company).\nWords whose evidence is not yet sufficient carry an “unverified” stamp. Words without the stamp are not guaranteed to be error-free either.\nDefinitions, examples and illustrations are made with the help of AI.',
+  },
+  aboutLimitH: { ja: '制約', en: 'Limits' },
+  aboutLimit: {
+    ja: '名詞のみを扱う。複数形でしか使わない語や数えられない語は、複数形や性の欄が「—」になる。冠詞のない言語（英語・日本語・中国語・ロシア語・ヒンディー語）は冠詞の欄が空白。\nいまの意味は{nm}件で、増やしている途中。教育目的のもので、正確さは保証できない。大事な場面では自分で確かめてほしい。',
+    en: 'Nouns only. Plural-only or uncountable words show “—” in the plural and gender slots. Languages without articles (English, Japanese, Chinese, Russian, Hindi) leave the article slot blank.\nThere are {nm} meanings so far, and more are being added. This is for learning; accuracy is not guaranteed, so please check for yourself when it matters.',
+  },
+  aboutSrcH: { ja: '出典', en: 'Sources' },
+  aboutSrc: {
+    ja: '語・性のデータには、Wiktionary（CC BY-SA 4.0）由来のものを使い、加工している。',
+    en: 'Word and gender data is derived from Wiktionary (CC BY-SA 4.0), with modifications.',
+  },
+  aboutAuthH: { ja: '作者', en: 'Author' },
+  aboutAuth: { ja: '作者は kako-jun。オープンソースで、指摘・提案は GitHub へ。', en: 'By kako-jun. Open source; issues and suggestions are welcome on GitHub.' },
+  aboutRepo: { ja: 'GitHub のリポジトリ', en: 'Repository on GitHub' },
+  aboutSite: { ja: '作者のサイト', en: 'Author’s site' },
+  aboutSponsor: { ja: 'GitHub Sponsors で支援', en: 'Support on GitHub Sponsors' },
 };
 
 // 分野（meaning.schema.json の domain）の表示名
