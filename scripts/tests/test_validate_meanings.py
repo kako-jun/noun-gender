@@ -261,3 +261,11 @@ def test_main_skeleton_flag_relaxes(tmp_path):
     d = base(); _write(tmp_path, d)
     assert vm.main([str(tmp_path), "--skeleton"]) == 0
     assert vm.main([str(tmp_path)]) == 1
+
+
+def test_gendered_language_dash_only_for_plural_only():
+    # 複数専用語（plural=null）は性のある言語でも gender「—」を許す。複数形のある語に「—」は不可
+    d = base(); d["words"]["ru"][0].update(gender="—", plural=None)
+    assert check(d)[0] == []
+    d = base(); d["words"]["ru"][0].update(gender="—", plural="столы")
+    assert any("gender" in e for e in check(d)[0])
