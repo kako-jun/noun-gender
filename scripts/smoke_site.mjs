@@ -740,6 +740,50 @@ try {
     ok(sm.status === 200 && /<urlset/.test(st) && /<loc>https:\/\/noun-gender\.llll-ll\.com\/<\/loc>/.test(st), 'sitemap.xml が 200・トップを含む');
     const hs = await fetch(base); ok((hs.headers.get('x-content-type-options') || '') === 'nosniff' || /localhost|127\.0\.0\.1/.test(base), 'X-Content-Type-Options: nosniff（ローカルの簡易サーバーは対象外）');
   }
+  // ---- 言語チップの整列（トップの辞書言語・クイズの出題言語）: 幅一定のグリッドで左右の端がそろい、「すべて選択／解除」はチップの下の別行で等幅2列・グリッドと同じ幅 ----
+  {
+    const measure = (sel) => {
+      const grid = document.querySelector(sel + ' .chipgrid'), acts = document.querySelector(sel + ' .dictacts'), bar = grid.closest('.dictbar');
+      const R = (e) => e.getBoundingClientRect(), g = R(grid), a = R(acts);
+      const chips = [...grid.children].map((c) => ({ r: R(c), clip: c.scrollWidth > c.clientWidth + 1 }));
+      const rows = []; for (const c of chips) { const k = Math.round(c.r.top); (rows.find((r) => Math.abs(r.k - k) < 3) || rows[rows.push({ k, items: [] }) - 1]).items.push(c.r); }
+      const per = Math.max(...rows.map((r) => r.items.length)), w0 = chips[0].r.width;
+      const btns = [...acts.children].map((b) => R(b)), lastBottom = Math.max(...chips.map((c) => c.r.bottom));
+      return { n: chips.length, rows: rows.length, per, sameW: chips.every((c) => Math.abs(c.r.width - w0) < 1.5), clip: chips.some((c) => c.clip),
+        fullRowsAligned: rows.filter((r) => r.items.length === per).every((r) => Math.abs(Math.max(...r.items.map((i) => i.right)) - g.right) < 1.5 && Math.abs(Math.min(...r.items.map((i) => i.left)) - g.left) < 1.5),
+        partialLeft: rows.filter((r) => r.items.length < per).every((r) => Math.abs(Math.min(...r.items.map((i) => i.left)) - g.left) < 1.5 || (getComputedStyle(grid).direction === 'rtl' && Math.abs(Math.max(...r.items.map((i) => i.right)) - g.right) < 1.5)), // 最終行は行頭そろえ（ar は右）
+        singleRowFull: rows.length > 1 || Math.abs(Math.max(...chips.map((c) => c.r.right)) - g.right) < 1.5,
+        actsBelow: a.top - lastBottom, actsSameW: btns.length === 2 && Math.abs(btns[0].width - btns[1].width) < 1.5, actsSpan: Math.abs(Math.min(btns[0].left, btns[1].left) - g.left) < 1.5 && Math.abs(Math.max(btns[0].right, btns[1].right) - g.right) < 1.5 && Math.abs(a.left - g.left) < 1.5 && Math.abs(a.right - g.right) < 1.5,
+        label: R(bar.firstElementChild).bottom <= g.top + 1, overflow: document.documentElement.scrollWidth > window.innerWidth + 1, h: [...grid.children].every((c) => Math.abs(R(c).height - 28) < 1) };
+    };
+    for (const width of [1280, 768, 375]) for (const theme of ['light', 'dark']) {
+      const ctx = await browser.newContext({ viewport: { width, height: 900 }, locale: 'ja-JP', colorScheme: theme });
+      await ctx.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '1' }));
+      const page = await ctx.newPage();
+      const rd = () => page.waitForFunction(() => window.__ng && window.__ng.ready, null, { timeout: 8000 });
+      await page.addInitScript((t) => { try { localStorage.setItem('ng.theme', t); } catch { /* 無視 */ } }, theme);
+      for (const [name, hash, sel, wait] of [['トップ', '#/', '#dictbar', '#dictchips button'], ['クイズ', '#/quiz', '.qz-langs', '.qz-langs [data-qlang]']]) for (const lg of ALL ? ORDER : ['ja', 'en']) {
+        await page.goto(ENTRY + hash); await rd(); await setUi(page, lg); await page.waitForSelector(wait); await page.waitForTimeout(80);
+        const tag = `[${name} ${width}px ${theme} ${lg}]`;
+        const chk = async (note) => {
+          const m = await page.evaluate(measure, sel);
+          ok(m.sameW && m.fullRowsAligned && m.partialLeft && m.singleRowFull && !m.clip && m.h, `チップ整列 ${tag}${note}: ${m.n}個・${m.rows}行×最大${m.per}列・列幅一定・右端そろい・文字が切れない`);
+          ok(m.actsBelow >= 8 && m.actsSameW && m.actsSpan && m.label && !m.overflow, `ボタン行 ${tag}${note}: チップの下（${Math.round(m.actsBelow)}px 離れ）・等幅2列・グリッドと同じ幅・横はみ出し0`);
+          return m;
+        };
+        const m0 = await chk('');
+        if (width === 375) ok(m0.per === 3, `チップ列数 ${tag}: 375px は3列 (${m0.per})`);
+        if (width === 1280 && name === 'トップ') ok(m0.rows === 1, `チップ行数 ${tag}: 1280px は1行 (${m0.rows})`);
+        // 言語の数が変わっても崩れない（その場でチップを増減して測る。保存・設定は触らない）
+        for (const n of [3, 8, 14]) {
+          await page.evaluate(([sel, n]) => { const g = document.querySelector(sel + ' .chipgrid'); g.dataset.keep ??= g.innerHTML; g.innerHTML = g.dataset.keep; const b = [...g.children]; while (g.children.length > n) g.lastElementChild.remove(); for (let i = 0; g.children.length < n; i++) g.appendChild(b[i % b.length].cloneNode(true)); }, [sel, n]);
+          await chk(`（${n}個に増減）`);
+        }
+        await page.evaluate((sel) => { const g = document.querySelector(sel + ' .chipgrid'); if (g.dataset.keep) g.innerHTML = g.dataset.keep; }, sel); // 増減した分を元へ戻す（次の言語の測定に持ち越さない）
+      }
+      await ctx.close();
+    }
+  }
 } finally {
   await browser.close();
   if (srv) await srv.close();

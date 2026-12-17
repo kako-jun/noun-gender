@@ -293,15 +293,19 @@ html:lang(ar) .row:is([data-lang=fr],[data-lang=zh]) .lang .ln{transform:transla
  html:lang(hi) .lb:last-child .il{--ily:.3px}
 }
 
-.dictbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:.8rem;line-height:20px}
+/* 言語チップ（トップの辞書言語・クイズの出題言語で共通）。幅一定のグリッドで左右の端をそろえ、「すべて選択／解除」はその下の別行に等幅2列・グリッドと同じ幅。列数は幅と言語の数から決まる（auto-fit） */
+.dictbar{--chipmin:90px;margin-top:10px;font-size:.8rem;line-height:20px}
+@media (min-width:600px) and (max-width:1000px){.dictbar{--chipmin:118px}}
 .dictbar[hidden]{display:none}
-.dictchips{display:contents}
+.dictbar>span:first-child{display:block;margin-bottom:6px}
+.chipgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(var(--chipmin),1fr));gap:6px}
+.chipgrid .chip{min-width:0;padding-inline:2px}
 .chip{height:28px;font-size:.78rem;--ny:0px}
 .chip[aria-pressed="true"]{font-weight:700}
 .chip[aria-pressed="false"]{opacity:.42}
 .chip.all{font-weight:400}
 .chip.all:disabled{opacity:.4}
-.dictacts{display:inline-flex;flex-wrap:wrap;gap:6px;margin-inline-start:14px}
+.dictacts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:12px}
 /* 縦中心の微調整（audit_center の実測） */
 .uilang button[lang=en]{--nb:3px}
 html:lang(en) :is(#dictsel,.qz-all){--nb:3px}

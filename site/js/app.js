@@ -183,7 +183,7 @@ function quizShell() {
   const isAll = on.size === QL.length, isReset = on.size === 1 && on.has(QL[0]);
   return `<section class="quiz" aria-labelledby="quiz-h"><h2 class="title" id="quiz-h">${esc(t('quizTitle'))}</h2>
    <p class="qz-lead">${esc(t('quizLead'))}</p>
-   <div class="dictbar qz-langs"><span>${esc(t('quizLangs'))}</span>${chips}<span class="dictacts"><button type="button" class="chip all qz-all" data-qall${isAll ? ' disabled aria-disabled="true"' : ''}>${esc(t('quizLangsAll'))}</button><button type="button" class="chip all qz-rst" data-qreset${isReset ? ' disabled aria-disabled="true"' : ''}>${esc(t('quizLangsReset'))}</button></span></div>
+   <div class="dictbar qz-langs"><span>${esc(t('quizLangs'))}</span><span class="chipgrid">${chips}</span><span class="dictacts"><button type="button" class="chip all qz-all" data-qall${isAll ? ' disabled aria-disabled="true"' : ''}>${esc(t('quizLangsAll'))}</button><button type="button" class="chip all qz-rst" data-qreset${isReset ? ' disabled aria-disabled="true"' : ''}>${esc(t('quizLangsReset'))}</button></span></div>
    ${qstore.ok ? '' : `<p class="qz-note">${esc(t('quizSaveOff'))}</p>`}
    <div id="qz-body"></div><p class="sr" id="qz-live" role="status" aria-live="polite" aria-atomic="true"></p></section>`;
 }
