@@ -1,7 +1,7 @@
 // Noun Gender: 意味から引く名詞の性の辞典。静的サイトの本体。
 // データは meanings.json（scripts/build_site.py が data/meanings/*.json から生成）を fetch して描画する。
 // URL: #/（一覧）・#/m/m001（1つの意味）・#/q/検索語（検索）。戻る・進むは history で効く。
-import { UI_LANGS, PUBLIC_UI_LANGS, LANG_NAMES, FALLBACK_LANG, BRAND, DOMAIN, BCP47, makeT } from './i18n.js';
+import { UI_LANGS, PUBLIC_UI_LANGS, DICT_LANG_ORDER, LANG_NAMES, FALLBACK_LANG, BRAND, DOMAIN, BCP47, makeT } from './i18n.js';
 
 const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -40,9 +40,10 @@ function loadDictLangs() {
 function setDictLangs(set) { dictLangs = set; SAFE(() => localStorage.setItem('ng.dict', JSON.stringify(dictList()))); applyDictBar(); render(); }
 function applyDictBar() {
   $('dictlbl').textContent = t('dictLbl');
-  $('dictall').textContent = t('dictAll');
+  $('dictsel').textContent = t('dictSelAll'); $('dictreset').textContent = t('dictReset');
   document.querySelectorAll('#dictbar button[data-w]').forEach((b) => { b.textContent = langName(b.dataset.w); b.setAttribute('aria-pressed', dictLangs.has(b.dataset.w)); b.lang = uiLang; });
-  $('dictall').setAttribute('aria-pressed', dictLangs.size === LC.length);
+  const isAll = dictLangs.size === LC.length, isReset = dictLangs.size === 1 && dictLangs.has(LC[0]);
+  for (const [id, off] of [['dictsel', isAll], ['dictreset', isReset]]) { const b = $(id); b.disabled = off; b.setAttribute('aria-disabled', off); }
 }
 function buildDictBar() {
   const bar = $('dictchips');
@@ -51,7 +52,8 @@ function buildDictBar() {
     b.onclick = () => { const n = new Set(dictLangs); if (n.has(c)) { if (n.size > 1) n.delete(c); } else n.add(c); setDictLangs(n); };
     bar.appendChild(b);
   });
-  $('dictall').onclick = () => setDictLangs(new Set(LC));
+  $('dictsel').onclick = () => setDictLangs(new Set(LC));
+  $('dictreset').onclick = () => setDictLangs(new Set([LC[0]]));
   applyDictBar();
 }
 let entries = [], glossEntries = [], exactMap = new Map();
@@ -83,7 +85,7 @@ function applyStatic() {
   const vg = document.querySelector('.vg');
   if (vg) { vg.querySelector('.vgl').textContent = t('voice'); const f = vg.querySelector('[data-g=f]'), m = vg.querySelector('[data-g=m]'); f.textContent = t('voiceF'); f.title = t('voiceFTitle'); m.textContent = t('voiceM'); m.title = t('voiceMTitle'); }
   if ($('dictchips').children.length) applyDictBar();
-  renderLegend(); renderStats(); renderVisits();
+  renderLegend(); renderStats(); renderVisits(); renderBuild();
 }
 
 // ---- 音声（Web Speech API）・コピー ----
@@ -409,12 +411,13 @@ document.addEventListener('keydown', (e) => {
 // ヘッダーの統計の札（数は meanings.json から実行時に数える。読み込み前は「…」で幅を固定してある）
 const fmt = (n) => n.toLocaleString(BCP47[uiLang] || uiLang);
 function renderStats() {
-  const v = D ? { m: M.length, w: M.reduce((a, m) => a + Object.values(m.words).reduce((b, ws) => b + ws.length, 0), 0), l: LC.filter((c) => M.some((m) => (m.words[c] || []).length)).length } : null;
-  for (const [id, key, k] of [['st-m', 'statM', 'm'], ['st-w', 'statW', 'w'], ['st-l', 'statL', 'l']]) { const e = $(id); if (e) e.textContent = t(key, { n: v ? fmt(v[k]) : '…' }); }
+  const v = D ? { m: M.length, w: M.reduce((a, m) => a + Object.values(m.words).reduce((b, ws) => b + ws.length, 0), 0) } : null;
+  for (const [id, key, k] of [['st-m', 'statM', 'm'], ['st-w', 'statW', 'w']]) { const e = $(id); if (e) e.textContent = t(key, { n: v ? fmt(v[k]) : '…' }); }
 }
 // 訪問カウンター（任意表示: 失敗・オフライン・異常値では何も出さない。累計は旧サイトの id を引き継ぐ。参照: omaha-iwaku の counter.js）
 let visitCount = null;
-function renderVisits() { const e = $('visit-counter'); if (!e || visitCount === null) return; e.textContent = t('visits', { n: fmt(visitCount) }); e.hidden = false; }
+function renderVisits() { const e = $('visit-counter'); if (!e || visitCount === null) return; e.textContent = 'Views ' + visitCount.toLocaleString('en-US'); e.hidden = false; } // 単位は UI 言語に関係なく英語固定
+function renderBuild() { const e = $('build-version'); if (e) e.textContent = t('updated') + ' ' + e.dataset.date; }
 // 本番のホストで開かれたときだけ数える（increment）。workers.dev・localhost・プレビューは読むだけ（get）
 const COUNT_HOST = 'noun-gender.llll-ll.com';
 // 完全一致。本番に別名（www 等）を足しても、その名前では数えない（get だけ）。足すときはここを直す。
@@ -440,7 +443,7 @@ async function boot() {
   } catch (err) {
     $('status').textContent = t('loadError'); return;
   }
-  M = D.meanings; LC = D.langs.map((l) => l.c);
+  M = D.meanings; LC = D.langs.map((l) => l.c).sort((a, b) => ((i) => (i < 0 ? 99 : i))(DICT_LANG_ORDER.indexOf(a)) - ((i) => (i < 0 ? 99 : i))(DICT_LANG_ORDER.indexOf(b)));
   loadDictLangs(); buildDictBar();
   byId = new Map(M.map((m, i) => [m.id, i]));
   buildIndex();

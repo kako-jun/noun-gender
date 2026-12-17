@@ -1,12 +1,14 @@
 // UI の文言（11言語）。ブランド名 "Noun Gender" は全言語で同じ。
 // 語・定義・例文などの「データ」はここに置かない（meanings.json が持つ）。ここは画面の部品の文言だけ。
 // 言語の自称（言語切替の表示名）。言語を足すときはここと T・DOMAIN・BCP47 に足す。並びが切替の並びになる。
-export const LANG_NAMES = { ja: '日本語', en: 'English', zh: '中文', fr: 'Français', de: 'Deutsch', es: 'Español', it: 'Italiano', pt: 'Português', ru: 'Русский', ar: 'العربية', hi: 'हिन्दी' };
+export const LANG_NAMES = { en: 'English', ja: '日本語', zh: '中文', fr: 'Français', de: 'Deutsch', es: 'Español', it: 'Italiano', pt: 'Português', ru: 'Русский', ar: 'العربية', hi: 'हिन्दी' };
 // 文言・データが準備済みの全言語
 export const UI_LANGS = Object.keys(LANG_NAMES);
 // 実際に選べる（公開する）言語。ここに足すだけで、切替・初期言語・保存値の判定が追従する。
 // 他の言語は準備済みのまま非公開（?ui=all を付けた URL でだけ全言語が選べる。検査用）。
-export const PUBLIC_UI_LANGS = ['ja', 'en'];
+export const PUBLIC_UI_LANGS = ['en', 'ja'];
+// 辞書言語（チップ・語の行）の並び。ここ1か所が正本。UI言語を変えても並びは変えない。先頭（en）は「すべて解除」で残る言語
+export const DICT_LANG_ORDER = ['en', 'ja', 'zh', 'fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi'];
 // 足場（フォールバック）の言語。選んだ言語のデータが欠けているときだけ使い、使った箇所には .fb の印を付ける。
 export const FALLBACK_LANG = 'en';
 export const BRAND = 'Noun Gender';
@@ -35,13 +37,13 @@ export const T = {
   search: { ja: '検索', en: 'Search', zh: '搜索', fr: 'Rechercher', de: 'Suchen', es: 'Buscar', it: 'Cerca', pt: 'Pesquisar', ru: 'Поиск', ar: 'بحث', hi: 'खोज' },
   uiLangLbl: { ja: 'UI言語', en: 'UI language', zh: '界面语言', fr: 'Langue de l’interface', de: 'Sprache der Oberfläche', es: 'Idioma de la interfaz', it: 'Lingua dell’interfaccia', pt: 'Idioma da interface', ru: 'Язык интерфейса', ar: 'لغة الواجهة', hi: 'इंटरफ़ेस की भाषा' },
   dictLbl: { ja: '辞書言語:', en: 'Dictionary languages:', zh: '词典语言：', fr: 'Langues du dictionnaire :', de: 'Wörterbuchsprachen:', es: 'Idiomas del diccionario:', it: 'Lingue del dizionario:', pt: 'Idiomas do dicionário:', ru: 'Языки словаря:', ar: 'لغات القاموس:', hi: 'शब्दकोश की भाषाएँ:' },
-  dictAll: { ja: 'すべて', en: 'All', zh: '全部', fr: 'Tous', de: 'Alle', es: 'Todos', it: 'Tutti', pt: 'Todos', ru: 'Все', ar: 'الكل', hi: 'सभी' },
+  dictSelAll: { ja: 'すべて選択', en: 'All on', zh: '全选', fr: 'Tout activer', de: 'Alle an', es: 'Activar todo', it: 'Attiva tutto', pt: 'Ativar tudo', ru: 'Включить все', ar: 'تفعيل الكل', hi: 'सभी चालू' },
+  dictReset: { ja: 'すべて解除', en: 'Reset to English', zh: '重置为英语', fr: 'Revenir à l’anglais', de: 'Auf Englisch zurücksetzen', es: 'Solo inglés', it: 'Solo inglese', pt: 'Só inglês', ru: 'Сбросить до английского', ar: 'الإنجليزية فقط', hi: 'केवल अंग्रेज़ी' },
   clear: { ja: '入力を消す', en: 'Clear search', zh: '清除输入', fr: 'Effacer la recherche', de: 'Eingabe löschen', es: 'Borrar búsqueda', it: 'Cancella ricerca', pt: 'Limpar pesquisa', ru: 'Очистить поиск', ar: 'مسح البحث', hi: 'खोज मिटाएँ' },
   back: { ja: '戻る', en: 'Back', zh: '返回', fr: 'Retour', de: 'Zurück', es: 'Atrás', it: 'Indietro', pt: 'Voltar', ru: 'Назад', ar: 'رجوع', hi: 'वापस' },
   statM: { ja: '意味 {n}', en: '{n} meanings', zh: '意义 {n}', fr: '{n} sens', de: '{n} Bedeutungen', es: '{n} significados', it: '{n} significati', pt: '{n} significados', ru: 'Значений: {n}', ar: '{n} معنى', hi: '{n} अर्थ' },
   statW: { ja: '語 {n}', en: '{n} words', zh: '词 {n}', fr: '{n} mots', de: '{n} Wörter', es: '{n} palabras', it: '{n} parole', pt: '{n} palavras', ru: 'Слов: {n}', ar: '{n} كلمة', hi: '{n} शब्द' },
-  statL: { ja: '辞書言語 {n}', en: '{n} languages', zh: '词典语言 {n}', fr: '{n} langues', de: '{n} Sprachen', es: '{n} idiomas', it: '{n} lingue', pt: '{n} idiomas', ru: 'Языков: {n}', ar: '{n} لغات', hi: '{n} भाषाएँ' },
-  visits: { ja: '訪問 {n}', en: 'Visits: {n}', zh: '访问：{n}', fr: 'Visites : {n}', de: 'Besuche: {n}', es: 'Visitas: {n}', it: 'Visite: {n}', pt: 'Visitas: {n}', ru: 'Просмотров: {n}', ar: 'الزيارات: {n}', hi: 'विज़िट: {n}' },
+  updated: { ja: '最終更新', en: 'Updated', zh: '最后更新', fr: 'Mis à jour', de: 'Aktualisiert', es: 'Actualizado', it: 'Aggiornato', pt: 'Atualizado', ru: 'Обновлено', ar: 'آخر تحديث', hi: 'अंतिम अपडेट' },
   matchedWord: { ja: '{lang}の「{w}」に一致', en: 'Matches “{w}” in {lang}', zh: '匹配{lang}的“{w}”', fr: 'Correspond à « {w} » en {lang}', de: 'Treffer: „{w}“ ({lang})', es: 'Coincide con «{w}» en {lang}', it: 'Corrisponde a «{w}» in {lang}', pt: 'Corresponde a «{w}» em {lang}', ru: 'Совпадает «{w}» ({lang})', ar: 'تطابق «{w}» في {lang}', hi: '{lang} में «{w}» से मेल' },
   matchedGlossLine: { ja: '定義に一致', en: 'Matches the definition', zh: '匹配定义', fr: 'Correspond à la définition', de: 'Treffer in der Definition', es: 'Coincide con la definición', it: 'Corrisponde alla definizione', pt: 'Corresponde à definição', ru: 'Совпадает с определением', ar: 'تطابق التعريف', hi: 'परिभाषा से मेल' },
   random: { ja: 'ランダム', en: 'Random', zh: '随机', fr: 'Au hasard', de: 'Zufall', es: 'Al azar', it: 'A caso', pt: 'Aleatório', ru: 'Случайно', ar: 'عشوائي', hi: 'यादृच्छिक' },

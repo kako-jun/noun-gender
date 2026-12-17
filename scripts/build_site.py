@@ -19,6 +19,7 @@ dist は git に入れない（.gitignore）。
 import argparse
 import hashlib
 import json
+import re
 import shutil
 import sys
 from pathlib import Path
@@ -135,17 +136,17 @@ def build(data_dir: Path, site_dir: Path, art_dir: Path, out_dir: Path, validate
 
 
 def build_label() -> str:
-    """フッター右の版表示: git の短縮コミットハッシュ（未コミットの変更があれば末尾に +）とビルド日時（UTC）。git が無ければ dev。"""
+    """フッター右の日付（ISO）: site/・data/ の最終コミット日（中身が変わった日）。取れなければビルド日。時刻・ハッシュは入れない（ビルドのたびに変わるため）。"""
     import datetime
     import subprocess
     root = Path(__file__).resolve().parent.parent
     try:
-        h = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=root, capture_output=True, text=True, check=True).stdout.strip()
-        dirty = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no"], cwd=root, capture_output=True, text=True, check=True).stdout.strip()
-        h += "+" if dirty else ""
+        d = subprocess.run(["git", "log", "-1", "--format=%cs", "--", "site", "data"], cwd=root, capture_output=True, text=True, check=True).stdout.strip()
+        if re.fullmatch(r"\d{4}-\d\d-\d\d", d):
+            return d
     except Exception:
-        h = "dev"
-    return f"{h} · {datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M')} UTC"
+        pass
+    return datetime.date.today().isoformat()
 
 
 def check_icons(out_dir: Path) -> None:

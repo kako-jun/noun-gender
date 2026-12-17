@@ -9,6 +9,7 @@ import { startServer } from './lib/static_server.mjs';
 const here = path.dirname(fileURLToPath(import.meta.url));
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const pw = loadPlaywright();
+const { DICT_LANG_ORDER: ORDER } = await import(path.resolve(here, '..', 'site', 'js', 'i18n.js'));
 let base = arg('base', ''), srv = null;
 if (!base) { srv = await startServer(path.resolve(here, '..', 'dist')); base = srv.url; }
 if (!base.endsWith('/')) base += '/';
@@ -200,8 +201,9 @@ try {
     {
       await page.goto(ENTRY + '#/'); await ready(); await setUi(page, 'ja');
       const words = data.meanings.reduce((a, m) => a + Object.values(m.words).reduce((b, ws) => b + ws.length, 0), 0);
-      const txt = await page.evaluate(() => ['st-m', 'st-w', 'st-l'].map((i) => document.getElementById(i).textContent));
+      const txt = await page.evaluate(() => ['st-m', 'st-w'].map((i) => document.getElementById(i).textContent));
       ok(txt[0] === `意味 ${data.meanings.length}` && txt[1] === '語 ' + words.toLocaleString('ja-JP'), `統計の札が実数と一致 (${txt.join(' / ')})`);
+      ok((await page.evaluate(() => [...document.querySelectorAll('#stats .stat')].map((e) => e.id).join())) === 'st-m,st-w', '統計の札は「意味」「語」の2つだけ（意味が先頭）');
       await setUi(page, 'en'); const en = await page.evaluate(() => document.getElementById('st-m').textContent);
       ok(en === `${data.meanings.length} meanings`, `統計の札が UI 言語で切り替わる (${en})`);
       await setUi(page, 'ja');
@@ -211,8 +213,12 @@ try {
     {
       await page.goto(ENTRY + '#/'); await ready(); await page.waitForTimeout(300);
       const f = await page.evaluate(() => { const c = document.getElementById('visit-counter'), v = document.querySelector('.build-version'), foot = document.querySelector('.site-foot'); return { cd: getComputedStyle(c).display, ct: c.textContent, vr: v.getBoundingClientRect().right, fr: foot.getBoundingClientRect().right - parseFloat(getComputedStyle(foot).paddingRight), cl: c.getBoundingClientRect().left, vl: v.getBoundingClientRect().left, vt: v.textContent }; });
-      ok(f.cd !== 'none' && /4,?321/.test(f.ct) && f.cl < f.vl, `カウンターが左に出る（${f.ct}）`);
-      ok(/^[0-9a-f]{7,}\+? · \d{4}-\d\d-\d\d \d\d:\d\d UTC$/.test(f.vt) && Math.abs(f.vr - f.fr) < 1, `ビルド版（${f.vt}）が右端`);
+      ok(f.cd !== 'none' && /^Views 4,321$/.test(f.ct) && f.cl < f.vl, `カウンターが左に「Views N」（英語固定・千区切り）（${f.ct}）`);
+      ok(/^(Updated|最終更新) \d{4}-\d\d-\d\d$/.test(f.vt) && Math.abs(f.vr - f.fr) < 1, `更新日（${f.vt}）が右端（時刻・ハッシュなし）`);
+      await setUi(page, 'ja'); const vtJa = await page.evaluate(() => [document.getElementById('visit-counter').textContent, document.querySelector('.build-version').textContent]);
+      ok(/^Views /.test(vtJa[0]) && /^最終更新 \d{4}-\d\d-\d\d$/.test(vtJa[1]), `日本語UIでもカウンターは英語・ラベルは「最終更新」（${vtJa.join(' | ')}）`);
+      await setUi(page, 'en'); const vtEn = await page.evaluate(() => document.querySelector('.build-version').textContent);
+      ok(/^Updated /.test(vtEn), `英語UIのラベルは Updated（${vtEn}）`);
       const c2 = await browser.newContext({ viewport: { width, height: 900 }, locale: 'ja-JP' }); await c2.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.abort());
       const p2f = await c2.newPage(); await p2f.goto(ENTRY + '#/'); await p2f.waitForFunction(() => window.__ng && window.__ng.ready); await p2f.waitForTimeout(300);
       const g = await p2f.evaluate(() => { const c = document.getElementById('visit-counter'), v = document.querySelector('.build-version'), foot = document.querySelector('.site-foot'); return { cd: getComputedStyle(c).display, vr: v.getBoundingClientRect().right, fr: foot.getBoundingClientRect().right - parseFloat(getComputedStyle(foot).paddingRight) }; });
@@ -260,6 +266,23 @@ try {
       }
     }
 
+    // 並び順: 辞書言語チップ・語の行・UI切替（UI言語を変えても同じ）
+    {
+      for (const lg of ['ja', 'en']) {
+        await page.goto(ENTRY + '#/'); await ready(); await setUi(page, lg); await page.waitForTimeout(100);
+        await page.evaluate(() => localStorage.removeItem('ng.dict')); await page.reload(); await ready();
+        const chips = await page.evaluate(() => [...document.querySelectorAll('#dictchips button')].map((b) => b.dataset.w));
+        const rws = await page.evaluate(() => [...document.querySelectorAll('#list .card:first-child .row')].map((r) => r.dataset.lang));
+        const exp = ORDER.filter((c) => chips.includes(c));
+        ok(chips.join() === exp.join() && chips[0] === 'en' && chips[1] === 'ja', `[${lg}] 辞書言語チップの並び (${chips.join(',')})`);
+        ok(rws.join() === ORDER.filter((c) => rws.includes(c)).join(), `[${lg}] 語の行の並び (${rws.join(',')})`);
+        const sw = await page.evaluate(() => [...document.querySelectorAll('#uilang button[data-c], #uilangsel option')].map((b) => b.dataset.c || b.value));
+        ok(sw[0] === 'en' && sw[1] === 'ja', `[${lg}] UI言語切替は English が左 (${sw.join(',')})`);
+        const ai = await page.evaluate(() => { const a = document.getElementById('dictchips').getBoundingClientRect(), b = document.getElementById('dictsel').getBoundingClientRect(); const lastChip = document.getElementById('dictchips').lastElementChild.getBoundingClientRect(); return b.top > lastChip.bottom - 2 || b.left - lastChip.right >= 10 || lastChip.left - b.right >= 10; });
+        ok(ai, `[${lg}] 選択/解除ボタンはチップ列から離れている`);
+      }
+    }
+
     // UI言語と辞書言語は独立: 辞書言語の選択だけが語の行に出る
     {
       await page.goto(ENTRY + '#/'); await ready();
@@ -279,13 +302,20 @@ try {
       // 最低1言語は残る
       for (const c of r1.split(',')) { await page.evaluate((c) => { const b = document.querySelector(`#dictchips button[data-w=${c}]`); if (b.getAttribute('aria-pressed') === 'true') b.click(); }, c); }
       ok((await rows()).split(',').filter(Boolean).length === 1, '辞書言語は全部オフにならない（1言語は残る）');
-      await page.click('#dictall'); await page.waitForTimeout(100);
-      ok((await rows()).split(',').length === all, '「すべて」で全言語に戻る');
+      ok(await page.evaluate(() => !document.getElementById('dictreset').disabled), '英語以外が残っているとき「すべて解除」は押せる');
+      ok(!(await page.evaluate(() => document.getElementById('dictsel').disabled)), 'このとき「すべて選択」は押せる');
+      await page.click('#dictsel'); await page.waitForTimeout(100);
+      ok((await rows()).split(',').length === all, '「すべて選択」で全言語に戻る');
+      ok(await page.evaluate(() => { const b = document.getElementById('dictsel'); return b.disabled && b.getAttribute('aria-disabled') === 'true' && !document.getElementById('dictreset').disabled; }), '全選択のとき「すべて選択」は disabled');
+      await page.click('#dictreset'); await page.waitForTimeout(100);
+      ok((await rows()) === ORDER[0] && (await page.evaluate(() => JSON.parse(localStorage.getItem('ng.dict')).join())) === ORDER[0], '「すべて解除」は先頭の英語だけオン（ng.dict も）');
+      ok(await page.evaluate(() => { const b = document.getElementById('dictreset'); return b.disabled && b.getAttribute('aria-disabled') === 'true'; }), '解除後（英語だけのとき）「すべて解除」は disabled＋aria-disabled');
+      await page.click('#dictsel'); await page.waitForTimeout(100);
       // 非表示の言語の語にだけ一致 → 他の言語で一致と出る
       await page.evaluate(() => document.querySelector('#dictchips button[data-w=fr]').click());
       await page.fill('#q', q); await page.waitForTimeout(100);
       ok((await page.locator('#list .card').count()) >= 1, '辞書言語に関係なく全言語の語が検索に当たる');
-      await page.click('#dictall');
+      await page.click('#dictsel');
       await setUi(page, 'ja'); await page.fill('#q', ''); await page.waitForTimeout(100);
     }
 

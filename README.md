@@ -13,7 +13,7 @@ The new Noun Gender is a **meaning-centred dictionary**: one *meaning* (e.g. "ba
 - **Closeness in three steps** — each word is `same` / `near` / `related` to its meaning, shown by the bar's thickness, length and colour (no numbers). Words whose gender is not yet backed by independent sources carry an "unverified" stamp.
 - **Search** — every language's word, with or without its article or plural, and the definitions. Pressing a word that belongs to several meanings (`+N`) shows the others. `/` focuses the search box, `Esc` clears it.
 - **Shareable URLs** — `#/m/m001` (one meaning), `#/q/bank` (search); Back/Forward work. A *Random* button jumps to a random meaning.
-- **UI language and dictionary languages are separate settings** — the UI language (top-right switch; for now ja and en are published, the other nine are prepared; English is the fallback) is remembered in `ng.ui`; the dictionary languages (which words to show in each card) are independent chips remembered in `ng.dict`.
+- **UI language and dictionary languages are separate settings** — the UI language (top-right switch; for now en and ja are published, English on the left, the other nine are prepared; English is the fallback) is remembered in `ng.ui`; the dictionary languages (which words to show in each card) are independent chips remembered in `ng.dict`, always in the order en ja zh fr de es it pt ru ar hi, with “All on” / “Reset to English” buttons.
 - **Read aloud and copy** — Web Speech API for words and examples.
 
 ```bash

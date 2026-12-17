@@ -12,7 +12,7 @@ h1,.title{color:transparent;-webkit-text-fill-color:transparent;text-shadow:none
 .title .scaf,.title .fb{-webkit-text-fill-color:initial}
 header{padding:14px 16px 10px;border:solid transparent;border-width:0 0 3px;border-image:url(../assets/ink-rule-hl0.webp) 10 0 6 0/0 0 3px 0/0 0 1px 0 repeat;text-align:center}
 h1{cursor:pointer;margin:0;font-size:1.7rem;letter-spacing:.03em;font-weight:700;white-space:nowrap;line-height:36px}
-header p{line-height:22px;margin:4px 0 0;font-size:.85rem;font-style:italic}
+header p{line-height:22px;margin:4px 0 0;font-size:.85rem}
 .bar{max-width:1100px;margin:0 auto;padding:14px 16px 0}
 .search{display:flex;gap:8px;align-items:center;padding:8px 10px;border:3px solid transparent;border-image:url(../assets/ink-frame.webp) 6/3px/1px repeat}
 #q{width:100%;box-sizing:border-box;padding-inline-end:40px;min-width:0;font:inherit;font-size:1.1rem;line-height:24px;height:34px;padding-block:var(--qt,0px) var(--qb,0px);padding-inline-start:4px;border:0;outline-offset:2px;background:transparent;color:var(--ink);border-radius:0}
@@ -39,7 +39,7 @@ header{position:relative}
 .uilang select{font:inherit;font-size:.8rem;height:28px;color:var(--ink);background:var(--paper);border:3px solid transparent;border-image:url(../assets/ink-btn-0.webp) 6/3px/0 repeat;border-radius:0;padding:0 6px}
 @media (max-width:560px){header h1{margin-top:30px}}
 .uilang button[aria-pressed="true"]{background:var(--solid);color:var(--paper);text-shadow:none}
-.status{margin:12px 0 4px;line-height:22px;font-size:.9rem;font-style:italic}
+.status{margin:12px 0 4px;line-height:22px;font-size:.9rem}
 main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .card{border:3px solid transparent;border-image:url(../assets/ink-frame.webp) 6/3px/1px repeat;margin:22px 0;padding:0 12px 10px}
 .cardhead{padding:12px 0 8px;margin-bottom:6px;border:solid transparent;border-width:0 0 3px;border-image:url(../assets/ink-rule-hl0.webp) 10 0 6 0/0 0 3px 0/0 0 1px 0 repeat}
@@ -70,7 +70,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
    紙 #e6d9b4 の上で文字・札とも 4.5:1 以上（WCAG AA）になるよう、旧の色（#268bd2 #2aa198 #d33682 #dc322f #859900 #b58900 #839496 #657b83 は 2.2〜3.3:1）を同じ色相のまま暗くした。 */
 .g-m{--gc:linear-gradient(135deg,#1a6193,#19605b);--gt:#1a6193}
 .g-f{--gc:linear-gradient(135deg,#a82b68,#b02825);--gt:#a82b68}
-.g-n{--gc:linear-gradient(135deg,#4f5b00,#6c5200);--gt:#4f5b00}
+.g-n{--gc:linear-gradient(135deg,#1f6b2a,#2b6a1c);--gt:#1f6b2a}
 .g-mf{--gc:#4e585a;--gt:#4e585a}
 .g-x{--gt:var(--ink)}
 .badge{display:inline-grid;place-items:center;box-sizing:border-box;min-width:22px;height:22px;padding:var(--ny,0px) 5px var(--nb,0px);font-size:.7rem;font-weight:700;line-height:1;text-shadow:none;white-space:nowrap}
@@ -287,11 +287,13 @@ html:lang(ar) .row:is([data-lang=fr],[data-lang=zh]) .lang .ln{transform:transla
 .chip{height:28px;font-size:.78rem;--ny:0px}
 .chip[aria-pressed="true"]{font-weight:700}
 .chip[aria-pressed="false"]{opacity:.42}
-.chip.all[aria-pressed]{opacity:1;font-weight:400}
-.chip.all{margin-inline-start:2px}
+.chip.all{font-weight:400}
+.chip.all:disabled{opacity:.4}
+.dictacts{display:inline-flex;flex-wrap:wrap;gap:6px;margin-inline-start:14px}
 /* 縦中心の微調整（audit_center の実測） */
 .uilang button[lang=en]{--nb:3px}
-html:lang(en) .chip.all{--nb:3px}
+html:lang(en) #dictsel{--nb:3px}
+html:lang(en) #dictreset{--nb:1px}
 html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .chip[data-w=hi]{--ny:2px}
 html:lang(en) #more{--nb:2px}
 html:lang(en) .rnd{--nb:2px}
@@ -303,7 +305,7 @@ html:lang(en) .rnd .dice{top:1px}
 .stat{min-width:5.5em;font-weight:400}
 .stat.main{font-weight:700;border-image-source:url(../assets/ink-btn-2.webp)}
 /* 最下行: 左=訪問カウンター（取得できたときだけ表示）、右=ビルド版。カウンターが無くても版は右に固定（margin-inline-start:auto） */
-.site-foot{display:flex;justify-content:space-between;gap:12px;max-width:1100px;margin:0 auto;padding:0 16px 24px;box-sizing:border-box;font-size:11px;line-height:16px;letter-spacing:.04em}
+.site-foot{display:flex;justify-content:space-between;gap:12px;max-width:1100px;margin:14px auto 0;padding:0 16px 24px;box-sizing:border-box;font-size:11px;line-height:16px;letter-spacing:.04em}
 .site-foot [hidden]{display:none}
 .build-version{margin-inline-start:auto}
 
