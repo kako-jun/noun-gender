@@ -18,6 +18,7 @@ const WIDTHS = arg('widths', '1280,900,375').split(',').map(Number);
 const ALLL = process.argv.includes('--all-langs'); // 非公開の言語も検査する（?ui=all）
 const LANGS = arg('langs', ALLL ? 'ja,en,zh,fr,de,es,it,pt,ru,ar,hi' : 'ja,en').split(',');
 const DPR = 3, TOL = arg('tol', null) !== null ? Number(arg('tol')) : arg('theme', 'light') === 'dark' ? 1.3 : 1.0; // ダークは明るい字を暗い地に撮るので縁のにじみ方が違い、半サブピクセル余分に振れる（ライトは 1.0 のまま）
+if (Number.isNaN(TOL)) { console.error('--tol は数値で指定する'); process.exit(2); }
 const STRICT = process.argv.includes('--strict'); // 許容を全部外し、許容に当たる項目の「インクの差」と「CSS の枠の中心の差」を両方出す（--strict-out で JSON）
 const boxc = (r) => r.y + r.h / 2;
 // 字形の測り方の限界（配置のずれではない）: 字の高さが偏る語（x-height の字が少ない・大文字や縦棒が支配的・アラビア文字）は、x-height 帯の測り方が語ごとに最大 2〜5px 振れる。違反に数えず「許容」として件数を出す
@@ -69,7 +70,7 @@ function collect() {
   while (walker.nextNode()) {
     const t = walker.currentNode; if (!t.textContent.trim()) continue;
     const e = t.parentElement; if (!e || e.closest('script,style,svg,option') || !visible(e)) continue;
-    if (/^[\s—–\-・·•]+$/.test(t.textContent)) continue; /* 横棒・中黒だけの字は、字面が行の中央でなく線や点の位置にある（字形の限界）。配置の検査の対象にしない */
+    if (e.closest('.about') && /^[\s—–\-・·•]+$/.test(t.textContent)) continue; /* About の段落の中の横棒・中黒（「—」「・」の区切り）は、字面が行の中央でなく線や点の位置にある（字形の限界）。語の表の「—」などは従来どおり測る */
     if (e.closest('.about p') && !e.matches('.about p')) continue; /* 段落の中の太字・リンクは、本文と同じ行の中で字の基線がそろう（混ぜ書きの字面の高さ差は配置のずれではない）。段落全体で測る */
     if (e.matches('.jump,.g-f')) continue; /* g-f は輪の中の斜体 f のラスタライズが横位置の端数で ±1px 揺れるため、枠の検査（c）で見る */ if (!seen.has(e)) seen.set(e, []); seen.get(e).push(t);
   }
@@ -81,7 +82,7 @@ function collect() {
     rects.sort((a, b) => a.top - b.top); const first = rects[0];
     const line = rects.filter(r => Math.abs(r.top - first.top) < first.height * 0.6);
     const L = Math.min(...line.map(r => r.left)), R = Math.max(...line.map(r => r.right)), T = Math.min(...line.map(r => r.top)), B = Math.max(...line.map(r => r.bottom));
-    items.push({ id: uid++, kind: 'text', el: label(e), text: nodes.map(n => n.textContent.trim()).join(' ').slice(0, 20), box: ABS(e.getBoundingClientRect()), rect: ABS({ left: L, top: T, width: R - L, height: B - T, right: R, bottom: B }), f: ((v) => (v === 0.5 && e.closest('.word,.art,.pl,.num,.band,.gl,.ic')) ? 0.6 : v)(XH(nodes.map(n => n.textContent).join(''))), inv: !!isInv(e), cont: null, node: e, data: !!e.closest('.word,.art,.pl,.num,.band,.title,.gl,.ic,.cell .unv,.sw>span:last-child') && !e.closest('.il,.stamp,.fb,.tag,.badge'), lang: e.lang || '' });
+    items.push({ id: uid++, kind: 'text', skipRow: !!e.closest('.vg button') && /^[\u3040-\u9FFF]$/.test(nodes.map(n => n.textContent.trim()).join(' ')), el: label(e), text: nodes.map(n => n.textContent.trim()).join(' ').slice(0, 20), box: ABS(e.getBoundingClientRect()), rect: ABS({ left: L, top: T, width: R - L, height: B - T, right: R, bottom: B }), f: ((v) => (v === 0.5 && e.closest('.word,.art,.pl,.num,.band,.gl,.ic')) ? 0.6 : v)(XH(nodes.map(n => n.textContent).join(''))), inv: !!isInv(e), cont: null, node: e, data: !!e.closest('.word,.art,.pl,.num,.band,.title,.gl,.ic,.cell .unv,.sw>span:last-child') && !e.closest('.il,.stamp,.fb,.tag,.badge'), lang: e.lang || '' });
   };
   for (const [e, nodes] of seen) addText(e, nodes);
   document.querySelectorAll('svg,img.pic,input#q').forEach(e => { if (!visible(e)) return; if (e.closest('svg') && e.tagName.toLowerCase() !== 'svg') return;
@@ -198,7 +199,7 @@ for (const w of WIDTHS) {
       }
       for (const row of rows) {
         // 判定 1: 固定の部品（アイコン・ラベル・ボタン・札・バッジ）どうし。画像（絵）と近さのバー（版ズレ 1px を意図）は対象外
-        const ui = row.filter(r => !r.it.data && r.it.kind !== 'img' && !(r.it.kind === 'text' && /^[\u3040-\u9FFF]$/.test(r.it.text.trim()))); /* 1 字の漢字（男・女）は字ごとに字面の高さが違う（字形の限界）。ボタンの中の位置は枠の検査（c）が見る */
+        const ui = row.filter(r => !r.it.data && r.it.kind !== 'img' && !r.it.skipRow); /* 声の男・女ボタン（.vg）の1字の漢字は、字ごとに字面の高さが違う（字形の限界）。ボタンの中の位置は枠の検査（c）が見る */
         if (ui.length >= 2) {
           const cs = ui.map(r => r.m.c); const spread = Math.max(...cs) - Math.min(...cs);
           if (spread > TOL) viol.push({ type: 'row', lang, w, st, els: ui.map(r => `${r.it.el}[${r.it.text}]${(r.m.c - cs[0]).toFixed(2)}`).join(' | '), spread: +spread.toFixed(2) });

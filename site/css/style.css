@@ -330,6 +330,7 @@ html:lang(en) .rnd .dice{top:1px}
 .build-version{grid-column:3;justify-self:end;text-align:end}
 /* 狭い画面（320〜359px）では、カウンターと更新日を1段目の左右、リンクを2段目の中央に。3列のままだと「Views / 12,345」「2026-12- / 17」が途中で折れる */
 @media (max-width:359px){.site-foot{grid-template-columns:1fr 1fr}.site-foot #visit-counter{grid-row:1}.build-version{grid-column:2;grid-row:1}.site-foot .foot-mid{grid-column:1/-1;grid-row:2;justify-self:center}}
+@media (min-width:360px) and (max-width:429px){html:lang(ja) .site-foot{grid-template-columns:1fr 1fr}html:lang(ja) .site-foot #visit-counter{grid-row:1}html:lang(ja) .build-version{grid-column:2;grid-row:1}html:lang(ja) .site-foot .foot-mid{grid-column:1/-1;grid-row:2;justify-self:center}} /* 日本語は「最終更新」が長く、360〜429px でも日付が途中で折れる */
 
 /* About: 凡例の節（.lb）を流用。見出しは .il の小さな札、本文は段落 */
 .about{margin-top:12px}
@@ -430,7 +431,7 @@ html:lang(en) #quizbtn .dice{top:0}
 
 @media (min-width:521px) and (max-width:899px){html:lang(ja) #quizbtn .dice{top:-2px}}
 @media (min-width:521px) and (max-width:759px){html:lang(ja) #quizbtn .dice{top:-1px}html:lang(ja) #favlist .star{top:-2px}}
-@media (min-width:521px) and (max-width:759px){html:lang(ja) .qz-line:has(.fav) .qz-gn{top:2px}html:lang(ja) .qz-line:has(.fav) .il{--ily:2.5px}}
+@media (min-width:521px) and (max-width:759px){html:lang(ja) .qz-res .qz-line:has(.fav) .qz-gn{top:2px}html:lang(ja) .qz-res .qz-line:has(.fav) .il{--ily:2.5px}}
 @media (min-width:521px) and (max-width:759px){html:lang(en) #back .arr{top:1px}}
 /* 性バッジ: 塗りの m・枠の n・輪の f は字面の中心が違うので、行と幅ごとに寄せる（audit_center の実測） */
 html:is(:lang(ja),:lang(zh)) .qz-ch .g-n{top:-2px}
