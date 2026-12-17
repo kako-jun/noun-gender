@@ -113,7 +113,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .cells{display:flex;flex-direction:column;gap:6px;min-width:0}
 .cell{display:grid;grid-template-columns:max-content max-content max-content 1fr;grid-template-areas:"w b b unv" "p p p p" "bar num t t" "note note note note";gap:2px 10px;align-items:center;min-width:0;line-height:1.4}
 .cell>*{display:flex;align-items:center;gap:.3em;min-height:30px;min-width:0}
-.c-tools{grid-area:t;gap:2px}.c-word{grid-area:w;white-space:nowrap}.c-badge{grid-area:b}.c-pl{grid-area:p;white-space:nowrap}.c-bar{grid-area:bar}.c-num{grid-area:num;white-space:nowrap;font-size:.72rem}.c-unv{grid-area:unv;justify-self:end}.c-note{grid-area:note;font-size:.82rem;font-style:italic}
+.c-tools{grid-area:t;gap:2px}.c-word{grid-area:w;white-space:nowrap}.c-badge{grid-area:b}.c-pl{grid-area:p;white-space:nowrap}.c-bn{display:contents}.c-bar{grid-area:bar}.c-num{grid-area:num;white-space:nowrap;font-size:.72rem}.c-unv{grid-area:unv;justify-self:end}.c-note{grid-area:note;font-size:.82rem;font-style:italic}
 .c-badge:empty,.c-pl:empty,.c-unv:empty{display:none}
 .c-word.hit{background:var(--solid);color:var(--paper);padding:0 4px;text-shadow:none}
 .c-word.hit .word.link{color:var(--paper)}
@@ -135,7 +135,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .qw{flex:1 1 0}
 .rnd{grid-auto-flow:column;gap:5px;flex:none}
 /* スマホ幅（〜759px）: 検索入力は1行目に全幅、戻る（左）とランダム（右）は下の行。rtl は flex が自動で左右反転する */
-@media (max-width:759px){.search{flex-wrap:wrap;row-gap:6px}.qw{order:1;flex:1 1 100%}#back{order:2;height:44px}.rnd{order:3;margin-inline-start:auto;height:44px}}
+@media (max-width:759px){.search{flex-wrap:wrap;row-gap:6px}.qw{order:1;flex:1 1 100%}#back{order:2;height:44px}.rnd{order:3;margin-inline-start:auto;height:44px}#favlist{order:4;margin-inline-start:0}}
 .rnd .dice{position:relative;top:-1px}
 header .vg{position:absolute;top:10px;inset-inline-start:12px;display:flex;align-items:center;gap:6px;font-size:.78rem;line-height:20px}
 .vg button+button{margin-inline-start:-3px}
@@ -183,7 +183,7 @@ header .vg{position:absolute;top:10px;inset-inline-start:12px;display:flex;align
  .cells > .none{grid-column:1/-1}
 }
 /* スマホ・タブレット幅（〜1039px）: 語・性・判子・複数形は左のまま、近さのバー・数値・ボタンは右端にそろえる（rtl では自動で左端）。語の列は max-content 以上（長い語は折り返さない）。ブロック先頭のインデント（.ic）も同じ幅で */
-@media (max-width:1039px){.c-word .art{position:relative;top:2px}.cell{grid-template-columns:minmax(max-content,1fr) max-content max-content max-content;grid-template-areas:"w b b unv" "p p p p" "bar num t t" "note note note note"}.c-bar,.c-tools{justify-self:end}.c-tools{justify-content:flex-end}.ic{padding-inline-start:1.3em}.c-badge,.c-unv{position:relative;top:3px}.g-m{padding:1px 5px 0}}
+@media (max-width:1039px){.c-word .art{position:relative;top:2px}.cell{grid-template-columns:max-content max-content 1fr max-content;grid-template-areas:"w b . unv" "p p p p" "bn bn bn t" "note note note note"}.c-bn{display:flex;align-items:center;gap:10px;grid-area:bn;min-width:0}.c-tools{justify-self:end}.c-tools{justify-content:flex-end}.ic{padding-inline-start:1.3em}.c-badge,.c-unv{position:relative;top:3px}.g-m{padding:1px 5px 0}}
 @media (max-width:520px){h1{font-size:1.3rem}.title{font-size:1.15rem}}
 
 /* ---- 本実装で足した部品 ---- */
@@ -326,10 +326,23 @@ html:lang(en) .rnd .dice{top:1px}
 html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .tag{top:2px}
 @media (min-width:760px){html:is(:lang(ja),:lang(zh)) .tag{top:-1px}}
 /* 欧文・アラビア文字の長い「同じ意味」の札（独語 gleiche Bedeutung 等）は、320px で近さのバー・札・ボタンが1行に入らないので、札の列を縮めて札だけ折り返す（日中は字単位で折れて崩れるので折り返さない） */
-@media (max-width:1039px){html:not(:lang(ja)):not(:lang(zh)) .cell{grid-template-columns:minmax(max-content,1fr) minmax(0,max-content) max-content max-content}html:not(:lang(ja)):not(:lang(zh)) .c-num{white-space:normal}}
+@media (max-width:1039px){html:not(:lang(ja)):not(:lang(zh)) .cell{grid-template-columns:max-content minmax(0,max-content) 1fr max-content}html:not(:lang(ja)):not(:lang(zh)) .c-num{white-space:normal}}
 
 /* 「なし」の記号「—」（ルールは docs/site-architecture.md「表示規約」）。墨の色のまま。タップ・フォーカスで理由を出す */
 .nm{position:relative;cursor:help;font-weight:700}
 .nm:not(.badge){display:inline-block;padding:0 2px}
 .nm.open::after,.nm:focus-visible::after{content:attr(data-tip);position:absolute;z-index:20;inset-inline-start:0;top:100%;width:max-content;max-width:min(18em,70vw);padding:4px 8px;background:var(--paper);border:1px solid var(--ink);font-size:.78rem;font-weight:400;line-height:1.4;white-space:normal;text-align:start;font-style:normal;letter-spacing:0;pointer-events:none}
 .nm:focus-visible{outline:0}
+
+/* 覚えたい: 星はインク色、付いたら塗り。意味カードの見出しの末尾（右寄せ）と、検索欄の横の一覧ボタン */
+.fav{width:36px;height:36px;margin-inline-start:auto;color:var(--ink)}
+.fav .star,#favlist .star{fill:none;filter:url(#ink-rough)}
+.fav[aria-pressed=true] .star,#favlist[aria-current=page] .star{fill:currentColor}
+#favlist .star{width:18px;height:18px}
+#favlist[hidden],.fav[hidden]{display:none}
+@media (max-width:520px){#favlist .fl{display:none}#favlist{padding-inline:6px;gap:3px}}
+/* 縦中心の微調整（audit_center）: ランダムのサイコロと同じ寄せ方で、字種ごとに星・件数を合わせる */
+html:lang(ja) #favlist .star{position:relative;top:-1px}@media (max-width:520px){html:lang(ja) #favlist .star{top:-2px}}
+html:lang(en) #favlist .fn{position:relative;top:2px}
+@media (min-width:760px){html:is(:lang(ja),:lang(zh)) .fav .star{position:relative;top:-1px}}
+@media (min-width:521px){html:lang(ja) #favlist .fn{position:relative;top:-1px}}

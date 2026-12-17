@@ -1,6 +1,6 @@
 // Noun Gender: 意味から引く名詞の性の辞典。静的サイトの本体。
 // データは meanings.json（scripts/build_site.py が data/meanings/*.json から生成）を fetch して描画する。
-// URL: #/（一覧）・#/m/m001（1つの意味）・#/q/検索語（検索）・#/about（このサイトについて）。戻る・進むは history で効く。
+// URL: #/（一覧）・#/m/m001（1つの意味）・#/q/検索語（検索）・#/fav（覚えたい）・#/about（このサイトについて）。戻る・進むは history で効く。
 import { UI_LANGS, PUBLIC_UI_LANGS, DICT_LANG_ORDER, LANG_NAMES, FALLBACK_LANG, BRAND, DOMAIN, BCP47, makeT } from './i18n.js';
 
 const $ = (id) => document.getElementById(id);
@@ -56,6 +56,35 @@ function buildDictBar() {
   $('dictreset').onclick = () => setDictLangs(new Set([LC[0]]));
   applyDictBar();
 }
+// ---- 覚えたい（ブラウザ内だけ。保存キー ng.fav＝意味IDの配列・追加順。サーバー・アカウントは使わない。UI言語・辞書言語の設定とは別物）----
+let favIds = [], favOk = false;
+function loadFavs() {
+  favOk = false; favIds = [];
+  try {
+    const k = 'ng.fav', raw = localStorage.getItem(k);
+    if (raw !== null) { const a = JSON.parse(raw); if (!Array.isArray(a)) return; favIds = [...new Set(a.filter((x) => typeof x === 'string'))]; }
+    localStorage.setItem(k, JSON.stringify(favIds)); // 書けるかの確認も兼ねる
+    favOk = true;
+  } catch { favOk = false; favIds = []; } // 使えない・壊れた値: 静かに無効化（既存の値は触らない）
+}
+const favValid = () => (D ? favIds.filter((id) => byId.has(id)) : favIds);
+function toggleFav(id) {
+  if (!favOk) return;
+  const had = favIds.includes(id), next = had ? favIds.filter((x) => x !== id) : [...favIds, id];
+  try { localStorage.setItem('ng.fav', JSON.stringify(next)); } catch { favOk = false; favIds = []; syncFavUi(); return; }
+  favIds = next; syncFavUi();
+}
+const ICON_STAR = '<svg class="star" viewBox="0 0 20 20" width="20" height="20" aria-hidden="true" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"><path d="M10 2.6l2.3 4.9 5.3.7-3.9 3.7 1 5.3L10 14.6l-4.7 2.6 1-5.3L2.4 8.2l5.3-.7z"/></svg>';
+const favBtn = (id) => { const on = favIds.includes(id); return favOk ? `<button type="button" class="tool fav" data-fav="${id}" aria-pressed="${on}" title="${esc(t(on ? 'favOnTitle' : 'favAdd'))}" aria-label="${esc(t(on ? 'favOn' : 'favAdd'))}">${ICON_STAR}</button>` : ''; };
+function syncFavUi() {
+  document.querySelectorAll('button.fav[data-fav]').forEach((b) => {
+    if (!favOk) { b.remove(); return; }
+    const on = favIds.includes(b.dataset.fav);
+    b.setAttribute('aria-pressed', on); b.title = t(on ? 'favOnTitle' : 'favAdd'); b.setAttribute('aria-label', t(on ? 'favOn' : 'favAdd'));
+  });
+  const fl = $('favlist');
+  if (fl) { fl.hidden = !favOk; const n = favValid().length; fl.querySelector('.rl').innerHTML = `<span class="fl">${esc(t('favList', { n: '' }).trim())}</span> <span class="fn">${n}</span>`; fl.title = fl.dataset.label = t('favList', { n }); fl.setAttribute('aria-label', t('favList', { n })); fl.setAttribute('aria-current', route.type === 'fav' ? 'page' : 'false'); }
+}
 let entries = [], glossEntries = [], exactMap = new Map();
 
 // ---- 見る言語 ----
@@ -85,7 +114,7 @@ function applyStatic() {
   const vg = document.querySelector('.vg');
   if (vg) { vg.querySelector('.vgl').textContent = t('voice'); const f = vg.querySelector('[data-g=f]'), m = vg.querySelector('[data-g=m]'); f.textContent = t('voiceF'); f.title = t('voiceFTitle'); m.textContent = t('voiceM'); m.title = t('voiceMTitle'); }
   if ($('dictchips').children.length) applyDictBar();
-  renderLegend(); renderStats(); renderVisits(); renderBuild();
+  renderLegend(); renderStats(); renderVisits(); renderBuild(); syncFavUi();
 }
 
 // ---- 音声（Web Speech API）・コピー ----
@@ -212,8 +241,8 @@ function cellHtml(mi, w, c, hit, plhit) {
    <span class="c-word${hit ? ' hit' : ''}" dir="${c === 'ar' ? 'rtl' : 'ltr'}">${art}${wordHtml}</span>
    <span class="c-badge">${genderMark(c, w.gender)}</span><span class="c-pl">${pl}</span>
    <span class="c-tools">${spkBtn(say, c)}<button type="button" class="tool cp" data-copy="${esc(cpy)}" title="${esc(t('copy') + ': ' + cpy)}" aria-label="${esc(t('copy'))}">${ICON_CP}</button></span>
-   <span class="c-bar">${barHtml(w.tier)}</span>
-   <span class="c-num"><span class="band b-${w.tier === 'related' ? 'far' : w.tier}">${esc(t(w.tier))}</span></span>
+   <span class="c-bn"><span class="c-bar">${barHtml(w.tier)}</span>
+   <span class="c-num"><span class="band b-${w.tier === 'related' ? 'far' : w.tier}">${esc(t(w.tier))}</span></span></span>
    <span class="c-unv">${w.checked ? '' : unvStamp()}</span></span>`;
 }
 function rowHtml(m, mi, c, hits) {
@@ -250,7 +279,7 @@ function cardHtml(r) {
   const n = parseInt(m.id.slice(1), 10) || 0;
   return `<article class="card v${n % 3}" data-id="${m.id}">
    <div class="cardhead">${m.art ? `<img class="pic" src="${esc(m.art)}" alt="${esc(gl ? gl.t : '')}" width="72" height="72" onerror="this.remove()">` : ''}<span class="title">${titleHtml(m)}</span>
-    <span class="tag" data-dom="${esc(m.domain)}" lang="${dp ? dp.lang : uiLang}">${esc(dom)}</span>${dp && dp.fb ? '<span class="fb">' + esc(FALLBACK_LANG) + '</span>' : ''}</div>
+    <span class="tag" data-dom="${esc(m.domain)}" lang="${dp ? dp.lang : uiLang}">${esc(dom)}</span>${dp && dp.fb ? '<span class="fb">' + esc(FALLBACK_LANG) + '</span>' : ''}${favBtn(m.id)}</div>
    <div class="rows">
     ${hy ? `<div class="ib"><div class="ilw"><span class="il">${esc(t('kindOf'))}</span></div><div class="ic">${esc(hy.t)}${hy.fb ? ' <span class="fb fb-l">en</span>' : ''}</div></div>` : ''}
     <div class="ib"><div class="ilw"><span class="il">${esc(t('def'))}</span></div><div class="ic"><div class="gl" lang="${gl ? gl.lang : uiLang}" dir="auto">${gl ? (gl.fb ? fb('fbGloss', gl.lang) : '') + esc(gl.t) : `<span class="none">${esc(t('noDef'))}</span>`}</div></div></div>
@@ -278,11 +307,12 @@ function parseHash(h) {
   const s = (h || '').replace(/^#/, '');
   let m;
   if ((m = s.match(/^\/m\/([A-Za-z0-9_-]+)\/?$/))) return { type: 'meaning', id: m[1], q: '' };
+  if (/^\/fav\/?$/.test(s)) return { type: 'fav', q: '', id: '' };
   if (/^\/about\/?$/.test(s)) return { type: 'about', q: '', id: '' };
   if ((m = s.match(/^\/q\/(.*)$/))) { let q = m[1]; try { q = decodeURIComponent(q); } catch { /* そのまま */ } return { type: 'search', q, id: '' }; }
   return { type: 'home', q: '', id: '' };
 }
-const hashFor = (type, v) => type === 'about' ? '#/about' : type === 'meaning' ? '#/m/' + v : type === 'search' ? '#/q/' + encodeURIComponent(v) : '#/';
+const hashFor = (type, v) => type === 'about' ? '#/about' : type === 'fav' ? '#/fav' : type === 'meaning' ? '#/m/' + v : type === 'search' ? '#/q/' + encodeURIComponent(v) : '#/';
 
 function nav(hash, replace) {
   if (replace) history.replaceState({ d: depth }, '', hash);
@@ -291,7 +321,7 @@ function nav(hash, replace) {
 }
 function applyRoute(scroll) {
   route = parseHash(location.hash);
-  shown = route.type === 'search' ? PAGE.search : PAGE.home;
+  shown = route.type === 'search' || route.type === 'fav' ? PAGE.search : PAGE.home;
   if ($('q').value !== route.q) $('q').value = route.q;
   syncX();
   render();
@@ -316,6 +346,12 @@ function render() {
     $('status').textContent = mi >= 0 ? t('statusOne', { id: route.id }) : '';
     em.textContent = t('notFound');
     document.title = mi >= 0 ? `${stripMark(titleText(M[mi]))} - ${BRAND}` : BRAND;
+  } else if (route.type === 'fav') {
+    const ids = favOk ? favValid().slice().reverse() : []; // 新しく付けた順
+    total = ids.length; rows = ids.slice(0, shown).map((id) => ({ mi: byId.get(id), hits: [], gl: [] }));
+    $('status').textContent = favOk ? t('statusFav', { n: total }) : '';
+    em.textContent = t(favOk ? 'favEmpty' : 'favOff');
+    document.title = `${t('favList', { n: total })} - ${BRAND}`;
   } else if (route.type === 'search' && route.q.trim()) {
     const res = search(route.q); total = res.length; rows = res.slice(0, shown);
     $('status').textContent = t('statusQuery', { q: route.q, n: total });
@@ -329,6 +365,7 @@ function render() {
   }
   list.innerHTML = rows.map(cardHtml).join('');
   em.hidden = rows.length > 0;
+  syncFavUi();
   const left = total - rows.length;
   more.hidden = !(left > 0);
   if (left > 0) $('more').textContent = t('more', { n: left });
@@ -382,6 +419,7 @@ function buildUiLang() {
 
 // ---- 起動 ----
 function initChrome() {
+  loadFavs();
   uiLang = detectUiLang(); t = makeT(uiLang);
   buildUiLang();
   const r = document.createElement('button'); r.id = 'rnd'; r.type = 'button'; r.className = 'rnd k1'; r.innerHTML = ICON_DICE + '<span class="rl"></span>'; $('q').closest('.search').appendChild(r);
@@ -392,6 +430,8 @@ function initChrome() {
     const m = pool[Math.floor(Math.random() * pool.length)] || M[0];
     nav(hashFor('meaning', m.id));
   };
+  const f = document.createElement('button'); f.id = 'favlist'; f.type = 'button'; f.className = 'rnd k0'; f.hidden = true; f.innerHTML = ICON_STAR + '<span class="rl"></span>'; $('q').closest('.search').appendChild(f);
+  f.onclick = () => { if (route.type !== 'fav') nav(hashFor('fav')); };
   const g = document.createElement('span'); g.className = 'vg'; g.hidden = !TTS;
   g.innerHTML = '<span class="vgl"></span><button type="button" data-g="f" aria-pressed="true"></button><button type="button" data-g="m" aria-pressed="false"></button>';
   g.addEventListener('click', (e) => { const b = e.target.closest('button[data-g]'); if (!b) return; vgender = b.dataset.g; g.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.g === vgender)); });
@@ -408,6 +448,7 @@ document.addEventListener('click', (e) => {
 $('list').addEventListener('click', (e) => {
   const sp = e.target.closest('.spk');
   if (sp) { const cell = sp.closest('.cell'); speak(sp.dataset.say, sp.dataset.lang, cell ? cell.querySelector('.c-word') : sp.closest('.ic').querySelector('i')); return; }
+  const fv = e.target.closest('.fav'); if (fv) { toggleFav(fv.dataset.fav); return; }
   const cp = e.target.closest('.cp'); if (cp) { copyText(cp, cp.dataset.copy); return; }
   const w = e.target.closest('.word.link'); if (w) nav(hashFor('search', w.dataset.w));
 });
@@ -429,7 +470,7 @@ window.addEventListener('popstate', (e) => { depth = (e.state && e.state.d) || 0
 document.addEventListener('keydown', (e) => {
   const tg = e.target, typing = tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.isContentEditable);
   if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); $('q').focus(); }
-  else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'meaning' || route.type === 'about') nav('#/', true); }
+  else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'meaning' || route.type === 'about' || route.type === 'fav') nav('#/', true); }
 });
 
 // ヘッダーの統計の札（数は meanings.json から実行時に数える。読み込み前は「…」で幅を固定してある）

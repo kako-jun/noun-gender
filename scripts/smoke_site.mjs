@@ -110,12 +110,60 @@ try {
     await page.click('#rnd'); await page.waitForTimeout(100);
     ok(/^#\/m\/m\d+$/.test(new URL(page.url()).hash) && (await cards()) === 1, 'ランダムで1つの意味へ');
 
+    // 覚えたい（localStorage ng.fav。ブラウザ内だけ）: 付ける→件数→#/fav→リロードで残る→外す→0件案内
+    {
+      const favN = () => page.evaluate(() => document.querySelector('#favlist .fn').textContent);
+      const stored = () => page.evaluate(() => JSON.parse(localStorage.getItem('ng.fav') || 'null'));
+      const mid = new URL(page.url()).hash.slice(4);
+      const star = page.locator('#list .card .fav');
+      ok((await favN()) === '0' && (await page.evaluate(() => localStorage.getItem('ng.fav'))) === '[]', '覚えたい: 初期は 0 件・空配列');
+      ok((await star.getAttribute('aria-pressed')) === 'false' && !!(await star.getAttribute('aria-label')), '覚えたい: 星は未選択（aria-pressed=false・ラベルあり）');
+      await star.click();
+      ok((await star.getAttribute('aria-pressed')) === 'true' && (await favN()) === '1' && JSON.stringify(await stored()) === JSON.stringify([mid]), '覚えたい: 付けると aria-pressed=true・件数 1・ng.fav に意味ID');
+      await page.click('#favlist'); await page.waitForTimeout(100);
+      ok(new URL(page.url()).hash === '#/fav' && (await cards()) === 1 && (await page.locator(`#list .card[data-id=${mid}]`).count()) === 1, '覚えたい: #/fav に保存した意味が出る');
+      ok(!(await overflow()), '覚えたい: 横にはみ出さない（#/fav）');
+      await page.reload(); await ready();
+      ok(new URL(page.url()).hash === '#/fav' && (await cards()) === 1 && (await favN()) === '1', '覚えたい: リロードで残る');
+      await page.keyboard.press('Escape'); await page.waitForTimeout(100);
+      ok(new URL(page.url()).hash === '#/', '覚えたい: Esc で一覧へ戻る');
+      await page.click('#favlist'); await page.waitForTimeout(100);
+      await page.locator('#list .card .fav').click(); await page.waitForTimeout(100);
+      ok((await favN()) === '0' && JSON.stringify(await stored()) === '[]', '覚えたい: 外すと件数 0・ng.fav が空');
+      await page.reload(); await ready();
+      ok((await cards()) === 0 && (await page.locator('#empty').isVisible()) && /星/.test(await page.locator('#empty').innerText()), '覚えたい: 0 件のときは星の付け方の案内');
+      // 存在しない意味ID（データから消えた等）は一覧・件数で無視
+      await page.evaluate((id) => localStorage.setItem('ng.fav', JSON.stringify(['m99999', id])), mid); await page.reload(); await ready();
+      ok((await cards()) === 1 && (await favN()) === '1', '覚えたい: 存在しない意味IDは無視');
+      await page.evaluate(() => localStorage.removeItem('ng.fav')); await page.goto(ENTRY); await ready();
+      // 使えない・壊れた値: 静かに無効化して他を壊さない
+      await page.evaluate(() => localStorage.setItem('ng.fav', '{broken')); await page.reload(); await ready();
+      ok((await page.locator('.fav').count()) === 0 && !(await page.locator('#favlist').isVisible()) && (await cards()) >= 1, '覚えたい: 壊れた値なら星と一覧ボタンを出さない（他は動く）');
+      ok((await page.evaluate(() => localStorage.getItem('ng.fav'))) === '{broken', '覚えたい: 壊れた値は上書きしない');
+      await page.evaluate(() => localStorage.removeItem('ng.fav')); await page.goto(ENTRY); await ready();
+      const ctx2 = await browser.newContext({ viewport: { width, height: 900 }, locale: 'ja-JP' });
+      await ctx2.addInitScript(() => { Object.defineProperty(window, 'localStorage', { get() { throw new Error('denied'); } }); });
+      await ctx2.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '1' }));
+      const p2 = await ctx2.newPage(); const e2 = []; p2.on('pageerror', (e) => e2.push(String(e)));
+      await p2.goto(ENTRY); await p2.waitForFunction(() => window.__ng && window.__ng.ready);
+      ok((await p2.locator('#list .card').count()) >= 1 && (await p2.locator('.fav').count()) === 0 && !(await p2.locator('#favlist').isVisible()) && e2.length === 0, '覚えたい: localStorage が使えなくても壊れない（星・一覧ボタンは出ない）');
+      await p2.goto(ENTRY + '#/fav'); await p2.waitForTimeout(300);
+      ok((await p2.locator('#list .card').count()) === 0 && (await p2.locator('#empty').isVisible()) && e2.length === 0, '覚えたい: 保存できない環境の #/fav は案内だけ');
+      await ctx2.close();
+      await page.goto(ENTRY); await ready();
+      await page.click('#rnd'); await page.waitForTimeout(100);
+    }
+
     // 「なし」の記号の規則: 空白＝その言語に概念が無い／「—」＝概念はあるが値が無い（docs/site-architecture.md「表示規約」）
     {
       const g = (c, pred) => { for (const m of data.meanings) for (const w of m.words[c] || []) if (pred(w)) return { id: m.id, w }; return null; };
       const hasG = new Set(data.langs.filter((l) => l.g).map((l) => l.c));
       ok(['fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi'].every((c) => hasG.has(c)) && hasG.size === 8, '性のある言語の表（HAS.gender）がデータの langs と一致');
       await page.goto(ENTRY + '#/m/' + first.id); await ready();
+      if (width < 1040) { // スマホ〜タブレット幅: 単数形の性バッジは語のすぐ右（列の右端に離れない）。複数形側（約10px）と同程度
+        const gaps = await page.evaluate(() => [...document.querySelectorAll('.cell')].map((c) => { const w = c.querySelector('.c-word'), b = c.querySelector('.c-badge .badge'); if (!w || !b) return null; const wr = w.getBoundingClientRect(), br = b.getBoundingClientRect(); return getComputedStyle(c).direction === 'rtl' ? wr.left - br.right : br.left - wr.right; }).filter((x) => x !== null));
+        ok(gaps.length > 0 && Math.max(...gaps) <= 12, `${width}px: 単数形の性バッジが語のすぐ右（最大 ${Math.max(...gaps).toFixed(1)}px）`);
+      }
       const rowsOf = (c) => page.locator(`#list .row[data-lang=${c}]`);
       for (const c of ['ja', 'zh']) ok((await rowsOf(c).locator('.nm').count()) === 0 && !(await rowsOf(c).allInnerTexts()).join('').includes('—'), `${c} の語行に「—」が出ない`);
       ok((await rowsOf('en').locator('.badge, .art .nm').count()) === 0, 'en の語行に性バッジ・冠詞の「—」が出ない');
