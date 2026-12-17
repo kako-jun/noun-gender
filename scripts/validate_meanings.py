@@ -9,7 +9,7 @@
 検査すること（エラー）:
     - JSON として読める・schema に合う（必須欄・11言語の網羅）
     - ファイル名が {id}.json・id と art の対応・id の重複なし・source の重複なし
-    - 性の許容値（ja en zh は —、fr es it pt ar hi は m f mf、de ru は m f n mf）
+    - 性の許容値（ja en zh は —、fr es it pt ar hi は m f mf、de ru は m f n mf。性のある言語でも複数専用語＝plural が null の語だけは — を許す）
     - 冠詞と性の整合（de・fr・es・pt の定冠詞のうち確かなもの）
     - 同じ意味・同じ言語での語の重複なし
     - 文字種（ja・zh・ru・ar・hi は各自の文字だけ。en fr de es it pt はラテン文字）
@@ -101,10 +101,13 @@ def check_meaning(data, filename, validator, complete=False, art_dir=None):
         for i, w in enumerate(words):
             where = f"words.{lang}[{i}]({w['word']})"
             g = w["gender"]
-            if g not in GENDER_ALLOWED[lang]:
+            # 性のある言語で gender が「—」になれるのは複数専用語（単数が無く、見出しは複数形で plural=null）だけ。画面は「—」を出す
+            if g == "—" and lang in GENDER_ALLOWED and "m" in GENDER_ALLOWED[lang] and w["plural"] is None:
+                pass
+            elif g not in GENDER_ALLOWED[lang]:
                 errors.append(f"{where}: {lang} の gender に {g!r} は使えない（許容 {sorted(GENDER_ALLOWED[lang])}）")
             art = w["article"]
-            if art is not None and lang in ARTICLE_GENDER and g != "mf":
+            if art is not None and lang in ARTICLE_GENDER and g not in ("mf", "—"):
                 allowed = ARTICLE_GENDER[lang].get(art.lower())
                 # 例外: es は語頭アクセントのある a-/ha- で始まる女性名詞が el を取る（el agua・el águila・el hacha）。
                 # アクセント位置は機械で判定できないので、a・á・ha・há で始まる語に限り el+f を許す。
