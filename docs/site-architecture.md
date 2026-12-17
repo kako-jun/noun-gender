@@ -33,12 +33,12 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 | `site/index.html` | 殻だけ。中身は JS が描く |
 | `site/css/style.css` | 紙とインクの2色の見た目。試作（proto-meaning）から。アラビア語の `dir=rtl` の鏡像指定を末尾に持つ |
 | `site/js/app.js` | 取得・検索の索引・描画・ルーティング・音声・コピー |
-| `site/js/i18n.js` | UI の文言と分野名（11言語分を準備済み。公開は `PUBLIC_UI_LANGS`＝当面 ja・en）・言語の自称表 `LANG_NAMES`・フォールバック言語 `FALLBACK_LANG`。ブランド名 `Noun Gender` は全言語で同じ |
+| `site/js/i18n.js` | UI の文言と分野名（11言語分を準備済み。公開は `PUBLIC_UI_LANGS`＝当面 en・ja。切替は English が左・日本語が右）・辞書言語の並び `DICT_LANG_ORDER`（正本はここ1か所）・言語の自称表 `LANG_NAMES`・フォールバック言語 `FALLBACK_LANG`。ブランド名 `Noun Gender` は全言語で同じ |
 | `site/assets/` | 紙・罫・かすれなどのインク素材（webp、計約 110KB）と、サイトアイコン（`icon-source.png` から `scripts/gen_icons.py` が `favicon-16/32/48.png`・`icon-192/512.png`・ルート直下の `favicon.ico`・`apple-touch-icon.png` を作る） |
 
 - **2つの設定は別物（互いに影響しない）**:
   - **UI言語**（右上の切替）: 画面の文言・定義・例文・上位概念・分野札を何語で出すか。保存キー `localStorage['ng.ui']`（旧 `ng.view` は読み込み時に一度だけ拾う）。`ar` のときだけ `<html dir="rtl">`。コードでは `uiLang`。
-  - **辞書言語**（検索ボックスの下のチップ）: 語の行に出す語の言語（複数選択、初期は全言語オン、最低1言語は残る、「すべて」で全オン）。保存キー `ng.dict`（言語コードの配列）。コードでは `dictLangs`。行の並びは言語の固定順（UI言語で並べ替えない＝UI言語と完全に独立）。見出し語は、UI言語が辞書言語に含まれればその言語の same 語、含まれなければ辞書言語の最初の言語の same 語。**検索は辞書言語に関係なく全言語の語に当たり**、非表示の言語にだけ一致したときは「辞書言語に出ていない言語で一致」と添える。
+  - **辞書言語**（検索ボックスの下のチップ）: 語の行に出す語の言語（複数選択、初期は全言語オン、最低1言語は残る）。チップ列から少し離して **「すべて選択」（全オン）と「すべて解除」（先頭の英語だけオン。全部オフにはしない）** の2ボタンを常に置き、すでにその状態のときは `disabled`＋`aria-disabled`。保存キー `ng.dict`（言語コードの配列）。コードでは `dictLangs`。チップと語の行の並びは `DICT_LANG_ORDER`（en・ja・zh・fr・de・es・it・pt・ru・ar・hi。UI言語で並べ替えない＝UI言語と完全に独立）。見出し語は、UI言語が辞書言語に含まれればその言語の same 語、含まれなければ辞書言語の最初の言語の same 語。**検索は辞書言語に関係なく全言語の語に当たり**、非表示の言語にだけ一致したときは「辞書言語に出ていない言語で一致」と添える。
 - **言語の追加手順**: (1) `i18n.js` の `T`・`DOMAIN`・`BCP47`・`LANG_NAMES` にその言語を揃える（欠けは `scripts/tests/test_i18n_complete.py` が公開言語について失敗させ、非公開言語は一覧を出す） (2) データ（gloss・example・broader）がその言語で揃っているか確認 (3) `PUBLIC_UI_LANGS` に足す（切替・初期言語・保存値の判定が追従。3言語以上になると右上の切替は自動でプルダウンになる） (4) `smoke_site.mjs --all-langs` と `audit_center.mjs --all-langs`（`?ui=all` で非公開も選べる検査用の入口）を通す。
 - **UI言語の決め方**: 保存値（公開言語のみ有効）→ ブラウザの第1言語が公開言語ならそれ → 無ければ en。URL・保存値・ブラウザ言語から非公開の言語は選ばれない。
 - **フォールバック規則**（`pick()` に集約）: 選択したUI言語 → `FALLBACK_LANG`（en）→ 無し。gloss・example・broader・分野札で同じ規則。フォールバックを使った箇所には `.fb` の「en」の印が出る。英語はこのとき以外は出さない（英語併記はしない）。UI文言（`t()`）の欠けは黙って en で埋めるので、開発時に `test_i18n_complete.py` で見つける。現状 broader は ja・en のみ（他9言語は en で代用＋印）。語の行の「同じ意味の語が無い」代替は、辞書言語の並び順で最初に見つかった言語（英語優先なし）。
@@ -158,8 +158,8 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 ## 画面の部品の追加（site-ui）
 
 - **性別バッジの色**: 形（m 塗り・f 丸囲い斜体・n/mf 枠・— なし）に旧サイトの色を足した。紙の上で 4.5:1 以上にするため同じ色相のまま暗くした。n・mf の罫は墨のラスタ画像を mask にして色を敷く（mask 非対応のブラウザは墨の罫のまま）。
-- **ヘッダーの統計**: 札「意味 N」「語 N」「辞書言語 N」は `renderStats()` が meanings.json から実行時に数える。トップの状態行は空（二重にしない）。
-- **フッター**: 左=訪問カウンター（nostalgic の `visit?action=<increment|get>&id=noun-gender-639f7fa2&format=text`。旧サイトと同じ id で累計を引き継ぐ。**`noun-gender.llll-ll.com` で開いたときだけ `increment`、workers.dev・localhost・プレビューは `get`（数えない）**。ホストは完全一致なので、本番に別名（www 等）を足してもその名前では数えない（足すときは `site/js/app.js` の `COUNT_HOST` を直す）。失敗・異常値では何も出さない。表記は UI 言語ごとに数に依らない形「訪問 N」「Visits: N」で、「1 visits」の複数形の問題を避ける）、右=ビルド版（`build_site.py` が git の短縮ハッシュ＋UTC 日時を `__BUILD__` に埋める。未コミットの変更があれば末尾に `+`）。検査・スモークは API をスタブにし、本番のカウンターを増やさない。
+- **ヘッダーの統計**: 札「意味 N」「語 N」の2つ（言語数は固定なので出さない）は `renderStats()` が meanings.json から実行時に数える。トップの状態行は空（二重にしない）。
+- **フッター**: 左=訪問カウンター（nostalgic の `visit?action=<increment|get>&id=noun-gender-639f7fa2&format=text`。旧サイトと同じ id で累計を引き継ぐ。**`noun-gender.llll-ll.com` で開いたときだけ `increment`、workers.dev・localhost・プレビューは `get`（数えない）**。ホストは完全一致なので、本番に別名（www 等）を足してもその名前では数えない（足すときは `site/js/app.js` の `COUNT_HOST` を直す）。失敗・異常値では何も出さない。表記は UI 言語に関係なく英語固定の「Views N」（N は千区切り）。omaha-iwaku のフッターと同じ形）、右=更新日（「最終更新 YYYY-MM-DD」／「Updated YYYY-MM-DD」。ラベルは UI 言語、日付は ISO。`build_site.py` が `site/`・`data/` の最終コミット日（取れなければビルド日）を `data-date` に埋める。ハッシュ・時刻は入れない）。検査・スモークは API をスタブにし、本番のカウンターを増やさない。
 - **声の性別トグル**: ヘッダー左上（右上の UI 言語切替と対）。音声が使えない環境では出ない。
 - **検索の「一致」の添え書き**: 表示中の辞書言語の語に一致したときは出さない（語の行の反転で足りる）。非表示の言語の語は言語名つき、定義は「定義に一致」。
 - **スマホ・タブレット幅（〜1039px）**: 近さのバー・数値・ボタンは右端、語・性・判子・複数形は左。上位概念・定義・例文の値は `padding-inline-start:1.3em` でインデント。
