@@ -417,6 +417,7 @@ let visitCount = null;
 function renderVisits() { const e = $('visit-counter'); if (!e || visitCount === null) return; e.textContent = t('visits', { n: fmt(visitCount) }); e.hidden = false; }
 // 本番のホストで開かれたときだけ数える（increment）。workers.dev・localhost・プレビューは読むだけ（get）
 const COUNT_HOST = 'noun-gender.llll-ll.com';
+// 完全一致。本番に別名（www 等）を足しても、その名前では数えない（get だけ）。足すときはここを直す。
 async function loadVisits() {
   try {
     const action = location.hostname === COUNT_HOST ? 'increment' : 'get';

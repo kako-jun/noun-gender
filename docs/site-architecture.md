@@ -77,12 +77,13 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 - 設定は `wrangler.site.jsonc`（name `noun-gender-site`、assets は `dist` のみ、`not_found_handling` は `404-page`）。旧サイトの `wrangler.jsonc` には触れない。
 - `npx wrangler deploy --config wrangler.site.jsonc` で `noun-gender-site.<アカウント>.workers.dev` に出る。認証は `wrangler login` か `CLOUDFLARE_API_TOKEN`（トークンはファイル・コミットに書かない）。
 - 本番ルートは切替まで付けない（下の「切替の手順」）。
+- **試験用と本番用の差分**（切替の PR で本番用にする）: 試験用は `name: noun-gender-site`・routes なし・workers.dev で公開。本番用は `name: noun-gender`・`routes`（`noun-gender.llll-ll.com/*`）・`"workers_dev": false`（workers.dev の別 URL を出さない）。試験用に `workers_dev: false` を入れると試験公開が見えなくなるので、今は入れない。
 
 ## 配信ヘッダ（`site/` ではなく `build_site.py` の `HEADERS` が `dist/_headers` を書く）
 
 - 全ファイル: `X-Content-Type-Options: nosniff`・`Referrer-Policy: strict-origin-when-cross-origin`・`X-Frame-Options: DENY`。
 - **CSP 本体は入れない**: `index.html`・描画の挿絵に、インラインの `onerror`（挿絵の読み込みに失敗したら `<img>` を外す）がある。CSP で止めるには `unsafe-inline` が要り、効果が薄いので入れない。インラインを外す（`error` を捕まえるイベントを JS 側へ集める）ことができたら、`script-src 'self'; frame-ancestors 'none'` を足す。
-- キャッシュ: `assets/`・`meaning-art/` は 7日（画像。ファイル名にハッシュが無いので、年単位にはしない）、`favicon.ico`・`apple-touch-icon.png` は 1日、`js/`・`css/`・`meanings.json` は 5分、`index.html` は毎回確認（`max-age=0, must-revalidate`）。`meanings.json` は `?v=<ハッシュ>` 付きで取る。
+- キャッシュ: `assets/`・`meaning-art/` は 7日（画像。ファイル名にハッシュが無いので、年単位にはしない）、`favicon.ico`・`apple-touch-icon.png` は 1日、`js/`・`css/`・`meanings.json` は 5分。`index.html` には専用ルールを置かない（`/index.html` のルールは、実際のアクセス先 `/` に当たらず実質死んでいたため削った。Cloudflare 既定の ETag 再検証で、データ版 `?v=` が変わればすぐ追従する）。`meanings.json` は `?v=<ハッシュ>` 付きで取る。
 
 ## 切替の手順（本番 noun-gender.llll-ll.com を新サイトへ）
 
@@ -95,10 +96,10 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 
 **推奨: A**。旧サイトを見ている人はいない（kako-jun 決定）ので無停止の利点は小さいが、手順が1回で済み、Worker が1つに片付く。戻す必要が出たら旧コミットの `wrangler.jsonc` で再 deploy すればよい（旧データは D1・KV に残っている）。手順:
 
-1. 新設定を一時的に用意する（`wrangler.site.jsonc` の `name` と `routes` を書き換える。コミットは切替の PR で）。
+1. 新設定を用意する（`wrangler.site.jsonc` の `name` を `noun-gender` に、`routes` と `"workers_dev": false` を足す。コミットは切替の PR で）。
 2. `uv run --with jsonschema==4.26.0 python3 scripts/build_site.py` → `npx wrangler deploy --config wrangler.site.jsonc`。
 3. `https://noun-gender.llll-ll.com/` で、一覧・検索・意味ページ・`/favicon.ico`・404 を確認し、`smoke_site.mjs --base https://noun-gender.llll-ll.com`（カウンターは `increment` になるので、検査時は API をスタブにする）。
-4. 問題なければ、次の表のとおり旧コードを削除する PR を出す。D1・KV の実体は、新サイトが落ち着いてから `wrangler d1 delete`・`wrangler kv namespace delete` で消す（先に消さない）。
+4. 問題なければ、次の表のとおり旧コードを削除する PR を出す。試験用 Worker は切替後に `npx wrangler delete --name noun-gender-site` で消す（workers.dev の試験 URL が無くなる）。D1・KV の実体は、新サイトが落ち着いてから `wrangler d1 delete`・`wrangler kv namespace delete` で消す（先に消さない）。
 
 ### 旧コード削除の範囲（切替の後に行う）
 
@@ -158,7 +159,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 
 - **性別バッジの色**: 形（m 塗り・f 丸囲い斜体・n/mf 枠・— なし）に旧サイトの色を足した。紙の上で 4.5:1 以上にするため同じ色相のまま暗くした。n・mf の罫は墨のラスタ画像を mask にして色を敷く（mask 非対応のブラウザは墨の罫のまま）。
 - **ヘッダーの統計**: 札「意味 N」「語 N」「辞書言語 N」は `renderStats()` が meanings.json から実行時に数える。トップの状態行は空（二重にしない）。
-- **フッター**: 左=訪問カウンター（nostalgic の `visit?action=<increment|get>&id=noun-gender-639f7fa2&format=text`。旧サイトと同じ id で累計を引き継ぐ。**`noun-gender.llll-ll.com` で開いたときだけ `increment`、workers.dev・localhost・プレビューは `get`（数えない）**。失敗・異常値では何も出さない。表記は UI 言語ごとに数に依らない形「訪問 N」「Visits: N」で、「1 visits」の複数形の問題を避ける）、右=ビルド版（`build_site.py` が git の短縮ハッシュ＋UTC 日時を `__BUILD__` に埋める。未コミットの変更があれば末尾に `+`）。検査・スモークは API をスタブにし、本番のカウンターを増やさない。
+- **フッター**: 左=訪問カウンター（nostalgic の `visit?action=<increment|get>&id=noun-gender-639f7fa2&format=text`。旧サイトと同じ id で累計を引き継ぐ。**`noun-gender.llll-ll.com` で開いたときだけ `increment`、workers.dev・localhost・プレビューは `get`（数えない）**。ホストは完全一致なので、本番に別名（www 等）を足してもその名前では数えない（足すときは `site/js/app.js` の `COUNT_HOST` を直す）。失敗・異常値では何も出さない。表記は UI 言語ごとに数に依らない形「訪問 N」「Visits: N」で、「1 visits」の複数形の問題を避ける）、右=ビルド版（`build_site.py` が git の短縮ハッシュ＋UTC 日時を `__BUILD__` に埋める。未コミットの変更があれば末尾に `+`）。検査・スモークは API をスタブにし、本番のカウンターを増やさない。
 - **声の性別トグル**: ヘッダー左上（右上の UI 言語切替と対）。音声が使えない環境では出ない。
 - **検索の「一致」の添え書き**: 表示中の辞書言語の語に一致したときは出さない（語の行の反転で足りる）。非表示の言語の語は言語名つき、定義は「定義に一致」。
 - **スマホ・タブレット幅（〜1039px）**: 近さのバー・数値・ボタンは右端、語・性・判子・複数形は左。上位概念・定義・例文の値は `padding-inline-start:1.3em` でインデント。

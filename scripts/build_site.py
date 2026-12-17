@@ -53,8 +53,6 @@ HEADERS = """# 静的アセットの配信ヘッダ（Cloudflare Workers static 
   Cache-Control: public, max-age=300
 /meanings.json
   Cache-Control: public, max-age=300
-/index.html
-  Cache-Control: public, max-age=0, must-revalidate
 """
 
 ROOT_ICONS = ["favicon.ico", "apple-touch-icon.png"]  # ブラウザがルート直下の既定パスで取りに来る（scripts/gen_icons.py が site/ に作る）
