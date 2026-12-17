@@ -17,7 +17,7 @@
 完成検査（既定。骨組みの段階は --skeleton で外す）:
     - 性のある言語（fr de es it pt）の語は article が null でない（複数専用語は plural=null かつ pluralArticle 非 null なら可）
     - gloss・example が11言語とも非 null
-    - public/meaning-art/{id}.webp が存在し 1 バイト以上 10KB 以下
+    - art/{id}.webp が存在し 1 バイト以上 10KB 以下
 警告:
     - 語が1つも無い言語がある（語が無い言語は空のままでよい）
 
@@ -34,7 +34,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SCHEMA_PATH = ROOT / "data" / "schema" / "meaning.schema.json"
 MEANINGS_DIR = ROOT / "data" / "meanings"
-ART_DIR = ROOT / "public" / "meaning-art"
+ART_DIR = ROOT / "art"
 ART_MAX_BYTES = 10 * 1024
 ARTICLE_LANGS = ("fr", "de", "es", "it", "pt")  # 冠詞が必須の言語（完成検査）
 

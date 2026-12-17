@@ -35,7 +35,7 @@ try {
     console.log(`--- width ${width}`);
     const ctx = await browser.newContext({ viewport: { width, height: 900 }, locale: 'ja-JP' });
     // 本番のカウンターを叩かない: nostalgic の API は全部スタブ（累計を増やさない）
-    let visitHits = 0; await ctx.route(/api\.nostalgic\.llll-ll\.com/, (r) => { visitHits++; r.fulfill({ status: 200, contentType: 'text/plain', body: '4321' }); });
+    let visitHits = 0; const visitUrls = []; await ctx.route(/api\.nostalgic\.llll-ll\.com/, (r) => { visitHits++; visitUrls.push(r.request().url()); r.fulfill({ status: 200, contentType: 'text/plain', body: '4321' }); });
     const page = await ctx.newPage();
     const errors = [];
     page.on('console', (m) => { if (m.type() === 'error') errors.push(m.text()); });
@@ -109,6 +109,37 @@ try {
     await page.click('#rnd'); await page.waitForTimeout(100);
     ok(/^#\/m\/m\d+$/.test(new URL(page.url()).hash) && (await cards()) === 1, 'ランダムで1つの意味へ');
 
+    // 「なし」の記号の規則: 空白＝その言語に概念が無い／「—」＝概念はあるが値が無い（docs/site-architecture.md「表示規約」）
+    {
+      const g = (c, pred) => { for (const m of data.meanings) for (const w of m.words[c] || []) if (pred(w)) return { id: m.id, w }; return null; };
+      const hasG = new Set(data.langs.filter((l) => l.g).map((l) => l.c));
+      ok(['fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi'].every((c) => hasG.has(c)) && hasG.size === 8, '性のある言語の表（HAS.gender）がデータの langs と一致');
+      await page.goto(ENTRY + '#/m/' + first.id); await ready();
+      const rowsOf = (c) => page.locator(`#list .row[data-lang=${c}]`);
+      for (const c of ['ja', 'zh']) ok((await rowsOf(c).locator('.nm').count()) === 0 && !(await rowsOf(c).allInnerTexts()).join('').includes('—'), `${c} の語行に「—」が出ない`);
+      ok((await rowsOf('en').locator('.badge, .art .nm').count()) === 0, 'en の語行に性バッジ・冠詞の「—」が出ない');
+      const dePl = g('de', (w) => w.plural), ruPl = g('ru', (w) => w.gender === '—' && w.plural === null);
+      for (const [c, x] of [['de', dePl], ['ru', ruPl]]) {
+        if (!x) { ok(false, `${c} に対象の語がデータに無い`); continue; }
+        await page.goto(ENTRY + '#/m/' + x.id); await ready();
+        const cell = rowsOf(c).locator('.cell').filter({ has: page.locator(`.word`, { hasText: x.w.word }) }).first();
+        if (c === 'de') ok((await cell.locator('.pl .nm').count()) === 1 && (await cell.locator('.pl .nm').innerText()) === '—', `de の複数形「${x.w.plural}」の性は「—」（複数に性の区別なし）`);
+        else ok((await cell.locator('.c-badge .nm').count()) === 1 && (await cell.locator('.c-badge .nm').innerText()) === '—', `ru の複数専用語「${x.w.word}」の性は「—」`);
+      }
+      const cps = await page.locator('#list .tool.cp, #list .spk').evaluateAll((els) => els.map((e) => (e.dataset.copy ?? e.dataset.say ?? '')));
+      ok(cps.length > 0 && cps.every((x) => !x.includes('—')), `コピー・音声の文に「—」が入らない (${cps.length}件)`);
+      const nm = page.locator('#list .nm').first();
+      if (await nm.count()) { await nm.click(); ok(await nm.evaluate((e) => e.classList.contains('open') && !!e.title && e.getAttribute('aria-label') === e.title), '「—」をタップすると理由が出る（title・aria-label も）'); await page.mouse.click(2, 2); }
+      await page.goto(ENTRY + '#/'); await ready();
+    }
+    // Esc: 意味ページ→一覧は replace（戻るで意味ページに戻らない）
+    {
+      await page.goto(ENTRY + '#/'); await ready();
+      await page.evaluate((id) => { location.hash = '#/m/' + id; }, first.id); await page.waitForTimeout(150);
+      const len0 = await page.evaluate(() => history.length);
+      await page.keyboard.press('Escape'); await page.waitForTimeout(150);
+      ok(new URL(page.url()).hash === '#/' && (await page.evaluate(() => history.length)) === len0, '意味ページで Esc → 一覧（履歴に積まない）');
+    }
     // 画面の状態は URL に従う: 戻った先で入力欄・件数・×が URL と一致する
     {
       const qv = () => page.inputValue('#q'), hash = () => decodeURIComponent(new URL(page.url()).hash);
@@ -187,6 +218,7 @@ try {
       const g = await p2f.evaluate(() => { const c = document.getElementById('visit-counter'), v = document.querySelector('.build-version'), foot = document.querySelector('.site-foot'); return { cd: getComputedStyle(c).display, vr: v.getBoundingClientRect().right, fr: foot.getBoundingClientRect().right - parseFloat(getComputedStyle(foot).paddingRight) }; });
       ok(g.cd === 'none' && Math.abs(g.vr - g.fr) < 1, `カウンターが取れないと何も出さず、版は右に固定 (display ${g.cd}, 右端差 ${(g.vr - g.fr).toFixed(1)}px)`);
       await c2.close();
+      ok(visitUrls.length > 0 && visitUrls.every((u) => u.includes('action=get') && !u.includes('increment')), '本番ホスト以外（localhost）では get だけで increment しない');
       ok(visitHits >= 1, `カウンターの API はスタブに向いた（${visitHits} 回。本番は叩いていない）`);
     }
 
@@ -277,8 +309,8 @@ try {
     ok(errors.length === 0, `コンソールエラー無し${errors.length ? ': ' + errors.slice(0, 3).join(' | ') : ''}`);
     await ctx.close();
   }
-  // スマホ〜タブレット幅（320〜759px）の配置: 横スクロールなし、検索入力が十分な幅で1行目、戻る・ランダムは入力の下、プレースホルダが欠けない
-  for (const width of [320, 375, 414, 600, 759]) {
+  // スマホ〜タブレット幅（320〜1000px。760px で検索欄の2段が1行に、1040px で語の表が列そろえに切り替わる）の配置: 横スクロールなし、検索入力が十分な幅で1行目、戻る・ランダムは入力の下、プレースホルダが欠けない
+  for (const width of [320, 375, 414, 600, 759, 760, 768, 800, 840, 900, 960, 1000]) {
     const ctx = await browser.newContext({ viewport: { width, height: 900 }, locale: 'ja-JP' });
     await ctx.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '4321' }));
     const page = await ctx.newPage(); await page.goto(ENTRY); await page.waitForFunction(() => window.__ng && window.__ng.ready);
@@ -298,6 +330,15 @@ try {
       }
     }
     await ctx.close();
+  }
+  // サイトアイコン: 全部 200・画像で返り、index.html に旧「NG」の data URI が残っていない
+  {
+    const html = await (await fetch(base)).text();
+    ok(!/rel="icon"[^>]*data:/.test(html) && !/href="data:image/.test(html), 'index.html に data URI のアイコンが残っていない');
+    for (const [u, re] of [['assets/favicon-16.png', /image\/png/], ['assets/favicon-32.png', /image\/png/], ['assets/favicon-48.png', /image\/png/], ['apple-touch-icon.png', /image\/png/], ['assets/icon-192.png', /image\/png/], ['assets/icon-512.png', /image\/png/], ['favicon.ico', /image\/(x-icon|vnd\.microsoft\.icon)/]]) {
+      const r = await fetch(base + u); ok(r.status === 200 && re.test(r.headers.get('content-type') || ''), `アイコン ${u} が 200 (${r.headers.get('content-type')})`);
+    }
+    const hs = await fetch(base); ok((hs.headers.get('x-content-type-options') || '') === 'nosniff' || /localhost|127\.0\.0\.1/.test(base), 'X-Content-Type-Options: nosniff（ローカルの簡易サーバーは対象外）');
   }
 } finally {
   await browser.close();

@@ -10,7 +10,7 @@
     css/ js/ assets/ site/ をそのまま
     meanings.json   意味の全データ（画面に要る項目だけ。source・evidence は落とす）
     meaning-art/    挿絵（meanings.json の art が指す、実在するファイルだけ）
-    404.html  _headers
+    404.html  _headers  favicon.ico  apple-touch-icon.png（ルート直下）
 
 データの件数に依存しない（1件でも数千件でも同じ手順）。検査が通らなければ dist は作らない（終了コード 1）。
 dist は git に入れない（.gitignore）。
@@ -33,16 +33,31 @@ import validate_meanings as vm  # noqa: E402
 NON_GENDERED = {"ja", "en", "zh"}
 WORD_KEYS = ["word", "article", "gender", "plural", "pluralArticle", "tier", "checked"]
 
-HEADERS = """# 静的アセットの配信ヘッダ（Cloudflare Workers static assets）
+HEADERS = """# 静的アセットの配信ヘッダ（Cloudflare Workers static assets。docs/site-architecture.md「配信ヘッダ」）
+# CSP 本体は入れない: index.html のインライン onerror（挿絵の読み込み失敗で img を外す）が CSP の unsafe-inline を要るため。
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: DENY
 /assets/*
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=604800
 /meaning-art/*
+  Cache-Control: public, max-age=604800
+/favicon.ico
+  Cache-Control: public, max-age=86400
+/apple-touch-icon.png
   Cache-Control: public, max-age=86400
 /js/*
   Cache-Control: public, max-age=300
 /css/*
   Cache-Control: public, max-age=300
+/meanings.json
+  Cache-Control: public, max-age=300
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
 """
+
+ROOT_ICONS = ["favicon.ico", "apple-touch-icon.png"]  # ブラウザがルート直下の既定パスで取りに来る（scripts/gen_icons.py が site/ に作る）
 
 NOT_FOUND = """<!DOCTYPE html>
 <html lang="en">
@@ -135,15 +150,22 @@ def build_label() -> str:
     return f"{h} · {datetime.datetime.now(datetime.timezone.utc).strftime('%Y-%m-%d %H:%M')} UTC"
 
 
+def check_icons(out_dir: Path) -> None:
+    for f in ROOT_ICONS + [f"assets/{n}" for n in ("favicon-16.png", "favicon-32.png", "favicon-48.png", "icon-192.png", "icon-512.png")]:
+        if not (Path(out_dir) / f).is_file():
+            raise SystemExit(f"アイコン {f} が無い（uv run --with pillow python3 scripts/gen_icons.py）")
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--data", default=str(ROOT / "data" / "meanings"))
     ap.add_argument("--site", default=str(ROOT / "site"))
-    ap.add_argument("--art", default=str(ROOT / "public" / "meaning-art"))
+    ap.add_argument("--art", default=str(ROOT / "art"))
     ap.add_argument("--out", default=str(ROOT / "dist"))
     ap.add_argument("--no-validate", action="store_true", help="検査を飛ばす（テスト用）")
     args = ap.parse_args(argv)
     build(Path(args.data), Path(args.site), Path(args.art), Path(args.out), validate=not args.no_validate)
+    check_icons(Path(args.out))
     return 0
 
 

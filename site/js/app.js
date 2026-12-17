@@ -24,7 +24,7 @@ const withArt = (art, w) => (art ? art + (needsSpace(art) ? ' ' : '') : '') + w;
 
 // ---- 状態 ----
 const PAGE = { home: 10, search: 8 };
-let D = null, M = [], byId = new Map(), LC = [], GENDERED = new Set();
+let D = null, M = [], byId = new Map(), LC = [];
 let uiLang = 'en', t = makeT('en');
 let route = { type: 'home', q: '', id: '' };
 let shown = PAGE.home;
@@ -168,31 +168,47 @@ const fb = (key, lang) => `<span class="fb">${esc(t(key, { lang: langName(lang) 
 const unvStamp = () => `<span class="unv stamp" title="${esc(t('unverifiedTitle'))}">${esc(t('unverified'))}</span>`;
 const BAR = { same: 100, near: 66, related: 34 };
 const barHtml = (tier) => `<span class="sim"><span class="meter" title="${esc(t(tier))}"><i class="b-${tier === 'related' ? 'far' : tier}" style="width:${BAR[tier] || 34}%"></i></span></span>`;
-const badge = (g) => `<span class="badge g-${g === '—' ? 'x' : g}"${g === '—' ? ` title="${esc(t('noGenderTitle'))}"` : ''}>${g}</span>`;
+// 「なし」の記号の規則（docs/site-architecture.md「表示規約」）。空白＝その言語にそもそもその概念が無い／「—」＝概念はあるが値が無い・当てはまらない。「?」は出さない。
+// 直書きせず、ここ（HAS と noneMark）だけで決める。HAS.gender はデータの langs[].g と一致する（smoke_site.mjs で照合）
+const HAS = {
+  gender: new Set(['fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi']),
+  article: new Set(['fr', 'de', 'es', 'it', 'pt', 'ar']),
+  plural: new Set(['en', 'fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi']),
+};
+const NONE = { gender: ['gender', 'noneGender'], pgender: ['gender', 'nonePgender'], article: ['article', 'noneArticle'], plural: ['plural', 'nonePlural'] };
+function noneMark(lang, kind) {
+  const [concept, key] = NONE[kind];
+  if (!HAS[concept].has(lang)) return '';
+  const why = esc(t(key));
+  return `<span class="nm${kind === 'gender' || kind === 'pgender' ? ' badge g-x' : ''}" role="img" tabindex="0" title="${why}" aria-label="${why}" data-tip="${why}">—</span>`;
+}
+const badge = (g) => `<span class="badge g-${g}">${g}</span>`;
+const genderMark = (c, g, kind = 'gender') => (!HAS.gender.has(c) ? '' : g === '—' ? noneMark(c, kind) : badge(g));
 const PL_ART_GENDER = { es: { los: 'm', las: 'f' }, it: { i: 'm', gli: 'm', le: 'f' }, pt: { os: 'm', as: 'f' } };
 function pluralGender(c, w) {
-  if (c === 'de' || c === 'ru') return '—';
+  if (c === 'de' || c === 'ru') return '—'; // 複数形に性の区別が無い
   const byArt = PL_ART_GENDER[c] && w.pluralArticle && PL_ART_GENDER[c][w.pluralArticle.toLowerCase()];
   return byArt || w.gender;
 }
 
 function cellHtml(mi, w, c, hit, plhit) {
   const say = withArt(w.article, w.word);
-  const gendered = GENDERED.has(c);
-  const cpy = say + (gendered && w.gender && w.gender !== '—' ? ` (${w.gender})` : '');
+  const cpy = say + (HAS.gender.has(c) && w.gender && w.gender !== '—' ? ` (${w.gender})` : '');
   let pl = '';
   if (w.plural) {
-    const pg = gendered ? ' ' + badge(pluralGender(c, w)) : '';
-    pl = `<span class="pl${plhit ? ' hit' : ''}" dir="ltr">${esc(t('plural'))} ${c === 'ar' ? '<bdi dir="rtl">' : ''}${w.pluralArticle ? esc(w.pluralArticle) + (needsSpace(w.pluralArticle) ? ' ' : '') : ''}<b>${esc(w.plural)}</b>${c === 'ar' ? '</bdi>' : ''}${pg}</span>`;
+    const pgm = genderMark(c, pluralGender(c, w), 'pgender'), pg = pgm ? ' ' + pgm : '';
+    const pa = w.pluralArticle ? esc(w.pluralArticle) + (needsSpace(w.pluralArticle) ? ' ' : '') : noneMark(c, 'article') ? noneMark(c, 'article') + ' ' : '';
+    pl = `<span class="pl${plhit ? ' hit' : ''}" dir="ltr">${esc(t('plural'))} ${c === 'ar' ? '<bdi dir="rtl">' : ''}${pa}<b>${esc(w.plural)}</b>${c === 'ar' ? '</bdi>' : ''}${pg}</span>`;
   }
+  else if (noneMark(c, 'plural')) pl = `<span class="pl">${esc(t('plural'))} ${noneMark(c, 'plural')}</span>`;
   const n = jumpCount(mi, w);
   const wordHtml = n
     ? `<span class="word link" lang="${c}" role="link" tabindex="0" data-w="${esc(w.word)}" title="${esc(t('jumpTitle', { n }))}">${esc(w.word)}</span><span class="jump" aria-hidden="true">+${n}</span>`
     : `<span class="word" lang="${c}">${esc(w.word)}</span>`;
-  const art = w.article ? `<span class="art">${esc(w.article)}${needsSpace(w.article) ? ' ' : ''}</span>` : '';
+  const art = w.article ? `<span class="art">${esc(w.article)}${needsSpace(w.article) ? ' ' : ''}</span>` : noneMark(c, 'article');
   return `<span class="cell">
    <span class="c-word${hit ? ' hit' : ''}" dir="${c === 'ar' ? 'rtl' : 'ltr'}">${art}${wordHtml}</span>
-   <span class="c-badge">${gendered ? badge(w.gender) : ''}</span><span class="c-pl">${pl}</span>
+   <span class="c-badge">${genderMark(c, w.gender)}</span><span class="c-pl">${pl}</span>
    <span class="c-tools">${spkBtn(say, c)}<button type="button" class="tool cp" data-copy="${esc(cpy)}" title="${esc(t('copy') + ': ' + cpy)}" aria-label="${esc(t('copy'))}">${ICON_CP}</button></span>
    <span class="c-bar">${barHtml(w.tier)}</span>
    <span class="c-num"><span class="band b-${w.tier === 'related' ? 'far' : w.tier}">${esc(t(w.tier))}</span></span>
@@ -249,7 +265,7 @@ function renderLegend() {
     <div class="lb"><span class="il">${esc(t('lgAbout'))}</span><div class="lcnt"><p>${esc(t('lgAbout1'))}</p><p>${esc(t('lgAbout2'))}</p></div></div>
     <div class="lb"><span class="il">${esc(t('lgTier'))}</span><div class="lcnt">${bar('same', 'same')}${bar('near', 'near')}${bar('related', 'related')}<p>${esc(t('lgTierNote'))}</p></div></div>
     <div class="lb"><span class="il">${esc(t('lgGender'))}</span><div class="lcnt">
-      ${sw(badge('m'), t('gm'))}${sw(badge('f'), t('gf'))}${sw(badge('n'), t('gn'))}${sw(badge('mf'), t('gmf'))}${sw(badge('—'), t('gx'))}</div></div>
+      ${sw(badge('m'), t('gm'))}${sw(badge('f'), t('gf'))}${sw(badge('n'), t('gn'))}${sw(badge('mf'), t('gmf'))}${sw(noneMark('fr', 'gender'), t('gx'))}</div></div>
     <div class="lb"><span class="il">${esc(t('lgMarks'))}</span><div class="lcnt">
       ${sw(unvStamp(), t('lgMarkUnv'))}${sw('<span class="fb">en</span>', t('lgMarkFb'))}${sw('<span class="word link" style="cursor:auto">plaisir</span><span class="jump">+1</span>', t('lgMarkJump'))}</div></div>
     <div class="lb"><span class="il">${esc(t('lgShortcuts'))}</span><div class="lcnt"><p class="kbd">${esc(t('lgKeys'))}</p></div></div>`;
@@ -359,6 +375,11 @@ function initChrome() {
   depth = (history.state && history.state.d) || 0;
 }
 
+document.addEventListener('click', (e) => {
+  const nm = e.target.closest('.nm');
+  document.querySelectorAll('.nm.open').forEach((x) => { if (x !== nm) x.classList.remove('open'); });
+  if (nm) nm.classList.toggle('open');
+});
 $('list').addEventListener('click', (e) => {
   const sp = e.target.closest('.spk');
   if (sp) { const cell = sp.closest('.cell'); speak(sp.dataset.say, sp.dataset.lang, cell ? cell.querySelector('.c-word') : sp.closest('.ic').querySelector('i')); return; }
@@ -382,7 +403,7 @@ window.addEventListener('popstate', (e) => { depth = (e.state && e.state.d) || 0
 document.addEventListener('keydown', (e) => {
   const tg = e.target, typing = tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.isContentEditable);
   if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); $('q').focus(); }
-  else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'meaning') nav('#/'); }
+  else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'meaning') nav('#/', true); }
 });
 
 // ヘッダーの統計の札（数は meanings.json から実行時に数える。読み込み前は「…」で幅を固定してある）
@@ -394,9 +415,12 @@ function renderStats() {
 // 訪問カウンター（任意表示: 失敗・オフライン・異常値では何も出さない。累計は旧サイトの id を引き継ぐ。参照: omaha-iwaku の counter.js）
 let visitCount = null;
 function renderVisits() { const e = $('visit-counter'); if (!e || visitCount === null) return; e.textContent = t('visits', { n: fmt(visitCount) }); e.hidden = false; }
+// 本番のホストで開かれたときだけ数える（increment）。workers.dev・localhost・プレビューは読むだけ（get）
+const COUNT_HOST = 'noun-gender.llll-ll.com';
 async function loadVisits() {
   try {
-    const r = await fetch('https://api.nostalgic.llll-ll.com/visit?action=increment&id=noun-gender-639f7fa2&format=text', { cache: 'no-store' });
+    const action = location.hostname === COUNT_HOST ? 'increment' : 'get';
+    const r = await fetch(`https://api.nostalgic.llll-ll.com/visit?action=${action}&id=noun-gender-639f7fa2&format=text`, { cache: 'no-store' });
     if (!r.ok) return;
     const s = (await r.text()).trim();
     if (!/^\d+$/.test(s)) return;
@@ -415,7 +439,7 @@ async function boot() {
   } catch (err) {
     $('status').textContent = t('loadError'); return;
   }
-  M = D.meanings; LC = D.langs.map((l) => l.c); GENDERED = new Set(D.langs.filter((l) => l.g).map((l) => l.c));
+  M = D.meanings; LC = D.langs.map((l) => l.c);
   loadDictLangs(); buildDictBar();
   byId = new Map(M.map((m, i) => [m.id, i]));
   buildIndex();

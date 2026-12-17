@@ -72,7 +72,7 @@ main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
 .g-f{--gc:linear-gradient(135deg,#a82b68,#b02825);--gt:#a82b68}
 .g-n{--gc:linear-gradient(135deg,#4f5b00,#6c5200);--gt:#4f5b00}
 .g-mf{--gc:#4e585a;--gt:#4e585a}
-.g-x{--gt:#506268}
+.g-x{--gt:var(--ink)}
 .badge{display:inline-grid;place-items:center;box-sizing:border-box;min-width:22px;height:22px;padding:var(--ny,0px) 5px var(--nb,0px);font-size:.7rem;font-weight:700;line-height:1;text-shadow:none;white-space:nowrap}
 .g-m{color:var(--paper);background:url(../assets/ink-grain.webp) 3px 5px/173px 173px,url(../assets/ink-grain.webp) 71px 33px/251px 251px,var(--gc);padding-bottom:1px}
 .g-f{font-style:italic;padding:var(--ny,0px) 0 var(--nb,0px);background:url(../assets/ink-grain.webp) 11px 9px/384px 384px,radial-gradient(farthest-side,transparent calc(100% - 1.3px),var(--gt) calc(100% - 1.3px));color:var(--gt)}
@@ -156,16 +156,16 @@ header .vg{position:absolute;top:10px;inset-inline-start:12px;display:flex;align
 .title .fb{position:relative;top:-3px}
 .stamp{--ny:4px;font-weight:400;letter-spacing:.06em;color:transparent;-webkit-text-fill-color:transparent;background:url(../assets/ink-grain.webp) 9px 5px/240px 240px,var(--ink);-webkit-background-clip:text;background-clip:text;border-image-source:url(../assets/ink-btn-2.webp)}
 .sim{display:inline-flex;align-items:center;font-size:.72rem;line-height:1}
-/* 幅 760px 以上: 1 語＝1 行の列そろえ。列幅はカード内の全言語・全語で共通（subgrid） */
+/* 幅 1040px 以上（語の表が収まる最小幅。760〜1039px は下のスマホ幅の配置。凡例と検索欄は 760px で切替）: 1 語＝1 行の列そろえ。列幅はカード内の全言語・全語で共通（subgrid） */
 /* 字種ごとの字面の高さの差（CJK・デーヴァナーガリーは字面が語の箱の上に寄る）を整数 px で補正 */
 .row[data-lang=ja] .word,.row[data-lang=zh] .word{position:relative;top:3px}
 .row[data-lang=hi] .word{position:relative;top:3px}
-@media (min-width:760px){
+@media (min-width:1040px){
 }
-@media (min-width:760px) and (max-width:1199px){
+@media (min-width:1040px) and (max-width:1199px){
  .pl{position:relative;top:2px}.pl .badge{position:relative;top:-2px}.pl b{top:-1px}
 }
-@media (min-width:760px){
+@media (min-width:1040px){
  .ib{grid-column:1/-1;grid-template-columns:subgrid;gap:0}
  .ilw{grid-column:1}
  .ic{grid-column:2/-1;margin-left:-8px;padding-left:15px}
@@ -182,8 +182,8 @@ header .vg{position:absolute;top:10px;inset-inline-start:12px;display:flex;align
  .c-badge:empty,.c-pl:empty,.c-unv:empty{display:flex}
  .cells > .none{grid-column:1/-1}
 }
-/* スマホ幅: 語・性・判子・複数形は左のまま、近さのバー・数値・ボタンは右端にそろえる（rtl では自動で左端）。語の列は max-content 以上（長い語は折り返さない）。ブロック先頭のインデント（.ic）も同じ幅で */
-@media (max-width:759px){.c-word .art{position:relative;top:2px}.cell{grid-template-columns:minmax(max-content,1fr) max-content max-content max-content;grid-template-areas:"w b b unv" "p p p p" "bar num t t" "note note note note"}.c-bar,.c-tools{justify-self:end}.c-tools{justify-content:flex-end}.ic{padding-inline-start:1.3em}.c-badge,.c-unv{position:relative;top:3px}.g-m{padding:1px 5px 0}}
+/* スマホ・タブレット幅（〜1039px）: 語・性・判子・複数形は左のまま、近さのバー・数値・ボタンは右端にそろえる（rtl では自動で左端）。語の列は max-content 以上（長い語は折り返さない）。ブロック先頭のインデント（.ic）も同じ幅で */
+@media (max-width:1039px){.c-word .art{position:relative;top:2px}.cell{grid-template-columns:minmax(max-content,1fr) max-content max-content max-content;grid-template-areas:"w b b unv" "p p p p" "bar num t t" "note note note note"}.c-bar,.c-tools{justify-self:end}.c-tools{justify-content:flex-end}.ic{padding-inline-start:1.3em}.c-badge,.c-unv{position:relative;top:3px}.g-m{padding:1px 5px 0}}
 @media (max-width:520px){h1{font-size:1.3rem}.title{font-size:1.15rem}}
 
 /* ---- 本実装で足した部品 ---- */
@@ -195,7 +195,7 @@ header .vg{position:absolute;top:10px;inset-inline-start:12px;display:flex;align
 [dir=rtl] .arr.l{transform:translateY(var(--ay,0px))}
 [dir=rtl] #back{padding:var(--ny,0px) 9px var(--nb,0px) 11px}
 [dir=rtl] .jump{letter-spacing:0}
-@media (min-width:760px){
+@media (min-width:1040px){
  [dir=rtl] .ic{margin-left:0;margin-right:-8px;padding-left:0;padding-right:15px}
  [dir=rtl] .cells{padding-left:0;padding-right:12px;margin-left:0;margin-right:-8px;border-width:0 3px 0 0;border-image-width:0 3px 0 0;border-image-slice:0 6}
  [dir=rtl] .c-num{margin-left:0;margin-right:-8px}
@@ -221,7 +221,7 @@ html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .
 html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .fb-l{top:-1px}
 html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) #back .arr{top:0}
 html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .ib:has(.ex) .il{--ily:1px}
-@media (max-width:759px){html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .band{top:0}}
+@media (max-width:1039px){html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .band{top:0}}
 /* アラビア語の UI */
 html:lang(ar){--qb:3px}
 html:is(:lang(en),:lang(fr),:lang(de)){--qb:2px}
@@ -270,7 +270,7 @@ html:lang(hi) #more{--ny:5px}
 html:lang(ar) .stamp{--nb:2px}
 html:lang(ar) .lang .ln{transform:translateY(-.45px)}
 html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .legend .kbd{position:relative;top:-1.5px}
-@media (max-width:759px){html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .sw>span:last-child{top:-1px}}
+@media (max-width:1039px){html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .sw>span:last-child{top:-1px}}
 /* 100意味の全体検査で出た字形依存のずれの補正（分野札は分野ごとに字形が決まるので data-dom で個別に。凡例の見出しは 2 列の時だけ） */
 html:lang(ar) .tag[data-dom=animal]{--ny:0px;--nb:1px}
 html:lang(ar) .tag[data-dom=time]{--ny:0px;--nb:0px}
@@ -312,4 +312,10 @@ html:lang(en) .rnd .dice{top:1px}
 html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .tag{top:2px}
 @media (min-width:760px){html:is(:lang(ja),:lang(zh)) .tag{top:-1px}}
 /* 欧文・アラビア文字の長い「同じ意味」の札（独語 gleiche Bedeutung 等）は、320px で近さのバー・札・ボタンが1行に入らないので、札の列を縮めて札だけ折り返す（日中は字単位で折れて崩れるので折り返さない） */
-@media (max-width:759px){html:not(:lang(ja)):not(:lang(zh)) .cell{grid-template-columns:minmax(max-content,1fr) minmax(0,max-content) max-content max-content}html:not(:lang(ja)):not(:lang(zh)) .c-num{white-space:normal}}
+@media (max-width:1039px){html:not(:lang(ja)):not(:lang(zh)) .cell{grid-template-columns:minmax(max-content,1fr) minmax(0,max-content) max-content max-content}html:not(:lang(ja)):not(:lang(zh)) .c-num{white-space:normal}}
+
+/* 「なし」の記号「—」（ルールは docs/site-architecture.md「表示規約」）。墨の色のまま。タップ・フォーカスで理由を出す */
+.nm{position:relative;cursor:help;font-weight:700}
+.nm:not(.badge){display:inline-block;padding:0 2px}
+.nm.open::after,.nm:focus-visible::after{content:attr(data-tip);position:absolute;z-index:20;inset-inline-start:0;top:100%;width:max-content;max-width:min(18em,70vw);padding:4px 8px;background:var(--paper);border:1px solid var(--ink);font-size:.78rem;font-weight:400;line-height:1.4;white-space:normal;text-align:start;font-style:normal;letter-spacing:0;pointer-events:none}
+.nm:focus-visible{outline:0}

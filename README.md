@@ -7,7 +7,7 @@ A web app for learning grammatical gender in languages like French, German, Span
 
 ## About this site (このサイトについて)
 
-The new Noun Gender is a **meaning-centred dictionary**: one *meaning* (e.g. "bank, the financial institution") holds the word, article, gender and plural for each of 11 languages (ja en zh fr de es it pt ru ar hi). Search from a word in any language, then see every language's word side by side. Design and progress: [Issue #8](https://github.com/kako-jun/noun-gender/issues/8). The site currently holds 100 meanings (1,332 words, 100 illustrations).
+The new Noun Gender is a **meaning-centred dictionary**: one *meaning* (e.g. "bank, the financial institution") holds the word, article, gender and plural for each of 11 languages (ja en zh fr de es it pt ru ar hi). Search from a word in any language, then see every language's word side by side. Design and progress: [Issue #8](https://github.com/kako-jun/noun-gender/issues/8). The site currently holds 101 meanings (1,349 words, 101 illustrations).
 
 - **Static site** — plain HTML/CSS/JS in `site/`, no framework, no database, no API. The build (`scripts/build_site.py`) validates `data/meanings/*.json` and writes `dist/` (with `meanings.json`); the browser fetches that one file and renders everything.
 - **Closeness in three steps** — each word is `same` / `near` / `related` to its meaning, shown by the bar's thickness, length and colour (no numbers). Words whose gender is not yet backed by independent sources carry an "unverified" stamp.
