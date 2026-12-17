@@ -34,7 +34,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 | `site/css/style.css` | 紙とインクの2色の見た目。試作（proto-meaning）から。アラビア語の `dir=rtl` の鏡像指定を末尾に持つ |
 | `site/js/app.js` | 取得・検索の索引・描画・ルーティング・音声・コピー |
 | `site/js/i18n.js` | UI の文言と分野名（11言語分を準備済み。公開は `PUBLIC_UI_LANGS`＝当面 en・ja。切替は English が左・日本語が右）・辞書言語の並び `DICT_LANG_ORDER`（正本はここ1か所）・言語の自称表 `LANG_NAMES`・フォールバック言語 `FALLBACK_LANG`。ブランド名 `Noun Gender` は全言語で同じ |
-| `site/assets/` | 紙・罫・かすれなどのインク素材（webp、計約 110KB）と、サイトアイコン（`icon-source.png`（角丸の元絵）から `scripts/gen_icons.py` が `favicon-16/32/48.png`・`icon-192/512.png`・maskable・ルート直下の `favicon.ico`・`apple-touch-icon.png` を作る。**アイコンに角丸は一切付けない**: 元絵の四隅の白を避けて内側を切り抜き、周りに紙の質感を足した真四角にする。`scripts/tests/test_icons.py` が全出力＋OG 画像内アイコンの四隅（紙色・白/透明なし）を検査する。llll-ll の紹介カード画像も `icon-512.png` を 192px の webp にして渡す） |
+| `site/assets/` | 紙・罫・かすれなどのインク素材（webp、計約 110KB）と、サイトアイコン（`icon-source.png`（角丸の元絵）から `scripts/gen_icons.py` が `favicon-16/32/48.png`・`icon-192/512.png`・maskable・ルート直下の `favicon.ico`・`apple-touch-icon.png` を作る。**アイコンに角丸は一切付けない**: 元絵の全面を使い、四隅の白（角丸の外）だけを紙の質感で埋めて真四角にする。絵の画素は1画素も変えない（切り抜き・ぼかし・合成を絵に掛けない）。`scripts/tests/test_icons.py` が全出力＋OG 画像内アイコンの四隅（紙色・白/透明なし）と、絵の保全（マスク外の画素が元画像と一致・本の下辺が無傷）を検査する。llll-ll の紹介カード画像も `icon-512.png` を 192px の webp にして渡す） |
 
 - **2つの設定は別物（互いに影響しない）**:
   - **UI言語**（右上の切替）: 画面の文言・定義・例文・上位概念・分野札を何語で出すか。保存キー `localStorage['ng.ui']`（旧 `ng.view` は読み込み時に一度だけ拾う）。`ar` のときだけ `<html dir="rtl">`。コードでは `uiLang`。
@@ -218,7 +218,7 @@ kako-jun 決定 2026-12-17: 「なし」を表す記号を空白・横棒・そ�
 
 ## PWA・共有カード・SEO（トップページ分）
 
-- `site/manifest.webmanifest`（name・short_name「Noun Gender」、standalone、背景・テーマ色 #e6d9b4）。アイコンは通常 192/512 と maskable 192/512（紙の質感の余白に絵を 62% で置く。`scripts/gen_icons.py`）。Service Worker は入れない（manifest のみ）。
+- `site/manifest.webmanifest`（name・short_name「Noun Gender」、standalone、背景・テーマ色 #e6d9b4）。アイコンは通常 192/512 と maskable 192/512（同じ四角を 62% に縮めて紙の質感の余白に置く。`scripts/gen_icons.py`）。Service Worker は入れない（manifest のみ）。
 - 共有カード `site/og-image.png`（1200x630）は `uv run --with pillow python3 scripts/gen_og.py` で再生成。数字は画像に入れない。
 - `index.html` の description・og・twitter・JSON-LD（WebSite・DefinedTermSet）の「N 言語・M 意味」は `build_site.py` がデータから埋める（`__N_LANGS__`・`__N_MEANINGS__`・`__LANGS_JSON__`）。`robots.txt`・`sitemap.xml`（トップのみ）も `build_site.py` が dist に出す。smoke が全部の 200・寸法・内容を検査する。
 - **次の作業**: URL が `#/m/m019` のハッシュ方式のままでは意味ごとの共有カード・検索流入が効かない。意味ごとの静的ページ＋個別 OG 画像＋sitemap 拡張を作る。

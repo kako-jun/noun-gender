@@ -55,3 +55,67 @@ def test_og_icon_region_corners_are_paper():
     assert og.size == (1200, 630)
     # アイコンは (90, 135) に 360px で置かれる（gen_og.py）。外周の枠線（3px）の内側を見る
     check_square(og.crop((90, 135, 450, 495)), "og-image のアイコン領域")
+
+
+# ---- 絵の保全: 加工は四隅の白だけ。絵の画素は元画像と1画素も変えない ----
+SRC = A / "icon-source.png"
+
+
+@pytest.fixture(scope="module")
+def gen():
+    pytest.importorskip("numpy")
+    pytest.importorskip("scipy")
+    import sys
+
+    sys.path.insert(0, str(SITE.parent / "scripts"))
+    import gen_icons
+
+    return gen_icons
+
+
+def test_only_corner_pixels_change(gen):
+    import numpy as np
+
+    src = Image.open(SRC).convert("RGB")
+    out = gen.fill_corners(src)
+    m = gen.corner_mask(src)
+    a, b = np.asarray(src), np.asarray(out)
+    assert (a[~m] == b[~m]).all(), "マスク外（絵・紙）の画素が元画像と違う"
+    assert 0 < m.sum() < 0.05 * m.size
+
+
+def test_mask_stays_away_from_drawing(gen):
+    import numpy as np
+    from scipy import ndimage
+
+    src = Image.open(SRC).convert("RGB")
+    m = gen.corner_mask(src)
+    ink = np.asarray(src).astype(int).max(axis=2) < 140  # 本・人の暗い線と色面
+    assert ink.any()
+    assert ndimage.distance_transform_edt(~m)[ink].min() >= 20, "マスクが絵の線に近すぎる"
+
+
+def test_book_bottom_edge_intact(gen):
+    """本の下辺（元座標 y 930〜960）の暗さ・コントラストが元画像と同じ。"""
+    import numpy as np
+
+    src = Image.open(SRC).convert("RGB")
+    out = gen.fill_corners(src)
+    for im in (src, out):
+        band = np.asarray(im).astype(int)[930:961, 60:965].sum(axis=2) / 3
+        assert band.min() < 60  # 太い線は暗い
+    a = np.asarray(src)[930:961, 60:965]
+    b = np.asarray(out)[930:961, 60:965]
+    assert (a == b).all()
+
+
+def test_output_book_bottom_not_blurred():
+    """出力 512 の本の下辺（y≈ 930/1024*512 付近）に、元画像を同じ縮尺にした場合と同等の暗さが残る。"""
+    import numpy as np
+
+    ref = Image.open(SRC).convert("L").resize((512, 512), Image.LANCZOS)
+    out = Image.open(A / "icon-512.png").convert("L")
+    r = np.asarray(ref)[455:485, 30:485].astype(int)
+    o = np.asarray(out)[455:485, 30:485].astype(int)
+    assert o.min() <= r.min() + 12, (o.min(), r.min())
+    assert (o.max() - o.min()) >= (r.max() - r.min()) - 12
