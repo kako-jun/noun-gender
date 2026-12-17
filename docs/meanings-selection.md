@@ -102,7 +102,7 @@
 | m064 | wind#1 | nature |  |
 | m065 | snow#1 | nature |  |
 | m066 | sky#1 | nature |  |
-| m067 | day#1 | time |  |
+| m067 | day#1 | time | 単位としての日。ja は「日」（丸一日の「一日」は m101 に分けた） |
 | m068 | night#1 | time |  |
 | m069 | year#1 | time |  |
 | m070 | week#1 | time |  |
@@ -136,3 +136,4 @@
 | m098 | life#1 | abstract |  |
 | m099 | dream#1 | abstract |  |
 | m100 | truth#1 | abstract |  |
+| m101 | day#2 | time | m067 の「単位としての日」から分けた「朝から晩まで過ごす丸一日（一日）」。ja の m067 は「日」、m101 は「一日」 |

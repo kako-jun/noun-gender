@@ -20,22 +20,22 @@
     "hi": "समय की इकाई जो लगभग चौबीस घंटे की होती है।"
   },
   "example": {
-    "ja": "旅行の最初の**一日**は、ずっと雨だった。",
-    "en": "The trip lasted only one **day**.",
+    "ja": "一**日**は二十四時間ある。",
+    "en": "A **day** has twenty-four hours.",
     "zh": "一**天**有二十四个小时。",
     "fr": "Un **jour** dure vingt-quatre heures.",
     "de": "Ein **Tag** hat vierundzwanzig Stunden.",
-    "es": "Tardamos un **día** en llegar a la costa.",
+    "es": "Un **día** tiene veinticuatro horas.",
     "it": "Un **giorno** ha ventiquattro ore.",
-    "pt": "Ficamos só um **dia** na cidade.",
-    "ru": "Мы провели в дороге целый **день**.",
-    "ar": "كان **يوم** السفر طويلًا.",
-    "hi": "हमने पूरा एक **दिन** सफ़र में बिताया।"
+    "pt": "Um **dia** tem vinte e quatro horas.",
+    "ru": "Двадцать четыре часа составляют один **день**.",
+    "ar": "في **يوم** واحد أربع وعشرون ساعة.",
+    "hi": "एक **दिन** में चौबीस घंटे होते हैं।"
   },
   "words": {
     "ja": [
       {
-        "word": "一日",
+        "word": "日",
         "article": null,
         "gender": "—",
         "plural": null,
@@ -43,7 +43,8 @@
         "tier": "same",
         "checked": true,
         "evidence": [
-          "kaikki"
+          "kaikki",
+          "claude"
         ],
         "source": "llm"
       }
