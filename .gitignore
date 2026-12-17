@@ -60,3 +60,6 @@ __pycache__/
 
 # #10 のタスクのファイル（scripts/tasks.py と scripts/apply.py が作る。docs/data-model.md 11章）
 /.tasks/
+
+# 新サイト（静的）のビルド出力（scripts/build_site.py。git に入れない）
+/dist/

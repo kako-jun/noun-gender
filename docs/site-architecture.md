@@ -1,0 +1,193 @@
+# 新サイトの構成（静的・意味中心）
+
+最終更新: 2026-12-17。状態: 切替前（旧サイトが本番）。新サイトは試験公開中（workers.dev）で、101意味（m001〜m101・1349語・挿絵101枚）が入っている。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。旧サイトの構成は [architecture.md](./architecture.md)（切替まで有効）。
+
+## 方針
+
+- フレームワーク・DB・API を持たない。**静的アセットだけ**を Cloudflare Workers の static assets で配る。
+- データはビルドで **1つの `meanings.json`** にまとめ、ブラウザが fetch して描画する。件数に依存しない作り（1件でも数千件でも同じ手順）。
+- 本番 URL（noun-gender.llll-ll.com）への切替は、独立レビューと実機確認が済んでから（100意味は揃っている）。切替までは workers.dev の別 URL に出す。手順は「切替の手順」。
+
+## データの流れ
+
+```
+data/meanings/mNNN.json   （1意味1ファイル。正本）
+art/mNNN.webp （挿絵。無い意味は絵なしで出す。旧アプリの public/ とは独立）
+        │  scripts/build_site.py
+        │    1. scripts/validate_meanings.py を呼んで全ファイルを検査（1件でも error なら dist を作らず終了コード 1）
+        │    2. 画面に要る項目だけにして meanings.json を作る（source・evidence は出さない。art は実在するファイルだけ）
+        │    3. site/ を dist/ へコピーし、index.html の __DATA_VERSION__ を meanings.json の内容ハッシュ（10桁）へ置換
+        ▼
+dist/  index.html  css/  js/  assets/  meanings.json  meaning-art/  404.html  _headers  favicon.ico  apple-touch-icon.png   （git に入れない）
+        │  npx wrangler deploy --config wrangler.site.jsonc
+        ▼
+Cloudflare Workers（static assets のみ。D1・KV・main なし）
+```
+
+`meanings.json` は `{ "v":1, "langs":[{c,g}…], "meanings":[{id, art, domain, broader, gloss, example, words}…] }`。`g` は性のある言語（ja・en・zh 以外）。`words[lang]` の各語は `word article gender plural pluralArticle tier checked`。ブラウザは `meanings.json?v=<ハッシュ>` で取得する（内容が変わればキャッシュも切れる）。
+
+## 画面（site/）
+
+| ファイル | 役割 |
+|---|---|
+| `site/index.html` | 殻だけ。中身は JS が描く |
+| `site/css/style.css` | 紙とインクの2色の見た目。試作（proto-meaning）から。アラビア語の `dir=rtl` の鏡像指定を末尾に持つ |
+| `site/js/app.js` | 取得・検索の索引・描画・ルーティング・音声・コピー |
+| `site/js/i18n.js` | UI の文言と分野名（11言語分を準備済み。公開は `PUBLIC_UI_LANGS`＝当面 ja・en）・言語の自称表 `LANG_NAMES`・フォールバック言語 `FALLBACK_LANG`。ブランド名 `Noun Gender` は全言語で同じ |
+| `site/assets/` | 紙・罫・かすれなどのインク素材（webp、計約 110KB）と、サイトアイコン（`icon-source.png` から `scripts/gen_icons.py` が `favicon-16/32/48.png`・`icon-192/512.png`・ルート直下の `favicon.ico`・`apple-touch-icon.png` を作る） |
+
+- **2つの設定は別物（互いに影響しない）**:
+  - **UI言語**（右上の切替）: 画面の文言・定義・例文・上位概念・分野札を何語で出すか。保存キー `localStorage['ng.ui']`（旧 `ng.view` は読み込み時に一度だけ拾う）。`ar` のときだけ `<html dir="rtl">`。コードでは `uiLang`。
+  - **辞書言語**（検索ボックスの下のチップ）: 語の行に出す語の言語（複数選択、初期は全言語オン、最低1言語は残る、「すべて」で全オン）。保存キー `ng.dict`（言語コードの配列）。コードでは `dictLangs`。行の並びは言語の固定順（UI言語で並べ替えない＝UI言語と完全に独立）。見出し語は、UI言語が辞書言語に含まれればその言語の same 語、含まれなければ辞書言語の最初の言語の same 語。**検索は辞書言語に関係なく全言語の語に当たり**、非表示の言語にだけ一致したときは「辞書言語に出ていない言語で一致」と添える。
+- **言語の追加手順**: (1) `i18n.js` の `T`・`DOMAIN`・`BCP47`・`LANG_NAMES` にその言語を揃える（欠けは `scripts/tests/test_i18n_complete.py` が公開言語について失敗させ、非公開言語は一覧を出す） (2) データ（gloss・example・broader）がその言語で揃っているか確認 (3) `PUBLIC_UI_LANGS` に足す（切替・初期言語・保存値の判定が追従。3言語以上になると右上の切替は自動でプルダウンになる） (4) `smoke_site.mjs --all-langs` と `audit_center.mjs --all-langs`（`?ui=all` で非公開も選べる検査用の入口）を通す。
+- **UI言語の決め方**: 保存値（公開言語のみ有効）→ ブラウザの第1言語が公開言語ならそれ → 無ければ en。URL・保存値・ブラウザ言語から非公開の言語は選ばれない。
+- **フォールバック規則**（`pick()` に集約）: 選択したUI言語 → `FALLBACK_LANG`（en）→ 無し。gloss・example・broader・分野札で同じ規則。フォールバックを使った箇所には `.fb` の「en」の印が出る。英語はこのとき以外は出さない（英語併記はしない）。UI文言（`t()`）の欠けは黙って en で埋めるので、開発時に `test_i18n_complete.py` で見つける。現状 broader は ja・en のみ（他9言語は en で代用＋印）。語の行の「同じ意味の語が無い」代替は、辞書言語の並び順で最初に見つかった言語（英語優先なし）。
+- **近さ**: 語ごとの `tier`（same / near / related）を、棒の太さ・長さ（100 / 66 / 34%）・色（藍 / 朱赤 / 緑青）と言葉で出す。数値は出さない。`checked: false` の語には判子「未検証」。
+- **検索**: 起動時に全語（冠詞つき・複数形・複数形の冠詞つきを含む）と定義文から索引を作り、入力のたびに線形に走査する（数千語でも即座）。正規化は NFKC・小文字・アクセントと母音記号の除去・カタカナ→ひらがな・`’`→`'`・`ß`→`ss`。順位は完全一致 > 前方一致 > 部分一致、複数形は 0.8 倍、定義文だけの一致は最下位、同点は近さ（tier）の高い語を優先。定義文の検索は2文字以上。
+- **多義語リンク（+N）**: 同じ綴り（正規化後）の語が他の意味にもあれば `+N` を付け、押すとその語の検索へ。
+- **音声・コピー**: Web Speech API（見る言語の声の男女の優先を選べる）。コピーは `冠詞 語 (性)`（「—」は読み上げにもコピー文にも入れない）。
+
+## URL 規約
+
+ハッシュルーティング（サーバー側のルートは `/` だけ）。
+
+| URL | 内容 |
+|---|---|
+| `#/` | 一覧（10件ずつ。「もっと見る」で追加） |
+| `#/m/m001` | 1つの意味 |
+| `#/q/<検索語>` | 検索（検索語は `encodeURIComponent`。8件ずつ） |
+
+- 検索欄に打つと `replaceState`（履歴を増やさない）、多義語リンク・ランダム・ブランド名のクリックは `pushState`。戻る・進むは `popstate` で描き直す。戻るボタンは自分が積んだ履歴（`history.state.d`）が1以上のときだけ有効。
+- `/` で検索欄へ、`Esc` で検索を消して一覧へ（意味ページからも一覧へ。どちらも `replaceState` で、戻るで元のページに戻らない）。
+
+## 検査
+
+| 道具 | 内容 |
+|---|---|
+| `scripts/tests/test_build_site.py` | ダミーの2意味で dist と meanings.json が妥当、検査落ちで dist を作らない |
+| `scripts/smoke_site.mjs` | 実ブラウザ（1280・375px。さらに 320〜1000px（320・375・414・600・759・760・768・800・840・900・960・1000）で、横スクロールなし・検索入力が200px以上・戻る/ランダムが入力の下・タップ領域44px・プレースホルダが欠けない）で golden path（検索→結果→多義語リンク→戻る→UI言語切替・辞書言語・×・戻る→音声ボタン→ランダム→共有 URL。`--all-langs` で非公開の言語も） |
+| `scripts/audit_center.mjs`（独語 `Ufer`＝375px で字形の測り方の限界が約 2px 出るため、違反に数えず「許容」として1行出力する） | 1280・900・375px × 公開言語（`--all-langs` で11言語）× 全意味（重いので代表を選んでよい。`--ids`）で、文字・アイコン・枠の縦中心を画素で測る（違反は1px超）。dist を自前の静的サーバーで配る。`--widths` `--langs` `--ids` `--limit` `--home 0`。`--strict` は許容を全部外し、許容に当たる項目の「インク差」と「CSS の枠の差」を並べて出す（`--strict-out`）。 |
+
+`smoke_site.mjs` はさらに、「なし」の記号の規則（下の「表示規約」）・Esc・訪問カウンターが localhost で get だけ・アイコンが全部 200 で画像として返ること・`index.html` に data URI のアイコンが無いことも見る。`ci.yml` が pytest・検査・ビルドを毎回動かす。
+
+実行に playwright が要る（`PW_FROM=<node_modules を含むディレクトリ>`）。ブラウザは `CHROME_EXE` か、`~/.cache/ms-playwright` の chrome-headless-shell を使う。
+
+## デプロイ
+
+- 設定は `wrangler.site.jsonc`（name `noun-gender-site`、assets は `dist` のみ、`not_found_handling` は `404-page`）。旧サイトの `wrangler.jsonc` には触れない。
+- `npx wrangler deploy --config wrangler.site.jsonc` で `noun-gender-site.<アカウント>.workers.dev` に出る。認証は `wrangler login` か `CLOUDFLARE_API_TOKEN`（トークンはファイル・コミットに書かない）。
+- 本番ルートは切替まで付けない（下の「切替の手順」）。
+- **試験用と本番用の差分**（切替の PR で本番用にする）: 試験用は `name: noun-gender-site`・routes なし・workers.dev で公開。本番用は `name: noun-gender`・`routes`（`noun-gender.llll-ll.com/*`）・`"workers_dev": false`（workers.dev の別 URL を出さない）。試験用に `workers_dev: false` を入れると試験公開が見えなくなるので、今は入れない。
+
+## 配信ヘッダ（`site/` ではなく `build_site.py` の `HEADERS` が `dist/_headers` を書く）
+
+- 全ファイル: `X-Content-Type-Options: nosniff`・`Referrer-Policy: strict-origin-when-cross-origin`・`X-Frame-Options: DENY`。
+- **CSP 本体は入れない**: `index.html`・描画の挿絵に、インラインの `onerror`（挿絵の読み込みに失敗したら `<img>` を外す）がある。CSP で止めるには `unsafe-inline` が要り、効果が薄いので入れない。インラインを外す（`error` を捕まえるイベントを JS 側へ集める）ことができたら、`script-src 'self'; frame-ancestors 'none'` を足す。
+- キャッシュ: `assets/`・`meaning-art/` は 7日（画像。ファイル名にハッシュが無いので、年単位にはしない）、`favicon.ico`・`apple-touch-icon.png` は 1日、`js/`・`css/`・`meanings.json` は 5分。`index.html` には専用ルールを置かない（`/index.html` のルールは、実際のアクセス先 `/` に当たらず実質死んでいたため削った。Cloudflare 既定の ETag 再検証で、データ版 `?v=` が変わればすぐ追従する）。`meanings.json` は `?v=<ハッシュ>` 付きで取る。
+
+## 切替の手順（本番 noun-gender.llll-ll.com を新サイトへ）
+
+旧 Worker の名前は `noun-gender`（旧 `wrangler.jsonc`。ルート `noun-gender.llll-ll.com/*`、D1 `noun-gender-db`・KV `CACHE` つき）。
+
+| 方式 | やること | 長所 | 短所 |
+|---|---|---|---|
+| A. 同じ名前で上書き | `wrangler.site.jsonc` の `name` を `noun-gender` にし、`routes` に `noun-gender.llll-ll.com/*`（`zone_name: llll-ll.com`）を足して deploy。旧 Worker のスクリプト・割り当てが新（assets のみ）に置き換わる | 切れ目なし（ルートは付いたまま）。Worker が増えない。`wrangler rollback` で戻せる | 旧の D1・KV の割り当ては外れる（データ自体は残る）。旧コードへ戻すには旧 `wrangler.jsonc` で再 deploy が要る |
+| B. 旧ルートを外してから新を deploy | 旧のルートを外す→新（名前 `noun-gender-site`）に `routes` を足して deploy | 旧 Worker が残り、すぐ戻せる | 外してから付くまでの間（数十秒〜数分）は 404/522。Worker が2つ残り、後で旧を消す手間 |
+
+**推奨: A**。旧サイトを見ている人はいない（kako-jun 決定）ので無停止の利点は小さいが、手順が1回で済み、Worker が1つに片付く。戻す必要が出たら旧コミットの `wrangler.jsonc` で再 deploy すればよい（旧データは D1・KV に残っている）。手順:
+
+1. 新設定を用意する（`wrangler.site.jsonc` の `name` を `noun-gender` に、`routes` と `"workers_dev": false` を足す。コミットは切替の PR で）。
+2. `uv run --with jsonschema==4.26.0 python3 scripts/build_site.py` → `npx wrangler deploy --config wrangler.site.jsonc`。
+3. `https://noun-gender.llll-ll.com/` で、一覧・検索・意味ページ・`/favicon.ico`・404 を確認し、`smoke_site.mjs --base https://noun-gender.llll-ll.com`（カウンターは `increment` になるので、検査時は API をスタブにする）。
+4. 問題なければ、次の表のとおり旧コードを削除する PR を出す。試験用 Worker は切替後に `npx wrangler delete --name noun-gender-site` で消す（workers.dev の試験 URL が無くなる）。D1・KV の実体は、新サイトが落ち着いてから `wrangler d1 delete`・`wrangler kv namespace delete` で消す（先に消さない）。
+
+### 旧コード削除の範囲（切替の後に行う）
+
+| 対象 | 判断 | 理由 |
+|---|---|---|
+| `src/`・`next.config.ts`・`open-next.config.ts` | 削除 | Next.js アプリ本体 |
+| `wrangler.jsonc`（旧） | 削除（設定は新に一本化。`wrangler.site.jsonc` を `wrangler.jsonc` に改名） | 旧は `main`・D1・KV を持つ |
+| `data/words/`（語ファイル） | 削除 | 旧の正本。新は `data/meanings/` |
+| `data/schema/word.schema.json` と `data/schema/examples/`・`data/schema/tasks/` | 削除 | 語ファイル用。`meaning.schema.json` は残す |
+| `package.json`・`package-lock.json`・`tsconfig.json`・`eslint.config.mjs`・`tailwind.config.js`・`postcss.config.mjs`・`.node-version` | 削除 | 新サイトに npm の依存は無い（playwright は検査用に別途） |
+| `public/`（旧の画像・robots 等） | 削除。ただし `public/robots.txt`・`og-image.png` が要るなら `site/` へ移す（要否は切替時に決める） | 挿絵は `art/` へ移し済み |
+| `.github/workflows/app.yml`・`data.yml` | 削除（`ci.yml` が代わり） | 旧アプリ・語ファイルのビルド |
+| `scripts/` の旧: `build-data.ts`・`check-built-html.ts`・`gen-types.ts`・`validate.py`・`apply.py`・`fmt.py`・`wordlib.py`・`tasks.py`・`tasklib.py`・`migrate_from_csv.py`・`sync_to_d1.py`・`d1_*.sh`・`d1_schema.sql`・`check_schema_examples.py`・`scripts/tests/*.ts` と各 `test_*.py` | 削除 | 旧データモデル・D1 同期 |
+| `scripts/`: `build_site.py`・`validate_meanings.py`・`smoke_site.mjs`・`audit_center.mjs`・`gen_icons.py`・`lib/`・`tests/test_build_site.py`・`test_validate_meanings.py`・`test_i18n_complete.py`・`support.py` | 残す | 新サイト |
+| `docs/` の旧: `architecture.md`・`api.md`・`data-model.md`・`data-pipeline.md`・`ui-spec.md` | 削除（履歴は git） | 旧サイトの設計 |
+| `README.md` の旧サイトの節・`CLAUDE.md`・`DESIGN.md` | 新サイトに合わせて書き直す | 旧の記述が残る |
+
+削除は機械的に消さず、`ci.yml` が通ることと、新サイトの `build_site.py`・pytest が旧ファイルを import していないことを確認してから。
+
+## 縦中心の検査の現状（2026-12-17、100意味の代表12意味）
+
+`audit_center.mjs` を、代表 12 意味（m001 多義語・m004 長い語・m006/m024/m036/m061 ar と hi の語が多い・m019/m039/m047 人・m063/m086/m095 語数最多。全て挿絵あり）× 11言語 × 1280・375px で実行し、一覧（`#/`）も含めて測った。補正後の結果は 1280px は全言語で違反 0、375px は各言語1件（独語 Ufer の字形の測り方）。補正の中身: ar の分野札（動物・時間）、ar の言語名行（fr・zh）、ar・hi の凡例見出し、hi の分野札（自然・文化）。分野札は分野ごとに字形が決まるので、`.tag[data-dom=…]` で言語別に個別補正する（`site/css/style.css` 末尾）。検査側は、デーヴァナーガリーの下付き母音記号（वृक्ष）と、アラビア文字に続く欧文の複数形（`الجمع: gli`）の「字形の測り方」の許容を ±5〜5.5px に広げた。全100意味×11言語×2幅は、負荷の高いマシンで数時間かかるため未実施。分野札（13分野）の字形補正は、代表12意味が出会った分野だけ確認済み。
+
+### 許容の根拠（2026-12-17、全102意味 × ja・en × 1280・375px。`audit_center.mjs --strict` で許容を全部外して測った）
+
+許容した項目は「画素のインク中心の差」と「CSS の枠の中心の差」を両方測った（`--strict --strict-out out.json` で出る）。判断の基準は、**同じ CSS を受ける普通の語（Katze・Hund・cat・犬 等）の枠の差と、許容した語の枠の差が同じか**。同じなら CSS の配置はそろっていて、インクの差は字形（f・l の縦棒、g の下、アラビア文字の字面）の偏りで出ている。
+
+| 項目 | インク差（最大） | CSS の枠の差 | 判断 |
+|---|---|---|---|
+| 冠詞と語（Ufer・Ei・Uhr・Tod・Tür） | 2.33px | 1280px=0.00 / 375px=+2.00（冠詞に `top:2px` を意図して付けた補正。**全ての語で同じ**） | 字形。拡大(DPR3)で、冠詞と語の基準線がそろっていることを目視 |
+| 冠詞と語（アラビア語 ال＋語） | 4.17px | 同上（1280=0、375=+2。全アラビア語で同じ） | 字形。アラビア文字は下の点・上の縦棒で字面の偏りが語ごとに違う |
+| 見出し語と分野札（en の egg・life） | 2.33px | **-2px。ただし en の全見出し（cat・window・dog も）が -2** | 字形（g の下・l f の縦棒）。見出しと札の文字は同じ基準線に乗っていることを目視 |
+| 見出し語と分野札（ja の 犬・パン・空・血・スプーン・蜘蛛） | 1.5px | 375px=0 / 1280px=+1（ja の見出し全部で同じ） | 字形（漢字・かなの字面の高さ）。ja・zh だけ 1.5px まで許容 |
+| 語と性バッジ（Ufer・Ei・Uhr・Tod・Tür・egg・life・بيت） | 3.33px（بيت は 5.08px） | 1280px=0 / 375px=-3（Katze・Hund・Tod・Ufer・Uhr・Tür・Ei すべて同じ） | 字形（f・縦棒と x-height 帯が離れる／アラビア文字） |
+
+枠が実際にずれている項目は無かった（許容した語の枠の差は、同じ CSS を受ける普通の語と全て一致した）。枠の差が 0 でない箇所（375px の冠詞 +2、バッジ -3、en の札 -2）は、どれも基準線をそろえるための意図した補正で、全ての語に同じだけ掛かる。
+
+**公開言語（ja・en）の検査の結果**: 許容に入った語以外は、1280・375px とも違反 0（下の「スマホ幅の検索バー」の変更後に再実測）。非公開の言語（fr・hi・ar 等）は、HEAD（563ac56）の時点で fr・hi・ar に違反が残っている（例: hi の辞書言語チップ 1.2〜1.5px、ar の統計札 2px、fr の hindi チップ 2px）。非公開なので今回は直していない（公開言語に足す前に直す）。
+
+## 幅の切替（検索欄は 760px、語の表は 1040px）
+
+- **語の表（カード内の1語1行の列そろえ）は 1040px 以上**。以前は 760px だったが、列の幅の合計が約 1000px 要り、760〜960px（iPad 縦など）で右にはみ出していた（768px で 173px。全101意味×ja・en・ar・de・hi で測った最悪は de の m039）。760〜1039px はスマホ幅の配置（近さのバー・数値・ボタンは右端、語・性・複数形は左）を使う。760〜1200px の全幅で横スクロールは 0。
+- 検索欄の2段（下の節）・凡例の2列は 760px のまま。
+
+## スマホ幅（〜759px）の検索バー
+
+- 検索入力は1行目に全幅（375px で 317px、320px で 262px）。戻る（左）とランダム（右）は入力の下の行。rtl（ar）は左右が自動で反転する。戻る・ランダムの高さは44px（タップ領域）。デスクトップ幅の並びは変えていない。
+- 入力が空のときは × が無いので右の余白を詰める（`#q:placeholder-shown`）。さらに 400px 以下は文字を 1rem に、340px 以下は 0.8rem に縮め、11言語のプレースホルダ（最長は ru）が欠けないようにした（ja・zh は 400px 以下では縮めない。縦中心の補正が 1.1rem 前提のため）。
+- 320px で、独語・アラビア語の「同じ意味」の札と近さのバーとボタンが1行に入らず横スクロールが出ていた（de は 347px）。欧文・アラビア文字だけ札の列を縮めて札を折り返す（日中は字単位で折れるので折り返さない）。
+- 確認した幅: 320・375・414・600・759px × 11言語 × 一覧と意味ページ（m001・m004・m010・m019・m047・m067・m101）。全部で横スクロールなし、ヘッダー（声・UI言語）・検索バー・辞書言語チップ・統計札が重ならない、プレースホルダが欠けない。`smoke_site.mjs` が同じ確認を毎回行う。
+
+## 速さ（100意味）
+
+`meanings.json` は 354KB（gzip 約 98KB）。ヘッドレス Chrome で、読み込みから描画可能まで約 0.3〜0.45 秒、検索入力から描画まで 20〜100ms（最悪は1〜2文字の短い語）。検索結果は 1 ページ 8 件（それ以上は「もっと見る」）。1 ページ 20 件だと短い語で約 180ms かかったので減らした。
+
+## 画面の部品の追加（site-ui）
+
+- **性別バッジの色**: 形（m 塗り・f 丸囲い斜体・n/mf 枠・— なし）に旧サイトの色を足した。紙の上で 4.5:1 以上にするため同じ色相のまま暗くした。n・mf の罫は墨のラスタ画像を mask にして色を敷く（mask 非対応のブラウザは墨の罫のまま）。
+- **ヘッダーの統計**: 札「意味 N」「語 N」「辞書言語 N」は `renderStats()` が meanings.json から実行時に数える。トップの状態行は空（二重にしない）。
+- **フッター**: 左=訪問カウンター（nostalgic の `visit?action=<increment|get>&id=noun-gender-639f7fa2&format=text`。旧サイトと同じ id で累計を引き継ぐ。**`noun-gender.llll-ll.com` で開いたときだけ `increment`、workers.dev・localhost・プレビューは `get`（数えない）**。ホストは完全一致なので、本番に別名（www 等）を足してもその名前では数えない（足すときは `site/js/app.js` の `COUNT_HOST` を直す）。失敗・異常値では何も出さない。表記は UI 言語ごとに数に依らない形「訪問 N」「Visits: N」で、「1 visits」の複数形の問題を避ける）、右=ビルド版（`build_site.py` が git の短縮ハッシュ＋UTC 日時を `__BUILD__` に埋める。未コミットの変更があれば末尾に `+`）。検査・スモークは API をスタブにし、本番のカウンターを増やさない。
+- **声の性別トグル**: ヘッダー左上（右上の UI 言語切替と対）。音声が使えない環境では出ない。
+- **検索の「一致」の添え書き**: 表示中の辞書言語の語に一致したときは出さない（語の行の反転で足りる）。非表示の言語の語は言語名つき、定義は「定義に一致」。
+- **スマホ・タブレット幅（〜1039px）**: 近さのバー・数値・ボタンは右端、語・性・判子・複数形は左。上位概念・定義・例文の値は `padding-inline-start:1.3em` でインデント。
+- **冠詞・見出し語と分野札の中心**: `audit_center.mjs` が冠詞と語、見出し語と分野札（1 行の見出し）の中心差を測る。
+
+## 表示規約（「なし」の記号）
+
+kako-jun 決定 2026-12-17: 「なし」を表す記号を空白・横棒・その他で混在させず、規則で統一する。**この節の表を `noun-gender-add-meaning` スキルにも写す**（正本はここ）。
+
+- **空白（何も出さない）**: その言語に、そもそもその概念が無い。
+- **「—」**（長いダッシュ1文字。半角スペースなし。墨の色のまま薄くしない）: その概念がある言語で、値が無い・当てはまらない。タップ・フォーカスで理由が出る（`title`・`aria-label`・`data-tip`）。凡例に1項目。
+- **「?」は出さない**。未確認は「未検証」の判子で示す。データに無いものを空白で隠さない。
+- 「—」は読み上げ・コピー文・検索の索引に入れない。
+- 判定は `site/js/app.js` の `HAS`（概念を持つ言語の表）と `noneMark(lang, kind)` の1か所に集約する（直書きしない）。`HAS.gender` はデータの `langs[].g` と一致する（smoke で照合）。データ側の `gender: "—"` は「ja・en・zh は概念なし」「性のある言語では複数専用語」の両方に使うので、画面は言語の表で振り分ける。
+
+| 項目 | 概念が無い言語（空白） | 概念があるが値が無い場合（「—」） | 例 |
+|---|---|---|---|
+| 性バッジ | ja・en・zh | 性のある言語（fr de es it pt ru ar hi）で複数専用語（`gender: "—"`・`plural: null`） | ru `часы`・`сутки` は「—」。ja 机・en table は空白 |
+| 冠詞 | ja・en・zh・ru・hi | 冠詞のある言語（fr de es it pt ar）で `article` が null | （現データには無い） |
+| 複数形 | ja・zh | その他の言語で `plural` が null（不可算・複数専用語の見出し） | en `blood`・`water` の複数は「—」。ja・zh は行ごと出さない |
+| 複数形の冠詞 | ja・en・zh・ru・hi | 冠詞のある言語で複数形があるのに `pluralArticle` が null | （現データには無い） |
+| 複数側の性バッジ | ja・en・zh | 複数形で性の区別が無い言語（de・ru） | de `die Ufer` の複数側は「—」。es の `los`／`las` は m／f |
+
+複数専用語のデータの形: 単数が無いので、見出しに複数形を入れ `plural: null`、性のある言語では `gender: "—"`（検査は plural が null の語にだけ許す）、冠詞のある言語は `pluralArticle` に複数冠詞。
+
+## 既知の制限・今後の課題
+
+- **ja の読み（ひらがな）で検索できない**: データに読みが無い（漢字・カタカナ語はひらがなで引けない。カタカナ→ひらがなの正規化はある）。読みを足すか、外部の読み辞書で補うかは今後。
+- 切替の後に入れるもの: About・クイズ・ダークテーマ・意味ごとの個別 URL（共有）・sitemap。
+- Wiktionary のライセンス表示は切替の条件にしない（kako-jun 決定 2026-12-17）。
+- 旧 URL の転送は不要（旧サイトを見ている人はいない。後方互換性は持たない）。

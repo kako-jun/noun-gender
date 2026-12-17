@@ -1,0 +1,450 @@
+// Noun Gender: 意味から引く名詞の性の辞典。静的サイトの本体。
+// データは meanings.json（scripts/build_site.py が data/meanings/*.json から生成）を fetch して描画する。
+// URL: #/（一覧）・#/m/m001（1つの意味）・#/q/検索語（検索）。戻る・進むは history で効く。
+import { UI_LANGS, PUBLIC_UI_LANGS, LANG_NAMES, FALLBACK_LANG, BRAND, DOMAIN, BCP47, makeT } from './i18n.js';
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const rich = (t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
+const stripMark = (t) => t.replace(/\*\*/g, '');
+const SAFE = (f) => { try { return f(); } catch { return undefined; } };
+
+// ---- 正規化（検索の足場）----
+// 大小・アクセント・母音記号・かな種（カタカナ→ひらがな）・全角半角・アポストロフィ・ß を畳む
+export function norm(s) {
+  return String(s)
+    .normalize('NFKC').toLowerCase().normalize('NFD')
+    .replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640]/g, '')
+    .replace(/[\u30a1-\u30f6]/g, (ch) => String.fromCharCode(ch.charCodeAt(0) - 0x60))
+    .replace(/[’‘`´]/g, "'").replace(/ß/g, 'ss').replace(/ى/g, 'ي')
+    .replace(/\s+/g, ' ').trim();
+}
+const needsSpace = (art) => !/['’]$/.test(art) && art !== 'ال'; // l' や アラビア語の ال は語に直づけ
+const withArt = (art, w) => (art ? art + (needsSpace(art) ? ' ' : '') : '') + w;
+
+// ---- 状態 ----
+const PAGE = { home: 10, search: 8 };
+let D = null, M = [], byId = new Map(), LC = [];
+let uiLang = 'en', t = makeT('en');
+let route = { type: 'home', q: '', id: '' };
+let shown = PAGE.home;
+let depth = 0;
+// 辞書言語: 語の行に出す語の言語（UI言語とは独立。保存キー ng.dict）。検索は辞書言語に関係なく全言語の語に当たる
+let dictLangs = new Set();
+const dictList = () => LC.filter((c) => dictLangs.has(c));
+function loadDictLangs() {
+  let a = SAFE(() => JSON.parse(localStorage.getItem('ng.dict') || 'null'));
+  a = Array.isArray(a) ? a.filter((c) => LC.includes(c)) : [];
+  dictLangs = new Set(a.length ? a : LC);
+}
+function setDictLangs(set) { dictLangs = set; SAFE(() => localStorage.setItem('ng.dict', JSON.stringify(dictList()))); applyDictBar(); render(); }
+function applyDictBar() {
+  $('dictlbl').textContent = t('dictLbl');
+  $('dictall').textContent = t('dictAll');
+  document.querySelectorAll('#dictbar button[data-w]').forEach((b) => { b.textContent = langName(b.dataset.w); b.setAttribute('aria-pressed', dictLangs.has(b.dataset.w)); b.lang = uiLang; });
+  $('dictall').setAttribute('aria-pressed', dictLangs.size === LC.length);
+}
+function buildDictBar() {
+  const bar = $('dictchips');
+  LC.forEach((c) => {
+    const b = document.createElement('button'); b.type = 'button'; b.dataset.w = c; b.className = 'chip k' + ((c.charCodeAt(0) + c.charCodeAt(1)) % 3);
+    b.onclick = () => { const n = new Set(dictLangs); if (n.has(c)) { if (n.size > 1) n.delete(c); } else n.add(c); setDictLangs(n); };
+    bar.appendChild(b);
+  });
+  $('dictall').onclick = () => setDictLangs(new Set(LC));
+  applyDictBar();
+}
+let entries = [], glossEntries = [], exactMap = new Map();
+
+// ---- 見る言語 ----
+// 選べる言語: 公開する言語だけ。URL に ?ui=all を付けたときだけ準備済みの全言語（検査用）。URL・保存値・ブラウザ言語はここに無い言語を選べない
+const ALL_UI = SAFE(() => new URLSearchParams(location.search).get('ui') === 'all');
+const CHOICES = ALL_UI ? UI_LANGS : PUBLIC_UI_LANGS;
+function detectUiLang() {
+  const saved = SAFE(() => localStorage.getItem('ng.ui') || localStorage.getItem('ng.view'));
+  if (saved && CHOICES.includes(saved)) return saved;
+  const first = String((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase().split('-')[0];
+  return CHOICES.includes(first) ? first : (CHOICES.includes(FALLBACK_LANG) ? FALLBACK_LANG : CHOICES[0]);
+}
+let dn = null;
+const langName = (c) => { try { return (dn && dn.of(c)) || c; } catch { return c; } };
+
+function applyStatic() {
+  const h = document.documentElement;
+  h.lang = uiLang; h.dir = uiLang === 'ar' ? 'rtl' : 'ltr';
+  dn = SAFE(() => new Intl.DisplayNames([uiLang], { type: 'language' })) || null;
+  const p = $('intro'); p.textContent = t('intro');
+  $('q').placeholder = t('placeholder'); $('q').setAttribute('aria-label', t('search')); $('qx').setAttribute('aria-label', t('clear')); $('qx').title = t('clear');
+  $('backlbl').textContent = t('back'); $('uilang').setAttribute('aria-label', t('uiLangLbl'));
+  $('more').textContent = '';
+  const rnd = $('rnd'); if (rnd) { rnd.querySelector('.rl').textContent = t('random'); rnd.title = t('random'); }
+  document.querySelectorAll('#uilang button[data-c]').forEach((b) => { b.setAttribute('aria-pressed', b.dataset.c === uiLang); });
+  const sel = $('uilangsel'); if (sel) { sel.value = uiLang; sel.setAttribute('aria-label', t('uiLangLbl')); }
+  const vg = document.querySelector('.vg');
+  if (vg) { vg.querySelector('.vgl').textContent = t('voice'); const f = vg.querySelector('[data-g=f]'), m = vg.querySelector('[data-g=m]'); f.textContent = t('voiceF'); f.title = t('voiceFTitle'); m.textContent = t('voiceM'); m.title = t('voiceMTitle'); }
+  if ($('dictchips').children.length) applyDictBar();
+  renderLegend(); renderStats(); renderVisits();
+}
+
+// ---- 音声（Web Speech API）・コピー ----
+const TTS = !!window.speechSynthesis && typeof SpeechSynthesisUtterance !== 'undefined';
+let vgender = 'f', speaking = null;
+const FEM = /female|woman|girl|zira|samantha|amelie|am[eé]lie|marie|julie|hortense|anna|helena|elsa|katja|paola|alice|luciana|francisca|joana|monica|m[oó]nica|paulina|yuri|kyoko|haruka|ayumi|nanami|mei-?jia|ting-?ting|xiaoxiao|yaoyao|huihui|milena|tatyana|irina|maged?a|zariyah|laila|hemant?i|kalpana|lekha/i;
+const MAL = /\bmale\b|\bman\b|david|mark|thomas|daniel|jorge|diego|luca|cosimo|stefan|hedda?n|ichiro|otoya|kangkang|yunyang|yunxi|pavel|maxim|naayf|hemant\b|ravi|rishi|henri|claude|google.*(uk|us) english/i;
+function pickVoice(lang) {
+  const vs = speechSynthesis.getVoices().filter((v) => v.lang && v.lang.toLowerCase().startsWith(lang.slice(0, 2).toLowerCase()));
+  if (!vs.length) return null;
+  const exact = vs.filter((v) => v.lang.replace('_', '-').toLowerCase() === lang.toLowerCase()), pool = exact.length ? exact : vs;
+  const want = vgender === 'f' ? FEM : MAL, avoid = vgender === 'f' ? MAL : FEM;
+  return pool.find((v) => want.test(v.name) && !avoid.test(v.name)) || pool.find((v) => !avoid.test(v.name)) || pool[0];
+}
+function clearPlaying() { document.querySelectorAll('.playing').forEach((e) => e.classList.remove('playing')); speaking = null; }
+function speak(text, lang, mark) {
+  if (!TTS) return;
+  speechSynthesis.cancel(); clearPlaying();
+  const u = new SpeechSynthesisUtterance(text); u.lang = BCP47[lang] || lang;
+  const v = pickVoice(u.lang); if (v) u.voice = v;
+  if (mark) { mark.classList.add('playing'); speaking = mark; }
+  u.onend = u.onerror = () => { if (speaking === mark) clearPlaying(); };
+  speechSynthesis.speak(u);
+}
+function flash(btn, txt) { const old = btn.innerHTML; btn.classList.add('flash'); btn.textContent = txt; setTimeout(() => { btn.innerHTML = old; btn.classList.remove('flash'); }, 900); }
+function copyText(btn, text) {
+  let p; try { p = navigator.clipboard.writeText(text); } catch (e) { p = Promise.reject(e); }
+  Promise.resolve(p).then(() => flash(btn, '✓'), () => flash(btn, '×'));
+}
+const ICON_SPK = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8v4h3l4 3.5v-11L6 8z"/><path d="M13 7.5c1.2 1.4 1.2 3.6 0 5"/><path d="M15.5 5.5c2.3 2.6 2.3 6.4 0 9"/></svg>';
+const ICON_DICE = '<svg class="dice" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="14" height="14" rx="2.5"/><circle cx="7" cy="7" r=".6"/><circle cx="10" cy="10" r=".6"/><circle cx="13" cy="13" r=".6"/><circle cx="13" cy="7" r=".6"/><circle cx="7" cy="13" r=".6"/></svg>';
+const ICON_CP = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="9" height="11" rx="1"/><path d="M4.5 13.5V3.5h8"/></svg>';
+const spkBtn = (text, lang) => `<button type="button" class="tool spk" data-say="${esc(text)}" data-lang="${lang}" title="${esc(t('speak'))}" aria-label="${esc(t('speak'))}"${TTS ? '' : ' hidden'}>${ICON_SPK}</button>`;
+
+// ---- 検索の索引 ----
+const TIER_RANK = { same: 3, near: 2, related: 1 };
+function buildIndex() {
+  entries = []; glossEntries = []; exactMap = new Map();
+  M.forEach((m, mi) => {
+    for (const c of LC) {
+      (m.words[c] || []).forEach((w, wi) => {
+        const keys = [norm(w.word)];
+        if (w.article) keys.push(norm(withArt(w.article, w.word)));
+        entries.push({ mi, c, wi, kind: 'word', keys, tr: TIER_RANK[w.tier] || 0 });
+        if (w.plural) {
+          const pk = [norm(w.plural)];
+          if (w.pluralArticle) pk.push(norm(withArt(w.pluralArticle, w.plural)));
+          entries.push({ mi, c, wi, kind: 'plural', keys: pk, tr: TIER_RANK[w.tier] || 0 });
+        }
+        const k = keys[0]; if (!exactMap.has(k)) exactMap.set(k, new Set()); exactMap.get(k).add(mi);
+      });
+      if (m.gloss[c]) glossEntries.push({ mi, c, k: norm(m.gloss[c]) });
+    }
+  });
+}
+export function search(q) {
+  const nq = norm(q); if (!nq) return [];
+  const per = new Map();
+  const slot = (mi) => { let r = per.get(mi); if (!r) { r = { mi, score: 0, hits: [], gl: [] }; per.set(mi, r); } return r; };
+  for (const e of entries) {
+    let best = 0;
+    for (const k of e.keys) { const r = k === nq ? 100 : k.startsWith(nq) ? 60 : k.includes(nq) ? 30 : 0; if (r > best) best = r; }
+    if (!best) continue;
+    if (e.kind === 'plural') best *= 0.8;
+    const r = slot(e.mi); r.hits.push({ c: e.c, i: e.wi, kind: e.kind }); r.score = Math.max(r.score, best + e.tr);
+  }
+  if ([...nq].length >= 2) {
+    for (const g of glossEntries) if (g.k.includes(nq)) { const r = slot(g.mi); r.gl.push(g.c); r.score = Math.max(r.score, 10); }
+  }
+  return [...per.values()].sort((a, b) => b.score - a.score || a.mi - b.mi);
+}
+const jumpCount = (mi, w) => { const s = exactMap.get(norm(w.word)); return s ? s.size - (s.has(mi) ? 1 : 0) : 0; };
+
+// ---- 描画の部品 ----
+function pick(obj) { // 規則は1つ: 選択言語 → 足場（en）→ 無し。足場を使ったら fb: true（呼び出し側が .fb の印を付ける）
+  if (!obj) return null;
+  if (obj[uiLang] != null) return { t: obj[uiLang], fb: false, lang: uiLang };
+  if (obj[FALLBACK_LANG] != null) return { t: obj[FALLBACK_LANG], fb: true, lang: FALLBACK_LANG };
+  return null;
+}
+const fb = (key, lang) => `<span class="fb">${esc(t(key, { lang: langName(lang) }))}</span>`;
+const unvStamp = () => `<span class="unv stamp" title="${esc(t('unverifiedTitle'))}">${esc(t('unverified'))}</span>`;
+const BAR = { same: 100, near: 66, related: 34 };
+const barHtml = (tier) => `<span class="sim"><span class="meter" title="${esc(t(tier))}"><i class="b-${tier === 'related' ? 'far' : tier}" style="width:${BAR[tier] || 34}%"></i></span></span>`;
+// 「なし」の記号の規則（docs/site-architecture.md「表示規約」）。空白＝その言語にそもそもその概念が無い／「—」＝概念はあるが値が無い・当てはまらない。「?」は出さない。
+// 直書きせず、ここ（HAS と noneMark）だけで決める。HAS.gender はデータの langs[].g と一致する（smoke_site.mjs で照合）
+const HAS = {
+  gender: new Set(['fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi']),
+  article: new Set(['fr', 'de', 'es', 'it', 'pt', 'ar']),
+  plural: new Set(['en', 'fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi']),
+};
+const NONE = { gender: ['gender', 'noneGender'], pgender: ['gender', 'nonePgender'], article: ['article', 'noneArticle'], plural: ['plural', 'nonePlural'] };
+function noneMark(lang, kind) {
+  const [concept, key] = NONE[kind];
+  if (!HAS[concept].has(lang)) return '';
+  const why = esc(t(key));
+  return `<span class="nm${kind === 'gender' || kind === 'pgender' ? ' badge g-x' : ''}" role="img" tabindex="0" title="${why}" aria-label="${why}" data-tip="${why}">—</span>`;
+}
+const badge = (g) => `<span class="badge g-${g}">${g}</span>`;
+const genderMark = (c, g, kind = 'gender') => (!HAS.gender.has(c) ? '' : g === '—' ? noneMark(c, kind) : badge(g));
+const PL_ART_GENDER = { es: { los: 'm', las: 'f' }, it: { i: 'm', gli: 'm', le: 'f' }, pt: { os: 'm', as: 'f' } };
+function pluralGender(c, w) {
+  if (c === 'de' || c === 'ru') return '—'; // 複数形に性の区別が無い
+  const byArt = PL_ART_GENDER[c] && w.pluralArticle && PL_ART_GENDER[c][w.pluralArticle.toLowerCase()];
+  return byArt || w.gender;
+}
+
+function cellHtml(mi, w, c, hit, plhit) {
+  const say = withArt(w.article, w.word);
+  const cpy = say + (HAS.gender.has(c) && w.gender && w.gender !== '—' ? ` (${w.gender})` : '');
+  let pl = '';
+  if (w.plural) {
+    const pgm = genderMark(c, pluralGender(c, w), 'pgender'), pg = pgm ? ' ' + pgm : '';
+    const pa = w.pluralArticle ? esc(w.pluralArticle) + (needsSpace(w.pluralArticle) ? ' ' : '') : noneMark(c, 'article') ? noneMark(c, 'article') + ' ' : '';
+    pl = `<span class="pl${plhit ? ' hit' : ''}" dir="ltr">${esc(t('plural'))} ${c === 'ar' ? '<bdi dir="rtl">' : ''}${pa}<b>${esc(w.plural)}</b>${c === 'ar' ? '</bdi>' : ''}${pg}</span>`;
+  }
+  else if (noneMark(c, 'plural')) pl = `<span class="pl">${esc(t('plural'))} ${noneMark(c, 'plural')}</span>`;
+  const n = jumpCount(mi, w);
+  const wordHtml = n
+    ? `<span class="word link" lang="${c}" role="link" tabindex="0" data-w="${esc(w.word)}" title="${esc(t('jumpTitle', { n }))}">${esc(w.word)}</span><span class="jump" aria-hidden="true">+${n}</span>`
+    : `<span class="word" lang="${c}">${esc(w.word)}</span>`;
+  const art = w.article ? `<span class="art">${esc(w.article)}${needsSpace(w.article) ? ' ' : ''}</span>` : noneMark(c, 'article');
+  return `<span class="cell">
+   <span class="c-word${hit ? ' hit' : ''}" dir="${c === 'ar' ? 'rtl' : 'ltr'}">${art}${wordHtml}</span>
+   <span class="c-badge">${genderMark(c, w.gender)}</span><span class="c-pl">${pl}</span>
+   <span class="c-tools">${spkBtn(say, c)}<button type="button" class="tool cp" data-copy="${esc(cpy)}" title="${esc(t('copy') + ': ' + cpy)}" aria-label="${esc(t('copy'))}">${ICON_CP}</button></span>
+   <span class="c-bar">${barHtml(w.tier)}</span>
+   <span class="c-num"><span class="band b-${w.tier === 'related' ? 'far' : w.tier}">${esc(t(w.tier))}</span></span>
+   <span class="c-unv">${w.checked ? '' : unvStamp()}</span></span>`;
+}
+function rowHtml(m, mi, c, hits) {
+  const ws = m.words[c] || [];
+  let inner;
+  if (!ws.length) inner = `<span class="none">${esc(t('noWord'))}</span>`;
+  else {
+    inner = ws.map((w, i) => {
+      const hw = hits.some((h) => h.c === c && h.i === i && h.kind === 'word');
+      const hp = hits.some((h) => h.c === c && h.i === i && h.kind === 'plural');
+      return { w, i, hw, hp, r: (hw ? 10 : 0) + (TIER_RANK[w.tier] || 0) };
+    }).sort((a, b) => b.r - a.r || a.i - b.i).map((x) => cellHtml(mi, x.w, c, x.hw, x.hp)).join('');
+  }
+  return `<div class="row" data-lang="${c}"><div class="lang"><b class="lc">${c}</b><span class="ln">${esc(langName(c))}</span></div><div class="cells">${inner}</div></div>`;
+}
+function titleHtml(m) {
+  const same = (c) => (m.words[c] || []).filter((w) => w.tier === 'same').map((w) => esc(w.word)).join(' / ');
+  const dl = dictList(), hl = dl.includes(uiLang) ? uiLang : dl[0];
+  const own = same(hl);
+  if (own) return own;
+  let alt = '', altLang = '';
+  for (const c of dl) { alt = same(c); if (alt) { altLang = c; break; } }
+  return `<span class="scaf">${esc(t('noSame', { lang: langName(hl) }))}</span> ${alt}${alt ? fb('fbWord', altLang) : ''}`;
+}
+function cardHtml(r) {
+  const m = M[r.mi], hits = r.hits || [];
+  const gl = pick(m.gloss), ex = pick(m.example), hy = pick(m.broader);
+  const dp = pick(DOMAIN[m.domain]), dom = dp ? dp.t : m.domain;
+  // 一致の添え書きは「語の行の強調で見えない一致」だけ: 辞書言語に出していない言語の語、定義の文。表示中の語・複数形は行の反転で足りるので出さない
+  const matchedBits = [...new Set(hits.filter((h) => !dictLangs.has(h.c)).map((h) => t('matchedWord', { lang: langName(h.c), w: m.words[h.c][h.i][h.kind === 'plural' ? 'plural' : 'word'] })))];
+  if ((r.gl || []).length) matchedBits.push(t('matchedGlossLine'));
+  const matched = matchedBits.length ? `<div class="matched">${matchedBits.map(esc).join(' ・ ')}</div>` : '';
+  const order = dictList();
+  const n = parseInt(m.id.slice(1), 10) || 0;
+  return `<article class="card v${n % 3}" data-id="${m.id}">
+   <div class="cardhead">${m.art ? `<img class="pic" src="${esc(m.art)}" alt="${esc(gl ? gl.t : '')}" width="72" height="72" onerror="this.remove()">` : ''}<span class="title">${titleHtml(m)}</span>
+    <span class="tag" data-dom="${esc(m.domain)}" lang="${dp ? dp.lang : uiLang}">${esc(dom)}</span>${dp && dp.fb ? '<span class="fb">' + esc(FALLBACK_LANG) + '</span>' : ''}</div>
+   <div class="rows">
+    ${hy ? `<div class="ib"><div class="ilw"><span class="il">${esc(t('kindOf'))}</span></div><div class="ic">${esc(hy.t)}${hy.fb ? ' <span class="fb fb-l">en</span>' : ''}</div></div>` : ''}
+    <div class="ib"><div class="ilw"><span class="il">${esc(t('def'))}</span></div><div class="ic"><div class="gl" lang="${gl ? gl.lang : uiLang}" dir="auto">${gl ? (gl.fb ? fb('fbGloss', gl.lang) : '') + esc(gl.t) : `<span class="none">${esc(t('noDef'))}</span>`}</div></div></div>
+    ${ex ? `<div class="ib"><div class="ilw"><span class="il">${esc(t('exl'))}</span></div><div class="ic ex" lang="${ex.lang}" dir="auto">${ex.fb ? fb('fbExample', ex.lang) : ''}<i>${rich(ex.t)}</i>${spkBtn(stripMark(ex.t), ex.lang)}</div></div>` : ''}
+   ${matched}<div class="rtop"></div>
+   ${order.map((c) => rowHtml(m, r.mi, c, hits)).join('')}</div></article>`;
+}
+
+function renderLegend() {
+  const sw = (marker, txt) => `<div class="sw"><span class="swm">${marker}</span><span>${esc(txt)}</span></div>`;
+  const bar = (tier, key) => sw(barHtml(tier), t(key));
+  $('legend').setAttribute('aria-label', t('lgAbout'));
+  $('legend').innerHTML = `
+    <div class="lb"><span class="il">${esc(t('lgAbout'))}</span><div class="lcnt"><p>${esc(t('lgAbout1'))}</p><p>${esc(t('lgAbout2'))}</p></div></div>
+    <div class="lb"><span class="il">${esc(t('lgTier'))}</span><div class="lcnt">${bar('same', 'same')}${bar('near', 'near')}${bar('related', 'related')}<p>${esc(t('lgTierNote'))}</p></div></div>
+    <div class="lb"><span class="il">${esc(t('lgGender'))}</span><div class="lcnt">
+      ${sw(badge('m'), t('gm'))}${sw(badge('f'), t('gf'))}${sw(badge('n'), t('gn'))}${sw(badge('mf'), t('gmf'))}${sw(noneMark('fr', 'gender'), t('gx'))}</div></div>
+    <div class="lb"><span class="il">${esc(t('lgMarks'))}</span><div class="lcnt">
+      ${sw(unvStamp(), t('lgMarkUnv'))}${sw('<span class="fb">en</span>', t('lgMarkFb'))}${sw('<span class="word link" style="cursor:auto">plaisir</span><span class="jump">+1</span>', t('lgMarkJump'))}</div></div>
+    <div class="lb"><span class="il">${esc(t('lgShortcuts'))}</span><div class="lcnt"><p class="kbd">${esc(t('lgKeys'))}</p></div></div>`;
+}
+
+// ---- ルーティング ----
+function parseHash(h) {
+  const s = (h || '').replace(/^#/, '');
+  let m;
+  if ((m = s.match(/^\/m\/([A-Za-z0-9_-]+)\/?$/))) return { type: 'meaning', id: m[1], q: '' };
+  if ((m = s.match(/^\/q\/(.*)$/))) { let q = m[1]; try { q = decodeURIComponent(q); } catch { /* そのまま */ } return { type: 'search', q, id: '' }; }
+  return { type: 'home', q: '', id: '' };
+}
+const hashFor = (type, v) => type === 'meaning' ? '#/m/' + v : type === 'search' ? '#/q/' + encodeURIComponent(v) : '#/';
+
+function nav(hash, replace) {
+  if (replace) history.replaceState({ d: depth }, '', hash);
+  else { depth++; history.pushState({ d: depth }, '', hash); }
+  applyRoute(!replace);
+}
+function applyRoute(scroll) {
+  route = parseHash(location.hash);
+  shown = route.type === 'search' ? PAGE.search : PAGE.home;
+  if ($('q').value !== route.q) $('q').value = route.q;
+  syncX();
+  render();
+  if (scroll) window.scrollTo({ top: Math.max(0, $('status').getBoundingClientRect().top + scrollY - 16), behavior: 'instant' });
+}
+function render() {
+  const list = $('list'), em = $('empty'), more = $('morewrap');
+  $('back').disabled = depth === 0;
+  if (!D) { $('status').textContent = t('loading'); return; }
+  let rows, total;
+  if (route.type === 'meaning') {
+    const mi = M.findIndex((m) => m.id === route.id);
+    rows = mi >= 0 ? [{ mi, hits: [], gl: [] }] : []; total = rows.length;
+    $('status').textContent = mi >= 0 ? t('statusOne', { id: route.id }) : '';
+    em.textContent = t('notFound');
+    document.title = mi >= 0 ? `${stripMark(titleText(M[mi]))} - ${BRAND}` : BRAND;
+  } else if (route.type === 'search' && route.q.trim()) {
+    const res = search(route.q); total = res.length; rows = res.slice(0, shown);
+    $('status').textContent = t('statusQuery', { q: route.q, n: total });
+    em.textContent = t('empty', { q: route.q });
+    document.title = `${route.q} - ${BRAND}`;
+  } else {
+    total = M.length; rows = M.slice(0, shown).map((_, mi) => ({ mi, hits: [], gl: [] }));
+    $('status').textContent = '';
+    em.textContent = '';
+    document.title = BRAND;
+  }
+  list.innerHTML = rows.map(cardHtml).join('');
+  em.hidden = rows.length > 0;
+  const left = total - rows.length;
+  more.hidden = !(left > 0);
+  if (left > 0) $('more').textContent = t('more', { n: left });
+}
+function titleText(m) {
+  const dl = dictList(), hl = dl.includes(uiLang) ? uiLang : dl[0];
+  const own = (m.words[hl] || []).filter((w) => w.tier === 'same').map((w) => w.word);
+  if (own.length) return own.join(' / ');
+  const o = dl.map((c) => (m.words[c] || []).filter((w) => w.tier === 'same').map((w) => w.word)).find((a) => a.length);
+  return (o || dl.map((c) => (m.words[c] || [])[0]).filter(Boolean).map((w) => w.word).slice(0, 1)).join(' / ') || m.id;
+}
+
+function setUiLang(c, persist) {
+  uiLang = c; t = makeT(c);
+  if (persist) SAFE(() => localStorage.setItem('ng.ui', c));
+  applyStatic(); render();
+}
+
+// ---- 右上の言語切替: 2言語ならセグメント（1タップ）、3言語以上はプルダウン ----
+function buildUiLang() {
+  const box = $('uilang');
+  if (CHOICES.length <= 2) {
+    CHOICES.forEach((c) => {
+      const b = document.createElement('button');
+      b.textContent = LANG_NAMES[c] || c; b.dataset.c = c; b.type = 'button'; b.lang = c;
+      b.className = 'k' + ((c.charCodeAt(0) + c.charCodeAt(1)) % 3);
+      b.onclick = () => setUiLang(c, true);
+      box.appendChild(b);
+    });
+  } else {
+    const sel = document.createElement('select'); sel.id = 'uilangsel';
+    CHOICES.forEach((c) => { const o = document.createElement('option'); o.value = c; o.textContent = LANG_NAMES[c] || c; o.lang = c; sel.appendChild(o); });
+    sel.onchange = () => setUiLang(sel.value, true);
+    box.appendChild(sel);
+  }
+}
+
+// ---- 起動 ----
+function initChrome() {
+  uiLang = detectUiLang(); t = makeT(uiLang);
+  buildUiLang();
+  const r = document.createElement('button'); r.id = 'rnd'; r.type = 'button'; r.className = 'rnd k1'; r.innerHTML = ICON_DICE + '<span class="rl"></span>'; $('q').closest('.search').appendChild(r);
+  r.onclick = () => {
+    if (!M.length) return;
+    const cur = route.type === 'meaning' ? route.id : '';
+    const pool = M.filter((m) => m.id !== cur);
+    const m = pool[Math.floor(Math.random() * pool.length)] || M[0];
+    nav(hashFor('meaning', m.id));
+  };
+  const g = document.createElement('span'); g.className = 'vg'; g.hidden = !TTS;
+  g.innerHTML = '<span class="vgl"></span><button type="button" data-g="f" aria-pressed="true"></button><button type="button" data-g="m" aria-pressed="false"></button>';
+  g.addEventListener('click', (e) => { const b = e.target.closest('button[data-g]'); if (!b) return; vgender = b.dataset.g; g.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.g === vgender)); });
+  document.querySelector('header').appendChild(g);
+  applyStatic();
+  depth = (history.state && history.state.d) || 0;
+}
+
+document.addEventListener('click', (e) => {
+  const nm = e.target.closest('.nm');
+  document.querySelectorAll('.nm.open').forEach((x) => { if (x !== nm) x.classList.remove('open'); });
+  if (nm) nm.classList.toggle('open');
+});
+$('list').addEventListener('click', (e) => {
+  const sp = e.target.closest('.spk');
+  if (sp) { const cell = sp.closest('.cell'); speak(sp.dataset.say, sp.dataset.lang, cell ? cell.querySelector('.c-word') : sp.closest('.ic').querySelector('i')); return; }
+  const cp = e.target.closest('.cp'); if (cp) { copyText(cp, cp.dataset.copy); return; }
+  const w = e.target.closest('.word.link'); if (w) nav(hashFor('search', w.dataset.w));
+});
+$('list').addEventListener('keydown', (e) => { if (e.key === 'Enter') { const w = e.target.closest('.word.link'); if (w) nav(hashFor('search', w.dataset.w)); } });
+$('more').onclick = () => { shown += PAGE.search; render(); };
+$('back').onclick = () => { if (depth > 0) history.back(); };
+$('brand').onclick = () => nav('#/');
+$('brand').addEventListener('keydown', (e) => { if (e.key === 'Enter') nav('#/'); });
+function syncX() { $('qx').hidden = !$('q').value; }
+$('qx').addEventListener('mousedown', (e) => e.preventDefault());
+$('qx').onclick = () => { $('q').value = ''; $('q').dispatchEvent(new Event('input')); $('q').focus(); };
+$('q').addEventListener('input', (e) => {
+  const v = e.target.value; syncX();
+  history.replaceState({ d: depth }, '', v.trim() ? hashFor('search', v) : '#/');
+  route = parseHash(location.hash); shown = route.type === 'search' ? PAGE.search : PAGE.home; render();
+});
+window.addEventListener('popstate', (e) => { depth = (e.state && e.state.d) || 0; applyRoute(false); });
+document.addEventListener('keydown', (e) => {
+  const tg = e.target, typing = tg && (tg.tagName === 'INPUT' || tg.tagName === 'TEXTAREA' || tg.isContentEditable);
+  if (e.key === '/' && !typing && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); $('q').focus(); }
+  else if (e.key === 'Escape') { if (route.type === 'search') nav('#/', true); else if (route.type === 'meaning') nav('#/', true); }
+});
+
+// ヘッダーの統計の札（数は meanings.json から実行時に数える。読み込み前は「…」で幅を固定してある）
+const fmt = (n) => n.toLocaleString(BCP47[uiLang] || uiLang);
+function renderStats() {
+  const v = D ? { m: M.length, w: M.reduce((a, m) => a + Object.values(m.words).reduce((b, ws) => b + ws.length, 0), 0), l: LC.filter((c) => M.some((m) => (m.words[c] || []).length)).length } : null;
+  for (const [id, key, k] of [['st-m', 'statM', 'm'], ['st-w', 'statW', 'w'], ['st-l', 'statL', 'l']]) { const e = $(id); if (e) e.textContent = t(key, { n: v ? fmt(v[k]) : '…' }); }
+}
+// 訪問カウンター（任意表示: 失敗・オフライン・異常値では何も出さない。累計は旧サイトの id を引き継ぐ。参照: omaha-iwaku の counter.js）
+let visitCount = null;
+function renderVisits() { const e = $('visit-counter'); if (!e || visitCount === null) return; e.textContent = t('visits', { n: fmt(visitCount) }); e.hidden = false; }
+// 本番のホストで開かれたときだけ数える（increment）。workers.dev・localhost・プレビューは読むだけ（get）
+const COUNT_HOST = 'noun-gender.llll-ll.com';
+// 完全一致。本番に別名（www 等）を足しても、その名前では数えない（get だけ）。足すときはここを直す。
+async function loadVisits() {
+  try {
+    const action = location.hostname === COUNT_HOST ? 'increment' : 'get';
+    const r = await fetch(`https://api.nostalgic.llll-ll.com/visit?action=${action}&id=noun-gender-639f7fa2&format=text`, { cache: 'no-store' });
+    if (!r.ok) return;
+    const s = (await r.text()).trim();
+    if (!/^\d+$/.test(s)) return;
+    visitCount = Number(s); renderVisits();
+  } catch { /* カウンターなし */ }
+}
+
+async function boot() {
+  initChrome();
+  render();
+  try {
+    const v = (document.querySelector('meta[name=ng-data]') || {}).content || '';
+    const res = await fetch('meanings.json' + (v && v !== '__DATA_VERSION__' ? '?v=' + encodeURIComponent(v) : ''));
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    D = await res.json();
+  } catch (err) {
+    $('status').textContent = t('loadError'); return;
+  }
+  M = D.meanings; LC = D.langs.map((l) => l.c);
+  loadDictLangs(); buildDictBar();
+  byId = new Map(M.map((m, i) => [m.id, i]));
+  buildIndex();
+  applyRoute(false); renderStats(); loadVisits();
+  window.__ng = { ready: true, count: M.length };
+}
+boot();

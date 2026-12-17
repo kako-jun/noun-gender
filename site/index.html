@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noun Gender</title>
+<meta name="description" content="Noun Gender - a dictionary of noun gender, organized by meaning.">
+<meta property="og:title" content="Noun Gender">
+<meta property="og:description" content="A dictionary of noun gender, organized by meaning.">
+<meta name="ng-data" content="__DATA_VERSION__">
+<meta name="theme-color" content="#e6d9b4">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png">
+<link rel="icon" type="image/png" sizes="48x48" href="assets/favicon-48.png">
+<link rel="shortcut icon" href="favicon.ico">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<filter id="ink-rough" x="-8%" y="-8%" width="116%" height="116%"><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" xChannelSelector="R" yChannelSelector="G"/></filter>
+<!-- 手描きのペンの矢印（右向き）。軸は始端が太く先へ細る塗り、矢じりは角を丸めた塗りの三角。向き違いは transform（.arr.l） -->
+<symbol id="i-arrow" viewBox="0 0 24 24"><path fill="currentColor" stroke="currentColor" stroke-width=".9" stroke-linejoin="round" d="M2.4 10.4Q1.1 12 2.4 13.6L14 12.9V11.1ZM22 12 13.4 6.2Q12.1 5.6 12.2 7.1L13 12 12.2 16.9Q12.1 18.4 13.4 17.8Z"/></symbol>
+</defs></svg>
+<header><div class="uilang" id="uilang" role="group"></div><h1 id="brand" role="link" tabindex="0">Noun Gender</h1><p id="intro"></p><div class="stats" id="stats"><span class="tag stat main" id="st-m"></span><span class="tag stat" id="st-w"></span><span class="tag stat" id="st-l"></span></div></header>
+<div class="bar">
+  <div class="search"><button id="back" class="k2" type="button" disabled><svg class="arr l" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#i-arrow"/></svg><span id="backlbl"></span></button><span class="qw"><input id="q" type="search" autocomplete="off" spellcheck="false"><button id="qx" class="qx" type="button" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path class="s" d="M6 6.2 18 17.8"/><path class="s" d="M17.8 6 6.3 18"/></svg></button></span></div>
+  <div class="dictbar" id="dictbar"><span id="dictlbl"></span><span id="dictchips" class="dictchips"></span><button type="button" id="dictall" class="chip all"></button></div>
+</div>
+<main>
+  <div class="status" id="status" role="status"></div>
+  <div id="list"></div>
+  <div class="morewrap" id="morewrap" hidden><button id="more" type="button" class="k1"></button></div>
+  <div class="empty" id="empty" hidden></div>
+  <section class="legend" id="legend"></section>
+</main>
+<footer class="site-foot"><span id="visit-counter" hidden></span><span class="build-version">__BUILD__</span></footer>
+<noscript><p style="text-align:center">Noun Gender needs JavaScript.</p></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

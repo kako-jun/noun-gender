@@ -1,0 +1,60 @@
+# 新サイト（静的・意味中心）の検査。データの検査・pytest・dist のビルド・実ブラウザのスモークテスト。
+# 旧アプリ用の app.yml・data.yml は、旧コードを削除するとき（docs/site-architecture.md「切替の手順」）に一緒に削除する。
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  site:
+    name: データの検査・ビルド・スモークテスト
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          version: "0.11.32"
+          python-version: "3.13"
+          enable-cache: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .node-version
+          package-manager-cache: false
+
+      - name: 意味データの検査
+        run: uv run --with jsonschema==4.26.0 python3 scripts/validate_meanings.py
+
+      - name: pytest
+        run: uv run --with jsonschema==4.26.0 --with pytest python3 -m pytest scripts/tests -q
+
+      - name: dist のビルド
+        run: uv run --with jsonschema==4.26.0 python3 scripts/build_site.py
+
+      # playwright は検査用（リポの依存には入れない）。ブラウザは chromium を入れる
+      - name: playwright の用意
+        run: |
+          mkdir -p "$RUNNER_TEMP/pw" && cd "$RUNNER_TEMP/pw"
+          npm init -y >/dev/null && npm i playwright@1.49.1
+          npx playwright install --with-deps chromium
+
+      - name: スモークテスト（実ブラウザ）
+        env:
+          PW_FROM: ${{ runner.temp }}/pw
+        run: node scripts/smoke_site.mjs

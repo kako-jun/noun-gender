@@ -5,7 +5,30 @@
 
 A web app for learning grammatical gender in languages like French, German, Spanish, and more. Search 4,600+ words across 8 languages with their translations and genders.
 
-## Features
+## About this site (このサイトについて)
+
+The new Noun Gender is a **meaning-centred dictionary**: one *meaning* (e.g. "bank, the financial institution") holds the word, article, gender and plural for each of 11 languages (ja en zh fr de es it pt ru ar hi). Search from a word in any language, then see every language's word side by side. Design and progress: [Issue #8](https://github.com/kako-jun/noun-gender/issues/8). The site currently holds 101 meanings (1,349 words, 101 illustrations).
+
+- **Static site** — plain HTML/CSS/JS in `site/`, no framework, no database, no API. The build (`scripts/build_site.py`) validates `data/meanings/*.json` and writes `dist/` (with `meanings.json`); the browser fetches that one file and renders everything.
+- **Closeness in three steps** — each word is `same` / `near` / `related` to its meaning, shown by the bar's thickness, length and colour (no numbers). Words whose gender is not yet backed by independent sources carry an "unverified" stamp.
+- **Search** — every language's word, with or without its article or plural, and the definitions. Pressing a word that belongs to several meanings (`+N`) shows the others. `/` focuses the search box, `Esc` clears it.
+- **Shareable URLs** — `#/m/m001` (one meaning), `#/q/bank` (search); Back/Forward work. A *Random* button jumps to a random meaning.
+- **UI language and dictionary languages are separate settings** — the UI language (top-right switch; for now ja and en are published, the other nine are prepared; English is the fallback) is remembered in `ng.ui`; the dictionary languages (which words to show in each card) are independent chips remembered in `ng.dict`.
+- **Read aloud and copy** — Web Speech API for words and examples.
+
+```bash
+uv run --with jsonschema==4.26.0 python3 scripts/build_site.py      # validate data, build dist/
+uv run --with jsonschema==4.26.0 --with pytest python3 -m pytest scripts/tests/test_build_site.py
+PW_FROM=<dir containing node_modules/playwright-core> node scripts/smoke_site.mjs   # real-browser golden path (1280px / 375px)
+PW_FROM=... node scripts/audit_center.mjs                           # pixel check of vertical centring (representative meanings x published languages; add --all-langs for all 11; all 100 take hours)
+npx wrangler deploy --config wrangler.site.jsonc                    # static Workers deploy (workers.dev; no production route yet)
+```
+
+Build, deploy and the data flow: [docs/site-architecture.md](docs/site-architecture.md) (Japanese). The meaning data format: `data/schema/meaning.schema.json`.
+
+> **The sections below describe the old site (Next.js + D1, until the switch-over).** They stay accurate for the production site until it is replaced by the new one.
+
+## Old site: Features
 
 - **Multi-language Search** — Find words in English or any of the 8 supported languages
 - **Gender Quiz** — Test your knowledge with interactive quizzes
@@ -15,7 +38,7 @@ A web app for learning grammatical gender in languages like French, German, Span
 - **Dark/Light Theme** — Solarized color scheme with theme toggle
 - **11 UI Languages** — Interface available in English, Japanese, Chinese, and more
 
-## Supported Languages
+## Old site: Supported Languages
 
 | Language | Gender System |
 |----------|---------------|
@@ -28,7 +51,7 @@ A web app for learning grammatical gender in languages like French, German, Span
 | 🇸🇦 Arabic | Masculine / Feminine |
 | 🇮🇳 Hindi | Masculine / Feminine |
 
-## How to Use
+## Old site: How to Use
 
 ### Search
 
@@ -50,7 +73,7 @@ Select a language and test yourself:
 2. Choose the correct gender
 3. See your score and streak
 
-## Data
+## Old site: Data
 
 The dictionary data lives in `data/words/`: one JSON file per English headword (4,592 files, e.g. `data/words/b/bank.json`). Each word has one or more senses, and translations and genders belong to a sense. The format, the rules and the checks are specified in [docs/data-model.md](docs/data-model.md) (Japanese).
 

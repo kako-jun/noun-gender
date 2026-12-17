@@ -1,0 +1,321 @@
+/* 紙とインクの2色だけ。書体はセリフ体1系統。色味は古い象牙色の本の紙（tools/gen_paper.py で生成） */
+:root{--solid:url(../assets/ink-grain.webp) 3px 5px/173px 173px,url(../assets/ink-grain.webp) 71px 33px/251px 251px,var(--ink);--paper:#e6d9b4;--ink:#231a10;--serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+[hidden]{display:none}
+html{margin:0;background-color:var(--paper);background-image:url("../assets/paper.webp");background-repeat:repeat;background-size:2048px 2048px}
+@supports (background-blend-mode:soft-light){html{background-image:url("../assets/paper-grain.webp"),url("../assets/paper.webp");background-size:512px 512px,2048px 2048px;background-blend-mode:soft-light,normal}}
+body{margin:0;position:relative;overflow-anchor:none;color:var(--ink);font-family:var(--serif);line-height:24px;text-shadow:0 0 .5px rgba(35,26,16,.7)}
+/* インクで刷った質感: 紙色の点を全面に重ねる（読みを損なわない薄さ。クリックは通す） */
+body::after{content:"";position:absolute;inset:0;z-index:5;pointer-events:none;background-image:url("../assets/ink-grain.webp"),url("../assets/ink-mottle.webp");background-size:384px 384px,1511px 1733px}
+/* 見出しの文字: インクの地に紙色の点を重ね、文字の形で切り抜く（本文より強い欠け） */
+h1,.title{color:transparent;-webkit-text-fill-color:transparent;text-shadow:none;background:url(../assets/ink-grain.webp) 13px 7px/211px 211px,url(../assets/ink-grain.webp) 90px 40px/337px 337px,var(--ink);-webkit-background-clip:text;background-clip:text}
+.title .scaf,.title .fb{-webkit-text-fill-color:initial}
+header{padding:14px 16px 10px;border:solid transparent;border-width:0 0 3px;border-image:url(../assets/ink-rule-hl0.webp) 10 0 6 0/0 0 3px 0/0 0 1px 0 repeat;text-align:center}
+h1{cursor:pointer;margin:0;font-size:1.7rem;letter-spacing:.03em;font-weight:700;white-space:nowrap;line-height:36px}
+header p{line-height:22px;margin:4px 0 0;font-size:.85rem;font-style:italic}
+.bar{max-width:1100px;margin:0 auto;padding:14px 16px 0}
+.search{display:flex;gap:8px;align-items:center;padding:8px 10px;border:3px solid transparent;border-image:url(../assets/ink-frame.webp) 6/3px/1px repeat}
+#q{width:100%;box-sizing:border-box;padding-inline-end:40px;min-width:0;font:inherit;font-size:1.1rem;line-height:24px;height:34px;padding-block:var(--qt,0px) var(--qb,0px);padding-inline-start:4px;border:0;outline-offset:2px;background:transparent;color:var(--ink);border-radius:0}
+#q:focus-visible{outline:2px solid var(--ink)}
+#q::-webkit-search-cancel-button{-webkit-appearance:none;appearance:none}
+#q::placeholder{color:var(--ink);opacity:.55}
+/* 空のときは × が無いので右の余白を詰め、狭い画面では文字を小さくして、プレースホルダ（11言語）が欠けないようにする */
+#q:placeholder-shown{padding-inline-end:4px}
+@media (max-width:400px){html:not(:lang(ja)):not(:lang(zh)) #q{font-size:1rem}}
+@media (max-width:340px){html:not(:lang(xx)):not(:lang(yy)) #q{font-size:.8rem}}
+/* ボタン・札・バッジの枠は CSS の実線でなく、omaha の枠から切り出した ink-btn-0..2 を敷く（言語コードから決定的に割り当て） */
+button{font:inherit;color:var(--ink);background:transparent;border:3px solid transparent;border-image:url(../assets/ink-btn-0.webp) 6/3px/0 repeat;border-radius:0;padding:var(--ny,0px) 9px var(--nb,0px);height:32px;box-sizing:border-box;display:inline-grid;place-items:center;line-height:1;cursor:pointer;white-space:nowrap}
+button.k1{border-image-source:url(../assets/ink-btn-1.webp)}button.k2{border-image-source:url(../assets/ink-btn-2.webp)}
+button:hover{filter:drop-shadow(0 0 .5px var(--ink))}
+button:focus-visible{outline:0;filter:drop-shadow(0 0 .6px var(--ink)) drop-shadow(0 0 .6px var(--ink))}
+.arr{filter:url(#ink-rough);display:block}.arr.l{transform:translateY(var(--ay,0px)) scaleX(-1)}
+#back .arr{position:relative;top:-2px}
+#back{--ny:3px;gap:5px;grid-auto-flow:column;padding:var(--ny,0px) 11px var(--nb,0px) 9px}
+button:disabled{opacity:.4;cursor:default;filter:none}
+header{position:relative}
+.uilang{position:absolute;top:10px;inset-inline-end:12px;display:flex;gap:0;align-items:center;font-size:.85rem;line-height:20px}
+.uilang button[data-c]{height:28px;font-size:.8rem;--ny:0px}
+.uilang button+button{margin-inline-start:-3px}
+.uilang select{font:inherit;font-size:.8rem;height:28px;color:var(--ink);background:var(--paper);border:3px solid transparent;border-image:url(../assets/ink-btn-0.webp) 6/3px/0 repeat;border-radius:0;padding:0 6px}
+@media (max-width:560px){header h1{margin-top:30px}}
+.uilang button[aria-pressed="true"]{background:var(--solid);color:var(--paper);text-shadow:none}
+.status{margin:12px 0 4px;line-height:22px;font-size:.9rem;font-style:italic}
+main{max-width:1100px;margin:0 auto;padding:0 16px 40px}
+.card{border:3px solid transparent;border-image:url(../assets/ink-frame.webp) 6/3px/1px repeat;margin:22px 0;padding:0 12px 10px}
+.cardhead{padding:12px 0 8px;margin-bottom:6px;border:solid transparent;border-width:0 0 3px;border-image:url(../assets/ink-rule-hl0.webp) 10 0 6 0/0 0 3px 0/0 0 1px 0 repeat}
+.card.v1 .cardhead{border-image-source:url(../assets/ink-rule-hl1.webp)}
+.card.v2 .cardhead{border-image-source:url(../assets/ink-rule-hl2.webp)}
+.cardhead{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;line-height:28px}
+.pic{width:72px;height:72px;flex:none;align-self:center;mix-blend-mode:multiply;border:0}
+.title{font-size:1.35rem;font-weight:900}
+.title .scaf{font-weight:400;font-size:1rem;font-style:italic}
+/* カード上部の情報: 語の表と同じ「ラベル列＋内容列」。内容列の左端は語の列の左端にそろえる */
+.ib{display:grid;grid-template-columns:1fr;gap:1px;align-items:start;margin-bottom:10px}
+.rtop{grid-column:1/-1;margin-top:4px;border:solid transparent;border-width:3px 0 0;border-image:url(../assets/ink-rule-ll1.webp) 6 0/3px 0 0 0/0 repeat}
+.card.v1 .rtop{border-image-source:url(../assets/ink-rule-ll2.webp)}.card.v2 .rtop{border-image-source:url(../assets/ink-rule-ll0.webp)}
+.il{position:relative;top:var(--ily,1px);display:flex;align-items:center;height:23px;font-size:.72rem;letter-spacing:.12em;line-height:1}
+.ic{font-size:.95rem;line-height:24px;text-align:start}
+.ic.ex i b{font-weight:900;font-style:normal}
+.fb{--ny:3px;font-size:.72rem;color:var(--paper);background:var(--solid);display:inline-grid;place-items:center;box-sizing:border-box;height:20px;line-height:1;padding:var(--ny,0px) 6px var(--nb,0px);margin-right:6px;white-space:nowrap;text-shadow:none}
+.rows{display:grid;gap:0;margin-top:8px}
+.lang{font-size:.78rem}
+.lang b{font-variant:small-caps}
+.lang .lc{position:relative;top:-2px}
+/* 小さい字と大きい字の見た目の中心をそろえる微調整（4 倍の拡大画像で字面の上端・下端から実測） */
+.word{font-size:1.1rem;font-weight:700}
+.word.link{cursor:pointer;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px}
+.word.link:hover,.word.link:focus-visible{text-decoration-style:solid}
+#back{margin-left:0;white-space:nowrap}
+/* 性は字形と罫（m=塗りの四角 / f=丸枠 / n=二重枠 / —=枠なし）に、旧サイトの色（m 青→シアン / f マゼンタ→赤 / n 緑→黄 / mf・性なし=無彩色）を足す。色だけに頼らない。
+   紙 #e6d9b4 の上で文字・札とも 4.5:1 以上（WCAG AA）になるよう、旧の色（#268bd2 #2aa198 #d33682 #dc322f #859900 #b58900 #839496 #657b83 は 2.2〜3.3:1）を同じ色相のまま暗くした。 */
+.g-m{--gc:linear-gradient(135deg,#1a6193,#19605b);--gt:#1a6193}
+.g-f{--gc:linear-gradient(135deg,#a82b68,#b02825);--gt:#a82b68}
+.g-n{--gc:linear-gradient(135deg,#4f5b00,#6c5200);--gt:#4f5b00}
+.g-mf{--gc:#4e585a;--gt:#4e585a}
+.g-x{--gt:var(--ink)}
+.badge{display:inline-grid;place-items:center;box-sizing:border-box;min-width:22px;height:22px;padding:var(--ny,0px) 5px var(--nb,0px);font-size:.7rem;font-weight:700;line-height:1;text-shadow:none;white-space:nowrap}
+.g-m{color:var(--paper);background:url(../assets/ink-grain.webp) 3px 5px/173px 173px,url(../assets/ink-grain.webp) 71px 33px/251px 251px,var(--gc);padding-bottom:1px}
+.g-f{font-style:italic;padding:var(--ny,0px) 0 var(--nb,0px);background:url(../assets/ink-grain.webp) 11px 9px/384px 384px,radial-gradient(farthest-side,transparent calc(100% - 1.3px),var(--gt) calc(100% - 1.3px));color:var(--gt)}
+.g-x{color:var(--gt)}
+/* n・mf の罫は墨のラスタ画像なので、同じ画像を型抜き（mask）にして色を敷く。mask 非対応なら従来の墨の罫のまま（文字だけ色） */
+.g-n,.g-mf{position:relative;color:var(--gt)}
+@supports (-webkit-mask-box-image:url(x.webp)){.g-n,.g-mf{border-image:none}.g-n::before,.g-mf::before{content:'';position:absolute;inset:-2px;background:var(--gc);-webkit-mask-box-image:url(../assets/ink-btn-1.webp) 6/2px/0 repeat;pointer-events:none}}
+/* 近さはインクの太さと数: 同じ意味=太い棒 / 近い意味=中 / ゆるく関連=細い罫 */
+.meter{display:inline-block;width:56px;height:9px;border:solid transparent;border-width:0 1px;border-image:url(../assets/ink-side.webp) 0 6/0 1px/0 repeat;position:relative}
+/* 近さは特色インクの色刷り（黒の目盛り罫の中に、色版を multiply で重ねる）。
+   藍=同じ意味 / 朱赤=近い意味 / 緑青=ゆるく関連。色版は 1.5px・1px ずらして刷る（版ズレ）。
+   ベタ内は紙色の網点・ink-grain・ink-mottle で欠けとムラを出す */
+:root{--sp-same:#2b4b7e;--sp-near:#b9452c;--sp-far:#3f8573}
+.meter i{display:block;position:absolute;left:0;top:50%;transform:translate(1.5px,calc(-50% + 1px));mix-blend-mode:multiply;background-color:var(--sp);
+ background-image:radial-gradient(circle,transparent 0 .9px,rgba(230,217,180,.55) 1.2px) 0 0/2.4px 2.4px,url(../assets/ink-grain.webp) 7px 3px/160px 160px,url(../assets/ink-mottle.webp) 0 0/90px 104px}
+.meter i.b-same{height:7px;--sp:var(--sp-same)}.meter i.b-near{height:3px;--sp:var(--sp-near)}.meter i.b-far{height:2px;--sp:var(--sp-far)}.meter i.b-q{height:9px;background:var(--paper);mix-blend-mode:normal;transform:translateY(-50%)}
+.band{position:relative;top:2px}.band.b-same{font-weight:900}.band.b-far{font-style:italic}
+.notice{border:3px solid transparent;border-image:url(../assets/ink-frame.webp) 6/3px/1px repeat;padding:6px 10px;font-size:.8rem;margin:14px 0 0}
+.none{font-style:italic;font-size:.85rem}
+.matched{grid-column:1/-1;line-height:18px;font-size:.78rem;margin:4px 0 0;font-style:italic}
+.empty{text-align:center;padding:40px 10px;border:3px solid transparent;border-image:url(../assets/ink-frame.webp) 6/3px/1px repeat;margin-top:16px}
+/* 凡例: カード上部と同じ「ラベル列＋内容列」。左端は語の表（カード内側＋15px）にそろえる */
+.legend{margin-top:22px;padding:0 15px;font-size:.82rem;line-height:20px}
+.lb .il{white-space:nowrap;--ily:-1px}
+.lb{display:grid;grid-template-columns:1fr;gap:2px;margin-bottom:12px;padding-top:6px;border:solid transparent;border-width:3px 0 0;border-image:url(../assets/ink-rule-ll2.webp) 6 0/3px 0 0 0/0 repeat}
+.lb:nth-child(2n){border-image-source:url(../assets/ink-rule-ll1.webp)}
+.lcnt p{margin:0 0 2px}
+.sw{display:grid;grid-template-columns:7em 1fr;column-gap:12px;align-items:center;min-height:28px}
+.swm{display:inline-flex;align-items:center;gap:3px}
+.legend .word{font-size:1.05rem}
+.sw>span:last-child{position:relative;top:1px}
+@media (min-width:760px){.lb{grid-template-columns:8.6em 1fr;column-gap:clamp(10px,1.6vw,24px)}.lcnt{padding-inline-start:7px}}
+.row{display:grid;grid-template-columns:1fr;gap:0;padding:6px 0 7px;background:url(../assets/ink-brule1-0.webp) repeat-x left bottom/1451px 3px}
+.row:nth-child(even){background-image:url(../assets/ink-brule1-1.webp);background-position:-411px bottom}
+.card.v1 .row{background-position:-173px bottom}.card.v2 .row{background-position:-701px bottom}
+.row:last-child{background:none}
+.row>.lang{white-space:nowrap;display:flex;align-items:center;min-height:30px;gap:.3em;line-height:20px}
+.cells{display:flex;flex-direction:column;gap:6px;min-width:0}
+.cell{display:grid;grid-template-columns:max-content max-content max-content 1fr;grid-template-areas:"w b b unv" "p p p p" "bar num t t" "note note note note";gap:2px 10px;align-items:center;min-width:0;line-height:1.4}
+.cell>*{display:flex;align-items:center;gap:.3em;min-height:30px;min-width:0}
+.c-tools{grid-area:t;gap:2px}.c-word{grid-area:w;white-space:nowrap}.c-badge{grid-area:b}.c-pl{grid-area:p;white-space:nowrap}.c-bar{grid-area:bar}.c-num{grid-area:num;white-space:nowrap;font-size:.72rem}.c-unv{grid-area:unv;justify-self:end}.c-note{grid-area:note;font-size:.82rem;font-style:italic}
+.c-badge:empty,.c-pl:empty,.c-unv:empty{display:none}
+.c-word.hit{background:var(--solid);color:var(--paper);padding:0 4px;text-shadow:none}
+.c-word.hit .word.link{color:var(--paper)}
+.pl.hit b{background:var(--solid);color:var(--paper);padding:0 3px;text-shadow:none}
+.art{font-style:italic}
+.tool{border:0;border-image:none;padding:0;min-height:0;width:26px;height:26px;display:inline-grid;place-items:center;background:transparent;color:var(--ink);font-size:.78rem;font-weight:700;line-height:1}
+.tool.cp.flash{font-size:.8rem}
+.c-word.playing,.ic.ex i.playing{background:var(--solid);color:var(--paper);text-shadow:none}
+.c-word.playing .word,.c-word.playing .jump{color:var(--paper)}
+.ic.ex{line-height:26px}
+.ic.ex i.playing{padding:2px 4px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.ib:has(.ex) .il{--ily:2px}
+.ic.ex .spk{margin-inline-start:8px;vertical-align:top;position:relative;top:-1px}
+.vgl{position:relative;top:1px}
+.qw{position:relative;flex:1;min-width:0;display:block}
+.qx{position:absolute;inset-inline-end:-6px;top:50%;transform:translateY(-50%);width:44px;height:44px;padding:0;border:0;border-image:none;display:grid;place-items:center;background:transparent}
+.qx[hidden]{display:none}
+.qx .s{filter:url(#ink-rough)}
+.qw{flex:1 1 0}
+.rnd{grid-auto-flow:column;gap:5px;flex:none}
+/* スマホ幅（〜759px）: 検索入力は1行目に全幅、戻る（左）とランダム（右）は下の行。rtl は flex が自動で左右反転する */
+@media (max-width:759px){.search{flex-wrap:wrap;row-gap:6px}.qw{order:1;flex:1 1 100%}#back{order:2;height:44px}.rnd{order:3;margin-inline-start:auto;height:44px}}
+.rnd .dice{position:relative;top:-1px}
+header .vg{position:absolute;top:10px;inset-inline-start:12px;display:flex;align-items:center;gap:6px;font-size:.78rem;line-height:20px}
+.vg button+button{margin-inline-start:-3px}
+.vg button[data-g=f]{--ny:0px}
+.vg button[data-g=m]{--ny:4px}
+.vg button{--ny:1px;height:28px;padding:var(--ny,0px) 7px var(--nb,0px)}
+.vg button[aria-pressed="true"]{background:var(--solid);color:var(--paper);text-shadow:none}
+.vg[hidden],.tool[hidden]{display:none}
+.jump{font-size:.66rem;font-weight:400;letter-spacing:.04em;align-self:flex-start;margin-top:.2em}
+.pl b{position:relative;top:-1px}
+.pl{font-size:.82rem;display:inline-flex;align-items:center;gap:.3em}
+.ilw{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+/* 同じ部品: 性バッジ n・分野タグ・未検証の判子は、文字の大きさ・枠の太さ・かすれを共通にする */
+/* 分野タグは和文・中文の字面が上に寄るので 2px 下げる */
+.tag:lang(ja),.tag:lang(zh){--ny:4px}
+.tag,.g-n,.g-mf,.stamp{display:inline-grid;place-items:center;box-sizing:border-box;font-size:.72rem;font-weight:700;line-height:1;height:22px;padding:var(--ny,0px) 5px var(--nb,0px);white-space:nowrap;border:2px solid transparent;border-image:url(../assets/ink-btn-1.webp) 6/2px/0 repeat;text-shadow:none}
+.fb-l{--ny:0px;position:relative;top:-3px}
+.title .fb{position:relative;top:-3px}
+.stamp{--ny:4px;font-weight:400;letter-spacing:.06em;color:transparent;-webkit-text-fill-color:transparent;background:url(../assets/ink-grain.webp) 9px 5px/240px 240px,var(--ink);-webkit-background-clip:text;background-clip:text;border-image-source:url(../assets/ink-btn-2.webp)}
+.sim{display:inline-flex;align-items:center;font-size:.72rem;line-height:1}
+/* 幅 1040px 以上（語の表が収まる最小幅。760〜1039px は下のスマホ幅の配置。凡例と検索欄は 760px で切替）: 1 語＝1 行の列そろえ。列幅はカード内の全言語・全語で共通（subgrid） */
+/* 字種ごとの字面の高さの差（CJK・デーヴァナーガリーは字面が語の箱の上に寄る）を整数 px で補正 */
+.row[data-lang=ja] .word,.row[data-lang=zh] .word{position:relative;top:3px}
+.row[data-lang=hi] .word{position:relative;top:3px}
+@media (min-width:1040px){
+}
+@media (min-width:1040px) and (max-width:1199px){
+ .pl{position:relative;top:2px}.pl .badge{position:relative;top:-2px}.pl b{top:-1px}
+}
+@media (min-width:1040px){
+ .ib{grid-column:1/-1;grid-template-columns:subgrid;gap:0}
+ .ilw{grid-column:1}
+ .ic{grid-column:2/-1;margin-left:-8px;padding-left:15px}
+ .rows{grid-template-columns:6em max-content max-content max-content max-content minmax(8px,1fr) 84px max-content max-content;column-gap:clamp(10px,1.6vw,24px)}
+ .c-bar .meter,.legend .meter{width:84px}.c-bar{padding:0}.c-num{margin-left:-8px}.c-pl{margin-left:clamp(0px,1.2vw,16px)}.c-unv{justify-content:flex-end;min-width:4.6em}
+ .cell>*{min-height:42px}.row>.lang{min-height:42px}
+ .word{font-size:clamp(1.45rem,2vw,1.55rem);line-height:30px}.art{font-size:clamp(.95rem,1.4vw,1.05rem)}
+ .pl{font-size:clamp(.95rem,1.4vw,1.1rem)}.pl b{font-weight:700}
+ .badge{font-size:.8rem}
+ .c-num{font-size:.8rem}
+ .row{grid-column:1/-1;grid-template-columns:subgrid;align-items:start}
+ .cells{grid-column:2/-1;display:grid;grid-template-columns:subgrid;gap:6px clamp(10px,1.6vw,24px);padding-left:12px;margin-left:-8px;border:solid transparent;border-width:0 0 0 3px;border-image:url(../assets/ink-side.webp) 0 6/0 0 0 3px/0 1px repeat}
+ .cell{grid-column:1/-1;grid-template-columns:subgrid;grid-template-areas:"w b p t . bar num unv" "note note note note note note note note";gap:2px clamp(10px,1.6vw,24px);align-items:center}
+ .c-badge:empty,.c-pl:empty,.c-unv:empty{display:flex}
+ .cells > .none{grid-column:1/-1}
+}
+/* スマホ・タブレット幅（〜1039px）: 語・性・判子・複数形は左のまま、近さのバー・数値・ボタンは右端にそろえる（rtl では自動で左端）。語の列は max-content 以上（長い語は折り返さない）。ブロック先頭のインデント（.ic）も同じ幅で */
+@media (max-width:1039px){.c-word .art{position:relative;top:2px}.cell{grid-template-columns:minmax(max-content,1fr) max-content max-content max-content;grid-template-areas:"w b b unv" "p p p p" "bar num t t" "note note note note"}.c-bar,.c-tools{justify-self:end}.c-tools{justify-content:flex-end}.ic{padding-inline-start:1.3em}.c-badge,.c-unv{position:relative;top:3px}.g-m{padding:1px 5px 0}}
+@media (max-width:520px){h1{font-size:1.3rem}.title{font-size:1.15rem}}
+
+/* ---- 本実装で足した部品 ---- */
+.morewrap{text-align:center;margin:18px 0 8px}
+.morewrap button{width:100%;height:48px;font-size:1.05rem;font-weight:700}
+.status{min-height:22px}
+.legend .kbd{font-style:italic}
+/* ---- アラビア語（dir=rtl）: 物理方向で書いた箇所を鏡像にする ---- */
+[dir=rtl] .arr.l{transform:translateY(var(--ay,0px))}
+[dir=rtl] #back{padding:var(--ny,0px) 9px var(--nb,0px) 11px}
+[dir=rtl] .jump{letter-spacing:0}
+@media (min-width:1040px){
+ [dir=rtl] .ic{margin-left:0;margin-right:-8px;padding-left:0;padding-right:15px}
+ [dir=rtl] .cells{padding-left:0;padding-right:12px;margin-left:0;margin-right:-8px;border-width:0 3px 0 0;border-image-width:0 3px 0 0;border-image-slice:0 6}
+ [dir=rtl] .c-num{margin-left:0;margin-right:-8px}
+ [dir=rtl] .c-pl{margin-left:0;margin-right:clamp(0px,1.2vw,16px)}
+}
+.c-word[dir=rtl]{justify-content:flex-end}
+[dir=rtl] .c-word[dir=rtl]{justify-content:flex-start}
+[dir=rtl] .c-word[dir=ltr]{justify-content:flex-end}
+
+/* ---- 字種ごとの縦中心の微調整（試作は日本語の UI だけだったので、他の UI 言語は audit_center.mjs で実測して補正）----
+   --ny は上の余白（中身が下がる）、--nb は下の余白（中身が上がる）。いずれも差の半分だけ動く */
+.row[data-lang=hi] .pl b{top:2px}
+html:is(:lang(ja),:lang(zh)) .rnd{--ny:2px}
+html:lang(ja) .rl{position:relative;top:1px}
+html:lang(ja) #backlbl{--ay:-1px}
+html:lang(zh) .vgl{top:2px}
+/* ラテン・キリル文字の UI（en fr de es it pt ru） */
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)){--qb:4px}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) #back{--ny:0px;--nb:2px}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .vg button[data-g=m]{--ny:0px}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .vgl{top:-1px}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .lang .lc{top:0}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .fb-l{top:-1px}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) #back .arr{top:0}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .ib:has(.ex) .il{--ily:1px}
+@media (max-width:1039px){html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .band{top:0}}
+/* アラビア語の UI */
+html:lang(ar){--qb:3px}
+html:is(:lang(en),:lang(fr),:lang(de)){--qb:2px}
+html:lang(pt) #back{--ny:0px;--nb:2px}
+html:is(:lang(en),:lang(fr),:lang(de)) #back{--nb:1px}
+html:lang(ar) .vgl{top:-2px}
+html:lang(ar) .ib:has(.ex) .il{--ily:1px}
+html:lang(ar) #back{--ny:0px;--nb:4px}
+html:lang(ar) .vg button[data-g=f]{--ny:0px;--nb:3px}
+html:lang(ar) .vg button[data-g=m]{--ny:0px;--nb:0px}
+html:lang(ar) .rnd{--nb:3px}
+html:lang(ar) #back .arr{top:1px}
+html:lang(ar) .uilang button[data-c]{position:relative;top:1px}
+html:lang(ar) .tag{--ny:4px}
+html:lang(ar) .lang .lc{top:-1px}
+html:lang(ar) .lang .ln{transform:translateY(-.6px)}
+html:lang(ar) .fb-l{top:-1px}
+/* ヒンディー語の UI */
+html:lang(hi){--qt:3px}
+html:lang(hi) .vg button[data-g=f]{--ny:3px}
+html:lang(hi) .vg button[data-g=m]{--ny:0px;--nb:3px}
+html:lang(hi) .rnd{--ny:4px}
+html:lang(hi) .tag{--ny:2px}
+html:lang(hi) .vgl{top:0}
+html:lang(hi) .lang .ln{transform:translateY(-.5px)}
+/* 戻るボタンの矢印と文字を、検索欄の字面の中心へサブピクセルで寄せる（--ay。transform は丸められない） */
+#backlbl{transform:translateY(var(--ay,0px))}
+html:is(:lang(es),:lang(it),:lang(ru)) #back{--ay:.6px}
+html:lang(pt) #back{--ay:.8px}
+html:lang(pt) #backlbl{--ay:2.2px}
+html:is(:lang(en),:lang(de)) #back{--ay:-.5px}
+@media (max-width:759px){
+ html:lang(fr) #back{--ay:.6px}
+ html:lang(en) #back{--ay:-1px}
+ html:lang(ar){--qb:1px}
+}
+/* 判子「未検証」: 日本語・中国語は ny:4px（上の .stamp）。他の字種は字面の中心がちがうので実測で補正 */
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .stamp{--ny:1px}
+html:lang(pt) #back{--nb:4px}
+html:lang(de) .tag{--ny:1px}
+html:lang(ar) .stamp{--ny:0px;--nb:1px}
+html:lang(ar) .tag{--ny:3px}
+.sw .fb{--ny:1px}
+html:is(:lang(ja),:lang(zh)) #more{--ny:4px}
+html:lang(hi) #more{--ny:5px}
+html:lang(ar) .stamp{--nb:2px}
+html:lang(ar) .lang .ln{transform:translateY(-.45px)}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .legend .kbd{position:relative;top:-1.5px}
+@media (max-width:1039px){html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .sw>span:last-child{top:-1px}}
+/* 100意味の全体検査で出た字形依存のずれの補正（分野札は分野ごとに字形が決まるので data-dom で個別に。凡例の見出しは 2 列の時だけ） */
+html:lang(ar) .tag[data-dom=animal]{--ny:0px;--nb:1px}
+html:lang(ar) .tag[data-dom=time]{--ny:0px;--nb:0px}
+html:lang(hi) .tag[data-dom=nature],html:lang(hi) .tag[data-dom=culture]{--ny:6px}
+html:lang(ar) .row:is([data-lang=fr],[data-lang=zh]) .lang .ln{transform:translateY(-1.6px)}
+@media (min-width:760px){
+ html:lang(ar) .lb:first-child .il{--ily:.2px}
+ html:lang(ar) .lb:last-child .il{--ily:1.3px}
+ html:lang(hi) .lb:last-child .il{--ily:.3px}
+}
+
+.dictbar{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:10px;font-size:.8rem;line-height:20px}
+.dictchips{display:contents}
+.chip{height:28px;font-size:.78rem;--ny:0px}
+.chip[aria-pressed="true"]{font-weight:700}
+.chip[aria-pressed="false"]{opacity:.42}
+.chip.all[aria-pressed]{opacity:1;font-weight:400}
+.chip.all{margin-inline-start:2px}
+/* 縦中心の微調整（audit_center の実測） */
+.uilang button[lang=en]{--nb:3px}
+html:lang(en) .chip.all{--nb:3px}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .chip[data-w=hi]{--ny:2px}
+html:lang(en) #more{--nb:2px}
+html:lang(en) .rnd{--nb:2px}
+html:lang(en) .rnd .dice{top:1px}
+@media (max-width:520px){html:lang(en) #back .arr{top:1px}html:lang(ja) .rl{top:0}html:lang(ja) .rnd .dice{top:-2px}}
+
+/* ヘッダーの統計の札（意味が主役）。読み込み前も同じ幅（min-width）で画面が動かない */
+.stats{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:10px}
+.stat{min-width:5.5em;font-weight:400}
+.stat.main{font-weight:700;border-image-source:url(../assets/ink-btn-2.webp)}
+/* 最下行: 左=訪問カウンター（取得できたときだけ表示）、右=ビルド版。カウンターが無くても版は右に固定（margin-inline-start:auto） */
+.site-foot{display:flex;justify-content:space-between;gap:12px;max-width:1100px;margin:0 auto;padding:0 16px 24px;box-sizing:border-box;font-size:11px;line-height:16px;letter-spacing:.04em}
+.site-foot [hidden]{display:none}
+.build-version{margin-inline-start:auto}
+
+/* 見出し語と分野札: .cardhead は align-items:center（箱の中心）。字の見た目の中心は字種で箱の中心からずれる（audit_center の 見出し語と分野札）ので、札を整数 px で寄せる */
+.tag{position:relative}
+html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .tag{top:2px}
+@media (min-width:760px){html:is(:lang(ja),:lang(zh)) .tag{top:-1px}}
+/* 欧文・アラビア文字の長い「同じ意味」の札（独語 gleiche Bedeutung 等）は、320px で近さのバー・札・ボタンが1行に入らないので、札の列を縮めて札だけ折り返す（日中は字単位で折れて崩れるので折り返さない） */
+@media (max-width:1039px){html:not(:lang(ja)):not(:lang(zh)) .cell{grid-template-columns:minmax(max-content,1fr) minmax(0,max-content) max-content max-content}html:not(:lang(ja)):not(:lang(zh)) .c-num{white-space:normal}}
+
+/* 「なし」の記号「—」（ルールは docs/site-architecture.md「表示規約」）。墨の色のまま。タップ・フォーカスで理由を出す */
+.nm{position:relative;cursor:help;font-weight:700}
+.nm:not(.badge){display:inline-block;padding:0 2px}
+.nm.open::after,.nm:focus-visible::after{content:attr(data-tip);position:absolute;z-index:20;inset-inline-start:0;top:100%;width:max-content;max-width:min(18em,70vw);padding:4px 8px;background:var(--paper);border:1px solid var(--ink);font-size:.78rem;font-weight:400;line-height:1.4;white-space:normal;text-align:start;font-style:normal;letter-spacing:0;pointer-events:none}
+.nm:focus-visible{outline:0}
