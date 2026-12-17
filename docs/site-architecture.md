@@ -1,6 +1,6 @@
 # 新サイトの構成（静的・意味中心）
 
-最終更新: 2026-12-17。状態: 切替前（旧サイトが本番）。新サイトには 100意味（m001〜m100・1332語・挿絵100枚）が入り、workers.dev に公開済み。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。旧サイトの構成は [architecture.md](./architecture.md)（切替まで有効）。
+最終更新: 2026-12-17。状態: 切替前（旧サイトが本番）。新サイトには 101意味（m001〜m101・1349語・挿絵101枚）が入り、workers.dev に公開済み。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。旧サイトの構成は [architecture.md](./architecture.md)（切替まで有効）。
 
 ## 方針
 
