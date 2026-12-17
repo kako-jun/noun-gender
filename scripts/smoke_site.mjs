@@ -10,6 +10,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const pw = loadPlaywright();
 const { DICT_LANG_ORDER: ORDER } = await import(path.resolve(here, '..', 'site', 'js', 'i18n.js'));
+const QZ = await import(path.resolve(here, '..', 'site', 'js', 'quiz.js'));
 let base = arg('base', ''), srv = null;
 if (!base) { srv = await startServer(path.resolve(here, '..', 'dist')); base = srv.url; }
 if (!base.endsWith('/')) base += '/';
@@ -31,6 +32,52 @@ try {
   }
   const q = poly ? poly.word : first.word;
   console.log(`data: ${data.meanings.length} meanings; query=${q}; polysemous=${poly ? 'yes' : 'no'}`);
+
+  // ---- クイズの出題プール（全データを走査して検査）と抽出の偏り（画面に依存しない部分。site/js/quiz.js をそのまま読む）----
+  {
+    const NOG = new Set(['ja', 'en', 'zh']);
+    const gendered = data.langs.filter((l) => l.g).map((l) => l.c).sort((a, b) => ORDER.indexOf(a) - ORDER.indexOf(b));
+    const pool = QZ.buildPool(data.meanings, gendered);
+    // 独立に数え直す（buildPool の条件と別の書き方で）
+    let expect = 0, bad = [];
+    for (const m of data.meanings) for (const [c, ws] of Object.entries(m.words)) for (const w of ws) {
+      const elig = !NOG.has(c) && ['m', 'f', 'n'].includes(w.gender) && w.checked === true && w.gender !== 'mf' && w.gender !== '—';
+      if (elig) expect++;
+    }
+    ok(pool.length === expect && pool.length > 100, `クイズ: 出題プールの大きさが独立に数えた対象と一致 (${pool.length}/${expect})`);
+    for (const p of pool) {
+      const w = data.meanings[p.mi].words[p.c][p.wi];
+      if (NOG.has(p.c) || !['m', 'f', 'n'].includes(w.gender) || w.gender === 'mf' || w.gender === '—' || !w.checked || w.gender !== p.g || !(QZ.LANG_GENDERS[p.c] || []).includes(p.g)) bad.push(p.key);
+    }
+    ok(bad.length === 0, `クイズ: プールに ja・en・zh・mf・「—」・未検証・選択肢に無い性の語が混ざらない (${bad.slice(0, 3).join(',')})`);
+    ok(new Set(pool.map((p) => p.key)).size === pool.length, 'クイズ: プールの語の重複なし');
+    ok(JSON.stringify(Object.keys(QZ.LANG_GENDERS)) === JSON.stringify(gendered), `クイズ: 性のある言語の表がデータと一致 (${gendered.join(' ')})`);
+    ok(data.meanings.every((m) => !pool.some((p) => data.meanings[p.mi] === m) || m.gloss.en || m.gloss.ja), 'クイズ: 出題される意味には定義がある');
+    const rec = () => { let x = 12345; return () => { x = (x * 1664525 + 1013904223) % 4294967296; return x / 4294967296; }; };
+    const sim = (langs, n) => {
+      const r = rec(), cnt = { m: 0, f: 0, n: 0 }, recent = [], lim = QZ.recentLimit(pool, langs); let dup = 0;
+      for (let i = 0; i < n; i++) { const it = QZ.pickItem(pool, langs, recent, r); cnt[it.g]++; if (recent.includes(it.key)) dup++; recent.push(it.key); while (recent.length > lim) recent.shift(); }
+      return { m: cnt.m / n, f: cnt.f / n, n: cnt.n / n, dup };
+    };
+    let r1 = sim(gendered, 30000);
+    ok(Math.abs(r1.m - 1 / 3) < 0.02 && Math.abs(r1.f - 1 / 3) < 0.02 && Math.abs(r1.n - 1 / 3) < 0.02, `クイズ: 全言語の出題で性が均等 (m ${r1.m.toFixed(3)} f ${r1.f.toFixed(3)} n ${r1.n.toFixed(3)})`);
+    ok(r1.dup === 0, `クイズ: 直近の語は出ない (重複 ${r1.dup})`);
+    r1 = sim(['fr', 'es', 'it', 'pt', 'ar', 'hi'], 20000);
+    ok(r1.n === 0 && Math.abs(r1.m - 0.5) < 0.02 && Math.abs(r1.f - 0.5) < 0.02, `クイズ: n の無い言語だけなら m/f が半々 (m ${r1.m.toFixed(3)} f ${r1.f.toFixed(3)} n ${r1.n})`);
+    r1 = sim(['de'], 20000);
+    ok(Math.abs(r1.n - 1 / 3) < 0.02, `クイズ: 独語だけでも性が均等 (n ${r1.n.toFixed(3)})`);
+    const dl = new Set(Array.from({ length: 3000 }, () => QZ.pickItem(pool, ['ru'], [], Math.random).c));
+    ok(dl.size === 1 && dl.has('ru'), 'クイズ: 選んだ言語の語だけが出る');
+    ok(JSON.stringify(QZ.normLangs([], gendered)) === JSON.stringify(gendered) && JSON.stringify(QZ.normLangs(['zz'], gendered)) === JSON.stringify(gendered) && JSON.stringify(QZ.normLangs(['hi', 'fr'], gendered)) === JSON.stringify(['fr', 'hi']), 'クイズ: 出題言語は空・不正なら全部、並びは辞書言語順');
+    ok(JSON.stringify(QZ.toggleLang(['fr'], 'fr', gendered)) === '["fr"]' && JSON.stringify(QZ.toggleLang(['fr', 'de'], 'fr', gendered)) === '["de"]' && JSON.stringify(QZ.resetLangs(gendered)) === '["fr"]', 'クイズ: 全部オフは作れない・すべて解除は先頭だけ残す');
+    const mem = (o) => ({ getItem: (k) => (k in o ? o[k] : null), setItem: (k, v) => { o[k] = v; } });
+    const o1 = {}; const s1 = QZ.loadStore(mem(o1), gendered);
+    ok(s1.ok && s1.best === 0 && s1.langs.length === gendered.length && JSON.parse(o1['ng.quiz']).best === 0, 'クイズ: 保存の初期値');
+    s1.best = 7; s1.langs = ['de']; QZ.saveStore(mem(o1), s1); const s2 = QZ.loadStore(mem(o1), gendered);
+    ok(s2.best === 7 && JSON.stringify(s2.langs) === '["de"]', 'クイズ: 自己ベストと出題言語が保存・復元される');
+    const s3 = QZ.loadStore(mem({ 'ng.quiz': '{broken' }), gendered); ok(!s3.ok && s3.langs.length === gendered.length && QZ.saveStore(mem({}), s3) === false, 'クイズ: 壊れた値なら保存を止めて既定で動く');
+    const s4 = QZ.loadStore({ getItem() { throw new Error('denied'); }, setItem() { throw new Error('denied'); } }, gendered); ok(!s4.ok && s4.langs.length === gendered.length, 'クイズ: 保存が使えなくても既定で動く');
+  }
 
   for (const width of [1280, 375]) {
     console.log(`--- width ${width}`);
@@ -211,6 +258,115 @@ try {
       await page.goto(ENTRY + '#/about'); await ready(); await page.click('#back'); await page.waitForTimeout(150);
       ok(new URL(page.url()).hash === '#/' && (await cards()) >= 1, '直アクセスした About の「戻る」→ 一覧');
       await page.goto(ENTRY + '#/'); await ready(); await setUi(page, 'ja');
+    }
+    // クイズ（#/quiz）: 1問ごとに、答えた直後にその場で正誤と正解が出る。10問で終了画面、間違いは復習一覧。キーボード・出題言語・保存
+    {
+      const truth = new Map(); // "言語:語" → 性の集合（データから。画面の正誤の突き合わせ用）
+      for (const m of data.meanings) for (const [c, ws] of Object.entries(m.words)) for (const w of ws) { const k = c + ':' + w.word; if (!truth.has(k)) truth.set(k, new Set()); truth.get(k).add(w.gender); }
+      const qs = () => page.evaluate(() => { const q = document.getElementById('qz-q'); return q ? { word: q.textContent, c: q.lang, chs: [...document.querySelectorAll('.qz-ch')].map((b) => b.dataset.g), res: !!document.querySelector('.qz-res') } : null; });
+      const stat = () => page.evaluate(() => [...document.querySelectorAll('.qz-stats .tag')].map((x) => x.textContent));
+      const lsq = () => page.evaluate(() => JSON.parse(localStorage.getItem('ng.quiz') || 'null'));
+      await page.goto(ENTRY + '#/'); await ready(); await setUi(page, 'ja');
+      ok((await page.evaluate(() => localStorage.getItem('ng.quiz'))) === null, 'クイズ: 開く前は ng.quiz に何も書かない');
+      const qb = await page.locator('#quizbtn').boundingBox(), sb = await page.locator('.search').boundingBox(), rb = await page.locator('#rnd').boundingBox();
+      ok(qb && qb.x >= sb.x && qb.x + qb.width <= sb.x + sb.width + 1 && qb.y >= sb.y && qb.y + qb.height <= sb.y + sb.height + 1 && Math.abs(qb.y - rb.y) < 6 + (width < 760 ? 0 : 0), `クイズ: 入口が検索バーの中（ランダムと同じ段）に収まる (${width}px)`);
+      ok(qb.height >= 40 || width >= 760, 'クイズ: 入口のタップ領域');
+      ok((await page.locator('#quizlink').count()) === 1 && (await page.evaluate(() => { const a = document.getElementById('aboutlink').getBoundingClientRect(), q = document.getElementById('quizlink').getBoundingClientRect(); return Math.abs(a.top - q.top) < 4 && Math.abs(a.left - q.right) < 40; })), 'クイズ: フッター中央の About の隣にもリンクがある');
+      await page.click('#quizbtn'); await page.waitForTimeout(150);
+      let st = await qs();
+      ok(new URL(page.url()).hash === '#/quiz' && st && st.chs.length >= 2 && !st.res && st.word.length > 0, `クイズ: 入口で #/quiz が開き、答える前は結果を出さない (${st && st.word})`);
+      const vis = await page.evaluate(() => ({ lg: getComputedStyle(document.getElementById('legend')).display, dict: getComputedStyle(document.getElementById('dictbar')).display, back: document.getElementById('back').disabled, h2: document.querySelector('#list .quiz h2').textContent, title: document.title, cards: document.querySelectorAll('#list .card').length, n: document.querySelectorAll('.qz-langs [data-qlang]').length, art: !!document.querySelector('.qz-card .art'), def: document.querySelector('.qz-def .gl').textContent.length }));
+      ok(vis.lg === 'none' && vis.dict === 'none' && !vis.back && vis.h2 === '名詞の性当てクイズ' && /クイズ/.test(vis.title) && vis.cards === 1 && vis.n === 8 && vis.def > 3, 'クイズ: 凡例と辞書言語の帯は隠れ、戻るが有効、出題言語のチップ8つ・意味の定義が出る');
+      ok(!(await overflow()), `クイズ: 横はみ出しなし (${width}px)`);
+      ok(!/^\s*$/.test(await page.evaluate(() => document.querySelector('.qz-ask').textContent)) && (await page.locator('.qz-card .art').count()) === 0, 'クイズ: 出題語に冠詞は出ない');
+      const q0 = await lsq(); ok(q0 && q0.best === 0 && q0.langs.length === 8, 'クイズ: ng.quiz の初期値（8言語・自己ベスト 0）');
+      // 10問: 正解・不正解を意図して選ぶ（正しい性はデータから引く）。毎回、答えた直後（待ち時間なし）に結果が出ることを見る
+      const plan = [true, false, true, true, true, false, true, true, true, true]; let streak = 0, best = 0, right = 0; const missed = [];
+      for (let i = 0; i < 10; i++) {
+        st = await qs(); const tr = [...(truth.get(st.c + ':' + st.word) || [])];
+        if (!plan[i] && tr.length > 1) { plan[i] = true; } // 同じ綴りで性が分かれる語は、正解を選ぶ（不正解の判定が曖昧になるため）
+        const g = plan[i] ? tr[0] : st.chs.find((x) => !tr.includes(x));
+        const stBefore = await stat(); ok(stBefore[0].includes(`第 ${i + 1} 問`), `クイズ: 第 ${i + 1} 問の表示`);
+        await page.locator(`.qz-ch[data-g=${g}]`).click();
+        const r = await page.evaluate(() => { const res = document.querySelector('.qz-res'); return res ? { cls: res.className, text: res.textContent, ans: [...res.querySelectorAll('.qz-line')].map((l) => l.textContent), mk: (res.querySelector('.mk') || {}).textContent, badge: !!res.querySelector('.badge'), spk: !!res.querySelector('.spk'), star: !!res.querySelector('.fav'), link: (res.querySelector('a[data-nav]') || {}).getAttribute && res.querySelector('a[data-nav]').getAttribute('href'), live: document.getElementById('qz-live').textContent, focus: document.activeElement.className, right: [...document.querySelectorAll('.qz-ch.right')].map((b) => b.dataset.g), marks: [...document.querySelectorAll('.qz-ch .qz-mk')].filter((m) => { const c = getComputedStyle(m); return c.width === '18px' && (c.maskImage || c.webkitMaskImage || '').includes('svg'); }).length, label: document.querySelector('.qz-next').textContent } : null; });
+        ok(!!r, `クイズ: 第 ${i + 1} 問、答えた直後にその場で結果が出る`);
+        const wantRight = plan[i];
+        ok(r.cls.includes(wantRight ? 'ok' : 'ng') && r.text.includes(wantRight ? '正解' : '不正解'), `クイズ: 正誤の文言（${wantRight ? '正解' : '不正解'}）`);
+        ok(r.right.length === 1 && tr.includes(r.right[0]) && r.marks === (wantRight ? 1 : 2), 'クイズ: 正解の選択肢に印（アイコン）が付く（色だけに頼らない）');
+        ok(r.mk.includes(st.word) && r.badge && r.link.startsWith('#/m/') && r.star && r.live.length > 3 && r.focus.includes('qz-next'), 'クイズ: 冠詞つき語・性・カードのリンク・読み上げ文・次へにフォーカス');
+        if (wantRight) { streak++; right++; best = Math.max(best, streak); } else { streak = 0; missed.push(st.word); ok(r.ans.some((x) => x.includes('あなたの答え')), 'クイズ: 不正解では自分の答えを出す'); }
+        ok(r.label === (i === 9 ? '結果を見る' : '次へ') && /根拠/.test(r.text), 'クイズ: 根拠・次へ（最後は結果を見る）');
+        const sa = await stat(); ok(sa[1] === `連続正解 ${streak}` && sa[2] === `自己ベスト ${best}`, `クイズ: 連続正解・自己ベスト (${sa.join(' / ')})`);
+        await page.click('.qz-next'); await page.waitForTimeout(30);
+      }
+      const ov = await page.evaluate(() => ({ score: document.querySelector('.qz-score').textContent, miss: [...document.querySelectorAll('.qz-miss')].map((li) => ({ w: li.querySelector('.mk').textContent, badge: !!li.querySelector('.badge'), star: !!li.querySelector('.fav'), link: li.querySelector('a[data-nav]').getAttribute('href'), mg: li.querySelector('.qz-mg').textContent.length })), btns: [...document.querySelectorAll('.qz-acts button')].map((b) => b.textContent) }));
+      ok(ov.score === `${right} / 10 問正解` && ov.miss.length === missed.length && ov.btns.join() === 'もう一度,やめる', `クイズ: 10問で終了画面（${ov.score}）、「もう一度」「やめる」`);
+      ok(missed.every((w, i) => ov.miss[i] && ov.miss[i].w.includes(w)) && ov.miss.every((x) => x.badge && x.star && x.link.startsWith('#/m/') && x.mg > 3), 'クイズ: 間違えた語が復習一覧に（冠詞つき語・性・意味・星）');
+      ok(!(await overflow()), `クイズ: 終了画面で横はみ出しなし (${width}px)`);
+      const sv = await lsq(); ok(sv.best === best && sv.langs.length === 8, `クイズ: 自己ベストが ng.quiz に保存される (${sv.best})`);
+      if (ov.miss.length) { // 復習一覧の星で「覚えたい」に入る
+        const mid = ov.miss[0].link.slice(4);
+        await page.locator('.qz-miss .fav').first().click();
+        ok((await page.evaluate(() => JSON.parse(localStorage.getItem('ng.fav') || '[]'))).includes(mid) && (await page.evaluate(() => document.querySelector('#favlist .fn').textContent)) !== '0', 'クイズ: 復習一覧の星で覚えたいに入る');
+        await page.locator('.qz-miss .fav').first().click();
+        await page.locator('.qz-miss a[data-nav]').first().click(); await page.waitForTimeout(100);
+        ok(new URL(page.url()).hash === '#/m/' + mid && (await cards()) === 1, 'クイズ: 復習一覧のリンクでその意味のカードへ');
+        await page.click('#back'); await page.waitForTimeout(100);
+        ok(new URL(page.url()).hash === '#/quiz' && (await page.locator('.qz-score').count()) === 1, 'クイズ: カードから戻ると終了画面がそのまま残る');
+      }
+      await page.click('[data-qagain]'); await page.waitForTimeout(80);
+      st = await qs(); const sa2 = await stat(); ok(st && !st.res && sa2[0].includes('第 1 問') && sa2[1] === `連続正解 ${streak}`, 'クイズ:「もう一度」で第1問から（連続正解は引き継ぐ）');
+      await page.goto(ENTRY + '#/quiz'); await ready();
+      await page.evaluate(() => localStorage.setItem('ng.quiz', JSON.stringify({ langs: ['fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi'], best: 3 })));
+      await page.reload(); await ready();
+      ok((await stat())[2] === '自己ベスト 3', 'クイズ: リロードしても自己ベストが残る');
+      // キーボード: m・f・n で答える（その言語に無い性のキーは無視）・Enter で次へ・Esc で一覧
+      st = await qs();
+      if (!st.chs.includes('n')) { await page.keyboard.press('n'); ok(!(await qs()).res, 'クイズ: その言語に無い性（n）のキーは無視'); }
+      await page.keyboard.press('m'); await page.waitForTimeout(30);
+      ok((await qs()).res && !!(await page.evaluate(() => document.querySelector('.qz-res .qz-verdict').textContent)), 'クイズ: m キーで答えるとその場で結果が出る');
+      await page.keyboard.press('f'); ok((await stat())[0].includes('第 1 問'), 'クイズ: 答えた後の f キーは無視（二重回答しない）');
+      await page.keyboard.press('Enter'); await page.waitForTimeout(30);
+      ok(!(await qs()).res && (await stat())[0].includes('第 2 問'), 'クイズ: Enter で次の問題へ');
+      ok(await page.evaluate(() => document.activeElement.id === 'qz-q'), 'クイズ: 次の問題では出題語にフォーカス（読み上げ用）');
+      await page.keyboard.press('Escape'); await page.waitForTimeout(100);
+      ok(new URL(page.url()).hash === '#/' && (await cards()) >= 1, 'クイズ: Esc で一覧へ');
+      await page.click('#quizbtn'); await page.waitForTimeout(100);
+      ok((await stat())[0].includes('第 1 問'), 'クイズ: 入口から入り直すと第1問から');
+      // 出題言語: すべて解除（先頭の言語だけ）・全部オフ不可・保存・辞書言語/UI言語と別
+      await page.evaluate(() => { localStorage.setItem('ng.dict', JSON.stringify(['en', 'fr'])); });
+      await page.click('[data-qreset]'); await page.waitForTimeout(50);
+      const on = () => page.evaluate(() => [...document.querySelectorAll('.qz-langs [data-qlang]')].filter((b) => b.getAttribute('aria-pressed') === 'true').map((b) => b.dataset.qlang));
+      ok(JSON.stringify(await on()) === '["fr"]' && JSON.stringify((await lsq()).langs) === '["fr"]', 'クイズ: すべて解除は先頭の言語（fr）だけ残る・保存される');
+      await page.click('[data-qlang=fr]'); ok(JSON.stringify(await on()) === '["fr"]', 'クイズ: 最後の1つは外せない（全部オフ不可）');
+      for (let i = 0; i < 4; i++) { st = await qs(); ok(st.c === 'fr', `クイズ: 出題言語 fr だけが出る (${st.c})`); await page.keyboard.press('m'); await page.keyboard.press('Enter'); }
+      await page.click('[data-qlang=ru]'); await page.click('[data-qlang=de]');
+      ok(JSON.stringify(await on()) === '["fr","de","ru"]' && JSON.stringify((await lsq()).langs) === '["fr","de","ru"]', 'クイズ: 出題言語の並びは辞書言語と同じ（fr de ru）');
+      await page.reload(); await ready();
+      ok(JSON.stringify(await on()) === '["fr","de","ru"]', 'クイズ: 出題言語はリロードで残る');
+      ok((await page.evaluate(() => localStorage.getItem('ng.dict'))) === '["en","fr"]' && (await page.evaluate(() => localStorage.getItem('ng.ui'))) === 'ja', 'クイズ: 辞書言語 ng.dict・UI言語 ng.ui は変わらない');
+      await page.click('[data-qall]'); ok((await on()).length === 8, 'クイズ: すべて選択で8言語');
+      // ja ⇄ en の切替で出題が保たれ、文言が変わる
+      st = await qs(); await setUi(page, 'en'); await page.waitForTimeout(50);
+      ok((await qs()).word === st.word && /Question 1 of 10/.test((await stat())[0]) && /Gender quiz/.test(await page.locator('.quiz h2').innerText()), 'クイズ: UI言語を切り替えても出題は同じで文言が英語になる');
+      ok(!(await overflow()), `クイズ: en でも横はみ出しなし (${width}px)`);
+      await setUi(page, 'ja');
+      await page.evaluate(() => localStorage.removeItem('ng.dict'));
+      // About の使い方に1行
+      await page.goto(ENTRY + '#/about'); await ready();
+      ok(/クイズ/.test(await page.locator('#list .about').innerText()), 'クイズ: About の使い方に説明がある');
+      // 壊れた保存値・保存できない環境でも動く
+      await page.evaluate(() => localStorage.setItem('ng.quiz', '{broken')); await page.goto(ENTRY + '#/quiz'); await page.reload(); await ready();
+      await page.keyboard.press('m'); ok((await qs()).res && (await page.evaluate(() => localStorage.getItem('ng.quiz'))) === '{broken', 'クイズ: 壊れた保存値でも動き、上書きしない');
+      await page.evaluate(() => localStorage.removeItem('ng.quiz'));
+      const ctx3 = await browser.newContext({ viewport: { width, height: 900 }, locale: 'ja-JP' });
+      await ctx3.addInitScript(() => { Object.defineProperty(window, 'localStorage', { get() { throw new Error('denied'); } }); });
+      await ctx3.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '1' }));
+      const p3q = await ctx3.newPage(); const e3 = []; p3q.on('pageerror', (e) => e3.push(String(e))); p3q.on('console', (m) => { if (m.type() === 'error') e3.push(m.text()); });
+      await p3q.goto(ENTRY + '#/quiz'); await p3q.waitForFunction(() => window.__ng && window.__ng.ready);
+      for (let i = 0; i < 10; i++) { await p3q.keyboard.press('m'); await p3q.keyboard.press('Enter'); }
+      ok((await p3q.locator('.qz-score').count()) === 1 && (await p3q.locator('.qz-note').count()) === 1 && e3.length === 0, `クイズ: localStorage が使えなくても10問まで動く（保存できない旨の注記だけ出る）${e3.join('|')}`);
+      await ctx3.close();
     }
     // 画面の状態は URL に従う: 戻った先で入力欄・件数・×が URL と一致する
     {
@@ -417,7 +573,7 @@ try {
     const page = await ctx.newPage(); await page.goto(ENTRY); await page.waitForFunction(() => window.__ng && window.__ng.ready);
     for (const lg of ALL ? ['ja', 'en', 'zh', 'fr', 'de', 'es', 'it', 'pt', 'ru', 'ar', 'hi'] : ['ja', 'en']) {
       await setUi(page, lg);
-      for (const h of ['#/', `#/m/${first.id}`, '#/about']) {
+      for (const h of ['#/', `#/m/${first.id}`, '#/about', '#/quiz']) {
         await page.evaluate((h) => { location.hash = h; }, h); await page.waitForTimeout(150);
         const m = await page.evaluate(() => {
           const q = document.getElementById('q'), cs = getComputedStyle(q), c = document.createElement('canvas').getContext('2d'); c.font = cs.fontSize + ' ' + cs.fontFamily;

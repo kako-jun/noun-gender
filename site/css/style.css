@@ -293,8 +293,8 @@ html:lang(ar) .row:is([data-lang=fr],[data-lang=zh]) .lang .ln{transform:transla
 .dictacts{display:inline-flex;flex-wrap:wrap;gap:6px;margin-inline-start:14px}
 /* 縦中心の微調整（audit_center の実測） */
 .uilang button[lang=en]{--nb:3px}
-html:lang(en) #dictsel{--nb:3px}
-html:lang(en) #dictreset{--nb:1px}
+html:lang(en) :is(#dictsel,.qz-all){--nb:3px}
+html:lang(en) :is(#dictreset,.qz-rst){--nb:1px}
 html:is(:lang(en),:lang(fr),:lang(de),:lang(es),:lang(it),:lang(pt),:lang(ru)) .chip[data-w=hi]{--ny:2px}
 html:lang(en) #more{--nb:2px}
 html:lang(en) .rnd{--nb:2px}
@@ -309,7 +309,8 @@ html:lang(en) .rnd .dice{top:1px}
 .site-foot{display:grid;grid-template-columns:1fr auto 1fr;gap:12px;max-width:1100px;margin:14px auto 0;padding:0 16px 24px;box-sizing:border-box;font-size:11px;line-height:16px;letter-spacing:.04em}
 .site-foot [hidden]{display:none}
 .site-foot #visit-counter{grid-column:1;justify-self:start}
-.site-foot #aboutlink{grid-column:2;color:inherit;text-decoration:underline;text-underline-offset:2px;text-align:center}
+.site-foot .foot-mid{grid-column:2;display:flex;gap:18px;justify-content:center;white-space:nowrap}
+.site-foot .foot-mid a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-align:center}
 .build-version{grid-column:3;justify-self:end;text-align:end}
 
 /* About: 凡例の節（.lb）を流用。見出しは .il の小さな札、本文は段落 */
@@ -346,3 +347,81 @@ html:lang(ja) #favlist .star{position:relative;top:-1px}@media (max-width:520px)
 html:lang(en) #favlist .fn{position:relative;top:2px}
 @media (min-width:760px){html:is(:lang(ja),:lang(zh)) .fav .star{position:relative;top:-1px}}
 @media (min-width:521px){html:lang(ja) #favlist .fn{position:relative;top:-1px}}
+
+/* ---- クイズ（#/quiz）: 紙とインクの既存部品（.card .title .tag .badge .chip）を流用。1問ごとに、答えた直後にその場で結果を出す ---- */
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
+#quizbtn{order:5;margin-inline-start:0}
+@media (min-width:760px){#quizbtn{order:0}}
+/* 検索バーの段に収める: 文字は隠してアイコンだけ（名前は title・aria-label。375px で1段に収まり、760〜899px でもプレースホルダが欠けない。en の「Quiz」は枠の中心と他のボタンの文字の高さを両立できなかったので、デスクトップでも同じにした） */
+#quizbtn .rl{display:none}#quizbtn{padding-inline:6px}
+.quiz{margin-top:12px}
+.quiz>h2{margin:6px 0 8px;font-size:1.35rem;line-height:28px}
+.qz-lead{margin:0 0 4px;font-size:.92rem;line-height:22px}
+.qz-note{margin:6px 0 0;font-size:.8rem;font-style:italic;line-height:20px}
+.qz-stats{margin:12px 0 0;justify-content:flex-start}
+.qz-card{margin-top:14px}
+.qz-q{font-size:2rem;line-height:44px;font-weight:900;min-width:0;overflow-wrap:anywhere}
+.qz-q:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.qz-def,.qz-line{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin:6px 0;font-size:.95rem;line-height:24px}
+.qz-def .gl{flex:1 1 14em;min-width:0}
+.qz-ask{margin:12px 0 0;font-weight:700}
+.qz-choices{display:flex;gap:8px;margin:8px 0 4px}
+.qz-ch{position:relative;flex:1 1 0;min-width:0;height:auto;min-height:56px;display:flex;flex-direction:row;gap:8px;align-items:center;justify-content:center;white-space:normal;padding:calc(6px + var(--ny,0px)) 8px calc(6px + var(--nb,0px));font-size:.95rem;line-height:1.2;text-align:center}
+.qz-mk{position:absolute;top:4px;inset-inline-end:5px;width:18px;height:18px;background:currentColor;-webkit-mask:var(--mk) center/contain no-repeat;mask:var(--mk) center/contain no-repeat}
+.qz-mk.ok{--mk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 10.5l4.2 4.2L16.5 5.5'/%3E%3C/svg%3E")}
+.qz-mk.ng{--mk:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M5 5l10 10M15 5L5 15'/%3E%3C/svg%3E")}
+.qz-verdict .qi{filter:url(#ink-rough)}
+.qz-ch.right{box-shadow:inset 0 0 0 3px var(--ink);font-weight:900}
+.qz-ch.miss .qz-gn{text-decoration:line-through}
+.qz-ch[aria-disabled=true]{cursor:default}
+@media (max-width:520px){.qz-choices{gap:6px}.qz-ch{flex-direction:column;gap:4px;min-height:76px;font-size:.78rem;padding:8px 4px 6px}}
+.qz-res{margin-top:12px;padding-top:6px;border:solid transparent;border-width:3px 0 0;border-image:url(../assets/ink-rule-ll2.webp) 6 0/3px 0 0 0/0 repeat}
+.qz-verdict{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:1.25rem;line-height:28px}
+.qz-line .il{min-width:4.4em}
+.qz-line .mk .word{font-size:1.4rem}
+.qz-line .mk{display:inline-flex;align-items:center;gap:.3em}
+.qz-line .mk.nsp{gap:0}
+.qz-ev{font-size:.85rem}
+.qz-link{color:inherit;text-decoration:underline;text-underline-offset:2px}
+.qz-nextw{margin-top:12px}
+.qz-nextw button{width:100%;height:48px;font-size:1.05rem;font-weight:700}
+.qz-keys{margin:10px 0 0;font-size:.75rem;font-style:italic;line-height:18px}
+@media (hover:none){.qz-keys{display:none}}
+.qz-score{margin:8px 0;font-size:1.4rem;font-weight:900;line-height:30px}
+.qz-h{margin:10px 0 2px;font-weight:400}
+.qz-missl{list-style:none;margin:0;padding:0}
+.qz-miss{padding:6px 0 8px;background:url(../assets/ink-brule1-0.webp) repeat-x left bottom/1451px 3px}
+.qz-miss:last-child{background:none}
+.qz-miss .qz-line{margin:2px 0}
+.qz-mg{display:block;font-size:.88rem;line-height:22px}
+.qz-lg{font-size:.78rem}
+.qz-acts{display:flex;gap:10px;margin-top:14px}
+.qz-acts button{flex:1 1 0;height:48px;font-size:1.05rem;font-weight:700}
+.mk.playing{background:var(--solid);color:var(--paper);text-shadow:none;padding:0 4px}
+.mk.playing .word{color:var(--paper)}
+/* 縦中心の微調整（audit_center の実測）: 性バッジ・チェック印・冠詞を、同じ行の文字の中心にそろえる */
+html:is(:lang(ja),:lang(zh)) :is(.qz-line,.qz-ch) .badge{position:relative;top:-1px}
+html:is(:lang(ja),:lang(zh)) .qz-line .mk{position:relative;top:-1px}
+html:is(:lang(ja),:lang(zh)) .qz-verdict .qi{position:relative;top:-1px}
+html:lang(en) .qz-verdict .qi{position:relative;top:1px}
+html:is(:lang(ja),:lang(zh)) .qz-ch{padding-top:10px}
+@media (min-width:521px){html:lang(en) .qz-ch[data-g=f] .badge{position:relative;top:1px}}
+html:is(:lang(ja),:lang(zh)) .qz-line .qz-gn{position:relative;top:1px}
+html:lang(en) #quizbtn .dice{top:0}
+
+@media (min-width:521px) and (max-width:899px){html:lang(ja) #quizbtn .dice{top:-2px}}
+/* 性バッジ: 塗りの m・枠の n・輪の f は字面の中心が違うので、行と幅ごとに寄せる（audit_center の実測） */
+html:is(:lang(ja),:lang(zh)) .qz-ch .g-n{top:-2px}
+@media (max-width:1039px){
+ html:is(:lang(ja),:lang(zh)) .qz-ch .g-m{top:-2px}
+ html:is(:lang(ja),:lang(zh)) .qz-ch .g-n{top:-1px}
+ html:is(:lang(ja),:lang(zh)) .qz-line .g-n{top:0}
+ html:lang(en) :is(.qz-line,.qz-ch) .g-n{position:relative;top:1px}
+}
+@media (max-width:520px){
+ html:is(:lang(ja),:lang(zh)) .qz-line .badge{top:0}
+ html:is(:lang(ja),:lang(zh)) .qz-line .g-n{top:1px}
+ html:is(:lang(ja),:lang(zh)) .qz-line .qz-gn{top:2px}
+ html:is(:lang(ja),:lang(zh)) .qz-line .il{--ily:2px}
+}
+@media (min-width:760px){html:lang(ja) #favlist .star{top:-2px}}

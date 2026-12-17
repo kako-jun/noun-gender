@@ -8,7 +8,7 @@
 作るもの（dist/）:
     index.html      site/index.html（データ版 __DATA_VERSION__ を meanings.json の内容ハッシュに置換）
     css/ js/ assets/ site/ をそのまま
-    meanings.json   意味の全データ（画面に要る項目だけ。source・evidence は落とす）
+    meanings.json   意味の全データ（画面に要る項目だけ。source は落とし、evidence は残す）
     meaning-art/    挿絵（meanings.json の art が指す、実在するファイルだけ）
     robots.txt  sitemap.xml（トップのみ）  manifest.webmanifest  og-image.png（site/ から）
     404.html  _headers  favicon.ico  apple-touch-icon.png（ルート直下）
@@ -33,7 +33,7 @@ if str(SCRIPTS) not in sys.path:
 import validate_meanings as vm  # noqa: E402
 
 NON_GENDERED = {"ja", "en", "zh"}
-WORD_KEYS = ["word", "article", "gender", "plural", "pluralArticle", "tier", "checked"]
+WORD_KEYS = ["word", "article", "gender", "plural", "pluralArticle", "tier", "checked", "evidence"]  # evidence はクイズの「根拠」表示用（kaikki / claude / codex。無ければ []）
 
 HEADERS = """# 静的アセットの配信ヘッダ（Cloudflare Workers static assets。docs/site-architecture.md「配信ヘッダ」）
 # CSP 本体は入れない: index.html のインライン onerror（挿絵の読み込み失敗で img を外す）が CSP の unsafe-inline を要るため。
@@ -99,7 +99,7 @@ def to_site_meaning(m: dict, art_dir: Path) -> tuple[dict, str | None]:
         "broader": m["broader"],
         "gloss": m["gloss"],
         "example": m["example"],
-        "words": {lang: [{k: w[k] for k in WORD_KEYS} for w in ws] for lang, ws in m["words"].items()},
+        "words": {lang: [{k: (w.get(k) or []) if k == "evidence" else w[k] for k in WORD_KEYS} for w in ws] for lang, ws in m["words"].items()},
     }
     return out, (m["art"] if art_file.is_file() else None)
 
