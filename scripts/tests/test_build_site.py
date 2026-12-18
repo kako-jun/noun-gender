@@ -5,6 +5,7 @@
 
 import json
 import sys
+import urllib.parse
 from pathlib import Path
 
 import pytest
@@ -87,6 +88,52 @@ def test_evidence_is_passed_to_meanings_json(tree):
     bs.build(data, site, art, out, log=lambda *_: None)
     d = json.loads((out / "meanings.json").read_text(encoding="utf-8"))
     assert d["meanings"][0]["words"]["fr"][0]["evidence"] == ["kaikki", "claude"]
+
+
+def test_meaning_pages(tree):
+    """段階⑤: 意味ごとの静的ページ（/m/{id}/）が2件とも作られ、OG メタ・本文・リンクが入る。"""
+    data, site, art, out = tree
+    info = bs.build(data, site, art, out, log=lambda *_: None)
+    assert info["pages"] == 2
+    for mid, en, ja in (("m001", "desk", "机"), ("m002", "window", "窓")):
+        page = out / "m" / mid / "index.html"
+        assert page.is_file()  # m002 は挿絵が無くてもページは作る（エラーにしない）
+        html = page.read_text(encoding="utf-8")
+        url = f"https://noun-gender.llll-ll.com/m/{mid}/"
+        assert f'<link rel="canonical" href="{url}">' in html
+        assert f'<meta property="og:image" content="https://noun-gender.llll-ll.com/og/{mid}.jpg">' in html
+        assert '<meta name="twitter:card" content="summary_large_image">' in html
+        assert f'<span class="title">{en}</span>' in html  # 見出しは英語の same 語
+        assert f'<span class="title-ja" lang="ja">{ja}</span>' in html  # 日本語の語も本文に出る
+        assert f"/#/m/{mid}" in html  # アプリで開くリンク
+        assert "https://twitter.com/intent/tweet" in html  # X 共有リンク
+        assert urllib.parse.quote(url) in html  # 共有先 URL は静的ページ（エンコード済み）
+
+
+def test_meaning_og_images(tree):
+    """段階⑤: 意味ごとの OG 画像（/og/{id}.jpg）が2件とも JPEG 1200x630。挿絵なし（m002）でも作る。"""
+    Image = pytest.importorskip("PIL.Image")
+    data, site, art, out = tree
+    info = bs.build(data, site, art, out, log=lambda *_: None)
+    assert info["og"] == 2
+    for mid in ("m001", "m002"):
+        og = out / "og" / f"{mid}.jpg"
+        assert og.is_file()
+        with Image.open(og) as im:
+            assert im.format == "JPEG" and im.size == (1200, 630)
+
+
+def test_sitemap_and_headers_for_meaning_pages(tree):
+    """段階⑤: sitemap はトップ＋意味ごと（計3件）、_headers に /og/* のキャッシュ規則。"""
+    data, site, art, out = tree
+    bs.build(data, site, art, out, log=lambda *_: None)
+    sm = (out / "sitemap.xml").read_text(encoding="utf-8")
+    assert sm.count("<url>") == 3
+    assert "<loc>https://noun-gender.llll-ll.com/</loc>" in sm
+    assert "<loc>https://noun-gender.llll-ll.com/m/m001/</loc>" in sm
+    assert "<loc>https://noun-gender.llll-ll.com/m/m002/</loc>" in sm
+    headers = (out / "_headers").read_text(encoding="utf-8")
+    assert "/og/*\n  Cache-Control: public, max-age=604800" in headers
 
 
 def test_build_fails_on_invalid_data(tree):
