@@ -10,7 +10,7 @@
     css/ js/ assets/ site/ をそのまま
     meanings.json   意味の全データ（画面に要る項目だけ。source は落とし、evidence は残す）
     meaning-art/    挿絵（meanings.json の art が指す、実在するファイルだけ）
-    m/{id}/index.html  意味ごとの静的ページ（OG メタ・JSON-LD DefinedTerm・語と性を本文に。JS なしで読める）
+    m/{id}/index.html  意味ごとの静的ページ（OG メタ・JSON-LD DefinedTerm・語と性・複数形を本文に。JS なしで読める）
     og/{id}.jpg     意味ごとの共有カード画像（1200x630 JPEG。scripts/gen_og.py と同じ紙・墨・書体）
     robots.txt  sitemap.xml（トップ＋意味ごと）  manifest.webmanifest  og-image.png（site/ から）
     404.html  _headers  favicon.ico  apple-touch-icon.png（ルート直下）
@@ -74,6 +74,20 @@ DOMAIN_EN = {"body": "body", "person": "people", "food": "food", "nature": "natu
              "abstract": "abstract", "culture": "culture", "tech": "technology", "economy": "economy"}
 # 性の概念を持つ言語（site/js/app.js の HAS.gender と同じ。ja・en・zh は空白、性のある言語の複数専用語は「—」）
 HAS_GENDER = {"fr", "de", "es", "it", "pt", "ru", "ar", "hi"}
+# 冠詞・複数形の概念を持つ言語（site/js/app.js の HAS.article / HAS.plural と同じ）
+HAS_ARTICLE = {"fr", "de", "es", "it", "pt", "ar"}
+HAS_PLURAL = {"en", "fr", "de", "es", "it", "pt", "ru", "ar", "hi"}
+# 複数冠詞から分かる複数側の性（site/js/app.js の PL_ART_GENDER と同じ）
+PL_ART_GENDER = {"es": {"los": "m", "las": "f"}, "it": {"i": "m", "gli": "m", "le": "f"}, "pt": {"os": "m", "as": "f"}}
+# 「—」の理由文（site/js/i18n.js の noneGender / nonePgender / nonePlural / noneArticle の en。静的ページの他のラベルと同じく英語）
+NONE_REASON_EN = {
+    "gender": "This language has grammatical gender, but this word has none (e.g. plural-only nouns)",
+    "pgender": "No gender distinction in the plural",
+    "article": "No article",
+    "plural": "No plural form (uncountable, plural-only, etc.)",
+}
+# noneMark の kind → 概念の対応（site/js/app.js の NONE と同じ）
+_NONE_CONCEPT = {"gender": HAS_GENDER, "pgender": HAS_GENDER, "article": HAS_ARTICLE, "plural": HAS_PLURAL}
 
 
 def sitemap_xml(meanings: list[dict], lastmod: str) -> str:
@@ -121,13 +135,49 @@ def _with_art(article, word: str) -> str:
     return (article + (" " if _needs_space(article) else "") + word) if article else word
 
 
-def _gender_mark(lang: str, gender: str) -> str:
+def _none_mark(lang: str, kind: str) -> str:
+    """app.js の noneMark(): 概念のある言語で値が無いときの「—」（理由を title・aria-label・data-tip に持つ）。概念の無い言語は空白。"""
+    if lang not in _NONE_CONCEPT[kind]:
+        return ""
+    why = _esc(NONE_REASON_EN[kind])
+    cls = "nm badge g-x" if kind in ("gender", "pgender") else "nm"
+    return f'<span class="{cls}" role="img" tabindex="0" title="{why}" aria-label="{why}" data-tip="{why}">—</span>'
+
+
+def _gender_mark(lang: str, gender: str, kind: str = "gender") -> str:
     """app.js の badge()/genderMark() と同じ記号をテキストで（m/f/n/mf の札、複数専用語は「—」、概念の無い言語は空白）。"""
     if lang not in HAS_GENDER:
         return ""
     if gender == "—":
-        return '<span class="nm badge g-x">—</span>'
+        return _none_mark(lang, kind)
     return f'<span class="badge g-{_esc(gender)}">{_esc(gender)}</span>'
+
+
+def _plural_gender(lang: str, w: dict) -> str:
+    """app.js の pluralGender(): de・ru は複数形に性の区別が無い（「—」）。es・it・pt は複数冠詞から、他は単数の性。"""
+    if lang in ("de", "ru"):
+        return "—"
+    by_art = PL_ART_GENDER.get(lang, {}).get(str(w["pluralArticle"]).lower()) if w.get("pluralArticle") else None
+    return by_art or w["gender"]
+
+
+def _plural_html(lang: str, w: dict) -> str:
+    """app.js の cellHtml() の複数形部分: 複数形があれば「plural: {複数冠詞} {複数形}」＋複数側の性の札、
+    無ければ概念のある言語（ja・zh 以外）だけ「plural: —」。ja・zh は複数形の要素自体を出さない。"""
+    if w.get("plural"):
+        pgm = _gender_mark(lang, _plural_gender(lang, w), "pgender")
+        pg = f" {pgm}" if pgm else ""
+        if w.get("pluralArticle"):
+            pa = _esc(w["pluralArticle"]) + (" " if _needs_space(w["pluralArticle"]) else "")
+        else:
+            nm = _none_mark(lang, "article")
+            pa = f"{nm} " if nm else ""
+        inner = f"{pa}<b>{_esc(w['plural'])}</b>"
+        if lang == "ar":
+            inner = f'<bdi dir="rtl">{inner}</bdi>'
+        return f'<span class="pl" dir="ltr">plural: {inner}{pg}</span>'
+    nm = _none_mark(lang, "plural")
+    return f'<span class="pl">plural: {nm}</span>' if nm else ""
 
 
 def _rich(text: str) -> str:
@@ -156,12 +206,12 @@ def meaning_page_html(m: dict) -> str:
         cells = []
         for w in ws:
             art = (f'<span class="art">{_esc(w["article"])}{" " if _needs_space(w["article"]) else ""}</span>' if w["article"]
-                   else "")
+                   else _none_mark(lang, "article"))
             mark = _gender_mark(lang, w["gender"])
             cells.append(
                 f'<span class="cell"><span class="c-word" dir="{"rtl" if lang == "ar" else "ltr"}">{art}'
                 f'<span class="word" lang="{lang}">{_esc(w["word"])}</span></span>'
-                f'<span class="c-badge">{mark}</span></span>')
+                f'<span class="c-badge">{mark}</span><span class="c-pl">{_plural_html(lang, w)}</span></span>')
         rows.append(f'<div class="row" data-lang="{lang}"><div class="lang"><b class="lc">{lang}</b></div>'
                     f'<div class="cells">{"".join(cells)}</div></div>')
 
@@ -210,7 +260,7 @@ def meaning_page_html(m: dict) -> str:
 <meta name="twitter:title" content="{_esc(headline)} - Noun Gender">
 <meta name="twitter:description" content="{_esc(desc)}">
 <meta name="twitter:image" content="{BASE_URL}/og/{mid}.jpg">
-<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")}</script>
 <link rel="stylesheet" href="/css/style.css">
 <style>.title-ja{{font-size:1rem;font-weight:400}}.m-actions{{display:flex;flex-wrap:wrap;gap:12px;margin:18px 0 8px}}.m-actions a{{display:inline-grid;place-items:center;min-height:48px;padding:6px 18px;color:var(--ink);text-decoration:none;font-weight:700;border:3px solid transparent;border-image:url(/assets/ink-btn-1.webp) 6/3px/0 repeat}}.m-actions a.xshare{{border-image-source:url(/assets/ink-btn-2.webp);font-weight:400}}</style>
 </head>
@@ -238,7 +288,7 @@ def _og_font(size: int):
     for p in ("/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"):
         if Path(p).is_file():
             return ImageFont.truetype(p, size)
-    return ImageFont.load_default()
+    raise SystemExit("フォントが無い")
 
 
 def _wrap(draw, text: str, font, max_width: int, max_lines: int) -> list[str]:
@@ -300,7 +350,10 @@ def gen_meaning_og(m: dict, art_dir: Path, site_dir: Path, out_path: Path) -> bo
     d.text((tx, 150), headline, font=_og_font(size), fill=INK)
     d.line((tx, 268, tx + min(600, max_w), 268), fill=INK2, width=3)
     gloss = (m["gloss"] or {}).get("en") or ""
-    for i, line in enumerate(_wrap(d, gloss, _og_font(38), max_w, 2)):
+    gloss_lines = _wrap(d, gloss, _og_font(38), max_w, 2)
+    if gloss_lines and " ".join(gloss_lines) != " ".join(str(gloss).split()):
+        gloss_lines[-1] += "…"  # 2行に収まらず切り捨てたときは省略記号を付ける
+    for i, line in enumerate(gloss_lines):
         d.text((tx, 300 + i * 52), line, font=_og_font(38), fill=INK2)
     d.text((tx, 440), "Noun Gender", font=_og_font(40), fill=INK)
     d.text((tx, 500), "noun-gender.llll-ll.com", font=_og_font(28), fill=INK2)

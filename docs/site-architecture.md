@@ -1,6 +1,6 @@
 # 新サイトの構成（静的・意味中心）
 
-最終更新: 2026-12-17。状態: **2026-12-17 に本番（noun-gender.llll-ll.com）へ切替済み**（「切替の手順」の実施記録を参照）。試験用 `noun-gender-site`（workers.dev）は 2026-12-17 に削除済み。新サイトは101意味（m001〜m101・1349語・挿絵101枚）が入っている。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。旧サイトの構成は [architecture.md](./architecture.md)（切替まで有効）。
+最終更新: 2026-12-18。状態: **2026-12-17 に本番（noun-gender.llll-ll.com）へ切替済み**（「切替の手順」の実施記録を参照）。試験用 `noun-gender-site`（workers.dev）は 2026-12-17 に削除済み。新サイトは101意味（m001〜m101・1349語・挿絵101枚）が入っている。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。旧サイトの構成は [architecture.md](./architecture.md)（切替まで有効）。
 
 ## 方針
 
@@ -51,7 +51,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 
 ## URL 規約
 
-ハッシュルーティング（サーバー側のルートは `/` だけ）。
+アプリはハッシュルーティングだが、意味ごとの静的ページ `/m/{id}/` はサーバー側の実パス（ビルドが生成する実ファイル。下の表）。
 
 | URL | 内容 |
 |---|---|
@@ -250,9 +250,9 @@ kako-jun 決定 2026-12-17: 「なし」を表す記号を空白・横棒・そ�
 - 旧 URL の転送は不要（旧サイトを見ている人はいない。後方互換性は持たない）。
 
 
-## PWA・共有カード・SEO（トップページ分）
+## PWA・共有カード・SEO
 
 - `site/manifest.webmanifest`（name・short_name「Noun Gender」、standalone、背景・テーマ色 #e6d9b4）。アイコンは通常 192/512 と maskable 192/512（同じ四角を 62% に縮めて紙の質感の余白に置く。`scripts/gen_icons.py`）。Service Worker は入れない（manifest のみ）。
 - 共有カード `site/og-image.png`（1200x630）は `uv run --with pillow python3 scripts/gen_og.py` で再生成。数字は画像に入れない。
 - `index.html` の description・og・twitter・JSON-LD（WebSite・DefinedTermSet）の「N 言語・M 意味」は `build_site.py` がデータから埋める（`__N_LANGS__`・`__N_MEANINGS__`・`__LANGS_JSON__`）。`robots.txt`・`sitemap.xml` も `build_site.py` が dist に出す。smoke が全部の 200・寸法・内容を検査する。
-- **意味ごとの静的ページ・個別 OG・sitemap 拡張（段階⑤で実装済み）**: `build_site.py` が全意味について `dist/m/{id}/index.html`（静的ページ）と `dist/og/{id}.jpg`（1200×630 JPEG。`gen_og.py` と同じ紙の背景・墨色・Noto Serif CJK Bold、挿絵つき）を生成し、`sitemap.xml` にトップ＋全意味の URL を載せる（`lastmod` はトップと同じビルド表示日）。静的ページは canonical・og:type=article・twitter:card=summary_large_image・JSON-LD `DefinedTerm`（`isPartOf` はサイトの DefinedTermSet `/#dictionary`）を持ち、本文はアプリの意味カードと同じ部品（`css/style.css` の `.card` 等）で、見出し（英語の same 語＋日本語の same 語）・分野札・上位概念・定義（英→日）・例文・辞書言語の並び順（`DICT_LANG_ORDER`）の語の表（冠詞・語・性の札。「—」の規則は「表示規約」に従い、語の無い言語は行ごと省く）を JS なしで読める。末尾にアプリ版（`/#/m/{id}`）へのボタンと X 共有リンクを置く。アプリ側の意味カード見出しにも共有ボタン（`i18n.js` の `share`、X の投稿画面を新しいタブで開き、URL は静的ページ・文は見出し語＋今の UI 言語の定義抜粋）を足した。`_headers` は `/og/*` に7日キャッシュを足す。ビルドには pillow が要る（`uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py`）。
+- **意味ごとの静的ページ・個別 OG・sitemap 拡張（段階⑤で実装済み）**: `build_site.py` が全意味について `dist/m/{id}/index.html`（静的ページ）と `dist/og/{id}.jpg`（1200×630 JPEG。`gen_og.py` と同じ紙の背景・墨色・Noto Serif CJK Bold、挿絵つき）を生成し、`sitemap.xml` にトップ＋全意味の URL を載せる（`lastmod` はトップと同じビルド表示日）。静的ページは canonical・og:type=article・twitter:card=summary_large_image・JSON-LD `DefinedTerm`（`isPartOf` はサイトの DefinedTermSet `/#dictionary`）を持ち、本文はアプリの意味カードと同じ部品（`css/style.css` の `.card` 等）で、見出し（英語の same 語＋日本語の same 語）・分野札・上位概念・定義（英→日）・例文・辞書言語の並び順（`DICT_LANG_ORDER`）の語の表（冠詞・語・性の札・複数形（複数冠詞＋複数形＋複数側の性の札）。「—」の規則は「表示規約」に従い、語の無い言語は行ごと省く）を JS なしで読める。末尾にアプリ版（`/#/m/{id}`）へのボタンと X 共有リンクを置く。アプリ側の意味カード見出しにも共有ボタン（`i18n.js` の `share`、X の投稿画面を新しいタブで開き、URL は静的ページ・文は見出し語＋今の UI 言語の定義抜粋）を足した。`_headers` は `/og/*` に7日キャッシュを足す。ビルドには pillow が要る（`uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py`）。
