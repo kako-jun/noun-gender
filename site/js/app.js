@@ -151,6 +151,15 @@ const ICON_SPK = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="t
 const ICON_DICE = '<svg class="dice" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="14" height="14" rx="2.5"/><circle cx="7" cy="7" r=".6"/><circle cx="10" cy="10" r=".6"/><circle cx="13" cy="13" r=".6"/><circle cx="13" cy="7" r=".6"/><circle cx="7" cy="13" r=".6"/></svg>';
 const ICON_QUIZ = '<svg class="dice qzi" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.2"/><path d="M7.6 7.8c.2-1.3 1.2-2 2.4-2 1.3 0 2.3.8 2.3 1.9 0 1.7-2.3 1.7-2.3 3.4"/><circle cx="10" cy="13.9" r=".5"/></svg>';
 const ICON_CP = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="9" height="11" rx="1"/><path d="M4.5 13.5V3.5h8"/></svg>';
+const ICON_SHARE = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12.5v-9"/><path d="M6.2 5.8L10 2.2l3.8 3.6"/><path d="M4 9.5V17h12V9.5"/></svg>';
+// 共有: 意味ごとの静的ページ（/m/{id}/）を X で共有する。文は見出し語（titleText の平文）＋今の UI 言語の定義の抜粋
+const shareBtn = (m) => {
+  const gl = pick(m.gloss), excerpt = gl ? (gl.t.length > 100 ? gl.t.slice(0, 100) + '…' : gl.t) : '';
+  const text = titleText(m) + (excerpt ? ' — ' + excerpt : '');
+  const url = `https://noun-gender.llll-ll.com/m/${m.id}/`;
+  const href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
+  return `<a class="tool share" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(t('share'))}" aria-label="${esc(t('share'))}">${ICON_SHARE}</a>`;
+};
 const spkBtn = (text, lang) => `<button type="button" class="tool spk" data-say="${esc(text)}" data-lang="${lang}" title="${esc(t('speak'))}" aria-label="${esc(t('speak'))}"${TTS ? '' : ' hidden'}>${ICON_SPK}</button>`;
 
 // ---- クイズ（#/quiz）: 1問ごとに、答えた直後にその場で正誤と正解を見せる。出題ロジックは quiz.js（画面に依存しない）。
@@ -412,7 +421,7 @@ function cardHtml(r) {
   const n = parseInt(m.id.slice(1), 10) || 0;
   return `<article class="card v${n % 3}" data-id="${m.id}">
    <div class="cardhead">${m.art ? `<img class="pic" src="${esc(m.art)}" alt="${esc(gl ? gl.t : '')}" width="72" height="72" onerror="this.remove()">` : ''}<span class="title">${titleHtml(m)}</span>
-    <span class="tag" data-dom="${esc(m.domain)}" lang="${dp ? dp.lang : uiLang}">${esc(dom)}</span>${dp && dp.fb ? '<span class="fb">' + esc(FALLBACK_LANG) + '</span>' : ''}${favBtn(m.id)}</div>
+    <span class="tag" data-dom="${esc(m.domain)}" lang="${dp ? dp.lang : uiLang}">${esc(dom)}</span>${dp && dp.fb ? '<span class="fb">' + esc(FALLBACK_LANG) + '</span>' : ''}${favBtn(m.id)}${shareBtn(m)}</div>
    <div class="rows">
     ${hy ? `<div class="ib"><div class="ilw"><span class="il">${esc(t('kindOf'))}</span></div><div class="ic">${esc(hy.t)}${hy.fb ? ' <span class="fb fb-l">en</span>' : ''}</div></div>` : ''}
     <div class="ib"><div class="ilw"><span class="il">${esc(t('def'))}</span></div><div class="ic"><div class="gl" lang="${gl ? gl.lang : uiLang}" dir="auto">${gl ? (gl.fb ? fb('fbGloss', gl.lang) : '') + esc(gl.t) : `<span class="none">${esc(t('noDef'))}</span>`}</div></div></div>
