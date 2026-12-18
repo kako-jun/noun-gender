@@ -17,8 +17,9 @@ art/mNNN.webp （挿絵。無い意味は絵なしで出す。旧アプリの pu
         │    1. scripts/validate_meanings.py を呼んで全ファイルを検査（1件でも error なら dist を作らず終了コード 1）
         │    2. 画面に要る項目だけにして meanings.json を作る（source は出さない。evidence はクイズの根拠表示に出す。art は実在するファイルだけ）
         │    3. site/ を dist/ へコピーし、index.html の __DATA_VERSION__ を meanings.json の内容ハッシュ（10桁）へ置換
+        │    4. 意味ごとに m/{id}/index.html（静的ページ）と og/{id}.jpg（個別 OG）を生成し、sitemap.xml に全意味を載せる
         ▼
-dist/  index.html  css/  js/  assets/  meanings.json  meaning-art/  404.html  _headers  favicon.ico  apple-touch-icon.png   （git に入れない）
+dist/  index.html  css/  js/  assets/  meanings.json  meaning-art/  m/{id}/index.html  og/{id}.jpg  404.html  _headers  favicon.ico  apple-touch-icon.png   （git に入れない）
         │  npx wrangler deploy --config wrangler.site.jsonc
         ▼
 Cloudflare Workers（static assets のみ。D1・KV・main なし）
@@ -59,6 +60,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 | `#/q/<検索語>` | 検索（検索語は `encodeURIComponent`。8件ずつ） |
 | `#/fav` | 覚えたい（保存した意味を通常の結果一覧と同じ見た目で。新しく付けた順・8件ずつ「もっと見る」・辞書言語の絞り込みも同じ。0件は星の付け方の案内） |
 | `#/about` | このサイトについて（About。7節=なんのサイト・使い方・性の色と記号・データの作り方と確かさ・制約・出典・作者。`meanings.json` の数だけ使う静的ページ。凡例と辞書言語の帯は隠す。文言は `i18n.js` の `about*`（ja・en のみ。他言語は en に落ちる）。入口はフッター中央の「このサイトについて／About」。戻る＝履歴があれば `history.back()`、直アクセスなら一覧へ置き換え。Esc＝一覧へ置き換え） |
+| `/m/{id}/` | 意味ごとの静的ページ（サーバー側の実パス。ビルドが全意味ぶん生成。JS なしで読める本文・個別 OG・JSON-LD `DefinedTerm` を持つ共有・検索流入用。アプリ内では従来どおり `#/m/{id}` を使い、静的ページ末尾のボタンからアプリ版へ進む。下の「PWA・共有カード・SEO」節） |
 
 - 検索欄に打つと `replaceState`（履歴を増やさない）、多義語リンク・ランダム・ブランド名のクリックは `pushState`。戻る・進むは `popstate` で描き直す。戻るボタンは自分が積んだ履歴（`history.state.d`）が1以上のときだけ有効。
 - **覚えたい**（`app.js` の `favIds`・`toggleFav`・`syncFavUi`）: 意味ごとの星（各カードの見出しの末尾、`button.fav`・`aria-pressed`・ラベル「覚えたい／覚えた（解除）」）と、検索欄のランダムの横の「覚えたい N」（`#favlist`。375px 以下ではスマホの1行に収めるため星と数だけ）。保存はブラウザ内だけ: `localStorage['ng.fav']` に意味IDの配列（追加順）。サーバー・アカウント・Nostalgic は使わず、閲覧数も数えない。UI言語（`ng.ui`）・辞書言語（`ng.dict`）とは別物。N と `#/fav` の一覧は、データに無い意味IDを無視して数える（保存値からは消さない）。`localStorage` が使えない・書けない・値が壊れている（配列でない）ときは、星と「覚えたい N」を出さず（`#/fav` は案内文だけ）、壊れた値は上書きしない。星の付け外しは一覧を描き直さず、その場で `aria-pressed` と件数だけ更新する（`#/fav` で外してもカードはその場に残り、再び押せば戻せる）。smoke_site.mjs が付ける→件数→`#/fav`→リロード→外す→0件案内・壊れた値・使えない環境を確認。
@@ -87,7 +89,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 
 - 全ファイル: `X-Content-Type-Options: nosniff`・`Referrer-Policy: strict-origin-when-cross-origin`・`X-Frame-Options: DENY`。
 - **CSP 本体は入れない**: `index.html`・描画の挿絵に、インラインの `onerror`（挿絵の読み込みに失敗したら `<img>` を外す）がある。CSP で止めるには `unsafe-inline` が要り、効果が薄いので入れない。インラインを外す（`error` を捕まえるイベントを JS 側へ集める）ことができたら、`script-src 'self'; frame-ancestors 'none'` を足す。
-- キャッシュ: `assets/`・`meaning-art/` は 7日（画像。ファイル名にハッシュが無いので、年単位にはしない）、`favicon.ico`・`apple-touch-icon.png` は 1日、`js/`・`css/`・`meanings.json` は 5分。`index.html` には専用ルールを置かない（`/index.html` のルールは、実際のアクセス先 `/` に当たらず実質死んでいたため削った。Cloudflare 既定の ETag 再検証で、データ版 `?v=` が変わればすぐ追従する）。`meanings.json` は `?v=<ハッシュ>` 付きで取る。
+- キャッシュ: `assets/`・`meaning-art/`・`og/` は 7日（画像。ファイル名にハッシュが無いので、年単位にはしない）、`favicon.ico`・`apple-touch-icon.png` は 1日、`js/`・`css/`・`meanings.json` は 5分。`index.html` には専用ルールを置かない（`/index.html` のルールは、実際のアクセス先 `/` に当たらず実質死んでいたため削った。Cloudflare 既定の ETag 再検証で、データ版 `?v=` が変わればすぐ追従する）。`meanings.json` は `?v=<ハッシュ>` 付きで取る。
 
 ## 切替の手順（本番 noun-gender.llll-ll.com を新サイトへ）
 
@@ -103,7 +105,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 **推奨: A**。旧サイトを見ている人はいない（kako-jun 決定）ので無停止の利点は小さいが、手順が1回で済み、Worker が1つに片付く。戻す必要が出たら旧コミットの `wrangler.jsonc` で再 deploy すればよい（旧データは D1・KV に残っている）。手順:
 
 1. 新設定を用意する（`wrangler.site.jsonc` の `name` を `noun-gender` に、`routes` と `"workers_dev": false` を足す。コミットは切替の PR で）。
-2. `uv run --with jsonschema==4.26.0 python3 scripts/build_site.py` → `npx wrangler deploy --config wrangler.site.jsonc`。
+2. `uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py` → `npx wrangler deploy --config wrangler.site.jsonc`。
 3. `https://noun-gender.llll-ll.com/` で、一覧・検索・意味ページ・`/favicon.ico`・404 を確認し、`smoke_site.mjs --base https://noun-gender.llll-ll.com`（カウンターは `increment` になるので、検査時は API をスタブにする）。
 4. 問題なければ、次の表のとおり旧コードを削除する PR を出す。試験用 Worker は削除済み（手順: `npx wrangler delete --name noun-gender-site`。本番の `noun-gender` と取り違えない）。D1・KV の実体は、新サイトが落ち着いてから `wrangler d1 delete`・`wrangler kv namespace delete` で消す（先に消さない）。
 
@@ -243,7 +245,7 @@ kako-jun 決定 2026-12-17: 「なし」を表す記号を空白・横棒・そ�
 ## 既知の制限・今後の課題
 
 - **ja の読み（ひらがな）で検索できない**: データに読みが無い（漢字・カタカナ語はひらがなで引けない。カタカナ→ひらがなの正規化はある）。読みを足すか、外部の読み辞書で補うかは今後。
-- 切替の後に入れるもの（About は `#/about` で実装済み。出典は Wiktionary 由来の一文だけで、語ごとの出典は出していない）: 意味ごとの個別 URL（共有）・sitemap（ダークテーマは「ダークテーマ」節で実装済み）。クイズは `#/quiz` で実装済み（下の「クイズ」節）。
+- 切替の後に入れるもの（About は `#/about` で実装済み。出典は Wiktionary 由来の一文だけで、語ごとの出典は出していない）: 意味ごとの個別 URL（共有）・sitemap は段階⑤で実装済み（`/m/{id}/` の静的ページ＋個別 OG。「PWA・共有カード・SEO」節）。ダークテーマは「ダークテーマ」節で実装済み。クイズは `#/quiz` で実装済み（下の「クイズ」節）。
 - Wiktionary のライセンス表示は切替の条件にしない（kako-jun 決定 2026-12-17）。
 - 旧 URL の転送は不要（旧サイトを見ている人はいない。後方互換性は持たない）。
 
@@ -252,5 +254,5 @@ kako-jun 決定 2026-12-17: 「なし」を表す記号を空白・横棒・そ�
 
 - `site/manifest.webmanifest`（name・short_name「Noun Gender」、standalone、背景・テーマ色 #e6d9b4）。アイコンは通常 192/512 と maskable 192/512（同じ四角を 62% に縮めて紙の質感の余白に置く。`scripts/gen_icons.py`）。Service Worker は入れない（manifest のみ）。
 - 共有カード `site/og-image.png`（1200x630）は `uv run --with pillow python3 scripts/gen_og.py` で再生成。数字は画像に入れない。
-- `index.html` の description・og・twitter・JSON-LD（WebSite・DefinedTermSet）の「N 言語・M 意味」は `build_site.py` がデータから埋める（`__N_LANGS__`・`__N_MEANINGS__`・`__LANGS_JSON__`）。`robots.txt`・`sitemap.xml`（トップのみ）も `build_site.py` が dist に出す。smoke が全部の 200・寸法・内容を検査する。
-- **次の作業**: URL が `#/m/m019` のハッシュ方式のままでは意味ごとの共有カード・検索流入が効かない。意味ごとの静的ページ＋個別 OG 画像＋sitemap 拡張を作る。
+- `index.html` の description・og・twitter・JSON-LD（WebSite・DefinedTermSet）の「N 言語・M 意味」は `build_site.py` がデータから埋める（`__N_LANGS__`・`__N_MEANINGS__`・`__LANGS_JSON__`）。`robots.txt`・`sitemap.xml` も `build_site.py` が dist に出す。smoke が全部の 200・寸法・内容を検査する。
+- **意味ごとの静的ページ・個別 OG・sitemap 拡張（段階⑤で実装済み）**: `build_site.py` が全意味について `dist/m/{id}/index.html`（静的ページ）と `dist/og/{id}.jpg`（1200×630 JPEG。`gen_og.py` と同じ紙の背景・墨色・Noto Serif CJK Bold、挿絵つき）を生成し、`sitemap.xml` にトップ＋全意味の URL を載せる（`lastmod` はトップと同じビルド表示日）。静的ページは canonical・og:type=article・twitter:card=summary_large_image・JSON-LD `DefinedTerm`（`isPartOf` はサイトの DefinedTermSet `/#dictionary`）を持ち、本文はアプリの意味カードと同じ部品（`css/style.css` の `.card` 等）で、見出し（英語の same 語＋日本語の same 語）・分野札・上位概念・定義（英→日）・例文・辞書言語の並び順（`DICT_LANG_ORDER`）の語の表（冠詞・語・性の札。「—」の規則は「表示規約」に従い、語の無い言語は行ごと省く）を JS なしで読める。末尾にアプリ版（`/#/m/{id}`）へのボタンと X 共有リンクを置く。アプリ側の意味カード見出しにも共有ボタン（`i18n.js` の `share`、X の投稿画面を新しいタブで開き、URL は静的ページ・文は見出し語＋今の UI 言語の定義抜粋）を足した。`_headers` は `/og/*` に7日キャッシュを足す。ビルドには pillow が要る（`uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py`）。
