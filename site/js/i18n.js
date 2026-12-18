@@ -55,6 +55,7 @@ export const T = {
   statusQuery: { ja: '「{q}」に近い意味: {n} 件', en: 'Meanings matching “{q}”: {n}', zh: '与“{q}”相关的意义：{n} 个', fr: 'Sens liés à « {q} » : {n}', de: 'Bedeutungen zu „{q}“: {n}', es: 'Significados para «{q}»: {n}', it: 'Significati per «{q}»: {n}', pt: 'Significados para «{q}»: {n}', ru: 'Значения для «{q}»: {n}', ar: 'المعاني المطابقة لـ «{q}»: {n}', hi: '“{q}” से जुड़े अर्थ: {n}' },
   statusOne: { ja: '意味 {id}', en: 'Meaning {id}', zh: '意义 {id}', fr: 'Sens {id}', de: 'Bedeutung {id}', es: 'Significado {id}', it: 'Significato {id}', pt: 'Significado {id}', ru: 'Значение {id}', ar: 'المعنى {id}', hi: 'अर्थ {id}' },
   empty: { ja: '「{q}」に近い語は見つかりませんでした。', en: 'No words found for “{q}”.', zh: '没有找到与“{q}”相关的词。', fr: 'Aucun mot trouvé pour « {q} ».', de: 'Keine Wörter zu „{q}“ gefunden.', es: 'No se encontraron palabras para «{q}».', it: 'Nessuna parola trovata per «{q}».', pt: 'Nenhuma palavra encontrada para «{q}».', ru: 'По запросу «{q}» ничего не найдено.', ar: 'لم يُعثر على كلمات مطابقة لـ «{q}».', hi: '“{q}” के लिए कोई शब्द नहीं मिला।' },
+  share: { ja: '共有', en: 'Share' },
   favAdd: { ja: '覚えたい', en: 'Save' },
   favOn: { ja: '覚えた（解除）', en: 'Saved' },
   favOnTitle: { ja: '覚えた（押すと解除）', en: 'Saved (click to remove)' },

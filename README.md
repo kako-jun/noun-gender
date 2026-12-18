@@ -20,8 +20,8 @@ The new Noun Gender is a **meaning-centred dictionary**: one *meaning* (e.g. "ba
 - **Read aloud and copy** — Web Speech API for words and examples.
 
 ```bash
-uv run --with jsonschema==4.26.0 python3 scripts/build_site.py      # validate data, build dist/
-uv run --with jsonschema==4.26.0 --with pytest python3 -m pytest scripts/tests/test_build_site.py
+uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py      # validate data, build dist/
+uv run --with jsonschema==4.26.0 --with pillow --with pytest python3 -m pytest scripts/tests/test_build_site.py
 PW_FROM=<dir containing node_modules/playwright-core> node scripts/smoke_site.mjs   # real-browser golden path (1280px / 375px)
 PW_FROM=... node scripts/audit_center.mjs                           # pixel check of vertical centring (representative meanings x published languages; add --all-langs for all 11; all 100 take hours)
 uv run --with pillow python3 scripts/gen_og.py                       # regenerate the share card site/og-image.png

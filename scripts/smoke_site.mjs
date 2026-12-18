@@ -740,6 +740,27 @@ try {
     ok(sm.status === 200 && /<urlset/.test(st) && /<loc>https:\/\/noun-gender\.llll-ll\.com\/<\/loc>/.test(st), 'sitemap.xml が 200・トップを含む');
     const hs = await fetch(base); ok((hs.headers.get('x-content-type-options') || '') === 'nosniff' || /localhost|127\.0\.0\.1/.test(base), 'X-Content-Type-Options: nosniff（ローカルの簡易サーバーは対象外）');
   }
+  // ---- 段階⑤: 意味ごとの静的ページ・OG 画像・sitemap と、意味カードの X 共有ボタン ----
+  {
+    const mp = await fetch(base + 'm/m019/');
+    const mph = await mp.text();
+    ok(mp.status === 200 && mph.includes('<meta property="og:image" content="https://noun-gender.llll-ll.com/og/m019.jpg">') && mph.includes('<meta name="twitter:card" content="summary_large_image">'), `静的ページ /m/m019/ が 200・og:image と twitter:card を含む (${mp.status})`);
+    const og = await fetch(base + 'og/m019.jpg');
+    const ogb = Buffer.from(await og.arrayBuffer());
+    // ローカルの簡易サーバーは .jpg に Content-Type を付けない（application/octet-stream）ので、種別は JPEG のマジックバイトで見る
+    ok(og.status === 200 && ogb.length > 0 && ogb[0] === 0xff && ogb[1] === 0xd8 && ogb[2] === 0xff, `OG 画像 /og/m019.jpg が 200・JPEG (${og.status}, ${og.headers.get('content-type')}, ${ogb.length} bytes)`);
+    const sm5 = await (await fetch(base + 'sitemap.xml')).text();
+    ok(sm5.includes('<loc>https://noun-gender.llll-ll.com/m/m019/</loc>'), 'sitemap.xml に /m/m019/ がある');
+    const ctx5 = await browser.newContext({ viewport: { width: 1280, height: 900 }, locale: 'ja-JP' });
+    await ctx5.route(/api\.nostalgic\.llll-ll\.com/, (r) => r.fulfill({ status: 200, contentType: 'text/plain', body: '1' }));
+    const p5 = await ctx5.newPage();
+    await p5.goto(ENTRY + '#/m/m019'); await p5.waitForFunction(() => window.__ng && window.__ng.ready, null, { timeout: 8000 });
+    const share = p5.locator('#list .card[data-id=m019] a.share');
+    ok((await share.count()) === 1 && (await p5.locator('#list .card[data-id=m019] .fav').count()) === 1, '意味カード m019 に X 共有ボタン（星の隣）がある');
+    const href5 = (await share.getAttribute('href')) || '';
+    ok(href5.startsWith('https://twitter.com/intent/tweet') && href5.includes(encodeURIComponent('https://noun-gender.llll-ll.com/m/m019/')), `共有ボタンのリンク先が X intent で静的ページ /m/m019/ を指す (${href5.slice(0, 80)})`);
+    await ctx5.close();
+  }
   // ---- 言語チップの整列（トップの辞書言語・クイズの出題言語）: 幅一定のグリッドで左右の端がそろい、「すべて選択／解除」はチップの下の別行で等幅2列・グリッドと同じ幅 ----
   {
     const measure = (sel) => {
