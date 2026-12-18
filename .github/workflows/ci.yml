@@ -45,7 +45,7 @@ jobs:
         run: uv run --with jsonschema==4.26.0 --with pillow --with numpy --with scipy --with pytest python3 -m pytest scripts/tests -q
 
       - name: dist のビルド
-        run: uv run --with jsonschema==4.26.0 python3 scripts/build_site.py
+        run: uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py
 
       # playwright は検査用（リポの依存には入れない）。ブラウザは chromium を入れる
       - name: playwright の用意
