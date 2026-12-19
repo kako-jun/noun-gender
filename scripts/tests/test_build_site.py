@@ -238,6 +238,72 @@ def test_meaning_page_share_link(tree):
     assert rel is not None and "noopener" in rel.group(1)
 
 
+def _share_text(html):
+    """X 共有リンク（a.xshare）の text パラメータを URL デコードして返す。"""
+    tag = re.search(r'<a class="xshare"[^>]*>', html)
+    assert tag is not None
+    href = re.search(r'href="([^"]*)"', tag.group(0))
+    assert href is not None
+    query = urllib.parse.parse_qs(urllib.parse.urlparse(href.group(1).replace("&amp;", "&")).query)
+    return query["text"][0]
+
+
+def test_meaning_page_share_text_has_hashtag(tree):
+    """#35: シェア文は末尾に #LanguageLearning を付ける。"""
+    data, site, art, out = tree
+    bs.build(data, site, art, out, log=lambda *_: None)
+    html = (out / "m" / "m001" / "index.html").read_text(encoding="utf-8")
+    text = _share_text(html)
+    assert text.endswith("#LanguageLearning")
+    assert text == "desk — Definition of desk. #LanguageLearning"
+
+
+def test_meaning_page_share_text_long_gloss_keeps_hashtag(tree):
+    """#35: gloss が非常に長くても本文側がトリムされ、タグは完全な形で末尾に残る。"""
+    data, site, art, out = tree
+    m = json.loads((data / "m001.json").read_text(encoding="utf-8"))
+    m["gloss"]["en"] = ("A very long definition. " + "word " * 100).strip()  # 末尾空白はスキーマ違反
+    (data / "m001.json").write_text(json.dumps(m, ensure_ascii=False), encoding="utf-8")
+    bs.build(data, site, art, out, log=lambda *_: None)
+    html = (out / "m" / "m001" / "index.html").read_text(encoding="utf-8")
+    text = _share_text(html)
+    assert text.endswith("#LanguageLearning")  # タグが途中で切れていない
+    assert len(text) <= 200
+    # 本文が過剰に切り捨てられていない（見出し＋定義の冒頭がそのまま残り、上限近くまで使っている）
+    assert text.startswith("desk — A very long definition.")
+    assert len(text) > 180
+
+
+def test_meaning_page_share_text_without_gloss_has_hashtag(tree):
+    """#35: gloss の en が無い意味でも、シェア文は見出しのみ＋タグで、タグが末尾に付く。"""
+    data, site, art, out = tree
+    m = json.loads((data / "m001.json").read_text(encoding="utf-8"))
+    m["gloss"]["en"] = None
+    (data / "m001.json").write_text(json.dumps(m, ensure_ascii=False), encoding="utf-8")
+    bs.build(data, site, art, out, log=lambda *_: None)
+    html = (out / "m" / "m001" / "index.html").read_text(encoding="utf-8")
+    text = _share_text(html)
+    assert text.endswith("#LanguageLearning")
+    assert text == "desk #LanguageLearning"  # gloss 無しなので「 — 」区切りも定義文も入らない
+    assert len(text) <= 200
+
+
+def test_meaning_page_share_text_long_headline_without_gloss_keeps_hashtag(tree):
+    """#35: gloss が無く見出しのみが長い場合も、見出し側がトリムされタグは完全な形で末尾に残る。"""
+    data, site, art, out = tree
+    m = json.loads((data / "m002.json").read_text(encoding="utf-8"))
+    m["gloss"]["en"] = None
+    m["words"]["en"][0]["word"] = "headline" * 30  # 200字を超える見出し（1語）
+    m["example"]["en"] = f"I see the **{m['words']['en'][0]['word']}**."  # 例文の **語** は語と一致させる（検査要件）
+    (data / "m002.json").write_text(json.dumps(m, ensure_ascii=False), encoding="utf-8")
+    bs.build(data, site, art, out, log=lambda *_: None)
+    html = (out / "m" / "m002" / "index.html").read_text(encoding="utf-8")
+    text = _share_text(html)
+    assert text.endswith("#LanguageLearning")  # タグが途中で切れていない
+    assert len(text) <= 200
+    assert text.startswith("headlineheadline")  # 見出しの冒頭は残っている
+
+
 def test_sitemap_and_headers_for_meaning_pages(tree):
     """段階⑤: sitemap はトップ＋意味ごと（計3件）、_headers に /og/* のキャッシュ規則。"""
     data, site, art, out = tree

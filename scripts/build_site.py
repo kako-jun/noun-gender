@@ -66,6 +66,7 @@ HEADERS = """# 静的アセットの配信ヘッダ（Cloudflare Workers static 
 ROBOTS = "User-agent: *\nAllow: /\n\nSitemap: https://noun-gender.llll-ll.com/sitemap.xml\n"
 
 BASE_URL = "https://noun-gender.llll-ll.com"
+SHARE_HASHTAG = "#LanguageLearning"  # 意味ページの X シェア文の末尾に付けるハッシュタグ（#35）
 # 辞書言語の並び（正本は site/js/i18n.js の DICT_LANG_ORDER。静的ページの語の表もこの順）
 DICT_LANG_ORDER = ["en", "ja", "zh", "fr", "de", "es", "it", "pt", "ru", "ar", "hi"]
 # 分野名の英語表記（site/js/i18n.js の DOMAIN の en）
@@ -225,7 +226,11 @@ def meaning_page_html(m: dict) -> str:
         "inLanguage": [lang for lang in DICT_LANG_ORDER if m["words"].get(lang)],
         "isPartOf": {"@type": "DefinedTermSet", "@id": f"{BASE_URL}/#dictionary"},
     }
-    share_text = _trim(f"{headline} — {gloss_en}", 200) if gloss_en else headline
+    # タグが200字制限で切れないよう、本文を先にタグ分（空白込み）短くトリムしてから末尾に付ける
+    share_tag = f" {SHARE_HASHTAG}"
+    share_body = (_trim(f"{headline} — {gloss_en}", 200 - len(share_tag)) if gloss_en
+                  else _trim(headline, 200 - len(share_tag)))
+    share_text = share_body + share_tag
     tweet = ("https://twitter.com/intent/tweet?text=" + urllib.parse.quote(share_text)
              + "&url=" + urllib.parse.quote(url))
     pic = (f'<img class="pic" src="/{_esc(m["art"])}" alt="{_esc(gloss_en)}" width="72" height="72">'
