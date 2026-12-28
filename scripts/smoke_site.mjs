@@ -759,6 +759,8 @@ try {
     ok((await share.count()) === 1 && (await p5.locator('#list .card[data-id=m019] .fav').count()) === 1, '意味カード m019 に X 共有ボタン（星の隣）がある');
     const href5 = (await share.getAttribute('href')) || '';
     ok(href5.startsWith('https://twitter.com/intent/tweet') && href5.includes(encodeURIComponent('https://noun-gender.llll-ll.com/m/m019/')), `共有ボタンのリンク先が X intent で静的ページ /m/m019/ を指す (${href5.slice(0, 80)})`);
+    const text5 = new URL(href5).searchParams.get('text') || '';
+    ok(text5.endsWith(' #LanguageLearning'), `共有ボタンの投稿文の末尾に #LanguageLearning がある (${text5.slice(-40)})`);
     await ctx5.close();
   }
   // ---- 言語チップの整列（トップの辞書言語・クイズの出題言語）: 幅一定のグリッドで左右の端がそろい、「すべて選択／解除」はチップの下の別行で等幅2列・グリッドと同じ幅 ----

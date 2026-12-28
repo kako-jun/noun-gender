@@ -152,10 +152,11 @@ const ICON_DICE = '<svg class="dice" viewBox="0 0 20 20" width="18" height="18" 
 const ICON_QUIZ = '<svg class="dice qzi" viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="7.2"/><path d="M7.6 7.8c.2-1.3 1.2-2 2.4-2 1.3 0 2.3.8 2.3 1.9 0 1.7-2.3 1.7-2.3 3.4"/><circle cx="10" cy="13.9" r=".5"/></svg>';
 const ICON_CP = '<svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="6.5" width="9" height="11" rx="1"/><path d="M4.5 13.5V3.5h8"/></svg>';
 const ICON_SHARE = '<svg viewBox="0 0 20 20" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12.5v-9"/><path d="M6.2 5.8L10 2.2l3.8 3.6"/><path d="M4 9.5V17h12V9.5"/></svg>';
-// 共有: 意味ごとの静的ページ（/m/{id}/）を X で共有する。文は見出し語（titleText の平文）＋今の UI 言語の定義の抜粋
+// 共有: 意味ごとの静的ページ（/m/{id}/）を X で共有する。文は見出し語（titleText の平文）＋今の UI 言語の定義の抜粋＋ハッシュタグ
+const SHARE_HASHTAG = '#LanguageLearning'; // scripts/build_site.py の SHARE_HASHTAG と揃える
 const shareBtn = (m) => {
   const gl = pick(m.gloss), excerpt = gl ? (gl.t.length > 100 ? gl.t.slice(0, 100) + '…' : gl.t) : '';
-  const text = titleText(m) + (excerpt ? ' — ' + excerpt : '');
+  const text = titleText(m) + (excerpt ? ' — ' + excerpt : '') + ' ' + SHARE_HASHTAG;
   const url = `https://noun-gender.llll-ll.com/m/${m.id}/`;
   const href = `https://twitter.com/intent/tweet?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
   return `<a class="tool share" href="${esc(href)}" target="_blank" rel="noopener" title="${esc(t('share'))}" aria-label="${esc(t('share'))}">${ICON_SHARE}</a>`;
