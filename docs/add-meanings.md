@@ -48,7 +48,7 @@ WORK=$(mktemp -d)        # 作業ファイルはリポの外に置き、コミ�
 
 | 出力 | 扱い |
 |---|---|
-| `external=no` | 性の外部データが取れない。新しい束は作らず（PR も作らず）、Issue に書いて終了する（下の「証明書の検証で届かないとき」も見る） |
+| `external=no` | 性の外部データが取れない（理由が証明書の検証なら、先に下の「証明書の検証で届かないとき」を試す）。新しい束は作らず（PR も作らず）、Issue に書いて終了する |
 | `codex=no` | 性の独立判定に codex を使えない。外部で性が取れない語は `checked: false` のまま（画面は「未検証」表示）。性を推測で確定しない |
 | `images=no` | 「画像を作れない環境」の扱い |
 
@@ -130,7 +130,7 @@ uv run python3 $P/external_gender.py . --ids $IDS --cache $WORK/kk --out $WORK/e
 uv run python3 $P/external_gender.py . --apply $WORK/ext.json          # 採用値と違う語が DIFF で出る
 ```
 
-- **外部データ（kaikki＝Wiktionary、無ければ en.wiktionary の見出し）の性が採用値**。`DIFF` の語は patch の性（と冠詞・複数冠詞）を直して `apply_patch.py` から やり直す。例外は mf の規約に当たる語だけ。
+- **外部データ（kaikki＝Wiktionary、無ければ en.wiktionary の見出し）の性が採用値**。`DIFF` の語は patch の性（と冠詞・複数冠詞）を直して `apply_patch.py` から やり直す。例外は mf の規約に当たる語と、下の「`primary.json` に書く例外」だけ。
 - 旧データの性と patch を書いたモデルの性は参考値で、確定の根拠にしない。
 - kaikki は1語1〜2秒かかるので長い束は背景で回す。通信エラーは `error` になるので引き直す。
 
@@ -151,6 +151,7 @@ uv run python3 $P/finalize_evidence.py . $IDS --ext $WORK/ext.json --claude $WOR
 `--write` は性の確定が済んだ印（`stage` の `gender`）を付ける。これが無い意味は公開も在庫の削除もされない。
 
 - `要修正` — 外部の性が採用値と違う。直す（残っている意味には性の確定の済み印が付かない）。mf の規約などで採用値を保つ例外は、一次資料を確かめて `primary.json` に書き、`--primary` を付けて再実行する。
+  - `primary.json` に書く例外: (a) 複数専用語は `要修正`（外部で取れない語は `判定待ち`）になる。どちらも `"mNNN:lang:語":"—"` を書く。(b) 同じ綴りで語義により性が違う語（it finale、pt final など）は外部が別の語義の性を取ることがある。この意味の性を一次資料で確かめて書く。(c) `wikitext` で取れた性は別の項目のものだった例がある（ar ريش）。`要修正` が出なくても、`status=wikitext` の語は辞書の見出しを確かめる。
 - `判定待ち` — 外部で取れず、2社がそろわない。各言語版 Wiktionary の見出しで決まれば `$WORK/primary.json`（`{"mNNN:hi:語":"f"}`）に書き、`--primary` を付けて再実行。決まらなければ `checked: false` のまま残す。
 - `CODEX差` — 外部で取れた語で codex が違う。外部を優先し、一次資料で確かめる。
 - `checked: true` になる条件は、性のある言語は外部データ、または claude と codex の両方の一致。
@@ -164,7 +165,9 @@ patch を書いたのと別のレビュー担当に、この束の `data/pending
 - 定義と例文（循環定義、直訳臭、誤字、句読点の全角半角、ar の格・ru の述語や斜格で語形が合わない文）。
 - ja・en・zh の語が自然か。
 
-重大度 must / should / nit で挙げさせ、**全件直す**（直し案は機械検査に通してから採る。事実と違う提案は理由を記録して却下）。定義・例文・tier だけの直しは `data/pending/mNNN.json` を直接編集してよい。**語を足す・消す・性を変える直しは patch に戻して手順2・3をやり直す**。
+重大度 must / should / nit で挙げさせ、**全件直す**（直し案は機械検査に通してから採る。事実と違う提案は理由を記録して却下）。near の語の専用定義・例文は保存されないので、それ自体は直さない（語・冠詞・性・複数形・tier は直す）。直した後はもう一度レビューし、must・should が無くなるまで繰り返す。定義・例文・tier だけの直しは `data/pending/mNNN.json` を直接編集してよい。**語を足す・消す・性を変える直しは patch に戻して手順2・3をやり直す**。
+
+直したあと、直した箇所だけをもう一度独立のレビュー担当に見せる（直し案どうしが新しい不整合を作ることがある）。
 
 指摘を直し終えたら、レビュー済みの印（`stage` の `review`）を付ける。レビュー担当が自然と判断した ja・en・zh の語は `$WORK/reviewed.json`（`["m102:ja:語", …]`）にして、根拠も付ける。
 
@@ -271,7 +274,9 @@ uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py
 npx wrangler deploy --config wrangler.site.jsonc
 ```
 
-社内 CA などで TLS を差し替えるネットワークでは、`NODE_EXTRA_CA_CERTS` にその CA 証明書のファイルを指定する。
+今回の束で `data/meanings/` に入った意味があるときだけ、配ったあと（自動の場合は main の CI と deploy の完了後）に本番で確かめる: `/meanings.json` の件数が `status.py` の公開数と同じこと（最大300秒キャッシュされる）、新しい `/m/mNNN/` と `/meaning-art/mNNN.webp` が 200 を返すこと。合わなければ Issue #39 に書く。`data/pending/` だけの束は公開されないので、この確認はしない。secret が無ければ自動では配られない。
+
+独自の CA などで TLS を差し替えるネットワークでは、`NODE_EXTRA_CA_CERTS` にその CA 証明書のファイルを指定する。
 
 ## 迷いやすい点
 
