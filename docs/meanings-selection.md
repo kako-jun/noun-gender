@@ -1,6 +1,6 @@
 # 最初の100意味の選定（暫定・Issue #8）
 
-旧データ（`data/words/` の4,592語＝在庫）から選んだ最初の100意味。設計第3版の合意前の暫定。データの形は `data/schema/meaning.schema.json`、検査は `scripts/validate_meanings.py`。
+在庫（`data/words/`。当初4,592語）から選んだ最初の100意味と m101 の記録。以後の束の選び方は [add-meanings.md](./add-meanings.md)（`next_batch.py` が順番を決め、選定表は足さない）。使った語義は在庫から消してある。データの形は `data/schema/meaning.schema.json`、検査は `scripts/validate_meanings.py`。
 
 ## 選び方
 
@@ -136,4 +136,4 @@
 | m098 | life#1 | abstract |  |
 | m099 | dream#1 | abstract |  |
 | m100 | truth#1 | abstract |  |
-| m101 | day#2 | time | m067 の「単位としての日」から分けた「朝から晩まで過ごす丸一日（一日）」。ja の m067 は「日」、m101 は「一日」 |
+| m101 | day#d1 | time | m067 の「単位としての日」から分けた「朝から晩まで過ごす丸一日（一日）」。ja の m067 は「日」、m101 は「一日」 |

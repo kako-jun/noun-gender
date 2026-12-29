@@ -1,6 +1,6 @@
 {
-  // 新サイト（静的アセットのみ）。本番 noun-gender.llll-ll.com に配信する（2026-12-17 切替）。旧サイト（wrangler.jsonc）には触れない別設定。
-  // デプロイ: uv run --with jsonschema==4.26.0 python3 scripts/build_site.py の後に  npx wrangler deploy --config wrangler.site.jsonc
+  // 静的アセットのみ。本番 noun-gender.llll-ll.com に配る。
+  // デプロイ: scripts/build_site.py の後に npx wrangler deploy --config wrangler.site.jsonc（docs/add-meanings.md「配る」）
   "name": "noun-gender",
   "compatibility_date": "2024-12-01",
   "workers_dev": false,

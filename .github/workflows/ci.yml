@@ -1,5 +1,4 @@
-# 新サイト（静的・意味中心）の検査。データの検査・pytest・dist のビルド・実ブラウザのスモークテスト。
-# 旧アプリ用の app.yml・data.yml は、旧コードを削除するとき（docs/site-architecture.md「切替の手順」）に一緒に削除する。
+# データの検査・pipeline と サイトのテスト・dist のビルド・実ブラウザのスモークテスト。
 name: ci
 
 on:
@@ -41,11 +40,23 @@ jobs:
       - name: 意味データの検査
         run: uv run --with jsonschema==4.26.0 python3 scripts/validate_meanings.py
 
+      - name: 挿絵待ち（data/pending/）の検査
+        run: uv run --with jsonschema==4.26.0 python3 scripts/validate_meanings.py --no-art data/pending
+
+      - name: 在庫の検査（使った語義が残っていない）
+        run: uv run --with jsonschema==4.26.0 python3 scripts/pipeline/check_queue.py
+
       - name: pytest
         run: uv run --with jsonschema==4.26.0 --with pillow --with numpy --with scipy --with pytest python3 -m pytest scripts/tests -q
 
+      - name: 次の束が選べる（書かない）
+        run: uv run --with jsonschema==4.26.0 --with wordfreq==3.1.1 python3 scripts/pipeline/next_batch.py 3 --images no --dry-run
+
       - name: dist のビルド
         run: uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py
+
+      - name: デプロイ設定の確認（配らない）
+        run: npm ci && npx --no-install wrangler deploy --config wrangler.site.jsonc --dry-run
 
       # playwright は検査用（リポの依存には入れない）。ブラウザは chromium を入れる
       - name: playwright の用意

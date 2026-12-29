@@ -17,7 +17,7 @@
 完成検査（既定。骨組みの段階は --skeleton で外す）:
     - 性のある言語（fr de es it pt）の語は article が null でない（複数専用語は plural=null かつ pluralArticle 非 null なら可）
     - gloss・example が11言語とも非 null
-    - art/{id}.webp が存在し 1 バイト以上 10KB 以下
+    - art/{id}.webp が存在し 1 バイト以上 10KB 以下（--no-art で外す。挿絵待ちの data/pending/ 用）
 警告:
     - 語が1つも無い言語がある（語が無い言語は空のままでよい）
 
@@ -78,7 +78,7 @@ def load_schema():
     return json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
 
 
-def check_meaning(data, filename, validator, complete=False, art_dir=None):
+def check_meaning(data, filename, validator, complete=False, art_dir=None, art=True):
     """1意味のエラー（文字列の一覧）と警告を返す。"""
     errors, warnings = [], []
     for e in sorted(validator.iter_errors(data), key=lambda x: list(x.absolute_path)):
@@ -106,22 +106,22 @@ def check_meaning(data, filename, validator, complete=False, art_dir=None):
                 pass
             elif g not in GENDER_ALLOWED[lang]:
                 errors.append(f"{where}: {lang} の gender に {g!r} は使えない（許容 {sorted(GENDER_ALLOWED[lang])}）")
-            art = w["article"]
-            if art is not None and lang in ARTICLE_GENDER and g not in ("mf", "—"):
-                allowed = ARTICLE_GENDER[lang].get(art.lower())
+            article = w["article"]
+            if article is not None and lang in ARTICLE_GENDER and g not in ("mf", "—"):
+                allowed = ARTICLE_GENDER[lang].get(article.lower())
                 # 例外: es は語頭アクセントのある a-/ha- で始まる女性名詞が el を取る（el agua・el águila・el hacha）。
                 # アクセント位置は機械で判定できないので、a・á・ha・há で始まる語に限り el+f を許す。
                 es_el_f = (
-                    lang == "es" and art.lower() == "el" and g == "f"
+                    lang == "es" and article.lower() == "el" and g == "f"
                     and re.match(r"^(?:h?[aá])", unicodedata.normalize("NFC", w["word"]).lower())
                 )
                 if allowed is not None and g not in allowed and not es_el_f:
-                    errors.append(f"{where}: 冠詞 {art!r} と gender {g!r} が合わない")
-            if complete and art is None and lang in ARTICLE_LANGS:
+                    errors.append(f"{where}: 冠詞 {article!r} と gender {g!r} が合わない")
+            if complete and article is None and lang in ARTICLE_LANGS:
                 # 複数専用語（ciseaux・Eltern 等）は plural=null で pluralArticle だけを持つ形を許す
                 if not (w["plural"] is None and w["pluralArticle"] is not None):
                     errors.append(f"{where}: {lang} は冠詞が要る（article が null）")
-            if art is not None and lang in ("ja", "en", "zh", "ru", "ar", "hi") and lang != "ar":
+            if article is not None and lang in ("ja", "en", "zh", "ru", "hi"):
                 errors.append(f"{where}: {lang} に冠詞は付けない")
             if not CHAR_RE[lang].match(unicodedata.normalize("NFC", w["word"])):
                 errors.append(f"{where}: {lang} の語に使えない文字が混ざっている")
@@ -153,7 +153,9 @@ def check_meaning(data, filename, validator, complete=False, art_dir=None):
             if ex[lang] is None:
                 errors.append(f"example.{lang}: null（完成検査では11言語とも要る）")
         art_path = Path(art_dir or ART_DIR) / data["art"]
-        if not art_path.is_file():
+        if not art:
+            pass
+        elif not art_path.is_file():
             errors.append(f"挿絵 {art_path.name} が無い")
         else:
             size = art_path.stat().st_size
@@ -173,7 +175,7 @@ def collect_files(paths):
     return files
 
 
-def run(paths, strict=False, out=print, complete=False, art_dir=None):
+def run(paths, strict=False, out=print, complete=False, art_dir=None, art=True):
     from jsonschema import Draft202012Validator
 
     validator = Draft202012Validator(load_schema())
@@ -187,7 +189,7 @@ def run(paths, strict=False, out=print, complete=False, art_dir=None):
             out(f"ERROR {f.name}: 読めない: {e}")
             n_err += 1
             continue
-        errors, warnings = check_meaning(data, f.name, validator, complete=complete, art_dir=art_dir)
+        errors, warnings = check_meaning(data, f.name, validator, complete=complete, art_dir=art_dir, art=art)
         if not errors:
             mid, src = data["id"], data["source"]
             if mid in ids:
@@ -210,6 +212,7 @@ def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("paths", nargs="*", help="ファイルかディレクトリ（既定 data/meanings/）")
     ap.add_argument("--skeleton", action="store_true", help="骨組み段階用。完成検査（article・gloss・example・挿絵）を外す")
+    ap.add_argument("--no-art", action="store_true", help="挿絵の検査だけ外す（data/pending/ 用）")
     ap.add_argument("--strict", action="store_true", help="警告があれば終了コード 1")
     args = ap.parse_args(argv)
     paths = args.paths or [MEANINGS_DIR]
@@ -217,7 +220,7 @@ def main(argv=None):
         if not Path(p).exists():
             print(f"パスが無い: {p}", file=sys.stderr)
             return 2
-    return run(paths, strict=args.strict, complete=not args.skeleton)
+    return run(paths, strict=args.strict, complete=not args.skeleton, art=not args.no_art)
 
 
 if __name__ == "__main__":
