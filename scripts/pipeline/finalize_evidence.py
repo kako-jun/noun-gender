@@ -15,7 +15,8 @@ ja en zh（性なし）の語は --reviewed で渡した分だけ evidence に c
 出力: 要修正（外部の性が採用値と違う）・判定待ち（外部で取れず2社が割れた・欠けた）・codex の食い違い（外部で取れた語）。
 性は書き換えない（直すのは人。mf の語は答えが m/f/mf のどれかなら一致扱い）。--write で evidence/checked を書き、
 data/pending/ の意味に「性の確定が済んだ」印を付ける。--mark-reviewed は「言語面レビューが済んだ」印も付ける。
---claude / --codex を省いたときは、すでに付いている claude / codex の根拠を残す（語を書き直せば apply_patch が消す）。
+--claude / --codex / --primary を省いたときは、すでに付いている claude / codex / kaikki の根拠を残す（語を書き直せば apply_patch が消す）。
+「要修正」が残る意味には性の確定の済み印を付けない（付いていれば外す）。
 """
 import argparse, json
 from pathlib import Path
@@ -39,6 +40,7 @@ files = sorted(root.glob("m*.json")) if a.ids == "all" else [root / f"{i}.json" 
 n_fix = n_wait = n_cx = n_ext = n_un = 0
 for f in files:
     d = json.loads(f.read_text(encoding="utf-8"))
+    fix_before = n_fix
     for lang, ws in d["words"].items():
         if lang in ("ja", "en", "zh"):
             for w in ws:
@@ -53,14 +55,16 @@ for f in files:
             r = ext.get(wid, {"status": "none"})
             ev = []
             kept = set(w.get("evidence", []))
+            # 一次資料で決めた性: 今回の primary が一致するか、primary を省いて既存の kaikki がある
+            by_primary = (primary.get(wid) is not None and ok(primary[wid])) if a.primary else "kaikki" in kept
             if r["status"] in ("single", "gloss", "wikitext"):
                 n_ext += 1
                 es = set(r["external"].split(","))
-                if g in es or (g == "mf" and es & {"m", "f", "mf"}):
+                if g in es or (g == "mf" and es & {"m", "f", "mf"}) or by_primary:
                     ev.append("kaikki")
                 else:
                     n_fix += 1
-                    print(f"要修正 {wid} 採用={g} 外部={r['external']}（外部の性を採用する。mf・例外は根拠を書く）")
+                    print(f"要修正 {wid} 採用={g} 外部={r['external']}（外部の性を採用する。例外は一次資料で決めて --primary に書く）")
                 if not a.codex and "codex" in kept:
                     ev.append("codex")
                 elif codex.get(wid) is not None:
@@ -75,7 +79,7 @@ for f in files:
                     ev.append("claude")
                 if ok(codex.get(wid)) if a.codex else "codex" in kept:
                     ev.append("codex")
-                if primary.get(wid) is not None and ok(primary[wid]):
+                if by_primary:
                     ev.append("kaikki")
                 if "kaikki" not in ev and len(ev) < 2:
                     n_wait += 1
@@ -84,6 +88,7 @@ for f in files:
             w["checked"] = "kaikki" in ev or {"claude", "codex"} <= set(ev)
     if a.write:
         if a.dir == "pending":
-            d["stage"] = sorted(set(d.get("stage", [])) | {"gender"} | ({"review"} if a.mark_reviewed else set()))
+            stage = set(d.get("stage", [])) | ({"review"} if a.mark_reviewed else set())
+            d["stage"] = sorted(stage | {"gender"} if n_fix == fix_before else stage - {"gender"})
         f.write_text(json.dumps(d, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"done: 外部で取れた={n_ext} 外部で取れなかった={n_un} 要修正={n_fix} 判定待ち={n_wait} codex差={n_cx}{' 書き込み済み' if a.write else ' (dry-run)'}")

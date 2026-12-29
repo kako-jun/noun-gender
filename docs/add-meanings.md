@@ -36,17 +36,7 @@ uv run python3 scripts/pipeline/open_batches.py
 - 終了コード 2（`gh` が無いなど）は、同じ条件（タイトルが `meanings:`、ブランチが `meanings/`、または `data/meanings/`・`data/pending/`・`data/words/` を変える open な PR）を別の手段で確かめる。確かめられなければ始めない。
 - 道具: `git`、`gh`、`uv`、Node（`.node-version`）。Python は必ず `uv run python3`。
 
-**作業の前に draft PR を作って束を確保する**:
-
-```bash
-git switch -c meanings/$(date +%Y%m%d-%H%M)     # 環境がブランチ名を決める場合はそのままでよい
-git commit --allow-empty -m "meanings: 束の開始（#39）"
-git push -u origin HEAD
-gh pr create --draft --base main --title "meanings: $(date +%Y-%m-%d) の束" --body "作業中（#39）"
-uv run python3 scripts/pipeline/open_batches.py --mine <作った PR の番号>
-```
-
-2つ目の `open_batches.py` が 1 なら、ほぼ同時に始めた相手がいる。自分の PR を `gh pr close <番号> --delete-branch` で閉じて終了する。作るものが無かった場合も閉じる。
+次に、この環境で何ができるかと在庫を調べる。**束を確保する前に行う**（作れないなら PR を作らない）。
 
 ```bash
 uv run python3 scripts/pipeline/check_env.py
@@ -58,7 +48,7 @@ WORK=$(mktemp -d)        # 作業ファイルはリポの外に置き、コミ�
 
 | 出力 | 扱い |
 |---|---|
-| `external=no` | 性の外部データが取れない。新しい束は作らず、Issue に書いて終了する（下の「証明書の検証で届かないとき」も見る） |
+| `external=no` | 性の外部データが取れない。新しい束は作らず（PR も作らず）、Issue に書いて終了する（下の「証明書の検証で届かないとき」も見る） |
 | `codex=no` | 性の独立判定に codex を使えない。外部で性が取れない語は `checked: false` のまま（画面は「未検証」表示）。性を推測で確定しない |
 | `images=no` | 「画像を作れない環境」の扱い |
 
@@ -67,6 +57,24 @@ WORK=$(mktemp -d)        # 作業ファイルはリポの外に置き、コミ�
 **証明書の検証で届かないとき**: 理由が `CERTIFICATE_VERIFY_FAILED` なら、CA 証明書の指定（`SSL_CERT_FILE`）を確かめる。TLS を差し替えるネットワークの CA は Python 3.13 以降の厳格な検証で拒まれることがあり、そのときは通信する手順（`check_env.py`・`external_gender.py`）を `uv run --python 3.12 python3 …` で動かす。検証そのものは切らない。
 
 **画像を作れない環境**（Claude Duet は画像を作れない）: `next_batch` に `--images no` を付け、手順5を飛ばし、意味は `data/pending/` に置いたまま PR を出す。画像をコード（PIL・SVG・canvas など）で描いて代わりにしない。
+
+**作業の前に draft PR を作って束を確保する**:
+
+```bash
+git switch -c meanings/$(date +%Y%m%d-%H%M)     # 環境がブランチ名を決める場合はそのままでよい
+git commit --allow-empty -m "meanings: 束の開始（#39）"
+git push -u origin HEAD
+gh pr create --draft --base main --title "meanings: $(date +%Y-%m-%d) の束" --body "作業中（#39）"
+uv run python3 scripts/pipeline/open_batches.py --mine <作った PR の番号>
+```
+
+2つ目の `open_batches.py` が 1 なら、ほぼ同時に始めた相手がいる。自分の PR を閉じて終了する。
+
+**コミットする成果（意味・捨てた語義の記録）が無いまま終わる場合は、理由を問わず、PR を閉じてブランチを消す**（空の draft PR が残ると以後の束がすべて止まる）。
+
+```bash
+gh pr close <番号> --delete-branch
+```
 
 ## 1. 束を選ぶ
 
@@ -142,7 +150,7 @@ uv run python3 $P/finalize_evidence.py . $IDS --ext $WORK/ext.json --claude $WOR
 
 `--write` は性の確定が済んだ印（`stage` の `gender`）を付ける。これが無い意味は公開も在庫の削除もされない。
 
-- `要修正` — 外部の性が採用値と違う。直す。
+- `要修正` — 外部の性が採用値と違う。直す（残っている意味には性の確定の済み印が付かない）。mf の規約などで採用値を保つ例外は、一次資料を確かめて `primary.json` に書き、`--primary` を付けて再実行する。
 - `判定待ち` — 外部で取れず、2社がそろわない。各言語版 Wiktionary の見出しで決まれば `$WORK/primary.json`（`{"mNNN:hi:語":"f"}`）に書き、`--primary` を付けて再実行。決まらなければ `checked: false` のまま残す。
 - `CODEX差` — 外部で取れた語で codex が違う。外部を優先し、一次資料で確かめる。
 - `checked: true` になる条件は、性のある言語は外部データ、または claude と codex の両方の一致。
@@ -164,7 +172,13 @@ patch を書いたのと別のレビュー担当に、この束の `data/pending
 uv run python3 scripts/pipeline/finalize_evidence.py . $IDS --ext $WORK/ext.json --reviewed $WORK/reviewed.json --mark-reviewed --write
 ```
 
-手順3で作った `claude.json`・`codex.json` があれば `--claude`・`--codex` も付ける（省いても、付いている根拠は残る）。レビュー担当が Claude 系でなければ `--reviewed` を外し、`--mark-reviewed` だけ付ける（ja・en・zh は `checked: false` のまま）。
+途中で止まった束を `todo=review` だけで再開する場合、前の `WORK` の `ext.json` はもう無い。上のコマンドの前に取り直す（`IDS` はその意味の ID）。
+
+```bash
+uv run python3 scripts/pipeline/external_gender.py . --ids $IDS --cache $WORK/kk --out $WORK/ext.json --workers 6
+```
+
+一次資料で決めた性の根拠は、`--primary` を省いても残る。手順3で作った `claude.json`・`codex.json` があれば `--claude`・`--codex` も付ける（省いても、付いている根拠は残る）。レビュー担当が Claude 系でなければ `--reviewed` を外し、`--mark-reviewed` だけ付ける（ja・en・zh は `checked: false` のまま）。
 
 ## 5. 挿絵（画像を作れる環境だけ）
 
@@ -200,8 +214,8 @@ uv run --with jsonschema==4.26.0 python3 scripts/pipeline/status.py
 
 画像を作れる環境が、新しい束を作らずに `data/pending/` の意味へ挿絵だけを付けて公開する場合。
 
-1. 「始める前の確認」をする（draft PR の確保も同じ）。
-2. `uv run --with jsonschema==4.26.0 --with wordfreq==3.1.1 python3 scripts/pipeline/next_batch.py 10 --images yes --finish-only --out "$WORK/batch.json"`。挿絵待ちだけが `art` として出る（0件なら PR を閉じて終了）。
+1. 「始める前の確認」をする（draft PR の確保も同じ）。`status.py` の挿絵待ちが0、または `images=no` なら、PR を作らず終了する。
+2. `uv run --with jsonschema==4.26.0 --with wordfreq==3.1.1 python3 scripts/pipeline/next_batch.py 10 --images yes --finish-only --out "$WORK/batch.json"`。挿絵待ちだけが `art` として出る（0件なら PR を閉じてブランチを消して終了）。
 3. 手順5（題材は各意味の英語の定義と語から決める）→ 手順6 → 手順7。
 
 性と言語面の確定は pending に置いた時点で済んでいるので、やり直さない。`checked: false` の語はそのまま（画面は「未検証」表示）。
@@ -245,7 +259,7 @@ gh pr merge <番号> --merge --delete-branch --match-head-commit $(git rev-parse
 
 ### 失敗したとき
 
-条件を満たせない、道具が壊れている、同じ失敗が2回続く、のどれかなら **止める**。無理にマージしない。Issue #39 に、何をして何が出たか、残っているブランチ・PR を書く。PR は開いたままにする（人が片付けるまで次の束は始まらない）。
+条件を満たせない、道具が壊れている、同じ失敗が2回続く、のどれかなら **止める**。無理にマージしない。Issue #39 に、何をして何が出たか、残っているブランチ・PR を書く。コミットした成果がある PR は開いたままにする（人が片付けるまで次の束は始まらない）。成果が無ければ PR を閉じてブランチを消す。
 
 ## 配る
 

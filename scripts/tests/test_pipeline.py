@@ -176,11 +176,11 @@ def test_ids_beyond_999_sort_numerically(tmp_path):
     assert [f.stem for f in lg.meaning_files(tmp_path)] == ["m999", "m1000"]
 
 
-def finalize(root, *extra):
-    ext = root / "ext.json"
-    ext.write_text("{}", encoding="utf-8")
+def finalize(root, *extra, ext=None):
+    path = root / "ext.json"
+    path.write_text(json.dumps(ext or {}), encoding="utf-8")
     subprocess.run([sys.executable, str(ROOT / "scripts" / "pipeline" / "finalize_evidence.py"), str(root), "m001",
-                    "--ext", str(ext), "--write", *extra], check=True, capture_output=True)
+                    "--ext", str(path), "--write", *extra], check=True, capture_output=True)
     return lg.read_json(lg.pending_dir(root) / "m001.json")
 
 
@@ -265,3 +265,37 @@ def test_batch_pr_is_detected_without_the_branch_prefix():
     prs = [pr(1, "meanings: a"), pr(2, head="meanings/a"), pr(3, files=["data/pending/m001.json"]), pr(4, files=["README.md"])]
     assert [p["number"] for p in open_batches.blockers(prs)] == [1, 2, 3]
     assert [p["number"] for p in open_batches.blockers(prs, mine=2)] == [1]
+
+
+def test_primary_decision_survives_later_runs_without_primary(repo):
+    make_batch(repo, 1)
+    assert apply_patch.apply(repo, [patch("m001")]) == []
+    primary = repo / "primary.json"
+    primary.write_text(json.dumps({"m001:fr:eau": "f"}), encoding="utf-8")
+    assert finalize(repo, "--primary", str(primary))["words"]["fr"][0]["evidence"] == ["kaikki"]
+    word = finalize(repo, "--mark-reviewed")["words"]["fr"][0]
+    assert word["evidence"] == ["kaikki"] and word["checked"] is True
+
+
+def test_no_gender_stamp_while_a_mismatch_remains(repo):
+    make_batch(repo, 1)
+    assert apply_patch.apply(repo, [patch("m001")]) == []
+    ext = {"m001:fr:eau": {"status": "single", "external": "m"}}
+    assert finalize(repo, "--mark-reviewed", ext=ext)["stage"] == ["review"]
+    primary = repo / "primary.json"
+    primary.write_text(json.dumps({"m001:fr:eau": "f"}), encoding="utf-8")
+    assert finalize(repo, "--primary", str(primary), ext=ext)["stage"] == ["gender", "review"]
+    assert finalize(repo, ext=ext)["stage"] == ["gender", "review"]
+
+
+def test_check_diff_rejects_new_queue_files_and_changed_pending_source(repo):
+    make_batch(repo, 1)
+    write(repo, [patch("m001")])
+    consume.consume(repo)
+    commit(repo)
+    put(repo, "added", ["new"])
+    f = lg.pending_dir(repo) / "m001.json"
+    lg.write_json(f, {**lg.read_json(f), "source": "book#1"})
+    subprocess.run(["git", "add", "-A"], cwd=repo, check=True)
+    errors = "\n".join(check_diff.check(repo, "HEAD"))
+    assert "added.json" in errors and "source が water#1 から book#1" in errors

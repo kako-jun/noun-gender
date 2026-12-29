@@ -4,8 +4,9 @@
   uv run --with jsonschema==4.26.0 python3 scripts/pipeline/check_diff.py --base origin/main
 
 - 在庫から消えた語義は、data/meanings/・data/pending/ の source か data/discarded.jsonl にある
-- 在庫の語義は消すだけ（書き換え・追加をしない）
+- 在庫の語義は消すだけ（書き換え・追加をしない。語ファイルも増やさない）
 - 公開済みの data/meanings/ と art/ は変えない・消さない
+- data/pending/ の意味の source は書き換えない
 - data/pending/ から消えた意味は、data/meanings/ へ移ったか、記録して捨てた
 - data/discarded.jsonl は追記だけ
 人が意図して直す PR は、人が PR にラベル manual-data-edit を付ける（CI は指摘を出すだけで通す。自動マージはしない）。
@@ -42,6 +43,8 @@ def check(root, base):
     for line in lines:
         status, path = line.split("\t", 1)
         if status == "A":
+            if path.startswith("data/words/"):
+                errors.append(f"{path}: 在庫に語ファイルが増えた")
             continue
         before = lambda: git(root, "show", f"{base}:{path}")
         if path.startswith("data/words/"):
@@ -57,7 +60,11 @@ def check(root, base):
             errors += [f"{key}: 在庫に語義が増えた" for key in new if key not in old]
         elif path.startswith(("data/meanings/m", "art/")):
             errors.append(f"{path}: 公開済みのものを{'消した' if status == 'D' else '書き換えた'}")
-        elif path.startswith("data/pending/m") and status == "D":
+        elif path.startswith("data/pending/m") and status != "D":
+            old_source, new_source = json.loads(before())["source"], lg.read_json(root / path)["source"]
+            if old_source != new_source:
+                errors.append(f"{path}: source が {old_source} から {new_source} に書き換わった")
+        elif path.startswith("data/pending/m"):
             old = json.loads(before())
             moved = lg.meanings_dir(root) / lg.Path(path).name
             if not (moved.is_file() and lg.read_json(moved)["source"] == old["source"]) and old["source"] not in discarded:
