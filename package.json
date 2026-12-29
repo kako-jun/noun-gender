@@ -1,8 +1,8 @@
 {
   "name": "noun-gender",
-  "version": "1.0.0",
-  "private": false,
-  "description": "Web application for learning and searching noun genders in languages like French, German, Spanish, and more",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Meaning-centred dictionary of grammatical gender across languages (static site)",
   "author": "kako-jun",
   "license": "MIT",
   "homepage": "https://noun-gender.llll-ll.com",
@@ -10,64 +10,13 @@
     "type": "git",
     "url": "https://github.com/kako-jun/noun-gender.git"
   },
-  "bugs": {
-    "url": "https://github.com/kako-jun/noun-gender/issues"
-  },
-  "keywords": [
-    "language-learning",
-    "noun-gender",
-    "french",
-    "german",
-    "spanish",
-    "italian",
-    "nextjs",
-    "typescript",
-    "sqlite",
-    "education"
-  ],
-  "scripts": {
-    "predev": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-data.ts",
-    "dev": "next dev",
-    "prebuild": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-data.ts",
-    "build": "next build",
-    "check-built-html": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/check-built-html.ts",
-    "build-data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-data.ts",
-    "gen-types": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/gen-types.ts",
-    "test:data": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test scripts/tests/*.test.ts",
-    "start": "next start",
-    "lint": "next lint",
-    "pretypecheck": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-data.ts",
-    "typecheck": "tsc --noEmit",
-    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
-  },
   "engines": {
     "node": ">=22.18"
   },
-  "dependencies": {
-    "@opennextjs/cloudflare": "^1.14.8",
-    "autoprefixer": "^10.4.21",
-    "class-variance-authority": "^0.7.1",
-    "clsx": "^2.1.1",
-    "lucide-react": "^0.525.0",
-    "next": "^15.5.9",
-    "next-themes": "^0.4.6",
-    "react": "^19.2.3",
-    "react-dom": "^19.2.3",
-    "tailwind-merge": "^3.3.1",
-    "tailwindcss": "^3.4.15",
-    "zod": "^4.0.17"
+  "scripts": {
+    "deploy": "wrangler deploy --config wrangler.site.jsonc"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "^4.20251225.0",
-    "@eslint/eslintrc": "^3",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^9",
-    "eslint-config-next": "^15.5.9",
-    "typescript": "5.9.3",
-    "wrangler": "^4.53.0"
+    "wrangler": "4.54.0"
   }
 }

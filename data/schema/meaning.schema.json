@@ -9,12 +9,12 @@
     "id": {
       "description": "言語を持たない意味の ID。m001 から。",
       "type": "string",
-      "pattern": "^m[0-9]{3}$"
+      "pattern": "^m[0-9]{3,}$"
     },
     "art": {
       "description": "挿絵のファイル名（id と同じ名前の webp）。ファイルの有無はこの段階では検査しない。",
       "type": "string",
-      "pattern": "^m[0-9]{3}\\.webp$"
+      "pattern": "^m[0-9]{3,}\\.webp$"
     },
     "domain": {
       "description": "分野（閉じた一覧）。",
@@ -62,10 +62,16 @@
         "hi": { "$ref": "#/$defs/words" }
       }
     },
+    "stage": {
+      "description": "data/pending/ だけが持つ作業の済み印。gender=性の確定、review=言語面レビュー。promote.py が公開時に落とす。",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["gender", "review"] }
+    },
     "source": {
       "description": "旧データ（data/words/）の出所＝作業用の英語キー。{slug}#{意味 id}。draft_senses（番号の無い意味）は {slug}#d{1始まりの番号}。画面には出さない。",
       "type": "string",
-      "pattern": "^[a-z0-9_]+#(?:[0-9]+|d[0-9]+)$"
+      "pattern": "^[a-z0-9_-]+#(?:[0-9]+|d[0-9]+)$"
     }
   },
   "$defs": {
@@ -138,7 +144,7 @@
         "source": {
           "description": "この語・性の出所（確かさの根拠）。old-data:{key} 旧データから引いた / old-data-person:{key} 旧データの語で、人を表す名詞なので性を mf にした / llm 初稿を LLM が付けた。",
           "type": "string",
-          "pattern": "^(?:old-data:[a-z0-9_]+#(?:[0-9]+|d[0-9]+)|old-data-person:[a-z0-9_]+#[0-9]+|llm)$"
+          "pattern": "^(?:old-data:[a-z0-9_-]+#(?:[0-9]+|d[0-9]+)|old-data-person:[a-z0-9_-]+#[0-9]+|llm)$"
         }
       }
     }

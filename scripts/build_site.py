@@ -290,7 +290,7 @@ def meaning_page_html(m: dict) -> str:
 
 def _og_font(size: int):
     from PIL import ImageFont
-    for p in ("/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"):
+    for p in ("/usr/share/fonts/opentype/noto/NotoSerifCJK-Bold.ttc", "/usr/share/fonts/noto-cjk/NotoSerifCJK-Bold.ttc", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"):
         if Path(p).is_file():
             return ImageFont.truetype(p, size)
     raise SystemExit("フォントが無い")
@@ -386,7 +386,7 @@ NOT_FOUND = """<!DOCTYPE html>
 
 def load_meanings(data_dir: Path) -> list[dict]:
     items = [json.loads(p.read_text(encoding="utf-8")) for p in sorted(data_dir.glob("*.json"))]
-    return sorted(items, key=lambda m: m["id"])
+    return sorted(items, key=lambda m: (len(m["id"]), m["id"]))
 
 
 def to_site_meaning(m: dict, art_dir: Path) -> tuple[dict, str | None]:

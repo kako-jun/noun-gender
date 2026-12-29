@@ -1,65 +1,14 @@
-# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
-
-# dependencies
 /node_modules
-/.pnp
-.pnp.*
-.yarn/*
-!.yarn/patches
-!.yarn/plugins
-!.yarn/releases
-!.yarn/versions
-
-# testing
-/coverage
-
-# next.js
-/.next/
-/out/
-
-# production
-/build
-
-# misc
 .DS_Store
 *.pem
-
-# debug
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-.pnpm-debug.log*
-
-# env files (can opt-in for committing if needed)
+*.log
 .env*
-
-# vercel
-.vercel
-
-# OpenNext / Cloudflare
-.open-next
 .dev.vars
-
-# typescript
-*.tsbuildinfo
-next-env.d.ts
-data/translation.db
-data/noun_gender.db
+.wrangler/
 .claude/
 .serena/
 .mcp.json
-.wrangler/
-cloudflare-env.d.ts
-
-# python
 __pycache__/
 
-# scripts/build-data.ts が作るもの（npm run build の prebuild で毎回作る。docs/data-model.md 8.1）
-/public/data/
-/src/generated/
-
-# #10 のタスクのファイル（scripts/tasks.py と scripts/apply.py が作る。docs/data-model.md 11章）
-/.tasks/
-
-# 新サイト（静的）のビルド出力（scripts/build_site.py。git に入れない）
+# scripts/build_site.py の出力
 /dist/

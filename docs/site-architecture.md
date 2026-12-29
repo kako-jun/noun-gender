@@ -1,18 +1,17 @@
-# 新サイトの構成（静的・意味中心）
+# サイトの構成（静的・意味中心）
 
-最終更新: 2026-12-18。状態: **2026-12-17 に本番（noun-gender.llll-ll.com）へ切替済み**（「切替の手順」の実施記録を参照）。試験用 `noun-gender-site`（workers.dev）は 2026-12-17 に削除済み。新サイトは101意味（m001〜m101・1349語・挿絵101枚）が入っている。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。旧サイトの構成は [architecture.md](./architecture.md)（切替まで有効）。
+状態: 本番は noun-gender.llll-ll.com（2026-12-17 に切替）。意味の数は `status.py` で見る。設計の正本は Issue #8。データの形は `data/schema/meaning.schema.json`。意味の足し方は [add-meanings.md](./add-meanings.md)。
 
 ## 方針
 
 - フレームワーク・DB・API を持たない。**静的アセットだけ**を Cloudflare Workers の static assets で配る。
 - データはビルドで **1つの `meanings.json`** にまとめ、ブラウザが fetch して描画する。件数に依存しない作り（1件でも数千件でも同じ手順）。
-- 本番 URL（noun-gender.llll-ll.com）へは 2026-12-17 に切替済み（方式 A）。実施記録は「切替の手順」。
 
 ## データの流れ
 
 ```
 data/meanings/mNNN.json   （1意味1ファイル。正本）
-art/mNNN.webp （挿絵。無い意味は絵なしで出す。旧アプリの public/ とは独立）
+art/mNNN.webp （挿絵。公開する意味には要る。挿絵待ちは data/pending/ に置き、サイトに出さない）
         │  scripts/build_site.py
         │    1. scripts/validate_meanings.py を呼んで全ファイルを検査（1件でも error なら dist を作らず終了コード 1）
         │    2. 画面に要る項目だけにして meanings.json を作る（source は出さない。evidence はクイズの根拠表示に出す。art は実在するファイルだけ）
@@ -80,52 +79,15 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 
 ## デプロイ
 
-- 設定は `wrangler.site.jsonc`（name `noun-gender-site`、assets は `dist` のみ、`not_found_handling` は `404-page`）。旧サイトの `wrangler.jsonc` には触れない。
-- `npx wrangler deploy --config wrangler.site.jsonc` で `noun-gender-site.<アカウント>.workers.dev` に出る。認証は `wrangler login` か `CLOUDFLARE_API_TOKEN`（トークンはファイル・コミットに書かない）。
-- 本番ルートは 2026-12-17 の切替で付けた（`wrangler.site.jsonc` は本番用。下の「切替の手順」）。
-- **試験用と本番用の差分**（切替の PR で本番用にする）: 試験用は `name: noun-gender-site`・routes なし・workers.dev で公開。本番用は `name: noun-gender`・`routes`（`noun-gender.llll-ll.com/*`）・`"workers_dev": false`（workers.dev の別 URL を出さない）。試験用に `workers_dev: false` を入れると試験公開が見えなくなるので、今は入れない。
+- 設定は `wrangler.site.jsonc`（name `noun-gender`、assets は `dist` のみ、`not_found_handling` は `404-page`、ルート `noun-gender.llll-ll.com/*`、`workers_dev: false`）。
+- main の push（または ci の手動実行）で、`ci.yml` の検査が通った後に `.github/workflows/deploy.yml` が配る（secret が無ければ何もしない）。手で配る手順は [add-meanings.md](./add-meanings.md)「配る」。
+- 戻すときは `npx wrangler rollback <Version ID> --name noun-gender`。
 
 ## 配信ヘッダ（`site/` ではなく `build_site.py` の `HEADERS` が `dist/_headers` を書く）
 
 - 全ファイル: `X-Content-Type-Options: nosniff`・`Referrer-Policy: strict-origin-when-cross-origin`・`X-Frame-Options: DENY`。
 - **CSP 本体は入れない**: `index.html`・描画の挿絵に、インラインの `onerror`（挿絵の読み込みに失敗したら `<img>` を外す）がある。CSP で止めるには `unsafe-inline` が要り、効果が薄いので入れない。インラインを外す（`error` を捕まえるイベントを JS 側へ集める）ことができたら、`script-src 'self'; frame-ancestors 'none'` を足す。
 - キャッシュ: `assets/`・`meaning-art/`・`og/` は 7日（画像。ファイル名にハッシュが無いので、年単位にはしない）、`favicon.ico`・`apple-touch-icon.png` は 1日、`js/`・`css/`・`meanings.json` は 5分。`index.html` には専用ルールを置かない（`/index.html` のルールは、実際のアクセス先 `/` に当たらず実質死んでいたため削った。Cloudflare 既定の ETag 再検証で、データ版 `?v=` が変わればすぐ追従する）。`meanings.json` は `?v=<ハッシュ>` 付きで取る。
-
-## 切替の手順（本番 noun-gender.llll-ll.com を新サイトへ）
-
-**実施済み（2026-12-17、方式 A）**: 旧 D1 を `wrangler d1 export` で退避（リポ外 `~/backups/noun-gender-d1-2026-12-17.sql`、約18MB）→ `wrangler.site.jsonc` を本番用（`name: noun-gender`・routes・`workers_dev: false`）にして `wrangler deploy`（新 Version ID `0ee199f5-cf29-464f-adb9-110b8f561d64`）。確認結果: `/` 200（Noun Gender・意味 101・語 1,349・英語が先頭）、意味ページ m019・m084、検索、アイコン各種 200、`_headers`（nosniff・X-Frame-Options・Referrer-Policy）、存在しないパスと旧 `/api/*` は 404、本番ホストでカウンター加算（Views 88→89）、1280・768・375px で横はみ出し 0、`smoke_site.mjs --base` 本番で 355 PASS（FAIL 2 は「localhost では increment しない」の確認が本番ホストで当然反転するだけ）。戻し方: 旧 Version `0de91d09-d794-4494-a11b-7aef4dbeffe5` へ `npx wrangler rollback 0de91d09-d794-4494-a11b-7aef4dbeffe5 --name noun-gender`（D1・KV の割り当ては旧バージョンに残っている）。試験用 Worker は同日削除済み（`wrangler delete --name noun-gender-site`、workers.dev の試験 URL は 404、本番は 200 のまま）。旧 D1・KV・旧コード・旧 CI は未削除。
-
-旧 Worker の名前は `noun-gender`（旧 `wrangler.jsonc`。ルート `noun-gender.llll-ll.com/*`、D1 `noun-gender-db`・KV `CACHE` つき）。
-
-| 方式 | やること | 長所 | 短所 |
-|---|---|---|---|
-| A. 同じ名前で上書き | `wrangler.site.jsonc` の `name` を `noun-gender` にし、`routes` に `noun-gender.llll-ll.com/*`（`zone_name: llll-ll.com`）を足して deploy。旧 Worker のスクリプト・割り当てが新（assets のみ）に置き換わる | 切れ目なし（ルートは付いたまま）。Worker が増えない。`wrangler rollback` で戻せる | 旧の D1・KV の割り当ては外れる（データ自体は残る）。旧コードへ戻すには旧 `wrangler.jsonc` で再 deploy が要る |
-| B. 旧ルートを外してから新を deploy | 旧のルートを外す→新（名前 `noun-gender-site`）に `routes` を足して deploy | 旧 Worker が残り、すぐ戻せる | 外してから付くまでの間（数十秒〜数分）は 404/522。Worker が2つ残り、後で旧を消す手間 |
-
-**推奨: A**。旧サイトを見ている人はいない（kako-jun 決定）ので無停止の利点は小さいが、手順が1回で済み、Worker が1つに片付く。戻す必要が出たら旧コミットの `wrangler.jsonc` で再 deploy すればよい（旧データは D1・KV に残っている）。手順:
-
-1. 新設定を用意する（`wrangler.site.jsonc` の `name` を `noun-gender` に、`routes` と `"workers_dev": false` を足す。コミットは切替の PR で）。
-2. `uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py` → `npx wrangler deploy --config wrangler.site.jsonc`。
-3. `https://noun-gender.llll-ll.com/` で、一覧・検索・意味ページ・`/favicon.ico`・404 を確認し、`smoke_site.mjs --base https://noun-gender.llll-ll.com`（カウンターは `increment` になるので、検査時は API をスタブにする）。
-4. 問題なければ、次の表のとおり旧コードを削除する PR を出す。試験用 Worker は削除済み（手順: `npx wrangler delete --name noun-gender-site`。本番の `noun-gender` と取り違えない）。D1・KV の実体は、新サイトが落ち着いてから `wrangler d1 delete`・`wrangler kv namespace delete` で消す（先に消さない）。
-
-### 旧コード削除の範囲（切替の後に行う）
-
-| 対象 | 判断 | 理由 |
-|---|---|---|
-| `src/`・`next.config.ts`・`open-next.config.ts` | 削除 | Next.js アプリ本体 |
-| `wrangler.jsonc`（旧） | 削除（設定は新に一本化。`wrangler.site.jsonc` を `wrangler.jsonc` に改名） | 旧は `main`・D1・KV を持つ |
-| `data/words/`（語ファイル） | 削除 | 旧の正本。新は `data/meanings/` |
-| `data/schema/word.schema.json` と `data/schema/examples/`・`data/schema/tasks/` | 削除 | 語ファイル用。`meaning.schema.json` は残す |
-| `package.json`・`package-lock.json`・`tsconfig.json`・`eslint.config.mjs`・`tailwind.config.js`・`postcss.config.mjs`・`.node-version` | 削除 | 新サイトに npm の依存は無い（playwright は検査用に別途） |
-| `public/`（旧の画像・robots 等） | 削除。ただし `public/robots.txt`・`og-image.png` が要るなら `site/` へ移す（要否は切替時に決める） | 挿絵は `art/` へ移し済み |
-| `.github/workflows/app.yml`・`data.yml` | 削除（`ci.yml` が代わり） | 旧アプリ・語ファイルのビルド |
-| `scripts/` の旧: `build-data.ts`・`check-built-html.ts`・`gen-types.ts`・`validate.py`・`apply.py`・`fmt.py`・`wordlib.py`・`tasks.py`・`tasklib.py`・`migrate_from_csv.py`・`sync_to_d1.py`・`d1_*.sh`・`d1_schema.sql`・`check_schema_examples.py`・`scripts/tests/*.ts` と各 `test_*.py` | 削除 | 旧データモデル・D1 同期 |
-| `scripts/`: `build_site.py`・`validate_meanings.py`・`smoke_site.mjs`・`audit_center.mjs`・`gen_icons.py`・`lib/`・`tests/test_build_site.py`・`test_validate_meanings.py`・`test_i18n_complete.py`・`support.py` | 残す | 新サイト |
-| `docs/` の旧: `architecture.md`・`api.md`・`data-model.md`・`data-pipeline.md`・`ui-spec.md` | 削除（履歴は git） | 旧サイトの設計 |
-| `README.md` の旧サイトの節・`CLAUDE.md`・`DESIGN.md` | 新サイトに合わせて書き直す | 旧の記述が残る |
-
-削除は機械的に消さず、`ci.yml` が通ることと、新サイトの `build_site.py`・pytest が旧ファイルを import していないことを確認してから。
 
 ## 縦中心の検査の現状（2026-12-17、100意味の代表12意味）
 
@@ -214,7 +176,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 
 ## 表示規約（「なし」の記号）
 
-kako-jun 決定 2026-12-17: 「なし」を表す記号を空白・横棒・その他で混在させず、規則で統一する。**この節の表を `noun-gender-add-meaning` スキルにも写す**（正本はここ）。
+kako-jun 決定 2026-12-17: 「なし」を表す記号を空白・横棒・その他で混在させず、規則で統一する。正本はこの節。
 
 - **空白（何も出さない）**: その言語に、そもそもその概念が無い。
 - **「—」**（長いダッシュ1文字。半角スペースなし。墨の色のまま薄くしない）: その概念がある言語で、値が無い・当てはまらない。タップ・フォーカスで理由が出る（`title`・`aria-label`・`data-tip`）。凡例に1項目。
@@ -245,7 +207,7 @@ kako-jun 決定 2026-12-17: 「なし」を表す記号を空白・横棒・そ�
 ## 既知の制限・今後の課題
 
 - **ja の読み（ひらがな）で検索できない**: データに読みが無い（漢字・カタカナ語はひらがなで引けない。カタカナ→ひらがなの正規化はある）。読みを足すか、外部の読み辞書で補うかは今後。
-- 切替の後に入れるもの（About は `#/about` で実装済み。出典は Wiktionary 由来の一文だけで、語ごとの出典は出していない）: 意味ごとの個別 URL（共有）・sitemap は段階⑤で実装済み（`/m/{id}/` の静的ページ＋個別 OG。「PWA・共有カード・SEO」節）。ダークテーマは「ダークテーマ」節で実装済み。クイズは `#/quiz` で実装済み（下の「クイズ」節）。
+- 出典と共有（About は `#/about` で実装済み。出典は Wiktionary 由来の一文だけで、語ごとの出典は出していない）: 意味ごとの個別 URL（共有）・sitemap は段階⑤で実装済み（`/m/{id}/` の静的ページ＋個別 OG。「PWA・共有カード・SEO」節）。ダークテーマは「ダークテーマ」節で実装済み。クイズは `#/quiz` で実装済み（下の「クイズ」節）。
 - Wiktionary のライセンス表示は切替の条件にしない（kako-jun 決定 2026-12-17）。
 - 旧 URL の転送は不要（旧サイトを見ている人はいない。後方互換性は持たない）。
 
