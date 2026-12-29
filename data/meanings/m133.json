@@ -1,0 +1,559 @@
+{
+  "id": "m133",
+  "art": "m133.webp",
+  "domain": "economy",
+  "broader": {
+    "ja": "組織",
+    "en": "organization"
+  },
+  "gloss": {
+    "ja": "商品やサービスを提供して利益を得ることを目的とする組織。",
+    "en": "An organization that makes or sells goods or services to earn money.",
+    "zh": "为赚取利润而生产、销售商品或提供服务的组织。",
+    "fr": "Organisation qui produit ou vend des biens ou des services pour gagner de l'argent.",
+    "de": "Organisation, die Waren oder Dienstleistungen anbietet, um Geld zu verdienen.",
+    "es": "Organización que produce o vende bienes o servicios para ganar dinero.",
+    "it": "Organizzazione che produce o vende beni o servizi per guadagnare.",
+    "pt": "Organização que produz ou vende bens ou serviços para ganhar dinheiro.",
+    "ru": "Организация, которая производит или продаёт товары и услуги ради прибыли.",
+    "ar": "منظمة تنتج السلع أو تبيعها أو تقدم الخدمات من أجل الربح.",
+    "hi": "पैसा कमाने के लिए सामान बनाने या बेचने अथवा सेवाएँ देने वाला संगठन।"
+  },
+  "example": {
+    "ja": "姉は東京の小さな**会社**で働いている。",
+    "en": "My sister works for a small **company** that makes bicycles.",
+    "zh": "我姐姐在一家做自行车的小**公司**上班。",
+    "fr": "Ma sœur travaille dans une petite **entreprise** qui fabrique des vélos.",
+    "de": "Meine Schwester arbeitet in einem kleinen **Unternehmen**, das Fahrräder baut.",
+    "es": "Mi hermana trabaja en una pequeña **empresa** que fabrica bicicletas.",
+    "it": "Mia sorella lavora in una piccola **azienda** che produce biciclette.",
+    "pt": "Minha irmã trabalha em uma pequena **empresa** que fabrica bicicletas.",
+    "ru": "В нашем городе открылась новая **компания**.",
+    "ar": "تعمل أختي في **شركة** صغيرة تصنع الدراجات.",
+    "hi": "यह **कंपनी** साइकिलें बनाती है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "会社",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "企業",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "法人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "company",
+        "article": null,
+        "gender": "—",
+        "plural": "companies",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:company#1"
+      },
+      {
+        "word": "business",
+        "article": null,
+        "gender": "—",
+        "plural": "businesses",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "firm",
+        "article": null,
+        "gender": "—",
+        "plural": "firms",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "corporation",
+        "article": null,
+        "gender": "—",
+        "plural": "corporations",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "enterprise",
+        "article": null,
+        "gender": "—",
+        "plural": "enterprises",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "公司",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "企业",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "entreprise",
+        "article": "l'",
+        "gender": "f",
+        "plural": "entreprises",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:company#1"
+      },
+      {
+        "word": "société",
+        "article": "la",
+        "gender": "f",
+        "plural": "sociétés",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "boîte",
+        "article": "la",
+        "gender": "f",
+        "plural": "boîtes",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "firme",
+        "article": "la",
+        "gender": "f",
+        "plural": "firmes",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "compagnie",
+        "article": "la",
+        "gender": "f",
+        "plural": "compagnies",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Unternehmen",
+        "article": "das",
+        "gender": "n",
+        "plural": "Unternehmen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:company#1"
+      },
+      {
+        "word": "Firma",
+        "article": "die",
+        "gender": "f",
+        "plural": "Firmen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Betrieb",
+        "article": "der",
+        "gender": "m",
+        "plural": "Betriebe",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Gesellschaft",
+        "article": "die",
+        "gender": "f",
+        "plural": "Gesellschaften",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "empresa",
+        "article": "la",
+        "gender": "f",
+        "plural": "empresas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:company#1"
+      },
+      {
+        "word": "compañía",
+        "article": "la",
+        "gender": "f",
+        "plural": "compañías",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "firma",
+        "article": "la",
+        "gender": "f",
+        "plural": "firmas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "sociedad",
+        "article": "la",
+        "gender": "f",
+        "plural": "sociedades",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "azienda",
+        "article": "l'",
+        "gender": "f",
+        "plural": "aziende",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:company#1"
+      },
+      {
+        "word": "ditta",
+        "article": "la",
+        "gender": "f",
+        "plural": "ditte",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "società",
+        "article": "la",
+        "gender": "f",
+        "plural": "società",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "impresa",
+        "article": "l'",
+        "gender": "f",
+        "plural": "imprese",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "empresa",
+        "article": "a",
+        "gender": "f",
+        "plural": "empresas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:company#1"
+      },
+      {
+        "word": "companhia",
+        "article": "a",
+        "gender": "f",
+        "plural": "companhias",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "firma",
+        "article": "a",
+        "gender": "f",
+        "plural": "firmas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "компания",
+        "article": null,
+        "gender": "f",
+        "plural": "компании",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:company#1"
+      },
+      {
+        "word": "фирма",
+        "article": null,
+        "gender": "f",
+        "plural": "фирмы",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "предприятие",
+        "article": null,
+        "gender": "n",
+        "plural": "предприятия",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "شركة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "شركات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:company#1"
+      },
+      {
+        "word": "مؤسسة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "مؤسسات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "कंपनी",
+        "article": null,
+        "gender": "f",
+        "plural": "कंपनियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:company#1"
+      },
+      {
+        "word": "फ़र्म",
+        "article": null,
+        "gender": "f",
+        "plural": "फ़र्में",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "उद्यम",
+        "article": null,
+        "gender": "m",
+        "plural": "उद्यम",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "company#1"
+}

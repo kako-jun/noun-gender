@@ -1,0 +1,351 @@
+{
+  "id": "m104",
+  "art": "m104.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "心の働き",
+    "en": "mental faculty"
+  },
+  "gloss": {
+    "ja": "物事を自分からしようと決め、やり抜こうとする心の働き。",
+    "en": "The power of the mind to decide on an action and carry it through.",
+    "zh": "自己决定去做某事并坚持到底的心理力量。",
+    "fr": "Faculté de l'esprit qui permet de décider d'agir et de persévérer.",
+    "de": "Die geistige Kraft, sich für eine Handlung zu entscheiden und sie durchzuhalten.",
+    "es": "Facultad de la mente para decidir una acción y perseverar en ella.",
+    "it": "Facoltà della mente di decidere un'azione e di portarla avanti.",
+    "pt": "Capacidade da mente de decidir uma ação e persistir nela.",
+    "ru": "Способность сознательно принимать решение действовать и добиваться своего.",
+    "ar": "قدرة العقل على اتخاذ قرار بالفعل والمثابرة عليه.",
+    "hi": "कोई काम करने का निश्चय करके उस पर टिके रहने की मानसिक शक्ति।"
+  },
+  "example": {
+    "ja": "彼女の**意志**はとても固い。",
+    "en": "It takes a strong **will** to quit smoking.",
+    "zh": "他有钢铁般的**意志**。",
+    "fr": "Il a une **volonté** de fer.",
+    "de": "Ihr **Wille** ist stärker als jede Angst.",
+    "es": "Tiene una **voluntad** de hierro.",
+    "it": "Ha una **volontà** di ferro.",
+    "pt": "Ela tem uma **vontade** de ferro.",
+    "ru": "У неё сильная **воля**.",
+    "ar": "له **إرادة** قوية.",
+    "hi": "उसकी **इच्छाशक्ति** बहुत मज़बूत है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "意志",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "意欲",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "意思",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "やる気",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "will",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:will#1"
+      },
+      {
+        "word": "willpower",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "volition",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "意志",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "毅力",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "意愿",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "volonté",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:will#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Wille",
+        "article": "der",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:will#1"
+      },
+      {
+        "word": "Willenskraft",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "voluntad",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:will#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "volontà",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:will#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "vontade",
+        "article": "a",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:will#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "воля",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:will#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "إرادة",
+        "article": "ال",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:will#1"
+      },
+      {
+        "word": "عزيمة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "عزائم",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "इच्छाशक्ति",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "इच्छा",
+        "article": null,
+        "gender": "f",
+        "plural": "इच्छाएँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:will#1"
+      },
+      {
+        "word": "संकल्प",
+        "article": null,
+        "gender": "m",
+        "plural": "संकल्प",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "will#1"
+}

@@ -1,0 +1,653 @@
+{
+  "id": "m108",
+  "art": "m108.webp",
+  "domain": "emotion",
+  "broader": {
+    "ja": "気持ち",
+    "en": "feeling"
+  },
+  "gloss": {
+    "ja": "何かを手に入れたい、そうなってほしいと思う気持ち。",
+    "en": "The feeling of wanting to have something or wanting something to happen.",
+    "zh": "想要得到某物或盼望某事实现的心情。",
+    "fr": "Sentiment qui pousse à vouloir obtenir quelque chose ou à le voir se réaliser.",
+    "de": "Das Gefühl, etwas haben oder erleben zu wollen.",
+    "es": "Sentimiento de querer tener algo o de querer que algo suceda.",
+    "it": "Sentimento di chi vorrebbe avere qualcosa o vederla accadere.",
+    "pt": "Sentimento de querer ter algo ou de querer que algo aconteça.",
+    "ru": "Чувство, когда хочется что-то получить или чтобы что-то произошло.",
+    "ar": "شعور بالميل إلى الحصول على شيء أو إلى حدوثه.",
+    "hi": "किसी चीज़ को पाने या किसी बात के होने को चाहने का भाव।"
+  },
+  "example": {
+    "ja": "流れ星を見て、心の中で**願い**をつぶやいた。",
+    "en": "She had a strong **desire** to see the world.",
+    "zh": "我最大的**愿望**是家人身体健康。",
+    "fr": "J'ai soudain une **envie** de chocolat.",
+    "de": "Zum Geburtstag hast du einen **Wunsch** frei.",
+    "es": "Antes de soplar las velas, pide un **deseo**.",
+    "it": "Ho una gran **voglia** di gelato.",
+    "pt": "Estou com muita **vontade** de comer pizza.",
+    "ru": "У меня только одно **желание** — хорошо выспаться.",
+    "ar": "لديه **رغبة** قوية في تعلم السباحة.",
+    "hi": "मेरी **इच्छा** है कि मैं एक बार समुद्र देखूँ।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "願い",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "欲求",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "願望",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "欲望",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "望み",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "欲",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "desire",
+        "article": null,
+        "gender": "—",
+        "plural": "desires",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "wish",
+        "article": null,
+        "gender": "—",
+        "plural": "wishes",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "want",
+        "article": null,
+        "gender": "—",
+        "plural": "wants",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:want#1"
+      },
+      {
+        "word": "longing",
+        "article": null,
+        "gender": "—",
+        "plural": "longings",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "craving",
+        "article": null,
+        "gender": "—",
+        "plural": "cravings",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "urge",
+        "article": null,
+        "gender": "—",
+        "plural": "urges",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "愿望",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "欲望",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "心愿",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "渴望",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "désir",
+        "article": "le",
+        "gender": "m",
+        "plural": "désirs",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:want#1"
+      },
+      {
+        "word": "envie",
+        "article": "l'",
+        "gender": "f",
+        "plural": "envies",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "souhait",
+        "article": "le",
+        "gender": "m",
+        "plural": "souhaits",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "vœu",
+        "article": "le",
+        "gender": "m",
+        "plural": "vœux",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Wunsch",
+        "article": "der",
+        "gender": "m",
+        "plural": "Wünsche",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:want#1"
+      },
+      {
+        "word": "Verlangen",
+        "article": "das",
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Lust",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Begierde",
+        "article": "die",
+        "gender": "f",
+        "plural": "Begierden",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "deseo",
+        "article": "el",
+        "gender": "m",
+        "plural": "deseos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:want#1"
+      },
+      {
+        "word": "ganas",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "anhelo",
+        "article": "el",
+        "gender": "m",
+        "plural": "anhelos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "antojo",
+        "article": "el",
+        "gender": "m",
+        "plural": "antojos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "desiderio",
+        "article": "il",
+        "gender": "m",
+        "plural": "desideri",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:want#1"
+      },
+      {
+        "word": "voglia",
+        "article": "la",
+        "gender": "f",
+        "plural": "voglie",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "brama",
+        "article": "la",
+        "gender": "f",
+        "plural": "brame",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "desejo",
+        "article": "o",
+        "gender": "m",
+        "plural": "desejos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:want#1"
+      },
+      {
+        "word": "vontade",
+        "article": "a",
+        "gender": "f",
+        "plural": "vontades",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "anseio",
+        "article": "o",
+        "gender": "m",
+        "plural": "anseios",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "желание",
+        "article": null,
+        "gender": "n",
+        "plural": "желания",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:want#1"
+      },
+      {
+        "word": "жажда",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "прихоть",
+        "article": null,
+        "gender": "f",
+        "plural": "прихоти",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "رغبة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "رغبات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:want#1"
+      },
+      {
+        "word": "أمنية",
+        "article": "ال",
+        "gender": "f",
+        "plural": "أمنيات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "شهوة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "شهوات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "इच्छा",
+        "article": null,
+        "gender": "f",
+        "plural": "इच्छाएँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:want#1"
+      },
+      {
+        "word": "ख़्वाहिश",
+        "article": null,
+        "gender": "f",
+        "plural": "ख़्वाहिशें",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "चाह",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "कामना",
+        "article": null,
+        "gender": "f",
+        "plural": "कामनाएँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "लालसा",
+        "article": null,
+        "gender": "f",
+        "plural": "लालसाएँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "want#1"
+}

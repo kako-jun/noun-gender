@@ -1,0 +1,614 @@
+{
+  "id": "m128",
+  "art": "m128.webp",
+  "domain": "economy",
+  "broader": {
+    "ja": "支払い手段",
+    "en": "means of payment"
+  },
+  "gloss": {
+    "ja": "物を買うときの支払いに使う硬貨や紙幣。",
+    "en": "Coins and banknotes that people use to pay for things.",
+    "zh": "买东西时用来支付的硬币和纸币。",
+    "fr": "Pièces et billets qui servent à payer ce que l'on achète.",
+    "de": "Münzen und Scheine, mit denen man Waren und Dienste bezahlt.",
+    "es": "Billetes y piezas de metal con los que se paga lo que se compra.",
+    "it": "Banconote e pezzi di metallo con cui si paga ciò che si compra.",
+    "pt": "Cédulas e peças de metal usadas para pagar o que se compra.",
+    "ru": "Монеты и банкноты, которыми платят за покупки.",
+    "ar": "قطع معدنية وأوراق يدفع بها الناس ثمن ما يشترونه.",
+    "hi": "वे सिक्के और नोट जिनसे खरीदी गई चीज़ों का भुगतान किया जाता है।"
+  },
+  "example": {
+    "ja": "旅行のために、毎月少しずつ**お金**をためている。",
+    "en": "I don't have enough **money** to buy that bike.",
+    "zh": "我今天出门忘了带**钱**。",
+    "fr": "Je n'ai plus d'**argent** sur moi.",
+    "de": "Für die Reise brauchen wir noch etwas **Geld**.",
+    "es": "No llevo **dinero** suficiente para el taxi.",
+    "it": "Non ho abbastanza **soldi** per comprare quella bici.",
+    "pt": "Esqueci o **dinheiro** em casa.",
+    "ru": "У меня в кошельке остались только мелкие **деньги**.",
+    "ar": "هذا **مال** جمعه أخي لشراء دراجة.",
+    "hi": "मेरी जेब में अब सिर्फ़ थोड़ा **पैसा** बचा है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "お金",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "金",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "貨幣",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "通貨",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "現金",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "money",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:money#1"
+      },
+      {
+        "word": "cash",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "currency",
+        "article": null,
+        "gender": "—",
+        "plural": "currencies",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "钱",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "金钱",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "货币",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "现金",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "argent",
+        "article": "l'",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:money#1"
+      },
+      {
+        "word": "monnaie",
+        "article": "la",
+        "gender": "f",
+        "plural": "monnaies",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "fric",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "liquide",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Geld",
+        "article": "das",
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:money#1"
+      },
+      {
+        "word": "Bargeld",
+        "article": "das",
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Währung",
+        "article": "die",
+        "gender": "f",
+        "plural": "Währungen",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Kohle",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "dinero",
+        "article": "el",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:money#1"
+      },
+      {
+        "word": "plata",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "moneda",
+        "article": "la",
+        "gender": "f",
+        "plural": "monedas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "efectivo",
+        "article": "el",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "soldi",
+        "article": "i",
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "denaro",
+        "article": "il",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:money#1"
+      },
+      {
+        "word": "valuta",
+        "article": "la",
+        "gender": "f",
+        "plural": "valute",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "contante",
+        "article": "il",
+        "gender": "m",
+        "plural": "contanti",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "dinheiro",
+        "article": "o",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:money#1"
+      },
+      {
+        "word": "grana",
+        "article": "a",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "moeda",
+        "article": "a",
+        "gender": "f",
+        "plural": "moedas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "деньги",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:money#1"
+      },
+      {
+        "word": "валюта",
+        "article": null,
+        "gender": "f",
+        "plural": "валюты",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "наличные",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "مال",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أموال",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:money#1"
+      },
+      {
+        "word": "نقود",
+        "article": "ال",
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "عملة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "عملات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "فلوس",
+        "article": "ال",
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "पैसा",
+        "article": null,
+        "gender": "m",
+        "plural": "पैसे",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:money#1"
+      },
+      {
+        "word": "धन",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "मुद्रा",
+        "article": null,
+        "gender": "f",
+        "plural": "मुद्राएँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "नकदी",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "money#1"
+}

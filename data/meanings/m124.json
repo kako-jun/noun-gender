@@ -1,0 +1,522 @@
+{
+  "id": "m124",
+  "art": "m124.webp",
+  "domain": "time",
+  "broader": {
+    "ja": "部分",
+    "en": "part"
+  },
+  "gloss": {
+    "ja": "期間や活動、物語などのいちばん後の部分。",
+    "en": "The final part of a period of time, an activity, or a story.",
+    "zh": "一段时间、一项活动或一个故事的最后部分。",
+    "fr": "Dernière partie d'une période, d'une activité ou d'un récit.",
+    "de": "Der letzte Teil eines Zeitraums, einer Tätigkeit oder einer Geschichte.",
+    "es": "Última parte de un periodo, una actividad o una historia.",
+    "it": "Ultima parte di un periodo, di un'attività o di una storia.",
+    "pt": "Última parte de um período, de uma atividade ou de uma história.",
+    "ru": "Последняя часть какого-либо периода, занятия или повествования.",
+    "ar": "الجزء الأخير من فترة زمنية أو نشاط أو قصة.",
+    "hi": "किसी अवधि, काम या कहानी का सबसे बाद वाला हिस्सा।"
+  },
+  "example": {
+    "ja": "夏休みの**終わり**が近づいてきた。",
+    "en": "We stayed until the **end** of the concert.",
+    "zh": "这部电影的**结尾**让人很意外。",
+    "fr": "Nous sommes restés jusqu'à la **fin** du concert.",
+    "de": "Am **Ende** der Woche sind alle müde.",
+    "es": "El **final** de la película nos sorprendió a todos.",
+    "it": "Siamo rimasti fino alla **fine** del concerto.",
+    "pt": "Ficamos até o **fim** do show.",
+    "ru": "У этой истории неожиданный **конец**.",
+    "ar": "كانت **نهاية** الفيلم مفاجئة للجميع.",
+    "hi": "कहानी का **अंत** सबको पसंद आया।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "終わり",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "最後",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "末",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "結末",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "終盤",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "end",
+        "article": null,
+        "gender": "—",
+        "plural": "ends",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:end#1"
+      },
+      {
+        "word": "ending",
+        "article": null,
+        "gender": "—",
+        "plural": "endings",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "close",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "conclusion",
+        "article": null,
+        "gender": "—",
+        "plural": "conclusions",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "结尾",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "末尾",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "尾声",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "结局",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "fin",
+        "article": "la",
+        "gender": "f",
+        "plural": "fins",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:end#1"
+      },
+      {
+        "word": "conclusion",
+        "article": "la",
+        "gender": "f",
+        "plural": "conclusions",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "dénouement",
+        "article": "le",
+        "gender": "m",
+        "plural": "dénouements",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Ende",
+        "article": "das",
+        "gender": "n",
+        "plural": "Enden",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:end#1"
+      },
+      {
+        "word": "Schluss",
+        "article": "der",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "final",
+        "article": "el",
+        "gender": "m",
+        "plural": "finales",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "fin",
+        "article": "el",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:end#1"
+      },
+      {
+        "word": "desenlace",
+        "article": "el",
+        "gender": "m",
+        "plural": "desenlaces",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "fine",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:end#1"
+      },
+      {
+        "word": "finale",
+        "article": "il",
+        "gender": "m",
+        "plural": "finali",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "fim",
+        "article": "o",
+        "gender": "m",
+        "plural": "fins",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:end#1"
+      },
+      {
+        "word": "final",
+        "article": "o",
+        "gender": "m",
+        "plural": "finais",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "desfecho",
+        "article": "o",
+        "gender": "m",
+        "plural": "desfechos",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "конец",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:end#1"
+      },
+      {
+        "word": "окончание",
+        "article": null,
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "финал",
+        "article": null,
+        "gender": "m",
+        "plural": "финалы",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "концовка",
+        "article": null,
+        "gender": "f",
+        "plural": "концовки",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "نهاية",
+        "article": "ال",
+        "gender": "f",
+        "plural": "نهايات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:end#1"
+      },
+      {
+        "word": "ختام",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "अंत",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:end#1"
+      },
+      {
+        "word": "समाप्ति",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "समापन",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "end#1"
+}

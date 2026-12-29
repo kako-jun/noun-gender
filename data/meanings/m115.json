@@ -1,0 +1,324 @@
+{
+  "id": "m115",
+  "art": "m115.webp",
+  "domain": "animal",
+  "broader": {
+    "ja": "鳥の体を覆うもの",
+    "en": "bird covering"
+  },
+  "gloss": {
+    "ja": "水鳥の胸などの肌に近いところに生える、柔らかくふわふわした保温性の高い小さな羽。布団や防寒着の詰め物にする。",
+    "en": "Very soft, fluffy underfeathers of water birds, used as a warm filling for bedding and clothing.",
+    "zh": "水鸟贴身生长的柔软蓬松的保暖层，常用来填充被子和防寒衣物。",
+    "fr": "Petites plumes très douces et légères des oiseaux d'eau, qui servent à garnir la literie et les vêtements chauds.",
+    "de": "Sehr weiches, lockeres Untergefieder von Wasservögeln, das als wärmende Füllung für Bettzeug und Kleidung dient.",
+    "es": "Conjunto de plumas muy suaves y ligeras de las aves acuáticas, usado como relleno de abrigo en ropa de cama y prendas.",
+    "it": "Insieme di piccole piume molto soffici degli uccelli acquatici, usato come imbottitura calda per coperte e giacche.",
+    "pt": "Conjunto de penas muito macias e leves das aves aquáticas, usado como enchimento quente em roupas de cama e casacos.",
+    "ru": "Очень мягкие и лёгкие нижние перышки водоплавающих птиц, которыми набивают одеяла и тёплую одежду.",
+    "ar": "طبقة ناعمة وخفيفة جدا تنمو قرب جلد الطيور المائية، وتستخدم حشوة دافئة للأغطية والملابس.",
+    "hi": "जलपक्षियों के शरीर पर उगने वाली बहुत मुलायम और हल्की परत, जिसे रज़ाई और गर्म कपड़ों में भरा जाता है।"
+  },
+  "example": {
+    "ja": "この布団にはガチョウの**ダウン**がたっぷり入っている。",
+    "en": "This winter jacket is filled with goose **down**.",
+    "zh": "这件冬衣里填充的是鹅**羽绒**。",
+    "fr": "Ce blouson est garni de **duvet** d'oie.",
+    "de": "Jede **Daune** in dieser Decke stammt von einer Gans.",
+    "es": "Este saco de dormir está relleno de **plumón** de ganso.",
+    "it": "Questa giacca è imbottita con **piumino** d'oca.",
+    "pt": "Este casaco é recheado com **penugem** de ganso.",
+    "ru": "Внутри этой куртки только гусиный **пух**.",
+    "ar": "حشوة هذا اللحاف مصنوعة من **زغب** الإوز.",
+    "hi": "इस रज़ाई में बत्तख का **रोआँ** भरा है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "羽毛",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "ダウン",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "綿毛",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "down",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:down#1"
+      },
+      {
+        "word": "eiderdown",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "羽绒",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "绒毛",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "duvet",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:down#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Daune",
+        "article": "die",
+        "gender": "f",
+        "plural": "Daunen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:down#1"
+      },
+      {
+        "word": "Flaum",
+        "article": "der",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "plumón",
+        "article": "el",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:down#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "piumino",
+        "article": "il",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "piuma",
+        "article": "la",
+        "gender": "f",
+        "plural": "piume",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:down#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "penugem",
+        "article": "a",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:down#1"
+      },
+      {
+        "word": "pluma",
+        "article": "a",
+        "gender": "f",
+        "plural": "plumas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "пух",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:down#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "زغب",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:down#1"
+      },
+      {
+        "word": "ريش",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "रोआँ",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "पंख",
+        "article": null,
+        "gender": "m",
+        "plural": "पंख",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "down#1"
+}

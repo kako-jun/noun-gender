@@ -1,0 +1,521 @@
+{
+  "id": "m123",
+  "art": "m123.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "敬称",
+    "en": "title"
+  },
+  "gloss": {
+    "ja": "男性の姓やフルネームに添えて、敬意を表す呼び方。",
+    "en": "A polite form of address used with a man's surname or full name.",
+    "zh": "与男性的姓或姓名连用、表示礼貌的称呼。",
+    "fr": "Titre de politesse placé devant le nom d'un homme.",
+    "de": "Höfliche Anrede, die vor den Nachnamen eines Mannes gesetzt wird.",
+    "es": "Tratamiento de cortesía que se antepone al apellido de un hombre.",
+    "it": "Titolo di cortesia che si mette davanti al cognome di un uomo.",
+    "pt": "Forma de tratamento cortês usada antes do nome de um homem.",
+    "ru": "Вежливое обращение, которое ставят перед фамилией мужчины.",
+    "ar": "لقب احترام يوضع قبل اسم الرجل.",
+    "hi": "किसी पुरुष के नाम के साथ आदर के लिए लगाई जाने वाली उपाधि।"
+  },
+  "example": {
+    "ja": "担当の田中**氏**から連絡があった。",
+    "en": "Please give this letter to **Mr** Brown.",
+    "zh": "王**先生**今天不在办公室。",
+    "fr": "J'ai rendez-vous avec **monsieur** Dupont à trois heures.",
+    "de": "**Herr** Müller kommt heute etwas später.",
+    "es": "El **señor** García ya ha llegado.",
+    "it": "Il **signor** Rossi abita al secondo piano.",
+    "pt": "O **senhor** Silva está ao telefone.",
+    "ru": "Вас ждёт **господин** Иванов.",
+    "ar": "وصل ال**سيد** حسن إلى المكتب.",
+    "hi": "आज की बैठक में **श्री** शर्मा भी आएँगे।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "氏",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "さん",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "ミスター",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "殿",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "紳士",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "Mr",
+        "article": null,
+        "gender": "—",
+        "plural": "Messrs",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "mister",
+        "article": null,
+        "gender": "—",
+        "plural": "misters",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "sir",
+        "article": null,
+        "gender": "—",
+        "plural": "sirs",
+        "pluralArticle": null,
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "gentleman",
+        "article": null,
+        "gender": "—",
+        "plural": "gentlemen",
+        "pluralArticle": null,
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "先生",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "阁下",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "绅士",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "monsieur",
+        "article": "le",
+        "gender": "m",
+        "plural": "messieurs",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mr#1"
+      },
+      {
+        "word": "sieur",
+        "article": "le",
+        "gender": "m",
+        "plural": "sieurs",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "gentleman",
+        "article": "le",
+        "gender": "m",
+        "plural": "gentlemen",
+        "pluralArticle": "les",
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Herr",
+        "article": "der",
+        "gender": "m",
+        "plural": "Herren",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mr#1"
+      },
+      {
+        "word": "Gentleman",
+        "article": "der",
+        "gender": "m",
+        "plural": "Gentlemen",
+        "pluralArticle": "die",
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "señor",
+        "article": "el",
+        "gender": "m",
+        "plural": "señores",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mr#1"
+      },
+      {
+        "word": "don",
+        "article": "el",
+        "gender": "m",
+        "plural": "dones",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "caballero",
+        "article": "el",
+        "gender": "m",
+        "plural": "caballeros",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "signor",
+        "article": "il",
+        "gender": "m",
+        "plural": "signori",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mr#1"
+      },
+      {
+        "word": "signore",
+        "article": "il",
+        "gender": "m",
+        "plural": "signori",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "gentiluomo",
+        "article": "il",
+        "gender": "m",
+        "plural": "gentiluomini",
+        "pluralArticle": "i",
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "senhor",
+        "article": "o",
+        "gender": "m",
+        "plural": "senhores",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mr#1"
+      },
+      {
+        "word": "seu",
+        "article": "o",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "cavalheiro",
+        "article": "o",
+        "gender": "m",
+        "plural": "cavalheiros",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "господин",
+        "article": null,
+        "gender": "m",
+        "plural": "господа",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "мистер",
+        "article": null,
+        "gender": "m",
+        "plural": "мистеры",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:mr#1"
+      },
+      {
+        "word": "джентльмен",
+        "article": null,
+        "gender": "m",
+        "plural": "джентльмены",
+        "pluralArticle": null,
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "سيد",
+        "article": "ال",
+        "gender": "m",
+        "plural": "سادة",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:mr#1"
+      },
+      {
+        "word": "أستاذ",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أساتذة",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "श्री",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:mr#1"
+      },
+      {
+        "word": "श्रीमान",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "महोदय",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "जनाब",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "mr#1"
+}

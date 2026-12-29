@@ -1,0 +1,749 @@
+{
+  "id": "m120",
+  "art": "m120.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "もの",
+    "en": "thing"
+  },
+  "gloss": {
+    "ja": "全体を形づくっているもののうちの、ある範囲や要素。",
+    "en": "Something that, together with others, makes up a whole.",
+    "zh": "与其他内容一起构成整体的某一块。",
+    "fr": "Ce qui, avec d'autres éléments, compose un tout.",
+    "de": "Etwas, das zusammen mit anderem ein Ganzes bildet.",
+    "es": "Aquello que, junto con otros elementos, forma un todo.",
+    "it": "Ciò che, insieme ad altri elementi, forma un intero.",
+    "pt": "Aquilo que, junto com outros elementos, forma um todo.",
+    "ru": "То, что вместе с другими элементами образует целое.",
+    "ar": "أحد العناصر التي يتكون منها الشيء الكامل.",
+    "hi": "वह जो दूसरों के साथ मिलकर किसी पूरी चीज़ को बनाता है।"
+  },
+  "example": {
+    "ja": "この映画の後半の**部分**がいちばん好きだ。",
+    "en": "The last **part** of the story surprised me.",
+    "zh": "这本书的最后**部分**很感人。",
+    "fr": "La première **partie** du film est un peu lente.",
+    "de": "Der erste **Teil** des Buches ist sehr spannend.",
+    "es": "La mejor **parte** del viaje fue la visita al pueblo.",
+    "it": "Ho letto solo una **parte** del libro.",
+    "pt": "A última **parte** do filme é a melhor.",
+    "ru": "Это лишь небольшая **часть** нашей работы.",
+    "ar": "هذا **جزء** مهم من القصة.",
+    "hi": "यह कहानी का सबसे अच्छा **भाग** है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "部分",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "一部",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "部品",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "パーツ",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "断片",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "part",
+        "article": null,
+        "gender": "—",
+        "plural": "parts",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:part#1"
+      },
+      {
+        "word": "piece",
+        "article": null,
+        "gender": "—",
+        "plural": "pieces",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "portion",
+        "article": null,
+        "gender": "—",
+        "plural": "portions",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "section",
+        "article": null,
+        "gender": "—",
+        "plural": "sections",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "component",
+        "article": null,
+        "gender": "—",
+        "plural": "components",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "segment",
+        "article": null,
+        "gender": "—",
+        "plural": "segments",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "部分",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "零件",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "部件",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "片段",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "partie",
+        "article": "la",
+        "gender": "f",
+        "plural": "parties",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:part#1"
+      },
+      {
+        "word": "pièce",
+        "article": "la",
+        "gender": "f",
+        "plural": "pièces",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "morceau",
+        "article": "le",
+        "gender": "m",
+        "plural": "morceaux",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "portion",
+        "article": "la",
+        "gender": "f",
+        "plural": "portions",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "composant",
+        "article": "le",
+        "gender": "m",
+        "plural": "composants",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Teil",
+        "article": "der",
+        "gender": "m",
+        "plural": "Teile",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:part#1"
+      },
+      {
+        "word": "Stück",
+        "article": "das",
+        "gender": "n",
+        "plural": "Stücke",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Bestandteil",
+        "article": "der",
+        "gender": "m",
+        "plural": "Bestandteile",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Bauteil",
+        "article": "das",
+        "gender": "n",
+        "plural": "Bauteile",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Abschnitt",
+        "article": "der",
+        "gender": "m",
+        "plural": "Abschnitte",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "parte",
+        "article": "la",
+        "gender": "f",
+        "plural": "partes",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:part#1"
+      },
+      {
+        "word": "pieza",
+        "article": "la",
+        "gender": "f",
+        "plural": "piezas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "trozo",
+        "article": "el",
+        "gender": "m",
+        "plural": "trozos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "porción",
+        "article": "la",
+        "gender": "f",
+        "plural": "porciones",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "componente",
+        "article": "el",
+        "gender": "m",
+        "plural": "componentes",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "parte",
+        "article": "la",
+        "gender": "f",
+        "plural": "parti",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:part#1"
+      },
+      {
+        "word": "pezzo",
+        "article": "il",
+        "gender": "m",
+        "plural": "pezzi",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "porzione",
+        "article": "la",
+        "gender": "f",
+        "plural": "porzioni",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "componente",
+        "article": "il",
+        "gender": "m",
+        "plural": "componenti",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "parte",
+        "article": "a",
+        "gender": "f",
+        "plural": "partes",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:part#1"
+      },
+      {
+        "word": "peça",
+        "article": "a",
+        "gender": "f",
+        "plural": "peças",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "pedaço",
+        "article": "o",
+        "gender": "m",
+        "plural": "pedaços",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "porção",
+        "article": "a",
+        "gender": "f",
+        "plural": "porções",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "componente",
+        "article": "o",
+        "gender": "m",
+        "plural": "componentes",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "часть",
+        "article": null,
+        "gender": "f",
+        "plural": "части",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:part#1"
+      },
+      {
+        "word": "деталь",
+        "article": null,
+        "gender": "f",
+        "plural": "детали",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "кусок",
+        "article": null,
+        "gender": "m",
+        "plural": "куски",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "компонент",
+        "article": null,
+        "gender": "m",
+        "plural": "компоненты",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "جزء",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أجزاء",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:part#1"
+      },
+      {
+        "word": "قسم",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أقسام",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "قطعة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "قطع",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "مكون",
+        "article": "ال",
+        "gender": "m",
+        "plural": "مكونات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "भाग",
+        "article": null,
+        "gender": "m",
+        "plural": "भाग",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:part#1"
+      },
+      {
+        "word": "हिस्सा",
+        "article": null,
+        "gender": "m",
+        "plural": "हिस्से",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "अंश",
+        "article": null,
+        "gender": "m",
+        "plural": "अंश",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "टुकड़ा",
+        "article": null,
+        "gender": "m",
+        "plural": "टुकड़े",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "पुर्ज़ा",
+        "article": null,
+        "gender": "m",
+        "plural": "पुर्ज़े",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "part#1"
+}

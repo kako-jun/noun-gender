@@ -1,0 +1,363 @@
+{
+  "id": "m126",
+  "art": "m126.webp",
+  "domain": "person",
+  "broader": {
+    "ja": "集団",
+    "en": "group"
+  },
+  "gloss": {
+    "ja": "親と子など、生活をともにする身内の人々の集まり。",
+    "en": "A group of closely related people, such as parents and children, who live together.",
+    "zh": "由父母和子女等共同生活的亲属组成的群体。",
+    "fr": "Ensemble de proches parents, comme les parents et leurs enfants, qui vivent ensemble.",
+    "de": "Gruppe naher Verwandter, etwa Eltern und Kinder, die zusammenleben.",
+    "es": "Grupo de parientes cercanos, como padres e hijos, que viven juntos.",
+    "it": "Gruppo di parenti stretti, come genitori e figli, che vivono insieme.",
+    "pt": "Grupo de parentes próximos, como pais e filhos, que vivem juntos.",
+    "ru": "Группа близких родственников, например родителей и детей, живущих вместе.",
+    "ar": "مجموعة من الأقارب المقربين، كالوالدين والأبناء، يعيشون معا.",
+    "hi": "माता-पिता और बच्चों जैसे साथ रहने वाले निकट संबंधियों का समूह।"
+  },
+  "example": {
+    "ja": "夕食はいつも**家族**そろって食べます。",
+    "en": "Our **family** eats dinner together every evening.",
+    "zh": "我的**家庭**很温暖。",
+    "fr": "Toute la **famille** se retrouve autour de la table le soir.",
+    "de": "Unsere **Familie** frühstückt am Sonntag immer zusammen.",
+    "es": "Mi **familia** cena junta todas las noches.",
+    "it": "La mia **famiglia** vive in una piccola casa vicino al mare.",
+    "pt": "A minha **família** sempre janta junta.",
+    "ru": "Наша большая **семья** живёт в старом доме.",
+    "ar": "تعيش **عائلة** صديقي في بيت صغير.",
+    "hi": "हमारा **परिवार** हर शाम साथ खाना खाता है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "家族",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "一家",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "世帯",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "family",
+        "article": null,
+        "gender": "—",
+        "plural": "families",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:family#1"
+      },
+      {
+        "word": "household",
+        "article": null,
+        "gender": "—",
+        "plural": "households",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "家庭",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "家人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "famille",
+        "article": "la",
+        "gender": "f",
+        "plural": "familles",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:family#1"
+      },
+      {
+        "word": "foyer",
+        "article": "le",
+        "gender": "m",
+        "plural": "foyers",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Familie",
+        "article": "die",
+        "gender": "f",
+        "plural": "Familien",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:family#1"
+      },
+      {
+        "word": "Haushalt",
+        "article": "der",
+        "gender": "m",
+        "plural": "Haushalte",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "familia",
+        "article": "la",
+        "gender": "f",
+        "plural": "familias",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:family#1"
+      },
+      {
+        "word": "hogar",
+        "article": "el",
+        "gender": "m",
+        "plural": "hogares",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "famiglia",
+        "article": "la",
+        "gender": "f",
+        "plural": "famiglie",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:family#1"
+      },
+      {
+        "word": "nucleo familiare",
+        "article": "il",
+        "gender": "m",
+        "plural": "nuclei familiari",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "família",
+        "article": "a",
+        "gender": "f",
+        "plural": "famílias",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:family#1"
+      },
+      {
+        "word": "lar",
+        "article": "o",
+        "gender": "m",
+        "plural": "lares",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "семья",
+        "article": null,
+        "gender": "f",
+        "plural": "семьи",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:family#1"
+      },
+      {
+        "word": "семейство",
+        "article": null,
+        "gender": "n",
+        "plural": "семейства",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "عائلة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "عائلات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:family#1"
+      },
+      {
+        "word": "أسرة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "أسر",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "परिवार",
+        "article": null,
+        "gender": "m",
+        "plural": "परिवार",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:family#1"
+      },
+      {
+        "word": "कुटुंब",
+        "article": null,
+        "gender": "m",
+        "plural": "कुटुंब",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "family#1"
+}

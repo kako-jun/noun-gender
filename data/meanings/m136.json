@@ -1,0 +1,654 @@
+{
+  "id": "m136",
+  "art": "m136.webp",
+  "domain": "place",
+  "broader": {
+    "ja": "場所",
+    "en": "place"
+  },
+  "gloss": {
+    "ja": "ものや場所の、いちばん高いところ。",
+    "en": "The highest point or part of something.",
+    "zh": "物体或地方最高的部分。",
+    "fr": "La partie la plus élevée de quelque chose.",
+    "de": "Der höchste Punkt oder Teil von etwas.",
+    "es": "La parte más alta de algo.",
+    "it": "La parte più alta di qualcosa.",
+    "pt": "O ponto mais elevado de alguma coisa.",
+    "ru": "Самая высокая часть чего-либо.",
+    "ar": "أعلى نقطة أو جزء في شيء ما.",
+    "hi": "किसी चीज़ का सबसे ऊँचा भाग।"
+  },
+  "example": {
+    "ja": "丘の**頂上**から町全体が見渡せた。",
+    "en": "We put a star on the **top** of the Christmas tree.",
+    "zh": "松鼠爬到了树的**顶端**。",
+    "fr": "Le chat a grimpé jusqu'au **sommet** de l'arbre.",
+    "de": "An der **Spitze** des Turms weht eine Fahne.",
+    "es": "Pusimos una estrella en la **cima** del árbol de Navidad.",
+    "it": "Dalla **cima** della torre si vede tutta la città.",
+    "pt": "Há uma bandeira no **topo** do prédio.",
+    "ru": "Самое красивое место здесь — **вершина** холма.",
+    "ar": "وصلنا أخيرا إلى **قمة** البرج.",
+    "hi": "पहाड़ी की **चोटी** से पूरा गाँव दिखाई देता है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "頂上",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "てっぺん",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "頂",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "山頂",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "頂点",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "top",
+        "article": null,
+        "gender": "—",
+        "plural": "tops",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:top#1"
+      },
+      {
+        "word": "summit",
+        "article": null,
+        "gender": "—",
+        "plural": "summits",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "peak",
+        "article": null,
+        "gender": "—",
+        "plural": "peaks",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "apex",
+        "article": null,
+        "gender": "—",
+        "plural": "apexes",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "顶端",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "顶部",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "顶峰",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "山顶",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "顶点",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "sommet",
+        "article": "le",
+        "gender": "m",
+        "plural": "sommets",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:top#1"
+      },
+      {
+        "word": "haut",
+        "article": "le",
+        "gender": "m",
+        "plural": "hauts",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "cime",
+        "article": "la",
+        "gender": "f",
+        "plural": "cimes",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "faîte",
+        "article": "le",
+        "gender": "m",
+        "plural": "faîtes",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Spitze",
+        "article": "die",
+        "gender": "f",
+        "plural": "Spitzen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Gipfel",
+        "article": "der",
+        "gender": "m",
+        "plural": "Gipfel",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:top#1"
+      },
+      {
+        "word": "Wipfel",
+        "article": "der",
+        "gender": "m",
+        "plural": "Wipfel",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "cima",
+        "article": "la",
+        "gender": "f",
+        "plural": "cimas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "cumbre",
+        "article": "la",
+        "gender": "f",
+        "plural": "cumbres",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:top#1"
+      },
+      {
+        "word": "punta",
+        "article": "la",
+        "gender": "f",
+        "plural": "puntas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "cúspide",
+        "article": "la",
+        "gender": "f",
+        "plural": "cúspides",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "cima",
+        "article": "la",
+        "gender": "f",
+        "plural": "cime",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:top#1"
+      },
+      {
+        "word": "sommità",
+        "article": "la",
+        "gender": "f",
+        "plural": "sommità",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "vetta",
+        "article": "la",
+        "gender": "f",
+        "plural": "vette",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "apice",
+        "article": "l'",
+        "gender": "m",
+        "plural": "apici",
+        "pluralArticle": "gli",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "topo",
+        "article": "o",
+        "gender": "m",
+        "plural": "topos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:top#1"
+      },
+      {
+        "word": "alto",
+        "article": "o",
+        "gender": "m",
+        "plural": "altos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "cume",
+        "article": "o",
+        "gender": "m",
+        "plural": "cumes",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "pico",
+        "article": "o",
+        "gender": "m",
+        "plural": "picos",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "cimo",
+        "article": "o",
+        "gender": "m",
+        "plural": "cimos",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "вершина",
+        "article": null,
+        "gender": "f",
+        "plural": "вершины",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:top#1"
+      },
+      {
+        "word": "верхушка",
+        "article": null,
+        "gender": "f",
+        "plural": "верхушки",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "макушка",
+        "article": null,
+        "gender": "f",
+        "plural": "макушки",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "верх",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "пик",
+        "article": null,
+        "gender": "m",
+        "plural": "пики",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "قمة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "قمم",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:top#1"
+      },
+      {
+        "word": "ذروة",
+        "article": "ال",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "رأس",
+        "article": "ال",
+        "gender": "m",
+        "plural": "رؤوس",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "चोटी",
+        "article": null,
+        "gender": "f",
+        "plural": "चोटियाँ",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "शिखर",
+        "article": null,
+        "gender": "m",
+        "plural": "शिखर",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:top#1"
+      },
+      {
+        "word": "शीर्ष",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "top#1"
+}

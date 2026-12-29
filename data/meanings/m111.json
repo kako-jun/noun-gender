@@ -1,0 +1,824 @@
+{
+  "id": "m111",
+  "art": "m111.webp",
+  "domain": "economy",
+  "broader": {
+    "ja": "活動",
+    "en": "activity"
+  },
+  "gloss": {
+    "ja": "収入を得るために続ける勤めや、しなければならない作業。",
+    "en": "Something you do to earn a living, or a task that needs to be done.",
+    "zh": "为谋生而从事的活动，或必须完成的事情。",
+    "fr": "Activité exercée pour gagner sa vie, ou tâche à accomplir.",
+    "de": "Tätigkeit zum Geldverdienen oder etwas, das erledigt werden muss.",
+    "es": "Actividad con la que uno se gana la vida o tarea que hay que hacer.",
+    "it": "Attività con cui ci si guadagna da vivere o compito da svolgere.",
+    "pt": "Atividade para ganhar a vida ou tarefa que precisa ser feita.",
+    "ru": "То, чем зарабатывают на жизнь, или дело, которое нужно выполнить.",
+    "ar": "نشاط يكسب به الإنسان رزقه، أو مهمة يجب إنجازها.",
+    "hi": "रोज़ी कमाने के लिए की जाने वाली गतिविधि, या पूरी की जाने वाली ज़िम्मेदारी।"
+  },
+  "example": {
+    "ja": "父は毎朝早く**仕事**に出かける。",
+    "en": "I have a lot of **work** to do today.",
+    "zh": "我今天有很多**工作**要做。",
+    "fr": "Elle part au **travail** à huit heures.",
+    "de": "Nach der **Arbeit** gehe ich einkaufen.",
+    "es": "Salgo del **trabajo** a las seis.",
+    "it": "Oggi ho molto **lavoro** da fare.",
+    "pt": "Ela vai para o **trabalho** de ônibus.",
+    "ru": "Сегодня у меня есть срочная **работа**.",
+    "ar": "يذهب أبي إلى ال**عمل** مبكرا.",
+    "hi": "आज मेरे पास बहुत **काम** है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "仕事",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "職",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "職業",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "勤め",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "作業",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "業務",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "労働",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "work",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:work#1"
+      },
+      {
+        "word": "job",
+        "article": null,
+        "gender": "—",
+        "plural": "jobs",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "occupation",
+        "article": null,
+        "gender": "—",
+        "plural": "occupations",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "employment",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "task",
+        "article": null,
+        "gender": "—",
+        "plural": "tasks",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "labor",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "工作",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "职业",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "活儿",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "任务",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "劳动",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "travail",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:work#1"
+      },
+      {
+        "word": "emploi",
+        "article": "l'",
+        "gender": "m",
+        "plural": "emplois",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "boulot",
+        "article": "le",
+        "gender": "m",
+        "plural": "boulots",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "métier",
+        "article": "le",
+        "gender": "m",
+        "plural": "métiers",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "tâche",
+        "article": "la",
+        "gender": "f",
+        "plural": "tâches",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Arbeit",
+        "article": "die",
+        "gender": "f",
+        "plural": "Arbeiten",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:work#1"
+      },
+      {
+        "word": "Job",
+        "article": "der",
+        "gender": "m",
+        "plural": "Jobs",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Beruf",
+        "article": "der",
+        "gender": "m",
+        "plural": "Berufe",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Stelle",
+        "article": "die",
+        "gender": "f",
+        "plural": "Stellen",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Aufgabe",
+        "article": "die",
+        "gender": "f",
+        "plural": "Aufgaben",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "trabajo",
+        "article": "el",
+        "gender": "m",
+        "plural": "trabajos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:work#1"
+      },
+      {
+        "word": "empleo",
+        "article": "el",
+        "gender": "m",
+        "plural": "empleos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "oficio",
+        "article": "el",
+        "gender": "m",
+        "plural": "oficios",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "tarea",
+        "article": "la",
+        "gender": "f",
+        "plural": "tareas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "profesión",
+        "article": "la",
+        "gender": "f",
+        "plural": "profesiones",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "lavoro",
+        "article": "il",
+        "gender": "m",
+        "plural": "lavori",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:work#1"
+      },
+      {
+        "word": "impiego",
+        "article": "l'",
+        "gender": "m",
+        "plural": "impieghi",
+        "pluralArticle": "gli",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "mestiere",
+        "article": "il",
+        "gender": "m",
+        "plural": "mestieri",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "professione",
+        "article": "la",
+        "gender": "f",
+        "plural": "professioni",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "compito",
+        "article": "il",
+        "gender": "m",
+        "plural": "compiti",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "trabalho",
+        "article": "o",
+        "gender": "m",
+        "plural": "trabalhos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:work#1"
+      },
+      {
+        "word": "emprego",
+        "article": "o",
+        "gender": "m",
+        "plural": "empregos",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "serviço",
+        "article": "o",
+        "gender": "m",
+        "plural": "serviços",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "profissão",
+        "article": "a",
+        "gender": "f",
+        "plural": "profissões",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "tarefa",
+        "article": "a",
+        "gender": "f",
+        "plural": "tarefas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "работа",
+        "article": null,
+        "gender": "f",
+        "plural": "работы",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:work#1"
+      },
+      {
+        "word": "труд",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "профессия",
+        "article": null,
+        "gender": "f",
+        "plural": "профессии",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "должность",
+        "article": null,
+        "gender": "f",
+        "plural": "должности",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "задание",
+        "article": null,
+        "gender": "n",
+        "plural": "задания",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "عمل",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أعمال",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:work#1"
+      },
+      {
+        "word": "وظيفة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "وظائف",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "مهنة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "مهن",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "شغل",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أشغال",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "مهمة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "مهام",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "काम",
+        "article": null,
+        "gender": "m",
+        "plural": "काम",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:work#1"
+      },
+      {
+        "word": "नौकरी",
+        "article": null,
+        "gender": "f",
+        "plural": "नौकरियाँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "कार्य",
+        "article": null,
+        "gender": "m",
+        "plural": "कार्य",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "पेशा",
+        "article": null,
+        "gender": "m",
+        "plural": "पेशे",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "रोज़गार",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "work#1"
+}

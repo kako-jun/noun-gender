@@ -1,0 +1,601 @@
+{
+  "id": "m117",
+  "art": "m117.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "対象",
+    "en": "object of affection"
+  },
+  "gloss": {
+    "ja": "心から大切に思っている人や物。",
+    "en": "Someone or something that a person cares for deeply and holds dear.",
+    "zh": "一个人心里最珍视、最喜欢的人或事物。",
+    "fr": "Personne ou chose à laquelle on est profondément attaché.",
+    "de": "Ein Mensch oder eine Sache, an der jemand mit ganzem Herzen hängt.",
+    "es": "Persona o cosa por la que alguien siente un afecto muy profundo.",
+    "it": "Persona o cosa a cui si è profondamente affezionati.",
+    "pt": "Pessoa ou coisa a que alguém é profundamente apegado.",
+    "ru": "Человек или предмет, который кому-то особенно дорог.",
+    "ar": "شخص أو شيء له مكانة عزيزة جدًا في القلب.",
+    "hi": "वह व्यक्ति या चीज़ जो किसी के दिल के सबसे करीब हो।"
+  },
+  "example": {
+    "ja": "このぼろぼろのぬいぐるみは、娘の**宝物**です。",
+    "en": "Music was the great **love** of her life.",
+    "zh": "足球一直是他的**最爱**。",
+    "fr": "La musique a été le grand **amour** de sa vie.",
+    "de": "Die Musik war die große **Liebe** seines Lebens.",
+    "es": "La música fue el gran **amor** de su vida.",
+    "it": "La musica è stata il grande **amore** della sua vita.",
+    "pt": "A música foi o grande **amor** da vida dela.",
+    "ru": "Музыка — его самая большая **любовь**.",
+    "ar": "هذا الطفل **حبيب** جدته.",
+    "hi": "संगीत ही उसका पहला **प्यार** है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "宝物",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "恋人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "love",
+        "article": null,
+        "gender": "—",
+        "plural": "loves",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:love#d1"
+      },
+      {
+        "word": "beloved",
+        "article": null,
+        "gender": "—",
+        "plural": "beloveds",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "darling",
+        "article": null,
+        "gender": "—",
+        "plural": "darlings",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "passion",
+        "article": null,
+        "gender": "—",
+        "plural": "passions",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "最爱",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "爱人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "心上人",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "宝贝",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "amour",
+        "article": "l'",
+        "gender": "m",
+        "plural": "amours",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "trésor",
+        "article": "le",
+        "gender": "m",
+        "plural": "trésors",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "bien-aimé",
+        "article": "le",
+        "gender": "m",
+        "plural": "bien-aimés",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "passion",
+        "article": "la",
+        "gender": "f",
+        "plural": "passions",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Liebe",
+        "article": "die",
+        "gender": "f",
+        "plural": "Lieben",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Liebling",
+        "article": "der",
+        "gender": "m",
+        "plural": "Lieblinge",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Schatz",
+        "article": "der",
+        "gender": "m",
+        "plural": "Schätze",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Leidenschaft",
+        "article": "die",
+        "gender": "f",
+        "plural": "Leidenschaften",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "amor",
+        "article": "el",
+        "gender": "m",
+        "plural": "amores",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "amado",
+        "article": "el",
+        "gender": "m",
+        "plural": "amados",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "tesoro",
+        "article": "el",
+        "gender": "m",
+        "plural": "tesoros",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "pasión",
+        "article": "la",
+        "gender": "f",
+        "plural": "pasiones",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "amore",
+        "article": "l'",
+        "gender": "m",
+        "plural": "amori",
+        "pluralArticle": "gli",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "amato",
+        "article": "l'",
+        "gender": "m",
+        "plural": "amati",
+        "pluralArticle": "gli",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "tesoro",
+        "article": "il",
+        "gender": "m",
+        "plural": "tesori",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "passione",
+        "article": "la",
+        "gender": "f",
+        "plural": "passioni",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "amor",
+        "article": "o",
+        "gender": "m",
+        "plural": "amores",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "amado",
+        "article": "o",
+        "gender": "m",
+        "plural": "amados",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "xodó",
+        "article": "o",
+        "gender": "m",
+        "plural": "xodós",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "paixão",
+        "article": "a",
+        "gender": "f",
+        "plural": "paixões",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "любовь",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "любимый",
+        "article": null,
+        "gender": "m",
+        "plural": "любимые",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "возлюбленный",
+        "article": null,
+        "gender": "m",
+        "plural": "возлюбленные",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "любимец",
+        "article": null,
+        "gender": "m",
+        "plural": "любимцы",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "حبيب",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أحباب",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "محبوب",
+        "article": "ال",
+        "gender": "m",
+        "plural": "محبوبون",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "معشوق",
+        "article": "ال",
+        "gender": "m",
+        "plural": "معشوقون",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "प्यार",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "महबूब",
+        "article": null,
+        "gender": "m",
+        "plural": "महबूब",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "जान",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "प्रेमी",
+        "article": null,
+        "gender": "m",
+        "plural": "प्रेमी",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "love#d1"
+}

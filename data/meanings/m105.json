@@ -1,0 +1,311 @@
+{
+  "id": "m105",
+  "art": "m105.webp",
+  "domain": "place",
+  "broader": {
+    "ja": "方向",
+    "en": "direction"
+  },
+  "gloss": {
+    "ja": "地面から空へ向かう方向。下の反対。",
+    "en": "The direction away from the ground, toward the sky.",
+    "zh": "从地面朝向天空的方向。",
+    "fr": "La direction qui va du sol vers le ciel.",
+    "de": "Die Richtung vom Boden weg zum Himmel.",
+    "es": "Dirección que va desde el suelo hacia el cielo.",
+    "it": "La direzione che va dal suolo verso il cielo.",
+    "pt": "A direção que vai do chão para o céu.",
+    "ru": "Направление от земли к небу.",
+    "ar": "الاتجاه من الأرض نحو السماء.",
+    "hi": "ज़मीन से आसमान की ओर जाने वाली दिशा।"
+  },
+  "example": {
+    "ja": "矢印は**上**を指している。",
+    "en": "In space, there is no **up** or down.",
+    "zh": "在太空中很难分清**上**和下。",
+    "fr": "La flèche pointe vers le **haut**.",
+    "de": "Im Weltraum gibt es kein **Oben** und kein Unten.",
+    "es": "El niño señaló hacia lo **alto**.",
+    "it": "La freccia punta verso l'**alto**.",
+    "pt": "A seta aponta para **cima**.",
+    "ru": "В космосе трудно понять, где **верх**, а где низ.",
+    "ar": "يشير السهم إلى ال**أعلى**.",
+    "hi": "तीर **ऊपर** की ओर इशारा करता है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "上",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "上方",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "上側",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "up",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:up#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "上",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "上面",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "上边",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "上方",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "haut",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:up#1"
+      },
+      {
+        "word": "dessus",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Oben",
+        "article": "das",
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Aufwärtsrichtung",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:up#1"
+      },
+      {
+        "word": "Höhe",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "alto",
+        "article": "el",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "alto",
+        "article": "l'",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "cima",
+        "article": "a",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:up#1"
+      },
+      {
+        "word": "alto",
+        "article": "o",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "верх",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "أعلى",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:up#1"
+      }
+    ],
+    "hi": []
+  },
+  "source": "up#1"
+}

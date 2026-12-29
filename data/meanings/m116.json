@@ -1,0 +1,460 @@
+{
+  "id": "m116",
+  "art": "m116.webp",
+  "domain": "time",
+  "broader": {
+    "ja": "時間",
+    "en": "time"
+  },
+  "gloss": {
+    "ja": "長くはないが、いくらか続く時間。",
+    "en": "A stretch of time that is not long.",
+    "zh": "不太长的一段时间。",
+    "fr": "Une durée assez courte.",
+    "de": "Eine nicht sehr lange Zeitspanne.",
+    "es": "Un espacio de tiempo no muy largo.",
+    "it": "Un intervallo di tempo non molto lungo.",
+    "pt": "Um espaço de tempo não muito longo.",
+    "ru": "Недолгий период, в течение которого что-то длится или происходит.",
+    "ar": "زمن ليس بالطويل.",
+    "hi": "थोड़े समय का अंतराल।"
+  },
+  "example": {
+    "ja": "木陰で静かな**ひととき**を過ごした。",
+    "en": "We sat on the bench for a **while**.",
+    "zh": "请在这里等**一会儿**。",
+    "fr": "Nous avons bavardé un **moment** sur le banc.",
+    "de": "Wir warteten eine **Weile** vor der Tür.",
+    "es": "Descansamos un **rato** bajo el árbol.",
+    "it": "Aspetta qui un **momento**, per favore.",
+    "pt": "Ficamos um **momento** em silêncio.",
+    "ru": "Прошло **некоторое время**, и дождь кончился.",
+    "ar": "عاد الرجل بعد **فترة** قصيرة.",
+    "hi": "हम थोड़ी **देर** बगीचे में बैठे।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "ひととき",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "一時",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "while",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:while#1"
+      },
+      {
+        "word": "spell",
+        "article": null,
+        "gender": "—",
+        "plural": "spells",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "moment",
+        "article": null,
+        "gender": "—",
+        "plural": "moments",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "一会儿",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "片刻",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "moment",
+        "article": "le",
+        "gender": "m",
+        "plural": "moments",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:while#1"
+      },
+      {
+        "word": "instant",
+        "article": "l'",
+        "gender": "m",
+        "plural": "instants",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Weile",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:while#1"
+      },
+      {
+        "word": "Moment",
+        "article": "der",
+        "gender": "m",
+        "plural": "Momente",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Augenblick",
+        "article": "der",
+        "gender": "m",
+        "plural": "Augenblicke",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "rato",
+        "article": "el",
+        "gender": "m",
+        "plural": "ratos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:while#1"
+      },
+      {
+        "word": "momento",
+        "article": "el",
+        "gender": "m",
+        "plural": "momentos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "momento",
+        "article": "il",
+        "gender": "m",
+        "plural": "momenti",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "attimo",
+        "article": "l'",
+        "gender": "m",
+        "plural": "attimi",
+        "pluralArticle": "gli",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "periodo",
+        "article": "il",
+        "gender": "m",
+        "plural": "periodi",
+        "pluralArticle": "i",
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:while#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "momento",
+        "article": "o",
+        "gender": "m",
+        "plural": "momentos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:while#1"
+      },
+      {
+        "word": "instante",
+        "article": "o",
+        "gender": "m",
+        "plural": "instantes",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "некоторое время",
+        "article": null,
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "время",
+        "article": null,
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "промежуток времени",
+        "article": null,
+        "gender": "m",
+        "plural": "промежутки времени",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:while#1"
+      },
+      {
+        "word": "минутка",
+        "article": null,
+        "gender": "f",
+        "plural": "минутки",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "فترة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "فترات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "لحظة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "لحظات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "برهة",
+        "article": "ال",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "مدة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "مدد",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:while#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "देर",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "पल",
+        "article": null,
+        "gender": "m",
+        "plural": "पल",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "अवधि",
+        "article": null,
+        "gender": "f",
+        "plural": "अवधियाँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:while#1"
+      }
+    ]
+  },
+  "source": "while#1"
+}

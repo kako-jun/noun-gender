@@ -1,0 +1,574 @@
+{
+  "id": "m135",
+  "art": "m135.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "まとまり",
+    "en": "unit"
+  },
+  "gloss": {
+    "ja": "何人かの人やいくつかの物が、ひとまとまりになったもの。",
+    "en": "Several people or things that are together or are thought of as one unit.",
+    "zh": "聚在一起或被看作一个整体的若干人或事物。",
+    "fr": "Plusieurs personnes ou choses réunies ou considérées comme un tout.",
+    "de": "Mehrere Personen oder Dinge, die zusammen sind oder als Einheit gelten.",
+    "es": "Varias personas o cosas que están juntas o se consideran una unidad.",
+    "it": "Più persone o cose che stanno insieme o sono considerate un tutto unico.",
+    "pt": "Várias pessoas ou coisas que estão juntas ou são consideradas um todo.",
+    "ru": "Несколько людей или предметов, которые находятся вместе или считаются одним целым.",
+    "ar": "عدد من الأشخاص أو الأشياء الموجودة معا أو التي تعد وحدة واحدة.",
+    "hi": "कई लोग या चीज़ें जो एक साथ हों या एक इकाई मानी जाएँ।"
+  },
+  "example": {
+    "ja": "駅前で学生の**集団**が信号を待っていた。",
+    "en": "A **group** of tourists was waiting outside the museum.",
+    "zh": "老师把全班学生分成四个**组**。",
+    "fr": "Un **groupe** de touristes attendait devant le musée.",
+    "de": "Vor dem Museum wartete eine **Gruppe** von Touristen.",
+    "es": "Un **grupo** de turistas esperaba frente al museo.",
+    "it": "Un **gruppo** di turisti aspettava davanti al museo.",
+    "pt": "Um **grupo** de turistas esperava em frente ao museu.",
+    "ru": "Перед музеем стоит **группа** туристов.",
+    "ar": "هناك **مجموعة** من السياح أمام المتحف.",
+    "hi": "पार्क में बच्चों का एक **समूह** खेल रहा है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "集団",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "グループ",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "一団",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "群れ",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "団体",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "集まり",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "group",
+        "article": null,
+        "gender": "—",
+        "plural": "groups",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:group#1"
+      },
+      {
+        "word": "set",
+        "article": null,
+        "gender": "—",
+        "plural": "sets",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "cluster",
+        "article": null,
+        "gender": "—",
+        "plural": "clusters",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "collection",
+        "article": null,
+        "gender": "—",
+        "plural": "collections",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "bunch",
+        "article": null,
+        "gender": "—",
+        "plural": "bunches",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "组",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "群体",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "团体",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "小组",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "groupe",
+        "article": "le",
+        "gender": "m",
+        "plural": "groupes",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:group#1"
+      },
+      {
+        "word": "ensemble",
+        "article": "l'",
+        "gender": "m",
+        "plural": "ensembles",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "bande",
+        "article": "la",
+        "gender": "f",
+        "plural": "bandes",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Gruppe",
+        "article": "die",
+        "gender": "f",
+        "plural": "Gruppen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:group#1"
+      },
+      {
+        "word": "Schar",
+        "article": "die",
+        "gender": "f",
+        "plural": "Scharen",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Menge",
+        "article": "die",
+        "gender": "f",
+        "plural": "Mengen",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "grupo",
+        "article": "el",
+        "gender": "m",
+        "plural": "grupos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:group#1"
+      },
+      {
+        "word": "conjunto",
+        "article": "el",
+        "gender": "m",
+        "plural": "conjuntos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "colectivo",
+        "article": "el",
+        "gender": "m",
+        "plural": "colectivos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "gruppo",
+        "article": "il",
+        "gender": "m",
+        "plural": "gruppi",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:group#1"
+      },
+      {
+        "word": "insieme",
+        "article": "l'",
+        "gender": "m",
+        "plural": "insiemi",
+        "pluralArticle": "gli",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "comitiva",
+        "article": "la",
+        "gender": "f",
+        "plural": "comitive",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "grupo",
+        "article": "o",
+        "gender": "m",
+        "plural": "grupos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:group#1"
+      },
+      {
+        "word": "conjunto",
+        "article": "o",
+        "gender": "m",
+        "plural": "conjuntos",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "turma",
+        "article": "a",
+        "gender": "f",
+        "plural": "turmas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "группа",
+        "article": null,
+        "gender": "f",
+        "plural": "группы",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:group#1"
+      },
+      {
+        "word": "совокупность",
+        "article": null,
+        "gender": "f",
+        "plural": "совокупности",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "кучка",
+        "article": null,
+        "gender": "f",
+        "plural": "кучки",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "مجموعة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "مجموعات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:group#1"
+      },
+      {
+        "word": "جماعة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "جماعات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "समूह",
+        "article": null,
+        "gender": "m",
+        "plural": "समूह",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:group#1"
+      },
+      {
+        "word": "दल",
+        "article": null,
+        "gender": "m",
+        "plural": "दल",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "झुंड",
+        "article": null,
+        "gender": "m",
+        "plural": "झुंड",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "ग्रुप",
+        "article": null,
+        "gender": "m",
+        "plural": "ग्रुप",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "group#1"
+}

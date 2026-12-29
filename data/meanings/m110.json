@@ -1,0 +1,217 @@
+{
+  "id": "m110",
+  "art": "m110.webp",
+  "domain": "time",
+  "broader": {
+    "ja": "月",
+    "en": "month"
+  },
+  "gloss": {
+    "ja": "グレゴリオ暦で一年の五番目にあたる、三十一日ある月。",
+    "en": "The fifth month of the year in the Gregorian calendar, with thirty-one days.",
+    "zh": "公历一年中的第五个月份，有三十一天。",
+    "fr": "Cinquième mois de l’année du calendrier grégorien, qui compte trente et un jours.",
+    "de": "Der fünfte Monat des Jahres im gregorianischen Kalender mit einunddreißig Tagen.",
+    "es": "Quinto mes del año en el calendario gregoriano, que tiene treinta y un días.",
+    "it": "Quinto mese dell’anno nel calendario gregoriano, composto da trentuno giorni.",
+    "pt": "Quinto mês do ano no calendário gregoriano, com trinta e um dias.",
+    "ru": "Пятый месяц года по григорианскому календарю, в котором тридцать один день.",
+    "ar": "الشهر الخامس من السنة في التقويم الميلادي، وعدد أيامه واحد وثلاثون يوما.",
+    "hi": "ग्रेगोरी पंचांग के अनुसार साल का पाँचवाँ महीना, जिसमें इकतीस दिन होते हैं।"
+  },
+  "example": {
+    "ja": "**五月**になると、庭のバラが咲き始める。",
+    "en": "We are getting married in **May**.",
+    "zh": "每年**五月**，公园里的花都开了。",
+    "fr": "Le mois de **mai** est souvent doux et fleuri.",
+    "de": "Im **Mai** blühen die Apfelbäume.",
+    "es": "En **mayo** los campos se llenan de flores.",
+    "it": "A **maggio** il giardino è pieno di rose.",
+    "pt": "Nosso casamento será em **maio**.",
+    "ru": "Мой любимый месяц — **май**.",
+    "ar": "الشهر الذي ننتظره هو **مايو**.",
+    "hi": "हमारे यहाँ सबसे गर्म महीना **मई** है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "五月",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "皐月",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "May",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:may#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "五月",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "mai",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:may#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Mai",
+        "article": "der",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:may#1"
+      },
+      {
+        "word": "Wonnemonat",
+        "article": "der",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "mayo",
+        "article": "el",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:may#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "maggio",
+        "article": "il",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:may#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "maio",
+        "article": "o",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:may#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "май",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:may#1"
+      }
+    ],
+    "ar": [],
+    "hi": [
+      {
+        "word": "मई",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:may#1"
+      }
+    ]
+  },
+  "source": "may#1"
+}
