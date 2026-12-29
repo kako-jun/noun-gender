@@ -6,7 +6,7 @@ patch は JSON（1意味の object か、その配列）。形と書き方は do
 語は [word, article, gender, plural, pluralArticle, tier] の配列。tier が near の語は7番目に
 {"gloss_en":…, "example":…}（性の独立判定に渡す専用の定義と例文）。
 words は言語ごとに全部の語を書く（骨組みの語を置き換える）。骨組みに同じ語があれば source を引き継ぎ、
-無ければ "llm"。checked は false、evidence は空（finalize_evidence.py が付ける）。
+無ければ "llm"。checked は false、evidence は空（finalize_evidence.py が付ける）。性の確定・レビューの済み印も消える。
 
   uv run --with jsonschema==4.26.0 python3 scripts/pipeline/apply_patch.py PATCH.json … [--check]
 """
@@ -66,6 +66,7 @@ def apply(root, patches, check_only=False):
             errors += [f"{p['id']}: {e}" for e in errs]
             continue
         d = lg.read_json(f)
+        d.pop("stage", None)  # 語を書き直したら性の確定とレビューはやり直し
         old = {(l, w["word"]): w["source"] for l in lg.LANGS for w in d["words"][l]}
         d.update(domain=p["domain"], broader=p["broader"],
                  gloss={l: p["gloss"][l] for l in lg.LANGS}, example={l: p["example"][l] for l in lg.LANGS})

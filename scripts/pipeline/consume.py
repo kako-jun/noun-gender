@@ -3,7 +3,7 @@
 
   uv run --with jsonschema==4.26.0 python3 scripts/pipeline/consume.py [--triage WORK/triage.json] [--dry-run]
 
-使った語義: data/meanings/ の全部と、data/pending/ のうち文章・語が完成したもの（挿絵待ち。内容は
+使った語義: data/meanings/ の全部と、data/pending/ のうち性の確定とレビューまで済んだもの（挿絵待ち。内容は
 pending に残るので失われない。元の旧データは git の履歴にある）。書きかけの骨組みの分は消さない。
 
 triage.json（意味にしない語義）:
@@ -24,10 +24,7 @@ def check_triage(root, entries):
     errors = []
     meanings = {m["id"]: m for d in (lg.meanings_dir(root), lg.pending_dir(root)) for m in lg.load_meanings(d)}
     logged = {r["key"] for r in lg.read_discarded(root)}
-    used = set()
-    for m in meanings.values():
-        if not lg.text_errors(m):
-            used |= lg.cited_keys(m)
+    used = lg.used_keys(root)
     for e in entries:
         key = e.get("key", "")
         try:
@@ -64,7 +61,7 @@ def consume(root, entries=(), dry_run=False):
         discard.append(key)
         for f in lg.meaning_files(lg.pending_dir(root)):
             m = lg.read_json(f)
-            if m["source"] == key and lg.text_errors(m):
+            if m["source"] == key and lg.missing_work(m):
                 skeletons.append(f)
         if key in logged:
             continue
@@ -73,16 +70,12 @@ def consume(root, entries=(), dry_run=False):
         row = {"key": key, "reason": e["reason"], "gloss_en": found[1].get("gloss_en")}
         row.update({k: e[k] for k in ("of", "note") if e.get(k)})
         lines.append(json.dumps(row, ensure_ascii=False))
-    used = set()
-    for d in (lg.meanings_dir(root), lg.pending_dir(root)):
-        for m in lg.load_meanings(d):
-            if not lg.text_errors(m):
-                used |= lg.cited_keys(m)
-    removed = lg.remove_senses(root, used | set(discard), dry_run=dry_run)
+    # 記録を先に書く。途中で止まっても、次の実行が記録済みの語義を消す
+    if lines and not dry_run:
+        with lg.discarded_path(root).open("a", encoding="utf-8") as f:
+            f.write("".join(x + "\n" for x in lines))
+    removed = lg.remove_senses(root, lg.used_keys(root) | logged | set(discard), dry_run=dry_run)
     if not dry_run:
-        if lines:
-            with lg.discarded_path(root).open("a", encoding="utf-8") as f:
-                f.write("".join(x + "\n" for x in lines))
         for f in set(skeletons):
             f.unlink()
     return {"removed": removed, "logged": len(lines), "skeletons": sorted(f.name for f in set(skeletons))}

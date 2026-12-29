@@ -80,7 +80,7 @@ Cloudflare Workers（static assets のみ。D1・KV・main なし）
 ## デプロイ
 
 - 設定は `wrangler.site.jsonc`（name `noun-gender`、assets は `dist` のみ、`not_found_handling` は `404-page`、ルート `noun-gender.llll-ll.com/*`、`workers_dev: false`）。
-- main の push で `.github/workflows/deploy.yml` が配る（secret が無ければ何もしない）。手で配る手順は [add-meanings.md](./add-meanings.md)「配る」。
+- main の push（または ci の手動実行）で、`ci.yml` の検査が通った後に `.github/workflows/deploy.yml` が配る（secret が無ければ何もしない）。手で配る手順は [add-meanings.md](./add-meanings.md)「配る」。
 - 戻すときは `npx wrangler rollback <Version ID> --name noun-gender`。
 
 ## 配信ヘッダ（`site/` ではなく `build_site.py` の `HEADERS` が `dist/_headers` を書く）

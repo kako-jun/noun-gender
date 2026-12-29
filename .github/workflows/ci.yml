@@ -1,10 +1,13 @@
-# データの検査・pipeline と サイトのテスト・dist のビルド・実ブラウザのスモークテスト。
+# データの検査・pipeline と サイトのテスト・dist のビルド・実ブラウザのスモークテスト。main では通った後に配る。
+# PR は GitHub の試しのマージ（refs/pull/N/merge = base の先頭 + PR）を検査する。
 name: ci
 
 on:
   pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
   push:
     branches: [main]
+  workflow_dispatch: # secret を登録した直後などに、main を検査してから配る
 
 permissions:
   contents: read
@@ -23,7 +26,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 2 # PR では HEAD^1 が base の先頭（check_diff.py が比べる）
           persist-credentials: false
 
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
@@ -45,6 +48,12 @@ jobs:
 
       - name: 在庫の検査（使った語義が残っていない）
         run: uv run --with jsonschema==4.26.0 python3 scripts/pipeline/check_queue.py
+
+      - name: base との比較（消えた語義・公開済みの上書き）
+        if: github.event_name == 'pull_request'
+        env:
+          ALLOW: ${{ contains(github.event.pull_request.labels.*.name, 'manual-data-edit') }}
+        run: uv run --with jsonschema==4.26.0 python3 scripts/pipeline/check_diff.py --base HEAD^1 --allow "$ALLOW"
 
       - name: pytest
         run: uv run --with jsonschema==4.26.0 --with pillow --with numpy --with scipy --with pytest python3 -m pytest scripts/tests -q
@@ -69,3 +78,10 @@ jobs:
         env:
           PW_FROM: ${{ runner.temp }}/pw
         run: node scripts/smoke_site.mjs
+
+  deploy:
+    name: 配る
+    needs: site
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    uses: ./.github/workflows/deploy.yml
+    secrets: inherit

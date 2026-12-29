@@ -5,10 +5,12 @@
       [--images auto|yes|no] [--out WORK/batch.json] [--dry-run]
 
 順番（同じ在庫なら結果は同じ）:
-  1. data/pending/ の書きかけ（前の実行の続き）
+  1. data/pending/ の書きかけ（前の実行の続き。todo に残りの作業 patch / gender / review が出る）
   2. 画像を作れる環境（--images yes）なら、data/pending/ の挿絵待ち
   3. 在庫の新しい語義。残り語義が少ない語が先（早く語ファイルが消える）、同数なら英語の頻度が高い語、次に slug
 data/pending/ や data/meanings/ がすでに使っている語義・ID は選ばない。N は 1〜3 の合計の件数。
+--finish-only は挿絵待ちだけを返し、骨組みを作らない。
+材料（旧データの定義・例文・訳・性）は在庫にある限り毎回付くので、--out を上書きしても失われない。
 """
 import argparse
 import json
@@ -68,18 +70,23 @@ def skeleton(root, key, new_id):
     return meaning, material
 
 
-def plan(root, n, images, freq=default_freq):
+def resume(root, m, kind, todo=()):
+    """data/pending/ の仕上げの1件。在庫に語義が残っていれば材料を付け直す。"""
+    key = m["source"]
+    task = skeleton(root, key, m["id"])[1] if lg.find_sense(root, key) else {
+        "id": m["id"], "key": key, "gloss_en": m["gloss"]["en"], "en": " / ".join(w["word"] for w in m["words"]["en"])}
+    return {"type": kind, **({"todo": list(todo)} if todo else {}), **task}
+
+
+def plan(root, n, images, freq=default_freq, finish_only=False):
     """(作業の一覧, 作る骨組みの一覧) を返す。ファイルは書かない。"""
-    tasks, skeletons = [], []
     pending = lg.load_meanings(lg.pending_dir(root))
-    errors = {m["id"]: lg.text_errors(m) for m in pending}
-    for m in pending:
-        if errors[m["id"]]:
-            tasks.append({"type": "text", "id": m["id"], "key": m["source"]})
-    if images:
-        tasks += [{"type": "art", "id": m["id"], "key": m["source"], "gloss_en": m["gloss"]["en"],
-                   "en": [w["word"] for w in m["words"]["en"]]} for m in pending if not errors[m["id"]]]
-    tasks = tasks[:n]
+    todo = {m["id"]: lg.missing_work(m) for m in pending}
+    art = [resume(root, m, "art") for m in pending if not todo[m["id"]]] if images else []
+    if finish_only:
+        return art[:n], []
+    tasks = ([resume(root, m, "text", todo[m["id"]]) for m in pending if todo[m["id"]]] + art)[:n]
+    skeletons = []
     start = lg.next_id(root)
     for i, key in enumerate(candidates(root, freq)):
         if len(tasks) >= n:
@@ -96,18 +103,20 @@ def main(argv=None):
     ap.add_argument("--root", default=str(lg.ROOT))
     ap.add_argument("--images", choices=["auto", "yes", "no"], default="auto")
     ap.add_argument("--out", help="材料の JSON の書き先（リポの外の作業ディレクトリ）")
+    ap.add_argument("--finish-only", action="store_true", help="挿絵待ちだけ。新しい骨組みを作らない")
     ap.add_argument("--dry-run", action="store_true")
     a = ap.parse_args(argv)
     if a.n < 1:
         ap.error("n は 1 以上")
     images = a.images == "yes" or (a.images == "auto" and check_env.codex_images()[0])
-    tasks, skeletons = plan(a.root, a.n, images)
+    tasks, skeletons = plan(a.root, a.n, images, finish_only=a.finish_only)
     print(f"画像: {'作れる扱い' if images else '作らない'}（--images {a.images}）")
     for t in tasks:
         if t["type"] == "new":
             print(f"new  {t['id']} {t['key']} {t['en']}: {t['gloss_en']}")
         else:
-            print(f"{t['type']:<4} {t['id']} {t['key']}（data/pending/ の仕上げ）")
+            rest = f" 残り={'+'.join(t['todo'])}" if t.get("todo") else ""
+            print(f"{t['type']:<4} {t['id']} {t['key']}（data/pending/ の仕上げ）{rest}")
     if not a.dry_run:
         lg.pending_dir(a.root).mkdir(parents=True, exist_ok=True)
         for m in skeletons:

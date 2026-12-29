@@ -15,8 +15,9 @@ def promote(root, dry_run=False):
     validator = Draft202012Validator(lg.vm.load_schema())
     moved, kept = [], []
     for f in lg.meaning_files(lg.pending_dir(root)):
-        errors, _ = lg.vm.check_meaning(lg.read_json(f), f.name, validator, complete=True,
-                                        art_dir=Path(root) / "art")
+        meaning = lg.read_json(f)
+        errors, _ = lg.vm.check_meaning(meaning, f.name, validator, complete=True, art_dir=Path(root) / "art")
+        errors += [f"{s} が済んでいない" for s in lg.STAGES if s not in meaning.get("stage", [])]
         dest = lg.meanings_dir(root) / f.name
         if dest.exists():
             errors.append("data/meanings/ に同じ ID がある")
@@ -25,7 +26,9 @@ def promote(root, dry_run=False):
             continue
         moved.append(f.stem)
         if not dry_run:
-            f.replace(dest)
+            meaning.pop("stage")
+            lg.write_json(dest, meaning)
+            f.unlink()
     return moved, kept
 
 

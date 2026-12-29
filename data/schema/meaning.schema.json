@@ -62,6 +62,12 @@
         "hi": { "$ref": "#/$defs/words" }
       }
     },
+    "stage": {
+      "description": "data/pending/ だけが持つ作業の済み印。gender=性の確定、review=言語面レビュー。promote.py が公開時に落とす。",
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["gender", "review"] }
+    },
     "source": {
       "description": "旧データ（data/words/）の出所＝作業用の英語キー。{slug}#{意味 id}。draft_senses（番号の無い意味）は {slug}#d{1始まりの番号}。画面には出さない。",
       "type": "string",

@@ -5,7 +5,7 @@
 
 - 在庫の語ファイルの形（空のファイルが残っていない）
 - data/meanings/ と data/pending/ で id・source が重ならない
-- data/pending/ は文章・語が完成している（書きかけの骨組みをコミットしない）
+- data/pending/ は文章・語・性の確定・レビューまで済んでいる（書きかけをコミットしない）。data/meanings/ に作業の印が無い
 - 使った語義・意味にしないと記録した語義が在庫に残っていない
 - data/discarded.jsonl の形
 """
@@ -40,6 +40,9 @@ def check(root):
                 table.setdefault(value, where)
             if directory == lg.pending_dir(root):
                 errors += [f"{where}: {e}" for e in lg.text_errors(m)]
+                errors += [f"{where}: {s} が済んでいない" for s in lg.STAGES if s not in m.get("stage", [])]
+            elif "stage" in m:
+                errors.append(f"{where}: 公開する意味に stage は残さない（promote.py が落とす）")
             for key in lg.cited_keys(m):
                 used.setdefault(key, where)
     for i, row in enumerate(lg.read_discarded(root), 1):

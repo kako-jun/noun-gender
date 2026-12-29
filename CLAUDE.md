@@ -24,6 +24,7 @@ scripts/         build_site.py・validate_meanings.py・検査  scripts/pipeline
 uv run --with jsonschema==4.26.0 python3 scripts/pipeline/status.py
 uv run --with jsonschema==4.26.0 python3 scripts/validate_meanings.py
 uv run --with jsonschema==4.26.0 python3 scripts/pipeline/check_queue.py
+uv run --with jsonschema==4.26.0 python3 scripts/pipeline/check_diff.py --base origin/main
 uv run --with jsonschema==4.26.0 --with pillow --with numpy --with scipy --with pytest python3 -m pytest scripts/tests -q
 uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py
 PW_FROM=<playwright のある場所> node scripts/smoke_site.mjs

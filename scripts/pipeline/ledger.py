@@ -139,6 +139,26 @@ def text_errors(meaning):
     return errors
 
 
+STAGES = ("gender", "review")  # 性の確定（手順3）と言語面レビュー（手順4）。data/pending/ だけが持つ
+
+
+def missing_work(meaning):
+    """data/pending/ の意味に残っている作業。空なら挿絵を待つだけ。"""
+    todo = ["patch"] if text_errors(meaning) else []
+    return todo + [s for s in STAGES if s not in meaning.get("stage", [])]
+
+
+def used_keys(root):
+    """使い終わった語義: 公開済みの全部と、data/pending/ の作業が終わった分。"""
+    used = set()
+    for m in load_meanings(meanings_dir(root)):
+        used |= cited_keys(m)
+    for m in load_meanings(pending_dir(root)):
+        if not missing_work(m):
+            used |= cited_keys(m)
+    return used
+
+
 def read_discarded(root):
     p = discarded_path(root)
     if not p.is_file():

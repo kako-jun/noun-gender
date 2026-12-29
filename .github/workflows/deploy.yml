@@ -1,22 +1,26 @@
-# main の push で dist を作って配る（静的アセットのみ）。secret CLOUDFLARE_API_TOKEN が無ければ何もせず成功する。
+# dist を作って配る（静的アセットのみ）。ci.yml の検査が通った後にだけ呼ばれる。
+# secret CLOUDFLARE_API_TOKEN が無ければ何もせず成功する。
 name: deploy
 
 on:
-  push:
-    branches: [main]
+  workflow_call:
+    secrets:
+      CLOUDFLARE_API_TOKEN:
+        required: false
+      CLOUDFLARE_ACCOUNT_ID:
+        required: false
 
 permissions:
   contents: read
-
-concurrency:
-  group: deploy
-  cancel-in-progress: false
 
 jobs:
   deploy:
     name: Cloudflare Workers へ配る
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    concurrency:
+      group: deploy
+      cancel-in-progress: false
     env:
       PYTHONDONTWRITEBYTECODE: "1"
     steps:
@@ -55,6 +59,11 @@ jobs:
         if: steps.token.outputs.ready == 'true'
         run: uv run --with jsonschema==4.26.0 --with pillow python3 scripts/build_site.py
 
+      # 依存を入れる間は token を環境に置かない
+      - name: wrangler を入れる
+        if: steps.token.outputs.ready == 'true'
+        run: npm ci
+
       - name: 配る
         if: steps.token.outputs.ready == 'true'
         env:
@@ -62,5 +71,4 @@ jobs:
           ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
           if [ -n "$ACCOUNT_ID" ]; then export CLOUDFLARE_ACCOUNT_ID="$ACCOUNT_ID"; fi
-          npm ci
           npx --no-install wrangler deploy --config wrangler.site.jsonc

@@ -17,7 +17,7 @@ def collect(root):
         filled += len(d.get("senses", []))
         draft += sum(t is not None for t in d.get("draft_senses", []))
     pending = lg.load_meanings(lg.pending_dir(root))
-    awaiting = [m["id"] for m in pending if not lg.text_errors(m)]
+    awaiting = [m["id"] for m in pending if not lg.missing_work(m)]
     return {
         "words": words, "senses": filled, "drafts": draft,
         "meanings": len(lg.meaning_files(lg.meanings_dir(root))),
