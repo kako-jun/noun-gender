@@ -1,0 +1,420 @@
+{
+  "id": "m127",
+  "art": "m127.webp",
+  "domain": "place",
+  "broader": {
+    "ja": "塔",
+    "en": "tower"
+  },
+  "gloss": {
+    "ja": "中世の城の中心にあり、最も堅固で、籠城の際に最後の拠り所となる建物。",
+    "en": "The strongest, central tower of a medieval castle, serving as the last refuge during a siege.",
+    "zh": "中世纪城堡中心最坚固的塔楼，是守军被围困时最后的避难处。",
+    "fr": "Tour principale et la plus solide d'un château médiéval, ultime refuge en cas de siège.",
+    "de": "Der stärkste, zentrale Turm einer mittelalterlichen Burg, letzte Zuflucht bei einer Belagerung.",
+    "es": "La torre principal y más sólida de un castillo medieval, último refugio durante un asedio.",
+    "it": "La torre principale e più robusta di un castello medievale, ultimo rifugio durante un assedio.",
+    "pt": "A torre principal e mais resistente de um castelo medieval, último refúgio durante um cerco.",
+    "ru": "Главная, самая укреплённая башня средневекового замка, последнее убежище при осаде.",
+    "ar": "أقوى بناء مرتفع في وسط قلعة من العصور الوسطى، وهو الملاذ الأخير أثناء الحصار.",
+    "hi": "मध्यकालीन दुर्ग के बीच की सबसे मज़बूत मीनार, जो घेराबंदी के समय अंतिम शरण होती थी।"
+  },
+  "example": {
+    "ja": "敵に城壁を破られ、城主は**天守**に立てこもった。",
+    "en": "When the outer walls fell, the defenders retreated to the **keep**.",
+    "zh": "外墙失守后，守军退入了**主塔**。",
+    "fr": "Après la chute des remparts, les défenseurs se réfugièrent dans le **donjon**.",
+    "de": "Als die Mauern fielen, zogen sich die Verteidiger in den **Bergfried** zurück.",
+    "es": "Cuando cayeron las murallas, los defensores se refugiaron en la **torre del homenaje**.",
+    "it": "Quando le mura cedettero, i difensori si rifugiarono nel **mastio**.",
+    "pt": "Quando as muralhas caíram, os defensores se refugiaram na **torre de menagem**.",
+    "ru": "В центре старого замка возвышается массивный **донжон**.",
+    "ar": "لجأ الحراس إلى **معقل** القلعة.",
+    "hi": "दुर्ग के बीचों-बीच एक ऊँचा **मुख्य बुर्ज** खड़ा है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "天守",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "天守閣",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "主塔",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "ドンジョン",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "keep",
+        "article": null,
+        "gender": "—",
+        "plural": "keeps",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:keep#1"
+      },
+      {
+        "word": "donjon",
+        "article": null,
+        "gender": "—",
+        "plural": "donjons",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "great tower",
+        "article": null,
+        "gender": "—",
+        "plural": "great towers",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "主塔",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "主楼",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "donjon",
+        "article": "le",
+        "gender": "m",
+        "plural": "donjons",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:keep#1"
+      },
+      {
+        "word": "tour maîtresse",
+        "article": "la",
+        "gender": "f",
+        "plural": "tours maîtresses",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Bergfried",
+        "article": "der",
+        "gender": "m",
+        "plural": "Bergfriede",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:keep#1"
+      },
+      {
+        "word": "Donjon",
+        "article": "der",
+        "gender": "m",
+        "plural": "Donjons",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Wohnturm",
+        "article": "der",
+        "gender": "m",
+        "plural": "Wohntürme",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "torre del homenaje",
+        "article": "la",
+        "gender": "f",
+        "plural": "torres del homenaje",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "torreón",
+        "article": "el",
+        "gender": "m",
+        "plural": "torreones",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:keep#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "mastio",
+        "article": "il",
+        "gender": "m",
+        "plural": "masti",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:keep#1"
+      },
+      {
+        "word": "maschio",
+        "article": "il",
+        "gender": "m",
+        "plural": "maschi",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "torrione",
+        "article": "il",
+        "gender": "m",
+        "plural": "torrioni",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "torre de menagem",
+        "article": "a",
+        "gender": "f",
+        "plural": "torres de menagem",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:keep#1"
+      },
+      {
+        "word": "torreão",
+        "article": "o",
+        "gender": "m",
+        "plural": "torreões",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "донжон",
+        "article": null,
+        "gender": "m",
+        "plural": "донжоны",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:keep#1"
+      },
+      {
+        "word": "главная башня",
+        "article": null,
+        "gender": "f",
+        "plural": "главные башни",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "معقل",
+        "article": "ال",
+        "gender": "m",
+        "plural": "معاقل",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "حصن",
+        "article": "ال",
+        "gender": "m",
+        "plural": "حصون",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:keep#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "मुख्य बुर्ज",
+        "article": null,
+        "gender": "m",
+        "plural": "मुख्य बुर्ज",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "किला",
+        "article": null,
+        "gender": "m",
+        "plural": "किले",
+        "pluralArticle": null,
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:keep#1"
+      }
+    ]
+  },
+  "source": "keep#1"
+}

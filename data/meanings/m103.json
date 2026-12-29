@@ -1,0 +1,390 @@
+{
+  "id": "m103",
+  "art": "m103.webp",
+  "domain": "object",
+  "broader": {
+    "ja": "容器",
+    "en": "container"
+  },
+  "gloss": {
+    "ja": "飲み物や食品を入れて密封する、金属製の容器。",
+    "en": "A sealed metal container for drinks or preserved food.",
+    "zh": "用来密封盛装饮料或食品的金属容器。",
+    "fr": "Récipient métallique fermé qui contient une boisson ou des aliments conservés.",
+    "de": "Ein verschlossener Metallbehälter für Getränke oder haltbare Lebensmittel.",
+    "es": "Envase metálico cerrado para bebidas o alimentos en conserva.",
+    "it": "Contenitore di metallo sigillato per bevande o cibi conservati.",
+    "pt": "Recipiente de metal fechado para bebidas ou alimentos em conserva.",
+    "ru": "Закрытая металлическая ёмкость для напитков или консервированных продуктов.",
+    "ar": "وعاء معدني محكم الإغلاق لحفظ المشروبات أو الأطعمة.",
+    "hi": "पेय या खाने की चीज़ें बंद करके रखने वाला धातु का पात्र।"
+  },
+  "example": {
+    "ja": "飲み終わった**缶**は、軽くすすいでから捨ててください。",
+    "en": "He opened a **can** of tomatoes to make the sauce.",
+    "zh": "喝完的**易拉罐**要扔进可回收垃圾桶。",
+    "fr": "Il reste une **boîte** de thon dans le placard.",
+    "de": "Im Schrank steht noch eine **Dose** Tomaten.",
+    "es": "Abrí una **lata** de atún para la ensalada.",
+    "it": "Ho preso una **lattina** di aranciata dal frigo.",
+    "pt": "Abri uma **lata** de milho para fazer a salada.",
+    "ru": "В шкафу осталась одна **банка** тушёнки.",
+    "ar": "في الثلاجة **علبة** من العصير البارد.",
+    "hi": "रसोई में टमाटर का एक खाली **डिब्बा** पड़ा है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "缶",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "缶詰",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "can",
+        "article": null,
+        "gender": "—",
+        "plural": "cans",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:can#1"
+      },
+      {
+        "word": "tin",
+        "article": null,
+        "gender": "—",
+        "plural": "tins",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "罐",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "易拉罐",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "罐子",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "boîte",
+        "article": "la",
+        "gender": "f",
+        "plural": "boîtes",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:can#1"
+      },
+      {
+        "word": "canette",
+        "article": "la",
+        "gender": "f",
+        "plural": "canettes",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "boîte de conserve",
+        "article": "la",
+        "gender": "f",
+        "plural": "boîtes de conserve",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Dose",
+        "article": "die",
+        "gender": "f",
+        "plural": "Dosen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:can#1"
+      },
+      {
+        "word": "Büchse",
+        "article": "die",
+        "gender": "f",
+        "plural": "Büchsen",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "lata",
+        "article": "la",
+        "gender": "f",
+        "plural": "latas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:can#1"
+      },
+      {
+        "word": "bote",
+        "article": "el",
+        "gender": "m",
+        "plural": "botes",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "lattina",
+        "article": "la",
+        "gender": "f",
+        "plural": "lattine",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:can#1"
+      },
+      {
+        "word": "scatoletta",
+        "article": "la",
+        "gender": "f",
+        "plural": "scatolette",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "barattolo",
+        "article": "il",
+        "gender": "m",
+        "plural": "barattoli",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "lata",
+        "article": "a",
+        "gender": "f",
+        "plural": "latas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:can#1"
+      },
+      {
+        "word": "latinha",
+        "article": "a",
+        "gender": "f",
+        "plural": "latinhas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "банка",
+        "article": null,
+        "gender": "f",
+        "plural": "банки",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:can#1"
+      },
+      {
+        "word": "жестянка",
+        "article": null,
+        "gender": "f",
+        "plural": "жестянки",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "علبة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "علب",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:can#1"
+      },
+      {
+        "word": "تنكة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "تنكات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "डिब्बा",
+        "article": null,
+        "gender": "m",
+        "plural": "डिब्बे",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:can#1"
+      },
+      {
+        "word": "टिन",
+        "article": null,
+        "gender": "m",
+        "plural": "टिन",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "can#1"
+}

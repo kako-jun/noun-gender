@@ -1,0 +1,639 @@
+{
+  "id": "m121",
+  "art": "m121.webp",
+  "domain": "culture",
+  "broader": {
+    "ja": "活動",
+    "en": "activity"
+  },
+  "gloss": {
+    "ja": "決まりに従い、楽しみや勝ち負けを目的にする活動。",
+    "en": "An activity with rules that people do for fun or to compete.",
+    "zh": "按照一定规则进行、用来娱乐或分出胜负的活动。",
+    "fr": "Activité soumise à des règles, pratiquée pour se divertir ou pour gagner.",
+    "de": "Eine Beschäftigung mit Regeln, der man zum Vergnügen oder im Wettstreit nachgeht.",
+    "es": "Actividad con reglas que se practica para divertirse o para competir.",
+    "it": "Attività con regole, praticata per divertimento o per competere.",
+    "pt": "Atividade com regras, praticada por diversão ou para competir.",
+    "ru": "Занятие по правилам ради удовольствия или победы.",
+    "ar": "نشاط له قواعد يمارسه الناس للتسلية أو للتنافس.",
+    "hi": "नियमों वाली वह गतिविधि जो मनोरंजन या मुक़ाबले के लिए की जाती है।"
+  },
+  "example": {
+    "ja": "この**ゲーム**は三人から遊べる。",
+    "en": "Chess is a **game** that rewards patience.",
+    "zh": "这个**游戏**的规则很简单。",
+    "fr": "Les échecs sont un **jeu** très ancien.",
+    "de": "Schach ist ein **Spiel** für zwei Personen.",
+    "es": "El ajedrez es un **juego** muy antiguo.",
+    "it": "Gli scacchi sono un **gioco** molto antico.",
+    "pt": "O xadrez é um **jogo** muito antigo.",
+    "ru": "Шахматы — это древняя **игра**.",
+    "ar": "الشطرنج **لعبة** قديمة.",
+    "hi": "शतरंज बहुत पुराना **खेल** है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "ゲーム",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "遊び",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "競技",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "勝負",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "試合",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "game",
+        "article": null,
+        "gender": "—",
+        "plural": "games",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:game#1"
+      },
+      {
+        "word": "sport",
+        "article": null,
+        "gender": "—",
+        "plural": "sports",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "match",
+        "article": null,
+        "gender": "—",
+        "plural": "matches",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "contest",
+        "article": null,
+        "gender": "—",
+        "plural": "contests",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "游戏",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "比赛",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "竞赛",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "jeu",
+        "article": "le",
+        "gender": "m",
+        "plural": "jeux",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:game#1"
+      },
+      {
+        "word": "sport",
+        "article": "le",
+        "gender": "m",
+        "plural": "sports",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "match",
+        "article": "le",
+        "gender": "m",
+        "plural": "matchs",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "partie",
+        "article": "la",
+        "gender": "f",
+        "plural": "parties",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Spiel",
+        "article": "das",
+        "gender": "n",
+        "plural": "Spiele",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:game#1"
+      },
+      {
+        "word": "Sport",
+        "article": "der",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Wettkampf",
+        "article": "der",
+        "gender": "m",
+        "plural": "Wettkämpfe",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Partie",
+        "article": "die",
+        "gender": "f",
+        "plural": "Partien",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "juego",
+        "article": "el",
+        "gender": "m",
+        "plural": "juegos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:game#1"
+      },
+      {
+        "word": "deporte",
+        "article": "el",
+        "gender": "m",
+        "plural": "deportes",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "partido",
+        "article": "el",
+        "gender": "m",
+        "plural": "partidos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "partida",
+        "article": "la",
+        "gender": "f",
+        "plural": "partidas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "gioco",
+        "article": "il",
+        "gender": "m",
+        "plural": "giochi",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:game#1"
+      },
+      {
+        "word": "sport",
+        "article": "lo",
+        "gender": "m",
+        "plural": "sport",
+        "pluralArticle": "gli",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "partita",
+        "article": "la",
+        "gender": "f",
+        "plural": "partite",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "gara",
+        "article": "la",
+        "gender": "f",
+        "plural": "gare",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "jogo",
+        "article": "o",
+        "gender": "m",
+        "plural": "jogos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:game#1"
+      },
+      {
+        "word": "esporte",
+        "article": "o",
+        "gender": "m",
+        "plural": "esportes",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "partida",
+        "article": "a",
+        "gender": "f",
+        "plural": "partidas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "competição",
+        "article": "a",
+        "gender": "f",
+        "plural": "competições",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "игра",
+        "article": null,
+        "gender": "f",
+        "plural": "игры",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:game#1"
+      },
+      {
+        "word": "спорт",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "матч",
+        "article": null,
+        "gender": "m",
+        "plural": "матчи",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "партия",
+        "article": null,
+        "gender": "f",
+        "plural": "партии",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "состязание",
+        "article": null,
+        "gender": "n",
+        "plural": "состязания",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "لعبة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "ألعاب",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:game#1"
+      },
+      {
+        "word": "رياضة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "رياضات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "مباراة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "مباريات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "مسابقة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "مسابقات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "खेल",
+        "article": null,
+        "gender": "m",
+        "plural": "खेल",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:game#1"
+      },
+      {
+        "word": "मैच",
+        "article": null,
+        "gender": "m",
+        "plural": "मैच",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "प्रतियोगिता",
+        "article": null,
+        "gender": "f",
+        "plural": "प्रतियोगिताएँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "game#1"
+}

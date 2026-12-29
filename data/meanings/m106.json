@@ -1,0 +1,480 @@
+{
+  "id": "m106",
+  "art": "m106.webp",
+  "domain": "person",
+  "broader": {
+    "ja": "人間",
+    "en": "human beings"
+  },
+  "gloss": {
+    "ja": "一人ではなく、何人も集まったものとしてとらえた人間。また、世の中の多くの者。",
+    "en": "Human beings in general, or several of them considered together.",
+    "zh": "泛指许多人，或社会上的大众。",
+    "fr": "Ensemble d'êtres humains en nombre indéterminé, ou les humains en général.",
+    "de": "Mehrere Menschen zusammen oder die Menschen im Allgemeinen.",
+    "es": "Conjunto de seres humanos, o los seres humanos en general.",
+    "it": "Insieme di più esseri umani, o gli esseri umani in generale.",
+    "pt": "Conjunto de seres humanos, ou os seres humanos em geral.",
+    "ru": "Человеческие существа во множестве или вообще, рассматриваемые вместе.",
+    "ar": "مجموعة من البشر، أو البشر عموما.",
+    "hi": "कई मनुष्यों का समूह या सामान्य रूप से सभी मनुष्य।"
+  },
+  "example": {
+    "ja": "駅前には大勢の**人々**が集まっていた。",
+    "en": "Many **people** were waiting outside the station.",
+    "zh": "**人们**喜欢在公园里散步。",
+    "fr": "Beaucoup de **gens** attendent devant la gare.",
+    "de": "Viele **Leute** warten vor dem Bahnhof.",
+    "es": "Hay mucha **gente** esperando delante de la estación.",
+    "it": "C'è molta **gente** davanti alla stazione.",
+    "pt": "Há muita **gente** esperando em frente à estação.",
+    "ru": "Перед вокзалом стоят **люди**.",
+    "ar": "في الساحة **ناس** كثيرون.",
+    "hi": "स्टेशन के बाहर बहुत **लोग** खड़े हैं।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "人々",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "人たち",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "世間",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "people",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:people#1"
+      },
+      {
+        "word": "folk",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "public",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "人们",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "百姓",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "人群",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "gens",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "monde",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "public",
+        "article": "le",
+        "gender": "m",
+        "plural": "publics",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "peuple",
+        "article": "le",
+        "gender": "m",
+        "plural": "peuples",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:people#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Leute",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "kaikki"
+        ],
+        "source": "old-data:people#1"
+      },
+      {
+        "word": "Öffentlichkeit",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Volk",
+        "article": "das",
+        "gender": "n",
+        "plural": "Völker",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "gente",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:people#1"
+      },
+      {
+        "word": "público",
+        "article": "el",
+        "gender": "m",
+        "plural": "públicos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "pueblo",
+        "article": "el",
+        "gender": "m",
+        "plural": "pueblos",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "gente",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:people#1"
+      },
+      {
+        "word": "pubblico",
+        "article": "il",
+        "gender": "m",
+        "plural": "pubblici",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "popolo",
+        "article": "il",
+        "gender": "m",
+        "plural": "popoli",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "gente",
+        "article": "a",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "pessoal",
+        "article": "o",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "povo",
+        "article": "o",
+        "gender": "m",
+        "plural": "povos",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:people#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "люди",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:people#1"
+      },
+      {
+        "word": "народ",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "публика",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ناس",
+        "article": "ال",
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "kaikki"
+        ],
+        "source": "old-data:people#1"
+      },
+      {
+        "word": "جمهور",
+        "article": "ال",
+        "gender": "m",
+        "plural": "جماهير",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "लोग",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:people#1"
+      },
+      {
+        "word": "जनता",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "people#1"
+}

@@ -1,0 +1,495 @@
+{
+  "id": "m137",
+  "art": "m137.webp",
+  "domain": "economy",
+  "broader": {
+    "ja": "経済活動",
+    "en": "economic activity"
+  },
+  "gloss": {
+    "ja": "利益を得るために、物やサービスを売り買いしたり事業を営んだりする活動。",
+    "en": "The activity of buying, selling or providing goods and services in order to earn money.",
+    "zh": "为了赚钱而买卖商品、提供服务或进行经营的活动。",
+    "fr": "Activité qui consiste à acheter, vendre ou fournir des biens et des services pour gagner de l'argent.",
+    "de": "Tätigkeit, bei der man Waren oder Dienstleistungen kauft, verkauft oder anbietet, um Geld zu verdienen.",
+    "es": "Actividad de comprar, vender u ofrecer bienes y servicios para ganar dinero.",
+    "it": "Attività di comprare, vendere o offrire beni e servizi per guadagnare denaro.",
+    "pt": "Atividade de comprar, vender ou oferecer bens e serviços para ganhar dinheiro.",
+    "ru": "Деятельность по покупке, продаже товаров или оказанию услуг ради получения дохода.",
+    "ar": "نشاط يقوم على بيع السلع وشرائها أو تقديم الخدمات من أجل كسب المال.",
+    "hi": "पैसा कमाने के लिए सामान खरीदने-बेचने या सेवाएँ देने का काम।"
+  },
+  "example": {
+    "ja": "父は駅前で小さな**商売**をしている。",
+    "en": "Since the new road opened, **business** has been slow.",
+    "zh": "今年店里的**生意**很好。",
+    "fr": "Le **commerce** entre les deux pays a beaucoup augmenté.",
+    "de": "Das **Geschäft** läuft in diesem Jahr sehr gut.",
+    "es": "Este año el **negocio** va muy bien.",
+    "it": "Il **commercio** tra i due paesi è cresciuto molto.",
+    "pt": "Este ano o **negócio** vai muito bem.",
+    "ru": "В этом году наш семейный **бизнес** быстро растёт.",
+    "ar": "ازدهرت ال**تجارة** في هذه المدينة.",
+    "hi": "इस साल हमारा **कारोबार** अच्छा चल रहा है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "商売",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "ビジネス",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "商い",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "商業",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "business",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:business#1"
+      },
+      {
+        "word": "trade",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "commerce",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "生意",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "买卖",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "商业",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "commerce",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:business#1"
+      },
+      {
+        "word": "affaires",
+        "article": "les",
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "négoce",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Geschäft",
+        "article": "das",
+        "gender": "n",
+        "plural": "Geschäfte",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:business#1"
+      },
+      {
+        "word": "Handel",
+        "article": "der",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Gewerbe",
+        "article": "das",
+        "gender": "n",
+        "plural": "Gewerbe",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "negocio",
+        "article": "el",
+        "gender": "m",
+        "plural": "negocios",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:business#1"
+      },
+      {
+        "word": "comercio",
+        "article": "el",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "affari",
+        "article": "gli",
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": "gli",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:business#1"
+      },
+      {
+        "word": "commercio",
+        "article": "il",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "business",
+        "article": "il",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "negócio",
+        "article": "o",
+        "gender": "m",
+        "plural": "negócios",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:business#1"
+      },
+      {
+        "word": "comércio",
+        "article": "o",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "бизнес",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:business#1"
+      },
+      {
+        "word": "торговля",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "коммерция",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "تجارة",
+        "article": "ال",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:business#1"
+      },
+      {
+        "word": "أعمال",
+        "article": "ال",
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "व्यापार",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "कारोबार",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "व्यवसाय",
+        "article": null,
+        "gender": "m",
+        "plural": "व्यवसाय",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:business#1"
+      },
+      {
+        "word": "बिज़नेस",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "धंधा",
+        "article": null,
+        "gender": "m",
+        "plural": "धंधे",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "business#1"
+}

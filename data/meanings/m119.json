@@ -1,0 +1,679 @@
+{
+  "id": "m119",
+  "art": "m119.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "性質",
+    "en": "attribute"
+  },
+  "gloss": {
+    "ja": "ある物を何に役立てるかということ。",
+    "en": "What a thing is for and what you can do with it.",
+    "zh": "一样东西可以拿来做什么。",
+    "fr": "Ce à quoi une chose sert.",
+    "de": "Das, wofür etwas gebraucht wird.",
+    "es": "Aquello para lo que sirve una cosa.",
+    "it": "Ciò a cui serve una cosa.",
+    "pt": "Aquilo para que serve uma coisa.",
+    "ru": "То, для чего служит какая-либо вещь.",
+    "ar": "ما يصلح له الشيء وما يمكن أن يفيد فيه.",
+    "hi": "वह बात कि कोई चीज़ किस काम आती है।"
+  },
+  "example": {
+    "ja": "この粉には料理以外の**用途**もある。",
+    "en": "Can you think of another **use** for this old jar?",
+    "zh": "这块布还有别的**用途**。",
+    "fr": "Cette vieille boîte peut encore trouver un **usage** au jardin.",
+    "de": "Für diesen Raum gibt es noch keinen festen **Verwendungszweck**.",
+    "es": "Esta cuerda puede tener más de un **uso**.",
+    "it": "Questo vecchio barattolo può avere un altro **uso**.",
+    "pt": "Essa garrafa vazia ainda pode ter outro **uso**.",
+    "ru": "У этого прибора есть ещё одно **применение**.",
+    "ar": "لهذه الأداة البسيطة أكثر من **استعمال** في المطبخ.",
+    "hi": "इस पुराने डिब्बे का और क्या **उपयोग** हो सकता है?"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "用途",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "使い道",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "使途",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "使い方",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "目的",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "use",
+        "article": null,
+        "gender": "—",
+        "plural": "uses",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:use#1"
+      },
+      {
+        "word": "purpose",
+        "article": null,
+        "gender": "—",
+        "plural": "purposes",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "application",
+        "article": null,
+        "gender": "—",
+        "plural": "applications",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "function",
+        "article": null,
+        "gender": "—",
+        "plural": "functions",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "用途",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "用处",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "目的",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "功能",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "usage",
+        "article": "l'",
+        "gender": "m",
+        "plural": "usages",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "utilisation",
+        "article": "l'",
+        "gender": "f",
+        "plural": "utilisations",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:use#1"
+      },
+      {
+        "word": "emploi",
+        "article": "l'",
+        "gender": "m",
+        "plural": "emplois",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "fonction",
+        "article": "la",
+        "gender": "f",
+        "plural": "fonctions",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Verwendungszweck",
+        "article": "der",
+        "gender": "m",
+        "plural": "Verwendungszwecke",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Verwendung",
+        "article": "die",
+        "gender": "f",
+        "plural": "Verwendungen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Zweck",
+        "article": "der",
+        "gender": "m",
+        "plural": "Zwecke",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:use#1"
+      },
+      {
+        "word": "Nutzung",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "uso",
+        "article": "el",
+        "gender": "m",
+        "plural": "usos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:use#1"
+      },
+      {
+        "word": "utilidad",
+        "article": "la",
+        "gender": "f",
+        "plural": "utilidades",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "aplicación",
+        "article": "la",
+        "gender": "f",
+        "plural": "aplicaciones",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "finalidad",
+        "article": "la",
+        "gender": "f",
+        "plural": "finalidades",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "uso",
+        "article": "l'",
+        "gender": "m",
+        "plural": "usi",
+        "pluralArticle": "gli",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:use#1"
+      },
+      {
+        "word": "utilizzo",
+        "article": "l'",
+        "gender": "m",
+        "plural": "utilizzi",
+        "pluralArticle": "gli",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "impiego",
+        "article": "l'",
+        "gender": "m",
+        "plural": "impieghi",
+        "pluralArticle": "gli",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "scopo",
+        "article": "lo",
+        "gender": "m",
+        "plural": "scopi",
+        "pluralArticle": "gli",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "funzione",
+        "article": "la",
+        "gender": "f",
+        "plural": "funzioni",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "uso",
+        "article": "o",
+        "gender": "m",
+        "plural": "usos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:use#1"
+      },
+      {
+        "word": "utilização",
+        "article": "a",
+        "gender": "f",
+        "plural": "utilizações",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "finalidade",
+        "article": "a",
+        "gender": "f",
+        "plural": "finalidades",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "serventia",
+        "article": "a",
+        "gender": "f",
+        "plural": "serventias",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "função",
+        "article": "a",
+        "gender": "f",
+        "plural": "funções",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "применение",
+        "article": null,
+        "gender": "n",
+        "plural": "применения",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "назначение",
+        "article": null,
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "использование",
+        "article": null,
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:use#1"
+      },
+      {
+        "word": "цель",
+        "article": null,
+        "gender": "f",
+        "plural": "цели",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "استخدام",
+        "article": "ال",
+        "gender": "m",
+        "plural": "استخدامات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:use#1"
+      },
+      {
+        "word": "استعمال",
+        "article": "ال",
+        "gender": "m",
+        "plural": "استعمالات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "غرض",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أغراض",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "وظيفة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "وظائف",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "उपयोग",
+        "article": null,
+        "gender": "m",
+        "plural": "उपयोग",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:use#1"
+      },
+      {
+        "word": "इस्तेमाल",
+        "article": null,
+        "gender": "m",
+        "plural": "इस्तेमाल",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "प्रयोग",
+        "article": null,
+        "gender": "m",
+        "plural": "प्रयोग",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "प्रयोजन",
+        "article": null,
+        "gender": "m",
+        "plural": "प्रयोजन",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "use#1"
+}

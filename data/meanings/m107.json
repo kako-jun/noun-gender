@@ -1,0 +1,206 @@
+{
+  "id": "m107",
+  "art": "m107.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "数",
+    "en": "number"
+  },
+  "gloss": {
+    "ja": "一の次で三の前にあたる数。",
+    "en": "The number that comes after one and before three.",
+    "zh": "一之后、三之前的那个数。",
+    "fr": "Nombre qui vient après un et avant trois.",
+    "de": "Die Zahl, die auf die Eins folgt und vor der Drei steht.",
+    "es": "Número que sigue al uno y precede al tres.",
+    "it": "Il numero che viene dopo l'uno e prima del tre.",
+    "pt": "Número que vem depois do um e antes do três.",
+    "ru": "Число, следующее за единицей и предшествующее тройке.",
+    "ar": "العدد الذي يأتي بعد الواحد وقبل الثلاثة.",
+    "hi": "एक के बाद और तीन से पहले आने वाली संख्या।"
+  },
+  "example": {
+    "ja": "黒板に大きく**二**と書いた。",
+    "en": "The **two** on the door has faded.",
+    "zh": "他在黑板上写了一个大大的**二**。",
+    "fr": "Le **deux** est mon chiffre porte-bonheur.",
+    "de": "Die **Zwei** an der Tür ist kaum noch zu lesen.",
+    "es": "El **dos** es mi número de la suerte.",
+    "it": "Il **due** è il mio numero fortunato.",
+    "pt": "O **dois** é o meu número da sorte.",
+    "ru": "Моя любимая цифра — это **двойка**.",
+    "ar": "حاصل جمع واحد وواحد هو **اثنان**.",
+    "hi": "दरवाज़े पर लिखा **दो** अब धुंधला हो गया है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "二",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "two",
+        "article": null,
+        "gender": "—",
+        "plural": "twos",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:two#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "二",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "deux",
+        "article": "le",
+        "gender": "m",
+        "plural": "deux",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:two#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Zwei",
+        "article": "die",
+        "gender": "f",
+        "plural": "Zweien",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:two#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "dos",
+        "article": "el",
+        "gender": "m",
+        "plural": "doses",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:two#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "due",
+        "article": "il",
+        "gender": "m",
+        "plural": "due",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:two#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "dois",
+        "article": "o",
+        "gender": "m",
+        "plural": "dois",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:two#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "двойка",
+        "article": null,
+        "gender": "f",
+        "plural": "двойки",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:two#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "اثنان",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:two#1"
+      }
+    ],
+    "hi": [
+      {
+        "word": "दो",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:two#1"
+      }
+    ]
+  },
+  "source": "two#1"
+}

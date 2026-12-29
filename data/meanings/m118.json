@@ -1,0 +1,429 @@
+{
+  "id": "m118",
+  "art": "m118.webp",
+  "domain": "place",
+  "broader": {
+    "ja": "居場所",
+    "en": "place"
+  },
+  "gloss": {
+    "ja": "家族などと日々の暮らしを営み、自分が帰っていく居場所。",
+    "en": "The place you belong to and return to, where you live your daily life with your family or household.",
+    "zh": "自己与家人一起生活、可以安心回去的归宿。",
+    "fr": "Lieu à soi où l'on vit au quotidien avec ses proches et où l'on revient.",
+    "de": "Der Ort, an dem man mit den Seinen lebt, sich geborgen fühlt und wohin man zurückkehrt.",
+    "es": "Lugar propio donde se convive a diario con la familia y al que se vuelve.",
+    "it": "Il posto che si sente proprio, in cui si vive ogni giorno con i familiari e a cui si fa ritorno.",
+    "pt": "Lugar próprio onde se vive o dia a dia com a família e para onde se volta.",
+    "ru": "Своё место, где человек живёт вместе с близкими и куда возвращается.",
+    "ar": "المكان الذي يعيش فيه المرء مع أسرته ويعود إليه ليجد الراحة.",
+    "hi": "इंसान की अपनी वह जगह, जहाँ वह परिवार के साथ रहता है और लौटकर आता है।"
+  },
+  "example": {
+    "ja": "長い旅行から帰ると、やっぱり**わが家**がいちばん落ち着く。",
+    "en": "After a long trip, there is no place like **home**.",
+    "zh": "不管走多远，我心里总惦记着这个**家**。",
+    "fr": "Après une longue journée, il est heureux de retrouver son **foyer**.",
+    "de": "Nach der langen Reise freute sie sich auf ihr **Zuhause**.",
+    "es": "Con los niños y el perro, este piso se ha convertido en un verdadero **hogar**.",
+    "it": "Dopo un lungo viaggio non vedo l'ora di tornare a **casa**.",
+    "pt": "Depois de tantos anos fora, ele finalmente voltou ao seu **lar**.",
+    "ru": "Где бы я ни был, меня всегда ждёт родной **дом**.",
+    "ar": "لا شيء يعادل دفء **بيت** العائلة.",
+    "hi": "लंबे सफ़र के बाद अपना **घर** सबसे अच्छा लगता है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "わが家",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "家",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "自宅",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "住まい",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "家庭",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "home",
+        "article": null,
+        "gender": "—",
+        "plural": "homes",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:home#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "家",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "家园",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "家庭",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "foyer",
+        "article": "le",
+        "gender": "m",
+        "plural": "foyers",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "maison",
+        "article": "la",
+        "gender": "f",
+        "plural": "maisons",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:home#1"
+      },
+      {
+        "word": "domicile",
+        "article": "le",
+        "gender": "m",
+        "plural": "domiciles",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "chez-soi",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Zuhause",
+        "article": "das",
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Heim",
+        "article": "das",
+        "gender": "n",
+        "plural": "Heime",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:home#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "hogar",
+        "article": "el",
+        "gender": "m",
+        "plural": "hogares",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:home#1"
+      },
+      {
+        "word": "casa",
+        "article": "la",
+        "gender": "f",
+        "plural": "casas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "casa",
+        "article": "la",
+        "gender": "f",
+        "plural": "case",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:home#1"
+      },
+      {
+        "word": "focolare",
+        "article": "il",
+        "gender": "m",
+        "plural": "focolari",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "lar",
+        "article": "o",
+        "gender": "m",
+        "plural": "lares",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:home#1"
+      },
+      {
+        "word": "casa",
+        "article": "a",
+        "gender": "f",
+        "plural": "casas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "дом",
+        "article": null,
+        "gender": "m",
+        "plural": "дома",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:home#1"
+      },
+      {
+        "word": "жильё",
+        "article": null,
+        "gender": "n",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "بيت",
+        "article": "ال",
+        "gender": "m",
+        "plural": "بيوت",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "منزل",
+        "article": "ال",
+        "gender": "m",
+        "plural": "منازل",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:home#1"
+      },
+      {
+        "word": "دار",
+        "article": "ال",
+        "gender": "f",
+        "plural": "ديار",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "घर",
+        "article": null,
+        "gender": "m",
+        "plural": "घर",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:home#1"
+      },
+      {
+        "word": "आशियाना",
+        "article": null,
+        "gender": "m",
+        "plural": "आशियाने",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "home#1"
+}

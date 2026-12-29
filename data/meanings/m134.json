@@ -1,0 +1,363 @@
+{
+  "id": "m134",
+  "art": "m134.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "統治機関",
+    "en": "governing body"
+  },
+  "gloss": {
+    "ja": "国や地域を治め、法律や政策を実行する機関。",
+    "en": "The body of people and institutions that runs a country or region and carries out its laws and policies.",
+    "zh": "管理国家或地区、执行法律和政策的机构。",
+    "fr": "Ensemble des personnes et des institutions qui dirigent un pays ou une région et y mènent les politiques publiques.",
+    "de": "Gesamtheit der Personen und Einrichtungen, die einen Staat oder eine Region leiten und die Politik umsetzen.",
+    "es": "Conjunto de personas e instituciones que dirige un país o una región y aplica sus leyes y políticas.",
+    "it": "Insieme di persone e istituzioni che guida un paese o una regione e ne attua le leggi e le politiche.",
+    "pt": "Conjunto de pessoas e instituições que dirige um país ou uma região e executa suas leis e políticas.",
+    "ru": "Высший или местный орган, который руководит страной или регионом и проводит в жизнь законы и политику.",
+    "ar": "هيئة تدير شؤون دولة أو منطقة وتنفذ قوانينها وسياساتها.",
+    "hi": "किसी देश या क्षेत्र को चलाने और वहाँ क़ानून व नीतियाँ लागू करने वाली संस्था।"
+  },
+  "example": {
+    "ja": "**政府**は来年度から税金を下げると発表した。",
+    "en": "The **government** announced a new plan to reduce taxes.",
+    "zh": "**政府**宣布明年起降低税收。",
+    "fr": "Le **gouvernement** a annoncé une baisse des impôts.",
+    "de": "Die **Regierung** will im nächsten Jahr die Steuern senken.",
+    "es": "El **gobierno** anunció una bajada de impuestos.",
+    "it": "Il **governo** ha annunciato un taglio delle tasse.",
+    "pt": "O **governo** anunciou um corte de impostos.",
+    "ru": "В этом году **правительство** снизит налоги.",
+    "ar": "أعلنت ال**حكومة** خطة جديدة لخفض الضرائب.",
+    "hi": "नई **सरकार** अगले महीने से कर घटाएगी।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "政府",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "政権",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "お上",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "government",
+        "article": null,
+        "gender": "—",
+        "plural": "governments",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:government#1"
+      },
+      {
+        "word": "administration",
+        "article": null,
+        "gender": "—",
+        "plural": "administrations",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "政府",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "当局",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "gouvernement",
+        "article": "le",
+        "gender": "m",
+        "plural": "gouvernements",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:government#1"
+      },
+      {
+        "word": "administration",
+        "article": "l'",
+        "gender": "f",
+        "plural": "administrations",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Regierung",
+        "article": "die",
+        "gender": "f",
+        "plural": "Regierungen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:government#1"
+      },
+      {
+        "word": "Kabinett",
+        "article": "das",
+        "gender": "n",
+        "plural": "Kabinette",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "gobierno",
+        "article": "el",
+        "gender": "m",
+        "plural": "gobiernos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:government#1"
+      },
+      {
+        "word": "administración",
+        "article": "la",
+        "gender": "f",
+        "plural": "administraciones",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "governo",
+        "article": "il",
+        "gender": "m",
+        "plural": "governi",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:government#1"
+      },
+      {
+        "word": "esecutivo",
+        "article": "l'",
+        "gender": "m",
+        "plural": "esecutivi",
+        "pluralArticle": "gli",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "governo",
+        "article": "o",
+        "gender": "m",
+        "plural": "governos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:government#1"
+      },
+      {
+        "word": "administração",
+        "article": "a",
+        "gender": "f",
+        "plural": "administrações",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "правительство",
+        "article": null,
+        "gender": "n",
+        "plural": "правительства",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:government#1"
+      },
+      {
+        "word": "власть",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "حكومة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "حكومات",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:government#1"
+      },
+      {
+        "word": "سلطة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "سلطات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "सरकार",
+        "article": null,
+        "gender": "f",
+        "plural": "सरकारें",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:government#1"
+      },
+      {
+        "word": "शासन",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "government#1"
+}

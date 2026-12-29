@@ -1,0 +1,365 @@
+{
+  "id": "m129",
+  "art": "m129.webp",
+  "domain": "place",
+  "broader": {
+    "ja": "方向",
+    "en": "direction"
+  },
+  "gloss": {
+    "ja": "北を向いたとき、西にあたる側や方向。",
+    "en": "The side or direction that is to the west when you face north.",
+    "zh": "面向北方时，位于西面的一侧或方向。",
+    "fr": "Côté ou direction qui se trouve à l'ouest quand on fait face au nord.",
+    "de": "Die Seite oder Richtung, die im Westen liegt, wenn man nach Norden schaut.",
+    "es": "Lado o dirección que queda al oeste cuando se mira hacia el norte.",
+    "it": "Lato o direzione che si trova a ovest quando si guarda verso nord.",
+    "pt": "Lado ou direção que fica a oeste quando se olha para o norte.",
+    "ru": "Сторона или направление, где находится запад, если стоять лицом к северу.",
+    "ar": "الجهة التي تقع نحو الغرب حين يتوجه المرء إلى الشمال.",
+    "hi": "उत्तर की ओर मुँह करने पर पश्चिम में पड़ने वाली तरफ़ या दिशा।"
+  },
+  "example": {
+    "ja": "次の角を曲がると、**左**に郵便局があります。",
+    "en": "You will see the bakery on your **left** as you leave the station.",
+    "zh": "出了车站，**左边**就有一家书店。",
+    "fr": "Au carrefour, la mairie se trouve sur votre **gauche**.",
+    "de": "Die **linke Seite** des Saals ist für Gäste reserviert.",
+    "es": "La farmacia está a la **izquierda** del cine.",
+    "it": "Il bagno è la seconda porta sulla **sinistra**.",
+    "pt": "A padaria fica à **esquerda** da praça.",
+    "ru": "Утром солнцем освещена только **левая сторона** улицы.",
+    "ar": "تقع المكتبة على **يسار** المدرسة.",
+    "hi": "स्कूल के **बाईं ओर** एक छोटा पार्क है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "左",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "左側",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "左手",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "左方",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "left",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:left#1"
+      }
+    ],
+    "zh": [
+      {
+        "word": "左边",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "左",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "左侧",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "左面",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "左方",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "gauche",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:left#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "linke Seite",
+        "article": "die",
+        "gender": "f",
+        "plural": "linken Seiten",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Linke",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:left#1"
+      }
+    ],
+    "es": [
+      {
+        "word": "izquierda",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:left#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "sinistra",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:left#1"
+      },
+      {
+        "word": "manca",
+        "article": "la",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "esquerda",
+        "article": "a",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:left#1"
+      }
+    ],
+    "ru": [
+      {
+        "word": "левая сторона",
+        "article": null,
+        "gender": "f",
+        "plural": "левые стороны",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:left#1"
+      }
+    ],
+    "ar": [
+      {
+        "word": "يسار",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:left#1"
+      },
+      {
+        "word": "شمال",
+        "article": "ال",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "बाईं ओर",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "बाईं तरफ़",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "वाम",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:left#1"
+      }
+    ]
+  },
+  "source": "left#1"
+}

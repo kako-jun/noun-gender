@@ -1,0 +1,522 @@
+{
+  "id": "m125",
+  "art": "m125.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "感覚",
+    "en": "sensation"
+  },
+  "gloss": {
+    "ja": "物に触れたときに、手や肌に伝わってくる感じ。",
+    "en": "The sensation that an object or material gives when you touch it.",
+    "zh": "用手或皮肤触碰物体时得到的感受。",
+    "fr": "Impression qu'un objet ou une matière produit sur la peau quand on le manipule.",
+    "de": "Der Eindruck, den ein Gegenstand oder Material auf der Haut hinterlässt, wenn man ihn berührt.",
+    "es": "Impresión que produce un objeto o un material al entrar en contacto con la piel.",
+    "it": "Impressione che un oggetto o un materiale dà quando lo si tocca.",
+    "pt": "Impressão que um objeto ou material causa na pele quando se encosta nele.",
+    "ru": "То, что чувствует кожа при прикосновении к предмету или материалу.",
+    "ar": "الإحساس الذي يعطيه شيء أو مادة عند لمسه باليد.",
+    "hi": "किसी वस्तु या सामग्री को छूने पर हाथ या त्वचा को जो महसूस होता है।"
+  },
+  "example": {
+    "ja": "このタオルは柔らかくて**手触り**がいい。",
+    "en": "I love the soft **feel** of this sweater.",
+    "zh": "这条毛巾的**手感**很柔软。",
+    "fr": "Ce tissu a un **toucher** très doux.",
+    "de": "Die **Haptik** dieses Ledereinbands ist sehr angenehm.",
+    "es": "El **tacto** de esta manta es muy suave.",
+    "it": "Questo velluto è molto morbido al **tatto**.",
+    "pt": "Este tecido tem um **toque** muito macio.",
+    "ru": "Эта ткань очень приятна на **ощупь**.",
+    "ar": "**ملمس** هذا القماش ناعم جدا.",
+    "hi": "इस कपड़े का **स्पर्श** बहुत मुलायम है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "手触り",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "触り心地",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "感触",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "肌触り",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "質感",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "feel",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:feel#1"
+      },
+      {
+        "word": "texture",
+        "article": null,
+        "gender": "—",
+        "plural": "textures",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "touch",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "手感",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "触感",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "质感",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "toucher",
+        "article": "le",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "texture",
+        "article": "la",
+        "gender": "f",
+        "plural": "textures",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "sensation",
+        "article": "la",
+        "gender": "f",
+        "plural": "sensations",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:feel#1"
+      }
+    ],
+    "de": [
+      {
+        "word": "Haptik",
+        "article": "die",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Gefühl",
+        "article": "das",
+        "gender": "n",
+        "plural": "Gefühle",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:feel#1"
+      },
+      {
+        "word": "Griff",
+        "article": "der",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Textur",
+        "article": "die",
+        "gender": "f",
+        "plural": "Texturen",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "tacto",
+        "article": "el",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "textura",
+        "article": "la",
+        "gender": "f",
+        "plural": "texturas",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "sensación",
+        "article": "la",
+        "gender": "f",
+        "plural": "sensaciones",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:feel#1"
+      }
+    ],
+    "it": [
+      {
+        "word": "tatto",
+        "article": "il",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "consistenza",
+        "article": "la",
+        "gender": "f",
+        "plural": "consistenze",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "sensazione",
+        "article": "la",
+        "gender": "f",
+        "plural": "sensazioni",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:feel#1"
+      }
+    ],
+    "pt": [
+      {
+        "word": "toque",
+        "article": "o",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:feel#1"
+      },
+      {
+        "word": "textura",
+        "article": "a",
+        "gender": "f",
+        "plural": "texturas",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "sensação",
+        "article": "a",
+        "gender": "f",
+        "plural": "sensações",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "ощупь",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "ощущение",
+        "article": null,
+        "gender": "n",
+        "plural": "ощущения",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:feel#1"
+      },
+      {
+        "word": "фактура",
+        "article": null,
+        "gender": "f",
+        "plural": "фактуры",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "ملمس",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "old-data:feel#1"
+      },
+      {
+        "word": "قوام",
+        "article": "ال",
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "स्पर्श",
+        "article": null,
+        "gender": "m",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "बनावट",
+        "article": null,
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "अनुभूति",
+        "article": null,
+        "gender": "f",
+        "plural": "अनुभूतियाँ",
+        "pluralArticle": null,
+        "tier": "related",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:feel#1"
+      }
+    ]
+  },
+  "source": "feel#1"
+}

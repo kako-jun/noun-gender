@@ -1,0 +1,734 @@
+{
+  "id": "m109",
+  "art": "m109.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "行動の筋道",
+    "en": "course of action"
+  },
+  "gloss": {
+    "ja": "目的を果たすための、物事の進め方。",
+    "en": "How something is done; the steps taken to reach a goal.",
+    "zh": "为达到目的而采取的做事步骤。",
+    "fr": "La marche à suivre pour réaliser quelque chose.",
+    "de": "Das Vorgehen, mit dem man etwas tut oder ein Ziel erreicht.",
+    "es": "Procedimiento que se sigue para hacer algo o lograr un fin.",
+    "it": "Procedimento che si segue per fare qualcosa o raggiungere uno scopo.",
+    "pt": "Procedimento que se segue para fazer algo ou atingir um objetivo.",
+    "ru": "Порядок действий, с помощью которых что-то делают или достигают цели.",
+    "ar": "ما يتبعه المرء من خطوات لإنجاز عمل أو بلوغ هدف.",
+    "hi": "किसी काम को करने या लक्ष्य तक पहुँचने के लिए अपनाई जाने वाली प्रक्रिया।"
+  },
+  "example": {
+    "ja": "漢字を楽に覚えるいい**方法**はありませんか。",
+    "en": "Is there a faster **way** to peel these potatoes?",
+    "zh": "学外语最好的**方法**是每天开口说。",
+    "fr": "Il a trouvé une **méthode** simple pour apprendre du vocabulaire.",
+    "de": "Jeder lernt auf seine eigene **Weise**.",
+    "es": "No hay una sola **manera** de preparar la paella.",
+    "it": "C'è un **modo** più facile per farlo.",
+    "pt": "Essa é a melhor **maneira** de limpar o vidro.",
+    "ru": "Это самый простой **способ** приготовить рис.",
+    "ar": "هذه **طريقة** سهلة لحفظ الكلمات الجديدة.",
+    "hi": "चावल पकाने का यह सबसे आसान **तरीका** है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "方法",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "やり方",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "仕方",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "手段",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "手法",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "方式",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "way",
+        "article": null,
+        "gender": "—",
+        "plural": "ways",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:way#1"
+      },
+      {
+        "word": "method",
+        "article": null,
+        "gender": "—",
+        "plural": "methods",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "manner",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "means",
+        "article": null,
+        "gender": "—",
+        "plural": "means",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "technique",
+        "article": null,
+        "gender": "—",
+        "plural": "techniques",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "方法",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "办法",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "方式",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "手段",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "法子",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "méthode",
+        "article": "la",
+        "gender": "f",
+        "plural": "méthodes",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:way#1"
+      },
+      {
+        "word": "façon",
+        "article": "la",
+        "gender": "f",
+        "plural": "façons",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "manière",
+        "article": "la",
+        "gender": "f",
+        "plural": "manières",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "moyen",
+        "article": "le",
+        "gender": "m",
+        "plural": "moyens",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Weise",
+        "article": "die",
+        "gender": "f",
+        "plural": "Weisen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Methode",
+        "article": "die",
+        "gender": "f",
+        "plural": "Methoden",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "Weg",
+        "article": "der",
+        "gender": "m",
+        "plural": "Wege",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:way#1"
+      },
+      {
+        "word": "Mittel",
+        "article": "das",
+        "gender": "n",
+        "plural": "Mittel",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "manera",
+        "article": "la",
+        "gender": "f",
+        "plural": "maneras",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "forma",
+        "article": "la",
+        "gender": "f",
+        "plural": "formas",
+        "pluralArticle": "las",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "modo",
+        "article": "el",
+        "gender": "m",
+        "plural": "modos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "método",
+        "article": "el",
+        "gender": "m",
+        "plural": "métodos",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:way#1"
+      },
+      {
+        "word": "medio",
+        "article": "el",
+        "gender": "m",
+        "plural": "medios",
+        "pluralArticle": "los",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "modo",
+        "article": "il",
+        "gender": "m",
+        "plural": "modi",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:way#1"
+      },
+      {
+        "word": "maniera",
+        "article": "la",
+        "gender": "f",
+        "plural": "maniere",
+        "pluralArticle": "le",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "metodo",
+        "article": "il",
+        "gender": "m",
+        "plural": "metodi",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "mezzo",
+        "article": "il",
+        "gender": "m",
+        "plural": "mezzi",
+        "pluralArticle": "i",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "maneira",
+        "article": "a",
+        "gender": "f",
+        "plural": "maneiras",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "forma",
+        "article": "a",
+        "gender": "f",
+        "plural": "formas",
+        "pluralArticle": "as",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "modo",
+        "article": "o",
+        "gender": "m",
+        "plural": "modos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "método",
+        "article": "o",
+        "gender": "m",
+        "plural": "métodos",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:way#1"
+      },
+      {
+        "word": "jeito",
+        "article": "o",
+        "gender": "m",
+        "plural": "jeitos",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "meio",
+        "article": "o",
+        "gender": "m",
+        "plural": "meios",
+        "pluralArticle": "os",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "способ",
+        "article": null,
+        "gender": "m",
+        "plural": "способы",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:way#1"
+      },
+      {
+        "word": "метод",
+        "article": null,
+        "gender": "m",
+        "plural": "методы",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "средство",
+        "article": null,
+        "gender": "n",
+        "plural": "средства",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "طريقة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "طرق",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:way#1"
+      },
+      {
+        "word": "أسلوب",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أساليب",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "وسيلة",
+        "article": "ال",
+        "gender": "f",
+        "plural": "وسائل",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "منهج",
+        "article": "ال",
+        "gender": "m",
+        "plural": "مناهج",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "كيفية",
+        "article": "ال",
+        "gender": "f",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "तरीका",
+        "article": null,
+        "gender": "m",
+        "plural": "तरीके",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:way#1"
+      },
+      {
+        "word": "ढंग",
+        "article": null,
+        "gender": "m",
+        "plural": "ढंग",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "विधि",
+        "article": null,
+        "gender": "f",
+        "plural": "विधियाँ",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "उपाय",
+        "article": null,
+        "gender": "m",
+        "plural": "उपाय",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ]
+  },
+  "source": "way#1"
+}

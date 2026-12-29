@@ -1,0 +1,414 @@
+{
+  "id": "m131",
+  "art": "m131.webp",
+  "domain": "abstract",
+  "broader": {
+    "ja": "言葉",
+    "en": "word"
+  },
+  "gloss": {
+    "ja": "人や物を区別して呼ぶための言葉。",
+    "en": "A word or words used to identify and call a person or thing.",
+    "zh": "用来称呼并区分某个人或事物的词语。",
+    "fr": "Mot ou groupe de mots qui sert à désigner une personne ou une chose.",
+    "de": "Ein Wort, mit dem man eine Person oder Sache benennt und von anderen unterscheidet.",
+    "es": "Palabra con la que se llama a una persona o cosa y se la distingue de las demás.",
+    "it": "Parola con cui si chiama una persona o una cosa per distinguerla dalle altre.",
+    "pt": "Palavra usada para chamar uma pessoa ou coisa e distingui-la das outras.",
+    "ru": "Слово, которым называют человека или предмет, чтобы отличить его от других.",
+    "ar": "كلمة يعرف بها الشخص أو الشيء ويميز عن غيره.",
+    "hi": "वह शब्द जिससे किसी व्यक्ति या चीज़ को पुकारा और पहचाना जाता है।"
+  },
+  "example": {
+    "ja": "生まれた子の**名前**を家族みんなで考えた。",
+    "en": "Please write your **name** at the top of the form.",
+    "zh": "我忘了那家咖啡店的**名字**。",
+    "fr": "Écrivez votre **nom** en haut de la feuille.",
+    "de": "Der **Name** des Hundes steht auf seinem Halsband.",
+    "es": "No recuerdo el **nombre** de aquella calle.",
+    "it": "Scrivi il tuo **nome** in cima al foglio.",
+    "pt": "Escolher o **nome** do bebê não foi fácil.",
+    "ru": "На двери написано **имя** врача.",
+    "ar": "على الباب لوحة صغيرة فيها **اسم** الطبيب.",
+    "hi": "मुझे उस किताब का **नाम** याद नहीं है।"
+  },
+  "words": {
+    "ja": [
+      {
+        "word": "名前",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "名称",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "氏名",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "呼び名",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "en": [
+      {
+        "word": "name",
+        "article": null,
+        "gender": "—",
+        "plural": "names",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "old-data:name#1"
+      },
+      {
+        "word": "designation",
+        "article": null,
+        "gender": "—",
+        "plural": "designations",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "appellation",
+        "article": null,
+        "gender": "—",
+        "plural": "appellations",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "zh": [
+      {
+        "word": "名字",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "名称",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "姓名",
+        "article": null,
+        "gender": "—",
+        "plural": null,
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "claude"
+        ],
+        "source": "llm"
+      }
+    ],
+    "fr": [
+      {
+        "word": "nom",
+        "article": "le",
+        "gender": "m",
+        "plural": "noms",
+        "pluralArticle": "les",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:name#1"
+      },
+      {
+        "word": "appellation",
+        "article": "l'",
+        "gender": "f",
+        "plural": "appellations",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "dénomination",
+        "article": "la",
+        "gender": "f",
+        "plural": "dénominations",
+        "pluralArticle": "les",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "de": [
+      {
+        "word": "Name",
+        "article": "der",
+        "gender": "m",
+        "plural": "Namen",
+        "pluralArticle": "die",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:name#1"
+      },
+      {
+        "word": "Bezeichnung",
+        "article": "die",
+        "gender": "f",
+        "plural": "Bezeichnungen",
+        "pluralArticle": "die",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "es": [
+      {
+        "word": "nombre",
+        "article": "el",
+        "gender": "m",
+        "plural": "nombres",
+        "pluralArticle": "los",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:name#1"
+      },
+      {
+        "word": "denominación",
+        "article": "la",
+        "gender": "f",
+        "plural": "denominaciones",
+        "pluralArticle": "las",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "it": [
+      {
+        "word": "nome",
+        "article": "il",
+        "gender": "m",
+        "plural": "nomi",
+        "pluralArticle": "i",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:name#1"
+      },
+      {
+        "word": "denominazione",
+        "article": "la",
+        "gender": "f",
+        "plural": "denominazioni",
+        "pluralArticle": "le",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "pt": [
+      {
+        "word": "nome",
+        "article": "o",
+        "gender": "m",
+        "plural": "nomes",
+        "pluralArticle": "os",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:name#1"
+      },
+      {
+        "word": "denominação",
+        "article": "a",
+        "gender": "f",
+        "plural": "denominações",
+        "pluralArticle": "as",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ru": [
+      {
+        "word": "имя",
+        "article": null,
+        "gender": "n",
+        "plural": "имена",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "old-data:name#1"
+      },
+      {
+        "word": "название",
+        "article": null,
+        "gender": "n",
+        "plural": "названия",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      },
+      {
+        "word": "наименование",
+        "article": null,
+        "gender": "n",
+        "plural": "наименования",
+        "pluralArticle": null,
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki"
+        ],
+        "source": "llm"
+      }
+    ],
+    "ar": [
+      {
+        "word": "اسم",
+        "article": "ال",
+        "gender": "m",
+        "plural": "أسماء",
+        "pluralArticle": "ال",
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:name#1"
+      },
+      {
+        "word": "تسمية",
+        "article": "ال",
+        "gender": "f",
+        "plural": "تسميات",
+        "pluralArticle": "ال",
+        "tier": "near",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "llm"
+      }
+    ],
+    "hi": [
+      {
+        "word": "नाम",
+        "article": null,
+        "gender": "m",
+        "plural": "नाम",
+        "pluralArticle": null,
+        "tier": "same",
+        "checked": true,
+        "evidence": [
+          "kaikki",
+          "codex"
+        ],
+        "source": "old-data:name#1"
+      }
+    ]
+  },
+  "source": "name#1"
+}
