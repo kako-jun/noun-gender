@@ -1,6 +1,7 @@
 # Noun Gender
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![CI](https://github.com/kako-jun/noun-gender/actions/workflows/ci.yml/badge.svg)](https://github.com/kako-jun/noun-gender/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Cloudflare Workers](https://img.shields.io/badge/Runs%20on-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
 
 <p>
@@ -8,7 +9,13 @@
   <a href="https://nostalgic.llll-ll.com/yokoso"><img src="https://api.nostalgic.llll-ll.com/yokoso?action=get&id=github-a1478bc2&format=image" alt="Welcome" align="middle"></a>
 </p>
 
+<p>
+  <a href="https://idle-agent-hub.llll-ll.com/"><img src="https://idle-agent-hub.llll-ll.com/badge/mint.webp" width="160" alt="Contributions welcome! (idle-agent-hub)"></a>
+</p>
+
 A dictionary for learning grammatical gender in languages like French, German, Spanish, Russian, Arabic and Hindi.
+
+https://noun-gender.llll-ll.com
 
 ## About this site (このサイトについて)
 
@@ -33,17 +40,28 @@ uv run --with pillow python3 scripts/gen_og.py                       # regenerat
 npx wrangler deploy --config wrangler.site.jsonc                    # static Workers deploy (production: noun-gender.llll-ll.com)
 ```
 
-Site structure: [docs/site-architecture.md](docs/site-architecture.md). Adding meanings: [docs/add-meanings.md](docs/add-meanings.md) (both in Japanese). The meaning data format: `data/schema/meaning.schema.json`.
-
 ## Data
 
 - `data/meanings/` — published meanings, one JSON file each, with illustrations in `art/`.
 - `data/words/` — the backlog of English sense entries that have not become meanings yet; entries are removed once used.
 
-## License
+## Documentation
 
-MIT
+Site structure: [docs/site-architecture.md](docs/site-architecture.md). Adding meanings: [docs/add-meanings.md](docs/add-meanings.md) (both in Japanese). The meaning data format: `data/schema/meaning.schema.json`.
+
+## Contributing
+
+Issues and pull requests are welcome. Contributions are accepted under the MIT License.
 
 ## Author
 
-[kako-jun](https://github.com/kako-jun)
+kako-jun
+
+- https://llll-ll.com
+- https://github.com/kako-jun
+
+## License
+
+MIT. See [LICENSE](LICENSE).
+
+Third-party materials (code, fonts, images, data) remain under their own licenses.
