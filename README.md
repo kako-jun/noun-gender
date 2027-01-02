@@ -1,8 +1,6 @@
 # Noun Gender
 
-[![CI](https://github.com/kako-jun/noun-gender/actions/workflows/ci.yml/badge.svg)](https://github.com/kako-jun/noun-gender/actions/workflows/ci.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Cloudflare Workers](https://img.shields.io/badge/Runs%20on-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
+[![CI](https://github.com/kako-jun/noun-gender/actions/workflows/ci.yml/badge.svg)](https://github.com/kako-jun/noun-gender/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE) [![Cloudflare Workers](https://img.shields.io/badge/Runs%20on-Cloudflare%20Workers-F38020?logo=cloudflare&logoColor=white)](https://workers.cloudflare.com/)
 
 <p>
   <a href="https://nostalgic.llll-ll.com"><img src="https://api.nostalgic.llll-ll.com/visit?action=increment&id=github-a1478bc2&format=image&theme=github" alt="Visitors" align="middle"></a>
